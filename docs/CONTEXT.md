@@ -1,0 +1,86 @@
+# Project context and handoff
+
+Everything an agent needs to start working on SkillPath without the earlier conversations. Last updated: 15 Dec 2026.
+
+## 1. Where things stand
+
+- **Hackathon:** Cosmo Hacks 2026, online, College+ division, team of 2. All rules: `docs/HACKATHON_RULES.md`.
+- **Build window:** 19 Dec 2026 18:00 Kyiv to 19 Jan 2027 00:00 Kyiv. Internal deadline: submit on 17 Jan.
+- **Done so far:** idea, rules research, architecture, 30-day plan, week 1 implementation plan. **No product code exists.**
+- **GitHub:** <https://github.com/FRP61/skillpath>, public, created empty on 15 Dec.
+  It contains only the planning docs, agent instructions and README, pushed on 15 Dec. Code starts after the kickoff.
+- **Devpost:** the team (one project, two members) is formed after the kickoff. Steps: `HACKATHON_RULES.md`, section 10.
+
+## 2. People
+
+| Person | GitHub | Role |
+|---|---|---|
+| Artur (team lead) | `skinnymaskboieshkere` | **B:** frontend, design, game feel, demo |
+| Partner | `SatohyNo` (admin, both teammates own the `FRP61` organization) | **A:** backend, AI, content, deployment of API and DB |
+
+Explain decisions to Artur in Russian, in 1–3 sentences, without jargon. Both teammates must be able to explain the code to judges.
+
+## 3. Which document wins
+
+The documents were written over several days, and `PLAN.md` still contains early proposals. On conflict use this order:
+
+1. `docs/HACKATHON_RULES.md` — anything about rules, dates, submission.
+2. `docs/ARCHITECTURE.md` — anything technical. **Approved by Artur.**
+3. `docs/plans/<week>.md` — how to implement the current tasks.
+4. `docs/MASTER_PLAN.md` — task list by epic and week.
+5. `docs/PLAN.md` — product idea, audience, competitors, theme fit.
+
+Known stale spots in `PLAN.md`:
+
+| `PLAN.md` says | Current decision |
+|---|---|
+| Fastify + SQLite backend, zod schemas for AI output (sections 7, 9) | **Python FastAPI + Postgres (Neon), Pydantic schemas** |
+| Write on the same stack as Study Hub (section 4) | Only the frontend stack is similar. No Study Hub code |
+| Progress in a local DB (section 13) | **Progress on the server**, anonymous cookie session, no sign-up |
+| Create the repository after the start (section 0) | The repository was created in advance and holds only planning docs. Code starts after kickoff |
+| Audience: people changing profession (section 2) | **Students** learning a skill their curriculum does not give them (section 14) |
+| 3-minute pitch (sections 9, 10) | Demo video is **2–3 minutes and must start by naming the division** |
+
+## 4. Product decisions already made (do not reopen without the team)
+
+- User types a goal, gets a skill map, learns skill by skill. Practice comes right after each skill.
+- Video is the base, AI is a personal tutor around it (explains, asks questions, cites timestamps).
+- Videos come only from a hand-picked whitelist of trusted sources. AI ranks candidates and never invents links.
+- Skill check = quiz + self-check against criteria + AI review of the answer. No server-side code execution in the MVP.
+- Game layer: XP, streak, "Skill unlocked". Flashcards with spaced repetition.
+- Knowledge graph is our own simple graph, no Obsidian sync. It is among the first things to cut if time is short.
+- Deep, hand-checked demo goal: **Computer Vision Engineer**. Other goals are generated on the fly.
+- Nothing is taken from the earlier Study Hub project except ideas and design taste: no code, no videos, no course data.
+- UI and content in English only.
+- AI: free tiers from several providers behind one gateway with fallbacks and a DB cache.
+- MVP core must work end to end by day 21. No new features after day 24.
+
+## 5. Still open (ask the team, do not decide silently)
+
+1. Final product name and visual style. "SkillPath" is a working title and another product already uses a similar name.
+2. The source whitelist (postponed on purpose).
+3. Where the tutor gets the video's text. Options: open-license subtitles such as MIT OCW and CS50 (recommended),
+   text pasted by the user, or general model knowledge clearly marked as not from the source. Scraping YouTube is not an option.
+4. Which AI providers and models, and their current free limits.
+5. Hosting. Candidates: Vercel for the frontend, Render for the API, Neon for Postgres. Re-check the free limits before choosing.
+   Frontend and API on different domains break the session cookie in some browsers, hence the `/api/*` proxy in the architecture.
+
+## 6. Judging, in one minute
+
+Five criteria, 20 points each: creativity, functionality, technical implementation, **impact and theme fit**, presentation.
+Ties go to impact first. Our weakest point is impact, so: speak to students in all copy, and test with 5–10 real students
+in weeks 3–4 to show their feedback in the video. Workshops add 3 points each.
+
+## 7. Day 1 checklist (19 Dec, after 18:00 Kyiv)
+
+1. Check the date and time. Before 18:00 Kyiv nothing below is allowed.
+2. The folder is already linked to the GitHub repository. Artur creates the working branches (agents do not).
+3. Already in the repo: `README.md`, `.gitignore`, `AI_USAGE.md`, `PROGRESS.md`. Extend them, do not recreate them.
+4. Start `docs/plans/2026-12-14-week1-foundation.md`, task 1.
+5. Register the Devpost project and add the second member.
+
+## 8. How the team works with agents
+
+- T3 Code, project "SkillPath (Cosmo Hacks)". GPT-6.3 Astra builds, Claude Opus 5.5 reviews and fixes. Details: `AGENTS.md`.
+- One task = one Builder thread, then one Reviewer thread on the same branch.
+- Commit in small steps through the whole month from both accounts: organizers review the commit history for prize eligibility.
