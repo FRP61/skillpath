@@ -1,8 +1,10 @@
+import { DevUi } from "@/pages/DevUi";
 import { Route, Routes } from "react-router";
 
 export function AppRoutes() {
   return (
     <Routes>
+      <Route path="/dev/ui" element={<DevUi />} />
       <Route
         path="/"
         element={
