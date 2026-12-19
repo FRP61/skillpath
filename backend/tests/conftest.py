@@ -15,6 +15,15 @@ from sqlalchemy.ext.asyncio import AsyncSession, create_async_engine
 os.environ["DATABASE_URL"] = "postgresql+asyncpg://test:test@localhost/test"
 os.environ["CORS_ORIGINS"] = "http://allowed.test"
 os.environ["SESSION_SECRET"] = "test-secret-test-secret"
+# Tests never call a real AI provider, whatever the developer .env has (litellm loads .env itself).
+for name in (
+    "AI_MODELS",
+    "GEMINI_API_KEY",
+    "GROQ_API_KEY",
+    "OPENROUTER_API_KEY",
+    "YOUTUBE_API_KEY",
+):
+    os.environ[name] = ""
 
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 
