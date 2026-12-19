@@ -106,23 +106,22 @@ The user may override this per thread by saying so.
 
 ## Commands
 
-The frontend was tested with Node.js 22.22.3. Run `cd frontend`, then `npm ci` and `npm run dev`.
-The dev server at `http://localhost:5173` forwards `/api/*` to `http://127.0.0.1:8000` without the prefix.
-Run `npm run build` for the production bundle. Run `npm run gen:api` only when `../contract/openapi.json` is present.
-
-Filled in as the tasks land (Week 1, tasks 1, 2 and 8). Target set:
+Backend and frontend commands work now. The frontend was tested with Node.js 22.22.3; its dev server at `http://localhost:5173` forwards `/api/*` to `http://127.0.0.1:8000` without the prefix. Run `cd frontend && npm ci` once before the first start; `npm run build` makes the production bundle.
 
 | Command | What it does |
 |---|---|
-| `cd backend && pytest` | backend tests |
-| `cd backend && ruff check . && ruff format --check .` | backend lint and format |
-| `cd backend && uvicorn app.main:app --reload` | run the API |
-| `python backend/scripts/export_openapi.py` | regenerate `contract/openapi.json` |
+| `cd backend && uv sync` | install backend dependencies (needs `uv`) |
+| `cd backend && uv run pytest` | backend tests (need `DATABASE_URL_TEST` in the repo-root `.env` or environment) |
+| `cd backend && uv run ruff check . && uv run ruff format --check .` | backend lint and format |
+| `cd backend && uv run uvicorn app.main:app --reload` | run the API (needs `.env`, see `.env.example`) |
+| `cd backend && uv run alembic upgrade head` | apply database migrations |
+| `cd backend && uv run python scripts/export_openapi.py` | regenerate `contract/openapi.json` |
 | `cd frontend && npm run gen:api` | regenerate the typed API client |
 | `cd frontend && npm run dev` | run the frontend |
 | `cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test` | frontend checks |
 
 ## Status
 
-Planning docs published 15 Dec 2026. Frontend skeleton (Week 1, task 8) is in place; next for the frontend is task 9.
-(`docs/plans/2026-12-14-week1-foundation.md`).
+Week 1 is built except the last frontend part. Backend (tasks 2-7): health, database, anonymous session, AI gateway, goals and roadmap API, OpenAPI contract. Frontend (tasks 8-10): skeleton with typed client, design tokens, goal form with session recovery.
+Not built yet: the skill map and cold-start waiting screen (tasks 11-12), a second AI provider key.
+Progress log: `PROGRESS.md`.

@@ -6,6 +6,14 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 |---|---|---|
 | 2026-12-12 to 2026-12-15 | Claude Code (Anthropic) | Before the event: idea discussion, competitor and rules research, drafting the architecture, plans, agent instructions and this README. No product code |
 | 2026-12-15 | Codex with GPT-6.3 Astra, Claude Opus 5.5 (in T3 Code) | Before the event: reading the planning documents to check that the assistants understand the project. No product code |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 2: backend skeleton, health endpoint, settings and CORS tests |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 3: database models, Alembic migration, repositories, tests against a Neon test database |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 4: anonymous session cookie, signing, current_user dependency, tests |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 5: AI gateway (LiteLLM router with fallbacks, validation, retry, DB cache), tests with a fake model |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 6: goals API, roadmap schema and prompt, error mapping, tests with a fake AI gateway |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 7: OpenAPI contract export script, committed contract and drift test |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 1: CI workflow, .env.example, PR template, README run instructions |
+| 2026-12-19 | Claude (Sonnet 5.5) in Claude Code | First real AI provider check: compared Gemini models on the roadmap prompt, tested rate limits, end-to-end run through the API; council of advisor sub-agents for project strategy |
 | 2026-12-19 | Claude Code (Anthropic) | Checked the team plan against the hackathon rules and the repository, and updated the planning docs (schedule, student survey, demo path, licences). No product code |
 | 2026-12-19 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 | Week 1 Task 8: frontend skeleton and typed API client written by Astra, reviewed by Opus, checks run by the team |
 | 2026-12-19 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 | Week 1 Task 9: design tokens, UI components and the /dev/ui showcase written by Astra and reviewed by Opus |
