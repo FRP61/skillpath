@@ -1,0 +1,54 @@
+from typing import Annotated
+from uuid import UUID
+
+from fastapi import APIRouter, Depends, HTTPException
+
+from app.ai.gateway import AIGateway, get_gateway
+from app.db import DbSession
+from app.deps import CurrentUser
+from app.routers.goals import AI_ERRORS, NO_SESSION
+from app.schemas.goals import ErrorResponse
+from app.schemas.videos import ChooseVideo, ChosenVideo, SuggestionsResponse
+from app.services import videos
+
+router = APIRouter()
+
+NOT_FOUND = {404: {"model": ErrorResponse, "description": "skill_not_found"}}
+
+
+@router.post(
+    "/skills/{skill_id}/videos/suggest",
+    responses={
+        **NO_SESSION,
+        **NOT_FOUND,
+        409: {"model": ErrorResponse, "description": "no_videos_available"},
+        **AI_ERRORS,
+    },
+)
+async def suggest_videos(
+    skill_id: UUID,
+    user: CurrentUser,
+    db: DbSession,
+    gateway: Annotated[AIGateway, Depends(get_gateway)],
+) -> SuggestionsResponse:
+    result = await videos.suggest_videos(user, skill_id, db, gateway)
+    if result is None:
+        raise HTTPException(status_code=404, detail="skill_not_found")
+    return result
+
+
+@router.put(
+    "/skills/{skill_id}/video",
+    responses={
+        **NO_SESSION,
+        **NOT_FOUND,
+        409: {"model": ErrorResponse, "description": "video_not_available"},
+    },
+)
+async def choose_video(
+    skill_id: UUID, payload: ChooseVideo, user: CurrentUser, db: DbSession
+) -> ChosenVideo:
+    result = await videos.choose_video(user, skill_id, payload.video_id, db)
+    if result is None:
+        raise HTTPException(status_code=404, detail="skill_not_found")
+    return result

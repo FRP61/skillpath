@@ -2,12 +2,19 @@ from dataclasses import dataclass
 from datetime import timedelta
 from uuid import UUID
 
-from sqlalchemy import delete, func, select, update
+from sqlalchemy import delete, exists, func, select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models.skill import SkillVideo
 from app.models.video import Source, TranscriptSegment, Video
+
+
+@dataclass
+class Candidate:
+    video: Video
+    source: Source
+    has_transcript: bool
 
 
 @dataclass
@@ -93,6 +100,26 @@ class VideosRepo:
         video = await self.session.get(Video, video_id)
         await self.session.refresh(video)
 
+    async def list_candidates(self, limit: int) -> list[Candidate]:
+        """Embeddable whitelisted videos: with transcript first, then by title. Stable order.
+
+        shortcut: the same first `limit` videos for every skill. When the whitelist grows past
+        the limit, filter by the skill's words before ranking.
+        """
+        has_transcript = exists().where(TranscriptSegment.video_id == Video.id)
+        query = (
+            select(Video, Source, has_transcript)
+            .join(Source, Source.id == Video.source_id)
+            .where(Video.embeddable.is_(True))
+            .order_by(has_transcript.desc(), Video.title, Video.youtube_id)
+            .limit(limit)
+        )
+        return [Candidate(v, s, bool(t)) for v, s, t in (await self.session.execute(query)).all()]
+
+    async def get_embeddable(self, video_id: UUID) -> Video | None:
+        query = select(Video).where(Video.id == video_id, Video.embeddable.is_(True))
+        return await self.session.scalar(query)
+
     async def count_for_source(self, source_id: UUID) -> int:
         query = select(func.count()).select_from(Video).where(Video.source_id == source_id)
         return (await self.session.execute(query)).scalar_one()
@@ -158,5 +185,15 @@ class SkillVideosRepo:
         )
         await self.session.execute(statement)
 
+    async def choose_if_absent(self, skill_id: UUID, video_id: UUID, chosen_by: str) -> None:
+        """Never replaces an existing choice, so an AI default cannot beat the student's pick."""
+        statement = (
+            insert(SkillVideo)
+            .values(skill_id=skill_id, video_id=video_id, chosen_by=chosen_by)
+            .on_conflict_do_nothing(index_elements=["skill_id"])
+        )
+        await self.session.execute(statement)
+
     async def get(self, skill_id: UUID) -> SkillVideo | None:
-        return await self.session.get(SkillVideo, skill_id)
+        # populate_existing: a choice written by upsert must not be hidden by a stale copy
+        return await self.session.get(SkillVideo, skill_id, populate_existing=True)

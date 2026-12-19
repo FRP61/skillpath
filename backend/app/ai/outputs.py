@@ -1,6 +1,6 @@
 from typing import Annotated
 
-from pydantic import BaseModel, Field, StringConstraints, model_validator
+from pydantic import BaseModel, Field, StringConstraints, field_validator, model_validator
 
 Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)]
 Description = Annotated[str, StringConstraints(strip_whitespace=True, max_length=1000)]
@@ -48,3 +48,19 @@ class RoadmapOutput(BaseModel):
                 needs.difference_update(ready)
         if waiting:
             raise ValueError(f"requirements contain a cycle: {sorted(waiting)}")
+
+
+class VideoPick(BaseModel):
+    number: int  # position in the candidate list the model was shown
+    reason: Annotated[str, StringConstraints(strip_whitespace=True, max_length=300)] = ""
+
+
+class VideoChoice(BaseModel):
+    """The model ranks numbers from a list we gave it. The service checks every number."""
+
+    ranked: list[VideoPick]
+
+    @field_validator("ranked")
+    @classmethod
+    def cut_long_lists(cls, value: list[VideoPick]) -> list[VideoPick]:
+        return value[:20]  # a long answer is cut, not rejected: the service keeps at most three

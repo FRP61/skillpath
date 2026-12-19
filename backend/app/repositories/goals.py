@@ -41,6 +41,14 @@ class GoalsRepo:
             select(Goal).where(Goal.id == goal_id, Goal.user_id == user_id)
         )
 
+    async def get_skill(self, skill_id: UUID, user_id: UUID) -> Skill | None:
+        query = (
+            select(Skill)
+            .join(Goal, Goal.id == Skill.goal_id)
+            .where(Skill.id == skill_id, Goal.user_id == user_id)
+        )
+        return await self.session.scalar(query)
+
     async def find_recent(
         self, user_id: UUID, text: str, level: str, within_seconds: int
     ) -> Goal | None:

@@ -45,9 +45,10 @@ Role A (backend). Frontend work for this week is role B and is not planned here.
 - Candidates come from the database (whitelisted, embeddable videos), never from the model. Output `VideoChoice(ranked: list[id+reason])`.
 - Video titles and descriptions are data in delimiters. Ids the model returns that are not candidates are dropped; if nothing is
   left, the first candidates are used.
-- `POST /skills/{id}/videos/suggest` (2-3 videos, own skills only) and `PUT /skills/{id}/video` (choose one of the candidates).
+- `POST /skills/{id}/videos/suggest` (2-3 videos, own skills only) and `PUT /skills/{id}/video` (choose any embeddable whitelisted video; 409 `video_not_available` otherwise; the AI never overwrites
+  a choice that is still valid).
 - Tests: `test_model_cannot_pick_a_video_outside_the_candidates`, `test_no_valid_ranking_falls_back_to_first_candidates`,
-  `test_suggest_for_another_users_skill_is_404`, `test_choose_video_not_in_candidates_is_422`, `test_suggest_without_candidates_is_409`,
+  `test_suggest_for_another_users_skill_is_404`, `test_choose_video_not_in_the_whitelist_is_409`, `test_suggest_without_candidates_is_409`,
   `test_video_text_is_sent_inside_delimiters`.
 
 ### W2-T6: Lesson endpoint

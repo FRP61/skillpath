@@ -12,22 +12,22 @@ from app.services import roadmap
 router = APIRouter()
 
 NO_SESSION = {401: {"model": ErrorResponse, "description": "session_required"}}
+AI_ERRORS = {
+    502: {"model": ErrorResponse, "description": "ai_invalid_output"},
+    503: {
+        "model": ErrorResponse,
+        "description": "ai_unavailable",
+        "headers": {
+            "Retry-After": {"description": "Seconds to wait", "schema": {"type": "integer"}}
+        },
+    },
+}
 
 
 @router.post(
     "/goals",
     status_code=201,
-    responses={
-        **NO_SESSION,
-        502: {"model": ErrorResponse, "description": "ai_invalid_output"},
-        503: {
-            "model": ErrorResponse,
-            "description": "ai_unavailable",
-            "headers": {
-                "Retry-After": {"description": "Seconds to wait", "schema": {"type": "integer"}}
-            },
-        },
-    },
+    responses={**NO_SESSION, **AI_ERRORS},
 )
 async def create_goal(
     payload: GoalCreate,

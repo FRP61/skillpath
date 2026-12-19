@@ -2,6 +2,7 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
 from app.ai.gateway import AIInvalidOutputError, AIUnavailableError
+from app.services.videos import NoVideosAvailableError, VideoNotAvailableError
 
 
 def register_error_handlers(app: FastAPI) -> None:
@@ -16,3 +17,11 @@ def register_error_handlers(app: FastAPI) -> None:
     @app.exception_handler(AIInvalidOutputError)
     async def ai_invalid_output(request: Request, error: AIInvalidOutputError) -> JSONResponse:
         return JSONResponse(status_code=502, content={"detail": "ai_invalid_output"})
+
+    @app.exception_handler(NoVideosAvailableError)
+    async def no_videos(request: Request, error: NoVideosAvailableError) -> JSONResponse:
+        return JSONResponse(status_code=409, content={"detail": "no_videos_available"})
+
+    @app.exception_handler(VideoNotAvailableError)
+    async def video_not_available(request: Request, error: VideoNotAvailableError) -> JSONResponse:
+        return JSONResponse(status_code=409, content={"detail": "video_not_available"})
