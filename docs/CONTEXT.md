@@ -59,9 +59,9 @@ Known stale spots in `PLAN.md`:
 
 1. Final product name and visual style. "SkillPath" is a working title and another product already uses a similar name.
 2. The source whitelist (postponed on purpose).
-3. Where the tutor gets the video's text. Options: open-license subtitles such as MIT OCW and CS50 (recommended),
-   text pasted by the user, or general model knowledge clearly marked as not from the source. Scraping YouTube is not an option.
-4. Which AI providers and models, and their current free limits.
+3. ~~Where the tutor gets the video's text.~~ **Decided 19 Dec:** only transcripts we load from open-licence courses (`seed/transcripts`),
+   timestamps only where a transcript backs them, no scraping and no invented timestamps. Details: `docs/plans/2026-12-19-week2-sources-videos.md`.
+4. Which AI providers and models, and their current free limits. **Partly decided 19 Dec:** Gemini works (`gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`), a second provider (Groq) is still needed. See `PROGRESS.md`.
 5. Hosting. Candidates: Vercel for the frontend, Render for the API, Neon for Postgres. Re-check the free limits before choosing.
    Frontend and API on different domains break the session cookie in some browsers, hence the `/api/*` proxy in the architecture.
 
