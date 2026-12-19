@@ -106,6 +106,10 @@ The user may override this per thread by saying so.
 
 ## Commands
 
+The frontend was tested with Node.js 22.22.3. Run `cd frontend`, then `npm ci` and `npm run dev`.
+The dev server at `http://localhost:5173` forwards `/api/*` to `http://127.0.0.1:8000` without the prefix.
+Run `npm run build` for the production bundle. Run `npm run gen:api` only when `../contract/openapi.json` is present.
+
 Filled in as the tasks land (Week 1, tasks 1, 2 and 8). Target set:
 
 | Command | What it does |
@@ -120,5 +124,5 @@ Filled in as the tasks land (Week 1, tasks 1, 2 and 8). Target set:
 
 ## Status
 
-Planning docs published 15 Dec 2026. Nothing is built yet. First task after the start: Week 1 plan, task 1
+Planning docs published 15 Dec 2026. Frontend skeleton (Week 1, task 8) is in place; next for the frontend is task 9.
 (`docs/plans/2026-12-14-week1-foundation.md`).

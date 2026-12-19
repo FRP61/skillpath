@@ -13,4 +13,8 @@
 
 ## Log
 
+- **2026-12-19, Week 1 Task 8.** Set up the frontend, typed client and local cookie proxy.
+  Generated types from the contract at `a676df5` pending its merge. Verified the proxy with a local stub.
+  Deviations from the plan: shadcn/ui is initialised in Task 9, not here; README run notes wait for PR #2 (it edits README), so the commands are in AGENTS.md for now.
+
 - **2026-12-15.** Published the planning documents, agent instructions and README. No product code yet.
