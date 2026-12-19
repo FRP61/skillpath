@@ -55,6 +55,35 @@ Role A (backend). Frontend work for this week is role B and is not planned here.
 - `GET /skills/{id}/lesson`: chosen video, licence/credit, `has_transcript`, own skills only. Contract regenerated.
 - Tests: `test_lesson_returns_chosen_video_and_transcript_flag`, `test_lesson_without_chosen_video_is_409`, `test_lesson_of_other_user_is_404`.
 
+## Tutor (E7), backend
+
+Decisions: the tutor is stateless in v1 (one question, one answer; history comes later). No streaming in v1: the answer is a
+validated JSON object and the server, not the model, turns excerpt numbers into timestamps. Retrieval is keyword scoring over
+the transcript chunks (no embeddings, no new dependency).
+
+### W2-T7: Retrieval
+- Pure `retrieve(segments, question, k)`: lower-cased words of 3+ letters, common words ignored, rarer words score higher, only
+  chunks with a score above zero, returned in time order.
+- Tests: `test_retrieve_finds_the_chunks_that_share_rare_words`, `test_retrieve_returns_nothing_for_an_unrelated_question`,
+  `test_retrieve_is_limited_to_k_and_keeps_time_order`, `test_retrieve_ignores_common_words_and_case`, `test_retrieve_handles_no_segments`.
+
+### W2-T8: Tutor service and prompt
+- Output `TutorAnswer(answer, sources: list[int])`. The model sees numbered excerpts (no times). The service keeps only numbers that
+  exist, builds citations with the real start and end seconds, removes `[n]` markers that point nowhere, and sets `from_source`
+  true only when at least one citation is valid. No excerpts (no transcript or no match): the answer says it is not from the video.
+- Question, skill and excerpts go into the prompt inside delimiters, escaped, as data.
+- Tests: `test_citations_carry_the_real_timestamps_of_the_excerpts`, `test_a_source_number_the_model_invented_is_dropped`,
+  `test_answer_without_valid_citations_is_not_marked_from_source`, `test_no_transcript_means_no_timestamps_and_not_from_source`,
+  `test_question_and_excerpts_are_sent_inside_delimiters_and_escaped`, `test_markers_pointing_nowhere_are_removed_from_the_answer`.
+
+### W2-T9: Endpoint and limits
+- `POST /skills/{id}/tutor` with `{question}` (3-500 characters after trimming). Needs a chosen video (409 `no_video_chosen`),
+  own skills only (404), session (401). Each answered question is stored in `tutor_messages` (migration `0004`).
+- Limit: at most 30 answered questions per user per hour, then 429 `rate_limited` with `Retry-After`.
+- Tests: `test_tutor_answers_with_citations`, `test_question_length_is_limited_with_422`, `test_tutor_of_other_users_skill_is_404`,
+  `test_tutor_without_chosen_video_is_409`, `test_tutor_requires_a_session`, `test_rate_limit_returns_429_with_retry_after`,
+  `test_ai_errors_map_to_503_and_502`, `test_failed_answers_do_not_count_against_the_limit`.
+
 ## Review Focus
 1. A video the AI picked that is not in the whitelist, or not embeddable: impossible (T5).
 2. Prompt injection through video titles or descriptions (T5).
