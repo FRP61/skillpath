@@ -42,5 +42,9 @@
   - *AI not configured gave 500.* The router is built lazily, so unconfigured AI is a 503 and cached answers still work.
   Decisions: Neon Postgres; `uv` for dependencies; models are set with `AI_MODELS` because current model names and
   free limits are not verified yet; goals are saved only after a valid AI answer.
+  Frontend note (decided 2026-12-19): the contract names the skill type `RoadmapSkillDTO`; the frontend plan says
+  `RoadmapSkill`. The frontend keeps its name with an alias:
+  `type RoadmapSkill = components["schemas"]["RoadmapSkillDTO"]`. The backend name stays (`RoadmapSkill` is taken by
+  the AI output schema).
   Open risks: DB connection is held during the AI call (pool of 15); real provider calls are untested;
   tests ran on Python 3.15 only; CI and `.env.example` belong to task 1.
