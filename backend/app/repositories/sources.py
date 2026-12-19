@@ -116,6 +116,17 @@ class VideosRepo:
         )
         return [Candidate(v, s, bool(t)) for v, s, t in (await self.session.execute(query)).all()]
 
+    async def get_candidate(self, video_id: UUID) -> Candidate | None:
+        """One embeddable video with its source and transcript flag."""
+        has_transcript = exists().where(TranscriptSegment.video_id == Video.id)
+        query = (
+            select(Video, Source, has_transcript)
+            .join(Source, Source.id == Video.source_id)
+            .where(Video.id == video_id, Video.embeddable.is_(True))
+        )
+        row = (await self.session.execute(query)).first()
+        return Candidate(row[0], row[1], bool(row[2])) if row else None
+
     async def get_embeddable(self, video_id: UUID) -> Video | None:
         query = select(Video).where(Video.id == video_id, Video.embeddable.is_(True))
         return await self.session.scalar(query)

@@ -1,6 +1,7 @@
 import os
 import socket
 from pathlib import Path
+from uuid import uuid4
 
 import pytest
 import pytest_asyncio
@@ -98,3 +99,70 @@ def app(engine, monkeypatch):
 async def api(app):
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
         yield client
+
+
+@pytest_asyncio.fixture
+async def videos(engine):
+    """A committed source with four videos; removed afterwards (videos cascade from the source).
+
+    Candidate order is: with transcript first, then by title: T1, T2 (transcripts), then T3, T4.
+    The fifth video is not embeddable and must never be offered.
+    """
+    key = f"test-{uuid4().hex[:8]}"
+    async with engine.connect() as connection:
+        others = (await connection.execute(text("select count(*) from videos"))).scalar_one()
+    if others:  # candidate numbers depend on the table holding only our videos
+        pytest.fail("the test database must hold no other videos; remove them and rerun")
+    async with engine.begin() as connection:
+        source_id = (
+            await connection.execute(
+                text(
+                    "insert into sources (id, key, name, licence, url) values "
+                    "(gen_random_uuid(), :key, 'Test Course', 'CC BY 4.0', 'https://example.org') "
+                    "returning id"
+                ),
+                {"key": key},
+            )
+        ).scalar_one()
+        ids = {}
+        for i, (title, embeddable, transcript) in enumerate(
+            [
+                ("T1", True, True),
+                ("T2", True, True),
+                ("T3", True, False),
+                ("T4", True, False),
+                ("Hidden", False, True),
+            ]
+        ):
+            video_id = (
+                await connection.execute(
+                    text(
+                        "insert into videos "
+                        "(id, source_id, youtube_id, title, duration_seconds, embeddable) "
+                        "values (gen_random_uuid(), :s, :y, :t, 600, :e) returning id"
+                    ),
+                    {"s": source_id, "y": f"{key[-8:]}{i:03d}", "t": title, "e": embeddable},
+                )
+            ).scalar_one()
+            ids[title] = str(video_id)
+            if transcript:
+                await connection.execute(
+                    text("insert into transcript_segments values (:v, 0, 0, 10, 'hello')"),
+                    {"v": video_id},
+                )
+    yield ids
+    async with engine.begin() as connection:
+        await connection.execute(text("delete from sources where id = :id"), {"id": source_id})
+
+
+@pytest.fixture
+def gateway(app):
+    from app.ai.gateway import get_gateway
+    from tests.helpers import ScriptedGateway
+
+    def make(*answers):
+        fake = ScriptedGateway(*answers)
+        app.dependency_overrides[get_gateway] = lambda: fake
+        return fake
+
+    return make

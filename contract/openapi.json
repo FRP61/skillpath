@@ -99,6 +99,53 @@
         "title": "HTTPValidationError",
         "type": "object"
       },
+      "LessonResponse": {
+        "properties": {
+          "chosen_by": {
+            "enum": [
+              "ai",
+              "user"
+            ],
+            "title": "Chosen By",
+            "type": "string"
+          },
+          "skill_description": {
+            "title": "Skill Description",
+            "type": "string"
+          },
+          "skill_id": {
+            "format": "uuid",
+            "title": "Skill Id",
+            "type": "string"
+          },
+          "skill_name": {
+            "title": "Skill Name",
+            "type": "string"
+          },
+          "skill_status": {
+            "enum": [
+              "locked",
+              "open",
+              "done"
+            ],
+            "title": "Skill Status",
+            "type": "string"
+          },
+          "video": {
+            "$ref": "#/components/schemas/VideoDTO"
+          }
+        },
+        "required": [
+          "skill_id",
+          "skill_name",
+          "skill_description",
+          "skill_status",
+          "chosen_by",
+          "video"
+        ],
+        "title": "LessonResponse",
+        "type": "object"
+      },
       "RoadmapResponse": {
         "properties": {
           "goal": {
@@ -271,6 +318,7 @@
             "type": "string"
           },
           "reason": {
+            "default": "",
             "title": "Reason",
             "type": "string"
           },
@@ -299,8 +347,7 @@
           "source_name",
           "source_url",
           "licence",
-          "has_transcript",
-          "reason"
+          "has_transcript"
         ],
         "title": "VideoDTO",
         "type": "object"
@@ -521,6 +568,92 @@
           }
         },
         "summary": "Create Session"
+      }
+    },
+    "/skills/{skill_id}/lesson": {
+      "get": {
+        "operationId": "get_lesson_skills__skill_id__lesson_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "skill_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Skill Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "cookie",
+            "name": "sid",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LessonResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "session_required"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "skill_not_found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "no_video_chosen"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Lesson"
       }
     },
     "/skills/{skill_id}/video": {

@@ -12,7 +12,7 @@ class VideoDTO(BaseModel):
     source_url: str
     licence: str
     has_transcript: bool
-    reason: str  # why the AI ranked it; empty for the fallback list
+    reason: str = ""  # why the AI ranked it; empty in the fallback list and in a lesson
 
 
 class SuggestionsResponse(BaseModel):

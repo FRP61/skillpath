@@ -8,8 +8,9 @@ from app.db import DbSession
 from app.deps import CurrentUser
 from app.routers.goals import AI_ERRORS, NO_SESSION
 from app.schemas.goals import ErrorResponse
+from app.schemas.lesson import LessonResponse
 from app.schemas.videos import ChooseVideo, ChosenVideo, SuggestionsResponse
-from app.services import videos
+from app.services import lesson, videos
 
 router = APIRouter()
 
@@ -49,6 +50,21 @@ async def choose_video(
     skill_id: UUID, payload: ChooseVideo, user: CurrentUser, db: DbSession
 ) -> ChosenVideo:
     result = await videos.choose_video(user, skill_id, payload.video_id, db)
+    if result is None:
+        raise HTTPException(status_code=404, detail="skill_not_found")
+    return result
+
+
+@router.get(
+    "/skills/{skill_id}/lesson",
+    responses={
+        **NO_SESSION,
+        **NOT_FOUND,
+        409: {"model": ErrorResponse, "description": "no_video_chosen"},
+    },
+)
+async def get_lesson(skill_id: UUID, user: CurrentUser, db: DbSession) -> LessonResponse:
+    result = await lesson.get_lesson(user, skill_id, db)
     if result is None:
         raise HTTPException(status_code=404, detail="skill_not_found")
     return result

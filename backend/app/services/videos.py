@@ -35,7 +35,7 @@ def _picks(choice: VideoChoice, candidates: list[Candidate]) -> list[tuple[Candi
     return picked[:MAX_SUGGESTIONS]
 
 
-def _dto(candidate: Candidate, reason: str) -> VideoDTO:
+def video_dto(candidate: Candidate, reason: str) -> VideoDTO:
     video, source = candidate.video, candidate.source
     return VideoDTO(
         id=video.id,
@@ -96,7 +96,7 @@ async def suggest_videos(
         await skill_videos.choose(skill.id, first, "ai")  # the old choice was withdrawn
     chosen = (await skill_videos.get(skill.id)).video_id
     return SuggestionsResponse(
-        skill_id=skill.id, videos=[_dto(c, r) for c, r in picked], chosen_video_id=chosen
+        skill_id=skill.id, videos=[video_dto(c, r) for c, r in picked], chosen_video_id=chosen
     )
 
 

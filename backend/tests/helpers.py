@@ -35,3 +35,12 @@ class ScriptedGateway:
         if isinstance(answer, Exception):
             raise answer
         return answer
+
+
+async def skill_id_of(api, created_users) -> str:
+    await start_session(api, created_users)
+    goal_id = (
+        await api.post("/goals", json={"text": "Computer Vision Engineer", "level": "beginner"})
+    ).json()["goal_id"]
+    skills = (await api.get(f"/goals/{goal_id}/roadmap")).json()["skills"]
+    return skills[0]["id"]
