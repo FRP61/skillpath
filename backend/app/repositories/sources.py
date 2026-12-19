@@ -57,6 +57,7 @@ class VideosRepo:
         title: str,
         duration_seconds: int,
         embeddable: bool,
+        keep_embeddable: bool = False,
     ) -> Video:
         values = {
             "source_id": source_id,
@@ -65,10 +66,11 @@ class VideosRepo:
             "duration_seconds": duration_seconds,
             "embeddable": embeddable,
         }
+        updates = {k: v for k, v in values.items() if not (keep_embeddable and k == "embeddable")}
         statement = (
             insert(Video)
             .values(**values)
-            .on_conflict_do_update(index_elements=["youtube_id"], set_=values)
+            .on_conflict_do_update(index_elements=["youtube_id"], set_=updates)
             .returning(Video)
             .execution_options(populate_existing=True)
         )
