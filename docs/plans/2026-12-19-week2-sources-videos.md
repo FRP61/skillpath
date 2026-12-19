@@ -38,7 +38,7 @@ Role A (backend). Frontend work for this week is role B and is not planned here.
   status). Uses `httpx`. Unavailable (private, deleted, not embeddable) videos are dropped. Responses cached in `videos`
   (`checked_at`) so a re-sync costs no quota.
 - Tests with `httpx.MockTransport`: `test_playlist_videos_follows_pagination`, `test_duration_iso8601_is_parsed`,
-  `test_private_deleted_and_non_embeddable_videos_are_dropped`, `test_api_error_raises_a_clear_error`,
+  `test_private_deleted_and_non_embeddable_videos_are_marked_not_embeddable`, `test_api_error_raises_a_clear_error`,
   `test_fresh_cache_skips_the_api_call`.
 
 ### W2-T5: Video suggestion (AI ranks, never invents)
