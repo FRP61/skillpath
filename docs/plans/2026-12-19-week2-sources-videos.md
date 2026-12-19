@@ -59,3 +59,6 @@ Role A (backend). Frontend work for this week is role B and is not planned here.
 2. Prompt injection through video titles or descriptions (T5).
 3. Transcript from a file with weird encoding or huge size: size limit, UTF-8 with replacement (T2, T3).
 4. YouTube quota exhausted or key missing: the lesson still works from the database (T4, T6).
+5. Transcript text can contain `<` and `>` (the parser decodes `&lt;`). When it goes into a prompt (tutor, digest), escape it with
+   `html.escape` inside a delimited block, like the goal text. Official subtitles only: YouTube auto-captions repeat lines (T2 merges
+   only identical neighbours).
