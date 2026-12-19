@@ -8,3 +8,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-15 | Codex with GPT-6.3 Astra, Claude Opus 5.5 (in T3 Code) | Before the event: reading the planning documents to check that the assistants understand the project. No product code |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 2: backend skeleton, health endpoint, settings and CORS tests |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 3: database models, Alembic migration, repositories, tests against a Neon test database |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 4: anonymous session cookie, signing, current_user dependency, tests |
