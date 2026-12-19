@@ -12,7 +12,7 @@ from sqlalchemy.ext.asyncio import AsyncSession, create_async_engine
 # Settings are read from the environment; tests must not depend on a real .env.
 os.environ["DATABASE_URL"] = "postgresql+asyncpg://test:test@localhost/test"
 os.environ["CORS_ORIGINS"] = "http://allowed.test"
-os.environ["SESSION_SECRET"] = "test-secret"
+os.environ["SESSION_SECRET"] = "test-secret-test-secret"
 
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 
