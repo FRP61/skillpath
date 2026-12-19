@@ -1,0 +1,99 @@
+from dataclasses import dataclass
+from datetime import timedelta
+from uuid import UUID
+
+from sqlalchemy import func, select
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.models.goal import Goal
+from app.models.skill import Skill, SkillEdge, UserSkill
+
+
+@dataclass
+class NewSkill:
+    name: str
+    description: str
+    requires: list[str]  # names of other skills in the same roadmap
+
+
+@dataclass
+class SkillRow:
+    id: UUID
+    name: str
+    description: str
+    position: int
+    requires: list[UUID]
+    status: str
+
+
+class GoalsRepo:
+    def __init__(self, session: AsyncSession) -> None:
+        self.session = session
+
+    async def create(self, user_id: UUID, text: str, level: str) -> Goal:
+        goal = Goal(user_id=user_id, text=text, level=level)
+        self.session.add(goal)
+        await self.session.flush()
+        return goal
+
+    async def get(self, goal_id: UUID, user_id: UUID) -> Goal | None:
+        return await self.session.scalar(
+            select(Goal).where(Goal.id == goal_id, Goal.user_id == user_id)
+        )
+
+    async def find_recent(
+        self, user_id: UUID, text: str, level: str, within_seconds: int
+    ) -> Goal | None:
+        query = (
+            select(Goal)
+            .where(
+                Goal.user_id == user_id,
+                Goal.text == text,
+                Goal.level == level,
+                Goal.created_at >= func.now() - timedelta(seconds=within_seconds),
+            )
+            .order_by(Goal.created_at.desc())
+            .limit(1)
+        )
+        return await self.session.scalar(query)
+
+    async def add_roadmap(self, goal_id: UUID, skills: list[NewSkill]) -> None:
+        goal = await self.session.get(Goal, goal_id)
+        rows = [
+            Skill(goal_id=goal_id, name=s.name, description=s.description, position=i)
+            for i, s in enumerate(skills)
+        ]
+        self.session.add_all(rows)
+        await self.session.flush()
+
+        ids = {row.name: row.id for row in rows}
+        for row, skill in zip(rows, skills, strict=True):
+            for required in skill.requires:
+                self.session.add(SkillEdge(skill_id=row.id, requires_skill_id=ids[required]))
+            status = "locked" if skill.requires else "open"
+            self.session.add(UserSkill(user_id=goal.user_id, skill_id=row.id, status=status))
+        await self.session.flush()
+
+    async def get_roadmap(self, goal_id: UUID, user_id: UUID) -> list[SkillRow]:
+        # Joining user_skills on user_id means another user's goal returns nothing.
+        query = (
+            select(Skill, UserSkill.status)
+            .join(UserSkill, UserSkill.skill_id == Skill.id)
+            .where(Skill.goal_id == goal_id, UserSkill.user_id == user_id)
+            .order_by(Skill.position)
+        )
+        found = (await self.session.execute(query)).all()
+        edges = await self.session.execute(
+            select(SkillEdge.skill_id, SkillEdge.requires_skill_id).where(
+                SkillEdge.skill_id.in_([skill.id for skill, _ in found])
+            )
+        )
+        requires: dict[UUID, list[UUID]] = {skill.id: [] for skill, _ in found}
+        for skill_id, required_id in edges:
+            requires[skill_id].append(required_id)
+        return [
+            SkillRow(
+                skill.id, skill.name, skill.description, skill.position, requires[skill.id], status
+            )
+            for skill, status in found
+        ]

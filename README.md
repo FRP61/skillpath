@@ -4,9 +4,9 @@ A game-like learning app for students: pick a goal, get a skill map, and learn i
 
 Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division.
 
-> **Status (Dec 15, 2026): planning documents only. There is no code yet.**
-> The idea, research, architecture and plans were prepared before the event.
-> All code will be written during the official build window, Dec 19, 2026 to Jan 18, 2027.
+> **Status (Dec 19, 2026): the backend of week 1 is built, the frontend is next.**
+> Planning documents were prepared before the event. All code is written during the official build window,
+> Dec 19, 2026 to Jan 18, 2027 (see the git history).
 
 ## The problem
 
@@ -57,4 +57,26 @@ No code, videos or data from it are used here. AI tools are used for planning an
 
 ## How to run
 
-Nothing to run yet. Setup instructions will appear here as the code lands.
+**What works now:** the backend API (anonymous session, AI gateway, goal to skill map). The frontend is not built yet.
+
+Neon shows a URL like `postgresql://...?sslmode=require`. Write it as `postgresql+asyncpg://...?ssl=require`
+(add `+asyncpg`, and `ssl` instead of `sslmode`), otherwise the app cannot connect.
+
+Backend (needs [uv](https://docs.astral.sh/uv/) and a Postgres database, for example a free Neon project):
+
+```bash
+cp .env.example .env          # fill in DATABASE_URL, CORS_ORIGINS, SESSION_SECRET, AI_MODELS and a provider key
+cd backend
+uv sync
+uv run alembic upgrade head   # create the tables
+uv run uvicorn app.main:app --reload
+```
+
+Checks (the tests need `DATABASE_URL_TEST`, a separate database):
+
+```bash
+cd backend && uv run ruff check . && uv run ruff format --check . && uv run pytest
+```
+
+After changing the API, regenerate the contract the frontend uses: `cd backend && uv run python scripts/export_openapi.py`.
+The full command list is in [AGENTS.md](AGENTS.md).

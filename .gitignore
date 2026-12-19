@@ -21,3 +21,6 @@ coverage/
 # os
 .DS_Store
 Thumbs.db
+
+# code graph (not committed)
+graphify-out/
