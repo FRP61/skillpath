@@ -36,6 +36,11 @@ class GoalsRepo:
         await self.session.flush()
         return goal
 
+    async def get(self, goal_id: UUID, user_id: UUID) -> Goal | None:
+        return await self.session.scalar(
+            select(Goal).where(Goal.id == goal_id, Goal.user_id == user_id)
+        )
+
     async def find_recent(
         self, user_id: UUID, text: str, level: str, within_seconds: int
     ) -> Goal | None:

@@ -5,36 +5,17 @@ from httpx import ASGITransport, AsyncClient
 from sqlalchemy import text
 
 from app.deps import CurrentUser
-from app.main import create_app
+from tests.helpers import start_session
 
 
 @pytest_asyncio.fixture
-async def created_users(engine):
-    """Ids of users made by a test; they are deleted afterwards so the test database stays clean."""
-    ids: list[str] = []
-    yield ids
-    async with engine.begin() as connection:
-        for user_id in ids:
-            await connection.execute(text("delete from users where id = :id"), {"id": user_id})
-
-
-@pytest_asyncio.fixture
-async def api(engine, monkeypatch):
-    monkeypatch.setattr("app.db.get_engine", lambda: engine)
-    app = create_app()
-
+async def api(app):
     @app.get("/_me")
     async def me(user: CurrentUser):
         return {"user_id": str(user.id)}
 
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
         yield client
-
-
-async def start_session(api: AsyncClient, created_users: list[str]):
-    response = await api.post("/session")
-    created_users.append(response.json()["user_id"])
-    return response
 
 
 async def test_post_session_sets_signed_httponly_cookie(api, created_users):

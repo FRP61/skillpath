@@ -258,3 +258,16 @@ def test_router_skips_models_without_a_key_and_fails_when_none_is_left():
 def test_unknown_provider_prefix_fails_loudly():
     with pytest.raises(RuntimeError, match="unknown"):
         build_router(settings(ai_models="gemini-2.0-flash", gemini_api_key="k"))
+
+
+async def test_gateway_without_ai_configuration_is_unavailable_but_still_serves_the_cache(session):
+    from app.ai.gateway import get_gateway
+
+    gw = get_gateway(session)  # the test environment has no AI_MODELS
+    with pytest.raises(AIUnavailableError):
+        await generate(gw)
+
+    await AICache(session).set(
+        build_cache_key("demo", "v1", {"goal": "cv"}), "demo", "v1", '{"answer": "cached"}'
+    )
+    assert await generate(gw) == Out(answer="cached")

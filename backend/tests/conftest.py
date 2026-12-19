@@ -7,6 +7,8 @@ import pytest_asyncio
 from alembic import command
 from alembic.config import Config
 from dotenv import dotenv_values
+from httpx import ASGITransport, AsyncClient
+from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession, create_async_engine
 
 # Settings are read from the environment; tests must not depend on a real .env.
@@ -63,3 +65,27 @@ async def session(engine):
         ) as session:
             yield session
         await transaction.rollback()
+
+
+@pytest_asyncio.fixture
+async def created_users(engine):
+    """Ids of users made by a test; they are deleted afterwards (goals and skills cascade)."""
+    ids: list[str] = []
+    yield ids
+    async with engine.begin() as connection:
+        for user_id in ids:
+            await connection.execute(text("delete from users where id = :id"), {"id": user_id})
+
+
+@pytest.fixture
+def app(engine, monkeypatch):
+    from app.main import create_app
+
+    monkeypatch.setattr("app.db.get_engine", lambda: engine)
+    return create_app()
+
+
+@pytest_asyncio.fixture
+async def api(app):
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
+        yield client

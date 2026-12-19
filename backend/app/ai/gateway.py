@@ -168,6 +168,16 @@ def _shared_router() -> tuple[Router, str]:
     return build_router(get_settings())
 
 
+async def _configured_completion(messages: list[dict]) -> str:
+    # The router is built on the first real model call, not per request, so endpoints that
+    # need no model (validation errors, cached answers) work even when AI is not configured.
+    try:
+        router, first_model = _shared_router()
+    except RuntimeError as error:
+        logger.error("AI is not configured: %s", error)
+        raise AIUnavailableError() from None
+    return await litellm_completion(router, first_model)(messages)
+
+
 def get_gateway(db: DbSession) -> AIGateway:
-    router, first_model = _shared_router()
-    return AIGateway(litellm_completion(router, first_model), AICache(db))
+    return AIGateway(_configured_completion, AICache(db))

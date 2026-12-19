@@ -95,3 +95,13 @@ async def test_skill_names_are_unique_within_a_goal_and_cannot_require_themselve
     with pytest.raises(IntegrityError):
         async with session.begin_nested():
             await goals.add_roadmap(goal.id, [NewSkill("Python", "", ["Python"])])
+
+
+async def test_get_goal_returns_it_only_for_its_owner(session):
+    users, goals = UsersRepo(session), GoalsRepo(session)
+    owner, other = await users.create(), await users.create()
+    goal = await goals.create(owner.id, "Computer Vision Engineer", "beginner")
+
+    assert (await goals.get(goal.id, owner.id)).id == goal.id
+    assert await goals.get(goal.id, other.id) is None
+    assert await goals.get(uuid4(), owner.id) is None
