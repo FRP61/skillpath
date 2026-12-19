@@ -10,3 +10,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 3: database models, Alembic migration, repositories, tests against a Neon test database |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 4: anonymous session cookie, signing, current_user dependency, tests |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 5: AI gateway (LiteLLM router with fallbacks, validation, retry, DB cache), tests with a fake model |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 6: goals API, roadmap schema and prompt, error mapping, tests with a fake AI gateway |
