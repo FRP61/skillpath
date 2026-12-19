@@ -17,7 +17,8 @@
   - [x] Task 8: frontend skeleton and typed API client (branch `feat/frontend-skeleton`)
   - [x] Task 9: design tokens and component showcase
   - [x] Task 10: goal form and session recovery
-  - [ ] Tasks 11-12: skill map, waiting screen for a cold server, end-to-end check
+  - [x] Task 11: skill map
+  - [ ] Task 12: waiting screen for a cold server, end-to-end check
   - [x] First real AI call (Gemini): works end to end, see the log entry of 2026-12-19 (AI spike)
   - [ ] Second provider (Groq key) for real fallbacks
 - [ ] Week 2: lesson with video, AI tutor and quiz
@@ -71,3 +72,7 @@
   Takeaways: the model list endpoint is not a reliable guide, always test a model with a real call; both models share one
   key, so a second provider (Groq) is still needed for real fallbacks; the cache matters for the demo.
   Keys live only in the git-ignored `.env`.
+
+- **2026-12-19, Week 1 Task 11.** Skill map on React Flow (`@xyflow/react`, loaded lazily in its own chunk), keyboard selection, details panel and the goal page at `/goals/:id`.
+  Review fixes: the goal id is checked as a uuid on the client (a bad id shows \\Goal not found\\ and sends no request); an error in a background refetch no longer hides a loaded map; \\Retry-After\\ is shown only as a whole number of seconds; a 401 after the session retry says cookies must be allowed. Layout is safe on cycles, self-references, duplicate requires, duplicate ids and unknown ids (tests for each).
+  Known gaps, not blocking: no test pins \\staleTime\\/\\efetchOnWindowFocus\\ for the roadmap query; the column order test would also pass for a global-index layout; the contract does not list 503 for the roadmap endpoint although the page handles it.
