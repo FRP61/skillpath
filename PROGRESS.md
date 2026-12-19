@@ -17,7 +17,11 @@
   - [ ] Tasks 8-12: frontend (role B)
   - [x] First real AI call (Gemini): works end to end, see the log entry of 2026-12-19 (AI spike)
   - [ ] Second provider (Groq key) for real fallbacks
-- [ ] Week 2: lesson with video, AI tutor and quiz
+- [ ] Week 2: lesson with video, AI tutor and quiz (plan: `docs/plans/2026-12-19-week2-sources-videos.md`)
+  - [x] W2-T1 to T6 (backend): sources, videos and transcript tables, WebVTT parser, seed loader, YouTube playlist client with
+    quota cache, AI video suggestion from the whitelist, lesson endpoint
+  - [ ] Tutor (E7), quiz and XP (E8), first trial deploy
+  - [ ] Content: source whitelist and playlists (team decision), YouTube API key, Groq key
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission by Jan 17
 
@@ -59,3 +63,22 @@
   Takeaways: the model list endpoint is not a reliable guide, always test a model with a real call; both models share one
   key, so a second provider (Groq) is still needed for real fallbacks; the cache matters for the demo.
   Keys live only in the git-ignored `.env`.
+
+- **2026-12-19, week 2 backend (tasks W2-T1 to T6, branch `feat/sources-videos`).**
+  Done: tables for sources, videos, transcript segments and the chosen video per skill; WebVTT/SRT parser with chunking;
+  `python -m app.seed` loader (offline, idempotent); YouTube playlist client (key in a header, batches of 50) and a source sync
+  that spends quota only when data is older than 24 h; `POST /skills/{id}/videos/suggest` and `PUT /skills/{id}/video`;
+  `GET /skills/{id}/lesson`. 175 tests pass, every task was reviewed before its commit.
+  Decision: the tutor will use only transcripts we load from open-licence courses; a timestamp is shown only when a
+  transcript segment backs it (`docs/plans/2026-12-19-week2-sources-videos.md`).
+  Problems and how they were solved:
+  - *`litellm` loads `.env` itself*, so tests could see a real API key (it even appeared in a failing test's output). Tests now
+    blank all provider keys in `tests/conftest.py`; no key was committed.
+  - *`youtube_id` was used in a file path* (path traversal in the seed loader). It must match the 11-character id pattern.
+  - *A re-seed would make an unavailable video embeddable again.* The seed keeps the YouTube check's value.
+  - *A shared video jumped between sources on every sync.* A video stays with the source that registered it.
+  - *A long playlist was silently cut and its tail marked unavailable.* Now it fails with a clear error.
+  - *ORM identity map returned stale rows after an upsert* (`SkillVideosRepo.get`). It now reads fresh data.
+  - *BSD sed has no `\b`*, so a rename silently did nothing; the reviewer caught it. Use Python for refactors.
+  Open risks: no real source whitelist or YouTube key yet (the client is tested on mocked responses only); tests need an
+  otherwise empty `videos` table in the test database; `list_candidates` shows the same first 40 videos for every skill.
