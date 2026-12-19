@@ -15,7 +15,8 @@
   - [x] Task 6: roadmap generation and goals API
   - [ ] Task 7: OpenAPI contract export and CI drift check
   - [ ] Tasks 8-12: frontend (role B)
-  - [ ] First real AI call: needs provider keys and model names (`AI_MODELS`)
+  - [x] First real AI call (Gemini): works end to end, see the log entry of 2026-12-19 (AI spike)
+  - [ ] Second provider (Groq key) for real fallbacks
 - [ ] Week 2: lesson with video, AI tutor and quiz
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission by Jan 17
@@ -48,3 +49,13 @@
   the AI output schema).
   Open risks: DB connection is held during the AI call (pool of 15); real provider calls are untested;
   tests ran on Python 3.15 only; CI and `.env.example` belong to task 1.
+
+- **2026-12-19, AI spike (real Gemini call through the app).**
+  Goal "Computer Vision Engineer" gives a valid 10-skill roadmap in about 2-4 s; "Become a sommelier" also gives a sensible
+  one; a repeat of the same goal in another case or spacing is served from the cache (0.8 s, no model call).
+  Models that work on this key: `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite` (set as `AI_MODELS`, in that order).
+  `gemini-2.5-flash` and `-flash-lite` are in the model list but return 404 "no longer available"; `gemini-3.5-flash`
+  timed out after 60 s. A burst of 15 parallel calls: `3.5-flash-lite` rate-limited 3 of 15, `3.1-flash-lite` 0 of 15.
+  Takeaways: the model list endpoint is not a reliable guide, always test a model with a real call; both models share one
+  key, so a second provider (Groq) is still needed for real fallbacks; the cache matters for the demo.
+  Keys live only in the git-ignored `.env`.
