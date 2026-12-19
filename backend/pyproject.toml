@@ -3,8 +3,11 @@ name = "skillpath-backend"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
     "fastapi",
     "pydantic-settings>=2.7",
+    "sqlalchemy[asyncio]>=2.1.10",
     "uvicorn",
 ]
 
@@ -12,6 +15,7 @@ dependencies = [
 dev = [
     "httpx",
     "pytest",
+    "pytest-asyncio>=1.5.0",
     "ruff",
 ]
 
@@ -24,3 +28,6 @@ select = ["E", "F", "I", "UP", "B"]
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
