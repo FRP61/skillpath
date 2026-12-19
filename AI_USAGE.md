@@ -12,3 +12,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 5: AI gateway (LiteLLM router with fallbacks, validation, retry, DB cache), tests with a fake model |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 6: goals API, roadmap schema and prompt, error mapping, tests with a fake AI gateway |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 7: OpenAPI contract export script, committed contract and drift test |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 1: CI workflow, .env.example, PR template, README run instructions |
