@@ -106,19 +106,22 @@ The user may override this per thread by saying so.
 
 ## Commands
 
-Filled in as the tasks land (Week 1, tasks 1, 2 and 8). Target set:
+Backend commands work now; frontend commands appear when the frontend lands (Week 1, task 8).
 
 | Command | What it does |
 |---|---|
-| `cd backend && pytest` | backend tests |
-| `cd backend && ruff check . && ruff format --check .` | backend lint and format |
-| `cd backend && uvicorn app.main:app --reload` | run the API |
-| `python backend/scripts/export_openapi.py` | regenerate `contract/openapi.json` |
-| `cd frontend && npm run gen:api` | regenerate the typed API client |
-| `cd frontend && npm run dev` | run the frontend |
-| `cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test` | frontend checks |
+| `cd backend && uv sync` | install backend dependencies (needs `uv`) |
+| `cd backend && uv run pytest` | backend tests (need `DATABASE_URL_TEST` in the repo-root `.env` or environment) |
+| `cd backend && uv run ruff check . && uv run ruff format --check .` | backend lint and format |
+| `cd backend && uv run uvicorn app.main:app --reload` | run the API (needs `.env`, see `.env.example`) |
+| `cd backend && uv run alembic upgrade head` | apply database migrations |
+| `cd backend && uv run python scripts/export_openapi.py` | regenerate `contract/openapi.json` |
+| `cd frontend && npm run gen:api` | regenerate the typed API client (frontend, not built yet) |
+| `cd frontend && npm run dev` | run the frontend (not built yet) |
+| `cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test` | frontend checks (not built yet) |
 
 ## Status
 
-Planning docs published 15 Dec 2026. Nothing is built yet. First task after the start: Week 1 plan, task 1
-(`docs/plans/2026-12-14-week1-foundation.md`).
+Backend of Week 1 (tasks 2-7) is built: health, database, anonymous session, AI gateway, goals and roadmap API, OpenAPI contract.
+Not built yet: the frontend (tasks 8-12), CI and `.env.example` (task 1), real provider keys (`AI_MODELS`).
+Progress log: `PROGRESS.md`.
