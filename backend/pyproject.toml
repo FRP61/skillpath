@@ -3,6 +3,7 @@ name = "skillpath-backend"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "httpx",
     "alembic>=1.20.1",
     "asyncpg>=0.32.0",
     "fastapi",
@@ -14,7 +15,6 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "httpx",
     "pytest",
     "pytest-asyncio>=1.5.0",
     "ruff",

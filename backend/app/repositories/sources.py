@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from datetime import timedelta
 from uuid import UUID
 
 from sqlalchemy import delete, func, select, update
@@ -58,6 +59,7 @@ class VideosRepo:
         duration_seconds: int,
         embeddable: bool,
         keep_embeddable: bool = False,
+        checked: bool = False,
     ) -> Video:
         values = {
             "source_id": source_id,
@@ -66,7 +68,12 @@ class VideosRepo:
             "duration_seconds": duration_seconds,
             "embeddable": embeddable,
         }
-        updates = {k: v for k, v in values.items() if not (keep_embeddable and k == "embeddable")}
+        if checked:
+            values["checked_at"] = func.now()
+        # A video stays with the source that registered it first: a shared video must not
+        # jump between sources (and change its licence credit) on every sync.
+        skipped = {"source_id"} | ({"embeddable"} if keep_embeddable else set())
+        updates = {k: v for k, v in values.items() if k not in skipped}
         statement = (
             insert(Video)
             .values(**values)
@@ -85,6 +92,28 @@ class VideosRepo:
         )
         video = await self.session.get(Video, video_id)
         await self.session.refresh(video)
+
+    async def count_for_source(self, source_id: UUID) -> int:
+        query = select(func.count()).select_from(Video).where(Video.source_id == source_id)
+        return (await self.session.execute(query)).scalar_one()
+
+    async def needs_check(self, source_id: UUID, max_age: timedelta) -> bool:
+        """True when the source has no videos yet or any video was not checked recently."""
+        if await self.count_for_source(source_id) == 0:
+            return True
+        stale = select(Video.id).where(
+            Video.source_id == source_id,
+            (Video.checked_at.is_(None)) | (Video.checked_at < func.now() - max_age),
+        )
+        return (await self.session.scalar(stale.limit(1))) is not None
+
+    async def mark_missing_unavailable(self, source_id: UUID, keep_ids: set[str]) -> None:
+        """Videos no longer in the playlist are kept (a lesson may use them) but not offered."""
+        await self.session.execute(
+            update(Video)
+            .where(Video.source_id == source_id, Video.youtube_id.not_in(keep_ids))
+            .values(embeddable=False, checked_at=func.now())
+        )
 
     async def replace_transcript(self, video_id: UUID, segments: list[SegmentIn]) -> None:
         await self.session.execute(
