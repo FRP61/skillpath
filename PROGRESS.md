@@ -4,9 +4,18 @@
 
 - [x] Idea, hackathon rules research, architecture, 30-day plan, week 1 plan
 - [x] Repository in the FRP61 organization, planning docs and agent instructions pushed
-- [ ] Kickoff: Dec 19, 18:00 Kyiv. No code before that
+- [x] Kickoff: Dec 19, 18:00 Kyiv
 - [ ] Form the team on Devpost
 - [ ] Week 1: goal and level → AI-generated skill map (`docs/plans/2026-12-14-week1-foundation.md`)
+  - [ ] Task 1: repo skeleton, `.env.example`, CI (branch `feat/week1-skeleton`)
+  - [x] Task 2: backend skeleton and health endpoint
+  - [x] Task 3: database models, migration, repositories
+  - [x] Task 4: anonymous session cookie
+  - [x] Task 5: AI gateway (fallbacks, validation, retry, cache)
+  - [x] Task 6: roadmap generation and goals API
+  - [ ] Task 7: OpenAPI contract export and CI drift check
+  - [ ] Tasks 8-12: frontend (role B)
+  - [ ] First real AI call: needs provider keys and model names (`AI_MODELS`)
 - [ ] Week 2: lesson with video, AI tutor and quiz
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission by Jan 17
@@ -14,3 +23,24 @@
 ## Log
 
 - **2026-12-15.** Published the planning documents, agent instructions and README. No product code yet.
+
+- **2026-12-19, backend tasks 2-6 (10 commits on `feat/backend-ai`).**
+  Done: FastAPI skeleton with `/health`; Postgres models, Alembic migrations and repositories; anonymous signed session
+  cookie; AI gateway on LiteLLM with fallbacks, JSON validation with one retry, and a DB cache; `POST /goals` and
+  `GET /goals/{id}/roadmap` with a validated roadmap. 82 tests pass against a real Neon test database; ruff is clean.
+  Every task was reviewed by a separate reviewer before its commit.
+  Problems and how they were solved:
+  - *IPv6 to Neon times out on the dev machine.* asyncpg waited for every IPv6 address. Tests now resolve IPv4 only
+    (`tests/conftest.py`, test-only workaround). Running the app locally against Neon may need the same.
+  - *Cookie signature check crashed on non-ASCII input* (500 instead of 401). Compare bytes, not str; test added.
+  - *Commit after `yield` in a FastAPI dependency runs after the response is sent.* `DbSession` uses `scope="function"`
+    so data is committed before the client gets the answer.
+  - *Timestamps without a time zone broke the 60 s window across sessions.* All `created_at` are `timestamptz`.
+  - *LiteLLM raises its own error when every provider is cooling down.* It is mapped to 503 with `Retry-After`.
+    Provider error text is never logged or chained, because it can contain API keys.
+  - *A stale cache entry would block its key forever.* Cache writes now replace the entry.
+  - *AI not configured gave 500.* The router is built lazily, so unconfigured AI is a 503 and cached answers still work.
+  Decisions: Neon Postgres; `uv` for dependencies; models are set with `AI_MODELS` because current model names and
+  free limits are not verified yet; goals are saved only after a valid AI answer.
+  Open risks: DB connection is held during the AI call (pool of 15); real provider calls are untested;
+  tests ran on Python 3.15 only; CI and `.env.example` belong to task 1.
