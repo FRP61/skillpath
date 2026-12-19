@@ -6,3 +6,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 |---|---|---|
 | 2026-12-12 to 2026-12-15 | Claude Code (Anthropic) | Before the event: idea discussion, competitor and rules research, drafting the architecture, plans, agent instructions and this README. No product code |
 | 2026-12-15 | Codex with GPT-6.3 Astra, Claude Opus 5.5 (in T3 Code) | Before the event: reading the planning documents to check that the assistants understand the project. No product code |
+| 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 1, task 2: backend skeleton, health endpoint, settings and CORS tests |
