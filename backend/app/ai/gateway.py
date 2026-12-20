@@ -133,6 +133,16 @@ def litellm_completion(router: Router, model: str) -> Completion:
     return completion
 
 
+def ai_is_configured(settings: Settings) -> bool:
+    """True when build_router would succeed: every model has a known provider and at least one
+    has its API key. It says "configured", not "healthy": a wrong key or a rate limit still shows
+    up only when a call is made."""
+    prefixes = [model.split("/")[0] for model in settings.ai_models]
+    if any(prefix not in PROVIDER_KEYS for prefix in prefixes):
+        return False
+    return any(getattr(settings, PROVIDER_KEYS[prefix]) for prefix in prefixes)
+
+
 def build_router(settings: Settings) -> tuple[Router, str]:
     """One deployment per configured model; each falls back to the models after it."""
     deployments = []

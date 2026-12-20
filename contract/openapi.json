@@ -477,6 +477,14 @@
       },
       "ReadyResponse": {
         "properties": {
+          "ai": {
+            "enum": [
+              "live",
+              "cache_only"
+            ],
+            "title": "Ai",
+            "type": "string"
+          },
           "status": {
             "enum": [
               "ok",
@@ -487,7 +495,8 @@
           }
         },
         "required": [
-          "status"
+          "status",
+          "ai"
         ],
         "title": "ReadyResponse",
         "type": "object"

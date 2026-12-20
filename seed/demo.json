@@ -1,0 +1,27 @@
+{
+  "goals": [
+    {
+      "text": "Computer Vision Engineer",
+      "level": "beginner",
+      "skills": 3
+    }
+  ],
+  "questions": {
+    "default": [
+      "What is the main idea of this lecture?",
+      "Can you give a simple example?"
+    ],
+    "J1QD9hLDEDY": [
+      "How does a convolution work on an image?",
+      "What is backpropagation?"
+    ],
+    "JP7ITIXGpHk": [
+      "What is a variable?",
+      "What does a function do?"
+    ]
+  },
+  "languages": [
+    "en",
+    "uk"
+  ]
+}

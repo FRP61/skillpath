@@ -122,6 +122,7 @@ Backend commands work now; frontend commands appear when the frontend lands (Wee
 | `cd backend && uv run uvicorn app.main:app --reload` | run the API (needs `.env`, see `.env.example`) |
 | `cd backend && uv run alembic upgrade head` | apply database migrations |
 | `cd backend && uv run python -m app.seed` | load the whitelist, sync playlists (needs `YOUTUBE_API_KEY`), attach subtitles |
+| `cd backend && uv run python -m app.warm` | walk the demo path (`seed/demo.json`): fills the AI cache with AI on, proves the demo works from the cache with `AI_MODELS=` (see `docs/DEMO.md`) |
 | `cd backend && uv run python scripts/export_openapi.py` | regenerate `contract/openapi.json` |
 | `cd frontend && npm run gen:api` | regenerate the typed API client (frontend, not built yet) |
 | `cd frontend && npm run dev` | run the frontend (not built yet) |

@@ -21,7 +21,7 @@ async def test_ready_is_ok_when_the_database_answers(api):
     health.reset_cache()
     response = await api.get("/ready")
     assert response.status_code == 200
-    assert response.json() == {"status": "ok"}
+    assert response.json()["status"] == "ok"
 
 
 async def test_ready_is_503_when_the_database_is_unreachable(api, monkeypatch):
@@ -38,7 +38,7 @@ async def test_ready_is_503_when_the_database_is_unreachable(api, monkeypatch):
     response = await api.get("/ready")
 
     assert response.status_code == 503
-    assert response.json() == {"status": "database_unavailable"}
+    assert response.json() == {"status": "database_unavailable", "ai": "cache_only"}
     await broken.dispose()
 
 
@@ -92,3 +92,14 @@ def test_cors_allows_only_configured_origin():
     assert allowed.headers["access-control-allow-origin"] == "http://allowed.test"
     assert allowed.headers["access-control-allow-credentials"] == "true"
     assert "access-control-allow-origin" not in preflight("http://other.test").headers
+
+
+async def test_ready_says_whether_ai_is_live_or_only_the_cache_is_served(api, monkeypatch):
+    from app.routers import health
+
+    health.reset_cache()
+    # the test environment blanks every provider key
+    assert (await api.get("/ready")).json()["ai"] == "cache_only"
+
+    monkeypatch.setattr(health, "ai_is_configured", lambda settings: True)
+    assert (await api.get("/ready")).json()["ai"] == "live"

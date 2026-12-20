@@ -171,3 +171,13 @@
   `https://skillpath-api-i14c.onrender.com`. Open: `CORS_ORIGINS` is a placeholder until the frontend has an address; the frontend `/api`
   proxy and Safari/Firefox are untested; cold start of the free instance is about a minute by Render's own warning.
   I also installed `gcloud`, then signed out and revoked its login when Cloud Run was dropped.
+
+- **2026-12-20, demo mode without AI (branch `feat/demo-mode`).**
+  `python -m app.warm` walks the demo path (`seed/demo.json`, guide in `docs/DEMO.md`): with AI on it fills the shared cache, with
+  `AI_MODELS=` empty it proves the whole path is served from the cache. Verified on real models: warm-up, then the same path with AI
+  off passed with no provider call; a question that was never warmed fails clearly with `503 ai_unavailable`. `/ready` has an `ai`
+  field (`live` or `cache_only`). Review found and I fixed: the warm-up skipped the skill that opens after a quiz (it now passes each
+  quiz and follows the unlocked skills, and fails if it cannot reach as many as asked); a changed video list would have broken
+  the first step (video suggestion now falls back to the candidates in their own order when AI is unavailable); `ai_is_configured`
+  could say `live` for a config that `build_router` rejects; the command ran on import. Open: `live` means configured, not healthy;
+  the tutor and quiz cache keys depend on the chosen video and the subtitles, so do not reseed after warming.

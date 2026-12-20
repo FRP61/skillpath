@@ -7,6 +7,8 @@ from pydantic import BaseModel
 from sqlalchemy import text
 
 from app import db
+from app.ai.gateway import ai_is_configured
+from app.config import get_settings
 
 router = APIRouter()
 
@@ -22,6 +24,9 @@ class HealthResponse(BaseModel):
 
 class ReadyResponse(BaseModel):
     status: Literal["ok", "database_unavailable"]
+    # "cache_only": no usable AI provider is configured, so only answers already in the cache are
+    # served (the demo mode); the frontend can show a notice. "live" means configured, not healthy.
+    ai: Literal["live", "cache_only"]
 
 
 _cache: tuple[float, bool] | None = None  # when it was checked, and whether the database answered
@@ -54,7 +59,8 @@ async def ready(response: Response) -> ReadyResponse:
             _cache = (now, True)
         except Exception:  # any failure, including a timeout, means "not ready"
             _cache = (now, False)
+    ai = "live" if ai_is_configured(get_settings()) else "cache_only"
     if not _cache[1]:
         response.status_code = 503
-        return ReadyResponse(status="database_unavailable")
-    return ReadyResponse(status="ok")
+        return ReadyResponse(status="database_unavailable", ai=ai)
+    return ReadyResponse(status="ok", ai=ai)

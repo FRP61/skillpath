@@ -20,3 +20,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-20 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 2 backend: API keys through secret windows and the embedded browser, source whitelist, playlist sync, subtitles, tutor language, level and streak rules, quiz generation |
 | 2026-12-19 | Claude Code (Anthropic) | Checked the team plan against the hackathon rules and the repository, and updated the planning docs (schedule, student survey, demo path, licences). No product code |
 | 2026-12-20 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Deploy preparation: health and readiness endpoints, Secure cookie behind a proxy, Dockerfile, Render blueprint, deploy guide |
+| 2026-12-20 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Demo mode without AI: cache warm-up command, readiness `ai` field, resilient video suggestion, demo script and guide; first Render deploy |

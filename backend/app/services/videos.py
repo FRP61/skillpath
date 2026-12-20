@@ -2,7 +2,7 @@ from uuid import UUID
 
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.ai.gateway import AIGateway
+from app.ai.gateway import AIGateway, AIUnavailableError
 from app.ai.outputs import VideoChoice
 from app.ai.prompts.videos_v1 import PROMPT_VERSION, build_messages
 from app.models.user import User
@@ -61,29 +61,34 @@ async def suggest_videos(
     if not candidates:
         raise NoVideosAvailableError
 
-    choice = await gateway.generate(
-        task="video_rank",
-        prompt_version=PROMPT_VERSION,
-        messages=build_messages(
-            skill.name,
-            skill.description,
-            [
-                {
-                    "title": c.video.title,
-                    "source": c.source.name,
-                    "minutes": round(c.video.duration_seconds / 60),
-                    "has_transcript": c.has_transcript,
-                }
-                for c in candidates
-            ],
-        ),
-        response_model=VideoChoice,
-        cache_parts={
-            "skill": skill.name.casefold(),
-            "description": skill.description,
-            "candidates": [c.video.youtube_id for c in candidates],
-        },
-    )
+    try:
+        choice = await gateway.generate(
+            task="video_rank",
+            prompt_version=PROMPT_VERSION,
+            messages=build_messages(
+                skill.name,
+                skill.description,
+                [
+                    {
+                        "title": c.video.title,
+                        "source": c.source.name,
+                        "minutes": round(c.video.duration_seconds / 60),
+                        "has_transcript": c.has_transcript,
+                    }
+                    for c in candidates
+                ],
+            ),
+            response_model=VideoChoice,
+            cache_parts={
+                "skill": skill.name.casefold(),
+                "description": skill.description,
+                "candidates": [c.video.youtube_id for c in candidates],
+            },
+        )
+    except AIUnavailableError:
+        # Ranking is a nicety: without AI (and without a cached ranking) offer the candidates in
+        # their own order, so the lesson still works.
+        choice = VideoChoice(ranked=[])
     picked = _picks(choice, candidates)
 
     # Read after the AI call: the student may have chosen while we waited.

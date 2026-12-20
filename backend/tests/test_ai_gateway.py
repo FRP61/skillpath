@@ -271,3 +271,13 @@ async def test_gateway_without_ai_configuration_is_unavailable_but_still_serves_
         build_cache_key("demo", "v1", {"goal": "cv"}), "demo", "v1", '{"answer": "cached"}'
     )
     assert await generate(gw) == Out(answer="cached")
+
+
+def test_ai_is_configured_only_with_a_known_provider_and_its_key():
+    from app.ai.gateway import ai_is_configured
+
+    assert ai_is_configured(settings(ai_models="gemini/a", gemini_api_key="k"))
+    assert ai_is_configured(settings(ai_models="groq/b,gemini/a", groq_api_key="k"))
+    assert not ai_is_configured(settings(ai_models="gemini/a"))  # no key
+    assert not ai_is_configured(settings())  # no models
+    assert not ai_is_configured(settings(ai_models="unknown/x", gemini_api_key="k"))

@@ -219,3 +219,20 @@ async def test_a_choice_made_by_the_user_while_the_ai_was_thinking_is_kept(
 
 async def test_more_than_twenty_ranked_items_are_cut_not_rejected():
     assert len(VideoChoice(ranked=[VideoPick(number=i) for i in range(1, 40)]).ranked) == 20
+
+
+async def test_suggestion_falls_back_to_the_first_candidates_when_the_ai_is_unavailable(
+    api, videos, gateway, created_users
+):
+    from app.ai.gateway import AIUnavailableError
+
+    gateway(AIUnavailableError(retry_after_seconds=30))
+    skill_id = await skill_id_of(api, created_users)
+
+    response = await api.post(f"/skills/{skill_id}/videos/suggest")
+
+    assert response.status_code == 200
+    body = response.json()
+    assert [v["title"] for v in body["videos"]] == ["T1", "T2", "T3"]
+    assert all(v["reason"] == "" for v in body["videos"])
+    assert body["chosen_video_id"] == videos["T1"]
