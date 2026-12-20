@@ -6,6 +6,7 @@ from app.models.skill import Skill, SkillEdge, SkillVideo, UserSkill
 from app.models.tutor import TutorMessage
 from app.models.user import User
 from app.models.video import Source, TranscriptSegment, Video
+from app.models.xp import XpEvent
 
 __all__ = [
     "AICacheEntry",
@@ -21,4 +22,5 @@ __all__ = [
     "User",
     "UserSkill",
     "Video",
+    "XpEvent",
 ]

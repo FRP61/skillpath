@@ -18,6 +18,9 @@ Role A. Spec: `docs/MASTER_PLAN.md` E8 and E6.6. Same global constraints as the 
 - Each question may carry a source number; the server turns it into a real timestamp from the transcript (same rule as the tutor).
 - A quiz belongs to the video it was made from. If the student switches video before answering anything, a new quiz is made; after
   the first answer the quiz stays and the response names its `video_id`.
+- A quiz can only be started for a skill that is open or done (409 `skill_locked` otherwise), so prerequisites cannot be skipped.
+- Quiz XP is keyed by skill and question number, not by quiz, so retrying or switching video cannot pay a question twice.
+- Answers of one student are processed one at a time (advisory lock), so completion and unlocking never miss a parallel answer.
 - Every XP award is idempotent: a unique key per user, kind and reference.
 
 ## Tasks
@@ -36,4 +39,4 @@ Tests: rules of `QuizOutput`; `test_quiz_is_created_once_and_hides_correct_answe
 ### T12: answers, XP, completion, progress
 `POST /quizzes/{id}/answer`, `GET /me/progress?tz=`.
 Tests: correct and wrong answers; a repeated answer earns nothing; XP is awarded once; passing marks the skill done and unlocks
-dependent skills; failing does not; progress shows XP, level and streak; an invalid time zone is 422.
+dependent skills; failing does not; progress shows XP, level and streak; an invalid time zone is 400 `invalid_time_zone`.

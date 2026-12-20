@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import get_settings
 from app.errors import register_error_handlers
-from app.routers import goals, session, skills
+from app.routers import goals, me, quizzes, session, skills
 
 
 def create_app() -> FastAPI:
@@ -20,6 +20,8 @@ def create_app() -> FastAPI:
     app.include_router(session.router)
     app.include_router(goals.router)
     app.include_router(skills.router)
+    app.include_router(quizzes.router)
+    app.include_router(me.router)
 
     @app.get("/health")
     def health() -> dict[str, str]:

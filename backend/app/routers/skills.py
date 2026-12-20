@@ -106,7 +106,7 @@ async def ask_tutor(
     responses={
         **NO_SESSION,
         **NOT_FOUND,
-        409: {"model": ErrorResponse, "description": "no_video_chosen"},
+        409: {"model": ErrorResponse, "description": "no_video_chosen or skill_locked"},
         **AI_ERRORS,
     },
 )
