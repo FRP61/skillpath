@@ -103,3 +103,19 @@
   - *Retrieval ignored "CV", "AI" and plurals.* Words of 2+ characters and a crude plural rule are used now.
   Open risks: failed AI answers do not count against the limit (a user can trigger many invalid-output retries); `from_source`
   trusts the model's `sources` list; the tutor is untested on a real transcript and a real model.
+
+- **2026-12-20, keys, first source candidates, tutor language.**
+  Keys: YouTube Data API key created in the team's Google Cloud project through the embedded browser (the user signed in
+  themself) and restricted to the YouTube Data API; Groq key from the console. Both went into `.env` through secret windows, never
+  through chat. Checked with real calls: the YouTube key reads a video; Groq `gpt-oss-120b` and `gpt-oss-20b` give valid
+  roadmaps in 1-2 s (a Qwen model failed our schema check, so it is not used). A real fallback was tested: a retired Gemini model
+  first, the answer came from Groq in 1.9 s. `AI_MODELS` is now Gemini 3.5 flash-lite, Gemini 3.1 flash-lite, Groq gpt-oss-120b.
+  Source candidates (found through the YouTube API, licence and subtitles checked on the course pages): CS50P and CS50 AI are
+  CC BY-NC-SA 4.0 with official SRT/TXT subtitles per lecture (checked for week 0 of CS50P), so they can carry timestamps;
+  MIT OCW courses (18.06SC, 6.801, 6.7960) are CC BY-NC-SA by the site footer link but have no timestamped transcripts (PDF only or
+  none), so they are video-only lessons. Playlist ids: CS50P `PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V`, CS50 AI
+  `PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm`, MIT 18.06SC `PL221E2BBF13BECF6C`, MIT 6.7960 `PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8`, MIT 6.801
+  `PLUl4u3cNGP63pfpS1gV5P9tDxxL_e4W8O`.
+  Tutor answer language: optional `language` field (12 codes from an allowlist, default English); quotes stay in the video's
+  language. Review found that marker cleanup missed markers glued to Chinese text; only ASCII-digit markers are handled now.
+  Open: the source whitelist is not yet in `seed/sources.json`; there is no sync command yet.
