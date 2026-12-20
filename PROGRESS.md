@@ -118,4 +118,8 @@
   `PLUl4u3cNGP63pfpS1gV5P9tDxxL_e4W8O`.
   Tutor answer language: optional `language` field (12 codes from an allowlist, default English); quotes stay in the video's
   language. Review found that marker cleanup missed markers glued to Chinese text; only ASCII-digit markers are handled now.
-  Open: the source whitelist is not yet in `seed/sources.json`; there is no sync command yet.
+  Done after that: `seed/sources.json` has the five sources; `python -m app.seed` syncs their playlists through the YouTube API
+  (140 videos in one run) and attaches subtitles; 17 official CS50 subtitle files (CS50P 0-9, CS50 AI 0-6) are in
+  `seed/transcripts`, each checked against its video's length; CS50P has English subtitles only (no translations found).
+  Retrieval on a real lecture works (a question about convolution points at minute 58 of the neural networks lecture).
+  Open: nothing is loaded into the Neon database yet (the run used a local database).
