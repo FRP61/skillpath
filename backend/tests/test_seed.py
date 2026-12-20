@@ -29,7 +29,8 @@ def write_seed(tmp_path, sources=(SOURCE,), videos=(VIDEO,), transcripts=None):
     (tmp_path / "transcripts").mkdir(exist_ok=True)
     for youtube_id, content in (transcripts or {}).items():
         data = content if isinstance(content, bytes) else content.encode()
-        (tmp_path / "transcripts" / f"{youtube_id}.vtt").write_bytes(data)
+        name = youtube_id if "." in youtube_id else f"{youtube_id}.vtt"
+        (tmp_path / "transcripts" / name).write_bytes(data)
     return tmp_path
 
 
@@ -135,3 +136,62 @@ async def test_reseeding_does_not_make_an_unavailable_video_embeddable_again(ses
 
     row = (await session.execute(text("select embeddable, checked_at from videos"))).one()
     assert row.embeddable is False and row.checked_at is not None
+
+
+async def put_video(session, youtube_id="zzzzzzzzzzz"):
+    source = await SourcesRepo(session).upsert(key="s", name="S", licence="L", url="u")
+    return await VideosRepo(session).upsert(
+        source_id=source.id, youtube_id=youtube_id, title="T", duration_seconds=60, embeddable=True
+    )
+
+
+SRT = (
+    "1\n00:00:00,000 --> 00:00:10,000\nHello there\n\n"
+    "2\n00:00:10,000 --> 00:00:20,000\nsecond cue\n"
+)
+
+
+async def test_transcripts_of_videos_already_in_the_database_are_attached(session, tmp_path):
+    from app.seed import load_transcripts
+
+    video = await put_video(session)  # e.g. found by a playlist sync, not listed in sources.json
+    write_seed(tmp_path, sources=[], videos=[], transcripts={video.youtube_id + ".srt": SRT})
+    (tmp_path / "transcripts" / f"{video.youtube_id}.srt").write_text(SRT)
+
+    assert await load_transcripts(session, tmp_path) == 1
+    texts = [s.text for s in await VideosRepo(session).get_transcript(video.id)]
+    assert texts == ["Hello there second cue"]
+
+
+async def test_vtt_and_srt_are_both_accepted_and_other_files_are_ignored(session, tmp_path):
+    from app.seed import load_transcripts
+
+    await put_video(session, "aaaaaaaaaaa")
+    await put_video(session, "bbbbbbbbbbb")
+    folder = tmp_path / "transcripts"
+    folder.mkdir()
+    (folder / "aaaaaaaaaaa.srt").write_text(SRT)
+    (folder / "bbbbbbbbbbb.vtt").write_text(VTT)
+    (folder / "notes.txt").write_text("ignored")
+    (folder / "aaaaaaaaaaa.txt").write_text("plain text transcript, no times")
+
+    assert await load_transcripts(session, tmp_path) == 2
+
+
+async def test_transcript_files_with_odd_names_or_unknown_videos_are_ignored(session, tmp_path):
+    from app.seed import load_transcripts
+
+    await put_video(session)
+    folder = tmp_path / "transcripts"
+    folder.mkdir()
+    (folder / "ccccccccccc.srt").write_text(SRT)  # no such video
+    (folder / "lecture0.srt").write_text(SRT)  # not an 11-character id
+    (folder / "..hidden.vtt").write_text(VTT)
+
+    assert await load_transcripts(session, tmp_path) == 0
+
+
+async def test_load_transcripts_without_a_folder_is_a_noop(session, tmp_path):
+    from app.seed import load_transcripts
+
+    assert await load_transcripts(session, tmp_path) == 0

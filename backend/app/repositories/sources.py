@@ -116,6 +116,9 @@ class VideosRepo:
         )
         return [Candidate(v, s, bool(t)) for v, s, t in (await self.session.execute(query)).all()]
 
+    async def get_by_youtube_id(self, youtube_id: str) -> Video | None:
+        return await self.session.scalar(select(Video).where(Video.youtube_id == youtube_id))
+
     async def get_candidate(self, video_id: UUID) -> Candidate | None:
         """One embeddable video with its source and transcript flag."""
         has_transcript = exists().where(TranscriptSegment.video_id == Video.id)
