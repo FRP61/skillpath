@@ -153,3 +153,11 @@
   edited an applied migration. New migration 0007 repairs the shape (idempotent, with a test); the rule "never edit an applied
   migration" is now in `AGENTS.md`. Neon and a fresh database have identical schemas (compared table by table).
   Leftovers from my killed test runs (a `test-` source and a user) were removed from Neon.
+
+- **2026-12-20, deploy preparation (branch `feat/deploy-prep`).**
+  `/health` answers at once without the database (a platform polls it); `/ready` checks the database with a 4 s timeout and a 5 s
+  cache, with typed answers in the contract; the session cookie is `Secure` behind a proxy that sends `X-Forwarded-Proto: https`;
+  `backend/Dockerfile`, `.dockerignore`, `render.yaml`, `docs/DEPLOY.md`. The start command (migrations plus server) was run locally.
+  Review fixed a design flaw: a health check that used the database would have kept Neon awake and made Render see a sleeping
+  database as a sick service. Not done: the image was never built (no Docker here), nothing ran on Render, the frontend waiting
+  screen is the frontend's job.

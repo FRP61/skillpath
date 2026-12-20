@@ -1,0 +1,14 @@
+.git
+.github
+.claude
+**/.env
+**/.env.*
+!.env.example
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+backend/tests
+docs
+graphify-out
+frontend

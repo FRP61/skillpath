@@ -21,8 +21,9 @@ async def create_session(request: Request, response: Response, db: DbSession) ->
         max_age=ONE_YEAR,
         httponly=True,
         samesite="lax",
-        # shortcut: behind a TLS proxy the scheme can read "http" unless uvicorn trusts
-        # X-Forwarded-Proto; check on the real deploy (docs/MASTER_PLAN.md E14.3).
-        secure=request.url.scheme == "https",
+        # Behind a TLS-terminating proxy (Render, Vercel) the request itself is plain http, so the
+        # proxy tells us. Only the Secure flag depends on it, so a forged header gains nothing.
+        secure=request.url.scheme == "https"
+        or request.headers.get("x-forwarded-proto", "").split(",")[0].strip().lower() == "https",
     )
     return SessionResponse(user_id=user.id)

@@ -64,3 +64,21 @@ async def test_current_user_401_when_user_deleted(api, engine, created_users):
 
     assert response.status_code == 401
     assert response.json() == {"detail": "session_required"}
+
+
+async def test_session_cookie_is_secure_behind_an_https_proxy_and_not_over_plain_http(
+    api, created_users
+):
+    plain = await start_session(api, created_users)
+    assert "Secure" not in plain.headers["set-cookie"]
+
+    proxied = await api.post("/session", headers={"X-Forwarded-Proto": "https"})
+    created_users.append(proxied.json()["user_id"])
+
+    assert "Secure" in proxied.headers["set-cookie"]
+
+
+async def test_the_forwarded_protocol_is_compared_ignoring_case_and_lists(api, created_users):
+    response = await api.post("/session", headers={"X-Forwarded-Proto": "HTTPS, http"})
+    created_users.append(response.json()["user_id"])
+    assert "Secure" in response.headers["set-cookie"]

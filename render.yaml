@@ -1,0 +1,27 @@
+# Render blueprint for the API. Secrets are not stored here: values marked `sync: false`
+# are typed in the Render dashboard once. Nothing deploys by itself (autoDeploy is off).
+services:
+  - type: web
+    name: skillpath-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    region: frankfurt
+    autoDeploy: false
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL        # postgresql+asyncpg://USER:PASSWORD@HOST/DB?ssl=require (Neon)
+        sync: false
+      - key: CORS_ORIGINS        # the frontend origin, for example https://skillpath.example, no trailing slash
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: AI_MODELS
+        value: gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite,groq/openai/gpt-oss-120b
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: YOUTUBE_API_KEY
+        sync: false

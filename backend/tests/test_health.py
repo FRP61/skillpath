@@ -3,10 +3,80 @@ from fastapi.testclient import TestClient
 from app.main import create_app
 
 
-def test_health_returns_ok():
-    response = TestClient(create_app()).get("/health")
+async def test_health_answers_at_once_without_touching_the_database(api, monkeypatch):
+    def no_database():
+        raise AssertionError("/health must not use the database")
+
+    monkeypatch.setattr("app.db.get_engine", no_database)
+
+    response = await api.get("/health")
+
     assert response.status_code == 200
     assert response.json() == {"status": "ok"}
+
+
+async def test_ready_is_ok_when_the_database_answers(api):
+    from app.routers import health
+
+    health.reset_cache()
+    response = await api.get("/ready")
+    assert response.status_code == 200
+    assert response.json() == {"status": "ok"}
+
+
+async def test_ready_is_503_when_the_database_is_unreachable(api, monkeypatch):
+    from sqlalchemy.ext.asyncio import create_async_engine
+
+    from app.routers import health
+
+    health.reset_cache()
+    broken = create_async_engine(
+        "postgresql+asyncpg://nobody:nothing@127.0.0.1:1/none", connect_args={"timeout": 1}
+    )
+    monkeypatch.setattr("app.db.get_engine", lambda: broken)
+
+    response = await api.get("/ready")
+
+    assert response.status_code == 503
+    assert response.json() == {"status": "database_unavailable"}
+    await broken.dispose()
+
+
+async def test_ready_gives_up_after_the_timeout_instead_of_waiting_for_a_sleeping_database(
+    api, monkeypatch
+):
+    import asyncio
+
+    from app.routers import health
+
+    health.reset_cache()
+
+    async def never_answers():
+        await asyncio.sleep(30)
+
+    monkeypatch.setattr(health, "_ping_database", never_answers)
+    monkeypatch.setattr(health, "DATABASE_TIMEOUT_SECONDS", 0.2)
+
+    response = await api.get("/ready")
+
+    assert response.status_code == 503
+
+
+async def test_ready_checks_the_database_at_most_once_per_cache_window(api, monkeypatch):
+    from app.routers import health
+
+    health.reset_cache()
+    pings = []
+
+    async def counted_ping():
+        pings.append(1)
+
+    monkeypatch.setattr(health, "_ping_database", counted_ping)
+
+    for _ in range(5):
+        assert (await api.get("/ready")).status_code == 200
+
+    assert len(pings) == 1
 
 
 def test_cors_allows_only_configured_origin():
