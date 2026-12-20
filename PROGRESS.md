@@ -142,3 +142,14 @@
     after the first answer the quiz stays and the response names its `video_id`.
   Open: failed AI answers do not count toward the tutor limit; short-answer questions and AI review wait for the homework work;
   quiz quality on a real model is untested.
+
+- **2026-12-20, Neon loaded, real end-to-end check.**
+  Migrations and the seed were run against the Neon database (28 s): 5 sources, 140 videos, 17 subtitle files (4277 chunks). Then a
+  full run on real models and a real lecture (CS50 AI, neural networks): a goal gives 9 skills in 6.5 s; the tutor, asked about image
+  convolution with the answer language Ukrainian, answered in 4.3 s and cited minute 58 of the lecture with the real quote; the quiz
+  had 3 questions in 4.1 s with a real timestamp. The model sometimes writes a combined marker like `[1, 2]`; the cleanup only
+  handles single `[n]` markers, so the frontend should treat `[1, 2]` as a citation of both.
+  Problem found by that run: *Neon still had the first draft of migration 0004* (`tutor_messages.question NOT NULL`), because I had
+  edited an applied migration. New migration 0007 repairs the shape (idempotent, with a test); the rule "never edit an applied
+  migration" is now in `AGENTS.md`. Neon and a fresh database have identical schemas (compared table by table).
+  Leftovers from my killed test runs (a `test-` source and a user) were removed from Neon.
