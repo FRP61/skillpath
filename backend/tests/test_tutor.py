@@ -4,40 +4,13 @@ from sqlalchemy import text
 
 from app.ai.gateway import AIInvalidOutputError, AIUnavailableError
 from app.ai.outputs import TutorAnswer
-from tests.helpers import skill_id_of, start_session
+from tests.helpers import set_transcript, skill_id_of, start_session
 
 MISSING = "00000000-0000-0000-0000-000000000000"
-TRANSCRIPT = [
-    (0, 20, "Today we introduce convolution and the kernel that slides over the image."),
-    (20, 40, "A pooling layer reduces the size of the feature map."),
-    (40, 60, "Backpropagation computes gradients with the chain rule <b>always</b>."),
-]
 
 
 def answer(text_: str, *sources: int) -> TutorAnswer:
     return TutorAnswer(answer=text_, sources=list(sources))
-
-
-async def set_transcript(engine, video_id: str, segments=TRANSCRIPT):
-    async with engine.begin() as connection:
-        await connection.execute(
-            text("delete from transcript_segments where video_id = :v"), {"v": video_id}
-        )
-        for position, (start, end, words) in enumerate(segments):
-            await connection.execute(
-                text("insert into transcript_segments values (:v, :p, :s, :e, :t)"),
-                {"v": video_id, "p": position, "s": start, "e": end, "t": words},
-            )
-
-
-@pytest.fixture
-async def lesson(api, engine, videos, gateway, created_users):
-    """A skill whose chosen video T1 has TRANSCRIPT. Returns (skill_id, gateway factory)."""
-    gateway()  # a roadmap needs a fake AI before the test installs its own answers
-    skill_id = await skill_id_of(api, created_users)
-    await set_transcript(engine, videos["T1"])
-    await api.put(f"/skills/{skill_id}/video", json={"video_id": videos["T1"]})
-    return skill_id
 
 
 async def ask(api, skill_id, question="What does the kernel do in a convolution?"):

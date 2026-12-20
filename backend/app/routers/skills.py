@@ -9,9 +9,10 @@ from app.deps import CurrentUser
 from app.routers.goals import AI_ERRORS, NO_SESSION
 from app.schemas.goals import ErrorResponse
 from app.schemas.lesson import LessonResponse
+from app.schemas.quiz import QuizResponse
 from app.schemas.tutor import AskTutor, TutorResponse
 from app.schemas.videos import ChooseVideo, ChosenVideo, SuggestionsResponse
-from app.services import lesson, tutor, videos
+from app.services import lesson, quiz, tutor, videos
 
 router = APIRouter()
 
@@ -95,6 +96,28 @@ async def ask_tutor(
     gateway: Annotated[AIGateway, Depends(get_gateway)],
 ) -> TutorResponse:
     result = await tutor.ask_tutor(user, skill_id, payload.question, db, gateway, payload.language)
+    if result is None:
+        raise HTTPException(status_code=404, detail="skill_not_found")
+    return result
+
+
+@router.post(
+    "/skills/{skill_id}/quiz",
+    responses={
+        **NO_SESSION,
+        **NOT_FOUND,
+        409: {"model": ErrorResponse, "description": "no_video_chosen"},
+        **AI_ERRORS,
+    },
+)
+async def create_or_get_quiz(
+    skill_id: UUID,
+    user: CurrentUser,
+    db: DbSession,
+    gateway: Annotated[AIGateway, Depends(get_gateway)],
+) -> QuizResponse:
+    """Creates the quiz of a skill on the first call and returns the same quiz afterwards."""
+    result = await quiz.get_or_create_quiz(user, skill_id, db, gateway)
     if result is None:
         raise HTTPException(status_code=404, detail="skill_not_found")
     return result

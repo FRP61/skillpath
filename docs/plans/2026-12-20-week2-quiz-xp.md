@@ -16,6 +16,8 @@ Role A. Spec: `docs/MASTER_PLAN.md` E8 and E6.6. Same global constraints as the 
 - Question types in v1: multiple choice (3-4 options) and true/false. Short answers need AI checking and wait for the homework work.
 - The quiz is generated once per skill and stored. Correct answers are never sent before the student answers.
 - Each question may carry a source number; the server turns it into a real timestamp from the transcript (same rule as the tutor).
+- A quiz belongs to the video it was made from. If the student switches video before answering anything, a new quiz is made; after
+  the first answer the quiz stays and the response names its `video_id`.
 - Every XP award is idempotent: a unique key per user, kind and reference.
 
 ## Tasks
@@ -26,7 +28,7 @@ Tests: `test_level_steps_every_100_xp`, `test_streak_counts_consecutive_days_end
 `test_streak_resets_after_a_missed_day`, `test_streak_across_midnight_depends_on_the_time_zone`, `test_empty_days_give_zero`.
 
 ### T11: quiz generation
-Tables `quizzes`, `quiz_answers`, `xp_events` (migration `0005`). `QuizOutput` validated (3-5 questions, option counts, valid correct
+Tables `quizzes` and `quiz_answers` (migration `0005`); `xp_events` comes with T12 (migration `0006`). `QuizOutput` validated (3-5 questions, option counts, valid correct
 index, unique prompts). `POST /skills/{id}/quiz` creates or returns the quiz without answers.
 Tests: rules of `QuizOutput`; `test_quiz_is_created_once_and_hides_correct_answers`; `test_quiz_needs_a_chosen_video` (409);
 `test_quiz_source_numbers_become_real_timestamps`; other user's skill is 404; AI errors map to 502/503.

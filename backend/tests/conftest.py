@@ -166,3 +166,17 @@ def gateway(app):
         return fake
 
     return make
+
+
+@pytest.fixture
+async def lesson(api, engine, videos, gateway, created_users):
+    """A skill whose chosen video T1 has TRANSCRIPT. Returns the skill id."""
+    gateway()  # a roadmap needs a fake AI before the test installs its own answers
+    from tests.helpers import skill_id_of
+
+    skill_id = await skill_id_of(api, created_users)
+    from tests.helpers import set_transcript
+
+    await set_transcript(engine, videos["T1"])
+    await api.put(f"/skills/{skill_id}/video", json={"video_id": videos["T1"]})
+    return skill_id

@@ -1,4 +1,5 @@
 from httpx import AsyncClient
+from sqlalchemy import text
 
 
 async def start_session(client: AsyncClient, created_users: list[str]):
@@ -44,3 +45,22 @@ async def skill_id_of(api, created_users) -> str:
     ).json()["goal_id"]
     skills = (await api.get(f"/goals/{goal_id}/roadmap")).json()["skills"]
     return skills[0]["id"]
+
+
+TRANSCRIPT = [
+    (0, 20, "Today we introduce convolution and the kernel that slides over the image."),
+    (20, 40, "A pooling layer reduces the size of the feature map."),
+    (40, 60, "Backpropagation computes gradients with the chain rule <b>always</b>."),
+]
+
+
+async def set_transcript(engine, video_id: str, segments=TRANSCRIPT):
+    async with engine.begin() as connection:
+        await connection.execute(
+            text("delete from transcript_segments where video_id = :v"), {"v": video_id}
+        )
+        for position, (start, end, words) in enumerate(segments):
+            await connection.execute(
+                text("insert into transcript_segments values (:v, :p, :s, :e, :t)"),
+                {"v": video_id, "p": position, "s": start, "e": end, "t": words},
+            )
