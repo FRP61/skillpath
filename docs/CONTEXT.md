@@ -5,7 +5,7 @@ Everything an agent needs to start working on SkillPath without the earlier conv
 ## 1. Where things stand
 
 - **Hackathon:** Cosmo Hacks 2026, online, College+ division, team of 2. All rules: `docs/HACKATHON_RULES.md`.
-- **Build window:** 19 Dec 2026 18:00 Kyiv to 19 Jan 2027 00:00 Kyiv. Internal deadline: submit on 17 Jan.
+- **Build window:** 19 Dec 2026 18:00 Kyiv to 19 Jan 2027 00:00 Kyiv. Internal schedule: feature freeze 13 Jan, demo video 14–15 Jan, submit 16 Jan, 17 Jan is a reserve.
 - **Done so far:** idea, rules research, architecture, 30-day plan, week 1 implementation plan. **No product code exists.**
 - **GitHub:** <https://github.com/FRP61/skillpath>, public, created empty on 15 Dec.
   It contains only the planning docs, agent instructions and README, pushed on 15 Dec. Code starts after the kickoff.
@@ -40,6 +40,7 @@ Known stale spots in `PLAN.md`:
 | Create the repository after the start (section 0) | The repository was created in advance and holds only planning docs. Code starts after kickoff |
 | Audience: people changing profession (section 2) | **Students** learning a skill their curriculum does not give them (section 14) |
 | 3-minute pitch (sections 9, 10) | Demo video is **2–3 minutes and must start by naming the division** |
+| Days 24–30 table (section 9): "no new features after day 24", video on day 29, submit on day 30 | Freeze **13 Jan (day 26)**, video days 27–28, submit **16 Jan (day 29)**, day 30 reserve. Student survey and the "hello" deploy are in week 2 |
 
 ## 4. Product decisions already made (do not reopen without the team)
 
@@ -53,7 +54,14 @@ Known stale spots in `PLAN.md`:
 - Nothing is taken from the earlier Study Hub project except ideas and design taste: no code, no videos, no course data.
 - UI and content in English only.
 - AI: free tiers from several providers behind one gateway with fallbacks and a DB cache.
-- MVP core must work end to end by day 21. No new features after day 24.
+- MVP core must work end to end by day 21. **No new features after 13 Jan (day 26).**
+- **Tutor timestamps (agreed 19 Dec):** a timestamp is shown only where a real transcript segment backs it. Without a transcript the tutor
+  answers with no timestamp and says it is "not from the source". Never invent a timestamp.
+- **One demo path:** goal → skill map → video → question to the tutor that jumps to the exact minute → quiz.
+  Knowledge graph, flashcards and AI review of practice are shown in one line or left out of the video.
+- **Demo mode without AI is mandatory** (provider limits and a cold-started host can break a live demo). Do an early "hello" deploy
+  with the session cookie through the `/api` proxy in week 2, not later.
+- The demo video is written first and starts by naming the division. It is 2–3 minutes.
 
 ## 5. Still open (ask the team, do not decide silently)
 
@@ -61,15 +69,18 @@ Known stale spots in `PLAN.md`:
 2. The source whitelist (postponed on purpose).
 3. ~~Where the tutor gets the video's text.~~ **Decided 19 Dec:** only transcripts we load from open-licence courses (`seed/transcripts`),
    timestamps only where a transcript backs them, no scraping and no invented timestamps. Details: `docs/plans/2026-12-19-week2-sources-videos.md`.
-4. Which AI providers and models, and their current free limits. **Partly decided 19 Dec:** Gemini works (`gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`), a second provider (Groq) is still needed. See `PROGRESS.md`.
-5. Hosting. Candidates: Vercel for the frontend, Render for the API, Neon for Postgres. Re-check the free limits before choosing.
+4. ~~Which AI providers and models.~~ **Decided 20 Dec:** Gemini (`gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`) with Groq (`gpt-oss-120b`) as the
+   fallback, all checked with real calls. Free daily limits are still unmeasured. See `PROGRESS.md`.
+5. Licences. Check the licence of every course and transcript (for example CS231n) before relying on it. Use only official transcripts and credit the author.
+   **Checked 20 Dec:** CS50P and CS50 AI and the three MIT OCW courses in `seed/sources.json` are CC BY-NC-SA 4.0; CS50 subtitles are official files (credit in `seed/README.md`).
+6. Hosting. Candidates: Vercel for the frontend, Render for the API, Neon for Postgres. Re-check the free limits before choosing.
    Frontend and API on different domains break the session cookie in some browsers, hence the `/api/*` proxy in the architecture.
 
 ## 6. Judging, in one minute
 
 Five criteria, 20 points each: creativity, functionality, technical implementation, **impact and theme fit**, presentation.
 Ties go to impact first. Our weakest point is impact, so: speak to students in all copy, and test with 5–10 real students
-in weeks 3–4 to show their feedback in the video. Workshops add 3 points each.
+starting in week 2 (anonymous events, consent, no names) to show one quote and one number in the video. Workshops add 3 points each.
 
 ## 7. Day 1 checklist (19 Dec, after 18:00 Kyiv)
 
