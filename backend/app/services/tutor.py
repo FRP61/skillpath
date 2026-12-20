@@ -13,15 +13,15 @@ from app.models.user import User
 from app.repositories.goals import GoalsRepo
 from app.repositories.sources import SegmentIn, SkillVideosRepo, VideosRepo
 from app.repositories.tutor import TutorRepo
-from app.schemas.tutor import Citation, TutorResponse
+from app.schemas.tutor import LANGUAGES, Citation, Language, TutorResponse
 from app.services.lesson import NoVideoChosenError
 from app.tutor.retrieval import retrieve
 
 TUTOR_LIMIT_PER_HOUR = 30
 WINDOW = timedelta(hours=1)
 EXCERPTS = 5
-# A standalone "[2]" only: not "arr[0]", not "x][1]".
-MARKER = re.compile(r"\s*(?<![\w\]])\[(\d+)\]")
+# A standalone "[2]" (ASCII digits only): not "arr[0]", not "x][1]"; fine next to CJK text.
+MARKER = re.compile(r"\s*(?<![A-Za-z0-9_\]])\[([0-9]+)\]")
 
 
 class RateLimitedError(Exception):
@@ -31,7 +31,12 @@ class RateLimitedError(Exception):
 
 
 async def ask_tutor(
-    user: User, skill_id: UUID, question: str, db: AsyncSession, gateway: AIGateway
+    user: User,
+    skill_id: UUID,
+    question: str,
+    db: AsyncSession,
+    gateway: AIGateway,
+    language: Language = "en",
 ) -> TutorResponse | None:
     """None means the skill does not exist or is not the user's."""
     skill = await GoalsRepo(db).get_skill(skill_id, user.id)
@@ -58,13 +63,14 @@ async def ask_tutor(
         task="tutor",
         prompt_version=PROMPT_VERSION,
         messages=build_messages(
-            skill.name, video.video.title, [e.text for e in excerpts], question
+            skill.name, video.video.title, [e.text for e in excerpts], question, LANGUAGES[language]
         ),
         response_model=TutorAnswer,
         cache_parts={
             "video": video.video.youtube_id,
             "skill": skill.name.casefold(),
             "question": " ".join(question.split()).casefold(),
+            "language": language,
             # Source numbers refer to these excerpts: a new transcript must not reuse the answer.
             "excerpts": _fingerprint(excerpts),
         },

@@ -3,6 +3,25 @@
     "schemas": {
       "AskTutor": {
         "properties": {
+          "language": {
+            "default": "en",
+            "enum": [
+              "en",
+              "uk",
+              "ru",
+              "es",
+              "de",
+              "fr",
+              "pt",
+              "pl",
+              "tr",
+              "zh",
+              "hi",
+              "ar"
+            ],
+            "title": "Language",
+            "type": "string"
+          },
           "question": {
             "maxLength": 500,
             "minLength": 3,

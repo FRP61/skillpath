@@ -94,7 +94,7 @@ async def ask_tutor(
     db: DbSession,
     gateway: Annotated[AIGateway, Depends(get_gateway)],
 ) -> TutorResponse:
-    result = await tutor.ask_tutor(user, skill_id, payload.question, db, gateway)
+    result = await tutor.ask_tutor(user, skill_id, payload.question, db, gateway, payload.language)
     if result is None:
         raise HTTPException(status_code=404, detail="skill_not_found")
     return result
