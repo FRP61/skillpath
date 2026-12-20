@@ -21,7 +21,8 @@
   - [x] W2-T1 to T6 (backend): sources, videos and transcript tables, WebVTT parser, seed loader, YouTube playlist client with
     quota cache, AI video suggestion from the whitelist, lesson endpoint
   - [x] Tutor backend (E7): transcript retrieval, `POST /skills/{id}/tutor` with server-side timestamps, hourly limit
-  - [ ] Quiz and XP (E8), first trial deploy
+  - [x] Quiz and XP backend (E8): quiz generation, answers, XP, skill completion and unlocking, retry, progress (level and streak)
+  - [ ] First trial deploy (hello deploy with the cookie through the `/api` proxy)
   - [ ] Content: source whitelist and playlists (team decision), YouTube API key, Groq key
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission by Jan 17
@@ -123,3 +124,21 @@
   `seed/transcripts`, each checked against its video's length; CS50P has English subtitles only (no translations found).
   Retrieval on a real lecture works (a question about convolution points at minute 58 of the neural networks lecture).
   Open: nothing is loaded into the Neon database yet (the run used a local database).
+
+- **2026-12-20, quiz, XP and progress (backend).**
+  Done: `POST /skills/{id}/quiz` (3-5 questions, multiple choice and true/false, correct answers hidden until answered, timestamps from
+  the transcript); `POST /quizzes/{id}/answer` (first answer counts, +10 XP for a correct one, +50 XP and `done` for passing with at
+  least 60%, dependent skills open once all their requirements are done); `POST /quizzes/{id}/retry` for a finished failed quiz;
+  `GET /me/progress?tz=` (XP, level = xp // 100 + 1, streak in the student's time zone). XP rules: `docs/plans/2026-12-20-week2-quiz-xp.md`.
+  281 tests pass. Problems found by review and fixed:
+  - *True/false answers were matched by position*, so a model that listed False first flipped the right answer. They are matched by
+    their text now (True/False or Yes/No), anything else is rejected and retried.
+  - *XP could be farmed* with retry plus switching video (a new quiz paid the same questions again). Quiz XP is keyed by skill and
+    question number.
+  - *Two parallel last answers both saw an unfinished quiz*, so the skill stayed open forever. Answers of one student are serialised
+    with an advisory lock; a test fails without it.
+  - *A locked skill could be passed*, skipping prerequisites. A quiz needs an open or done skill (409 `skill_locked`).
+  - *A quiz made for one video stayed after the student switched video.* Before any answer a new quiz is made for the new video;
+    after the first answer the quiz stays and the response names its `video_id`.
+  Open: failed AI answers do not count toward the tutor limit; short-answer questions and AI review wait for the homework work;
+  quiz quality on a real model is untested.
