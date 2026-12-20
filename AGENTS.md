@@ -97,6 +97,12 @@ The user may override this per thread by saying so.
 - Author is the human developer. No `Co-Authored-By` lines and no mention of AI tools in commits or PRs
   (AI use is disclosed in `AI_USAGE.md` and on Devpost instead).
 
+## Database
+
+- **Never edit a migration that has been applied anywhere** (Neon, a colleague's database, CI). A database that already ran it keeps the old shape and the
+  difference breaks later. Add a new migration instead. Migrations that repair a shape use `IF EXISTS` / `IF NOT EXISTS` so they are safe on fresh databases.
+- Load the whitelist and subtitles into a database with `cd backend && uv run python -m app.seed` after `alembic upgrade head`.
+
 ## Testing
 
 - Every new function has at least one test; every bug fix has a test that catches it.
