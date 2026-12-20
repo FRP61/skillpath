@@ -16,3 +16,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-19 | Claude (Sonnet 5.5) in Claude Code | First real AI provider check: compared Gemini models on the roadmap prompt, tested rate limits, end-to-end run through the API; council of advisor sub-agents for project strategy |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 2 backend: plan for sources and videos, source/video/transcript tables, WebVTT parser, seed loader, tests |
 | 2026-12-19 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 2 backend: YouTube playlist client and sync, AI video suggestion from the whitelist, lesson endpoint, tests |
+| 2026-12-20 | Claude (Sonnet 5.5 builder, Opus 5.5 reviewer) in Claude Code | Week 2 backend: tutor (transcript retrieval, answer with server-side timestamps, hourly limit), local Postgres for tests |

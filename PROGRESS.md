@@ -20,7 +20,8 @@
 - [ ] Week 2: lesson with video, AI tutor and quiz (plan: `docs/plans/2026-12-19-week2-sources-videos.md`)
   - [x] W2-T1 to T6 (backend): sources, videos and transcript tables, WebVTT parser, seed loader, YouTube playlist client with
     quota cache, AI video suggestion from the whitelist, lesson endpoint
-  - [ ] Tutor (E7), quiz and XP (E8), first trial deploy
+  - [x] Tutor backend (E7): transcript retrieval, `POST /skills/{id}/tutor` with server-side timestamps, hourly limit
+  - [ ] Quiz and XP (E8), first trial deploy
   - [ ] Content: source whitelist and playlists (team decision), YouTube API key, Groq key
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission by Jan 17
@@ -82,3 +83,23 @@
   - *BSD sed has no `\b`*, so a rename silently did nothing; the reviewer caught it. Use Python for refactors.
   Open risks: no real source whitelist or YouTube key yet (the client is tested on mocked responses only); tests need an
   otherwise empty `videos` table in the test database; `list_candidates` shows the same first 40 videos for every skill.
+
+- **2026-12-20, tutor backend and local test database.**
+  Done: keyword retrieval over transcript chunks; `POST /skills/{id}/tutor` (question 3-500 characters, answer validated by
+  Pydantic, the model returns excerpt numbers and the server maps them to real timestamps, markers that point nowhere are
+  removed, `from_source` is true only when a citation is backed by the transcript); limit of 30 answered questions per user per
+  hour with 429 and `Retry-After`. Only who and when is stored, not the question text. 203 tests pass.
+  Problems and how they were solved:
+  - *Tests against the remote Neon database became extremely slow and hung* (the database waited for the client while the client
+    waited for the database, so packets were lost on the way). Tests now run on a local Postgres 17 (6 s for the whole suite, same
+    setup as CI). Neon stays for the running app.
+  - *Killing a pytest run mid-way left a source and its videos in the shared database*, and the next runs refused to start. Do not
+    kill pytest; if it happens, delete the rows with key `test-%` in `sources`.
+  - *A stuck `brew install` from 12 days ago held the Homebrew lock* and blocked the Postgres install; I stopped that process.
+  - *Review found that the cache key ignored the excerpts*, so an old answer could point at text the model never saw; the key now
+    includes a fingerprint of the excerpts.
+  - *Parallel questions could pass the hourly limit check together.* A per-user advisory lock now serialises them.
+  - *The marker cleanup damaged code like `arr[0]`.* Only standalone `[n]` markers are touched.
+  - *Retrieval ignored "CV", "AI" and plurals.* Words of 2+ characters and a crude plural rule are used now.
+  Open risks: failed AI answers do not count against the limit (a user can trigger many invalid-output retries); `from_source`
+  trusts the model's `sources` list; the tutor is untested on a real transcript and a real model.

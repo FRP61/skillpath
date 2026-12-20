@@ -111,7 +111,7 @@ Backend commands work now; frontend commands appear when the frontend lands (Wee
 | Command | What it does |
 |---|---|
 | `cd backend && uv sync` | install backend dependencies (needs `uv`) |
-| `cd backend && uv run pytest` | backend tests (need `DATABASE_URL_TEST` in the repo-root `.env` or environment) |
+| `cd backend && uv run pytest` | backend tests (need `DATABASE_URL_TEST`, a local Postgres database, see `.env.example`; a remote database makes them very slow) |
 | `cd backend && uv run ruff check . && uv run ruff format --check .` | backend lint and format |
 | `cd backend && uv run uvicorn app.main:app --reload` | run the API (needs `.env`, see `.env.example`) |
 | `cd backend && uv run alembic upgrade head` | apply database migrations |
