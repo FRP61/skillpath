@@ -161,3 +161,13 @@
   Review fixed a design flaw: a health check that used the database would have kept Neon awake and made Render see a sleeping
   database as a sick service. Not done: the image was never built (no Docker here), nothing ran on Render, the frontend waiting
   screen is the frontend's job.
+
+- **2026-12-20, first deploy on Render.**
+  Google Cloud Run needed a bank card, so it was dropped; Render's free web service needs none. The Blueprint (`render.yaml`, branch
+  `feat/deploy-prep`) created the service `skillpath-api` in Frankfurt; the image built on Linux with Python 3.12 (so `uv sync --locked`
+  works there), the container started and answered `/health` 200 and `/ready` 200 (Neon in London reachable). Checked from outside:
+  `POST /session` sets the cookie with `Secure`; `POST /goals` with a real model returned 10 skills in 11.5 s; a call without a cookie is
+  401; a CORS preflight from a foreign origin gets no allow header. The test user was deleted by its id. Service address:
+  `https://skillpath-api-i14c.onrender.com`. Open: `CORS_ORIGINS` is a placeholder until the frontend has an address; the frontend `/api`
+  proxy and Safari/Firefox are untested; cold start of the free instance is about a minute by Render's own warning.
+  I also installed `gcloud`, then signed out and revoked its login when Cloud Run was dropped.

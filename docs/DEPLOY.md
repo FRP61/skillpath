@@ -3,7 +3,7 @@
 Target: API on Render (free web service, Docker), database on Neon, frontend on Vercel or Netlify with `/api/*` proxied to the API
 (so the session cookie is first-party). Nothing here runs by itself: a person starts each step.
 
-**Status: written. The start command was run locally (migrations, server, `/health`, `/ready`, cookie flags). The Docker image was never built (Docker is not installed on the dev machine) and `render.yaml` was never run on Render.**
+**Status: deployed once to Render on 20 Dec 2026 and checked from outside** (see the log in `PROGRESS.md`): the image builds on Linux with Python 3.12, the Blueprint works without a card, `/health` and `/ready` answer, the cookie is `Secure`, a goal is created with a real model, a foreign origin is blocked by CORS. Not checked: the frontend proxy, Safari and Firefox, a cold start timed on the real service.
 
 ## 1. Environment variables
 
@@ -44,6 +44,10 @@ Firefox: `POST /api/session` sets `sid`, a later request sends it back.
 
 Wake the server a few minutes ahead (`curl https://<service>.onrender.com/ready`) and check that it answers `ok`.
 
-## Unverified details
+## Notes from the first deploy
 
-`render.yaml` uses `autoDeploy: false`; Render may have replaced it with `autoDeployTrigger: off`. Values marked `sync: false` are asked for when the Blueprint is first created. Check both in the dashboard.
+- Render asked for the `sync: false` values on the Blueprint page (paste them there, never in chat). It reads `render.yaml` from the branch you choose; point it at `main` once the file is merged there.
+- `CORS_ORIGINS` was set to `http://localhost:5173` for the first test. Change it in the dashboard to the real frontend origin as soon as there is one.
+- The free instance warns that it spins down with inactivity and can delay a request by 50 seconds or more. A scheduled ping would keep it awake, but it would use about 744 of the 750 free hours in a month; wake it by hand before a demo instead, or decide on the ping.
+- Render binds the port from `PORT` (10000 here); the Dockerfile already reads it.
+- Check `autoDeploy: false` in the dashboard: Render may have renamed the key (`autoDeployTrigger`).
