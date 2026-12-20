@@ -23,6 +23,9 @@ class Settings(BaseSettings):
     groq_api_key: str | None = None
     openrouter_api_key: str | None = None
     youtube_api_key: str | None = None
+    # Caps on the calls the app makes to AI providers, for everyone together.
+    ai_hourly_budget: Annotated[int, Field(ge=1)] = 150
+    ai_daily_budget: Annotated[int, Field(ge=1)] = 1000
 
     @field_validator("cors_origins", mode="before")
     @classmethod

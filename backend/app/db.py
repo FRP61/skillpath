@@ -18,9 +18,21 @@ class Base(DeclarativeBase):
     pass
 
 
+def make_engine(url: str) -> AsyncEngine:
+    return create_async_engine(
+        url,
+        pool_pre_ping=True,
+        # A request keeps its connection while it waits for an AI call (up to a minute), so the
+        # pool must be larger than the number of such requests plus the short extra connections
+        # used for the AI budget.
+        pool_size=10,
+        max_overflow=20,
+    )
+
+
 @lru_cache
 def get_engine() -> AsyncEngine:
-    return create_async_engine(get_settings().database_url, pool_pre_ping=True)
+    return make_engine(get_settings().database_url)
 
 
 async def get_db() -> AsyncIterator[AsyncSession]:

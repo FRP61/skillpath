@@ -14,6 +14,7 @@ Target: API on Render (free web service, Docker), database on Neon, frontend on 
 | `SESSION_SECRET` | at least 16 characters; Render can generate it |
 | `AI_MODELS` | `gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite,groq/openai/gpt-oss-120b` |
 | `GEMINI_API_KEY`, `GROQ_API_KEY` | provider keys |
+| `AI_HOURLY_BUDGET`, `AI_DAILY_BUDGET` | optional, defaults 150 and 1000: calls the app may make to AI providers per hour and per day, for everyone together; past a cap only cached answers are served (one call can make the router try several models, so this bounds our calls, not exact provider requests) |
 | `YOUTUBE_API_KEY` | only needed to run `python -m app.seed` with a playlist sync |
 
 The app refuses to start when `DATABASE_URL`, `CORS_ORIGINS` or `SESSION_SECRET` is missing.

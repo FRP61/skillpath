@@ -181,3 +181,14 @@
   the first step (video suggestion now falls back to the candidates in their own order when AI is unavailable); `ai_is_configured`
   could say `live` for a config that `build_router` rejects; the command ran on import. Open: `live` means configured, not healthy;
   the tutor and quiz cache keys depend on the chosen video and the subtitles, so do not reseed after warming.
+
+- **2026-12-20, reliability (branch `feat/reliability`).**
+  Every response has an `X-Request-ID` (an unexpected 500 too: a JSON `internal_error` inside the CORS layer, traceback in the log) and
+  each request is logged with its id, status and time; a shared hourly and daily budget of calls to the AI router (150 and 1000 by
+  default, counted in the database, cache hits are free, `Retry-After` says when there is room again); an automatic scan of tracked
+  files for keys, tokens and database URLs with passwords; `docs/RUNBOOK.md`. Review found and I fixed: the secret scan missed
+  OpenRouter, OpenAI-project, Anthropic and GitHub tokens, short database passwords and filled-in `.env.example` values; a `%0A` in
+  the path could forge a log line; an unhandled 500 had no request id and no CORS headers; a failed budget record would have lost a
+  paid AI answer; the budget check took an extra database connection (pool is now 10 + 20 and the check reuses the request's
+  connection); no daily cap. Open: the budget is a soft cap (parallel requests can overshoot a little); the numbers 150 and 1000
+  are guesses until the real provider limits are measured; Neon restore and Render log retention on the free plans are unverified.

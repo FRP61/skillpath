@@ -9,9 +9,11 @@ from litellm import Router
 from litellm.types.router import RouterRateLimitError
 from pydantic import BaseModel, ValidationError
 
+from app.ai.budget import AiBudget
 from app.ai.cache import AICache, build_cache_key
 from app.config import Settings, get_settings
 from app.db import DbSession
+from app.request_id import current_request_id
 
 logger = logging.getLogger(__name__)
 
@@ -61,9 +63,24 @@ def _strip_code_fence(text: str) -> str:
 
 
 class AIGateway:
-    def __init__(self, completion: Completion, cache: AICache) -> None:
+    def __init__(
+        self, completion: Completion, cache: AICache, budget: AiBudget | None = None
+    ) -> None:
         self.completion = completion
         self.cache = cache
+        self.budget = budget
+
+    async def _complete(self, task: str, messages: list[dict]) -> str:
+        """One real provider call, counted against the budget."""
+        if self.budget:
+            await self.budget.check(self.cache.session)
+        output = await self.completion(messages)
+        if self.budget:
+            try:
+                await self.budget.record(task)
+            except Exception:  # losing the count is better than losing an answer already paid for
+                logger.warning("could not record an AI call request_id=%s", current_request_id())
+        return output
 
     async def generate[T: BaseModel](
         self,
@@ -83,7 +100,7 @@ class AIGateway:
             except ValidationError:
                 pass  # entry written for an older schema; generate again
 
-        output = await self.completion(messages)
+        output = await self._complete(task, messages)
         try:
             result = response_model.model_validate_json(_strip_code_fence(output))
         except ValidationError as error:
@@ -97,7 +114,7 @@ class AIGateway:
                     "Reply again with only the corrected JSON.",
                 },
             ]
-            output = await self.completion(retry)
+            output = await self._complete(task, retry)
             try:
                 result = response_model.model_validate_json(_strip_code_fence(output))
             except ValidationError as second_error:
@@ -126,7 +143,11 @@ def litellm_completion(router: Router, model: str) -> Completion:
         except UNAVAILABLE_ERRORS as error:
             # Log only the error class: provider messages can contain URLs with API keys,
             # so the original error is not chained either.
-            logger.warning("AI provider unavailable: %s", type(error).__name__)
+            logger.warning(
+                "AI provider unavailable: %s request_id=%s",
+                type(error).__name__,
+                current_request_id(),
+            )
             raise AIUnavailableError(_retry_after_seconds(error)) from None
         return response.choices[0].message.content or ""
 
@@ -190,4 +211,9 @@ async def _configured_completion(messages: list[dict]) -> str:
 
 
 def get_gateway(db: DbSession) -> AIGateway:
-    return AIGateway(_configured_completion, AICache(db))
+    settings = get_settings()
+    # Without AI there is no provider call to count: only the cache is served.
+    budget = None
+    if ai_is_configured(settings):
+        budget = AiBudget(settings.ai_hourly_budget, settings.ai_daily_budget)
+    return AIGateway(_configured_completion, AICache(db), budget)
