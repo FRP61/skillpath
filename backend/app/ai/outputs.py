@@ -64,3 +64,10 @@ class VideoChoice(BaseModel):
     @classmethod
     def cut_long_lists(cls, value: list[VideoPick]) -> list[VideoPick]:
         return value[:20]  # a long answer is cut, not rejected: the service keeps at most three
+
+
+class TutorAnswer(BaseModel):
+    """The model's answer. `sources` are numbers of the excerpts it was shown, never times."""
+
+    answer: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=3000)]
+    sources: list[int] = []

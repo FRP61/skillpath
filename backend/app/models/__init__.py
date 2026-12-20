@@ -2,6 +2,7 @@
 from app.models.ai_cache import AICacheEntry
 from app.models.goal import Goal
 from app.models.skill import Skill, SkillEdge, SkillVideo, UserSkill
+from app.models.tutor import TutorMessage
 from app.models.user import User
 from app.models.video import Source, TranscriptSegment, Video
 
@@ -13,6 +14,7 @@ __all__ = [
     "SkillVideo",
     "Source",
     "TranscriptSegment",
+    "TutorMessage",
     "User",
     "UserSkill",
     "Video",

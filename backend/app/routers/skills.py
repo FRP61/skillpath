@@ -9,8 +9,9 @@ from app.deps import CurrentUser
 from app.routers.goals import AI_ERRORS, NO_SESSION
 from app.schemas.goals import ErrorResponse
 from app.schemas.lesson import LessonResponse
+from app.schemas.tutor import AskTutor, TutorResponse
 from app.schemas.videos import ChooseVideo, ChosenVideo, SuggestionsResponse
-from app.services import lesson, videos
+from app.services import lesson, tutor, videos
 
 router = APIRouter()
 
@@ -65,6 +66,35 @@ async def choose_video(
 )
 async def get_lesson(skill_id: UUID, user: CurrentUser, db: DbSession) -> LessonResponse:
     result = await lesson.get_lesson(user, skill_id, db)
+    if result is None:
+        raise HTTPException(status_code=404, detail="skill_not_found")
+    return result
+
+
+@router.post(
+    "/skills/{skill_id}/tutor",
+    responses={
+        **NO_SESSION,
+        **NOT_FOUND,
+        409: {"model": ErrorResponse, "description": "no_video_chosen"},
+        429: {
+            "model": ErrorResponse,
+            "description": "rate_limited",
+            "headers": {
+                "Retry-After": {"description": "Seconds to wait", "schema": {"type": "integer"}}
+            },
+        },
+        **AI_ERRORS,
+    },
+)
+async def ask_tutor(
+    skill_id: UUID,
+    payload: AskTutor,
+    user: CurrentUser,
+    db: DbSession,
+    gateway: Annotated[AIGateway, Depends(get_gateway)],
+) -> TutorResponse:
+    result = await tutor.ask_tutor(user, skill_id, payload.question, db, gateway)
     if result is None:
         raise HTTPException(status_code=404, detail="skill_not_found")
     return result
