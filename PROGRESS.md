@@ -76,3 +76,6 @@
 - **2026-12-19, Week 1 Task 11.** Skill map on React Flow (`@xyflow/react`, loaded lazily in its own chunk), keyboard selection, details panel and the goal page at `/goals/:id`.
   Review fixes: the goal id is checked as a uuid on the client (a bad id shows \\Goal not found\\ and sends no request); an error in a background refetch no longer hides a loaded map; \\Retry-After\\ is shown only as a whole number of seconds; a 401 after the session retry says cookies must be allowed. Layout is safe on cycles, self-references, duplicate requires, duplicate ids and unknown ids (tests for each).
   Known gaps, not blocking: no test pins \\staleTime\\/\\efetchOnWindowFocus\\ for the roadmap query; the column order test would also pass for a global-index layout; the contract does not list 503 for the roadmap endpoint although the page handles it.
+
+- **2026-12-21, Week 1 Task 12.** Added a non-blocking cold-start notice with retry and Vercel routing. Poll /ready instead of /health so the database must be available.
+  Covered the goal-to-map flow with Vitest and mocked fetch instead of Playwright. Deployment and browser cookie checks are documented in docs/DEPLOY_FRONTEND.md.
