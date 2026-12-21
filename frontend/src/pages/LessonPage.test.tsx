@@ -12,6 +12,9 @@ import { MemoryRouter } from "react-router";
 import { afterEach, expect, it, vi } from "vitest";
 import { AppRoutes } from "@/app/router";
 const api = vi.hoisted(() => ({ GET: vi.fn(), POST: vi.fn(), PUT: vi.fn() }));
+vi.mock("@/features/progress/ProgressHeader", () => ({
+  ProgressHeader: () => null,
+}));
 vi.mock("@/api/client", () => ({ api }));
 const id = "e3481d32-ef94-48de-9339-91303a84dd7d";
 const video = {
@@ -160,9 +163,13 @@ it("blocks a locked 200 lesson and links to the map", async () => {
   expect(api.PUT).not.toHaveBeenCalled();
 });
 it("removes the previous player and tutor after saving even if reload fails", async () => {
+  const created = vi.fn();
   const destroy = vi.fn();
   vi.stubGlobal("YT", {
     Player: class {
+      constructor() {
+        created();
+      }
       destroy = destroy;
     },
   });
@@ -180,6 +187,8 @@ it("removes the previous player and tutor after saving even if reload fails", as
   api.PUT.mockResolvedValue(ok({ video_id: next.id }));
   open();
   await screen.findByRole("textbox");
+  // The player is built after the script promise resolves; only a built one can be destroyed.
+  await waitFor(() => expect(created).toHaveBeenCalledOnce());
   fireEvent.click(screen.getByText("Choose another video"));
   fireEvent.click(
     await screen.findByRole("button", { name: "Choose New video" }),

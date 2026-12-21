@@ -13,6 +13,9 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { AppRoutes } from "@/app/router";
 import SkillMap from "./SkillMap";
 const get = vi.hoisted(() => vi.fn());
+vi.mock("@/features/progress/ProgressHeader", () => ({
+  ProgressHeader: () => null,
+}));
 vi.mock("@/api/client", () => ({
   api: { GET: get, POST: async () => ({ response: new Response() }) },
 }));

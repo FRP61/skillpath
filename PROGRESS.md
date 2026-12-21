@@ -24,6 +24,7 @@
 - [ ] Week 2: lesson with video, AI tutor and quiz (plan: `docs/plans/2026-12-19-week2-sources-videos.md`)
   - [x] Frontend Task 13: lesson route, video choice and YouTube player
   - [x] Frontend Task 14: tutor chat with cited timestamps
+  - [x] Frontend Task 15: quiz, XP and progress
   - [x] W2-T1 to T6 (backend): sources, videos and transcript tables, WebVTT parser, seed loader, YouTube playlist client with
     quota cache, AI video suggestion from the whitelist, lesson endpoint
   - [x] Tutor backend (E7): transcript retrieval, `POST /skills/{id}/tutor` with server-side timestamps, hourly limit
@@ -184,3 +185,6 @@
 
 - **2026-12-21, fix: skills could not be clicked with a mouse.** Found on the live site: React Flow sets `pointer-events: none` on nodes that are not draggable or selectable, so only the keyboard worked. Tests use `fireEvent`, which ignores it; a test now checks the node style.
 - **Live check, 2026-12-21.** Goal, map, lesson, tutor answer with citations and jump to 1:28:33 work on the deployed site. The tutor answers in the browser language, so record the demo with an English browser. After a jump the player can be off screen (Task 16).
+
+- **2026-12-21, Week 2 frontend Task 15.** Added on-demand quizzes, saved answers, video jumps, retries and a level, XP and streak header.
+  Session creation replaces pending guest progress reads. Passing or resuming a passed quiz refreshes the map and lesson once the lesson is idle.

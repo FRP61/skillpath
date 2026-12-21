@@ -9,6 +9,9 @@ import {
 import { MemoryRouter } from "react-router";
 import { afterEach, expect, it, vi } from "vitest";
 import { App } from "./App";
+vi.mock("@/features/progress/ProgressHeader", () => ({
+  ProgressHeader: () => null,
+}));
 function start(path = "/") {
   vi.useFakeTimers();
   const probe = vi

@@ -44,6 +44,16 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
     if (input === "/api/ready") return Response.json({ status: "ok" });
     if (typeof input === "string") throw new Error(input);
     calls.push(input.method + " " + new URL(input.url).pathname);
+    if (input.url.includes("/me/progress"))
+      return bodies.length === 0
+        ? Response.json({ detail: "session_required" }, { status: 401 })
+        : Response.json({
+            level: 1,
+            xp: 0,
+            xp_into_level: 0,
+            xp_for_next_level: 100,
+            streak_days: 0,
+          });
     if (input.method === "GET") return Response.json({ goal, skills });
     if (input.url.endsWith("/session"))
       return new Response(null, { status: 204 });
@@ -64,7 +74,11 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
   fireEvent.click(screen.getByRole("button"));
   await screen.findByText("Vectors", {}, { timeout: 3000 });
   expect(location.pathname).toBe("/goals/" + id);
-  expect(calls).toEqual([
+  await screen.findByText("Level 1");
+  expect(calls.filter((call) => call === "GET /api/me/progress")).toHaveLength(
+    3,
+  );
+  expect(calls.filter((call) => call !== "GET /api/me/progress")).toEqual([
     "POST /api/goals",
     "POST /api/session",
     "POST /api/goals",
