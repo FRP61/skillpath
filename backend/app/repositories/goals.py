@@ -2,7 +2,7 @@ from dataclasses import dataclass
 from datetime import timedelta
 from uuid import UUID
 
-from sqlalchemy import func, select
+from sqlalchemy import func, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models.goal import Goal
@@ -40,6 +40,14 @@ class GoalsRepo:
         return await self.session.scalar(
             select(Goal).where(Goal.id == goal_id, Goal.user_id == user_id)
         )
+
+    async def get_skill(self, skill_id: UUID, user_id: UUID) -> Skill | None:
+        query = (
+            select(Skill)
+            .join(Goal, Goal.id == Skill.goal_id)
+            .where(Skill.id == skill_id, Goal.user_id == user_id)
+        )
+        return await self.session.scalar(query)
 
     async def find_recent(
         self, user_id: UUID, text: str, level: str, within_seconds: int
@@ -97,3 +105,42 @@ class GoalsRepo:
             )
             for skill, status in found
         ]
+
+    async def mark_done(self, user_id: UUID, skill_id: UUID) -> None:
+        await self.session.execute(
+            update(UserSkill)
+            .where(UserSkill.user_id == user_id, UserSkill.skill_id == skill_id)
+            .values(status="done")
+        )
+
+    async def unlock_dependents(self, user_id: UUID, skill_id: UUID) -> list[UUID]:
+        """Open the locked skills whose requirements are all done now. Returns their ids."""
+        dependents = (
+            await self.session.scalars(
+                select(SkillEdge.skill_id).where(SkillEdge.requires_skill_id == skill_id)
+            )
+        ).all()
+        unlocked: list[UUID] = []
+        for dependent in dependents:
+            required = select(SkillEdge.requires_skill_id).where(SkillEdge.skill_id == dependent)
+            statuses = (
+                await self.session.scalars(
+                    select(UserSkill.status).where(
+                        UserSkill.user_id == user_id, UserSkill.skill_id.in_(required)
+                    )
+                )
+            ).all()
+            if all(status == "done" for status in statuses):
+                result = await self.session.execute(
+                    update(UserSkill)
+                    .where(
+                        UserSkill.user_id == user_id,
+                        UserSkill.skill_id == dependent,
+                        UserSkill.status == "locked",
+                    )
+                    .values(status="open")
+                    .returning(UserSkill.skill_id)
+                )
+                if result.first() is not None:
+                    unlocked.append(dependent)
+        return unlocked

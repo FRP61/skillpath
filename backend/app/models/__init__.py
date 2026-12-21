@@ -1,7 +1,26 @@
 # Importing the models registers them on Base.metadata (used by Alembic).
 from app.models.ai_cache import AICacheEntry
 from app.models.goal import Goal
-from app.models.skill import Skill, SkillEdge, UserSkill
+from app.models.quiz import Quiz, QuizAnswer
+from app.models.skill import Skill, SkillEdge, SkillVideo, UserSkill
+from app.models.tutor import TutorMessage
 from app.models.user import User
+from app.models.video import Source, TranscriptSegment, Video
+from app.models.xp import XpEvent
 
-__all__ = ["AICacheEntry", "Goal", "Skill", "SkillEdge", "User", "UserSkill"]
+__all__ = [
+    "AICacheEntry",
+    "Goal",
+    "Quiz",
+    "QuizAnswer",
+    "Skill",
+    "SkillEdge",
+    "SkillVideo",
+    "Source",
+    "TranscriptSegment",
+    "TutorMessage",
+    "User",
+    "UserSkill",
+    "Video",
+    "XpEvent",
+]

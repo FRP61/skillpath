@@ -97,6 +97,12 @@ The user may override this per thread by saying so.
 - Author is the human developer. No `Co-Authored-By` lines and no mention of AI tools in commits or PRs
   (AI use is disclosed in `AI_USAGE.md` and on Devpost instead).
 
+## Database
+
+- **Never edit a migration that has been applied anywhere** (Neon, a colleague's database, CI). A database that already ran it keeps the old shape and the
+  difference breaks later. Add a new migration instead. Migrations that repair a shape use `IF EXISTS` / `IF NOT EXISTS` so they are safe on fresh databases.
+- Load the whitelist and subtitles into a database with `cd backend && uv run python -m app.seed` after `alembic upgrade head`.
+
 ## Testing
 
 - Every new function has at least one test; every bug fix has a test that catches it.
@@ -111,10 +117,11 @@ Backend and frontend commands work now. The frontend was tested with Node.js 22.
 | Command | What it does |
 |---|---|
 | `cd backend && uv sync` | install backend dependencies (needs `uv`) |
-| `cd backend && uv run pytest` | backend tests (need `DATABASE_URL_TEST` in the repo-root `.env` or environment) |
+| `cd backend && uv run pytest` | backend tests (need `DATABASE_URL_TEST`, a local Postgres database, see `.env.example`; a remote database makes them very slow) |
 | `cd backend && uv run ruff check . && uv run ruff format --check .` | backend lint and format |
 | `cd backend && uv run uvicorn app.main:app --reload` | run the API (needs `.env`, see `.env.example`) |
 | `cd backend && uv run alembic upgrade head` | apply database migrations |
+| `cd backend && uv run python -m app.seed` | load the whitelist, sync playlists (needs `YOUTUBE_API_KEY`), attach subtitles |
 | `cd backend && uv run python scripts/export_openapi.py` | regenerate `contract/openapi.json` |
 | `cd frontend && npm run gen:api` | regenerate the typed API client |
 | `cd frontend && npm run dev` | run the frontend |

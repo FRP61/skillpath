@@ -1,6 +1,6 @@
-from typing import Annotated
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field, StringConstraints, model_validator
+from pydantic import BaseModel, Field, StringConstraints, field_validator, model_validator
 
 Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)]
 Description = Annotated[str, StringConstraints(strip_whitespace=True, max_length=1000)]
@@ -48,3 +48,75 @@ class RoadmapOutput(BaseModel):
                 needs.difference_update(ready)
         if waiting:
             raise ValueError(f"requirements contain a cycle: {sorted(waiting)}")
+
+
+class VideoPick(BaseModel):
+    number: int  # position in the candidate list the model was shown
+    reason: Annotated[str, StringConstraints(strip_whitespace=True, max_length=300)] = ""
+
+
+class VideoChoice(BaseModel):
+    """The model ranks numbers from a list we gave it. The service checks every number."""
+
+    ranked: list[VideoPick]
+
+    @field_validator("ranked")
+    @classmethod
+    def cut_long_lists(cls, value: list[VideoPick]) -> list[VideoPick]:
+        return value[:20]  # a long answer is cut, not rejected: the service keeps at most three
+
+
+class TutorAnswer(BaseModel):
+    """The model's answer. `sources` are numbers of the excerpts it was shown, never times."""
+
+    answer: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=3000)]
+    sources: list[int] = []
+
+
+Short = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=300)]
+Option = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)]
+
+
+class QuizQuestion(BaseModel):
+    type: Literal["choice", "true_false"]
+    prompt: Short
+    options: list[Option]
+    correct_index: int
+    explanation: Annotated[
+        str, StringConstraints(strip_whitespace=True, min_length=1, max_length=400)
+    ]
+    source: int | None = None  # number of the transcript excerpt it is based on, if any
+
+    @model_validator(mode="after")
+    def check_options(self) -> "QuizQuestion":
+        if not 0 <= self.correct_index < len(self.options):
+            raise ValueError("correct_index does not point at an option")
+        if self.type == "true_false":
+            self._normalize_true_false()
+        elif not 3 <= len(self.options) <= 4:
+            raise ValueError("a choice question needs 3 or 4 options")
+        elif len({o.casefold() for o in self.options}) != len(self.options):
+            raise ValueError("options must be different")
+        return self
+
+    def _normalize_true_false(self) -> None:
+        # Match the right answer by its text: the model may list False first or write Yes/No.
+        words = [o.casefold() for o in self.options]
+        is_true = [w in ("true", "yes") for w in words]
+        if len(words) != 2 or sorted(is_true) != [False, True]:
+            if len(words) != 2 or not all(w in ("true", "false", "yes", "no") for w in words):
+                raise ValueError("true/false options must be True and False")
+            raise ValueError("true/false options must be one true and one false")
+        self.correct_index = 0 if is_true[self.correct_index] else 1
+        self.options = ["True", "False"]
+
+
+class QuizOutput(BaseModel):
+    questions: Annotated[list[QuizQuestion], Field(min_length=3, max_length=5)]
+
+    @model_validator(mode="after")
+    def check_unique_prompts(self) -> "QuizOutput":
+        prompts = [q.prompt.casefold() for q in self.questions]
+        if len(set(prompts)) != len(prompts):
+            raise ValueError("duplicate question prompts")
+        return self
