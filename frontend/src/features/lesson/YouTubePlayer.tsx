@@ -7,7 +7,7 @@ import {
 } from "react";
 import { loadYouTube } from "@/lib/youtube";
 export interface PlayerHandle {
-  seekTo(seconds: number): void;
+  seekTo(seconds: number): boolean;
 }
 export function YouTubePlayer({
   videoId,
@@ -23,7 +23,7 @@ export function YouTubePlayer({
     ref,
     () => ({
       seekTo(seconds) {
-        ready.current?.seekTo(seconds);
+        return ready.current?.seekTo(seconds) ?? false;
       },
     }),
     [],
@@ -64,6 +64,7 @@ export function YouTubePlayer({
               ready.current = {
                 seekTo(seconds) {
                   player?.seekTo(seconds, true);
+                  return !!player;
                 },
               };
             },

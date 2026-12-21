@@ -1,5 +1,10 @@
 import { expect, it } from "vitest";
 import { errorMessage } from "./errorMessage";
+it("keeps missing video errors neutral outside the tutor", () => {
+  expect(
+    errorMessage(new Response(null, { status: 409 }), "no_video_chosen"),
+  ).toBe("Choose a video to continue.");
+});
 it.each([
   [401, /cookies/],
   [404, /not found/],

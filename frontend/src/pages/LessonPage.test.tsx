@@ -154,6 +154,40 @@ it("blocks a locked 200 lesson and links to the map", async () => {
   expect(api.POST).not.toHaveBeenCalled();
   expect(api.PUT).not.toHaveBeenCalled();
 });
+it("removes the previous player and tutor after saving even if reload fails", async () => {
+  const destroy = vi.fn();
+  vi.stubGlobal("YT", {
+    Player: class {
+      destroy = destroy;
+    },
+  });
+  const next = {
+    ...video,
+    id: "c",
+    title: "New video",
+    youtube_id: "ABCDEFGHIJK",
+  };
+  api.GET.mockResolvedValueOnce(ok(lesson))
+    .mockResolvedValueOnce(ok(lesson))
+    .mockRejectedValueOnce(new Error("offline"))
+    .mockResolvedValue(ok({ ...lesson, video: next }));
+  api.POST.mockResolvedValue(ok({ videos: [next] }));
+  api.PUT.mockResolvedValue(ok({ video_id: next.id }));
+  open();
+  await screen.findByRole("textbox");
+  fireEvent.click(screen.getByText("Choose another video"));
+  fireEvent.click(
+    await screen.findByRole("button", { name: "Choose New video" }),
+  );
+  await screen.findByText(/connection/);
+  expect(screen.queryByRole("textbox")).toBeNull();
+  expect(destroy).toHaveBeenCalledOnce();
+  expect(screen.queryByText(video.title)).toBeNull();
+  fireEvent.click(screen.getByText("Try again"));
+  await screen.findByRole("textbox");
+  expect(screen.getByText(next.title)).toBeTruthy();
+  expect(api.PUT).toHaveBeenCalledOnce();
+});
 it("handles missing lessons", async () => {
   api.GET.mockResolvedValue(fail("skill_not_found", 404));
   open();

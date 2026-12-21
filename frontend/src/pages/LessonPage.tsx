@@ -12,6 +12,7 @@ import {
   type PlayerHandle,
 } from "@/features/lesson/YouTubePlayer";
 import { errorMessage } from "@/features/lesson/errorMessage";
+import { Tutor } from "@/features/tutor/Tutor";
 
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 type Action = "load" | "suggest" | { video_id: string };
@@ -95,6 +96,9 @@ function Lesson({ id }: { id: string }) {
         signal.throwIfAborted();
         if (!result.data)
           return showError(result.response, result.error?.detail);
+        // The server already uses the new video, even if the next GET fails.
+        setLesson(undefined);
+        setChoosing(false);
         action = "load";
       }
       if (action === "load") {
@@ -218,6 +222,15 @@ function Lesson({ id }: { id: string }) {
             </article>
           ))}
         </section>
+      )}
+      {lesson && (
+        <Tutor
+          key={lesson.video.id}
+          skillId={id}
+          videoId={lesson.video.youtube_id}
+          player={player}
+          disabled={busy || retry === "load"}
+        />
       )}
     </>
   );
