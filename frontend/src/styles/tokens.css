@@ -1,0 +1,12 @@
+@theme {
+  --color-ink: #191638;
+  --color-brand: #5934df;
+  --color-brand-deep: #351998;
+  --color-lilac: #ebe6ff;
+  --color-xp: #ffda51;
+  --color-streak: #ff9666;
+  --radius-panel: 1.75rem;
+  --radius-action: 1.15rem;
+  --shadow-panel: 0 5px 0 #dedbf1;
+  --shadow-action: 0 5px 0 var(--color-brand-deep);
+}
