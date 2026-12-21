@@ -25,3 +25,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-19 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 | Week 1 Task 11: skill map layout, React Flow components and the goal page written by Astra, reviewed twice by Opus |
 | 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 | Week 1 Task 12: cold-start waiting screen, integration test, Vercel config and deploy notes written by Astra and reviewed by Opus |
 | 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 (review) | Week 2 Task 13: wrote tests first, implemented lesson navigation, video selection and playback, ran frontend checks. |
+| 2026-12-21 | Claude Sonnet 5.5, Claude Opus 5.5 (review) | Added the third-party `unslop` design skill (CC BY 4.0, markdown only) under `.claude/skills/`; its scripts were left out. |

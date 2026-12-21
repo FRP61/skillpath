@@ -67,6 +67,12 @@ The user may override this per thread by saying so.
 - Short comments only for non-obvious logic. No refactoring "while you are there": change only what the task needs.
 - Components stay small (about 250 lines or less). Python: type hints everywhere, `ruff` clean.
 
+## Design skill: unslop
+
+For any visual UI work (new screens, restyling, the demo polish in Task 16) read `.claude/skills/unslop/SKILL.md` first and follow it: find a direction from the product, fix spacing, color, icons, copy, type and layout one layer at a time, and give each screen one bright element with quiet chrome around it.
+Where the skill conflicts with `frontend/src/styles/tokens.css` (brand violet, panel radii, lilac shadows), the tokens win: change them only with the owner's OK. Do not add fonts, packages, icon sets or image-generation services without the owner's OK; the UI text stays English.
+It is a third-party skill (Damir Sokolovsky, https://github.com/heydamir/unslop, CC BY 4.0). Keep the credit and the files `LICENSE.txt` and `SOURCE.txt`. Its JavaScript `scripts/` were deliberately left out (rule: code is written by the team); do not add them back or run anything from it. The README credits section must name it (add in Task 16).
+
 ## Architecture in short (details: `docs/ARCHITECTURE.md`)
 
 - Monorepo: `backend/` (FastAPI, Pydantic v2, SQLAlchemy 2, Alembic, Postgres), `frontend/` (React, Vite, TypeScript strict,
