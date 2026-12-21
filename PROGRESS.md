@@ -22,6 +22,8 @@
   - [x] First real AI call (Gemini): works end to end, see the log entry of 2026-12-19 (AI spike)
   - [ ] Second provider (Groq key) for real fallbacks
 - [ ] Week 2: lesson with video, AI tutor and quiz (plan: `docs/plans/2026-12-19-week2-sources-videos.md`)
+  - [x] Frontend Task 13: lesson route, video choice and YouTube player
+  - [x] Frontend Task 14: tutor chat with cited timestamps
   - [x] W2-T1 to T6 (backend): sources, videos and transcript tables, WebVTT parser, seed loader, YouTube playlist client with
     quota cache, AI video suggestion from the whitelist, lesson endpoint
   - [x] Tutor backend (E7): transcript retrieval, `POST /skills/{id}/tutor` with server-side timestamps, hourly limit
@@ -172,3 +174,10 @@
 
 - **2026-12-21, Week 1 Task 12.** Added a non-blocking cold-start notice with retry and Vercel routing. Poll /ready instead of /health so the database must be available.
   Covered the goal-to-map flow with Vitest and mocked fetch instead of Playwright. Deployment and browser cookie checks are documented in docs/DEPLOY_FRONTEND.md.
+
+- **2026-12-21, Week 2 frontend Task 13.** Added the lesson route, video selection, source credits and a seekable YouTube player. Cancel pending lesson requests on navigation. Verified frontend tests, typecheck, lint, formatting and production build. YouTube was mocked in tests.
+- **Task 13 playback.** Use youtube.com because neither the hackathon rules nor the plan requires youtube-nocookie.com. Real browser playback remains unverified.
+- **Task 13 known gap.** A locked skill with no chosen video still calls `suggest` when its lesson URL is typed by hand (the backend does not check the lock there, and `GET /lesson` answers 409 `no_video_chosen`). The map hides the button for locked skills. Proper fix is backend-side: `suggest` should answer 409 `skill_locked`; to ask the backend owner.
+
+- **2026-12-21, Week 2 frontend Task 14.** Added a per-video tutor chat with source quotes and timestamp jumps. Switching videos cancels pending questions and clears the conversation.
+  If the player is unavailable, a timed YouTube link opens the cited passage. Tests use mocked playback and fetch.

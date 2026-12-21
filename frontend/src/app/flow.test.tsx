@@ -35,7 +35,7 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
       id: String(i),
       description: name,
       requires: i ? ["0"] : [],
-      status: i ? "locked" : "open",
+      status: i === 1 ? "done" : i ? "locked" : "open",
     }),
   );
   const calls: string[] = [];
@@ -73,6 +73,12 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
   expect(bodies).toEqual(Array(2).fill({ text: goal, level: "beginner" }));
   for (const skill of skills)
     expect(screen.getByText(skill.name).closest("button")?.disabled).toBe(
-      skill.requires.length > 0,
+      skill.status === "locked",
     );
+  for (const skill of skills.slice(0, 2)) {
+    fireEvent.click(screen.getByText(skill.name));
+    expect(
+      screen.getByRole("link", { name: "Open lesson" }).getAttribute("href"),
+    ).toBe("/skills/" + skill.id);
+  }
 });

@@ -99,3 +99,15 @@ it("does not retry a 503 with session_required detail", async () => {
   expect(call).toHaveBeenCalledTimes(1);
   expect(post).not.toHaveBeenCalled();
 });
+it("skips the retry if the caller leaves during renewal", async () => {
+  const controller = new AbortController();
+  post.mockImplementationOnce(async () => {
+    controller.abort();
+    return ok;
+  });
+  const call = vi.fn().mockResolvedValue(required);
+  await expect(withSessionRetry(call, controller.signal)).rejects.toMatchObject(
+    { name: "AbortError" },
+  );
+  expect(call).toHaveBeenCalledOnce();
+});

@@ -1,0 +1,223 @@
+// @vitest-environment jsdom
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { MemoryRouter } from "react-router";
+import { afterEach, expect, it, vi } from "vitest";
+import { AppRoutes } from "@/app/router";
+const api = vi.hoisted(() => ({ GET: vi.fn(), POST: vi.fn(), PUT: vi.fn() }));
+vi.mock("@/api/client", () => ({ api }));
+const id = "e3481d32-ef94-48de-9339-91303a84dd7d";
+const video = {
+  id: "b",
+  youtube_id: "abcdefghijk",
+  title: "Dot products",
+  source_name: "MIT",
+  licence: "CC BY-NC-SA 4.0",
+  source_url: "https://ocw.mit.edu/",
+};
+const lesson = { skill_status: "open", skill_name: "Vectors", video };
+function ok(data: unknown) {
+  return { response: new Response(), data };
+}
+function fail(detail: string, status = 409, delay = "") {
+  return {
+    response: new Response(null, { status, headers: { "Retry-After": delay } }),
+    error: { detail },
+  };
+}
+function open(skill = id) {
+  const client = new QueryClient();
+  client.setQueryData(["roadmap", "map-id"], { skills: [{ id }] });
+  return render(
+    <QueryClientProvider client={client}>
+      <MemoryRouter initialEntries={["/skills/" + skill]}>
+        <AppRoutes />
+      </MemoryRouter>
+    </QueryClientProvider>,
+  );
+}
+afterEach(() => {
+  cleanup();
+  vi.resetAllMocks();
+  vi.unstubAllGlobals();
+});
+it("rejects malformed ids locally", () => {
+  open("bad");
+  expect(screen.getByRole("alert").textContent).toMatch(/not found/i);
+  expect(api.GET).not.toHaveBeenCalled();
+});
+it.each([["retry_not_allowed", /retry/i]])(
+  "explains %s",
+  async (detail, message) => {
+    api.GET.mockResolvedValue(fail(detail));
+    open();
+    expect((await screen.findByRole("alert")).textContent).toMatch(message);
+  },
+);
+it.each([502, 503])("retries suggestions after %i", async (status) => {
+  api.GET.mockResolvedValueOnce(fail("no_video_chosen")).mockResolvedValue(
+    ok(lesson),
+  );
+  api.POST.mockResolvedValueOnce(
+    fail(status === 502 ? "ai_invalid_output" : "ai_unavailable", status, "12"),
+  ).mockResolvedValue(ok({ chosen_video_id: "b", videos: [video] }));
+  open();
+  await screen.findByText(status === 503 ? /12 seconds/ : /valid video/);
+  fireEvent.click(screen.getByText("Try again"));
+  await screen.findByText(video.title);
+  expect(api.POST).toHaveBeenCalledTimes(2);
+});
+it("keeps alternatives after a withdrawn video and saves a double click once", async () => {
+  const destroy = vi.fn(),
+    Player = vi.fn(
+      class {
+        destroy = destroy;
+      },
+    );
+  vi.stubGlobal("YT", { Player });
+  api.GET.mockResolvedValueOnce(fail("no_video_chosen")).mockResolvedValue(
+    ok(lesson),
+  );
+  api.POST.mockResolvedValue(
+    ok({
+      chosen_video_id: "b",
+      videos: [{ ...video, id: "a", title: "Intro" }, video],
+    }),
+  );
+  api.PUT.mockResolvedValueOnce(fail("video_not_available")).mockResolvedValue(
+    ok({ video_id: "b" }),
+  );
+  const view = open();
+  await waitFor(() => expect(Player).toHaveBeenCalledOnce());
+  expect(api.GET).toHaveBeenCalledTimes(2);
+  expect(api.PUT).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByText("Choose another video"));
+  expect(api.POST).toHaveBeenCalledOnce();
+  fireEvent.click(screen.getByRole("button", { name: "Choose Intro" }));
+  expect((await screen.findByRole("alert")).textContent).toMatch(
+    /unavailable/i,
+  );
+  const button = screen.getAllByRole("button", { name: /choose/i }).at(-1)!;
+  act(() => {
+    button.click();
+    button.click();
+  });
+  await screen.findByText("Choose another video");
+  expect(api.PUT).toHaveBeenCalledTimes(2);
+  expect(api.GET).toHaveBeenCalledTimes(3);
+  expect(api.PUT).toHaveBeenLastCalledWith(
+    "/skills/{skill_id}/video",
+    expect.objectContaining({ body: { video_id: "b" } }),
+  );
+  expect(screen.getByText("MIT")).toBeTruthy();
+  expect(screen.getByText(/CC BY/)).toBeTruthy();
+  view.unmount();
+  expect(destroy).toHaveBeenCalledOnce();
+});
+it("does not start suggestions after leaving", async () => {
+  api.GET.mockResolvedValue(fail("no_video_chosen"));
+  const view = open();
+  view.unmount();
+  await act(async () => {});
+  expect(api.POST).not.toHaveBeenCalled();
+});
+it("keeps the original link if the script fails", async () => {
+  api.GET.mockResolvedValue(ok(lesson));
+  open();
+  await screen.findByText(video.title);
+  fireEvent.error(
+    document.querySelector('script[src="https://www.youtube.com/iframe_api"]')!,
+  );
+  await screen.findByRole("alert");
+  expect(
+    screen
+      .getByRole("link", { name: /watch on youtube/i })
+      .getAttribute("href"),
+  ).toBe("https://www.youtube.com/watch?v=abcdefghijk");
+});
+
+it("blocks a locked 200 lesson and links to the map", async () => {
+  api.GET.mockResolvedValue(ok({ ...lesson, skill_status: "locked" }));
+  open();
+  await screen.findByText("Finish the earlier skills first");
+  expect(screen.getByRole("link", { name: /map/i }).getAttribute("href")).toBe(
+    "/goals/map-id",
+  );
+  expect(screen.queryByRole("button")).toBeNull();
+  expect(api.POST).not.toHaveBeenCalled();
+  expect(api.PUT).not.toHaveBeenCalled();
+});
+it("removes the previous player and tutor after saving even if reload fails", async () => {
+  const destroy = vi.fn();
+  vi.stubGlobal("YT", {
+    Player: class {
+      destroy = destroy;
+    },
+  });
+  const next = {
+    ...video,
+    id: "c",
+    title: "New video",
+    youtube_id: "ABCDEFGHIJK",
+  };
+  api.GET.mockResolvedValueOnce(ok(lesson))
+    .mockResolvedValueOnce(ok(lesson))
+    .mockRejectedValueOnce(new Error("offline"))
+    .mockResolvedValue(ok({ ...lesson, video: next }));
+  api.POST.mockResolvedValue(ok({ videos: [next] }));
+  api.PUT.mockResolvedValue(ok({ video_id: next.id }));
+  open();
+  await screen.findByRole("textbox");
+  fireEvent.click(screen.getByText("Choose another video"));
+  fireEvent.click(
+    await screen.findByRole("button", { name: "Choose New video" }),
+  );
+  await screen.findByText(/connection/);
+  expect(screen.queryByRole("textbox")).toBeNull();
+  expect(destroy).toHaveBeenCalledOnce();
+  expect(screen.queryByText(video.title)).toBeNull();
+  fireEvent.click(screen.getByText("Try again"));
+  await screen.findByRole("textbox");
+  expect(screen.getByText(next.title)).toBeTruthy();
+  expect(api.PUT).toHaveBeenCalledOnce();
+});
+it("handles missing lessons", async () => {
+  api.GET.mockResolvedValue(fail("skill_not_found", 404));
+  open();
+  await screen.findByText(/Skill not found/);
+  expect(screen.queryByText("Try again")).toBeNull();
+  expect(api.POST).not.toHaveBeenCalled();
+});
+it.each(["empty", "no_videos_available", "skill_locked"])(
+  "handles permanent suggestion result %s",
+  async (code) => {
+    api.GET.mockResolvedValue(fail("no_video_chosen"));
+    api.POST.mockResolvedValue(
+      code === "empty" ? ok({ videos: [] }) : fail(code),
+    );
+    open();
+    await screen.findByText(
+      code === "skill_locked" ? /locked/i : "No videos for this skill yet",
+    );
+    expect(screen.queryByText("Try again")).toBeNull();
+  },
+);
+it("rejects malformed video ids before embedding or linking", async () => {
+  const Player = vi.fn();
+  vi.stubGlobal("YT", { Player });
+  api.GET.mockResolvedValue(
+    ok({ ...lesson, video: { ...video, youtube_id: "abc?1234567" } }),
+  );
+  open();
+  await screen.findByText("This video can't be played");
+  expect(screen.queryByText("Watch on YouTube")).toBeNull();
+  expect(Player).not.toHaveBeenCalled();
+  expect(screen.getByText("Choose another video")).toBeTruthy();
+});

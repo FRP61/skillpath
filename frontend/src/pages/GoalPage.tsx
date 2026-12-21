@@ -72,6 +72,14 @@ export function GoalPage() {
               <section className="rounded-panel bg-lilac p-6 wrap-anywhere">
                 <h2 className="text-xl font-bold">{skill.name}</h2>
                 <p>{skill.description}</p>
+                {skill.status !== "locked" && (
+                  <Link
+                    className="mt-4 inline-block rounded-action bg-brand px-5 py-3 font-bold text-white"
+                    to={`/skills/${skill.id}`}
+                  >
+                    Open lesson
+                  </Link>
+                )}
               </section>
             )}
           </div>
