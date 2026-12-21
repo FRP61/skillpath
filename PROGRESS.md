@@ -181,3 +181,6 @@
 
 - **2026-12-21, Week 2 frontend Task 14.** Added a per-video tutor chat with source quotes and timestamp jumps. Switching videos cancels pending questions and clears the conversation.
   If the player is unavailable, a timed YouTube link opens the cited passage. Tests use mocked playback and fetch.
+
+- **2026-12-21, fix: skills could not be clicked with a mouse.** Found on the live site: React Flow sets `pointer-events: none` on nodes that are not draggable or selectable, so only the keyboard worked. Tests use `fireEvent`, which ignores it; a test now checks the node style.
+- **Live check, 2026-12-21.** Goal, map, lesson, tutor answer with citations and jump to 1:28:33 work on the deployed site. The tutor answers in the browser language, so record the demo with an English browser. After a jump the player can be off screen (Task 16).

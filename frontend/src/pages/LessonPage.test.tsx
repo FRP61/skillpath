@@ -132,10 +132,15 @@ it("keeps the original link if the script fails", async () => {
   api.GET.mockResolvedValue(ok(lesson));
   open();
   await screen.findByText(video.title);
-  fireEvent.error(
-    document.querySelector('script[src="https://www.youtube.com/iframe_api"]')!,
-  );
-  await screen.findByRole("alert");
+  // The script may be left over from an earlier test, so it can exist before
+  // this player has subscribed to it: fail it until the player reacts.
+  await waitFor(() => {
+    const script = document.querySelector(
+      'script[src="https://www.youtube.com/iframe_api"]',
+    );
+    if (script) fireEvent.error(script);
+    expect(screen.getByRole("alert")).toBeTruthy();
+  });
   expect(
     screen
       .getByRole("link", { name: /watch on youtube/i })

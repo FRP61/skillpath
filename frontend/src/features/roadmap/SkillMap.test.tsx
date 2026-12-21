@@ -44,6 +44,16 @@ it("locked skill click does not call onSelect", () => {
   fireEvent.click(button);
   expect(select).not.toHaveBeenCalled();
 });
+it("skill nodes accept mouse clicks", () => {
+  // jsdom ignores pointer-events on fireEvent, so assert the style React Flow puts on the node wrapper.
+  render(
+    <SkillMap skills={[{ ...skill, status: "open" }]} onSelect={vi.fn()} />,
+  );
+  const node = screen
+    .getByText("Vectors")
+    .closest<HTMLElement>(".react-flow__node")!;
+  expect(node.style.pointerEvents).toBe("all");
+});
 const goalId = "e3481d32-ef94-48de-9339-91303a84dd7d";
 function page(id = goalId) {
   const client = new QueryClient();

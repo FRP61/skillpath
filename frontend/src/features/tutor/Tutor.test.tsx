@@ -209,7 +209,9 @@ it("clears history and aborts stale answers on video changes and navigation", as
   fireEvent.click(screen.getByText("Choose another video"));
   fireEvent.click(await screen.findByRole("button", { name: "Choose Next" }));
   await screen.findByText("Choose another video");
-  expect(post.mock.calls[1]![0].signal.aborted).toBe(true);
+  // "Choose another video" is also on screen while the change is still saving,
+  // so wait for the old tutor to be removed, which aborts its request.
+  await waitFor(() => expect(post.mock.calls[1]![0].signal.aborted).toBe(true));
   await act(async () => finish(Response.json(answer)));
   expect(screen.queryByText(/Example/)).toBeNull();
   ask();
