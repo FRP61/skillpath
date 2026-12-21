@@ -15,9 +15,10 @@ async function createSession() {
 
 export async function withSessionRetry<
   T extends { response: Response; error?: unknown },
->(call: () => Promise<T>): Promise<T> {
+>(call: () => Promise<T>, signal?: AbortSignal): Promise<T> {
   const startedAt = generation;
   const result = await call();
+  signal?.throwIfAborted();
   const { error, response } = result;
   if (
     response.status !== 401 ||
@@ -35,5 +36,6 @@ export async function withSessionRetry<
     });
     if (!(await pending)) return result;
   }
+  signal?.throwIfAborted();
   return call();
 }
