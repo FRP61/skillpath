@@ -106,7 +106,7 @@ The user may override this per thread by saying so.
 
 ## Commands
 
-Backend commands work now; frontend commands appear when the frontend lands (Week 1, task 8).
+Backend and frontend commands work now. The frontend was tested with Node.js 22.22.3; its dev server at `http://localhost:5173` forwards `/api/*` to `http://127.0.0.1:8000` without the prefix. Run `cd frontend && npm ci` once before the first start; `npm run build` makes the production bundle.
 
 | Command | What it does |
 |---|---|
@@ -116,12 +116,12 @@ Backend commands work now; frontend commands appear when the frontend lands (Wee
 | `cd backend && uv run uvicorn app.main:app --reload` | run the API (needs `.env`, see `.env.example`) |
 | `cd backend && uv run alembic upgrade head` | apply database migrations |
 | `cd backend && uv run python scripts/export_openapi.py` | regenerate `contract/openapi.json` |
-| `cd frontend && npm run gen:api` | regenerate the typed API client (frontend, not built yet) |
-| `cd frontend && npm run dev` | run the frontend (not built yet) |
-| `cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test` | frontend checks (not built yet) |
+| `cd frontend && npm run gen:api` | regenerate the typed API client |
+| `cd frontend && npm run dev` | run the frontend |
+| `cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test` | frontend checks |
 
 ## Status
 
-Backend of Week 1 (tasks 2-7) is built: health, database, anonymous session, AI gateway, goals and roadmap API, OpenAPI contract.
-Not built yet: the frontend (tasks 8-12), CI and `.env.example` (task 1), real provider keys (`AI_MODELS`).
+Week 1 is built except the last frontend part. Backend (tasks 2-7): health, database, anonymous session, AI gateway, goals and roadmap API, OpenAPI contract. Frontend (tasks 8-10): skeleton with typed client, design tokens, goal form with session recovery.
+Not built yet: the skill map and cold-start waiting screen (tasks 11-12), a second AI provider key.
 Progress log: `PROGRESS.md`.

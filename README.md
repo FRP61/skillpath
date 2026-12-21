@@ -4,7 +4,7 @@ A game-like learning app for students: pick a goal, get a skill map, and learn i
 
 Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division.
 
-> **Status (Dec 19, 2026): the backend of week 1 is built, the frontend is next.**
+> **Status (Dec 19, 2026): the backend of week 1 and the first part of the frontend (client, design tokens, goal form) are built; the skill map is next.**
 > Planning documents were prepared before the event. All code is written during the official build window,
 > Dec 19, 2026 to Jan 18, 2027 (see the git history).
 
@@ -57,7 +57,7 @@ No code, videos or data from it are used here. AI tools are used for planning an
 
 ## How to run
 
-**What works now:** the backend API (anonymous session, AI gateway, goal to skill map). The frontend is not built yet.
+**What works now:** the backend API (anonymous session, AI gateway, goal to skill map). The frontend has the typed client, the design showcase at `/dev/ui` and the goal form; the skill map is not built yet.
 
 Neon shows a URL like `postgresql://...?sslmode=require`. Write it as `postgresql+asyncpg://...?ssl=require`
 (add `+asyncpg`, and `ssl` instead of `sslmode`), otherwise the app cannot connect.
