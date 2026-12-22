@@ -48,3 +48,22 @@ def test_words_of_the_description_and_generic_words_do_not_beat_the_name():
     )
 
     assert titles(found) == ["Gradient descent", "Matrices in machine vision"]
+
+
+def test_a_course_word_repeated_in_the_title_counts_once():
+    course = "Programming Methodology"
+    repeated = [candidate(f"Lecture {i} | {course}", course) for i in range(50)]
+
+    found = closest_candidates([*repeated, PYTHON], "Python Programming", "", 3)
+
+    assert found[0] is PYTHON
+
+
+def test_a_course_word_that_only_some_titles_have_still_counts():
+    course = "Linear Algebra"
+    about = candidate("Geometry of Linear Algebra", course)
+    others = [candidate(f"Quiz {i} review", course) for i in range(5)]
+
+    found = closest_candidates([*others, about], "Linear Algebra", "", 1)
+
+    assert found == [about]
