@@ -137,6 +137,6 @@ Backend and frontend commands work now. The frontend was tested with Node.js 22.
 
 ## Status
 
-Week 1 is built except the last frontend part. Backend (tasks 2-7): health, database, anonymous session, AI gateway, goals and roadmap API, OpenAPI contract. Frontend (tasks 8-10): skeleton with typed client, design tokens, goal form with session recovery.
-Not built yet: the skill map and cold-start waiting screen (tasks 11-12), a second AI provider key.
-Progress log: `PROGRESS.md`.
+Day 4 of 30. Working end to end: goal, AI skill map, video lesson from the whitelist, tutor with real timestamps, quiz with XP and streak, demo mode without AI, deployed API. Backend only (no screens yet): flashcards with spaced repetition, practice task with AI review, `GET /me/today`.
+Not built yet: frontend deploy and a pilot with real students (see `docs/PLAN_TO_SUBMIT.md`), screens for practice and review, the knowledge graph (cut first).
+Project review: `docs/REVIEW_2026-12-22.md`. Progress log: `PROGRESS.md`.

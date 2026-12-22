@@ -1,12 +1,12 @@
 # Project context and handoff
 
-Everything an agent needs to start working on SkillPath without the earlier conversations. Last updated: 15 Dec 2026.
+Everything an agent needs to start working on SkillPath without the earlier conversations. Last updated: 15 Dec 2026 (status line: 22 Dec).
 
 ## 1. Where things stand
 
 - **Hackathon:** Cosmo Hacks 2026, online, College+ division, team of 2. All rules: `docs/HACKATHON_RULES.md`.
 - **Build window:** 19 Dec 2026 18:00 Kyiv to 19 Jan 2027 00:00 Kyiv. Internal schedule: feature freeze 13 Jan, demo video 14–15 Jan, submit 16 Jan, 17 Jan is a reserve.
-- **Done so far:** idea, rules research, architecture, 30-day plan, week 1 implementation plan. **No product code exists.**
+- **Status (22 Dec):** the main path works end to end (goal, map, video lesson, tutor, quiz); see `README.md` (Progress and what is left) and `docs/PLAN_TO_SUBMIT.md`. This file was written on 15 Dec, so older sections below describe the start.
 - **GitHub:** <https://github.com/FRP61/skillpath>, public, created empty on 15 Dec.
   It contains only the planning docs, agent instructions and README, pushed on 15 Dec. Code starts after the kickoff.
 - **Devpost:** the team (one project, two members) is formed after the kickoff. Steps: `HACKATHON_RULES.md`, section 10.
