@@ -448,6 +448,36 @@
         "title": "LessonResponse",
         "type": "object"
       },
+      "NextSkill": {
+        "properties": {
+          "goal": {
+            "title": "Goal",
+            "type": "string"
+          },
+          "goal_id": {
+            "format": "uuid",
+            "title": "Goal Id",
+            "type": "string"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "goal_id",
+          "goal"
+        ],
+        "title": "NextSkill",
+        "type": "object"
+      },
       "ProgressResponse": {
         "properties": {
           "level": {
@@ -895,6 +925,34 @@
           "chosen_video_id"
         ],
         "title": "SuggestionsResponse",
+        "type": "object"
+      },
+      "TodayResponse": {
+        "properties": {
+          "due_cards": {
+            "title": "Due Cards",
+            "type": "integer"
+          },
+          "next_skill": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/NextSkill"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "progress": {
+            "$ref": "#/components/schemas/ProgressResponse"
+          }
+        },
+        "required": [
+          "progress",
+          "due_cards",
+          "next_skill"
+        ],
+        "title": "TodayResponse",
         "type": "object"
       },
       "TutorResponse": {
@@ -1415,6 +1473,84 @@
           }
         },
         "summary": "Get Progress"
+      }
+    },
+    "/me/today": {
+      "get": {
+        "description": "What to do now: progress, flashcards waiting and the next open skill, in one request.",
+        "operationId": "get_today_me_today_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "tz",
+            "required": false,
+            "schema": {
+              "default": "UTC",
+              "maxLength": 64,
+              "title": "Tz",
+              "type": "string"
+            }
+          },
+          {
+            "in": "cookie",
+            "name": "sid",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TodayResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "invalid_time_zone"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "session_required"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Today"
       }
     },
     "/quizzes/{quiz_id}/answer": {

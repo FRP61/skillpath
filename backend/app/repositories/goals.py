@@ -51,6 +51,21 @@ class GoalsRepo:
         )
         return await self.session.scalar(query)
 
+    async def next_open_skill(self, user_id: UUID) -> tuple[Skill, Goal] | None:
+        """The first open skill of the newest goal that has one."""
+        query = (
+            select(Skill, Goal)
+            .join(Goal, Goal.id == Skill.goal_id)
+            .join(UserSkill, UserSkill.skill_id == Skill.id)
+            .where(
+                Goal.user_id == user_id, UserSkill.user_id == user_id, UserSkill.status == "open"
+            )
+            .order_by(Goal.created_at.desc(), Goal.id, Skill.position)
+            .limit(1)
+        )
+        row = (await self.session.execute(query)).first()
+        return (row[0], row[1]) if row else None
+
     async def find_recent(
         self, user_id: UUID, text: str, level: str, within_seconds: int
     ) -> Goal | None:

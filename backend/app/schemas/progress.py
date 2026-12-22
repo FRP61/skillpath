@@ -20,9 +20,22 @@ class AnswerResponse(BaseModel):
     unlocked_skill_ids: list[UUID]
 
 
+class NextSkill(BaseModel):
+    id: UUID
+    name: str
+    goal_id: UUID
+    goal: str
+
+
 class ProgressResponse(BaseModel):
     xp: int
     level: int
     xp_into_level: int
     xp_for_next_level: int
     streak_days: int
+
+
+class TodayResponse(BaseModel):
+    progress: ProgressResponse
+    due_cards: int  # flashcards that are new or due for review
+    next_skill: NextSkill | None  # where to continue; none while no skill is open
