@@ -1,0 +1,6537 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.455 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.455 --> 00:00:03.928 align:middle line:90%
+[RUSTLING]
+
+00:00:03.928 --> 00:00:04.910 align:middle line:90%
+[CLICKING]
+
+00:00:04.910 --> 00:00:12.275 align:middle line:90%
+
+
+00:00:12.275 --> 00:00:14.150 align:middle line:90%
+BERTHOLD HORN: OK, let's start.
+
+00:00:14.150 --> 00:00:21.170 align:middle line:84%
+This should be a fun diversion
+from other things we're doing.
+
+00:00:21.170 --> 00:00:27.340 align:middle line:84%
+We'll develop methods that
+are useful in photogrammetry
+
+00:00:27.340 --> 00:00:34.270 align:middle line:84%
+and robotics, in particular,
+dealing with rotation,
+
+00:00:34.270 --> 00:00:40.220 align:middle line:84%
+which has some
+strange properties.
+
+00:00:40.220 --> 00:00:45.280 align:middle line:84%
+So for example, in the
+case of translation,
+
+00:00:45.280 --> 00:00:46.690 align:middle line:90%
+things are commutative.
+
+00:00:46.690 --> 00:00:51.310 align:middle line:84%
+If I go 5 meters in
+x and 10 meters in y,
+
+00:00:51.310 --> 00:00:55.960 align:middle line:84%
+I end up in the same place
+as if I go 10 meters in y
+
+00:00:55.960 --> 00:00:59.350 align:middle line:90%
+and 5 meters in x.
+
+00:00:59.350 --> 00:01:01.480 align:middle line:84%
+This is not the
+case with rotation.
+
+00:01:01.480 --> 00:01:06.490 align:middle line:84%
+And to illustrate, I suppose
+that this is the x-axis
+
+00:01:06.490 --> 00:01:08.390 align:middle line:90%
+and this is the y-axis.
+
+00:01:08.390 --> 00:01:12.955 align:middle line:84%
+So I'm going to take
+this eraser and rotate
+
+00:01:12.955 --> 00:01:17.170 align:middle line:84%
+it 90 degrees about
+the x-axis like that
+
+00:01:17.170 --> 00:01:19.720 align:middle line:84%
+and then 90 degrees
+about the y-axis.
+
+00:01:19.720 --> 00:01:21.700 align:middle line:90%
+And I end up there.
+
+00:01:21.700 --> 00:01:24.370 align:middle line:84%
+And I take the
+equivalent eraser.
+
+00:01:24.370 --> 00:01:28.480 align:middle line:84%
+And I rotate it 90
+degrees about the y-axis
+
+00:01:28.480 --> 00:01:31.490 align:middle line:84%
+and then 90 degrees
+about the x-axis.
+
+00:01:31.490 --> 00:01:32.860 align:middle line:90%
+And I'm there.
+
+00:01:32.860 --> 00:01:35.650 align:middle line:90%
+So fortunately, that worked.
+
+00:01:35.650 --> 00:01:37.490 align:middle line:90%
+So they're not the same.
+
+00:01:37.490 --> 00:01:39.020 align:middle line:90%
+And so it's not commutative.
+
+00:01:39.020 --> 00:01:42.350 align:middle line:84%
+So it's a little bit more
+difficult to deal with,
+
+00:01:42.350 --> 00:01:45.610 align:middle line:84%
+particularly when it comes
+to least squares problems
+
+00:01:45.610 --> 00:01:51.460 align:middle line:84%
+and fitting of data
+to observations.
+
+00:01:51.460 --> 00:01:54.490 align:middle line:84%
+So here is an
+outline of what we're
+
+00:01:54.490 --> 00:01:58.540 align:middle line:90%
+going to be talking about--
+
+00:01:58.540 --> 00:02:01.960 align:middle line:84%
+properties of rotation,
+different representation
+
+00:02:01.960 --> 00:02:04.990 align:middle line:84%
+for rotations,
+and in particular,
+
+00:02:04.990 --> 00:02:06.610 align:middle line:84%
+the one we're going
+to pick, which
+
+00:02:06.610 --> 00:02:11.440 align:middle line:90%
+is Hamilton's quaternions.
+
+00:02:11.440 --> 00:02:15.070 align:middle line:90%
+And they are more general.
+
+00:02:15.070 --> 00:02:18.130 align:middle line:84%
+But if we restrict attention
+to unit quaternions,
+
+00:02:18.130 --> 00:02:23.000 align:middle line:84%
+they map directly onto
+rotations in 3 space.
+
+00:02:23.000 --> 00:02:25.920 align:middle line:84%
+They allow us to talk
+about a space of rotation.
+
+00:02:25.920 --> 00:02:28.910 align:middle line:84%
+So for translation,
+obviously, 3 space
+
+00:02:28.910 --> 00:02:31.250 align:middle line:90%
+is our space of translations.
+
+00:02:31.250 --> 00:02:34.490 align:middle line:84%
+And if we do some
+optimization, that's
+
+00:02:34.490 --> 00:02:36.140 align:middle line:90%
+the space we're searching in.
+
+00:02:36.140 --> 00:02:38.090 align:middle line:90%
+That's the space we tessellate.
+
+00:02:38.090 --> 00:02:42.860 align:middle line:84%
+That's the space where
+we get our answers,
+
+00:02:42.860 --> 00:02:47.090 align:middle line:84%
+whereas it's not so
+obvious with rotation.
+
+00:02:47.090 --> 00:02:50.120 align:middle line:84%
+Say you want to take
+an average of force
+
+00:02:50.120 --> 00:02:55.220 align:middle line:84%
+on a seat belt over all
+possible orientations of a car.
+
+00:02:55.220 --> 00:02:58.510 align:middle line:84%
+That's something that, if it was
+translation, it'd be trivial.
+
+00:02:58.510 --> 00:03:00.740 align:middle line:84%
+You just integrate
+over some volume
+
+00:03:00.740 --> 00:03:02.780 align:middle line:90%
+of space, divide by its volume.
+
+00:03:02.780 --> 00:03:03.870 align:middle line:90%
+And you're done.
+
+00:03:03.870 --> 00:03:07.100 align:middle line:84%
+So that's something
+we'll be able to do.
+
+00:03:07.100 --> 00:03:10.640 align:middle line:84%
+Applications are, for us,
+mostly in photogrammetry,
+
+00:03:10.640 --> 00:03:16.310 align:middle line:84%
+although they're very important
+in robotics and graphics
+
+00:03:16.310 --> 00:03:19.940 align:middle line:90%
+and control of spacecraft.
+
+00:03:19.940 --> 00:03:22.760 align:middle line:84%
+So we'll talk
+about some of that.
+
+00:03:22.760 --> 00:03:25.190 align:middle line:84%
+And in particular,
+using this, we
+
+00:03:25.190 --> 00:03:27.320 align:middle line:84%
+are going to develop
+a closed-form solution
+
+00:03:27.320 --> 00:03:31.940 align:middle line:84%
+to the problem that we started
+talking about last time, which
+
+00:03:31.940 --> 00:03:35.690 align:middle line:84%
+is either measurements in
+two different coordinate
+
+00:03:35.690 --> 00:03:39.350 align:middle line:84%
+system of the same object
+or measurements in one
+
+00:03:39.350 --> 00:03:43.280 align:middle line:84%
+coordinate system of two objects
+or one object that moved.
+
+00:03:43.280 --> 00:03:46.400 align:middle line:84%
+So and just for fun
+at the end, we'll
+
+00:03:46.400 --> 00:03:52.235 align:middle line:84%
+briefly talk about division
+algebras and space-time.
+
+00:03:52.235 --> 00:03:55.480 align:middle line:90%
+
+
+00:03:55.480 --> 00:03:57.390 align:middle line:84%
+And so here are
+some of the things
+
+00:03:57.390 --> 00:04:01.320 align:middle line:84%
+I mentioned, where we need
+to have a good representation
+
+00:04:01.320 --> 00:04:03.450 align:middle line:90%
+for rotation--
+
+00:04:03.450 --> 00:04:06.390 align:middle line:84%
+obviously, in machine
+vision, for recognition,
+
+00:04:06.390 --> 00:04:08.880 align:middle line:84%
+and for determining the
+orientation of an object
+
+00:04:08.880 --> 00:04:15.390 align:middle line:84%
+in space, for the robot arm to,
+and so on-- so down to protein
+
+00:04:15.390 --> 00:04:18.029 align:middle line:90%
+folding, cryo--
+
+00:04:18.029 --> 00:04:20.850 align:middle line:90%
+electron microscopy.
+
+00:04:20.850 --> 00:04:24.000 align:middle line:84%
+We all need a good
+representation for rotation
+
+00:04:24.000 --> 00:04:24.880 align:middle line:90%
+there.
+
+00:04:24.880 --> 00:04:30.290 align:middle line:84%
+And in particular, with
+robotic situations,
+
+00:04:30.290 --> 00:04:33.020 align:middle line:84%
+we're dealing with
+motions in space--
+
+00:04:33.020 --> 00:04:37.280 align:middle line:84%
+Euclidean emotions, which can
+be decomposed into translations
+
+00:04:37.280 --> 00:04:38.570 align:middle line:90%
+and rotations.
+
+00:04:38.570 --> 00:04:40.910 align:middle line:84%
+And the Euclidean
+motions have the property
+
+00:04:40.910 --> 00:04:43.670 align:middle line:84%
+that they preserve
+distances between points.
+
+00:04:43.670 --> 00:04:46.250 align:middle line:84%
+They preserve angles
+between lines.
+
+00:04:46.250 --> 00:04:49.785 align:middle line:84%
+And they preserve handedness,
+which sometimes we forget.
+
+00:04:49.785 --> 00:04:51.410 align:middle line:84%
+But if we don't put
+that in, then we're
+
+00:04:51.410 --> 00:04:54.170 align:middle line:90%
+going to get reflections.
+
+00:04:54.170 --> 00:04:58.760 align:middle line:84%
+As you know, most of the
+biologically important
+
+00:04:58.760 --> 00:05:02.240 align:middle line:84%
+chemicals exist in
+one particular form.
+
+00:05:02.240 --> 00:05:04.500 align:middle line:84%
+The mirror image
+form doesn't work.
+
+00:05:04.500 --> 00:05:10.250 align:middle line:84%
+And so it's kind of important
+to preserve handedness.
+
+00:05:10.250 --> 00:05:13.160 align:middle line:84%
+Put together, those mean that
+we preserve dot-products.
+
+00:05:13.160 --> 00:05:15.380 align:middle line:90%
+And we preserve triple products.
+
+00:05:15.380 --> 00:05:19.310 align:middle line:84%
+And we're leaving out, by
+doing this, transformations
+
+00:05:19.310 --> 00:05:21.440 align:middle line:84%
+of free space that
+would otherwise
+
+00:05:21.440 --> 00:05:25.610 align:middle line:84%
+be perfectly reasonable, such
+as reflections and skewing
+
+00:05:25.610 --> 00:05:26.540 align:middle line:90%
+and scaling.
+
+00:05:26.540 --> 00:05:28.700 align:middle line:84%
+We'll talk a little
+bit about scaling.
+
+00:05:28.700 --> 00:05:32.450 align:middle line:84%
+But mostly, for the
+moment, we'll leave it out.
+
+00:05:32.450 --> 00:05:36.770 align:middle line:84%
+So rotations, first
+Euler's theorem--
+
+00:05:36.770 --> 00:05:40.940 align:middle line:84%
+any rotation of a rigid object
+has the property that there
+
+00:05:40.940 --> 00:05:43.380 align:middle line:90%
+is a line that is not changed.
+
+00:05:43.380 --> 00:05:46.020 align:middle line:90%
+That's the axis.
+
+00:05:46.020 --> 00:05:49.030 align:middle line:84%
+Then there's the
+parallel axis theorem,
+
+00:05:49.030 --> 00:05:54.070 align:middle line:84%
+which says that any
+rotation about any axis
+
+00:05:54.070 --> 00:05:57.010 align:middle line:84%
+is equivalent to a
+rotation about an axis
+
+00:05:57.010 --> 00:06:00.590 align:middle line:84%
+through the origin
+plus a translation.
+
+00:06:00.590 --> 00:06:03.130 align:middle line:84%
+So for us, it's going
+to be very convenient
+
+00:06:03.130 --> 00:06:05.680 align:middle line:84%
+to separate translation
+and rotation this way
+
+00:06:05.680 --> 00:06:08.260 align:middle line:84%
+that when we talk about
+rotation, that we're
+
+00:06:08.260 --> 00:06:09.220 align:middle line:90%
+trying to recover--
+
+00:06:09.220 --> 00:06:11.620 align:middle line:84%
+we're just going to talk
+about rotation about an axis
+
+00:06:11.620 --> 00:06:14.380 align:middle line:84%
+through the origin, because
+we deal with the translation
+
+00:06:14.380 --> 00:06:15.190 align:middle line:90%
+separately.
+
+00:06:15.190 --> 00:06:20.150 align:middle line:84%
+And because of the parallel
+axis theorem, we can do that.
+
+00:06:20.150 --> 00:06:24.130 align:middle line:84%
+Then if we figure out
+how a sphere rotates,
+
+00:06:24.130 --> 00:06:26.740 align:middle line:84%
+we've basically figured
+out how everything
+
+00:06:26.740 --> 00:06:29.313 align:middle line:90%
+rotates, because we can--
+
+00:06:29.313 --> 00:06:30.730 align:middle line:84%
+and that sort of
+simplifies thing.
+
+00:06:30.730 --> 00:06:34.090 align:middle line:84%
+We can just think of a
+sphere rotating in space
+
+00:06:34.090 --> 00:06:36.610 align:middle line:84%
+and all the possible
+ways that can happen.
+
+00:06:36.610 --> 00:06:42.040 align:middle line:84%
+And that, then, corresponds
+to rotation of space.
+
+00:06:42.040 --> 00:06:45.850 align:middle line:84%
+When we talk about attitude,
+we basically mean orientation.
+
+00:06:45.850 --> 00:06:48.680 align:middle line:84%
+We mean orientation
+relative to some standard.
+
+00:06:48.680 --> 00:06:51.700 align:middle line:84%
+So for example, we
+might have models
+
+00:06:51.700 --> 00:06:54.130 align:middle line:84%
+as we had when we're
+talking about the patents,
+
+00:06:54.130 --> 00:06:55.750 align:middle line:90%
+except now in 3D.
+
+00:06:55.750 --> 00:06:58.970 align:middle line:84%
+And they'll be in some
+preferred coordinate system.
+
+00:06:58.970 --> 00:07:02.720 align:middle line:84%
+And when we talk about
+locating that object,
+
+00:07:02.720 --> 00:07:05.080 align:middle line:84%
+we're talking about finding
+its position in space
+
+00:07:05.080 --> 00:07:08.080 align:middle line:84%
+and finding its rotation
+relative to that reference
+
+00:07:08.080 --> 00:07:09.250 align:middle line:90%
+rotation.
+
+00:07:09.250 --> 00:07:13.900 align:middle line:84%
+So by the way, this is
+going to be on Stellar,
+
+00:07:13.900 --> 00:07:15.730 align:middle line:90%
+this whole presentation.
+
+00:07:15.730 --> 00:07:19.000 align:middle line:84%
+Then there's a
+four-page blurb that
+
+00:07:19.000 --> 00:07:22.660 align:middle line:84%
+summarizes everything you want
+to know about quaternions.
+
+00:07:22.660 --> 00:07:24.610 align:middle line:90%
+Or maybe not.
+
+00:07:24.610 --> 00:07:28.690 align:middle line:84%
+Maybe everything you
+need for this course.
+
+00:07:28.690 --> 00:07:29.720 align:middle line:90%
+Degrees of freedom.
+
+00:07:29.720 --> 00:07:31.420 align:middle line:84%
+So we talked about
+this last time,
+
+00:07:31.420 --> 00:07:35.140 align:middle line:84%
+that there happened to be 3
+degrees of freedom to rotation,
+
+00:07:35.140 --> 00:07:38.650 align:middle line:84%
+and that can be
+slightly confusing.
+
+00:07:38.650 --> 00:07:41.020 align:middle line:84%
+What's interesting is
+that rotational velocity
+
+00:07:41.020 --> 00:07:43.150 align:middle line:90%
+is much easier.
+
+00:07:43.150 --> 00:07:46.090 align:middle line:84%
+Angular velocity-- all
+we need is a vector
+
+00:07:46.090 --> 00:07:50.180 align:middle line:84%
+that gives us the
+axis and a rate,
+
+00:07:50.180 --> 00:07:51.800 align:middle line:90%
+so many radians per second.
+
+00:07:51.800 --> 00:07:54.760 align:middle line:84%
+And if we take the axis and
+multiply it by the rate,
+
+00:07:54.760 --> 00:07:56.200 align:middle line:90%
+we have a 3 vector.
+
+00:07:56.200 --> 00:08:00.170 align:middle line:84%
+And those 3 vectors add,
+just like translations.
+
+00:08:00.170 --> 00:08:04.540 align:middle line:84%
+So if you're spinning around the
+x-axis at 1 radian per second,
+
+00:08:04.540 --> 00:08:07.390 align:middle line:84%
+you're spinning about the
+y-axis at 1 radian per second,
+
+00:08:07.390 --> 00:08:11.570 align:middle line:84%
+then you're spinning
+about the 1, 1, 0 axis.
+
+00:08:11.570 --> 00:08:15.220 align:middle line:84%
+So it's very easy to
+just add these up.
+
+00:08:15.220 --> 00:08:18.000 align:middle line:90%
+And of course, that can change.
+
+00:08:18.000 --> 00:08:19.420 align:middle line:84%
+So now, you've
+moved a little bit.
+
+00:08:19.420 --> 00:08:22.260 align:middle line:84%
+And the next time instance,
+the axis will be different,
+
+00:08:22.260 --> 00:08:25.420 align:middle line:84%
+So but instantaneously,
+rotational velocity
+
+00:08:25.420 --> 00:08:26.920 align:middle line:90%
+is very easy.
+
+00:08:26.920 --> 00:08:31.660 align:middle line:84%
+And this, for those of you
+who know about these things,
+
+00:08:31.660 --> 00:08:35.890 align:middle line:84%
+corresponds to the Lie
+algebra versus the Lie group.
+
+00:08:35.890 --> 00:08:39.820 align:middle line:84%
+The rotational velocities
+or the Lie algebra.
+
+00:08:39.820 --> 00:08:42.460 align:middle line:84%
+It has all the nice
+properties of an algebra.
+
+00:08:42.460 --> 00:08:46.180 align:middle line:84%
+The rotations, which are sort
+of the integral of that, don't.
+
+00:08:46.180 --> 00:08:48.940 align:middle line:84%
+They don't have quite
+those nice properties.
+
+00:08:48.940 --> 00:08:52.030 align:middle line:84%
+Poisson's formula tells
+you what the velocity
+
+00:08:52.030 --> 00:08:57.760 align:middle line:84%
+is of some point when there's
+a known rotational velocity--
+
+00:08:57.760 --> 00:08:59.150 align:middle line:90%
+right-- rotational velocity.
+
+00:08:59.150 --> 00:09:03.790 align:middle line:84%
+So omega is that
+vector, the axis
+
+00:09:03.790 --> 00:09:06.130 align:middle line:84%
+of which is the axis of--
+the direction of which
+
+00:09:06.130 --> 00:09:07.840 align:middle line:90%
+is the axis of rotation.
+
+00:09:07.840 --> 00:09:10.960 align:middle line:84%
+And the magnitude of it
+is the rate of rotation.
+
+00:09:10.960 --> 00:09:13.150 align:middle line:84%
+And then if we
+have some point, r,
+
+00:09:13.150 --> 00:09:15.640 align:middle line:84%
+we just take that cross
+product to figure out
+
+00:09:15.640 --> 00:09:16.900 align:middle line:90%
+what the velocity is.
+
+00:09:16.900 --> 00:09:20.500 align:middle line:84%
+And obviously, it's going
+to be perpendicular to r.
+
+00:09:20.500 --> 00:09:22.630 align:middle line:84%
+And it's going to be
+perpendicular to omega.
+
+00:09:22.630 --> 00:09:27.970 align:middle line:84%
+And you can get its direction
+by using the right-hand rule.
+
+00:09:27.970 --> 00:09:30.360 align:middle line:84%
+So rotational
+velocity is simpler.
+
+00:09:30.360 --> 00:09:32.220 align:middle line:90%
+They add.
+
+00:09:32.220 --> 00:09:33.670 align:middle line:90%
+And we just saw finite.
+
+00:09:33.670 --> 00:09:35.760 align:middle line:90%
+Finite rotations don't commute.
+
+00:09:35.760 --> 00:09:37.620 align:middle line:84%
+And we talked last
+time about how
+
+00:09:37.620 --> 00:09:42.690 align:middle line:84%
+they're n times n minus 1
+over 2 degrees of freedom.
+
+00:09:42.690 --> 00:09:45.930 align:middle line:84%
+And for n equals 3, that
+happens to give you 3.
+
+00:09:45.930 --> 00:09:49.500 align:middle line:84%
+So often we talk about
+rotation about axes
+
+00:09:49.500 --> 00:09:52.470 align:middle line:84%
+like I just did-- rotation
+about the x-axis, rotation
+
+00:09:52.470 --> 00:09:53.860 align:middle line:90%
+about the y-axis.
+
+00:09:53.860 --> 00:09:58.530 align:middle line:84%
+And if you follow
+that view, then you
+
+00:09:58.530 --> 00:10:00.450 align:middle line:84%
+might think that
+in n dimensions,
+
+00:10:00.450 --> 00:10:03.210 align:middle line:90%
+rotation is n dimensional.
+
+00:10:03.210 --> 00:10:06.600 align:middle line:84%
+And therefore, it is better
+to think about rotation
+
+00:10:06.600 --> 00:10:09.210 align:middle line:84%
+as rotation preserving
+certain planes.
+
+00:10:09.210 --> 00:10:13.260 align:middle line:84%
+So for example, we can
+preserve the xy plane.
+
+00:10:13.260 --> 00:10:17.430 align:middle line:84%
+We can rotate in such a way that
+the xy plane is not changed.
+
+00:10:17.430 --> 00:10:22.200 align:middle line:84%
+Things in the xy plane are moved
+into xy plane somewhere else--
+
+00:10:22.200 --> 00:10:25.140 align:middle line:90%
+yz plane and zx plane--
+
+00:10:25.140 --> 00:10:26.220 align:middle line:90%
+also, 3.
+
+00:10:26.220 --> 00:10:30.210 align:middle line:84%
+But that one works,
+because in 2D, we only
+
+00:10:30.210 --> 00:10:32.430 align:middle line:84%
+have the xy plane,
+1 degree of freedom.
+
+00:10:32.430 --> 00:10:36.540 align:middle line:84%
+And in 4D, we have
+six combinations.
+
+00:10:36.540 --> 00:10:40.185 align:middle line:84%
+And that's the number of degrees
+of freedom of rotation in 4D.
+
+00:10:40.185 --> 00:10:46.360 align:middle line:90%
+
+
+00:10:46.360 --> 00:10:50.920 align:middle line:84%
+So before we go further,
+here's an interesting thing
+
+00:10:50.920 --> 00:10:52.120 align:middle line:90%
+that we will exploit.
+
+00:10:52.120 --> 00:10:57.800 align:middle line:84%
+And also, it's a kind of
+preview of a method we'll use,
+
+00:10:57.800 --> 00:11:01.010 align:middle line:90%
+which is cross products.
+
+00:11:01.010 --> 00:11:03.650 align:middle line:84%
+Cross products, as I mentioned,
+are kind of confusing,
+
+00:11:03.650 --> 00:11:06.380 align:middle line:84%
+because you take the
+product of two vectors.
+
+00:11:06.380 --> 00:11:10.160 align:middle line:84%
+And you get another vector,
+which isn't quite right.
+
+00:11:10.160 --> 00:11:13.740 align:middle line:84%
+But it happens to have
+3 degrees of freedom.
+
+00:11:13.740 --> 00:11:15.720 align:middle line:90%
+So we represent it as a vector.
+
+00:11:15.720 --> 00:11:19.190 align:middle line:90%
+And again, that's a coincidence.
+
+00:11:19.190 --> 00:11:20.240 align:middle line:90%
+What is it?
+
+00:11:20.240 --> 00:11:23.510 align:middle line:84%
+Well, it's perpendicular to the
+two vectors you started with.
+
+00:11:23.510 --> 00:11:29.870 align:middle line:84%
+And so in higher dimensional
+space, if you take--
+
+00:11:29.870 --> 00:11:31.820 align:middle line:84%
+if you say, what
+are the things that
+
+00:11:31.820 --> 00:11:34.040 align:middle line:84%
+are perpendicular to
+two vectors, well,
+
+00:11:34.040 --> 00:11:35.480 align:middle line:84%
+they're not going
+to be a vector.
+
+00:11:35.480 --> 00:11:37.560 align:middle line:84%
+There's going to be
+a whole subspace.
+
+00:11:37.560 --> 00:11:40.310 align:middle line:84%
+So the generalization
+of a cross product
+
+00:11:40.310 --> 00:11:43.040 align:middle line:84%
+would be something
+more complicated.
+
+00:11:43.040 --> 00:11:46.490 align:middle line:84%
+Like, one way to generalize
+it in an n-dimensional space,
+
+00:11:46.490 --> 00:11:48.980 align:middle line:84%
+is it's that vector
+that's perpendicular to n
+
+00:11:48.980 --> 00:11:50.630 align:middle line:90%
+minus 1 other vectors.
+
+00:11:50.630 --> 00:11:52.970 align:middle line:84%
+Well, here, n minus
+1 happens to be 2.
+
+00:11:52.970 --> 00:11:56.300 align:middle line:84%
+So that's the way we
+get our cross product.
+
+00:11:56.300 --> 00:11:59.330 align:middle line:84%
+And it's actually
+very convenient
+
+00:11:59.330 --> 00:12:03.230 align:middle line:84%
+for certain operations,
+particularly, matrix vector
+
+00:12:03.230 --> 00:12:05.870 align:middle line:84%
+operations, to represent
+the cross product
+
+00:12:05.870 --> 00:12:12.070 align:middle line:84%
+in this way, where we take
+the skew-symmetric matrix.
+
+00:12:12.070 --> 00:12:15.700 align:middle line:84%
+And we can represent A
+cross B by multiplying
+
+00:12:15.700 --> 00:12:19.180 align:middle line:90%
+that skew-symmetric matrix by B.
+
+00:12:19.180 --> 00:12:21.370 align:middle line:84%
+And it has the right
+degrees of freedom,
+
+00:12:21.370 --> 00:12:24.650 align:middle line:84%
+right, because A has
+3 degrees of freedom.
+
+00:12:24.650 --> 00:12:27.400 align:middle line:84%
+A skew-symmetric matrix
+has 0 on the diagonal.
+
+00:12:27.400 --> 00:12:30.370 align:middle line:84%
+And the off-diagonal
+is symmetric.
+
+00:12:30.370 --> 00:12:32.990 align:middle line:84%
+So you again have 3
+degrees of freedom.
+
+00:12:32.990 --> 00:12:37.220 align:middle line:84%
+So that seems like a
+reasonable isomorphism.
+
+00:12:37.220 --> 00:12:41.440 align:middle line:84%
+And then once you've
+done that, you've
+
+00:12:41.440 --> 00:12:43.762 align:middle line:84%
+gotten rid of this weird
+thing, the cross product.
+
+00:12:43.762 --> 00:12:45.220 align:middle line:84%
+And you have
+something that you can
+
+00:12:45.220 --> 00:12:50.050 align:middle line:84%
+manipulate in combination with
+other vectors and matrices.
+
+00:12:50.050 --> 00:12:54.370 align:middle line:84%
+Now, of course, why did we
+pick A to expand as the matrix?
+
+00:12:54.370 --> 00:12:56.530 align:middle line:84%
+We could equally
+well have picked B
+
+00:12:56.530 --> 00:12:59.920 align:middle line:84%
+and have written it
+this way, equally valid.
+
+00:12:59.920 --> 00:13:06.160 align:middle line:84%
+And you'll notice this matrix is
+a transpose or negated version
+
+00:13:06.160 --> 00:13:07.870 align:middle line:90%
+of that matrix.
+
+00:13:07.870 --> 00:13:10.270 align:middle line:90%
+So the matrix for B--
+
+00:13:10.270 --> 00:13:11.590 align:middle line:90%
+so it's order dependent.
+
+00:13:11.590 --> 00:13:16.000 align:middle line:84%
+And we know that, because
+cross products don't commute.
+
+00:13:16.000 --> 00:13:20.200 align:middle line:84%
+So there are loads
+of representations
+
+00:13:20.200 --> 00:13:22.700 align:middle line:84%
+for rotation, which tells
+you that there's a problem.
+
+00:13:22.700 --> 00:13:26.530 align:middle line:84%
+With translation, we just
+have xyz, be done with it.
+
+00:13:26.530 --> 00:13:32.510 align:middle line:84%
+So one notation that's very
+useful is axis and angle.
+
+00:13:32.510 --> 00:13:36.340 align:middle line:84%
+So we have an axis, which can
+be given as a unit vector.
+
+00:13:36.340 --> 00:13:40.780 align:middle line:84%
+And we have a number of degrees
+that we rotate or radians
+
+00:13:40.780 --> 00:13:41.980 align:middle line:90%
+that we rotate through.
+
+00:13:41.980 --> 00:13:45.220 align:middle line:84%
+So that's 3 degrees of freedom,
+because the unit vector only
+
+00:13:45.220 --> 00:13:48.760 align:middle line:84%
+has 2, and plus the
+angle gives us 3.
+
+00:13:48.760 --> 00:13:53.950 align:middle line:84%
+Now, sometimes we can derive
+other notations from that.
+
+00:13:53.950 --> 00:13:56.110 align:middle line:84%
+One of them is the
+Gibbs vector, which
+
+00:13:56.110 --> 00:13:59.890 align:middle line:84%
+tries to combine those
+two into a single thing.
+
+00:13:59.890 --> 00:14:02.500 align:middle line:84%
+So this is sort of
+inconvenient in a way,
+
+00:14:02.500 --> 00:14:04.750 align:middle line:84%
+because you've got
+a 3 vector, which
+
+00:14:04.750 --> 00:14:06.040 align:middle line:90%
+happens to be a unit vector.
+
+00:14:06.040 --> 00:14:07.940 align:middle line:90%
+And then you have this thing.
+
+00:14:07.940 --> 00:14:11.530 align:middle line:84%
+So the Gibbs vector
+is a vector--
+
+00:14:11.530 --> 00:14:15.190 align:middle line:84%
+and it turns out that you don't
+want to just multiply by theta.
+
+00:14:15.190 --> 00:14:19.480 align:middle line:84%
+That doesn't give you a
+nice algebraic properties.
+
+00:14:19.480 --> 00:14:23.590 align:middle line:84%
+It's much better-- plus
+theta wraps around 2 pi.
+
+00:14:23.590 --> 00:14:26.620 align:middle line:84%
+So that doesn't really
+make much sense anyway.
+
+00:14:26.620 --> 00:14:30.280 align:middle line:84%
+And Gibbs found out that you
+can get some useful properties
+
+00:14:30.280 --> 00:14:32.560 align:middle line:90%
+by taking tan theta over 2.
+
+00:14:32.560 --> 00:14:33.670 align:middle line:90%
+So now, you have a vector.
+
+00:14:33.670 --> 00:14:34.990 align:middle line:90%
+It's no longer a unit vector.
+
+00:14:34.990 --> 00:14:36.430 align:middle line:90%
+So it has three components.
+
+00:14:36.430 --> 00:14:39.490 align:middle line:84%
+So it has the right number
+of degrees of freedom.
+
+00:14:39.490 --> 00:14:42.790 align:middle line:84%
+Only bad thing is
+it blows up at theta
+
+00:14:42.790 --> 00:14:47.590 align:middle line:84%
+equals pi, right, because
+10 of pi over 2 is infinite.
+
+00:14:47.590 --> 00:14:49.550 align:middle line:90%
+And theta over pi--
+
+00:14:49.550 --> 00:14:51.430 align:middle line:90%
+so is that a problem?
+
+00:14:51.430 --> 00:14:53.380 align:middle line:84%
+Well, rotating
+through 180 degrees,
+
+00:14:53.380 --> 00:14:55.520 align:middle line:84%
+that's a perfectly
+reasonable thing to do.
+
+00:14:55.520 --> 00:14:57.820 align:middle line:84%
+So it's not like we
+want to exclude that,
+
+00:14:57.820 --> 00:15:00.560 align:middle line:84%
+because it's not a
+reasonable thing to do.
+
+00:15:00.560 --> 00:15:02.030 align:middle line:90%
+So that is a problem.
+
+00:15:02.030 --> 00:15:05.380 align:middle line:84%
+And it's very similar
+to y equals mx plus c
+
+00:15:05.380 --> 00:15:08.710 align:middle line:84%
+when the line happens to be
+perpendicular up, parallel
+
+00:15:08.710 --> 00:15:10.720 align:middle line:90%
+to the y-axis.
+
+00:15:10.720 --> 00:15:13.700 align:middle line:90%
+Then we have Euler angles.
+
+00:15:13.700 --> 00:15:19.780 align:middle line:84%
+And there's a classic text in
+mechanical engineering by Gold
+
+00:15:19.780 --> 00:15:21.790 align:middle line:84%
+which explains
+about Euler angles.
+
+00:15:21.790 --> 00:15:23.770 align:middle line:90%
+Basically, you rotate about x.
+
+00:15:23.770 --> 00:15:24.810 align:middle line:90%
+You rotate about y.
+
+00:15:24.810 --> 00:15:26.890 align:middle line:90%
+You rotate about z.
+
+00:15:26.890 --> 00:15:30.310 align:middle line:84%
+If you're in an airplane,
+you have roll, which
+
+00:15:30.310 --> 00:15:32.470 align:middle line:90%
+is rotation about the axis--
+
+00:15:32.470 --> 00:15:34.810 align:middle line:90%
+length-long axis of the plane.
+
+00:15:34.810 --> 00:15:39.740 align:middle line:84%
+Then you have pitch,
+which is going up or down.
+
+00:15:39.740 --> 00:15:42.250 align:middle line:84%
+And then you have yaw, which
+is going left and right.
+
+00:15:42.250 --> 00:15:46.070 align:middle line:84%
+So it's very convenient
+to think about that.
+
+00:15:46.070 --> 00:15:49.660 align:middle line:84%
+But as you know, the result
+will depend on the order.
+
+00:15:49.660 --> 00:15:53.740 align:middle line:84%
+So yeah, if you have very small
+angles of roll, pitch, and yaw,
+
+00:15:53.740 --> 00:15:56.620 align:middle line:84%
+which is a comfortable
+airplane flight,
+
+00:15:56.620 --> 00:15:58.360 align:middle line:84%
+it probably doesn't
+matter a lot,
+
+00:15:58.360 --> 00:16:02.890 align:middle line:84%
+because you get pretty much the
+same result if you compose them
+
+00:16:02.890 --> 00:16:03.920 align:middle line:90%
+in different orders.
+
+00:16:03.920 --> 00:16:08.200 align:middle line:84%
+But if you have large
+angles, like 90 degrees,
+
+00:16:08.200 --> 00:16:10.850 align:middle line:84%
+it's definitely
+not going to work.
+
+00:16:10.850 --> 00:16:13.600 align:middle line:84%
+So that means if you
+define Euler angles,
+
+00:16:13.600 --> 00:16:15.080 align:middle line:90%
+you've got to do several things.
+
+00:16:15.080 --> 00:16:19.030 align:middle line:84%
+One of them is you have to
+define the order of operations.
+
+00:16:19.030 --> 00:16:21.640 align:middle line:84%
+Does the x-axis come
+first and so on--
+
+00:16:21.640 --> 00:16:24.490 align:middle line:84%
+plus other rotations
+about the new
+
+00:16:24.490 --> 00:16:29.720 align:middle line:84%
+axes after you rotate or
+about the original axes.
+
+00:16:29.720 --> 00:16:32.270 align:middle line:84%
+Anyway, as a result of
+this, as Gould points out,
+
+00:16:32.270 --> 00:16:35.040 align:middle line:84%
+there 24 different
+definitions for Euler angle.
+
+00:16:35.040 --> 00:16:38.300 align:middle line:84%
+And there hasn't been an
+international meeting to say,
+
+00:16:38.300 --> 00:16:40.580 align:middle line:90%
+thou shalt use this one.
+
+00:16:40.580 --> 00:16:43.010 align:middle line:90%
+So it's pretty confusing.
+
+00:16:43.010 --> 00:16:45.080 align:middle line:84%
+Then we have, of course,
+orthonormal matrices,
+
+00:16:45.080 --> 00:16:47.210 align:middle line:84%
+which I'm sure you're
+all very familiar with.
+
+00:16:47.210 --> 00:16:50.720 align:middle line:84%
+And they have these two
+constraints on them.
+
+00:16:50.720 --> 00:16:54.260 align:middle line:84%
+And then this one is
+a kind of exotic one.
+
+00:16:54.260 --> 00:16:59.340 align:middle line:84%
+This represents a rotation
+matrix in an exponential form.
+
+00:16:59.340 --> 00:17:00.600 align:middle line:90%
+So what does this mean?
+
+00:17:00.600 --> 00:17:05.569 align:middle line:84%
+Well, here this
+capital omega is that 3
+
+00:17:05.569 --> 00:17:10.710 align:middle line:84%
+by 3 skew-symmetric matrix
+that you get for cross product.
+
+00:17:10.710 --> 00:17:13.099 align:middle line:84%
+And so what does it
+mean to have exponential
+
+00:17:13.099 --> 00:17:16.650 align:middle line:90%
+with a matrix in the exponent?
+
+00:17:16.650 --> 00:17:21.470 align:middle line:84%
+Well, you just use the formula
+for e to the x, except now,
+
+00:17:21.470 --> 00:17:23.930 align:middle line:84%
+x is the matrix
+instead of scalar.
+
+00:17:23.930 --> 00:17:29.540 align:middle line:84%
+So you're going to end up
+with 1 plus x plus 1/2 x
+
+00:17:29.540 --> 00:17:31.920 align:middle line:84%
+squared and so on,
+where x now is a matrix.
+
+00:17:31.920 --> 00:17:33.060 align:middle line:90%
+So you can make this work.
+
+00:17:33.060 --> 00:17:34.970 align:middle line:90%
+But we won't pursue this.
+
+00:17:34.970 --> 00:17:37.960 align:middle line:90%
+
+
+00:17:37.960 --> 00:17:40.290 align:middle line:84%
+And the others-- so
+here's another one.
+
+00:17:40.290 --> 00:17:44.350 align:middle line:84%
+Stereography-- so there are lots
+of projections of the sphere.
+
+00:17:44.350 --> 00:17:47.145 align:middle line:84%
+And there's a whole cottage
+industry dating back
+
+00:17:47.145 --> 00:17:48.520 align:middle line:84%
+hundreds of years,
+because people
+
+00:17:48.520 --> 00:17:52.630 align:middle line:84%
+found it necessary to take the
+spherical or almost spherical
+
+00:17:52.630 --> 00:17:54.310 align:middle line:90%
+Earth and map it onto a plane.
+
+00:17:54.310 --> 00:17:56.020 align:middle line:90%
+So they could sell maps.
+
+00:17:56.020 --> 00:17:57.500 align:middle line:90%
+And so there are lots of these.
+
+00:17:57.500 --> 00:18:01.480 align:middle line:84%
+One of them is conformal--
+that is, it preserves angles.
+
+00:18:01.480 --> 00:18:04.670 align:middle line:90%
+And it's called stereography.
+
+00:18:04.670 --> 00:18:07.720 align:middle line:84%
+And as we said, a
+rotation of a sphere
+
+00:18:07.720 --> 00:18:09.820 align:middle line:90%
+induces rotation of the space.
+
+00:18:09.820 --> 00:18:14.170 align:middle line:84%
+So we can take a sphere,
+map it onto the plane,
+
+00:18:14.170 --> 00:18:16.780 align:middle line:84%
+then mush things
+around in the plane,
+
+00:18:16.780 --> 00:18:19.060 align:middle line:84%
+and map them back
+onto the sphere.
+
+00:18:19.060 --> 00:18:22.270 align:middle line:84%
+And if we mush things
+around just the right way
+
+00:18:22.270 --> 00:18:25.460 align:middle line:84%
+in the plane, then we
+actually have induced
+
+00:18:25.460 --> 00:18:27.310 align:middle line:90%
+the rotation on the sphere.
+
+00:18:27.310 --> 00:18:28.972 align:middle line:90%
+We'll look at a picture of that.
+
+00:18:28.972 --> 00:18:30.430 align:middle line:84%
+Again, we're not
+going to use that.
+
+00:18:30.430 --> 00:18:32.410 align:middle line:90%
+But it's kind of amusing.
+
+00:18:32.410 --> 00:18:35.020 align:middle line:84%
+The thing you do in the
+plane is to treat the plane
+
+00:18:35.020 --> 00:18:41.050 align:middle line:84%
+as a complex plane and do some
+homogeneous transformation
+
+00:18:41.050 --> 00:18:43.680 align:middle line:90%
+on that.
+
+00:18:43.680 --> 00:18:48.000 align:middle line:84%
+And then, of course, physicists
+have to invent their own stuff.
+
+00:18:48.000 --> 00:18:52.820 align:middle line:84%
+So there's a type of
+2 by 2 complex matrix
+
+00:18:52.820 --> 00:18:57.020 align:middle line:84%
+that can be used to represent
+rotation that Pauli came up
+
+00:18:57.020 --> 00:19:01.160 align:middle line:84%
+with, the same man
+who's famous for saying,
+
+00:19:01.160 --> 00:19:05.720 align:middle line:84%
+that paper isn't even
+wrong as a criticism of one
+
+00:19:05.720 --> 00:19:08.760 align:middle line:90%
+of his colleagues.
+
+00:19:08.760 --> 00:19:12.110 align:middle line:90%
+So 2 by 2 complex numbers--
+
+00:19:12.110 --> 00:19:15.480 align:middle line:84%
+that sounds like 8
+degrees of freedom.
+
+00:19:15.480 --> 00:19:16.820 align:middle line:90%
+Well, they're not just any.
+
+00:19:16.820 --> 00:19:18.800 align:middle line:90%
+They have to be Hermitian.
+
+00:19:18.800 --> 00:19:21.528 align:middle line:90%
+And they have to be unitary.
+
+00:19:21.528 --> 00:19:23.570 align:middle line:84%
+So it turns out that after
+you do that, there are
+
+00:19:23.570 --> 00:19:26.760 align:middle line:90%
+only 3 degrees of freedom left.
+
+00:19:26.760 --> 00:19:32.240 align:middle line:84%
+Then we get to Euler parameters,
+sometimes also called
+
+00:19:32.240 --> 00:19:33.890 align:middle line:90%
+Gonzalez parameters--
+
+00:19:33.890 --> 00:19:35.090 align:middle line:90%
+Rodrigues parameters.
+
+00:19:35.090 --> 00:19:36.960 align:middle line:90%
+Excuse me.
+
+00:19:36.960 --> 00:19:39.350 align:middle line:84%
+And then we get to
+unit quaternions.
+
+00:19:39.350 --> 00:19:42.440 align:middle line:84%
+Now, of course, there's a
+relation between all of them.
+
+00:19:42.440 --> 00:19:45.770 align:middle line:84%
+And in fact, it's
+important to be
+
+00:19:45.770 --> 00:19:47.730 align:middle line:90%
+able to convert between them.
+
+00:19:47.730 --> 00:19:49.940 align:middle line:90%
+And we'll do some of that.
+
+00:19:49.940 --> 00:19:54.590 align:middle line:84%
+And it's a little bit like many
+other problems, where you're
+
+00:19:54.590 --> 00:19:55.880 align:middle line:90%
+trying to solve something.
+
+00:19:55.880 --> 00:19:58.730 align:middle line:84%
+And it turns out, if you have
+the right representation,
+
+00:19:58.730 --> 00:20:00.170 align:middle line:90%
+the answer is easy.
+
+00:20:00.170 --> 00:20:04.160 align:middle line:84%
+And so often, the problem, then,
+ends up being the conversion.
+
+00:20:04.160 --> 00:20:07.160 align:middle line:84%
+And so then you find that,
+well, the conversion is--
+
+00:20:07.160 --> 00:20:09.410 align:middle line:84%
+just like in the
+trivial case, we
+
+00:20:09.410 --> 00:20:12.050 align:middle line:84%
+could have polar coordinates
+versus Cartesian coordinates.
+
+00:20:12.050 --> 00:20:15.230 align:middle line:84%
+And maybe the answer in
+polar coordinates is trivial,
+
+00:20:15.230 --> 00:20:17.300 align:middle line:84%
+but it's not in
+Cartesian coordinates.
+
+00:20:17.300 --> 00:20:18.980 align:middle line:84%
+And then you're left
+with a conversion.
+
+00:20:18.980 --> 00:20:21.105 align:middle line:84%
+Well, in that case, the
+conversion is not too hard.
+
+00:20:21.105 --> 00:20:24.880 align:middle line:90%
+But here, sometimes it is.
+
+00:20:24.880 --> 00:20:27.570 align:middle line:90%
+So let's start with that.
+
+00:20:27.570 --> 00:20:28.930 align:middle line:90%
+This is Rodrigues.
+
+00:20:28.930 --> 00:20:34.210 align:middle line:90%
+Rodrigues was a banker in Paris.
+
+00:20:34.210 --> 00:20:37.900 align:middle line:84%
+And apparently, he found banking
+a fairly boring profession,
+
+00:20:37.900 --> 00:20:40.600 align:middle line:84%
+because he'd spend
+his nights doing math.
+
+00:20:40.600 --> 00:20:43.090 align:middle line:84%
+And so this is one
+of his results.
+
+00:20:43.090 --> 00:20:47.990 align:middle line:84%
+Basically, the operations we're
+going to want to do are two.
+
+00:20:47.990 --> 00:20:51.940 align:middle line:84%
+One operation is take a vector
+and rotate it, or find out
+
+00:20:51.940 --> 00:20:55.120 align:middle line:84%
+what that vector is in a rotated
+coordinate system equivalent
+
+00:20:55.120 --> 00:20:56.060 align:middle line:90%
+problem.
+
+00:20:56.060 --> 00:20:58.360 align:middle line:84%
+The other one is
+composing rotations.
+
+00:20:58.360 --> 00:21:01.240 align:middle line:84%
+We've rotated a little bit
+in this-- around this axis.
+
+00:21:01.240 --> 00:21:03.550 align:middle line:84%
+Now, we're going to
+rotate about another axis.
+
+00:21:03.550 --> 00:21:05.200 align:middle line:90%
+What is the overall result?
+
+00:21:05.200 --> 00:21:07.720 align:middle line:84%
+And that turns out
+to be non-trivial.
+
+00:21:07.720 --> 00:21:11.240 align:middle line:84%
+So this, here, is addressing
+that first problem.
+
+00:21:11.240 --> 00:21:13.150 align:middle line:90%
+So we have a vector, r.
+
+00:21:13.150 --> 00:21:18.220 align:middle line:84%
+And we have an axis of
+rotation that's here vertical.
+
+00:21:18.220 --> 00:21:20.920 align:middle line:84%
+And we're going to
+rotate through an angle
+
+00:21:20.920 --> 00:21:23.180 align:middle line:90%
+theta about that axis.
+
+00:21:23.180 --> 00:21:27.460 align:middle line:84%
+And that will take us to
+a new position, r prime.
+
+00:21:27.460 --> 00:21:30.670 align:middle line:84%
+And the question is, how
+do you compute r prime?
+
+00:21:30.670 --> 00:21:33.880 align:middle line:84%
+Well, if we first convert
+it to a 2D problem
+
+00:21:33.880 --> 00:21:36.730 align:middle line:84%
+in this plane indicated
+by this ellipse,
+
+00:21:36.730 --> 00:21:38.590 align:middle line:84%
+then it's very easy,
+because we just
+
+00:21:38.590 --> 00:21:42.950 align:middle line:84%
+take this vector and that
+vector and combine them
+
+00:21:42.950 --> 00:21:44.450 align:middle line:90%
+in a weighted fashion.
+
+00:21:44.450 --> 00:21:51.320 align:middle line:84%
+So this dotted vector is this
+vector times cosine theta
+
+00:21:51.320 --> 00:21:54.150 align:middle line:84%
+plus this vector
+times sine theta.
+
+00:21:54.150 --> 00:21:57.800 align:middle line:84%
+So you can see how,
+when theta is 0,
+
+00:21:57.800 --> 00:22:00.260 align:middle line:84%
+the dotted vector will
+be equal to this one.
+
+00:22:00.260 --> 00:22:02.930 align:middle line:90%
+And when theta is equal to 1--
+
+00:22:02.930 --> 00:22:06.170 align:middle line:84%
+pi over 2, it'll be
+equal to this vector.
+
+00:22:06.170 --> 00:22:09.990 align:middle line:84%
+And all the way along, it
+retains its length and so on.
+
+00:22:09.990 --> 00:22:13.100 align:middle line:84%
+So in 2D, the rotation as
+we know it is very simple.
+
+00:22:13.100 --> 00:22:16.490 align:middle line:84%
+And like mathematicians
+want to often do,
+
+00:22:16.490 --> 00:22:19.730 align:middle line:84%
+we reduce a complicated
+problem to a simpler one
+
+00:22:19.730 --> 00:22:21.810 align:middle line:90%
+we already know how to solve.
+
+00:22:21.810 --> 00:22:23.340 align:middle line:90%
+But that's in this plane.
+
+00:22:23.340 --> 00:22:24.920 align:middle line:84%
+And so we first
+have to figure out
+
+00:22:24.920 --> 00:22:27.800 align:middle line:84%
+what these two vectors
+are that we are combining
+
+00:22:27.800 --> 00:22:29.570 align:middle line:90%
+using cosine and sine.
+
+00:22:29.570 --> 00:22:31.710 align:middle line:84%
+And so first of
+all, this one here--
+
+00:22:31.710 --> 00:22:33.260 align:middle line:90%
+so how do we get that one?
+
+00:22:33.260 --> 00:22:34.580 align:middle line:90%
+Well, we take r.
+
+00:22:34.580 --> 00:22:38.570 align:middle line:84%
+And we subtract out
+this vector, right?
+
+00:22:38.570 --> 00:22:41.630 align:middle line:84%
+And the difference is going
+to be this vector here.
+
+00:22:41.630 --> 00:22:45.890 align:middle line:84%
+Well, that means that we need
+to know what this vector is.
+
+00:22:45.890 --> 00:22:48.620 align:middle line:84%
+Well, that's just
+projecting r onto omega.
+
+00:22:48.620 --> 00:22:51.560 align:middle line:84%
+And since omega is the unit
+vector, it's very easy--
+
+00:22:51.560 --> 00:22:53.340 align:middle line:90%
+there is a formula.
+
+00:22:53.340 --> 00:22:57.890 align:middle line:84%
+And so therefore, this
+vector is r minus that thing.
+
+00:22:57.890 --> 00:23:01.100 align:middle line:84%
+And then finally, we need
+to know what this vector is.
+
+00:23:01.100 --> 00:23:06.200 align:middle line:84%
+And basically, that vector has
+to be perpendicular to omega.
+
+00:23:06.200 --> 00:23:09.350 align:middle line:84%
+And it has to be perpendicular
+to this, because in this plane,
+
+00:23:09.350 --> 00:23:12.530 align:middle line:84%
+it's pi over 2 away
+from that vector, right?
+
+00:23:12.530 --> 00:23:17.540 align:middle line:84%
+So by taking the
+cross product of--
+
+00:23:17.540 --> 00:23:20.870 align:middle line:84%
+let's see-- this thing
+here with this thing here,
+
+00:23:20.870 --> 00:23:23.420 align:middle line:84%
+we end up with, after
+simplification, just
+
+00:23:23.420 --> 00:23:24.590 align:middle line:90%
+omega cross r.
+
+00:23:24.590 --> 00:23:27.857 align:middle line:84%
+And it makes sense, because it's
+going to be perpendicular to r.
+
+00:23:27.857 --> 00:23:29.690 align:middle line:84%
+And it's going to be
+perpendicular to omega.
+
+00:23:29.690 --> 00:23:31.920 align:middle line:84%
+Anyway, you put all of
+those things together.
+
+00:23:31.920 --> 00:23:32.980 align:middle line:90%
+You get this formula.
+
+00:23:32.980 --> 00:23:36.140 align:middle line:84%
+So r prime, the vector
+after rotations,
+
+00:23:36.140 --> 00:23:40.040 align:middle line:84%
+is cosine theta r, the
+vector before rotation,
+
+00:23:40.040 --> 00:23:42.380 align:middle line:90%
+plus these terms.
+
+00:23:42.380 --> 00:23:47.090 align:middle line:84%
+And you can see that rotation
+is not quite that trivial.
+
+00:23:47.090 --> 00:23:55.020 align:middle line:84%
+So anyway-- so axis and
+angle is a useful notation.
+
+00:23:55.020 --> 00:23:58.290 align:middle line:84%
+And it's often a good
+way to visualize things.
+
+00:23:58.290 --> 00:24:02.280 align:middle line:84%
+It's easy to say, OK, we're
+rotating about the x-axis
+
+00:24:02.280 --> 00:24:03.360 align:middle line:90%
+through 90 degrees--
+
+00:24:03.360 --> 00:24:04.950 align:middle line:90%
+easy to understand what it is.
+
+00:24:04.950 --> 00:24:06.150 align:middle line:90%
+What's a disadvantage?
+
+00:24:06.150 --> 00:24:08.670 align:middle line:90%
+The disadvantage is composition.
+
+00:24:08.670 --> 00:24:14.150 align:middle line:84%
+If you have two rotations
+given as axis and angle,
+
+00:24:14.150 --> 00:24:16.130 align:middle line:84%
+how do you combine
+them into a single?
+
+00:24:16.130 --> 00:24:17.690 align:middle line:84%
+We know by Euler's
+theorem, there's
+
+00:24:17.690 --> 00:24:21.770 align:middle line:84%
+a single rotation that
+represents the combination.
+
+00:24:21.770 --> 00:24:22.980 align:middle line:90%
+But how do you combine them?
+
+00:24:22.980 --> 00:24:26.480 align:middle line:84%
+Well, it turns out what I would
+do is convert both of these
+
+00:24:26.480 --> 00:24:30.350 align:middle line:84%
+to some other form, like
+orthonormal matrices.
+
+00:24:30.350 --> 00:24:32.180 align:middle line:84%
+Multiply the
+orthonormal matrices.
+
+00:24:32.180 --> 00:24:33.920 align:middle line:90%
+Go back to this form.
+
+00:24:33.920 --> 00:24:35.060 align:middle line:90%
+So that's a disadvantage.
+
+00:24:35.060 --> 00:24:37.790 align:middle line:84%
+There is no-- you
+can rotate vectors.
+
+00:24:37.790 --> 00:24:39.410 align:middle line:84%
+That's the one
+operation we want.
+
+00:24:39.410 --> 00:24:42.720 align:middle line:84%
+It's hard to do
+composition of rotation.
+
+00:24:42.720 --> 00:24:47.480 align:middle line:90%
+So OK, well, we'll skip this.
+
+00:24:47.480 --> 00:24:49.670 align:middle line:90%
+This is the exponential--
+
+00:24:49.670 --> 00:24:51.770 align:middle line:90%
+the algebra view of things.
+
+00:24:51.770 --> 00:24:54.680 align:middle line:84%
+And that, too--
+let's forget that.
+
+00:24:54.680 --> 00:24:59.010 align:middle line:84%
+I just wanted to point this
+one, which we mentioned.
+
+00:24:59.010 --> 00:25:02.150 align:middle line:84%
+So here, the idea is
+that here's our sphere
+
+00:25:02.150 --> 00:25:03.500 align:middle line:90%
+that we're going to rotate.
+
+00:25:03.500 --> 00:25:06.380 align:middle line:84%
+And we project it
+onto a plane, which
+
+00:25:06.380 --> 00:25:08.870 align:middle line:84%
+happens to be tangent
+at the North Pole.
+
+00:25:08.870 --> 00:25:11.840 align:middle line:84%
+And this projection-- if
+your center of projection is
+
+00:25:11.840 --> 00:25:12.890 align:middle line:90%
+the South Pole--
+
+00:25:12.890 --> 00:25:14.990 align:middle line:84%
+so you go from the
+South Pole to a point
+
+00:25:14.990 --> 00:25:16.880 align:middle line:90%
+on the surface and that--
+
+00:25:16.880 --> 00:25:19.820 align:middle line:84%
+then extend that line
+until it hits that plane.
+
+00:25:19.820 --> 00:25:21.930 align:middle line:84%
+And you will see a
+couple of things.
+
+00:25:21.930 --> 00:25:26.300 align:middle line:84%
+One of them is you can map the
+whole sphere onto a plane--
+
+00:25:26.300 --> 00:25:29.360 align:middle line:84%
+well, except the
+South Pole, right?
+
+00:25:29.360 --> 00:25:32.120 align:middle line:84%
+The other one you
+can see is areas
+
+00:25:32.120 --> 00:25:34.010 align:middle line:84%
+are going to be
+distorted, right,
+
+00:25:34.010 --> 00:25:37.820 align:middle line:84%
+because if we're dealing
+with, say, Alaska up here,
+
+00:25:37.820 --> 00:25:39.710 align:middle line:84%
+it's going to be
+mapped onto the plane
+
+00:25:39.710 --> 00:25:41.450 align:middle line:90%
+without much magnification.
+
+00:25:41.450 --> 00:25:43.490 align:middle line:84%
+But if we're looking
+at Australia,
+
+00:25:43.490 --> 00:25:45.420 align:middle line:84%
+it's going to come
+out way over here.
+
+00:25:45.420 --> 00:25:46.740 align:middle line:90%
+It's going to be huge.
+
+00:25:46.740 --> 00:25:50.000 align:middle line:84%
+So this particular
+map projection
+
+00:25:50.000 --> 00:25:53.390 align:middle line:84%
+is actually used for
+the polar regions,
+
+00:25:53.390 --> 00:25:55.550 align:middle line:84%
+because most of the
+other map projections
+
+00:25:55.550 --> 00:25:57.560 align:middle line:90%
+don't work very well there.
+
+00:25:57.560 --> 00:25:59.250 align:middle line:90%
+But it does have that feature.
+
+00:25:59.250 --> 00:26:01.290 align:middle line:90%
+And why is it liked so much?
+
+00:26:01.290 --> 00:26:03.630 align:middle line:84%
+Well, because it
+doesn't distort shapes.
+
+00:26:03.630 --> 00:26:06.290 align:middle line:90%
+So it preserves angles.
+
+00:26:06.290 --> 00:26:09.830 align:middle line:84%
+Most-- all other projections
+have the property
+
+00:26:09.830 --> 00:26:13.440 align:middle line:90%
+that they will distort shapes.
+
+00:26:13.440 --> 00:26:14.940 align:middle line:90%
+They will distort areas.
+
+00:26:14.940 --> 00:26:16.560 align:middle line:90%
+You have your choice.
+
+00:26:16.560 --> 00:26:19.560 align:middle line:84%
+You can pick projections
+that preserve area.
+
+00:26:19.560 --> 00:26:23.460 align:middle line:84%
+You can pick projections
+that preserve shape angles.
+
+00:26:23.460 --> 00:26:26.150 align:middle line:90%
+But you can't do both.
+
+00:26:26.150 --> 00:26:29.660 align:middle line:84%
+OK, so we start off--
+we take our sphere.
+
+00:26:29.660 --> 00:26:33.060 align:middle line:84%
+We projected it onto
+this map-- this plane,
+
+00:26:33.060 --> 00:26:34.850 align:middle line:90%
+which is the complex plane.
+
+00:26:34.850 --> 00:26:37.490 align:middle line:84%
+Then in that complex plane,
+we do this operation.
+
+00:26:37.490 --> 00:26:41.270 align:middle line:84%
+So z is a complex variable
+coordinate in this plane.
+
+00:26:41.270 --> 00:26:44.180 align:middle line:90%
+And z prime is its new position.
+
+00:26:44.180 --> 00:26:50.940 align:middle line:84%
+So and a, b, c, d
+are complex numbers.
+
+00:26:50.940 --> 00:26:54.500 align:middle line:84%
+So everything in that plane
+is going to get moved around.
+
+00:26:54.500 --> 00:26:56.720 align:middle line:84%
+And now, we project
+it back on the sphere.
+
+00:26:56.720 --> 00:27:00.350 align:middle line:84%
+And the amazing thing is that
+the pattern on the sphere
+
+00:27:00.350 --> 00:27:03.200 align:middle line:84%
+is just the rotated version
+of what it was before.
+
+00:27:03.200 --> 00:27:07.220 align:middle line:84%
+And therefore, we can think
+of rotation in 3 space,
+
+00:27:07.220 --> 00:27:10.460 align:middle line:84%
+instead, in terms of some
+operation in the complex plane,
+
+00:27:10.460 --> 00:27:11.615 align:middle line:90%
+which is pretty amazing.
+
+00:27:11.615 --> 00:27:14.220 align:middle line:90%
+
+
+00:27:14.220 --> 00:27:17.280 align:middle line:84%
+So that's yet another
+representation.
+
+00:27:17.280 --> 00:27:19.440 align:middle line:84%
+OK, so what are the
+desirable properties?
+
+00:27:19.440 --> 00:27:21.150 align:middle line:84%
+We already mentioned
+some of them.
+
+00:27:21.150 --> 00:27:24.420 align:middle line:84%
+We need to be able to rotate
+vectors or equivalently
+
+00:27:24.420 --> 00:27:26.610 align:middle line:90%
+rotate coordinate systems.
+
+00:27:26.610 --> 00:27:30.420 align:middle line:84%
+But also, we need to be
+able to compose rotations.
+
+00:27:30.420 --> 00:27:34.200 align:middle line:84%
+We would like to have an
+intuitive representation.
+
+00:27:34.200 --> 00:27:36.010 align:middle line:84%
+Like, axis and angle
+is sort of intuitive.
+
+00:27:36.010 --> 00:27:37.920 align:middle line:84%
+It's easy to understand
+what that is,
+
+00:27:37.920 --> 00:27:40.080 align:middle line:84%
+whereas if you look at
+the rotation matrix,
+
+00:27:40.080 --> 00:27:41.190 align:middle line:90%
+you look at the numbers--
+
+00:27:41.190 --> 00:27:43.260 align:middle line:90%
+what do they mean?
+
+00:27:43.260 --> 00:27:44.040 align:middle line:90%
+I don't know.
+
+00:27:44.040 --> 00:27:46.200 align:middle line:84%
+You multiply a vector
+and see what happens.
+
+00:27:46.200 --> 00:27:48.790 align:middle line:84%
+But the numbers don't
+directly mean anything.
+
+00:27:48.790 --> 00:27:51.040 align:middle line:84%
+If you know a little bit
+more about it, you say, well,
+
+00:27:51.040 --> 00:27:54.310 align:middle line:84%
+if I look at the trace with
+the sum of diagonal elements,
+
+00:27:54.310 --> 00:27:54.810 align:middle line:90%
+it's--
+
+00:27:54.810 --> 00:27:57.810 align:middle line:84%
+I don't know-- 2 times
+1 minus the cosine
+
+00:27:57.810 --> 00:27:59.070 align:middle line:90%
+of the angle of rotation.
+
+00:27:59.070 --> 00:28:01.230 align:middle line:90%
+But it's not very intuitive.
+
+00:28:01.230 --> 00:28:02.760 align:middle line:90%
+Then is it redundant?
+
+00:28:02.760 --> 00:28:06.360 align:middle line:84%
+Well, orthonormal matrices are
+a prime example of something
+
+00:28:06.360 --> 00:28:09.750 align:middle line:84%
+that's definitely not
+redundant, because we
+
+00:28:09.750 --> 00:28:12.085 align:middle line:84%
+have 9 numbers to
+represent three things.
+
+00:28:12.085 --> 00:28:12.585 align:middle line:90%
+Yeah.
+
+00:28:12.585 --> 00:28:26.770 align:middle line:90%
+
+
+00:28:26.770 --> 00:28:28.660 align:middle line:90%
+Right, that's a very good point.
+
+00:28:28.660 --> 00:28:32.780 align:middle line:84%
+So so much for my story about
+it not being intuitive--
+
+00:28:32.780 --> 00:28:37.240 align:middle line:84%
+well, if you think about
+rotating the x-axis, i.e.
+
+00:28:37.240 --> 00:28:40.420 align:middle line:84%
+1, 0, 0-- multiply the
+matrix by that-- you
+
+00:28:40.420 --> 00:28:41.810 align:middle line:90%
+get the first column.
+
+00:28:41.810 --> 00:28:45.250 align:middle line:84%
+So as he's pointing
+out, the first column
+
+00:28:45.250 --> 00:28:47.410 align:middle line:90%
+is a significant vector.
+
+00:28:47.410 --> 00:28:49.240 align:middle line:90%
+It's what happens to the x-axis.
+
+00:28:49.240 --> 00:28:51.760 align:middle line:84%
+Second column is what
+happens to the y-axis.
+
+00:28:51.760 --> 00:28:54.230 align:middle line:84%
+Third column is what
+happens to the z-axis.
+
+00:28:54.230 --> 00:28:58.610 align:middle line:84%
+So you can understand the
+rotation matrix that way.
+
+00:28:58.610 --> 00:29:01.630 align:middle line:84%
+And similarly, you can
+talk about the rows
+
+00:29:01.630 --> 00:29:04.150 align:middle line:90%
+going in the other direction.
+
+00:29:04.150 --> 00:29:06.970 align:middle line:84%
+But you wouldn't know
+the axis of rotation
+
+00:29:06.970 --> 00:29:08.400 align:middle line:90%
+or the angle of rotation.
+
+00:29:08.400 --> 00:29:12.100 align:middle line:90%
+So but yes, that's a good point.
+
+00:29:12.100 --> 00:29:15.175 align:middle line:90%
+OK, redundant-- so let's see.
+
+00:29:15.175 --> 00:29:18.160 align:middle line:90%
+
+
+00:29:18.160 --> 00:29:21.880 align:middle line:84%
+Axis and angle-- well, axis
+and angle is kind of redundant,
+
+00:29:21.880 --> 00:29:24.820 align:middle line:84%
+because if we have a vector,
+it has three components
+
+00:29:24.820 --> 00:29:27.430 align:middle line:90%
+plus an angle is four.
+
+00:29:27.430 --> 00:29:30.760 align:middle line:84%
+Gibbs vector is not
+redundant, because we've
+
+00:29:30.760 --> 00:29:37.000 align:middle line:84%
+multiplied the vector by
+the tangent of theta over 2.
+
+00:29:37.000 --> 00:29:39.880 align:middle line:90%
+But we don't want singularities.
+
+00:29:39.880 --> 00:29:41.810 align:middle line:90%
+Gibbs vector has a singularity.
+
+00:29:41.810 --> 00:29:45.790 align:middle line:84%
+So we'd also like it to be
+computationally efficient.
+
+00:29:45.790 --> 00:29:48.310 align:middle line:84%
+And we'll get into
+that a little bit.
+
+00:29:48.310 --> 00:29:50.530 align:middle line:84%
+And we want to be able
+to do lots of things,
+
+00:29:50.530 --> 00:29:52.640 align:middle line:84%
+for example,
+interpolate orientation.
+
+00:29:52.640 --> 00:29:56.770 align:middle line:84%
+So in graphics, we
+might often have
+
+00:29:56.770 --> 00:30:02.900 align:middle line:84%
+some person performing some
+dance or action in the world.
+
+00:30:02.900 --> 00:30:06.100 align:middle line:84%
+And we would like the
+artist to only have
+
+00:30:06.100 --> 00:30:11.080 align:middle line:84%
+to specify certain distinct
+points rather than every frame.
+
+00:30:11.080 --> 00:30:13.090 align:middle line:84%
+And so we'll need
+to interpolate.
+
+00:30:13.090 --> 00:30:15.410 align:middle line:84%
+Well, if that
+person is rotating,
+
+00:30:15.410 --> 00:30:16.870 align:middle line:90%
+how do we interpolate?
+
+00:30:16.870 --> 00:30:19.570 align:middle line:84%
+How do you do a
+partial rotation?
+
+00:30:19.570 --> 00:30:22.490 align:middle line:84%
+And so you might say,
+well, half a rotation--
+
+00:30:22.490 --> 00:30:25.390 align:middle line:84%
+that's the square root
+of the rotation matrix,
+
+00:30:25.390 --> 00:30:27.620 align:middle line:84%
+right, because if you
+multiply that by itself,
+
+00:30:27.620 --> 00:30:28.990 align:middle line:90%
+you get the rotation matrix.
+
+00:30:28.990 --> 00:30:31.840 align:middle line:84%
+But how do you get the
+square root of a matrix?
+
+00:30:31.840 --> 00:30:33.585 align:middle line:90%
+So that's something.
+
+00:30:33.585 --> 00:30:34.960 align:middle line:84%
+Another thing we
+might want to do
+
+00:30:34.960 --> 00:30:39.160 align:middle line:84%
+is get averages over
+ranges of rotation.
+
+00:30:39.160 --> 00:30:42.550 align:middle line:84%
+For us, a big deal is
+going to be optimization.
+
+00:30:42.550 --> 00:30:44.740 align:middle line:84%
+We're going to try and
+fit coordinate system.
+
+00:30:44.740 --> 00:30:47.860 align:middle line:84%
+We're going to try and fit
+measurements to models.
+
+00:30:47.860 --> 00:30:51.010 align:middle line:84%
+And in that case, we need
+to be able to do things
+
+00:30:51.010 --> 00:30:53.850 align:middle line:84%
+like take a derivative and
+set the result equal to 0.
+
+00:30:53.850 --> 00:30:56.110 align:middle line:84%
+Well, the derivative
+with respect
+
+00:30:56.110 --> 00:30:57.490 align:middle line:90%
+to the rotation matrix--
+
+00:30:57.490 --> 00:30:59.780 align:middle line:84%
+that doesn't make
+a lot of sense.
+
+00:30:59.780 --> 00:31:00.400 align:middle line:90%
+What is it?
+
+00:31:00.400 --> 00:31:02.740 align:middle line:84%
+Well, something with
+nine components.
+
+00:31:02.740 --> 00:31:07.030 align:middle line:84%
+But how do you enforce
+the constraints?
+
+00:31:07.030 --> 00:31:10.450 align:middle line:84%
+Then in some cases where
+we can't get a closed form
+
+00:31:10.450 --> 00:31:13.900 align:middle line:84%
+solution, we might want
+to sample that space
+
+00:31:13.900 --> 00:31:18.850 align:middle line:90%
+and try some subset.
+
+00:31:18.850 --> 00:31:20.590 align:middle line:84%
+But we'd like to
+sample the space
+
+00:31:20.590 --> 00:31:23.710 align:middle line:84%
+in an efficient way, which means
+we want to sample it uniformly.
+
+00:31:23.710 --> 00:31:25.630 align:middle line:84%
+So if there was a
+translation space,
+
+00:31:25.630 --> 00:31:30.880 align:middle line:84%
+we'd just chop up space
+into voxels equally spaced.
+
+00:31:30.880 --> 00:31:32.020 align:middle line:90%
+And we'd be done.
+
+00:31:32.020 --> 00:31:35.230 align:middle line:84%
+Or if we go into--
+for a random sampling,
+
+00:31:35.230 --> 00:31:38.170 align:middle line:84%
+we could just
+generate a random x
+
+00:31:38.170 --> 00:31:39.910 align:middle line:84%
+between the range
+and the random y
+
+00:31:39.910 --> 00:31:43.540 align:middle line:84%
+between-- in a certain range
+and the z in the certain range.
+
+00:31:43.540 --> 00:31:45.920 align:middle line:84%
+But how do you do
+that for rotations?
+
+00:31:45.920 --> 00:31:48.350 align:middle line:84%
+Now, if you did it in Euler
+angles, you could say,
+
+00:31:48.350 --> 00:31:52.660 align:middle line:84%
+OK, well, I'll take the
+first angle between minus 90
+
+00:31:52.660 --> 00:31:55.480 align:middle line:84%
+and plus 90 and then the
+second angle and so on.
+
+00:31:55.480 --> 00:31:59.050 align:middle line:84%
+And you get into non-uniform
+sampling of the space.
+
+00:31:59.050 --> 00:32:04.030 align:middle line:84%
+For example, a much easier
+example is on the sphere,
+
+00:32:04.030 --> 00:32:08.080 align:middle line:84%
+we can use latitude and
+longitude as coordinates.
+
+00:32:08.080 --> 00:32:11.770 align:middle line:84%
+But if you use that to
+control your sampling,
+
+00:32:11.770 --> 00:32:15.220 align:middle line:84%
+you're going to sample much
+more closely near the two poles,
+
+00:32:15.220 --> 00:32:15.820 align:middle line:90%
+right?
+
+00:32:15.820 --> 00:32:20.605 align:middle line:84%
+So that's one-- add
+one more dimension,
+
+00:32:20.605 --> 00:32:23.780 align:middle line:84%
+and then you get the
+problem for rotations.
+
+00:32:23.780 --> 00:32:27.370 align:middle line:84%
+So the idea of having
+a space of rotations
+
+00:32:27.370 --> 00:32:32.320 align:middle line:84%
+is very attractive, because then
+we can tessellate that space.
+
+00:32:32.320 --> 00:32:35.350 align:middle line:84%
+We can sample it
+uniformly or randomly.
+
+00:32:35.350 --> 00:32:39.190 align:middle line:84%
+We can compute
+averages or whatever.
+
+00:32:39.190 --> 00:32:42.490 align:middle line:84%
+So here are some of the problems
+we already talked about.
+
+00:32:42.490 --> 00:32:45.210 align:middle line:84%
+The orthonormal matrices--
+they're redundant.
+
+00:32:45.210 --> 00:32:49.140 align:middle line:84%
+And the constraints
+are complicated.
+
+00:32:49.140 --> 00:32:53.820 align:middle line:84%
+Euler angles don't make it
+easy to compose rotations,
+
+00:32:53.820 --> 00:32:56.670 align:middle line:84%
+just as with angle
+and axis notation.
+
+00:32:56.670 --> 00:32:59.670 align:middle line:84%
+Best thing you can do is
+convert it to orthonormal matrix
+
+00:32:59.670 --> 00:33:00.960 align:middle line:90%
+and multiply.
+
+00:33:00.960 --> 00:33:03.490 align:middle line:90%
+And then there's gimbal lock.
+
+00:33:03.490 --> 00:33:07.410 align:middle line:84%
+So I know you're all
+too young for this.
+
+00:33:07.410 --> 00:33:10.260 align:middle line:84%
+But there was a time when
+man went to the moon, which
+
+00:33:10.260 --> 00:33:11.970 align:middle line:90%
+was a very exciting time.
+
+00:33:11.970 --> 00:33:15.670 align:middle line:84%
+And when you listened
+on television
+
+00:33:15.670 --> 00:33:18.160 align:middle line:84%
+and you ignored the
+stupid commentators that
+
+00:33:18.160 --> 00:33:21.700 align:middle line:84%
+were talking over the
+communication from the cabin,
+
+00:33:21.700 --> 00:33:24.890 align:middle line:84%
+you'd hear them talk about
+approaching gimbal lock.
+
+00:33:24.890 --> 00:33:25.990 align:middle line:90%
+So what was that?
+
+00:33:25.990 --> 00:33:30.010 align:middle line:84%
+Well, they-- Draper Lab built
+their navigation system.
+
+00:33:30.010 --> 00:33:32.350 align:middle line:90%
+And it had gyroscopes in it.
+
+00:33:32.350 --> 00:33:35.860 align:middle line:84%
+And gyroscopes
+basically have three--
+
+00:33:35.860 --> 00:33:38.380 align:middle line:84%
+that type of gyroscope
+has three axes.
+
+00:33:38.380 --> 00:33:42.190 align:middle line:84%
+And it has a part that
+is spinning at high speed
+
+00:33:42.190 --> 00:33:45.340 align:middle line:84%
+and wants to continue
+spinning around that axis.
+
+00:33:45.340 --> 00:33:50.980 align:middle line:84%
+And then the cage basically
+allows the spacecraft
+
+00:33:50.980 --> 00:33:53.930 align:middle line:84%
+to rotate about that
+fixed direction.
+
+00:33:53.930 --> 00:33:57.280 align:middle line:84%
+But as with Euler
+angles, you can
+
+00:33:57.280 --> 00:33:59.770 align:middle line:84%
+get to a situation, where
+two of the axes line up.
+
+00:33:59.770 --> 00:34:01.910 align:middle line:84%
+And then you've lost
+a degree of freedom.
+
+00:34:01.910 --> 00:34:03.520 align:middle line:84%
+And if you move
+through that point,
+
+00:34:03.520 --> 00:34:06.190 align:middle line:84%
+you've basically lost
+your orientation in space.
+
+00:34:06.190 --> 00:34:07.990 align:middle line:84%
+So they were
+carefully instructed
+
+00:34:07.990 --> 00:34:13.960 align:middle line:84%
+not to go through that point,
+because their automated systems
+
+00:34:13.960 --> 00:34:15.639 align:middle line:90%
+wouldn't work correctly.
+
+00:34:15.639 --> 00:34:20.770 align:middle line:84%
+And so that's exactly the
+problem with Euler angles,
+
+00:34:20.770 --> 00:34:24.340 align:middle line:84%
+that when you rotate one of
+them through 90 degrees, it
+
+00:34:24.340 --> 00:34:25.600 align:middle line:90%
+lines up with the next one.
+
+00:34:25.600 --> 00:34:27.969 align:middle line:84%
+And you've lost a
+degree of freedom.
+
+00:34:27.969 --> 00:34:30.250 align:middle line:84%
+And so by the way,
+how do you solve it?
+
+00:34:30.250 --> 00:34:33.340 align:middle line:84%
+Well, the easiest way
+is to have four axes.
+
+00:34:33.340 --> 00:34:36.550 align:middle line:84%
+And in that case,
+unfortunately, you can no longer
+
+00:34:36.550 --> 00:34:37.989 align:middle line:90%
+treat it as a passive system.
+
+00:34:37.989 --> 00:34:40.179 align:middle line:84%
+You have to have an
+active system that
+
+00:34:40.179 --> 00:34:43.870 align:middle line:84%
+drives the axes so that you
+never have two of them line up.
+
+00:34:43.870 --> 00:34:46.239 align:middle line:90%
+Anyway, Euler angles--
+
+00:34:46.239 --> 00:34:49.120 align:middle line:84%
+Gibbs vector had
+that singularity.
+
+00:34:49.120 --> 00:34:53.050 align:middle line:84%
+Axis and angle has the problem
+of composing rotations.
+
+00:34:53.050 --> 00:34:55.659 align:middle line:84%
+And then of course, we don't
+have a clear idea of what
+
+00:34:55.659 --> 00:34:58.800 align:middle line:90%
+is the space of rotations.
+
+00:34:58.800 --> 00:35:04.260 align:middle line:84%
+So we get to Hamilton, who
+lived in Dublin, Ireland.
+
+00:35:04.260 --> 00:35:09.630 align:middle line:84%
+And he was fascinated
+by algebraic couples.
+
+00:35:09.630 --> 00:35:13.050 align:middle line:84%
+So the view is that we
+think of complex numbers
+
+00:35:13.050 --> 00:35:14.880 align:middle line:90%
+as pairs of reals.
+
+00:35:14.880 --> 00:35:18.870 align:middle line:84%
+And can we somehow
+generalize that?
+
+00:35:18.870 --> 00:35:20.550 align:middle line:84%
+And you want to
+have a nice algebra.
+
+00:35:20.550 --> 00:35:22.690 align:middle line:84%
+You want to be able to
+add, subtract, multiply,
+
+00:35:22.690 --> 00:35:26.218 align:middle line:84%
+and very important, you
+want to be able to divide.
+
+00:35:26.218 --> 00:35:28.260 align:middle line:84%
+I mean, you can do all
+sorts of wonderful things.
+
+00:35:28.260 --> 00:35:31.110 align:middle line:84%
+But if you can do that,
+then you can solve equations
+
+00:35:31.110 --> 00:35:34.860 align:middle line:84%
+by subtracting, cross
+multiplying-- doing
+
+00:35:34.860 --> 00:35:36.700 align:middle line:90%
+all those things we're used to.
+
+00:35:36.700 --> 00:35:39.960 align:middle line:84%
+And so there was a lot
+of interest in physics,
+
+00:35:39.960 --> 00:35:42.143 align:middle line:84%
+particularly in dealing
+with vectors in space.
+
+00:35:42.143 --> 00:35:43.560 align:middle line:84%
+Well, they weren't
+called vectors,
+
+00:35:43.560 --> 00:35:45.910 align:middle line:84%
+but dealing with
+points in space.
+
+00:35:45.910 --> 00:35:49.950 align:middle line:84%
+And so the natural thing was,
+let's go from real numbers
+
+00:35:49.950 --> 00:35:52.410 align:middle line:90%
+to complex numbers to triples.
+
+00:35:52.410 --> 00:35:56.370 align:middle line:84%
+And then what can we
+do with the triples?
+
+00:35:56.370 --> 00:35:58.230 align:middle line:90%
+Well, you can multiply them.
+
+00:35:58.230 --> 00:36:01.230 align:middle line:84%
+And of course, the dot products
+not much used for this purpose,
+
+00:36:01.230 --> 00:36:03.653 align:middle line:84%
+because it's a
+scalar cross product.
+
+00:36:03.653 --> 00:36:05.070 align:middle line:84%
+Well, the trouble
+is if you've got
+
+00:36:05.070 --> 00:36:08.520 align:middle line:90%
+a cross b, c equals a cross b.
+
+00:36:08.520 --> 00:36:12.630 align:middle line:84%
+Can you say a equals
+c divided by b?
+
+00:36:12.630 --> 00:36:14.040 align:middle line:90%
+No.
+
+00:36:14.040 --> 00:36:15.540 align:middle line:90%
+So that was his problem.
+
+00:36:15.540 --> 00:36:18.930 align:middle line:84%
+And it really puzzled
+him for quite a while.
+
+00:36:18.930 --> 00:36:22.920 align:middle line:84%
+And he trained his
+children to, every morning
+
+00:36:22.920 --> 00:36:26.670 align:middle line:84%
+he came down for breakfast,
+to ask him, papa,
+
+00:36:26.670 --> 00:36:31.560 align:middle line:84%
+can you multiply triplets yet,
+which were these vectors--
+
+00:36:31.560 --> 00:36:33.510 align:middle line:90%
+we later call vectors.
+
+00:36:33.510 --> 00:36:39.570 align:middle line:84%
+And then on this
+fateful day, he got it.
+
+00:36:39.570 --> 00:36:42.690 align:middle line:84%
+And he went with his
+wife on his usual
+
+00:36:42.690 --> 00:36:45.990 align:middle line:90%
+Sunday stroll through Dublin.
+
+00:36:45.990 --> 00:36:50.100 align:middle line:84%
+And he committed a
+criminal act on the bridge.
+
+00:36:50.100 --> 00:36:54.090 align:middle line:84%
+He engraved in graffiti
+the basic equation
+
+00:36:54.090 --> 00:36:57.120 align:middle line:84%
+you need to solve this problem
+without explanation, just
+
+00:36:57.120 --> 00:36:58.730 align:middle line:90%
+the formula.
+
+00:36:58.730 --> 00:37:01.550 align:middle line:84%
+And then later when he
+described it, he's saying,
+
+00:37:01.550 --> 00:37:03.320 align:middle line:84%
+"And here, there
+dawned on me the notion
+
+00:37:03.320 --> 00:37:05.540 align:middle line:84%
+that we must admit, in some
+sense, a fourth dimension
+
+00:37:05.540 --> 00:37:08.360 align:middle line:84%
+of space for the purpose of
+calculating with triples.
+
+00:37:08.360 --> 00:37:10.040 align:middle line:84%
+An electric circuit
+seemed to close,
+
+00:37:10.040 --> 00:37:11.220 align:middle line:90%
+and a spark flash forth."
+
+00:37:11.220 --> 00:37:12.530 align:middle line:90%
+Remember, it was 1843.
+
+00:37:12.530 --> 00:37:16.130 align:middle line:84%
+So there's a lot of excitement
+about electric stuff
+
+00:37:16.130 --> 00:37:18.830 align:middle line:84%
+but long before
+Tesla and Edison.
+
+00:37:18.830 --> 00:37:21.920 align:middle line:84%
+And the key thing
+was that he decided
+
+00:37:21.920 --> 00:37:23.510 align:middle line:90%
+you can't do it with three.
+
+00:37:23.510 --> 00:37:25.040 align:middle line:84%
+There's no way to
+do it with three.
+
+00:37:25.040 --> 00:37:26.720 align:middle line:90%
+But you can do it with four.
+
+00:37:26.720 --> 00:37:30.320 align:middle line:84%
+And so then he
+wrote a book, which
+
+00:37:30.320 --> 00:37:32.600 align:middle line:90%
+is basically incomprehensible.
+
+00:37:32.600 --> 00:37:35.540 align:middle line:84%
+It's like 800 pages
+of heavy math.
+
+00:37:35.540 --> 00:37:37.580 align:middle line:90%
+But we'll simplify it a lot.
+
+00:37:37.580 --> 00:37:40.970 align:middle line:84%
+So the insight was, you can't
+do it with three components.
+
+00:37:40.970 --> 00:37:43.460 align:middle line:84%
+And then he took his cue
+from complex numbers,
+
+00:37:43.460 --> 00:37:46.940 align:middle line:84%
+where we introduce a,
+quote, "imaginary" number.
+
+00:37:46.940 --> 00:37:51.020 align:middle line:84%
+And he said, well, maybe
+if we have more of them,
+
+00:37:51.020 --> 00:37:53.180 align:middle line:84%
+maybe there are other
+things, when you square them,
+
+00:37:53.180 --> 00:37:54.560 align:middle line:90%
+they become minus 1.
+
+00:37:54.560 --> 00:37:56.930 align:middle line:90%
+And so that was his key insight.
+
+00:37:56.930 --> 00:38:02.420 align:middle line:84%
+He used the notation ijk, such
+that i squared and j squared
+
+00:38:02.420 --> 00:38:03.980 align:middle line:90%
+and k squared are minus 1.
+
+00:38:03.980 --> 00:38:08.420 align:middle line:84%
+And then very importantly, he
+added this ijk equals minus 1.
+
+00:38:08.420 --> 00:38:11.180 align:middle line:84%
+And this is what he
+engraved in the bridge.
+
+00:38:11.180 --> 00:38:13.310 align:middle line:84%
+And it's still there,
+although heavily
+
+00:38:13.310 --> 00:38:16.760 align:middle line:84%
+worn by mathematicians
+touching it to see if they
+
+00:38:16.760 --> 00:38:19.220 align:middle line:90%
+can get the inside from--
+
+00:38:19.220 --> 00:38:22.220 align:middle line:84%
+anyway, from those you
+can get everything else.
+
+00:38:22.220 --> 00:38:24.530 align:middle line:84%
+For example, if you
+want to know what ij is,
+
+00:38:24.530 --> 00:38:27.200 align:middle line:84%
+well, you just
+multiply ijk by k.
+
+00:38:27.200 --> 00:38:29.420 align:middle line:84%
+And you get k squared,
+which is minus 1.
+
+00:38:29.420 --> 00:38:31.460 align:middle line:84%
+So it's going to
+be minus 1 times--
+
+00:38:31.460 --> 00:38:31.970 align:middle line:90%
+and so on.
+
+00:38:31.970 --> 00:38:35.270 align:middle line:84%
+So you get k So these
+others are all subsidiary.
+
+00:38:35.270 --> 00:38:36.650 align:middle line:90%
+He didn't bother engraving them.
+
+00:38:36.650 --> 00:38:38.780 align:middle line:90%
+He just took the--
+
+00:38:38.780 --> 00:38:41.370 align:middle line:84%
+importantly, multiplication
+is not commutative.
+
+00:38:41.370 --> 00:38:46.160 align:middle line:90%
+So ij is k ji is minus k.
+
+00:38:46.160 --> 00:38:51.740 align:middle line:84%
+And that sort of corresponds
+to cross products.
+
+00:38:51.740 --> 00:38:56.440 align:middle line:84%
+So this kind of suggests
+a connection with vectors.
+
+00:38:56.440 --> 00:38:59.590 align:middle line:90%
+
+
+00:38:59.590 --> 00:39:01.390 align:middle line:84%
+And so there are lots
+of different ways
+
+00:39:01.390 --> 00:39:03.760 align:middle line:90%
+of thinking about quaternions.
+
+00:39:03.760 --> 00:39:06.340 align:middle line:84%
+One is just simply
+as a real part
+
+00:39:06.340 --> 00:39:08.740 align:middle line:84%
+and three different
+flavors of imaginary parts,
+
+00:39:08.740 --> 00:39:11.920 align:middle line:84%
+rather than just
+one imaginary part.
+
+00:39:11.920 --> 00:39:14.590 align:middle line:84%
+But then you can take these
+three and think of them
+
+00:39:14.590 --> 00:39:18.700 align:middle line:84%
+as a vector in space and treat
+the whole thing as a scalar,
+
+00:39:18.700 --> 00:39:23.020 align:middle line:84%
+q0, plus this vector
+and use this notation ,
+
+00:39:23.020 --> 00:39:27.870 align:middle line:84%
+which has a scalar,
+comma, vector part.
+
+00:39:27.870 --> 00:39:29.620 align:middle line:84%
+Or you can just write
+it as a four-vector,
+
+00:39:29.620 --> 00:39:31.940 align:middle line:90%
+a thing with four components.
+
+00:39:31.940 --> 00:39:36.010 align:middle line:84%
+So I use this notation with
+a little circle over it
+
+00:39:36.010 --> 00:39:37.480 align:middle line:90%
+to denote a quaternion.
+
+00:39:37.480 --> 00:39:38.590 align:middle line:90%
+It's not standard.
+
+00:39:38.590 --> 00:39:40.850 align:middle line:90%
+So don't get confused by that.
+
+00:39:40.850 --> 00:39:43.780 align:middle line:84%
+But when I'm writing stuff,
+it's very important for me
+
+00:39:43.780 --> 00:39:47.290 align:middle line:84%
+to distinguish the scalar, the
+vector, and the quaternion.
+
+00:39:47.290 --> 00:39:50.800 align:middle line:84%
+So I use the little
+circle to denote that.
+
+00:39:50.800 --> 00:39:53.260 align:middle line:84%
+Another way of thinking
+about quaternions is as 4
+
+00:39:53.260 --> 00:39:54.580 align:middle line:90%
+by 4 matrices.
+
+00:39:54.580 --> 00:39:57.010 align:middle line:84%
+And that brings us back
+to that isomorphism
+
+00:39:57.010 --> 00:40:00.400 align:middle line:84%
+we had that was useful
+for cross products.
+
+00:40:00.400 --> 00:40:04.030 align:middle line:84%
+There would be an isomorphism
+of quaternions with 4
+
+00:40:04.030 --> 00:40:09.940 align:middle line:84%
+by 4 matrices that allows
+us to do multiplication.
+
+00:40:09.940 --> 00:40:15.130 align:middle line:84%
+And yet another way is to think
+of a complex composite of two
+
+00:40:15.130 --> 00:40:16.490 align:middle line:90%
+complex numbers.
+
+00:40:16.490 --> 00:40:20.500 align:middle line:84%
+So complex numbers are
+real plus i times the real.
+
+00:40:20.500 --> 00:40:24.010 align:middle line:84%
+Now, imagine that you replace
+the real with complex numbers.
+
+00:40:24.010 --> 00:40:26.080 align:middle line:84%
+You've got something
+with four components,
+
+00:40:26.080 --> 00:40:27.455 align:middle line:84%
+because you've
+got to be careful,
+
+00:40:27.455 --> 00:40:30.550 align:middle line:84%
+because you've got two different
+types of imaginary things.
+
+00:40:30.550 --> 00:40:33.040 align:middle line:84%
+That's actually a way
+we aren't going to use.
+
+00:40:33.040 --> 00:40:36.530 align:middle line:84%
+But it's a way that leads
+you to other things.
+
+00:40:36.530 --> 00:40:41.440 align:middle line:84%
+For example, you can
+use that idea again.
+
+00:40:41.440 --> 00:40:44.920 align:middle line:84%
+And now, you get, instead
+of four components, eight.
+
+00:40:44.920 --> 00:40:47.330 align:middle line:84%
+And then again, you
+can get 16 components.
+
+00:40:47.330 --> 00:40:49.540 align:middle line:84%
+So you can build
+these algebras that
+
+00:40:49.540 --> 00:40:53.620 align:middle line:90%
+have 1, 2, 4, 8, 16 components.
+
+00:40:53.620 --> 00:40:55.330 align:middle line:84%
+And they get
+weirder and weirder.
+
+00:40:55.330 --> 00:40:56.710 align:middle line:90%
+We're going to stick with four.
+
+00:40:56.710 --> 00:40:59.650 align:middle line:90%
+That's as far as we need to go.
+
+00:40:59.650 --> 00:41:04.510 align:middle line:84%
+OK, so here's the
+view of multiplication
+
+00:41:04.510 --> 00:41:09.880 align:middle line:84%
+using Hamilton's basic
+explanation of how
+
+00:41:09.880 --> 00:41:11.650 align:middle line:90%
+to multiply these things.
+
+00:41:11.650 --> 00:41:12.970 align:middle line:90%
+Here are two quaternions.
+
+00:41:12.970 --> 00:41:14.350 align:middle line:90%
+You're going to multiply them.
+
+00:41:14.350 --> 00:41:16.990 align:middle line:84%
+And obviously, we're
+going to get 16 terms.
+
+00:41:16.990 --> 00:41:22.960 align:middle line:90%
+And then j times k is minus i.
+
+00:41:22.960 --> 00:41:27.910 align:middle line:84%
+And so we can gather them up as,
+again, a scalar part and then
+
+00:41:27.910 --> 00:41:32.760 align:middle line:90%
+these three imaginary parts.
+
+00:41:32.760 --> 00:41:36.990 align:middle line:84%
+And that's the bottom
+baseline truth.
+
+00:41:36.990 --> 00:41:40.230 align:middle line:90%
+But it's kind of too detailed.
+
+00:41:40.230 --> 00:41:43.350 align:middle line:90%
+It's kind of hard to keep--
+
+00:41:43.350 --> 00:41:44.370 align:middle line:90%
+remember that.
+
+00:41:44.370 --> 00:41:47.370 align:middle line:90%
+And it's, for us, who now--
+
+00:41:47.370 --> 00:41:49.350 align:middle line:84%
+remember this was
+before vectors.
+
+00:41:49.350 --> 00:41:51.990 align:middle line:84%
+But today we're all into
+vectors and scalars.
+
+00:41:51.990 --> 00:41:55.840 align:middle line:84%
+So in that notation, it's a lot
+easier to write it this way.
+
+00:41:55.840 --> 00:41:58.800 align:middle line:84%
+So here's a quaternion
+p, a quaternion q.
+
+00:41:58.800 --> 00:42:00.120 align:middle line:90%
+We multiply them together.
+
+00:42:00.120 --> 00:42:01.770 align:middle line:90%
+And we get this quaternion.
+
+00:42:01.770 --> 00:42:05.190 align:middle line:84%
+And the scalar part of it
+is just the scalar parts
+
+00:42:05.190 --> 00:42:10.560 align:middle line:84%
+multiplied minus the dot product
+of the vector parts and so on.
+
+00:42:10.560 --> 00:42:12.000 align:middle line:90%
+And it's non-commutative.
+
+00:42:12.000 --> 00:42:12.540 align:middle line:90%
+Why?
+
+00:42:12.540 --> 00:42:16.470 align:middle line:84%
+Because it includes this
+cross product at the end here.
+
+00:42:16.470 --> 00:42:18.810 align:middle line:84%
+So if we interchange
+these two, we're
+
+00:42:18.810 --> 00:42:23.910 align:middle line:84%
+going to get q cross p, which
+is, of course, minus p cross.
+
+00:42:23.910 --> 00:42:28.500 align:middle line:84%
+OK, so this is actually a
+way we're going to use it.
+
+00:42:28.500 --> 00:42:32.140 align:middle line:84%
+Just it's much more
+compact than this.
+
+00:42:32.140 --> 00:42:35.680 align:middle line:84%
+Here is another notation
+that sometimes very useful.
+
+00:42:35.680 --> 00:42:38.860 align:middle line:84%
+And this is analogous
+to the isomorphism
+
+00:42:38.860 --> 00:42:43.270 align:middle line:84%
+we had between vectors and the
+skew-symmetric 3 by 3 matrices.
+
+00:42:43.270 --> 00:42:46.510 align:middle line:84%
+Here, we have a isomorphism
+between a quaternion and a 4
+
+00:42:46.510 --> 00:42:51.530 align:middle line:84%
+by 4 matrix, which
+happens to be orthogonal.
+
+00:42:51.530 --> 00:42:54.100 align:middle line:84%
+And if the quaternion
+is a unit quaternion,
+
+00:42:54.100 --> 00:42:56.320 align:middle line:90%
+it's also a unit normal.
+
+00:42:56.320 --> 00:42:58.840 align:middle line:84%
+So this, actually, in
+our case is typically
+
+00:42:58.840 --> 00:43:03.070 align:middle line:90%
+a orthonormal 4 by 4 matrix.
+
+00:43:03.070 --> 00:43:06.310 align:middle line:84%
+And so this
+multiplication up here
+
+00:43:06.310 --> 00:43:10.330 align:middle line:84%
+can be written as this product
+of a matrix times a vector.
+
+00:43:10.330 --> 00:43:12.290 align:middle line:84%
+And there's quite a bit
+of structure to this.
+
+00:43:12.290 --> 00:43:16.780 align:middle line:84%
+You can see the first column
+is just the quaternion p.
+
+00:43:16.780 --> 00:43:19.480 align:middle line:84%
+And then you can see that
+it's sort of skew-symmetric,
+
+00:43:19.480 --> 00:43:22.360 align:middle line:84%
+except for the diagonal,
+which would be 0
+
+00:43:22.360 --> 00:43:25.300 align:middle line:90%
+if it was skew-symmetric.
+
+00:43:25.300 --> 00:43:30.790 align:middle line:84%
+And so we can write the
+product of two quaternions
+
+00:43:30.790 --> 00:43:31.880 align:middle line:90%
+in that form.
+
+00:43:31.880 --> 00:43:33.340 align:middle line:90%
+So we can write pq--
+
+00:43:33.340 --> 00:43:35.410 align:middle line:84%
+so this is just
+like cross product,
+
+00:43:35.410 --> 00:43:38.650 align:middle line:84%
+where we said a cross b
+is some matrix times b.
+
+00:43:38.650 --> 00:43:42.625 align:middle line:84%
+Similarly here, pq can be
+written as this matrix times q.
+
+00:43:42.625 --> 00:43:44.890 align:middle line:90%
+And the matrix looks like this.
+
+00:43:44.890 --> 00:43:46.870 align:middle line:90%
+And the matrix is orthogonal.
+
+00:43:46.870 --> 00:43:49.930 align:middle line:84%
+And it's normal if
+it's a unit quaternion.
+
+00:43:49.930 --> 00:43:55.640 align:middle line:84%
+And if we get rid of p0,
+then it's skew-symmetric.
+
+00:43:55.640 --> 00:43:57.830 align:middle line:84%
+And again, just as
+with cross products,
+
+00:43:57.830 --> 00:44:00.110 align:middle line:84%
+we have the choice
+of either expanding
+
+00:44:00.110 --> 00:44:03.600 align:middle line:84%
+the first part into a
+matrix or the second part.
+
+00:44:03.600 --> 00:44:08.190 align:middle line:84%
+So here's the other
+version, where now, we've
+
+00:44:08.190 --> 00:44:10.680 align:middle line:90%
+turn q into a 4 by 4 matrix.
+
+00:44:10.680 --> 00:44:13.560 align:middle line:84%
+And this 4 by 4 matrix
+looks a lot like this one.
+
+00:44:13.560 --> 00:44:15.850 align:middle line:84%
+The first column is
+pretty much the same.
+
+00:44:15.850 --> 00:44:17.620 align:middle line:84%
+The first row is
+pretty much the same.
+
+00:44:17.620 --> 00:44:20.780 align:middle line:84%
+What's different is this 3
+by 3 submatrix is flipped.
+
+00:44:20.780 --> 00:44:23.830 align:middle line:90%
+Its transpose.
+
+00:44:23.830 --> 00:44:24.870 align:middle line:90%
+So they're very similar.
+
+00:44:24.870 --> 00:44:27.390 align:middle line:84%
+But and this corresponds,
+again, to the fact
+
+00:44:27.390 --> 00:44:29.370 align:middle line:84%
+that multiplication
+is non-commutative.
+
+00:44:29.370 --> 00:44:31.030 align:middle line:84%
+If those two pieces
+were the same,
+
+00:44:31.030 --> 00:44:33.690 align:middle line:84%
+then this whole operation
+would have been commutative.
+
+00:44:33.690 --> 00:44:37.790 align:middle line:90%
+
+
+00:44:37.790 --> 00:44:42.920 align:middle line:84%
+So now that we've got the
+basics and different ways
+
+00:44:42.920 --> 00:44:45.140 align:middle line:84%
+of representing it,
+it's easy to prove
+
+00:44:45.140 --> 00:44:47.260 align:middle line:90%
+some of these basic results.
+
+00:44:47.260 --> 00:44:50.540 align:middle line:84%
+So first of all, it's clear
+that it's not commutative.
+
+00:44:50.540 --> 00:44:54.038 align:middle line:84%
+And that's why we're
+talking about it.
+
+00:44:54.038 --> 00:44:56.330 align:middle line:84%
+We wouldn't be talking about
+it if it was a commutative
+
+00:44:56.330 --> 00:45:00.050 align:middle line:84%
+because then there is no way
+that it can represent rotation.
+
+00:45:00.050 --> 00:45:02.930 align:middle line:84%
+It's associative, and that's
+not too hard to prove.
+
+00:45:02.930 --> 00:45:04.980 align:middle line:84%
+Just use the formula
+for multiplication.
+
+00:45:04.980 --> 00:45:07.730 align:middle line:84%
+It's just a bit
+of messy algebra.
+
+00:45:07.730 --> 00:45:09.410 align:middle line:90%
+Then we define a conjugate.
+
+00:45:09.410 --> 00:45:12.470 align:middle line:84%
+And the conjugate in
+analogy with complex numbers
+
+00:45:12.470 --> 00:45:16.780 align:middle line:84%
+just means you negate
+the imaginary part.
+
+00:45:16.780 --> 00:45:20.040 align:middle line:84%
+And then the next
+result you can get
+
+00:45:20.040 --> 00:45:21.810 align:middle line:84%
+is that the conjugate
+of a product
+
+00:45:21.810 --> 00:45:25.260 align:middle line:84%
+is the product of the conjugates
+in reverse order, which is just
+
+00:45:25.260 --> 00:45:27.870 align:middle line:90%
+like matrix multiplication--
+
+00:45:27.870 --> 00:45:31.290 align:middle line:84%
+AB all transposed is B
+transpose A transpose.
+
+00:45:31.290 --> 00:45:34.050 align:middle line:84%
+So there are some
+analogies here.
+
+00:45:34.050 --> 00:45:36.270 align:middle line:84%
+And if you into
+physics, you realize
+
+00:45:36.270 --> 00:45:41.190 align:middle line:84%
+that different heroes of
+physics had different ways
+
+00:45:41.190 --> 00:45:42.810 align:middle line:90%
+of approaching quantum physics.
+
+00:45:42.810 --> 00:45:46.440 align:middle line:84%
+And some of them like to do it
+with the complex number view.
+
+00:45:46.440 --> 00:45:48.750 align:middle line:84%
+And some of them like to
+do it with a matrix view.
+
+00:45:48.750 --> 00:45:51.340 align:middle line:84%
+And you can find that
+they're kind of equivalent.
+
+00:45:51.340 --> 00:45:54.570 align:middle line:84%
+Yeah, so I've done
+a little of that.
+
+00:45:54.570 --> 00:45:56.550 align:middle line:90%
+And I'm going to do more of it.
+
+00:45:56.550 --> 00:46:01.170 align:middle line:84%
+And the main reason is that we
+can get a closed-form solution,
+
+00:46:01.170 --> 00:46:04.680 align:middle line:84%
+because we can differentiate
+with respect to a quaternion.
+
+00:46:04.680 --> 00:46:08.160 align:middle line:84%
+We can't differentiate with
+respect to orthonormal matrix.
+
+00:46:08.160 --> 00:46:10.750 align:middle line:84%
+So that's kind of
+the main reason.
+
+00:46:10.750 --> 00:46:12.870 align:middle line:84%
+But there are these
+subsidiary reasons,
+
+00:46:12.870 --> 00:46:14.910 align:middle line:84%
+like if you can't get
+a closed-form solution,
+
+00:46:14.910 --> 00:46:17.670 align:middle line:84%
+you can do a search in
+the space of rotations.
+
+00:46:17.670 --> 00:46:21.840 align:middle line:84%
+And you can sample that space
+efficiently, either uniformly
+
+00:46:21.840 --> 00:46:25.870 align:middle line:84%
+or randomly once you've got the
+notion of a space of rotation,
+
+00:46:25.870 --> 00:46:29.580 align:middle line:84%
+which is the case
+with quaternions.
+
+00:46:29.580 --> 00:46:32.010 align:middle line:84%
+OK, so a few other
+dot product-- well,
+
+00:46:32.010 --> 00:46:35.010 align:middle line:84%
+the dot product, if we think
+of it as a four-vector,
+
+00:46:35.010 --> 00:46:38.130 align:middle line:84%
+it's just the ordinary dot
+product of a four-vector.
+
+00:46:38.130 --> 00:46:41.530 align:middle line:84%
+If we think of it in terms
+of scalar and vector,
+
+00:46:41.530 --> 00:46:43.650 align:middle line:84%
+well, then it's the
+product of the scalars
+
+00:46:43.650 --> 00:46:45.690 align:middle line:84%
+plus the dot product
+of the vectors.
+
+00:46:45.690 --> 00:46:49.650 align:middle line:84%
+But underneath, it's just q0
+squared plus qx squared plus--
+
+00:46:49.650 --> 00:46:51.465 align:middle line:90%
+sorry--
+
+00:46:51.465 --> 00:46:55.300 align:middle line:90%
+p0 q0 plus px qx, et cetera.
+
+00:46:55.300 --> 00:46:56.850 align:middle line:90%
+And therefore, there's a norm.
+
+00:46:56.850 --> 00:46:58.530 align:middle line:90%
+We can define a norm.
+
+00:46:58.530 --> 00:47:00.900 align:middle line:84%
+And this is perhaps
+the most important.
+
+00:47:00.900 --> 00:47:06.050 align:middle line:84%
+If we multiply q by its
+conjugate, it turns out,
+
+00:47:06.050 --> 00:47:07.730 align:middle line:90%
+we get a real quantity.
+
+00:47:07.730 --> 00:47:09.530 align:middle line:90%
+There's no imaginary part.
+
+00:47:09.530 --> 00:47:11.810 align:middle line:90%
+And it's this.
+
+00:47:11.810 --> 00:47:16.460 align:middle line:84%
+It's the dot product of
+q with itself times e.
+
+00:47:16.460 --> 00:47:20.330 align:middle line:84%
+Well, e is this quaternion
+that has a scalar--
+
+00:47:20.330 --> 00:47:21.590 align:middle line:90%
+it's a scalar 1.
+
+00:47:21.590 --> 00:47:23.300 align:middle line:84%
+And I could have
+just written 1 there.
+
+00:47:23.300 --> 00:47:24.560 align:middle line:90%
+But that looks sort of funny.
+
+00:47:24.560 --> 00:47:28.280 align:middle line:84%
+So I invented this symbol,
+which is a quaternion that
+
+00:47:28.280 --> 00:47:31.800 align:middle line:90%
+has no vector part.
+
+00:47:31.800 --> 00:47:33.100 align:middle line:90%
+And why is this important?
+
+00:47:33.100 --> 00:47:36.940 align:middle line:84%
+Well, if you can do that,
+then you have division.
+
+00:47:36.940 --> 00:47:40.950 align:middle line:84%
+So the multiplicative
+inverse is this.
+
+00:47:40.950 --> 00:47:44.940 align:middle line:84%
+And that was the problem
+with the triplets.
+
+00:47:44.940 --> 00:47:48.190 align:middle line:84%
+There was no way of
+defining an inverse.
+
+00:47:48.190 --> 00:47:50.400 align:middle line:84%
+And here, we can define
+an inverse, well,
+
+00:47:50.400 --> 00:47:52.560 align:middle line:90%
+except for q equals 0.
+
+00:47:52.560 --> 00:47:54.250 align:middle line:84%
+But then that's
+always a problem.
+
+00:47:54.250 --> 00:47:57.460 align:middle line:84%
+So and so this
+means, for example,
+
+00:47:57.460 --> 00:48:03.770 align:middle line:84%
+that we can get the inverse
+of a rotation very easily.
+
+00:48:03.770 --> 00:48:05.570 align:middle line:84%
+First of all, in
+the rotation, we're
+
+00:48:05.570 --> 00:48:07.400 align:middle line:84%
+going to be dealing
+with unit quaternions.
+
+00:48:07.400 --> 00:48:08.840 align:middle line:90%
+So q dot q is 1.
+
+00:48:08.840 --> 00:48:13.940 align:middle line:84%
+So in the case of that unit
+quaternion representation,
+
+00:48:13.940 --> 00:48:17.570 align:middle line:84%
+the inverse is
+just the conjugate,
+
+00:48:17.570 --> 00:48:20.340 align:middle line:84%
+sort of like in the case
+of orthonormal matrices.
+
+00:48:20.340 --> 00:48:23.890 align:middle line:84%
+The inverse is
+just the transpose.
+
+00:48:23.890 --> 00:48:26.390 align:middle line:84%
+OK, and then there are a few
+other sort of minor properties.
+
+00:48:26.390 --> 00:48:28.160 align:middle line:84%
+And you can just
+take those on faith.
+
+00:48:28.160 --> 00:48:31.340 align:middle line:84%
+Or you can check them by
+doing the multiplications.
+
+00:48:31.340 --> 00:48:37.220 align:middle line:84%
+So the dot product of products
+is the product of dot products.
+
+00:48:37.220 --> 00:48:38.840 align:middle line:90%
+All surprising that.
+
+00:48:38.840 --> 00:48:43.040 align:middle line:84%
+And then this first
+line is the special case
+
+00:48:43.040 --> 00:48:46.610 align:middle line:84%
+of the second line, which is
+more useful in calculations.
+
+00:48:46.610 --> 00:48:48.990 align:middle line:84%
+And then this
+one's pretty handy.
+
+00:48:48.990 --> 00:48:50.420 align:middle line:90%
+So what's happened here?
+
+00:48:50.420 --> 00:48:54.260 align:middle line:84%
+Well, sometimes we have
+a quaternion on one side.
+
+00:48:54.260 --> 00:48:57.860 align:middle line:84%
+We'd like to move it to the
+other side of a dot product.
+
+00:48:57.860 --> 00:49:01.550 align:middle line:84%
+And it turns out we can do that
+as long as we conjugate it.
+
+00:49:01.550 --> 00:49:04.790 align:middle line:84%
+So we've moved the cue from
+the left side of the dot
+
+00:49:04.790 --> 00:49:09.230 align:middle line:84%
+to the right side of the
+dot and just conjugated it.
+
+00:49:09.230 --> 00:49:10.610 align:middle line:90%
+And it's easy to prove that.
+
+00:49:10.610 --> 00:49:15.920 align:middle line:84%
+We just multiply by cube,
+conjugate, and so on.
+
+00:49:15.920 --> 00:49:17.510 align:middle line:84%
+So we're going to
+use unit quaternions
+
+00:49:17.510 --> 00:49:18.740 align:middle line:90%
+to represent rotation.
+
+00:49:18.740 --> 00:49:20.870 align:middle line:84%
+And we'll see right
+now how that's
+
+00:49:20.870 --> 00:49:23.730 align:middle line:84%
+related to the other
+notations for rotation,
+
+00:49:23.730 --> 00:49:25.410 align:middle line:90%
+but we're dealing with vectors.
+
+00:49:25.410 --> 00:49:26.810 align:middle line:90%
+So what about vectors?
+
+00:49:26.810 --> 00:49:28.910 align:middle line:84%
+Well, we'll need to
+have a quaternion
+
+00:49:28.910 --> 00:49:30.560 align:middle line:90%
+way of representing vectors.
+
+00:49:30.560 --> 00:49:32.780 align:middle line:90%
+And of course, it's obvious.
+
+00:49:32.780 --> 00:49:34.580 align:middle line:84%
+We just leave out
+the scalar part.
+
+00:49:34.580 --> 00:49:36.800 align:middle line:84%
+Conversely, if we wanted
+to represent the scalar,
+
+00:49:36.800 --> 00:49:38.990 align:middle line:84%
+we could just leave
+out the vector part.
+
+00:49:38.990 --> 00:49:42.200 align:middle line:84%
+OK, so we're going to
+convert our vectors in 3D
+
+00:49:42.200 --> 00:49:47.690 align:middle line:84%
+to these funny quaternions,
+purely imaginary quaternions,
+
+00:49:47.690 --> 00:49:50.480 align:middle line:84%
+manipulate them in that space,
+and then bring them back
+
+00:49:50.480 --> 00:49:53.600 align:middle line:90%
+into 3D.
+
+00:49:53.600 --> 00:49:58.970 align:middle line:84%
+For this special case only of
+these types of quaternions,
+
+00:49:58.970 --> 00:50:00.870 align:middle line:84%
+there's lots of
+interesting properties.
+
+00:50:00.870 --> 00:50:03.060 align:middle line:84%
+First of all, the
+conjugate, of course,
+
+00:50:03.060 --> 00:50:06.080 align:middle line:84%
+is just negating it,
+because conjugate means
+
+00:50:06.080 --> 00:50:08.450 align:middle line:90%
+negating the imaginary part.
+
+00:50:08.450 --> 00:50:10.620 align:middle line:84%
+The dot product is
+just the dot product.
+
+00:50:10.620 --> 00:50:12.680 align:middle line:84%
+So this is the dot product
+of the quaternions.
+
+00:50:12.680 --> 00:50:15.200 align:middle line:84%
+This is the dot product of
+the corresponding vectors.
+
+00:50:15.200 --> 00:50:18.770 align:middle line:84%
+And since the scalar
+part is 0, it's
+
+00:50:18.770 --> 00:50:20.370 align:middle line:90%
+obvious that this is the case.
+
+00:50:20.370 --> 00:50:21.200 align:middle line:90%
+So we can easily
+
+00:50:21.200 --> 00:50:23.330 align:middle line:90%
+Compute dot product.
+
+00:50:23.330 --> 00:50:26.240 align:middle line:84%
+If we multiply two of
+these special quaternions,
+
+00:50:26.240 --> 00:50:27.950 align:middle line:90%
+we get this funny thing.
+
+00:50:27.950 --> 00:50:31.890 align:middle line:84%
+It has the dot product in
+it and the cross product.
+
+00:50:31.890 --> 00:50:35.180 align:middle line:84%
+And this is why some
+critics of this notation
+
+00:50:35.180 --> 00:50:38.360 align:middle line:84%
+called it a
+hermaphrodite monster.
+
+00:50:38.360 --> 00:50:41.330 align:middle line:84%
+It's got both sexes built
+into it, dot products
+
+00:50:41.330 --> 00:50:42.260 align:middle line:90%
+and cross products.
+
+00:50:42.260 --> 00:50:45.050 align:middle line:84%
+And they thought this
+was a disadvantage.
+
+00:50:45.050 --> 00:50:47.540 align:middle line:84%
+For some purposes, this
+is actually an advantage.
+
+00:50:47.540 --> 00:50:52.100 align:middle line:84%
+Then if we take the product of
+r and s and take the dot with t,
+
+00:50:52.100 --> 00:50:54.650 align:middle line:90%
+we get the triple product, rst.
+
+00:50:54.650 --> 00:50:57.530 align:middle line:84%
+And the triple product is
+often pretty useful, aside
+
+00:50:57.530 --> 00:51:00.330 align:middle line:84%
+from computing
+volumes or something.
+
+00:51:00.330 --> 00:51:03.470 align:middle line:84%
+And again, this is
+very simple to prove.
+
+00:51:03.470 --> 00:51:08.030 align:middle line:84%
+Once you have a 0 scalar apart,
+then all you're going to get
+
+00:51:08.030 --> 00:51:13.370 align:middle line:84%
+is the vector part of t dotted
+with this thing, r cross s.
+
+00:51:13.370 --> 00:51:16.460 align:middle line:84%
+And of course, that's
+just r cross s dot t.
+
+00:51:16.460 --> 00:51:20.010 align:middle line:84%
+That's the triple
+product rst and so on.
+
+00:51:20.010 --> 00:51:27.370 align:middle line:84%
+So that's how we
+represent vectors.
+
+00:51:27.370 --> 00:51:30.560 align:middle line:84%
+OK, scalars-- yeah,
+we can do that.
+
+00:51:30.560 --> 00:51:32.660 align:middle line:90%
+Finally, we get to rotation.
+
+00:51:32.660 --> 00:51:34.030 align:middle line:90%
+So how do we do rotation?
+
+00:51:34.030 --> 00:51:36.970 align:middle line:84%
+Well, it turns out
+that simple product
+
+00:51:36.970 --> 00:51:40.510 align:middle line:84%
+of a quaternion with another
+quaternion won't do it,
+
+00:51:40.510 --> 00:51:44.680 align:middle line:84%
+because it takes us
+out of 3D into 4D.
+
+00:51:44.680 --> 00:51:48.790 align:middle line:84%
+We need an operation that
+takes us back into 3D.
+
+00:51:48.790 --> 00:51:52.360 align:middle line:84%
+And so this is a
+little bit like you
+
+00:51:52.360 --> 00:51:55.960 align:middle line:84%
+can do rotation in the plane
+by doing some operation that
+
+00:51:55.960 --> 00:51:57.880 align:middle line:90%
+takes you out into 3 space.
+
+00:51:57.880 --> 00:51:59.530 align:middle line:84%
+But then you have
+to have another part
+
+00:51:59.530 --> 00:52:01.030 align:middle line:84%
+of the operation
+that takes you back
+
+00:52:01.030 --> 00:52:03.800 align:middle line:84%
+into the plane, now,
+in a rotated form.
+
+00:52:03.800 --> 00:52:04.870 align:middle line:90%
+So this is like that.
+
+00:52:04.870 --> 00:52:06.760 align:middle line:84%
+If we multiply two
+quaternions, we're
+
+00:52:06.760 --> 00:52:10.870 align:middle line:84%
+basically doing an operation
+of rotation in 3 space.
+
+00:52:10.870 --> 00:52:15.400 align:middle line:84%
+And now, we need to
+find a operation that
+
+00:52:15.400 --> 00:52:18.830 align:middle line:84%
+doesn't undo that but
+takes us back into 4 space.
+
+00:52:18.830 --> 00:52:21.890 align:middle line:84%
+And this is exactly
+what happens here.
+
+00:52:21.890 --> 00:52:24.310 align:middle line:84%
+So we take our
+vector, r, turn it
+
+00:52:24.310 --> 00:52:26.890 align:middle line:84%
+into a quaternion
+with 0 scalar part.
+
+00:52:26.890 --> 00:52:31.600 align:middle line:84%
+Then we pre-multiply by q and
+post-multiply by q conjugate.
+
+00:52:31.600 --> 00:52:35.120 align:middle line:84%
+And magically, we're
+back in the real world
+
+00:52:35.120 --> 00:52:39.520 align:middle line:84%
+so that this quaternion, r
+prime, has a 0 scalar part.
+
+00:52:39.520 --> 00:52:42.550 align:middle line:84%
+And so this is how we're
+going to do rotation.
+
+00:52:42.550 --> 00:52:45.460 align:middle line:84%
+Now, there are many different
+ways of analyzing this.
+
+00:52:45.460 --> 00:52:50.710 align:middle line:84%
+One is to use that trick we
+had of representing quaternion
+
+00:52:50.710 --> 00:52:53.350 align:middle line:84%
+multiplication as
+multiplication of 4
+
+00:52:53.350 --> 00:52:55.960 align:middle line:84%
+by 4 matrices and the
+four-vector, right?
+
+00:52:55.960 --> 00:53:00.400 align:middle line:84%
+So we take these first two
+and turn them into that.
+
+00:53:00.400 --> 00:53:04.480 align:middle line:84%
+And then we take the
+second multiplication.
+
+00:53:04.480 --> 00:53:07.780 align:middle line:84%
+And this time, we
+turn the q conjugate
+
+00:53:07.780 --> 00:53:11.350 align:middle line:84%
+into a matrix, this
+matrix over here.
+
+00:53:11.350 --> 00:53:14.080 align:middle line:84%
+OK, so this
+operation is actually
+
+00:53:14.080 --> 00:53:15.820 align:middle line:90%
+equivalent to that operation.
+
+00:53:15.820 --> 00:53:16.765 align:middle line:90%
+And what is this?
+
+00:53:16.765 --> 00:53:18.400 align:middle line:90%
+This is a 4 by 4 matrix.
+
+00:53:18.400 --> 00:53:20.710 align:middle line:84%
+It's a product of
+two 4 by 4 matrices.
+
+00:53:20.710 --> 00:53:24.500 align:middle line:84%
+And if you multiply
+them out, you get this.
+
+00:53:24.500 --> 00:53:28.040 align:middle line:84%
+And this-- the most
+interesting property of this
+
+00:53:28.040 --> 00:53:31.520 align:middle line:84%
+is that the first row and the
+first column are mostly zeros.
+
+00:53:31.520 --> 00:53:34.070 align:middle line:84%
+And the result is that
+if you have a vector
+
+00:53:34.070 --> 00:53:36.980 align:middle line:90%
+in 3D, which has a zero part--
+
+00:53:36.980 --> 00:53:41.870 align:middle line:84%
+scalar part and multiply it by
+this, there'll be no 0 scalar
+
+00:53:41.870 --> 00:53:44.630 align:middle line:84%
+apart, right, because you're
+multiplying this by 0.
+
+00:53:44.630 --> 00:53:47.630 align:middle line:84%
+And then you're adding all
+of these zeros multiplied
+
+00:53:47.630 --> 00:53:48.470 align:middle line:90%
+by whatever.
+
+00:53:48.470 --> 00:53:50.420 align:middle line:90%
+And you get 0.
+
+00:53:50.420 --> 00:53:54.830 align:middle line:84%
+So all this has proved so far
+is that this operation will,
+
+00:53:54.830 --> 00:53:56.960 align:middle line:90%
+in fact, get you back into 3D.
+
+00:53:56.960 --> 00:54:03.970 align:middle line:84%
+So and this-- by the
+way, this submatrix is--
+
+00:54:03.970 --> 00:54:07.975 align:middle line:84%
+and this actually is our 3 by
+3 orthonormal rotation matrix.
+
+00:54:07.975 --> 00:54:14.140 align:middle line:90%
+
+
+00:54:14.140 --> 00:54:19.240 align:middle line:84%
+OK, so that's the equation
+we're going to use for rotation.
+
+00:54:19.240 --> 00:54:21.190 align:middle line:90%
+And this is the scalar part.
+
+00:54:21.190 --> 00:54:22.990 align:middle line:90%
+We can compute the scalar part.
+
+00:54:22.990 --> 00:54:26.590 align:middle line:84%
+And if the scalar part of
+the original vector is 0,
+
+00:54:26.590 --> 00:54:30.190 align:middle line:84%
+we get 0 for the scalar
+part of the new vector.
+
+00:54:30.190 --> 00:54:32.270 align:middle line:84%
+The vector part can
+be computed this way.
+
+00:54:32.270 --> 00:54:36.190 align:middle line:84%
+So if you don't want to jump
+into the ocean of quaternions,
+
+00:54:36.190 --> 00:54:38.990 align:middle line:84%
+you can do everything
+using scalars and vectors.
+
+00:54:38.990 --> 00:54:40.690 align:middle line:90%
+Here's the formula, right?
+
+00:54:40.690 --> 00:54:46.540 align:middle line:84%
+So just dot products and
+cross products-- very easy.
+
+00:54:46.540 --> 00:54:50.920 align:middle line:84%
+When we use this
+operation, we can easily--
+
+00:54:50.920 --> 00:54:52.600 align:middle line:84%
+well, with a bit
+of algebra, we can
+
+00:54:52.600 --> 00:54:54.910 align:middle line:84%
+prove that it preserves
+dot products, right?
+
+00:54:54.910 --> 00:54:57.590 align:middle line:84%
+You just take this
+formula, apply it to r,
+
+00:54:57.590 --> 00:54:59.590 align:middle line:84%
+then apply it to s,
+take the dot product.
+
+00:54:59.590 --> 00:55:02.780 align:middle line:90%
+And you get r dot s.
+
+00:55:02.780 --> 00:55:05.650 align:middle line:84%
+And so it preserves
+dot products.
+
+00:55:05.650 --> 00:55:07.480 align:middle line:84%
+Similarly, it preserves
+triple products.
+
+00:55:07.480 --> 00:55:10.810 align:middle line:84%
+Remember we had this special
+form that this multiplication
+
+00:55:10.810 --> 00:55:15.130 align:middle line:84%
+gave us a triple product of the
+vector, the underlying vectors?
+
+00:55:15.130 --> 00:55:17.560 align:middle line:84%
+Well, it preserves
+triple products.
+
+00:55:17.560 --> 00:55:18.400 align:middle line:90%
+So that's it.
+
+00:55:18.400 --> 00:55:20.650 align:middle line:90%
+It's a rotation, right?
+
+00:55:20.650 --> 00:55:21.820 align:middle line:90%
+It preserves dot products.
+
+00:55:21.820 --> 00:55:24.350 align:middle line:90%
+It preserves triple products.
+
+00:55:24.350 --> 00:55:26.170 align:middle line:90%
+So that's good.
+
+00:55:26.170 --> 00:55:28.570 align:middle line:84%
+We don't know yet
+what rotation, but we
+
+00:55:28.570 --> 00:55:30.340 align:middle line:84%
+know it has to be a
+rotation, because it
+
+00:55:30.340 --> 00:55:32.170 align:middle line:90%
+preserves length and angles.
+
+00:55:32.170 --> 00:55:34.620 align:middle line:90%
+And it preserves handedness.
+
+00:55:34.620 --> 00:55:37.020 align:middle line:84%
+And then the other thing
+we were talking about
+
+00:55:37.020 --> 00:55:40.320 align:middle line:84%
+was not just rotating a vector
+but composing rotations.
+
+00:55:40.320 --> 00:55:41.940 align:middle line:90%
+We wanted that to be easy.
+
+00:55:41.940 --> 00:55:45.450 align:middle line:84%
+Well, so suppose
+we first rotate--
+
+00:55:45.450 --> 00:55:46.530 align:middle line:90%
+we take our vector, r.
+
+00:55:46.530 --> 00:55:48.900 align:middle line:90%
+We rotate it using q.
+
+00:55:48.900 --> 00:55:52.020 align:middle line:84%
+And then we take the result,
+and we rotate it using p.
+
+00:55:52.020 --> 00:55:53.800 align:middle line:90%
+So we write this.
+
+00:55:53.800 --> 00:55:56.610 align:middle line:84%
+And because these
+operations are associative,
+
+00:55:56.610 --> 00:55:58.500 align:middle line:90%
+I can rewrite it this way.
+
+00:55:58.500 --> 00:56:02.520 align:middle line:84%
+And that tells you, oh,
+composition of rotation
+
+00:56:02.520 --> 00:56:04.380 align:middle line:84%
+is just multiplication
+of quaternions--
+
+00:56:04.380 --> 00:56:08.650 align:middle line:84%
+it's very easy and actually
+computationally efficient,
+
+00:56:08.650 --> 00:56:13.380 align:middle line:84%
+as well, which is very different
+from axis and angle notation
+
+00:56:13.380 --> 00:56:20.040 align:middle line:84%
+or Euler angles, where it's
+very hard to compose rotations.
+
+00:56:20.040 --> 00:56:25.860 align:middle line:84%
+So then we need to figure
+out what rotation is it,
+
+00:56:25.860 --> 00:56:29.010 align:middle line:84%
+or if we have specified
+rotation in some other form,
+
+00:56:29.010 --> 00:56:31.740 align:middle line:84%
+how do we turn it
+into quaternion?
+
+00:56:31.740 --> 00:56:35.490 align:middle line:84%
+Well, this is the formula
+that we just sort of
+
+00:56:35.490 --> 00:56:37.890 align:middle line:90%
+derived on the previous page.
+
+00:56:37.890 --> 00:56:42.270 align:middle line:84%
+And here's Rodrigues'
+formula from a while back.
+
+00:56:42.270 --> 00:56:45.120 align:middle line:84%
+And then if we identify
+corresponding pairs,
+
+00:56:45.120 --> 00:56:48.060 align:middle line:84%
+first thing you notice is
+that q, the vector part,
+
+00:56:48.060 --> 00:56:49.570 align:middle line:90%
+is parallel to omega.
+
+00:56:49.570 --> 00:56:51.570 align:middle line:84%
+So the vector part
+of the quaternion
+
+00:56:51.570 --> 00:56:56.760 align:middle line:84%
+is in the direction of the
+axis, which sort of makes sense.
+
+00:56:56.760 --> 00:56:59.040 align:middle line:84%
+And we can actually
+prove that easily.
+
+00:56:59.040 --> 00:57:04.710 align:middle line:90%
+
+
+00:57:04.710 --> 00:57:08.830 align:middle line:84%
+If you plug q in here
+for r, what happens?
+
+00:57:08.830 --> 00:57:14.200 align:middle line:84%
+Well, this part drops out,
+because a a cross 2 is 0.
+
+00:57:14.200 --> 00:57:18.820 align:middle line:84%
+And then this becomes
+q dot q times q.
+
+00:57:18.820 --> 00:57:21.280 align:middle line:84%
+And this becomes
+something times q.
+
+00:57:21.280 --> 00:57:24.220 align:middle line:90%
+So the whole thing--
+
+00:57:24.220 --> 00:57:26.630 align:middle line:84%
+both of these are vectors
+in the q-direction.
+
+00:57:26.630 --> 00:57:30.340 align:middle line:84%
+So r prime is going to be
+in the q-direction-- so very
+
+00:57:30.340 --> 00:57:33.940 align:middle line:90%
+easy to show that q becomes q.
+
+00:57:33.940 --> 00:57:38.120 align:middle line:90%
+And that's Euler's axis theorem.
+
+00:57:38.120 --> 00:57:41.830 align:middle line:84%
+So it's very easy to see that
+the vector part is parallel
+
+00:57:41.830 --> 00:57:44.750 align:middle line:90%
+to the axis of rotation.
+
+00:57:44.750 --> 00:57:47.350 align:middle line:84%
+We don't know yet how
+long it's supposed to be.
+
+00:57:47.350 --> 00:57:49.240 align:middle line:84%
+And we don't know
+what the angle is.
+
+00:57:49.240 --> 00:57:51.970 align:middle line:84%
+But anyway, leave
+out some of this--
+
+00:57:51.970 --> 00:57:54.460 align:middle line:84%
+conclusion is this is
+our representation--
+
+00:57:54.460 --> 00:57:55.370 align:middle line:90%
+our conversion.
+
+00:57:55.370 --> 00:58:02.530 align:middle line:84%
+So if we know axis and angle,
+we can compute the quaternion.
+
+00:58:02.530 --> 00:58:04.840 align:middle line:84%
+So that's one of the
+conversions between the--
+
+00:58:04.840 --> 00:58:06.970 align:middle line:84%
+we have eight different
+ways of representing it.
+
+00:58:06.970 --> 00:58:10.720 align:middle line:90%
+So they're 8 times 7--
+
+00:58:10.720 --> 00:58:13.520 align:middle line:84%
+56 different conversions
+we could possibly do,
+
+00:58:13.520 --> 00:58:15.560 align:middle line:90%
+but we're not going to do them.
+
+00:58:15.560 --> 00:58:16.510 align:middle line:90%
+So this is one.
+
+00:58:16.510 --> 00:58:20.020 align:middle line:84%
+The other one we saw
+earlier, where we
+
+00:58:20.020 --> 00:58:21.730 align:middle line:90%
+produce the orthonormal matrix.
+
+00:58:21.730 --> 00:58:23.560 align:middle line:84%
+That's another important
+one, because we
+
+00:58:23.560 --> 00:58:25.570 align:middle line:84%
+use orthonormal
+matrices all the time.
+
+00:58:25.570 --> 00:58:28.060 align:middle line:84%
+We need to be able to go
+back and forth between axis
+
+00:58:28.060 --> 00:58:30.220 align:middle line:84%
+and angle, which
+is this formula,
+
+00:58:30.220 --> 00:58:32.500 align:middle line:84%
+and between the
+orthonormal matrix,
+
+00:58:32.500 --> 00:58:34.840 align:middle line:84%
+and that was that
+previous formula.
+
+00:58:34.840 --> 00:58:37.760 align:middle line:84%
+Now, so there are two
+things about this.
+
+00:58:37.760 --> 00:58:39.970 align:middle line:84%
+One of them-- this
+is a unit quaternion.
+
+00:58:39.970 --> 00:58:43.480 align:middle line:84%
+We easily proved you take
+its dot product with itself.
+
+00:58:43.480 --> 00:58:45.640 align:middle line:84%
+And you get cos
+squared theta over 2
+
+00:58:45.640 --> 00:58:48.130 align:middle line:90%
+plus sine squared theta over 2.
+
+00:58:48.130 --> 00:58:49.100 align:middle line:90%
+So that's one thing.
+
+00:58:49.100 --> 00:58:52.030 align:middle line:84%
+So we're not talking about
+arbitrary quaternions, just
+
+00:58:52.030 --> 00:58:53.170 align:middle line:90%
+unit quaternions.
+
+00:58:53.170 --> 00:58:56.590 align:middle line:84%
+And then the other thing
+that's a little bit annoying
+
+00:58:56.590 --> 00:59:00.920 align:middle line:84%
+is that minus q is the
+same rotation as plus q.
+
+00:59:00.920 --> 00:59:01.420 align:middle line:90%
+Why?
+
+00:59:01.420 --> 00:59:04.720 align:middle line:84%
+Well, imagine you plugged
+minus q into this formula.
+
+00:59:04.720 --> 00:59:06.550 align:middle line:90%
+The minus is just--
+
+00:59:06.550 --> 00:59:07.580 align:middle line:90%
+disappear.
+
+00:59:07.580 --> 00:59:09.560 align:middle line:90%
+So what does this mean?
+
+00:59:09.560 --> 00:59:12.460 align:middle line:84%
+It means that if we
+think of the sphere
+
+00:59:12.460 --> 00:59:15.590 align:middle line:84%
+as representing the
+space of rotation,
+
+00:59:15.590 --> 00:59:18.400 align:middle line:84%
+opposite points are
+actually the same rotation.
+
+00:59:18.400 --> 00:59:24.550 align:middle line:84%
+So it's very nice to think of
+a sphere in four dimensions
+
+00:59:24.550 --> 00:59:26.170 align:middle line:90%
+as the space of rotation.
+
+00:59:26.170 --> 00:59:29.140 align:middle line:84%
+And then we can produce
+ways of sampling that space
+
+00:59:29.140 --> 00:59:30.670 align:middle line:84%
+and taking integrals
+and taking--
+
+00:59:30.670 --> 00:59:32.530 align:middle line:90%
+computing averages and so on.
+
+00:59:32.530 --> 00:59:35.470 align:middle line:84%
+But you have to keep in mind
+that you really only want
+
+00:59:35.470 --> 00:59:38.170 align:middle line:84%
+half the sphere, because
+the opposite side,
+
+00:59:38.170 --> 00:59:41.580 align:middle line:84%
+the reflected side represents
+the same rotations.
+
+00:59:41.580 --> 00:59:44.130 align:middle line:90%
+
+
+00:59:44.130 --> 00:59:46.320 align:middle line:84%
+And [INAUDIBLE]
+points are identified.
+
+00:59:46.320 --> 00:59:49.950 align:middle line:84%
+So we're going to use
+this in photogrammetry
+
+00:59:49.950 --> 00:59:54.932 align:middle line:84%
+and in particular, in
+absolute orientation.
+
+00:59:54.932 --> 00:59:56.140 align:middle line:90%
+We already talked about that.
+
+00:59:56.140 --> 00:59:57.640 align:middle line:90%
+And this is from last lecture.
+
+00:59:57.640 --> 01:00:01.470 align:middle line:84%
+So we got points in
+space identified,
+
+01:00:01.470 --> 01:00:03.180 align:middle line:84%
+measured in two
+coordinate systems.
+
+01:00:03.180 --> 01:00:06.150 align:middle line:84%
+We want to know the
+coordinate transformation
+
+01:00:06.150 --> 01:00:09.320 align:middle line:90%
+between those two systems.
+
+01:00:09.320 --> 01:00:12.220 align:middle line:84%
+And it's dual to the other
+problem, where we have
+
+01:00:12.220 --> 01:00:13.510 align:middle line:90%
+the same coordinate system.
+
+01:00:13.510 --> 01:00:15.220 align:middle line:90%
+But we have two objects--
+
+01:00:15.220 --> 01:00:17.350 align:middle line:90%
+or we have one object moving.
+
+01:00:17.350 --> 01:00:20.470 align:middle line:84%
+And we modeled it
+this way, where
+
+01:00:20.470 --> 01:00:23.380 align:middle line:84%
+coordinates in the left
+system are rotated,
+
+01:00:23.380 --> 01:00:26.260 align:middle line:84%
+and it's translated
+to produce coordinates
+
+01:00:26.260 --> 01:00:28.300 align:middle line:90%
+in the right coordinate system.
+
+01:00:28.300 --> 01:00:31.420 align:middle line:84%
+And we want the best-fit
+rotation and translation,
+
+01:00:31.420 --> 01:00:33.760 align:middle line:84%
+meaning we want to
+minimize some error.
+
+01:00:33.760 --> 01:00:37.240 align:middle line:84%
+And what we're given are a
+bunch of corresponding points
+
+01:00:37.240 --> 01:00:39.670 align:middle line:84%
+measured in the 2
+coordinate system--
+
+01:00:39.670 --> 01:00:41.830 align:middle line:90%
+left-- left and right.
+
+01:00:41.830 --> 01:00:44.290 align:middle line:84%
+And then we talked
+about this mechanical,
+
+01:00:44.290 --> 01:00:48.730 align:middle line:84%
+this physical
+analog that we want
+
+01:00:48.730 --> 01:00:50.230 align:middle line:90%
+to make these errors small.
+
+01:00:50.230 --> 01:00:54.010 align:middle line:84%
+And so one way to do it is
+to have these springs, which
+
+01:00:54.010 --> 01:00:57.770 align:middle line:84%
+have energy proportional
+to the distance squared.
+
+01:00:57.770 --> 01:01:00.670 align:middle line:84%
+And the energy-- total
+energy in those springs
+
+01:01:00.670 --> 01:01:02.620 align:middle line:90%
+is the sum of squares of errors.
+
+01:01:02.620 --> 01:01:04.810 align:middle line:84%
+And the system wants
+to minimize that.
+
+01:01:04.810 --> 01:01:09.010 align:middle line:84%
+So that's the physical model
+of how it finds the rotation
+
+01:01:09.010 --> 01:01:12.310 align:middle line:90%
+and translation.
+
+01:01:12.310 --> 01:01:16.000 align:middle line:90%
+So then we did this.
+
+01:01:16.000 --> 01:01:19.240 align:middle line:84%
+So this is the
+error term, right,
+
+01:01:19.240 --> 01:01:21.850 align:middle line:84%
+because if I take
+the left coordinate
+
+01:01:21.850 --> 01:01:25.660 align:middle line:84%
+and I rotate and
+translate it, I get this.
+
+01:01:25.660 --> 01:01:29.970 align:middle line:84%
+And that should be equal
+to the right coordinate.
+
+01:01:29.970 --> 01:01:30.900 align:middle line:90%
+And I subtract them.
+
+01:01:30.900 --> 01:01:32.160 align:middle line:90%
+I get the remaining error.
+
+01:01:32.160 --> 01:01:33.130 align:middle line:90%
+I square that.
+
+01:01:33.130 --> 01:01:35.430 align:middle line:90%
+I add all of those errors.
+
+01:01:35.430 --> 01:01:38.370 align:middle line:84%
+Then first step-- let's
+find the translation.
+
+01:01:38.370 --> 01:01:40.630 align:middle line:90%
+And we did this last time.
+
+01:01:40.630 --> 01:01:43.830 align:middle line:84%
+One way to do it, which is not
+the way we did it in class,
+
+01:01:43.830 --> 01:01:47.490 align:middle line:84%
+is just differentiate with
+respect to the translation, r0.
+
+01:01:47.490 --> 01:01:52.120 align:middle line:84%
+And this notation--
+this is the norm,
+
+01:01:52.120 --> 01:01:55.440 align:middle line:84%
+which is really the dot product
+of this thing with itself.
+
+01:01:55.440 --> 01:01:59.260 align:middle line:84%
+If we differentiate
+it, we get twice this.
+
+01:01:59.260 --> 01:02:00.850 align:middle line:90%
+And we set that equal to 0.
+
+01:02:00.850 --> 01:02:02.200 align:middle line:90%
+And then we can split.
+
+01:02:02.200 --> 01:02:05.440 align:middle line:90%
+So we have a sum of three terms.
+
+01:02:05.440 --> 01:02:09.320 align:middle line:84%
+We can split that
+into three sums.
+
+01:02:09.320 --> 01:02:11.410 align:middle line:84%
+So for example-- of course,
+we get rid of the 2.
+
+01:02:11.410 --> 01:02:13.090 align:middle line:90%
+That's not very interesting.
+
+01:02:13.090 --> 01:02:14.020 align:middle line:90%
+And we get this.
+
+01:02:14.020 --> 01:02:18.130 align:middle line:84%
+And final result was
+just that the translation
+
+01:02:18.130 --> 01:02:25.060 align:middle line:84%
+is what takes the centroid in
+the left system after rotation
+
+01:02:25.060 --> 01:02:27.730 align:middle line:84%
+into the centroid
+of the right system.
+
+01:02:27.730 --> 01:02:32.320 align:middle line:84%
+So that's kind of
+intuitive and nice.
+
+01:02:32.320 --> 01:02:35.590 align:middle line:84%
+It says that whatever
+your transformation is,
+
+01:02:35.590 --> 01:02:38.230 align:middle line:84%
+it should map the centroid
+of this point cloud
+
+01:02:38.230 --> 01:02:40.450 align:middle line:84%
+into the centroid
+of that point cloud.
+
+01:02:40.450 --> 01:02:42.400 align:middle line:84%
+And one of the
+nice features of it
+
+01:02:42.400 --> 01:02:45.400 align:middle line:84%
+is that you don't even
+need correspondences.
+
+01:02:45.400 --> 01:02:48.260 align:middle line:84%
+You just compute the
+centroid of those clouds.
+
+01:02:48.260 --> 01:02:50.710 align:middle line:84%
+So for this part, you
+don't need to know
+
+01:02:50.710 --> 01:02:52.900 align:middle line:84%
+which point in the cloud
+corresponds to which
+
+01:02:52.900 --> 01:02:54.490 align:middle line:90%
+point in the other cloud.
+
+01:02:54.490 --> 01:02:56.980 align:middle line:84%
+And of course, right now
+we can't get the answer,
+
+01:02:56.980 --> 01:02:58.293 align:middle line:90%
+because we don't know r.
+
+01:02:58.293 --> 01:02:59.710 align:middle line:84%
+But this is the
+formula that we're
+
+01:02:59.710 --> 01:03:02.900 align:middle line:84%
+going to come back to at the
+end to get the translation.
+
+01:03:02.900 --> 01:03:09.610 align:middle line:84%
+And so at that point, we can
+move the origin to the centroid
+
+01:03:09.610 --> 01:03:13.180 align:middle line:84%
+and add a dash to
+the r's, indicating
+
+01:03:13.180 --> 01:03:16.270 align:middle line:84%
+they are now measured with
+respect to the centroid.
+
+01:03:16.270 --> 01:03:21.880 align:middle line:84%
+So when we do that,
+the formula simplifies.
+
+01:03:21.880 --> 01:03:25.960 align:middle line:84%
+Now that we're minimizing
+this expression,
+
+01:03:25.960 --> 01:03:31.840 align:middle line:84%
+where these r prime and
+R r prime and rl prime
+
+01:03:31.840 --> 01:03:34.120 align:middle line:84%
+are defined in
+terms of coordinates
+
+01:03:34.120 --> 01:03:37.060 align:middle line:84%
+with respect to the center,
+we subtract out the centroid--
+
+01:03:37.060 --> 01:03:39.070 align:middle line:90%
+subtract out the centroid there.
+
+01:03:39.070 --> 01:03:40.900 align:middle line:90%
+And OK, then we take this.
+
+01:03:40.900 --> 01:03:42.310 align:middle line:90%
+And we multiply this out.
+
+01:03:42.310 --> 01:03:45.970 align:middle line:84%
+Again, the non-squared
+is just the dot product
+
+01:03:45.970 --> 01:03:47.480 align:middle line:90%
+of this thing with itself.
+
+01:03:47.480 --> 01:03:49.330 align:middle line:84%
+So think of it
+written out that way.
+
+01:03:49.330 --> 01:03:51.790 align:middle line:84%
+Then when you multiply
+out, you get four terms.
+
+01:03:51.790 --> 01:03:55.510 align:middle line:84%
+You gather them up,
+and you get this.
+
+01:03:55.510 --> 01:03:57.740 align:middle line:84%
+And here, we use
+one little trick,
+
+01:03:57.740 --> 01:04:00.670 align:middle line:84%
+which is that we noted
+that the length of a vector
+
+01:04:00.670 --> 01:04:02.590 align:middle line:90%
+is not changed by rotation.
+
+01:04:02.590 --> 01:04:09.080 align:middle line:84%
+So over here, we really get r
+times the left vector squared.
+
+01:04:09.080 --> 01:04:12.050 align:middle line:84%
+But we know that after
+rotation, it's the same length.
+
+01:04:12.050 --> 01:04:14.670 align:middle line:90%
+So we just replace it.
+
+01:04:14.670 --> 01:04:18.330 align:middle line:84%
+OK, and at that point,
+these two things are fixed.
+
+01:04:18.330 --> 01:04:19.740 align:middle line:90%
+They're given by the data.
+
+01:04:19.740 --> 01:04:22.350 align:middle line:84%
+They're not going to depend
+on the rotation you pick.
+
+01:04:22.350 --> 01:04:24.430 align:middle line:90%
+So forget about them.
+
+01:04:24.430 --> 01:04:26.035 align:middle line:84%
+We need to focus on
+this middle term.
+
+01:04:26.035 --> 01:04:27.660 align:middle line:84%
+It's the only one we
+have control over.
+
+01:04:27.660 --> 01:04:29.070 align:middle line:90%
+We can change r.
+
+01:04:29.070 --> 01:04:30.720 align:middle line:90%
+But it has a minus sign.
+
+01:04:30.720 --> 01:04:32.700 align:middle line:84%
+So we're trying to
+minimize something.
+
+01:04:32.700 --> 01:04:36.250 align:middle line:84%
+So that means we want
+to maximize this term.
+
+01:04:36.250 --> 01:04:38.310 align:middle line:84%
+And that's what we
+got to last time.
+
+01:04:38.310 --> 01:04:44.160 align:middle line:84%
+And I was explaining it in
+terms of the sea urchin analogy,
+
+01:04:44.160 --> 01:04:45.780 align:middle line:90%
+where we've got these spines.
+
+01:04:45.780 --> 01:04:49.800 align:middle line:84%
+And we're trying to get them
+to be as lined up as close
+
+01:04:49.800 --> 01:04:52.170 align:middle line:84%
+as possible so that
+their dot product is
+
+01:04:52.170 --> 01:04:53.610 align:middle line:90%
+as large as possible.
+
+01:04:53.610 --> 01:04:55.830 align:middle line:84%
+The dot product of
+corresponding point--
+
+01:04:55.830 --> 01:04:58.700 align:middle line:90%
+now, we need correspondences.
+
+01:04:58.700 --> 01:05:04.970 align:middle line:84%
+And this is the classic problem
+in spacecraft attitude control.
+
+01:05:04.970 --> 01:05:10.940 align:middle line:84%
+You have the direction
+to stars in your cameras.
+
+01:05:10.940 --> 01:05:16.040 align:middle line:84%
+And you're trying to line them
+up with the catalog directions.
+
+01:05:16.040 --> 01:05:19.580 align:middle line:84%
+And of course, you
+want to make the--
+
+01:05:19.580 --> 01:05:21.828 align:middle line:84%
+and it's a good analogy,
+because in this case,
+
+01:05:21.828 --> 01:05:23.120 align:middle line:90%
+we don't care about the length.
+
+01:05:23.120 --> 01:05:24.162 align:middle line:90%
+We don't have the length.
+
+01:05:24.162 --> 01:05:26.150 align:middle line:84%
+We don't know--
+from the camera, we
+
+01:05:26.150 --> 01:05:28.040 align:middle line:84%
+have no idea how far
+away the stars are.
+
+01:05:28.040 --> 01:05:29.340 align:middle line:90%
+And we don't care.
+
+01:05:29.340 --> 01:05:32.270 align:middle line:84%
+And if we move sideways,
+actually that direction doesn't
+
+01:05:32.270 --> 01:05:35.540 align:middle line:84%
+change, because in comparison
+to the distance to the stars,
+
+01:05:35.540 --> 01:05:38.000 align:middle line:90%
+our own motion is microscopic.
+
+01:05:38.000 --> 01:05:43.130 align:middle line:84%
+So this would be the thing you
+want to maximize in that case.
+
+01:05:43.130 --> 01:05:45.780 align:middle line:90%
+And but how do you do it?
+
+01:05:45.780 --> 01:05:49.500 align:middle line:84%
+Well, we're sort of
+tuned to using calculus
+
+01:05:49.500 --> 01:05:52.320 align:middle line:84%
+to solve all these problems--
+just differentiate with respect
+
+01:05:52.320 --> 01:05:54.690 align:middle line:90%
+to the unknown transformation.
+
+01:05:54.690 --> 01:05:57.660 align:middle line:84%
+But what does it mean to
+differentiate with respect
+
+01:05:57.660 --> 01:05:58.350 align:middle line:90%
+to r?
+
+01:05:58.350 --> 01:05:59.880 align:middle line:84%
+Now, I'm sort of
+making fun of it.
+
+01:05:59.880 --> 01:06:03.060 align:middle line:84%
+But you can actually
+pursue this further.
+
+01:06:03.060 --> 01:06:06.810 align:middle line:84%
+What you need to do is not just
+differentiate with respect to r
+
+01:06:06.810 --> 01:06:08.820 align:middle line:84%
+but impose all of
+those constraints
+
+01:06:08.820 --> 01:06:09.900 align:middle line:90%
+that I talked about.
+
+01:06:09.900 --> 01:06:11.010 align:middle line:90%
+And you can do that.
+
+01:06:11.010 --> 01:06:12.570 align:middle line:90%
+It just gets messy.
+
+01:06:12.570 --> 01:06:16.590 align:middle line:84%
+You have to impose that r
+transpose r is the identity.
+
+01:06:16.590 --> 01:06:19.410 align:middle line:84%
+And you have to impose the
+determinant of r is plus 1.
+
+01:06:19.410 --> 01:06:22.480 align:middle line:90%
+Now, that's the hard one.
+
+01:06:22.480 --> 01:06:25.520 align:middle line:90%
+OK, so let's not do it that way.
+
+01:06:25.520 --> 01:06:29.870 align:middle line:84%
+Let's use our new fangled
+quaternion notation.
+
+01:06:29.870 --> 01:06:32.440 align:middle line:84%
+So here, we have the dot
+product of two vectors.
+
+01:06:32.440 --> 01:06:36.580 align:middle line:84%
+And we can express that here
+as the dot product of two
+
+01:06:36.580 --> 01:06:40.280 align:middle line:90%
+quaternions with 0 scalar part.
+
+01:06:40.280 --> 01:06:51.530 align:middle line:84%
+So we map this r li prime
+into a quaternion, r li prime.
+
+01:06:51.530 --> 01:06:55.970 align:middle line:84%
+And we map this R r i
+prime into this quaternion.
+
+01:06:55.970 --> 01:07:00.290 align:middle line:84%
+And all you've done is
+add the 0 scalar part.
+
+01:07:00.290 --> 01:07:04.190 align:middle line:84%
+I've also flipped them around,
+because dot products commute--
+
+01:07:04.190 --> 01:07:05.753 align:middle line:90%
+so can do that.
+
+01:07:05.753 --> 01:07:07.420 align:middle line:84%
+OK, and this is where
+I used that trick.
+
+01:07:07.420 --> 01:07:08.690 align:middle line:84%
+Remember when I said
+that sometimes you
+
+01:07:08.690 --> 01:07:11.060 align:middle line:84%
+want to move something from
+one side of a dot product
+
+01:07:11.060 --> 01:07:12.710 align:middle line:90%
+to the other.
+
+01:07:12.710 --> 01:07:16.002 align:middle line:84%
+Here, I've taken
+this quaternion,
+
+01:07:16.002 --> 01:07:17.210 align:middle line:90%
+flipped it to the other side.
+
+01:07:17.210 --> 01:07:19.010 align:middle line:90%
+But I had to conjugate it.
+
+01:07:19.010 --> 01:07:20.450 align:middle line:90%
+Now, it's already conjugated.
+
+01:07:20.450 --> 01:07:23.400 align:middle line:84%
+So conjugate of the conjugate
+is the thing itself.
+
+01:07:23.400 --> 01:07:26.270 align:middle line:90%
+So I get this expression.
+
+01:07:26.270 --> 01:07:29.590 align:middle line:84%
+And then I make
+use of the property
+
+01:07:29.590 --> 01:07:33.460 align:middle line:84%
+that I can write this quaternion
+product as a matrix times
+
+01:07:33.460 --> 01:07:34.120 align:middle line:90%
+vector.
+
+01:07:34.120 --> 01:07:37.000 align:middle line:84%
+And I can write this as
+a matrix times vector.
+
+01:07:37.000 --> 01:07:38.350 align:middle line:90%
+So I get that.
+
+01:07:38.350 --> 01:07:41.740 align:middle line:84%
+And then I make use of the
+fact that a dot product is just
+
+01:07:41.740 --> 01:07:46.170 align:middle line:84%
+the left thing transpose
+multiplied by the right thing.
+
+01:07:46.170 --> 01:07:49.770 align:middle line:84%
+And then finally, I
+can pull out the q.
+
+01:07:49.770 --> 01:07:50.760 align:middle line:90%
+So this is important.
+
+01:07:50.760 --> 01:07:54.780 align:middle line:84%
+I can separate out
+the q on both sides.
+
+01:07:54.780 --> 01:07:58.510 align:middle line:90%
+So it doesn't vary with i.
+
+01:07:58.510 --> 01:08:00.625 align:middle line:84%
+And so I end up
+with this product.
+
+01:08:00.625 --> 01:08:03.520 align:middle line:90%
+
+
+01:08:03.520 --> 01:08:05.850 align:middle line:90%
+So this is where all my data is.
+
+01:08:05.850 --> 01:08:08.310 align:middle line:84%
+All my measurements
+are buried in here.
+
+01:08:08.310 --> 01:08:11.920 align:middle line:84%
+This is a 4 by 4 matrix that
+I get from my measurements.
+
+01:08:11.920 --> 01:08:13.980 align:middle line:84%
+And now, all I want to
+do is make this thing
+
+01:08:13.980 --> 01:08:16.330 align:middle line:90%
+as large as possible--
+
+01:08:16.330 --> 01:08:20.590 align:middle line:84%
+well, not quite, because I
+can make this as large as I
+
+01:08:20.590 --> 01:08:22.990 align:middle line:90%
+like by making q large, right?
+
+01:08:22.990 --> 01:08:25.540 align:middle line:84%
+So I have to be careful
+to impose that constraint.
+
+01:08:25.540 --> 01:08:31.240 align:middle line:84%
+And so quaternions are not
+a redundant representation,
+
+01:08:31.240 --> 01:08:34.210 align:middle line:90%
+because they have four numbers.
+
+01:08:34.210 --> 01:08:38.029 align:middle line:84%
+And you have to impose
+this extra constraint.
+
+01:08:38.029 --> 01:08:40.319 align:middle line:84%
+OK, and then there are
+different ways of doing this.
+
+01:08:40.319 --> 01:08:43.640 align:middle line:90%
+So first of all, let's see.
+
+01:08:43.640 --> 01:08:44.510 align:middle line:90%
+What is N?
+
+01:08:44.510 --> 01:08:49.010 align:middle line:84%
+Well, N is, again,
+got from the data.
+
+01:08:49.010 --> 01:08:51.420 align:middle line:84%
+And there are two
+ways to do this.
+
+01:08:51.420 --> 01:08:53.420 align:middle line:84%
+If you know about
+Lagrange multipliers,
+
+01:08:53.420 --> 01:08:57.330 align:middle line:84%
+you can add another term
+that imposes the constraint.
+
+01:08:57.330 --> 01:09:01.130 align:middle line:84%
+So the constraint is
+that q dot q equals 1,
+
+01:09:01.130 --> 01:09:04.010 align:middle line:84%
+or minus 1 minus
+q dot q equals 0.
+
+01:09:04.010 --> 01:09:05.660 align:middle line:90%
+So you can impose that way.
+
+01:09:05.660 --> 01:09:07.490 align:middle line:84%
+And we'll do it another
+way that doesn't
+
+01:09:07.490 --> 01:09:11.170 align:middle line:84%
+involve needing to know
+about Lagrange multipliers.
+
+01:09:11.170 --> 01:09:14.800 align:middle line:84%
+Anyway, in either method, we can
+now differentiate with respect
+
+01:09:14.800 --> 01:09:17.890 align:middle line:90%
+to q, which is amazing.
+
+01:09:17.890 --> 01:09:20.800 align:middle line:84%
+We can differentiate
+with respect to rotation.
+
+01:09:20.800 --> 01:09:22.479 align:middle line:84%
+Of course, in the
+case of translation,
+
+01:09:22.479 --> 01:09:25.479 align:middle line:84%
+no one's surprised you can
+differentiate with respect
+
+01:09:25.479 --> 01:09:27.430 align:middle line:90%
+to translation or position.
+
+01:09:27.430 --> 01:09:30.069 align:middle line:84%
+But for rotation,
+that's quite something.
+
+01:09:30.069 --> 01:09:32.970 align:middle line:90%
+If we do, we get this.
+
+01:09:32.970 --> 01:09:35.430 align:middle line:84%
+And this is just using
+the ordinary rules
+
+01:09:35.430 --> 01:09:39.479 align:middle line:84%
+for differentiation of a dot
+product and differentiation
+
+01:09:39.479 --> 01:09:42.350 align:middle line:84%
+of a matrix times a
+vector, which by the way,
+
+01:09:42.350 --> 01:09:45.220 align:middle line:84%
+are in the appendix of the
+book, which by the way,
+
+01:09:45.220 --> 01:09:46.060 align:middle line:90%
+is on Stellar.
+
+01:09:46.060 --> 01:09:48.240 align:middle line:84%
+So if you need to
+refresh your memory
+
+01:09:48.240 --> 01:09:50.670 align:middle line:84%
+about differentiating
+with respect to a vector,
+
+01:09:50.670 --> 01:09:53.250 align:middle line:90%
+it's all there.
+
+01:09:53.250 --> 01:09:55.510 align:middle line:90%
+And so what does this say?
+
+01:09:55.510 --> 01:09:59.200 align:middle line:84%
+Well, this says that
+Nq equals lambda q.
+
+01:09:59.200 --> 01:10:01.830 align:middle line:84%
+Well, that should remind you of
+stuff we've done before, right?
+
+01:10:01.830 --> 01:10:03.480 align:middle line:90%
+It's an eigenvector.
+
+01:10:03.480 --> 01:10:07.440 align:middle line:84%
+So q has to be an eigenvector,
+and lambda is the eigenvalue.
+
+01:10:07.440 --> 01:10:10.290 align:middle line:84%
+And since we want to make
+this as large as possible,
+
+01:10:10.290 --> 01:10:12.600 align:middle line:84%
+we pick the eigenvector
+that corresponds
+
+01:10:12.600 --> 01:10:14.940 align:middle line:84%
+to the largest eigen--
+which is sort of unusual.
+
+01:10:14.940 --> 01:10:17.670 align:middle line:84%
+In the past, we've always
+wanted to minimize something.
+
+01:10:17.670 --> 01:10:20.550 align:middle line:84%
+We wanted the
+smallest eigenvalue
+
+01:10:20.550 --> 01:10:22.380 align:middle line:90%
+here because of that sign flip.
+
+01:10:22.380 --> 01:10:25.320 align:middle line:90%
+We want the largest one.
+
+01:10:25.320 --> 01:10:28.110 align:middle line:84%
+And what is it the
+eigenvector of?
+
+01:10:28.110 --> 01:10:31.440 align:middle line:84%
+It's a 4 by 4 real
+symmetric matrix, which
+
+01:10:31.440 --> 01:10:33.720 align:middle line:90%
+is constructed from the data.
+
+01:10:33.720 --> 01:10:39.450 align:middle line:84%
+And so a couple of notes on
+that-- so one of them is we
+
+01:10:39.450 --> 01:10:41.490 align:middle line:84%
+said for 2 by-- for
+a 2 by 2 matrix,
+
+01:10:41.490 --> 01:10:44.670 align:middle line:84%
+we actually explicitly gave the
+eigenvalues and eigenvectors,
+
+01:10:44.670 --> 01:10:46.650 align:middle line:84%
+because we know how
+to solve quadratics.
+
+01:10:46.650 --> 01:10:50.550 align:middle line:84%
+And I mentioned last
+time that for 3 by 3,
+
+01:10:50.550 --> 01:10:53.550 align:middle line:84%
+it can be done, because the
+characteristic equation is
+
+01:10:53.550 --> 01:10:55.500 align:middle line:90%
+a cubic polynomial in lambda.
+
+01:10:55.500 --> 01:11:00.660 align:middle line:84%
+And someone knows how to
+solve cubics in closed form.
+
+01:11:00.660 --> 01:11:04.020 align:middle line:84%
+By the way, this used to
+be a big game, particularly
+
+01:11:04.020 --> 01:11:06.300 align:middle line:84%
+amongst the Italian
+mathematicians.
+
+01:11:06.300 --> 01:11:11.100 align:middle line:84%
+They would-- these problems
+were a real puzzle to them.
+
+01:11:11.100 --> 01:11:15.060 align:middle line:84%
+And they were very proud when
+they solved them correctly so.
+
+01:11:15.060 --> 01:11:20.070 align:middle line:84%
+But there wasn't the same
+sort of modern publication
+
+01:11:20.070 --> 01:11:21.720 align:middle line:90%
+and tenure and whatever.
+
+01:11:21.720 --> 01:11:24.450 align:middle line:84%
+It's like you've solved
+this tough problem.
+
+01:11:24.450 --> 01:11:26.460 align:middle line:90%
+And you're very proud of it.
+
+01:11:26.460 --> 01:11:27.580 align:middle line:90%
+What do you do with it?
+
+01:11:27.580 --> 01:11:29.340 align:middle line:84%
+You don't want to
+just give it away.
+
+01:11:29.340 --> 01:11:31.980 align:middle line:84%
+And yet, you want to be
+able to say later, you know,
+
+01:11:31.980 --> 01:11:33.510 align:middle line:90%
+I got that 10 years ago.
+
+01:11:33.510 --> 01:11:36.030 align:middle line:84%
+So they've come up with
+all these weird ways
+
+01:11:36.030 --> 01:11:41.340 align:middle line:84%
+of coding and coding their
+solution and like in a story
+
+01:11:41.340 --> 01:11:45.210 align:middle line:84%
+or as a sort of parable or
+some sort of other mathematics.
+
+01:11:45.210 --> 01:11:47.760 align:middle line:84%
+And then later on,
+Ferrari, who was
+
+01:11:47.760 --> 01:11:49.620 align:middle line:84%
+one of the guys
+who did this, could
+
+01:11:49.620 --> 01:11:52.480 align:middle line:84%
+say that, oh, I solved
+this years before Cardano,
+
+01:11:52.480 --> 01:11:55.050 align:middle line:84%
+who is another guy, because
+look at that poem I wrote.
+
+01:11:55.050 --> 01:11:57.220 align:middle line:90%
+It tells you how to do this.
+
+01:11:57.220 --> 01:12:03.050 align:middle line:84%
+So anyway, they discovered
+how to solve cubics.
+
+01:12:03.050 --> 01:12:05.390 align:middle line:84%
+Here, we're going to
+have a quartic, right,
+
+01:12:05.390 --> 01:12:06.380 align:middle line:90%
+because it's 4 by 4.
+
+01:12:06.380 --> 01:12:07.820 align:middle line:90%
+It's going to be fourth order.
+
+01:12:07.820 --> 01:12:09.770 align:middle line:90%
+And guess what.
+
+01:12:09.770 --> 01:12:11.690 align:middle line:90%
+They have closed-from solutions.
+
+01:12:11.690 --> 01:12:14.120 align:middle line:84%
+And those Italian
+mathematicians and others
+
+01:12:14.120 --> 01:12:16.455 align:middle line:90%
+figured out how to do it.
+
+01:12:16.455 --> 01:12:18.330 align:middle line:84%
+Basically, how do you
+do any of these things?
+
+01:12:18.330 --> 01:12:20.600 align:middle line:84%
+Well, the usual trick--
+you try and find
+
+01:12:20.600 --> 01:12:22.700 align:middle line:84%
+a way of reducing third
+order to second order,
+
+01:12:22.700 --> 01:12:24.680 align:middle line:84%
+because you know how
+to do second order.
+
+01:12:24.680 --> 01:12:29.450 align:middle line:84%
+And quartics-- first step
+is reduce it to a cubic.
+
+01:12:29.450 --> 01:12:32.000 align:middle line:84%
+Solve the cubic, and
+then the rest is easy.
+
+01:12:32.000 --> 01:12:35.540 align:middle line:84%
+And so can you
+solve fifth order?
+
+01:12:35.540 --> 01:12:38.120 align:middle line:90%
+
+
+01:12:38.120 --> 01:12:41.810 align:middle line:84%
+No, OK, so it's good that some
+of you know that that's it.
+
+01:12:41.810 --> 01:12:44.300 align:middle line:84%
+You can't-- now, of course
+today with computers,
+
+01:12:44.300 --> 01:12:46.650 align:middle line:84%
+we can always numerically
+solve any of these.
+
+01:12:46.650 --> 01:12:52.640 align:middle line:84%
+But if you want to have a,
+quote, closed-form solution,
+
+01:12:52.640 --> 01:12:56.130 align:middle line:84%
+then you do need to know that
+you can solve 1, 2, 3, 4.
+
+01:12:56.130 --> 01:12:57.020 align:middle line:90%
+But that's it.
+
+01:12:57.020 --> 01:12:59.600 align:middle line:84%
+Then higher order,
+you can't solve
+
+01:12:59.600 --> 01:13:03.240 align:middle line:84%
+in closed-form using addition,
+subtraction, multiplication,
+
+01:13:03.240 --> 01:13:06.200 align:middle line:90%
+and square roots.
+
+01:13:06.200 --> 01:13:10.850 align:middle line:90%
+OK, so this matrix down here--
+
+01:13:10.850 --> 01:13:13.580 align:middle line:84%
+it look-- is more
+familiar to you than N.
+
+01:13:13.580 --> 01:13:16.280 align:middle line:84%
+That's because this is
+simply the dyadic product
+
+01:13:16.280 --> 01:13:18.980 align:middle line:84%
+of the vector in the
+left coordinate system
+
+01:13:18.980 --> 01:13:21.390 align:middle line:84%
+and the vector in the
+right coordinate system.
+
+01:13:21.390 --> 01:13:23.990 align:middle line:84%
+So this is a 3 by 3--
+each of these is a 3
+
+01:13:23.990 --> 01:13:27.230 align:middle line:84%
+by 3 matrix that's
+a dyadic product.
+
+01:13:27.230 --> 01:13:29.690 align:middle line:84%
+And you just keep on going,
+stepping through your point
+
+01:13:29.690 --> 01:13:31.700 align:middle line:90%
+pairs and adding them up.
+
+01:13:31.700 --> 01:13:37.040 align:middle line:84%
+And you get a 3 by 3 matrix,
+which is not symmetric.
+
+01:13:37.040 --> 01:13:41.210 align:middle line:84%
+And so it has nine
+independent quantities.
+
+01:13:41.210 --> 01:13:48.590 align:middle line:84%
+And let's think about
+N. Well, N is 4 by 4.
+
+01:13:48.590 --> 01:13:50.090 align:middle line:90%
+So it has 16.
+
+01:13:50.090 --> 01:13:51.125 align:middle line:90%
+So how does that work?
+
+01:13:51.125 --> 01:13:53.880 align:middle line:90%
+
+
+01:13:53.880 --> 01:13:57.090 align:middle line:84%
+It turns out that N
+is rather special.
+
+01:13:57.090 --> 01:13:58.920 align:middle line:90%
+It turns out N is symmetric.
+
+01:13:58.920 --> 01:14:05.580 align:middle line:84%
+And it turns out that it's
+not that easy to prove.
+
+01:14:05.580 --> 01:14:07.740 align:middle line:84%
+The one mistake
+in this paper was
+
+01:14:07.740 --> 01:14:10.110 align:middle line:84%
+that I think I said
+something like,
+
+01:14:10.110 --> 01:14:12.240 align:middle line:84%
+it's obvious that
+it's symmetric.
+
+01:14:12.240 --> 01:14:14.790 align:middle line:84%
+But it takes-- anyway,
+it's symmetric.
+
+01:14:14.790 --> 01:14:19.020 align:middle line:84%
+So that means 4 by 4 symmetric--
+we've got 4 on the diagonal,
+
+01:14:19.020 --> 01:14:21.780 align:middle line:90%
+and then we have 6 more--
+
+01:14:21.780 --> 01:14:25.470 align:middle line:84%
+no, 10-- we have 10
+independent-- so it's not 16.
+
+01:14:25.470 --> 01:14:26.460 align:middle line:90%
+But it's 10.
+
+01:14:26.460 --> 01:14:29.340 align:middle line:84%
+But it's still too many,
+right, because we only
+
+01:14:29.340 --> 01:14:32.850 align:middle line:84%
+have 9 in M. Well, it turns
+out that this matrix is very
+
+01:14:32.850 --> 01:14:37.800 align:middle line:84%
+special, because
+the determinant--
+
+01:14:37.800 --> 01:14:41.430 align:middle line:84%
+the characteristic
+equation up here has
+
+01:14:41.430 --> 01:14:45.720 align:middle line:84%
+this important property,
+that that cubic term is
+
+01:14:45.720 --> 01:14:51.250 align:middle line:84%
+0, which actually makes it
+easier to reduce it to a cubic.
+
+01:14:51.250 --> 01:14:58.730 align:middle line:84%
+And so N is a symmetric 4 by
+4 matrix with a trace of 0.
+
+01:14:58.730 --> 01:15:02.280 align:middle line:84%
+So that means we've
+got 10 minus 1 is 9.
+
+01:15:02.280 --> 01:15:03.830 align:middle line:90%
+So now, it matches.
+
+01:15:03.830 --> 01:15:06.140 align:middle line:90%
+M has 9 independent values.
+
+01:15:06.140 --> 01:15:07.752 align:middle line:84%
+OK, we don't need
+to really know--
+
+01:15:07.752 --> 01:15:09.710 align:middle line:84%
+and if you're actually
+going to implement this,
+
+01:15:09.710 --> 01:15:12.260 align:middle line:84%
+you might want to
+know this, but just do
+
+01:15:12.260 --> 01:15:14.450 align:middle line:84%
+know that you can compute
+all the coefficients
+
+01:15:14.450 --> 01:15:15.840 align:middle line:90%
+of the characteristic equation.
+
+01:15:15.840 --> 01:15:18.740 align:middle line:84%
+And then you go off
+and solve your quartic.
+
+01:15:18.740 --> 01:15:22.880 align:middle line:84%
+So the main application is going
+to be absolute orientation,
+
+01:15:22.880 --> 01:15:25.600 align:middle line:84%
+but it also has lots
+of other applications
+
+01:15:25.600 --> 01:15:27.860 align:middle line:90%
+that we already talked about.
+
+01:15:27.860 --> 01:15:30.880 align:middle line:84%
+And if you go over
+to Draper Lab, where
+
+01:15:30.880 --> 01:15:33.910 align:middle line:84%
+they do all this
+spacecraft control,
+
+01:15:33.910 --> 01:15:37.240 align:middle line:84%
+you'll find people, who
+know about quaternions,
+
+01:15:37.240 --> 01:15:40.630 align:middle line:84%
+because that's
+what's used there.
+
+01:15:40.630 --> 01:15:44.050 align:middle line:84%
+Desirable properties--
+so we have this table.
+
+01:15:44.050 --> 01:15:46.030 align:middle line:90%
+Let's see how we're doing.
+
+01:15:46.030 --> 01:15:47.840 align:middle line:90%
+Ability to rotate vectors--
+
+01:15:47.840 --> 01:15:51.790 align:middle line:90%
+yes, we-- qr q conjugate.
+
+01:15:51.790 --> 01:15:54.520 align:middle line:84%
+Ability to compose
+rotations-- yes, p times
+
+01:15:54.520 --> 01:15:56.470 align:middle line:90%
+q is the composition.
+
+01:15:56.470 --> 01:15:59.860 align:middle line:84%
+Intuitive, nonredundant
+representation-- well
+
+01:15:59.860 --> 01:16:01.750 align:middle line:90%
+it's almost nonredundant.
+
+01:16:01.750 --> 01:16:05.650 align:middle line:84%
+It has four numbers to
+represent 3 degrees of freedom.
+
+01:16:05.650 --> 01:16:07.820 align:middle line:84%
+And but the redundancy
+is very simple.
+
+01:16:07.820 --> 01:16:10.240 align:middle line:84%
+It's just the unit
+vector-- unit quaternion.
+
+01:16:10.240 --> 01:16:11.530 align:middle line:90%
+Is it intuitive?
+
+01:16:11.530 --> 01:16:15.220 align:middle line:84%
+Ah, one part--
+the vector part is
+
+01:16:15.220 --> 01:16:16.450 align:middle line:90%
+in the direction of the axis.
+
+01:16:16.450 --> 01:16:18.310 align:middle line:90%
+That's sort of intuitive.
+
+01:16:18.310 --> 01:16:21.700 align:middle line:84%
+Computational efficiency-- we
+haven't talked about that yet.
+
+01:16:21.700 --> 01:16:24.700 align:middle line:84%
+How is it compared
+with matrix operations?
+
+01:16:24.700 --> 01:16:27.220 align:middle line:84%
+Can we do things like
+interpolate orientations?
+
+01:16:27.220 --> 01:16:30.790 align:middle line:90%
+Yes, suppose that you have--
+
+01:16:30.790 --> 01:16:34.120 align:middle line:84%
+your artist has the
+ballerina doing a turn
+
+01:16:34.120 --> 01:16:37.180 align:middle line:84%
+and got it-- got her in
+this position and then
+
+01:16:37.180 --> 01:16:43.810 align:middle line:84%
+in that position rotate it, how
+do you do all the inbetweening?
+
+01:16:43.810 --> 01:16:47.050 align:middle line:84%
+Do you take the initial rotation
+matrix and the final rotation
+
+01:16:47.050 --> 01:16:49.510 align:middle line:84%
+matrix-- take some sort
+of weighted average?
+
+01:16:49.510 --> 01:16:51.440 align:middle line:84%
+Well, that's not going
+to be orthonormal.
+
+01:16:51.440 --> 01:16:53.920 align:middle line:90%
+So here, it's trivial, right?
+
+01:16:53.920 --> 01:16:55.900 align:middle line:90%
+You just take that angle.
+
+01:16:55.900 --> 01:16:58.120 align:middle line:84%
+Suppose that the
+rotation is about an axis
+
+01:16:58.120 --> 01:16:59.890 align:middle line:90%
+through an angle of 90 degrees.
+
+01:16:59.890 --> 01:17:02.650 align:middle line:84%
+You just split it up into
+however many frames you need
+
+01:17:02.650 --> 01:17:06.790 align:middle line:84%
+and compute the quaternion
+correspondingly.
+
+01:17:06.790 --> 01:17:09.430 align:middle line:84%
+We can take averages of
+a range of rotations.
+
+01:17:09.430 --> 01:17:13.300 align:middle line:84%
+If you want to know the average
+loading on the seat belt
+
+01:17:13.300 --> 01:17:16.340 align:middle line:84%
+as your car is tumbling in
+all possible orientations,
+
+01:17:16.340 --> 01:17:18.200 align:middle line:90%
+you can easily do that.
+
+01:17:18.200 --> 01:17:21.550 align:middle line:84%
+And we can take the
+derivative as we saw.
+
+01:17:21.550 --> 01:17:24.790 align:middle line:84%
+So we can do optimizations,
+least squares.
+
+01:17:24.790 --> 01:17:27.010 align:middle line:84%
+If there's no
+closed-form solution,
+
+01:17:27.010 --> 01:17:28.720 align:middle line:84%
+we at least have
+a way of sampling
+
+01:17:28.720 --> 01:17:32.860 align:middle line:84%
+that space of possibilities
+in the uniform or random way.
+
+01:17:32.860 --> 01:17:36.910 align:middle line:90%
+
+
+01:17:36.910 --> 01:17:38.500 align:middle line:90%
+Oh, OK, well, let's see.
+
+01:17:38.500 --> 01:17:39.780 align:middle line:90%
+How late is it?
+
+01:17:39.780 --> 01:17:42.877 align:middle line:84%
+Well, let's do a
+couple more things.
+
+01:17:42.877 --> 01:17:44.460 align:middle line:84%
+OK, so this is where
+we're going to go
+
+01:17:44.460 --> 01:17:46.020 align:middle line:90%
+after absolute orientation.
+
+01:17:46.020 --> 01:17:47.670 align:middle line:90%
+This is relative orientation.
+
+01:17:47.670 --> 01:17:50.520 align:middle line:90%
+And this is kind of more--
+
+01:17:50.520 --> 01:17:53.640 align:middle line:84%
+so absolute orientation is very
+important for photogrammetry,
+
+01:17:53.640 --> 01:17:56.850 align:middle line:84%
+making topographic maps
+from aerial photographs.
+
+01:17:56.850 --> 01:17:59.130 align:middle line:84%
+But in terms of
+understanding human vision,
+
+01:17:59.130 --> 01:18:02.850 align:middle line:84%
+one of a dozen depth
+cues is binocular stereo.
+
+01:18:02.850 --> 01:18:06.160 align:middle line:84%
+And so relative orientation
+there is more important.
+
+01:18:06.160 --> 01:18:10.020 align:middle line:84%
+And so that's the problem
+of, we've got two eyes.
+
+01:18:10.020 --> 01:18:12.900 align:middle line:90%
+And the eyes don't get depth.
+
+01:18:12.900 --> 01:18:14.470 align:middle line:90%
+They only get directions.
+
+01:18:14.470 --> 01:18:16.950 align:middle line:84%
+So we have the directions
+in each of those
+
+01:18:16.950 --> 01:18:20.100 align:middle line:84%
+coordinate systems to
+points out in the world.
+
+01:18:20.100 --> 01:18:21.690 align:middle line:90%
+And I show in 5.
+
+01:18:21.690 --> 01:18:23.820 align:middle line:84%
+And it turns out 5
+is the minimum number
+
+01:18:23.820 --> 01:18:26.130 align:middle line:90%
+you need to solve this problem.
+
+01:18:26.130 --> 01:18:29.520 align:middle line:84%
+And your problem is to find
+out what that baseline is
+
+01:18:29.520 --> 01:18:32.460 align:middle line:84%
+and what the
+relative orientation
+
+01:18:32.460 --> 01:18:35.070 align:middle line:84%
+of this coordinate system
+is relative to that.
+
+01:18:35.070 --> 01:18:37.380 align:middle line:84%
+In other words, we
+have a translation.
+
+01:18:37.380 --> 01:18:39.670 align:middle line:84%
+And we're going to
+have a rotation.
+
+01:18:39.670 --> 01:18:41.700 align:middle line:84%
+So in that respect,
+it's the same problem.
+
+01:18:41.700 --> 01:18:44.130 align:middle line:84%
+It's just that our data
+now is not as good.
+
+01:18:44.130 --> 01:18:46.110 align:middle line:84%
+But-- in absolute
+orientation, we actually
+
+01:18:46.110 --> 01:18:49.150 align:middle line:84%
+know 3D coordinates of
+all of these points.
+
+01:18:49.150 --> 01:18:52.650 align:middle line:84%
+And that makes it possible to
+get a closed-form solution.
+
+01:18:52.650 --> 01:18:54.230 align:middle line:84%
+Here, we only know
+the directions.
+
+01:18:54.230 --> 01:18:55.980 align:middle line:84%
+So that's the problem
+we're going to solve
+
+01:18:55.980 --> 01:18:58.560 align:middle line:90%
+after absolute orientation.
+
+01:18:58.560 --> 01:19:00.630 align:middle line:84%
+Then if you're
+trying to describe
+
+01:19:00.630 --> 01:19:03.660 align:middle line:84%
+the kinematics of a
+robot manipulator,
+
+01:19:03.660 --> 01:19:05.400 align:middle line:84%
+well, these days
+people are lazy.
+
+01:19:05.400 --> 01:19:06.270 align:middle line:90%
+You just buy it.
+
+01:19:06.270 --> 01:19:08.640 align:middle line:84%
+And the software does
+all that for you.
+
+01:19:08.640 --> 01:19:13.260 align:middle line:84%
+But in the old days, we
+had to walk in the snow.
+
+01:19:13.260 --> 01:19:14.400 align:middle line:90%
+There was no bus.
+
+01:19:14.400 --> 01:19:15.960 align:middle line:84%
+Well, in the old
+days, you actually
+
+01:19:15.960 --> 01:19:19.000 align:middle line:84%
+had to understand the
+geometry of these devices.
+
+01:19:19.000 --> 01:19:22.350 align:middle line:84%
+And that means that as
+you go through each link,
+
+01:19:22.350 --> 01:19:25.570 align:middle line:84%
+you are doing a
+translation and a rotation.
+
+01:19:25.570 --> 01:19:29.040 align:middle line:84%
+And so if you want
+to avoid problems
+
+01:19:29.040 --> 01:19:32.970 align:middle line:84%
+with coordinate systems lining
+up, particularly in the wrist,
+
+01:19:32.970 --> 01:19:36.340 align:middle line:84%
+then quaternions are a good
+way to represent the rotation.
+
+01:19:36.340 --> 01:19:37.820 align:middle line:84%
+So in the wrist,
+for example, you
+
+01:19:37.820 --> 01:19:40.530 align:middle line:84%
+can imagine that if
+this part now comes up,
+
+01:19:40.530 --> 01:19:43.680 align:middle line:84%
+there will be a time,
+where this axis in here
+
+01:19:43.680 --> 01:19:45.330 align:middle line:90%
+is parallel to that axis.
+
+01:19:45.330 --> 01:19:47.020 align:middle line:84%
+And you've lost a
+degree of freedom.
+
+01:19:47.020 --> 01:19:54.970 align:middle line:84%
+So computational issues-- now,
+I guess these days computers
+
+01:19:54.970 --> 01:19:55.820 align:middle line:90%
+are pretty fast.
+
+01:19:55.820 --> 01:19:57.590 align:middle line:84%
+So we don't worry
+about this as much.
+
+01:19:57.590 --> 01:19:59.710 align:middle line:84%
+But if you have to do
+this for every point
+
+01:19:59.710 --> 01:20:02.700 align:middle line:84%
+in some object in your
+graphics representation,
+
+01:20:02.700 --> 01:20:04.640 align:middle line:90%
+this could be an issue.
+
+01:20:04.640 --> 01:20:06.620 align:middle line:84%
+So let's see how
+expensive it is.
+
+01:20:06.620 --> 01:20:08.110 align:middle line:84%
+So again, there
+are two things we
+
+01:20:08.110 --> 01:20:11.170 align:middle line:84%
+want to do-- compose
+rotations and rotate vectors.
+
+01:20:11.170 --> 01:20:13.810 align:middle line:84%
+So for composition,
+we know it's just
+
+01:20:13.810 --> 01:20:15.670 align:middle line:90%
+multiplying two quaternions.
+
+01:20:15.670 --> 01:20:20.140 align:middle line:84%
+And if you do it the naive way,
+just following that formula,
+
+01:20:20.140 --> 01:20:24.300 align:middle line:84%
+you get 16 multiplies
+and 12 adds.
+
+01:20:24.300 --> 01:20:27.810 align:middle line:84%
+And if you do it with an
+orthonormal matrix, of course,
+
+01:20:27.810 --> 01:20:30.180 align:middle line:84%
+it's a 3 by 3 matrix
+product, which
+
+01:20:30.180 --> 01:20:32.820 align:middle line:90%
+is 27 multipliers and 18 adds.
+
+01:20:32.820 --> 01:20:36.790 align:middle line:90%
+So we win-- definitely win here.
+
+01:20:36.790 --> 01:20:38.290 align:middle line:90%
+Let's go to rotating a vector.
+
+01:20:38.290 --> 01:20:40.220 align:middle line:90%
+So we use this formula.
+
+01:20:40.220 --> 01:20:42.890 align:middle line:84%
+And we can expand
+out the part we want,
+
+01:20:42.890 --> 01:20:44.470 align:middle line:90%
+which is the vector part--
+
+01:20:44.470 --> 01:20:47.440 align:middle line:90%
+22 multipliers, 16 adds.
+
+01:20:47.440 --> 01:20:52.100 align:middle line:84%
+Compare the matrix-- oops,
+9 multiplies and 6 adds.
+
+01:20:52.100 --> 01:20:54.250 align:middle line:90%
+So here, we lose.
+
+01:20:54.250 --> 01:20:59.230 align:middle line:84%
+But this can be rewritten
+in this form, which
+
+01:20:59.230 --> 01:21:02.080 align:middle line:84%
+has the advantage that
+you compute the qr once,
+
+01:21:02.080 --> 01:21:04.270 align:middle line:84%
+and you use it in
+two different places.
+
+01:21:04.270 --> 01:21:08.900 align:middle line:84%
+And you get it down to 15
+multipliers and 12 adds.
+
+01:21:08.900 --> 01:21:10.680 align:middle line:90%
+And this is naive stuff.
+
+01:21:10.680 --> 01:21:13.980 align:middle line:84%
+People that get serious
+about this go further.
+
+01:21:13.980 --> 01:21:17.990 align:middle line:84%
+For example, with
+a 3 by 3 matrix,
+
+01:21:17.990 --> 01:21:20.360 align:middle line:84%
+they don't represent
+it as 3 by 3 matrix.
+
+01:21:20.360 --> 01:21:23.900 align:middle line:84%
+At most, you take the first two
+rows, because the other one's
+
+01:21:23.900 --> 01:21:24.470 align:middle line:90%
+implicit.
+
+01:21:24.470 --> 01:21:25.820 align:middle line:90%
+It's a cross product.
+
+01:21:25.820 --> 01:21:30.680 align:middle line:84%
+And so both-- so you could have
+a competition, where you just
+
+01:21:30.680 --> 01:21:34.610 align:middle line:90%
+keep on going on both sides.
+
+01:21:34.610 --> 01:21:40.310 align:middle line:84%
+And they end up being similar,
+but with the advantage
+
+01:21:40.310 --> 01:21:44.000 align:middle line:84%
+for composition going to
+quaternions and the advantage
+
+01:21:44.000 --> 01:21:50.240 align:middle line:84%
+for rotating vectors
+going to orthonormal.
+
+01:21:50.240 --> 01:21:52.952 align:middle line:90%
+OK, how about renormalizing?
+
+01:21:52.952 --> 01:21:54.410 align:middle line:84%
+So one of the things
+that happens--
+
+01:21:54.410 --> 01:21:58.100 align:middle line:84%
+suppose you have a graphic
+program that's trying
+
+01:21:58.100 --> 01:22:00.530 align:middle line:90%
+to do some motion sequence.
+
+01:22:00.530 --> 01:22:04.040 align:middle line:84%
+And you're composing small
+incremental rotations.
+
+01:22:04.040 --> 01:22:07.190 align:middle line:84%
+And if you represent them, let's
+say, as orthonormal matrices,
+
+01:22:07.190 --> 01:22:09.950 align:middle line:84%
+you can imagine that
+because of the limitations
+
+01:22:09.950 --> 01:22:13.340 align:middle line:84%
+of floating point arithmetic,
+that errors will accumulate.
+
+01:22:13.340 --> 01:22:15.440 align:middle line:84%
+And after a while,
+your 3 by 3 matrix
+
+01:22:15.440 --> 01:22:17.270 align:middle line:90%
+is no longer orthonormal.
+
+01:22:17.270 --> 01:22:19.970 align:middle line:84%
+And so you'd want to
+sort of square it up.
+
+01:22:19.970 --> 01:22:21.530 align:middle line:90%
+And that can be done.
+
+01:22:21.530 --> 01:22:24.020 align:middle line:90%
+But it requires doing this.
+
+01:22:24.020 --> 01:22:26.750 align:middle line:84%
+You take your matrix,
+and you multiply--
+
+01:22:26.750 --> 01:22:29.030 align:middle line:84%
+you take its transpose,
+multiply by M.
+
+01:22:29.030 --> 01:22:31.580 align:middle line:84%
+And you take the inverse of
+the square root of the matrix.
+
+01:22:31.580 --> 01:22:36.440 align:middle line:84%
+So right there I'd
+imagine that you may not
+
+01:22:36.440 --> 01:22:37.470 align:middle line:90%
+know how to do that.
+
+01:22:37.470 --> 01:22:38.480 align:middle line:90%
+But it can be done.
+
+01:22:38.480 --> 01:22:41.150 align:middle line:84%
+But that just suggests that
+this is not an operation
+
+01:22:41.150 --> 01:22:42.620 align:middle line:90%
+that you'd normally want to do.
+
+01:22:42.620 --> 01:22:44.770 align:middle line:90%
+It's expensive.
+
+01:22:44.770 --> 01:22:48.040 align:middle line:84%
+With quaternions, sure enough,
+you take the unit quaternion,
+
+01:22:48.040 --> 01:22:51.000 align:middle line:84%
+and you multiply it by another
+unit quaternion and so on.
+
+01:22:51.000 --> 01:22:53.500 align:middle line:84%
+And because of the limitations
+of floating point arithmetic,
+
+01:22:53.500 --> 01:22:55.420 align:middle line:84%
+after a while it isn't
+a unit quaternion.
+
+01:22:55.420 --> 01:22:56.560 align:middle line:90%
+How do you square it up?
+
+01:22:56.560 --> 01:23:02.140 align:middle line:84%
+Well, trivial-- so this is
+one other small difference
+
+01:23:02.140 --> 01:23:02.860 align:middle line:90%
+between them.
+
+01:23:02.860 --> 01:23:06.120 align:middle line:90%
+
+
+01:23:06.120 --> 01:23:10.100 align:middle line:90%
+So just about at the end--
+
+01:23:10.100 --> 01:23:15.890 align:middle line:84%
+so we talked about the space
+of rotation being the 3 sphere,
+
+01:23:15.890 --> 01:23:19.610 align:middle line:84%
+unit sphere in 4D with
+antipodal points identified.
+
+01:23:19.610 --> 01:23:22.040 align:middle line:84%
+And it also happens
+to be identical
+
+01:23:22.040 --> 01:23:25.520 align:middle line:84%
+to the projective space p3
+although we don't use that.
+
+01:23:25.520 --> 01:23:27.440 align:middle line:90%
+And it's not as handy.
+
+01:23:27.440 --> 01:23:30.170 align:middle line:90%
+
+
+01:23:30.170 --> 01:23:33.620 align:middle line:84%
+Then sampling regular
+and random-- so how
+
+01:23:33.620 --> 01:23:34.880 align:middle line:90%
+do we sample this space?
+
+01:23:34.880 --> 01:23:37.250 align:middle line:84%
+Well, in 3D, we
+can easily come up
+
+01:23:37.250 --> 01:23:41.570 align:middle line:84%
+with a regular sampling of space
+or even the random sampling.
+
+01:23:41.570 --> 01:23:44.090 align:middle line:84%
+But it's not so obvious
+how to do it here.
+
+01:23:44.090 --> 01:23:49.700 align:middle line:84%
+And one way is to
+find regular patterns.
+
+01:23:49.700 --> 01:23:54.020 align:middle line:84%
+If we're-- say we want to
+sample a sphere regularly.
+
+01:23:54.020 --> 01:23:55.580 align:middle line:90%
+That's not so easy either.
+
+01:23:55.580 --> 01:23:57.020 align:middle line:84%
+Certainly, latitude
+and longitude
+
+01:23:57.020 --> 01:23:58.070 align:middle line:90%
+is not going to do it.
+
+01:23:58.070 --> 01:24:02.060 align:middle line:84%
+But one thing we can do is
+project a polyhedra onto it,
+
+01:24:02.060 --> 01:24:04.350 align:middle line:84%
+because polyhedra are
+completely regular.
+
+01:24:04.350 --> 01:24:08.030 align:middle line:84%
+So if we project,
+say, a icosahedron
+
+01:24:08.030 --> 01:24:14.300 align:middle line:84%
+or a dodecaicosahedron,
+which is a soccer ball--
+
+01:24:14.300 --> 01:24:17.150 align:middle line:90%
+anyone here know about soccer--
+
+01:24:17.150 --> 01:24:20.960 align:middle line:84%
+then we end up with a pattern
+on the sphere that is regular.
+
+01:24:20.960 --> 01:24:24.132 align:middle line:84%
+But there are only some special
+ones, like regular solids.
+
+01:24:24.132 --> 01:24:25.340 align:middle line:90%
+There are only a few of them.
+
+01:24:25.340 --> 01:24:28.280 align:middle line:84%
+Well, similarly here,
+except now, we're in 4D,
+
+01:24:28.280 --> 01:24:30.410 align:middle line:84%
+and the corresponding
+things are rotations
+
+01:24:30.410 --> 01:24:32.000 align:middle line:90%
+rather than polyhedra.
+
+01:24:32.000 --> 01:24:34.220 align:middle line:84%
+And so it turns out
+that if you look
+
+01:24:34.220 --> 01:24:36.680 align:middle line:84%
+at the rotations
+of polyhedra, they
+
+01:24:36.680 --> 01:24:40.100 align:middle line:84%
+will give you a nice, even
+sampling of that space
+
+01:24:40.100 --> 01:24:41.810 align:middle line:90%
+and the rotation groups--
+
+01:24:41.810 --> 01:24:44.930 align:middle line:84%
+so the tetrahedron
+has 12 rotations
+
+01:24:44.930 --> 01:24:47.750 align:middle line:90%
+that will align it with itself.
+
+01:24:47.750 --> 01:24:51.380 align:middle line:84%
+The cube and the
+octahedron have 24.
+
+01:24:51.380 --> 01:24:55.160 align:middle line:84%
+And the icosahedron and
+dodecahedron have 60.
+
+01:24:55.160 --> 01:25:00.140 align:middle line:84%
+So these give you a perfectly
+uniform spaced sampling
+
+01:25:00.140 --> 01:25:01.880 align:middle line:90%
+of that space.
+
+01:25:01.880 --> 01:25:04.730 align:middle line:84%
+Unfortunately, that's not a
+very fine sampling, right,
+
+01:25:04.730 --> 01:25:07.500 align:middle line:84%
+because 60 in the
+four-dimensional space.
+
+01:25:07.500 --> 01:25:11.120 align:middle line:84%
+So there are tricks to
+give you a finer sampling.
+
+01:25:11.120 --> 01:25:13.730 align:middle line:84%
+But they all start
+with those simple ones.
+
+01:25:13.730 --> 01:25:17.810 align:middle line:84%
+And just while I
+have the slides here,
+
+01:25:17.810 --> 01:25:20.600 align:middle line:84%
+if you pick the
+coordinate systems right,
+
+01:25:20.600 --> 01:25:24.060 align:middle line:84%
+you get very simple expressions
+for these rotation groups.
+
+01:25:24.060 --> 01:25:26.160 align:middle line:90%
+So each of these is a rotation.
+
+01:25:26.160 --> 01:25:28.460 align:middle line:84%
+This one, of course, is
+the identity rotation--
+
+01:25:28.460 --> 01:25:29.970 align:middle line:90%
+does nothing.
+
+01:25:29.970 --> 01:25:36.910 align:middle line:84%
+This is the rotation about
+the x-axis by 180 degrees.
+
+01:25:36.910 --> 01:25:39.130 align:middle line:84%
+And this is about
+the y-axis and so on.
+
+01:25:39.130 --> 01:25:42.120 align:middle line:84%
+So this is the group
+for the tetrahedron.
+
+01:25:42.120 --> 01:25:45.450 align:middle line:84%
+They provide a regular spaced
+sampling of that space.
+
+01:25:45.450 --> 01:25:48.900 align:middle line:84%
+This is for the hexahedron
+and the octahedron.
+
+01:25:48.900 --> 01:25:52.470 align:middle line:90%
+And then the prize is this one.
+
+01:25:52.470 --> 01:25:55.020 align:middle line:84%
+This is the rotation
+group for the dodecahedron
+
+01:25:55.020 --> 01:26:00.720 align:middle line:84%
+and an icosahedron, where
+these a, b, c, d's are given
+
+01:26:00.720 --> 01:26:04.020 align:middle line:90%
+by these expressions up there.
+
+01:26:04.020 --> 01:26:07.000 align:middle line:90%
+These should look familiar.
+
+01:26:07.000 --> 01:26:08.865 align:middle line:84%
+This only works if
+you line it up nicely
+
+01:26:08.865 --> 01:26:09.990 align:middle line:90%
+with the coordinate system.
+
+01:26:09.990 --> 01:26:12.730 align:middle line:84%
+Anyway, this would
+be a sampling.
+
+01:26:12.730 --> 01:26:17.880 align:middle line:84%
+So you could try these 60
+orientations for your search
+
+01:26:17.880 --> 01:26:19.920 align:middle line:90%
+or your averaging.
+
+01:26:19.920 --> 01:26:22.290 align:middle line:84%
+And then you can
+interpolate further.
+
+01:26:22.290 --> 01:26:24.280 align:middle line:90%
+OK, well, we've run out of time.
+
+01:26:24.280 --> 01:26:27.710 align:middle line:90%
+So that's it for today.
+
+01:26:27.710 --> 01:26:31.000 align:middle line:90%

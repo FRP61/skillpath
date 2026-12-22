@@ -18,6 +18,7 @@ asks for, with the same lectures and quizzes. This works in the API today; the f
 
 - [Project Overview](#project-overview)
 - [Main Features](#main-features)
+- [Courses](#courses)
 - [Screenshots](#screenshots)
 - [Architecture & Tech Stack](#architecture--tech-stack)
 - [Getting Started](#getting-started)
@@ -43,30 +44,51 @@ This list contains only what is implemented.
 
 ### Skill map and lessons
 - A skill map generated from your goal, with prerequisites, progress and locked skills.
-- Lectures from 5 open courses (CS50 and MIT OpenCourseWare, 140 videos, 17 with official subtitles), with the author and licence shown.
+- Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the author and licence shown.
 - You can pick another video for a skill. The YouTube player is the official one; no video is downloaded.
 
 ### AI tutor, quiz and progress
-- **Tutor answers with timestamps** for lectures that have subtitles (17 of the 140 videos so far). The model only names which excerpt it used; the server turns that number into the real time, so a timestamp cannot be invented.
+- **Tutor answers with timestamps** for lectures that have subtitles (281 of the 441 videos). The model only names which excerpt it used; the server turns that number into the real time, so a timestamp cannot be invented.
 - **Quiz** with 3-5 questions, explanations and a link to the moment in the lecture; a failed quiz can be retried.
 - **XP, level and a day streak.** Each question pays XP once.
 - The tutor answers in your browser's language (12 supported, otherwise English).
 
 ### Built on the backend, screens not built yet
-- Flashcards with spaced repetition (1, 3, 7, 14, 30 days).
-- A practice task for a skill with an AI review against each acceptance criterion.
-- A one-request "today" summary (streak, cards due, next skill).
-- **A map from a job or internship posting:** paste it with your goal and the skills follow what it asks for.
-- **Explain it back:** describe a skill in your own words and see what you got right and what is missing, with the minute of the lecture.
-- **Missed quiz questions become review cards** for the next day.
-- **Skill passport:** a private link you can share that shows only the skills you proved with a quiz or practice.
-- **Skip what you know:** two questions per skill; get both right and the skill is marked done, without XP.
+These work through the API and are tested; the app has no buttons for them yet.
+
+| Feature | What the student gets |
+|---|---|
+| **Map from a job posting** | Paste a job or internship posting with your goal, and the skills follow what it asks for. Only a hash of the posting is stored |
+| **Explain it back** | Describe a skill in your own words: what you got right, what is missing, and the minute of the lecture that covers it |
+| **Mistake to review card** | The first wrong quiz answer becomes a card that returns the next day |
+| **Skill passport** | A secret link you can share that shows only skills proven by a quiz or practice; revocable at any time |
+| **Skip what you know** | Two questions per skill; get both right and it is marked done, without XP |
+| **Practice with AI review** | A small task for the skill, reviewed against each acceptance criterion |
+| **Flashcards** | Spaced repetition after 1, 3, 7, 14 and 30 days |
+| **Today** | Streak, cards due and the next skill in one request |
 
 ### Running it safely
 - One AI gateway with fallback between Gemini and Groq models, validated output, a shared cache, hourly, daily and per-task budgets, and a cap on requests in flight.
 - **Demo mode:** the demo path is warmed into the cache, so it works even when the AI providers are down.
 - Anonymous signed-cookie sessions, a **Delete my data** button, [privacy notice](frontend/public/privacy.html) and [terms](frontend/public/terms.html).
 - The app can be added to a phone home screen or the Mac Dock.
+
+## Courses
+
+17 courses and 441 videos, all under Creative Commons BY-NC-SA. Videos play in the official YouTube player.
+
+| Field | Courses |
+|---|---|
+| Computer vision, AI and machine learning | MIT 6.801 Machine Vision, MIT 6.7960 Deep Learning, Stanford CS229, CS50 AI |
+| Programming, algorithms and databases | CS50 Python, CS50 SQL, Stanford CS106A, MIT 6.006 |
+| Mathematics and statistics | MIT 18.06SC Linear Algebra, MIT 18.650 Statistics |
+| Economics and finance | MIT 14.01 Microeconomics, Yale Game Theory, Yale Financial Theory |
+| Biology | MIT 7.016, Yale Evolution, Ecology and Behavior |
+| Psychology | MIT 9.00SC, Yale Introduction to Psychology |
+
+Almost all CS50 and MIT lectures come with official subtitles, so answers can point to a minute. The Yale and Stanford lectures
+have none with timestamps, so the tutor and quiz work for them without one. Goals outside these fields still get a skill
+map, but no fitting video.
 
 ## Screenshots
 
@@ -178,7 +200,7 @@ What is done and what is left is tracked in [PROGRESS.md](PROGRESS.md). The plan
 
 Our own code has no licence file yet. Third-party material:
 
-- Lectures: [CS50](https://cs50.harvard.edu/) and [MIT OpenCourseWare](https://ocw.mit.edu/), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Non-commercial use only.
+- Lectures and subtitles: [CS50](https://cs50.harvard.edu/), [MIT OpenCourseWare](https://ocw.mit.edu/) and [Stanford Engineering Everywhere](https://see.stanford.edu/) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); [Open Yale Courses](https://oyc.yale.edu/) ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)). Non-commercial use only.
 - Design skill [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the copy in `.claude/skills/unslop/` leaves out its scripts.
 - Font [Onest](https://github.com/simpals/onest), [SIL Open Font License 1.1](https://openfontlicense.org/).
 - Falcon pictures (`frontend/public/art/`) were generated with an AI image generator.

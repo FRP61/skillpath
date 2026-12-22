@@ -1,0 +1,3740 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.960 align:middle line:90%
+
+
+00:00:00.960 --> 00:00:02.880 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.880 --> 00:00:04.320 align:middle line:90%
+[RUSTLING]
+
+00:00:04.320 --> 00:00:06.720 align:middle line:90%
+[CLICKING]
+
+00:00:06.720 --> 00:00:09.837 align:middle line:90%
+
+
+00:00:09.837 --> 00:00:11.420 align:middle line:84%
+JONATHAN GRUBER: So
+today, we're going
+
+00:00:11.420 --> 00:00:14.998 align:middle line:84%
+to continue our discussion
+of producer theory.
+
+00:00:14.998 --> 00:00:17.540 align:middle line:84%
+Remember, the first few lectures
+we developed consumer theory
+
+00:00:17.540 --> 00:00:19.410 align:middle line:84%
+and where the demand
+curve came from.
+
+00:00:19.410 --> 00:00:21.440 align:middle line:84%
+Now, we're turning
+to producer theory
+
+00:00:21.440 --> 00:00:23.430 align:middle line:84%
+and where the supply
+curve comes from,
+
+00:00:23.430 --> 00:00:27.440 align:middle line:84%
+drawing on a lot of parallels
+from the math and techniques
+
+00:00:27.440 --> 00:00:29.900 align:middle line:90%
+that we use for consumer theory.
+
+00:00:29.900 --> 00:00:31.940 align:middle line:84%
+So we're going to
+start today by talking
+
+00:00:31.940 --> 00:00:35.910 align:middle line:84%
+about the key construct, a key
+construct of producer theory,
+
+00:00:35.910 --> 00:00:40.410 align:middle line:90%
+which is short-run cost curves.
+
+00:00:40.410 --> 00:00:42.890 align:middle line:84%
+Remember, the short run
+is the period of time
+
+00:00:42.890 --> 00:00:46.430 align:middle line:84%
+over which some inputs are
+fixed, in our case, capital,
+
+00:00:46.430 --> 00:00:49.370 align:middle line:84%
+and other inputs are
+variable, in our case labor.
+
+00:00:49.370 --> 00:00:53.780 align:middle line:84%
+So basically we last time,
+developed a firm production
+
+00:00:53.780 --> 00:00:55.040 align:middle line:90%
+function.
+
+00:00:55.040 --> 00:00:58.890 align:middle line:84%
+Now I want to translate that
+production function into costs.
+
+00:00:58.890 --> 00:01:00.240 align:middle line:90%
+And why do we want to do that?
+
+00:01:00.240 --> 00:01:03.050 align:middle line:84%
+Because remember, the
+way firms maximize
+
+00:01:03.050 --> 00:01:07.010 align:middle line:84%
+profits is by minimizing
+costs, by producing goods
+
+00:01:07.010 --> 00:01:09.830 align:middle line:84%
+as efficiently as
+possible at minimum costs.
+
+00:01:09.830 --> 00:01:12.110 align:middle line:84%
+Remember, our production
+function from last time,
+
+00:01:12.110 --> 00:01:18.130 align:middle line:84%
+was little q equals the
+square root of L times K.
+
+00:01:18.130 --> 00:01:20.550 align:middle line:84%
+That was our
+production function.
+
+00:01:20.550 --> 00:01:22.430 align:middle line:84%
+Now, what we want to
+do today, is write down
+
+00:01:22.430 --> 00:01:24.380 align:middle line:84%
+a new function, which
+is, what does it
+
+00:01:24.380 --> 00:01:26.330 align:middle line:90%
+cost to produce little q.
+
+00:01:26.330 --> 00:01:28.740 align:middle line:84%
+For any given L and
+K, what's it cost?
+
+00:01:28.740 --> 00:01:30.800 align:middle line:84%
+Well, the cost of
+producing little q, which
+
+00:01:30.800 --> 00:01:36.210 align:middle line:84%
+is a function of q, is equal to
+the amount of capital you have,
+
+00:01:36.210 --> 00:01:37.880 align:middle line:90%
+which is fixed, which is--
+
+00:01:37.880 --> 00:01:41.847 align:middle line:84%
+I'm sorry, which is fixed times
+the rental rate of capital.
+
+00:01:41.847 --> 00:01:43.430 align:middle line:84%
+Remember, that's the
+price of machines
+
+00:01:43.430 --> 00:01:45.950 align:middle line:84%
+is their rental
+rate, plus the amount
+
+00:01:45.950 --> 00:01:51.350 align:middle line:84%
+of labor, which is a
+function of q times the wage.
+
+00:01:51.350 --> 00:01:55.550 align:middle line:84%
+So basically, your choice
+variable is how many workers
+
+00:01:55.550 --> 00:01:56.390 align:middle line:90%
+you want to have.
+
+00:01:56.390 --> 00:01:59.160 align:middle line:84%
+To decide how much q
+you want to produce,
+
+00:01:59.160 --> 00:02:02.420 align:middle line:84%
+you can decide how many
+hours of labor or workers
+
+00:02:02.420 --> 00:02:03.660 align:middle line:90%
+you want to employ.
+
+00:02:03.660 --> 00:02:06.080 align:middle line:84%
+By the way, I will
+talk interchangeably
+
+00:02:06.080 --> 00:02:08.580 align:middle line:84%
+between hours of
+labor and workers.
+
+00:02:08.580 --> 00:02:11.210 align:middle line:84%
+There's no right
+measure of L. It depends
+
+00:02:11.210 --> 00:02:13.190 align:middle line:90%
+on the context, et cetera.
+
+00:02:13.190 --> 00:02:15.440 align:middle line:84%
+So don't feel like-- it's
+just two different ways
+
+00:02:15.440 --> 00:02:16.800 align:middle line:90%
+of measuring the L input.
+
+00:02:16.800 --> 00:02:20.350 align:middle line:84%
+So it matters less when I say
+hours of work versus workers.
+
+00:02:20.350 --> 00:02:22.350 align:middle line:84%
+If it's an important
+distinction, I'll tell you.
+
+00:02:22.350 --> 00:02:24.142 align:middle line:84%
+But right now, I'm
+using two different ways
+
+00:02:24.142 --> 00:02:28.790 align:middle line:84%
+of measuring L. The bottom
+line is it's a labor input, OK.
+
+00:02:28.790 --> 00:02:35.540 align:middle line:84%
+So now we want to say what
+is the explicit expression
+
+00:02:35.540 --> 00:02:36.480 align:middle line:90%
+for the cost function?
+
+00:02:36.480 --> 00:02:40.380 align:middle line:84%
+Well, in fact, if we know
+a production function,
+
+00:02:40.380 --> 00:02:44.670 align:middle line:84%
+and we know W and R, we can
+write down a cost function.
+
+00:02:44.670 --> 00:02:46.380 align:middle line:84%
+So we know this
+production function.
+
+00:02:46.380 --> 00:02:53.400 align:middle line:84%
+And for this case, let's assume
+W equals 5, and R equals 10.
+
+00:02:53.400 --> 00:02:54.540 align:middle line:90%
+Where do those come from?
+
+00:02:54.540 --> 00:02:56.310 align:middle line:84%
+I'll teach you that
+in a few lectures.
+
+00:02:56.310 --> 00:02:58.680 align:middle line:84%
+Remember, we peel the
+onion in this class.
+
+00:02:58.680 --> 00:03:00.530 align:middle line:84%
+We're revealing
+the mystery slowly.
+
+00:03:00.530 --> 00:03:02.480 align:middle line:84%
+Right now, just
+take those as given.
+
+00:03:02.480 --> 00:03:04.830 align:middle line:84%
+In a few lectures, I'll tell
+you where they come from.
+
+00:03:04.830 --> 00:03:07.250 align:middle line:84%
+So we know the
+production function
+
+00:03:07.250 --> 00:03:09.560 align:middle line:84%
+is q equals square
+root of L times K.
+
+00:03:09.560 --> 00:03:12.780 align:middle line:84%
+So we can take that from
+that production function.
+
+00:03:12.780 --> 00:03:18.900 align:middle line:84%
+We can just flip it and say L
+equals q squared over K bar,
+
+00:03:18.900 --> 00:03:24.180 align:middle line:84%
+just squaring that, moving
+to the other side, OK.
+
+00:03:24.180 --> 00:03:27.830 align:middle line:84%
+So then we could say that we can
+rewrite the cost function as C
+
+00:03:27.830 --> 00:03:35.570 align:middle line:84%
+equals 10K bar, because
+10 is the rental rate,
+
+00:03:35.570 --> 00:03:42.950 align:middle line:84%
+plus 5q squared over K bar,
+plugging in from this equation.
+
+00:03:42.950 --> 00:03:45.620 align:middle line:90%
+5 is the wage rate
+
+00:03:45.620 --> 00:03:49.380 align:middle line:84%
+OK, now, K bar is
+a fixed number.
+
+00:03:49.380 --> 00:03:52.970 align:middle line:84%
+To make life easy, let's
+just assume K bar equals 1.
+
+00:03:52.970 --> 00:03:55.220 align:middle line:84%
+It could be any fixed
+number in the short run.
+
+00:03:55.220 --> 00:03:58.670 align:middle line:84%
+Let's assume K bar is
+one to make life easy.
+
+00:03:58.670 --> 00:04:00.940 align:middle line:84%
+So that says that
+the cost function,
+
+00:04:00.940 --> 00:04:06.880 align:middle line:84%
+we could simply write
+as 10 plus 5q squared.
+
+00:04:06.880 --> 00:04:08.500 align:middle line:90%
+That's our cost function.
+
+00:04:08.500 --> 00:04:11.620 align:middle line:84%
+To get that cost
+function, which is
+
+00:04:11.620 --> 00:04:14.410 align:middle line:84%
+a relationship between the costs
+of the firm and the quantity
+
+00:04:14.410 --> 00:04:17.680 align:middle line:84%
+they produce, the cost function
+relates to the quantity produced
+
+00:04:17.680 --> 00:04:21.579 align:middle line:84%
+to the cost, all we do is start
+with the production function,
+
+00:04:21.579 --> 00:04:25.390 align:middle line:84%
+plug-in these parameters, and we
+end up with the cost function.
+
+00:04:25.390 --> 00:04:27.645 align:middle line:84%
+So that's how you translate
+production to cost.
+
+00:04:27.645 --> 00:04:31.060 align:middle line:90%
+
+
+00:04:31.060 --> 00:04:33.470 align:middle line:84%
+Now, let's look at this
+cost function for a second.
+
+00:04:33.470 --> 00:04:37.150 align:middle line:84%
+And I want to give you some
+key definitions that we'll be
+
+00:04:37.150 --> 00:04:39.490 align:middle line:90%
+using throughout this course.
+
+00:04:39.490 --> 00:04:45.430 align:middle line:84%
+We are going to
+call fixed costs--
+
+00:04:45.430 --> 00:04:50.830 align:middle line:84%
+fixed costs are going to
+be costs which are not
+
+00:04:50.830 --> 00:04:53.590 align:middle line:90%
+variable in the short run.
+
+00:04:53.590 --> 00:04:56.510 align:middle line:84%
+Fixed costs are costs which are
+not variable in the short run.
+
+00:04:56.510 --> 00:04:58.510 align:middle line:90%
+Here, it's 10.
+
+00:04:58.510 --> 00:05:00.648 align:middle line:84%
+The fixed costs in
+this example is 10.
+
+00:05:00.648 --> 00:05:02.440 align:middle line:84%
+There's nothing you
+can do in the short run
+
+00:05:02.440 --> 00:05:04.810 align:middle line:84%
+to change your fixed costs
+because capital is fixed.
+
+00:05:04.810 --> 00:05:10.660 align:middle line:84%
+Variable costs
+are the costs that
+
+00:05:10.660 --> 00:05:12.610 align:middle line:90%
+can be varied in the short run.
+
+00:05:12.610 --> 00:05:18.430 align:middle line:84%
+In our case, variable
+costs are 5q squared.
+
+00:05:18.430 --> 00:05:20.360 align:middle line:84%
+So your variable
+costs are 5q squared.
+
+00:05:20.360 --> 00:05:22.860 align:middle line:84%
+That's the part of costs that
+you can move in the short run.
+
+00:05:22.860 --> 00:05:25.960 align:middle line:90%
+
+
+00:05:25.960 --> 00:05:29.230 align:middle line:84%
+And total costs is
+the sum of those two.
+
+00:05:29.230 --> 00:05:30.340 align:middle line:90%
+That's expressed there.
+
+00:05:30.340 --> 00:05:34.900 align:middle line:84%
+Total cost is the sum of
+fixed and variable costs.
+
+00:05:34.900 --> 00:05:39.190 align:middle line:84%
+Now, the key, the
+single key that
+
+00:05:39.190 --> 00:05:41.650 align:middle line:84%
+will drive production
+theory, is what we're
+
+00:05:41.650 --> 00:05:44.060 align:middle line:90%
+going to call marginal costs.
+
+00:05:44.060 --> 00:05:46.750 align:middle line:84%
+Marginal cost is
+the differential
+
+00:05:46.750 --> 00:05:51.440 align:middle line:84%
+of total costs with
+respect to quantity.
+
+00:05:51.440 --> 00:05:59.540 align:middle line:84%
+So marginal cost
+is dc dq, which,
+
+00:05:59.540 --> 00:06:02.180 align:middle line:84%
+given that fixed costs are
+fixed in the short run,
+
+00:06:02.180 --> 00:06:03.440 align:middle line:90%
+it's the same as saying.
+
+00:06:03.440 --> 00:06:06.370 align:middle line:90%
+d variable cost dq.
+
+00:06:06.370 --> 00:06:09.070 align:middle line:84%
+In the short run,
+d total cost dq
+
+00:06:09.070 --> 00:06:10.600 align:middle line:84%
+is the same as d
+variable cost dq
+
+00:06:10.600 --> 00:06:12.585 align:middle line:90%
+because fixed costs are fixed.
+
+00:06:12.585 --> 00:06:15.260 align:middle line:90%
+
+
+00:06:15.260 --> 00:06:19.330 align:middle line:84%
+So marginal costs
+are the marginal cost
+
+00:06:19.330 --> 00:06:21.250 align:middle line:90%
+of producing the next unit.
+
+00:06:21.250 --> 00:06:23.000 align:middle line:84%
+What is the cost to
+produce the next unit?
+
+00:06:23.000 --> 00:06:24.760 align:middle line:84%
+It's the change
+in variable costs
+
+00:06:24.760 --> 00:06:27.580 align:middle line:90%
+for the next unit produced.
+
+00:06:27.580 --> 00:06:30.580 align:middle line:84%
+And then finally, we
+will define average costs
+
+00:06:30.580 --> 00:06:33.260 align:middle line:84%
+as what they sound
+like, which is c over q.
+
+00:06:33.260 --> 00:06:37.450 align:middle line:84%
+Total cost over quantity
+produced, that's average cost.
+
+00:06:37.450 --> 00:06:41.680 align:middle line:84%
+We can graph these various
+cost curves in figure 6-1.
+
+00:06:41.680 --> 00:06:46.000 align:middle line:84%
+So figure 6-1 in your
+handout, shows the cost curves
+
+00:06:46.000 --> 00:06:48.790 align:middle line:84%
+for our sample cost
+function, which remember,
+
+00:06:48.790 --> 00:06:53.020 align:middle line:84%
+is really our example production
+function, given an rw and k bar.
+
+00:06:53.020 --> 00:06:58.400 align:middle line:84%
+What you see here is the
+marginal cost, that is,
+
+00:06:58.400 --> 00:07:03.110 align:middle line:84%
+the variable cost dq is
+equal in our example, to 10q,
+
+00:07:03.110 --> 00:07:07.070 align:middle line:84%
+just differentiating that
+with respect to q, is 10q.
+
+00:07:07.070 --> 00:07:12.880 align:middle line:84%
+Our marginal costs are the
+line with the equation 10q.
+
+00:07:12.880 --> 00:07:18.730 align:middle line:84%
+Our average costs are
+this expression over q.
+
+00:07:18.730 --> 00:07:24.580 align:middle line:90%
+So it's 10 over q plus 5q.
+
+00:07:24.580 --> 00:07:30.430 align:middle line:84%
+10 over q plus 5q
+is average costs.
+
+00:07:30.430 --> 00:07:32.090 align:middle line:90%
+OK, well, how did I get that?
+
+00:07:32.090 --> 00:07:35.440 align:middle line:90%
+I just divided the cost by q.
+
+00:07:35.440 --> 00:07:38.950 align:middle line:84%
+Also on this graph, you can
+see average variable cost
+
+00:07:38.950 --> 00:07:40.152 align:middle line:90%
+and average fixed cost.
+
+00:07:40.152 --> 00:07:41.860 align:middle line:84%
+So you can see that
+the average cost line
+
+00:07:41.860 --> 00:07:44.990 align:middle line:90%
+is a combination of two pieces.
+
+00:07:44.990 --> 00:07:48.980 align:middle line:84%
+An average variable cost, which
+is everywhere upward sloping,
+
+00:07:48.980 --> 00:07:51.190 align:middle line:84%
+and an average fixed
+cost, which is everywhere
+
+00:07:51.190 --> 00:07:53.530 align:middle line:90%
+is everywhere falling.
+
+00:07:53.530 --> 00:08:00.640 align:middle line:84%
+So average costs themselves,
+first fall, then rise.
+
+00:08:00.640 --> 00:08:03.050 align:middle line:84%
+Average costs first
+fall, then rise.
+
+00:08:03.050 --> 00:08:04.220 align:middle line:90%
+Why is that?
+
+00:08:04.220 --> 00:08:06.250 align:middle line:84%
+Well, that's because
+at first, you
+
+00:08:06.250 --> 00:08:09.400 align:middle line:84%
+have these big fixed
+costs you have to pay off.
+
+00:08:09.400 --> 00:08:11.590 align:middle line:84%
+But over time, the
+fixed costs get smaller
+
+00:08:11.590 --> 00:08:15.160 align:middle line:84%
+relative to the variable
+costs, over time, it rises.
+
+00:08:15.160 --> 00:08:17.440 align:middle line:84%
+So average costs,
+so the first fall
+
+00:08:17.440 --> 00:08:20.445 align:middle line:84%
+because the first couple of
+units, your costs are very high.
+
+00:08:20.445 --> 00:08:22.070 align:middle line:84%
+Your costs are super
+high at the start,
+
+00:08:22.070 --> 00:08:23.695 align:middle line:84%
+because you have all
+these fixed costs.
+
+00:08:23.695 --> 00:08:26.750 align:middle line:84%
+Each unit, those fixed costs
+per unit fall and fall and fall.
+
+00:08:26.750 --> 00:08:30.050 align:middle line:90%
+That's the AFC line.
+
+00:08:30.050 --> 00:08:32.000 align:middle line:84%
+Fixed cost per unit
+fall and fall and fall.
+
+00:08:32.000 --> 00:08:35.270 align:middle line:84%
+Whereas, variable costs per
+unit rise and rise and rise.
+
+00:08:35.270 --> 00:08:40.150 align:middle line:84%
+And the minimum of
+average costs is
+
+00:08:40.150 --> 00:08:43.250 align:middle line:84%
+where it crosses the
+marginal-cost curve.
+
+00:08:43.250 --> 00:08:44.697 align:middle line:90%
+It's just mathematical.
+
+00:08:44.697 --> 00:08:46.780 align:middle line:84%
+If you take a function,
+the minimum of the average
+
+00:08:46.780 --> 00:08:50.140 align:middle line:84%
+is going to be where it
+intersects the margin.
+
+00:08:50.140 --> 00:08:56.690 align:middle line:84%
+Because wherever the marginal
+cost is above the average cost,
+
+00:08:56.690 --> 00:08:58.302 align:middle line:90%
+the average cost is rising.
+
+00:08:58.302 --> 00:09:00.510 align:middle line:84%
+Wherever the marginal cost
+is below the average cost,
+
+00:09:00.510 --> 00:09:01.500 align:middle line:90%
+it's falling.
+
+00:09:01.500 --> 00:09:04.610 align:middle line:84%
+Therefore, marginal cost
+intersects average cost
+
+00:09:04.610 --> 00:09:06.920 align:middle line:90%
+at the minimum.
+
+00:09:06.920 --> 00:09:13.580 align:middle line:84%
+In other words, if you're to
+the point to the left of 1.5,
+
+00:09:13.580 --> 00:09:16.170 align:middle line:84%
+if you're using
+less than 1.5 units,
+
+00:09:16.170 --> 00:09:19.550 align:middle line:84%
+marginal costs is
+below average cost.
+
+00:09:19.550 --> 00:09:24.560 align:middle line:84%
+So by producing more, you
+drive average costs down
+
+00:09:24.560 --> 00:09:27.000 align:middle line:84%
+because the marginal cost is
+less than the average cost.
+
+00:09:27.000 --> 00:09:30.140 align:middle line:84%
+So as you increase production
+from one unit to one and 1/2
+
+00:09:30.140 --> 00:09:33.440 align:middle line:84%
+unit, you drive
+average cost down.
+
+00:09:33.440 --> 00:09:36.540 align:middle line:84%
+But once marginal cost
+is above average cost,
+
+00:09:36.540 --> 00:09:39.410 align:middle line:84%
+increasing production
+drives average costs up.
+
+00:09:39.410 --> 00:09:41.570 align:middle line:84%
+And that's why marginal
+cost hits average cost
+
+00:09:41.570 --> 00:09:44.510 align:middle line:90%
+at the minimum, OK.
+
+00:09:44.510 --> 00:09:46.840 align:middle line:84%
+Questions about those
+relationships or those graphs?
+
+00:09:46.840 --> 00:09:50.390 align:middle line:90%
+
+
+00:09:50.390 --> 00:09:57.490 align:middle line:84%
+So now let's go back and
+note a key relationship
+
+00:09:57.490 --> 00:10:00.220 align:middle line:84%
+between marginal
+cost and something we
+
+00:10:00.220 --> 00:10:05.125 align:middle line:84%
+discussed last time, the
+marginal product of labor.
+
+00:10:05.125 --> 00:10:16.360 align:middle line:84%
+Remember, cost equals k
+bar times r plus l times w.
+
+00:10:16.360 --> 00:10:19.330 align:middle line:84%
+If you differentiate
+this with respect to q,
+
+00:10:19.330 --> 00:10:23.650 align:middle line:84%
+to get the marginal cost,
+you get marginal cost
+
+00:10:23.650 --> 00:10:29.090 align:middle line:90%
+equals w times dl dq.
+
+00:10:29.090 --> 00:10:30.610 align:middle line:90%
+Because this term drops out.
+
+00:10:30.610 --> 00:10:33.640 align:middle line:84%
+And so you just
+differentiate by the law of--
+
+00:10:33.640 --> 00:10:35.305 align:middle line:90%
+you get w times dl dq.
+
+00:10:35.305 --> 00:10:38.590 align:middle line:90%
+
+
+00:10:38.590 --> 00:10:43.300 align:middle line:84%
+So the marginal cost of
+producing the next unit,
+
+00:10:43.300 --> 00:10:48.505 align:middle line:84%
+is the price per unit of labor
+times how many units of labor
+
+00:10:48.505 --> 00:10:50.120 align:middle line:90%
+it takes to make the next unit.
+
+00:10:50.120 --> 00:10:52.450 align:middle line:84%
+This is the price
+per unit of labor, w.
+
+00:10:52.450 --> 00:10:55.490 align:middle line:84%
+This is how much labor it
+takes to make the next unit.
+
+00:10:55.490 --> 00:11:00.400 align:middle line:84%
+So the marginal cost of the next
+unit is the product of those.
+
+00:11:00.400 --> 00:11:03.580 align:middle line:84%
+But we also know
+from last lecture,
+
+00:11:03.580 --> 00:11:07.850 align:middle line:84%
+we know from last
+lecture, that dq dl.
+
+00:11:07.850 --> 00:11:08.960 align:middle line:90%
+We had a name for that.
+
+00:11:08.960 --> 00:11:11.740 align:middle line:84%
+We called that the
+marginal product of labor.
+
+00:11:11.740 --> 00:11:13.750 align:middle line:90%
+We defined that last lecture.
+
+00:11:13.750 --> 00:11:17.590 align:middle line:84%
+How productive the next
+unit of labor is was dq dl.
+
+00:11:17.590 --> 00:11:22.090 align:middle line:84%
+So we can substitute
+in to write--
+
+00:11:22.090 --> 00:11:24.280 align:middle line:84%
+we can substitute
+that in to write
+
+00:11:24.280 --> 00:11:29.430 align:middle line:84%
+that marginal cost equals w over
+the marginal product of labor.
+
+00:11:29.430 --> 00:11:33.100 align:middle line:90%
+
+
+00:11:33.100 --> 00:11:35.560 align:middle line:84%
+That is, the marginal
+cost of producing
+
+00:11:35.560 --> 00:11:38.080 align:middle line:84%
+the next unit of the good,
+is higher the more you have
+
+00:11:38.080 --> 00:11:40.960 align:middle line:84%
+to pay each worker and
+lower, the more productive
+
+00:11:40.960 --> 00:11:43.060 align:middle line:90%
+each worker is.
+
+00:11:43.060 --> 00:11:44.950 align:middle line:84%
+So as the marginal
+product of labor
+
+00:11:44.950 --> 00:11:47.240 align:middle line:84%
+is very high, unless
+wage is very high,
+
+00:11:47.240 --> 00:11:49.300 align:middle line:84%
+marginal cost is
+going to be low.
+
+00:11:49.300 --> 00:11:52.200 align:middle line:84%
+So basically, what's
+going to matter
+
+00:11:52.200 --> 00:11:58.440 align:middle line:84%
+is the marginal product
+of each unit of labor
+
+00:11:58.440 --> 00:12:02.340 align:middle line:84%
+and the wage you have
+to pay for that unit.
+
+00:12:02.340 --> 00:12:07.240 align:middle line:84%
+Now, last point I want to
+make here on definitions,
+
+00:12:07.240 --> 00:12:11.430 align:middle line:84%
+I want to add something
+called sunk costs.
+
+00:12:11.430 --> 00:12:14.470 align:middle line:84%
+I'm going to already contradict
+something I said last lecture.
+
+00:12:14.470 --> 00:12:16.570 align:middle line:84%
+Last lecture, I said
+in the long run,
+
+00:12:16.570 --> 00:12:19.120 align:middle line:84%
+all inputs are variable,
+in the short run,
+
+00:12:19.120 --> 00:12:20.380 align:middle line:90%
+only some inputs are variable.
+
+00:12:20.380 --> 00:12:26.860 align:middle line:84%
+We have some costs which in
+the long run are not variable.
+
+00:12:26.860 --> 00:12:28.990 align:middle line:90%
+Those are called sunk costs.
+
+00:12:28.990 --> 00:12:31.380 align:middle line:84%
+Those are costs where
+once you make them,
+
+00:12:31.380 --> 00:12:34.170 align:middle line:90%
+you can never get them back.
+
+00:12:34.170 --> 00:12:37.800 align:middle line:84%
+A fixed cost is
+something like a machine.
+
+00:12:37.800 --> 00:12:40.150 align:middle line:84%
+If you buy a machine, and
+you want to get rid of it,
+
+00:12:40.150 --> 00:12:42.583 align:middle line:84%
+you can sell that
+machine or a building.
+
+00:12:42.583 --> 00:12:44.500 align:middle line:84%
+If you buy a building,
+and you want rid of it,
+
+00:12:44.500 --> 00:12:45.790 align:middle line:90%
+you can sell that building.
+
+00:12:45.790 --> 00:12:50.110 align:middle line:84%
+A sunk cost is something you
+can't ever get rid of or sell.
+
+00:12:50.110 --> 00:12:53.580 align:middle line:84%
+The best example
+would be med school.
+
+00:12:53.580 --> 00:12:57.750 align:middle line:84%
+If you want to be a doctor,
+you have to go to med school.
+
+00:12:57.750 --> 00:13:02.400 align:middle line:84%
+Having gone to med school, you
+can't ever un-go to med school.
+
+00:13:02.400 --> 00:13:06.370 align:middle line:84%
+You have paid that cost of time
+and money, and you're done.
+
+00:13:06.370 --> 00:13:07.770 align:middle line:90%
+It's sunk.
+
+00:13:07.770 --> 00:13:11.970 align:middle line:84%
+A sunk cost is essentially
+a long-run fixed cost.
+
+00:13:11.970 --> 00:13:15.340 align:middle line:84%
+It's something where once
+you make that investment,
+
+00:13:15.340 --> 00:13:17.583 align:middle line:84%
+you never get it-- there's
+no way to get it back.
+
+00:13:17.583 --> 00:13:19.000 align:middle line:84%
+Now, you can get
+benefits from it.
+
+00:13:19.000 --> 00:13:20.470 align:middle line:84%
+I'm not saying it's
+not a good idea.
+
+00:13:20.470 --> 00:13:22.500 align:middle line:84%
+I'm just saying unlike a
+building which you could sell
+
+00:13:22.500 --> 00:13:24.520 align:middle line:84%
+or a machine which you
+could sell, med school,
+
+00:13:24.520 --> 00:13:27.210 align:middle line:84%
+you can't sell your
+med school experience.
+
+00:13:27.210 --> 00:13:30.150 align:middle line:84%
+And this is very
+important because it
+
+00:13:30.150 --> 00:13:33.510 align:middle line:84%
+leads to a very
+counterintuitive difference
+
+00:13:33.510 --> 00:13:35.650 align:middle line:84%
+between sunk costs
+and fixed costs,
+
+00:13:35.650 --> 00:13:38.970 align:middle line:84%
+something which trips people
+up all the time, which
+
+00:13:38.970 --> 00:13:43.140 align:middle line:84%
+is that sunk costs are
+irrelevant to decision making
+
+00:13:43.140 --> 00:13:45.210 align:middle line:90%
+once they're paid.
+
+00:13:45.210 --> 00:13:47.053 align:middle line:84%
+Once you've paid
+your sunk costs,
+
+00:13:47.053 --> 00:13:49.470 align:middle line:84%
+they are irrelevant because
+you can't get them back anyway
+
+00:13:49.470 --> 00:13:50.350 align:middle line:90%
+it's done.
+
+00:13:50.350 --> 00:13:53.250 align:middle line:84%
+Or as the economists
+say, sunk costs are sunk.
+
+00:13:53.250 --> 00:13:54.400 align:middle line:90%
+Doesn't matter.
+
+00:13:54.400 --> 00:13:56.640 align:middle line:90%
+It's irrelevant.
+
+00:13:56.640 --> 00:13:59.700 align:middle line:84%
+Now, here's why that
+matters in real life.
+
+00:13:59.700 --> 00:14:01.800 align:middle line:84%
+Let me talk about
+a simple example.
+
+00:14:01.800 --> 00:14:05.410 align:middle line:84%
+Many of you have heard of the
+band Journey, classic 80s band.
+
+00:14:05.410 --> 00:14:07.868 align:middle line:84%
+A few years ago,
+Journey was touring,
+
+00:14:07.868 --> 00:14:10.410 align:middle line:84%
+and they have a new lead singer,
+this guy they found actually
+
+00:14:10.410 --> 00:14:11.377 align:middle line:90%
+through YouTube.
+
+00:14:11.377 --> 00:14:12.960 align:middle line:84%
+He's from the
+Philippines, sounds just
+
+00:14:12.960 --> 00:14:13.720 align:middle line:90%
+like the old lead singer.
+
+00:14:13.720 --> 00:14:14.650 align:middle line:90%
+It's kind of cool.
+
+00:14:14.650 --> 00:14:17.837 align:middle line:84%
+So they're playing down
+in Mansfield, Mass.
+
+00:14:17.837 --> 00:14:19.920 align:middle line:84%
+And I bought a couple of
+tickets for my wife and I
+
+00:14:19.920 --> 00:14:22.590 align:middle line:90%
+for $125 each, good seats.
+
+00:14:22.590 --> 00:14:24.720 align:middle line:84%
+Then I looked at the
+setlist, and I thought,
+
+00:14:24.720 --> 00:14:26.940 align:middle line:84%
+I don't actually like
+that many Journey songs.
+
+00:14:26.940 --> 00:14:28.380 align:middle line:84%
+I'm going to sit through
+this hour and a half concert
+
+00:14:28.380 --> 00:14:29.590 align:middle line:90%
+for the three songs I like.
+
+00:14:29.590 --> 00:14:30.490 align:middle line:90%
+It doesn't really seem worth it.
+
+00:14:30.490 --> 00:14:31.570 align:middle line:90%
+I don't think I want to go.
+
+00:14:31.570 --> 00:14:33.030 align:middle line:84%
+I think I'm going to try
+to sell these tickets
+
+00:14:33.030 --> 00:14:34.450 align:middle line:90%
+on the secondary market.
+
+00:14:34.450 --> 00:14:37.560 align:middle line:84%
+So I can go to StubHub
+and sell the tickets.
+
+00:14:37.560 --> 00:14:43.060 align:middle line:84%
+The question is, I had paid
+$250 for those tickets.
+
+00:14:43.060 --> 00:14:48.310 align:middle line:84%
+How should that impact the
+price I set on StubHub?
+
+00:14:48.310 --> 00:14:53.470 align:middle line:84%
+The money I paid for those
+tickets, how should money--
+
+00:14:53.470 --> 00:14:55.720 align:middle line:84%
+forget everything else,
+just the money I paid.
+
+00:14:55.720 --> 00:14:58.980 align:middle line:84%
+How should it impact the
+price I set on StubHub?
+
+00:14:58.980 --> 00:14:59.760 align:middle line:90%
+Yeah?
+
+00:14:59.760 --> 00:15:00.270 align:middle line:90%
+AUDIENCE: It shouldn't.
+
+00:15:00.270 --> 00:15:01.630 align:middle line:90%
+JONATHAN GRUBER: It shouldn't.
+
+00:15:01.630 --> 00:15:02.322 align:middle line:90%
+Why not?
+
+00:15:02.322 --> 00:15:03.780 align:middle line:84%
+AUDIENCE: Because
+it's a sunk cost.
+
+00:15:03.780 --> 00:15:04.630 align:middle line:84%
+JONATHAN GRUBER:
+It's a sunk cost.
+
+00:15:04.630 --> 00:15:05.380 align:middle line:90%
+I paid it already.
+
+00:15:05.380 --> 00:15:06.840 align:middle line:90%
+It's irrelevant.
+
+00:15:06.840 --> 00:15:07.482 align:middle line:90%
+It's done.
+
+00:15:07.482 --> 00:15:08.440 align:middle line:90%
+I already paid the 250.
+
+00:15:08.440 --> 00:15:09.100 align:middle line:90%
+It's gone.
+
+00:15:09.100 --> 00:15:11.440 align:middle line:90%
+I might feel sad, but it's gone.
+
+00:15:11.440 --> 00:15:15.240 align:middle line:84%
+How should I decide what
+to put the tickets on sale
+
+00:15:15.240 --> 00:15:16.000 align:middle line:90%
+for at StubHub?
+
+00:15:16.000 --> 00:15:18.030 align:middle line:84%
+Well, it's a function
+of two factors.
+
+00:15:18.030 --> 00:15:20.370 align:middle line:84%
+First is I can look at
+what things are selling for
+
+00:15:20.370 --> 00:15:22.350 align:middle line:90%
+and try to use the market.
+
+00:15:22.350 --> 00:15:23.380 align:middle line:90%
+That's one thing.
+
+00:15:23.380 --> 00:15:25.180 align:middle line:84%
+But let's say I
+had no information.
+
+00:15:25.180 --> 00:15:27.055 align:middle line:84%
+Let's say I had no
+information on the market.
+
+00:15:27.055 --> 00:15:27.850 align:middle line:90%
+Leave that aside.
+
+00:15:27.850 --> 00:15:30.313 align:middle line:84%
+It's just an internal
+decision on what I'm
+
+00:15:30.313 --> 00:15:31.480 align:middle line:90%
+willing to sell tickets for.
+
+00:15:31.480 --> 00:15:33.120 align:middle line:90%
+How should I decide?
+
+00:15:33.120 --> 00:15:34.090 align:middle line:90%
+Yeah?
+
+00:15:34.090 --> 00:15:36.587 align:middle line:84%
+AUDIENCE: Think about
+how much [INAUDIBLE]
+
+00:15:36.587 --> 00:15:38.920 align:middle line:84%
+JONATHAN GRUBER: Well, that's
+one way to think about it.
+
+00:15:38.920 --> 00:15:40.240 align:middle line:84%
+You're not willing to
+pay to buy the tickets.
+
+00:15:40.240 --> 00:15:41.080 align:middle line:90%
+That's one way.
+
+00:15:41.080 --> 00:15:44.050 align:middle line:90%
+But that's a confusing way.
+
+00:15:44.050 --> 00:15:45.640 align:middle line:84%
+There's another way
+to think about it.
+
+00:15:45.640 --> 00:15:46.540 align:middle line:84%
+What's another way
+to think about it?
+
+00:15:46.540 --> 00:15:49.175 align:middle line:84%
+It's related to that, sort
+of the flip of what you said.
+
+00:15:49.175 --> 00:15:50.550 align:middle line:84%
+How should I think
+about how much
+
+00:15:50.550 --> 00:15:53.490 align:middle line:84%
+I'm willing to say--
+how much am I willing?
+
+00:15:53.490 --> 00:15:55.230 align:middle line:84%
+Forget the price
+that I set, which
+
+00:15:55.230 --> 00:15:57.063 align:middle line:84%
+is a function of what
+I think the market is.
+
+00:15:57.063 --> 00:15:59.010 align:middle line:84%
+My willingness,
+how much should I
+
+00:15:59.010 --> 00:16:01.500 align:middle line:84%
+be willing to sell
+those tickets for?
+
+00:16:01.500 --> 00:16:03.640 align:middle line:90%
+Well, think about it.
+
+00:16:03.640 --> 00:16:09.030 align:middle line:84%
+If I sell the tickets,
+what am I not doing?
+
+00:16:09.030 --> 00:16:11.280 align:middle line:90%
+I'm not going to the concert.
+
+00:16:11.280 --> 00:16:14.850 align:middle line:84%
+So how much should I be willing
+to sell the tickets for?
+
+00:16:14.850 --> 00:16:17.460 align:middle line:84%
+Yeah, yeah, go ahead,
+white shirt, you
+
+00:16:17.460 --> 00:16:18.660 align:middle line:90%
+had your hand up, yeah.
+
+00:16:18.660 --> 00:16:20.082 align:middle line:90%
+AUDIENCE: The opportunity cost.
+
+00:16:20.082 --> 00:16:21.540 align:middle line:84%
+JONATHAN GRUBER:
+Yeah, basically, I
+
+00:16:21.540 --> 00:16:22.915 align:middle line:84%
+should sell them
+for how much I'm
+
+00:16:22.915 --> 00:16:24.930 align:middle line:84%
+willing to pay to
+go to the show.
+
+00:16:24.930 --> 00:16:28.922 align:middle line:84%
+If literally, I
+don't want to go,
+
+00:16:28.922 --> 00:16:30.880 align:middle line:84%
+then I should be willing
+to sell them for zero.
+
+00:16:30.880 --> 00:16:32.110 align:middle line:84%
+I should be willing
+to give them away.
+
+00:16:32.110 --> 00:16:33.780 align:middle line:84%
+I'm not saying I will sell
+them for zero because I
+
+00:16:33.780 --> 00:16:34.840 align:middle line:90%
+might make money on it.
+
+00:16:34.840 --> 00:16:38.130 align:middle line:84%
+But there's a my underlying
+opportunity cost at zero
+
+00:16:38.130 --> 00:16:40.590 align:middle line:84%
+because I literally
+would rather sit at home.
+
+00:16:40.590 --> 00:16:42.340 align:middle line:84%
+If I say, yeah, I
+don't want to pay 250.
+
+00:16:42.340 --> 00:16:44.880 align:middle line:84%
+But if you said you'd get
+Journey tickets for $50 bucks
+
+00:16:44.880 --> 00:16:47.580 align:middle line:84%
+each, I'd go, then I should
+set the price of $50 each.
+
+00:16:47.580 --> 00:16:49.990 align:middle line:84%
+If someone will pay me
+more than 50, I sell them.
+
+00:16:49.990 --> 00:16:52.020 align:middle line:84%
+If they'll pay me
+less than 50, I go.
+
+00:16:52.020 --> 00:16:55.200 align:middle line:84%
+So the amount I should
+be willing to get
+
+00:16:55.200 --> 00:16:58.570 align:middle line:84%
+should be determined by the
+opportunity cost of going,
+
+00:16:58.570 --> 00:17:00.900 align:middle line:90%
+not by what I paid for them.
+
+00:17:00.900 --> 00:17:02.800 align:middle line:90%
+That is a very confusing logic.
+
+00:17:02.800 --> 00:17:03.815 align:middle line:90%
+Yeah?
+
+00:17:03.815 --> 00:17:07.536 align:middle line:84%
+AUDIENCE: But I know
+it's sunk costs.
+
+00:17:07.536 --> 00:17:09.119 align:middle line:84%
+I feel like I would
+think about trying
+
+00:17:09.119 --> 00:17:10.900 align:middle line:90%
+to recover those sunk costs.
+
+00:17:10.900 --> 00:17:11.940 align:middle line:84%
+JONATHAN GRUBER: Yeah,
+you would because that's
+
+00:17:11.940 --> 00:17:13.060 align:middle line:90%
+the way humans think.
+
+00:17:13.060 --> 00:17:13.714 align:middle line:90%
+But it's wrong.
+
+00:17:13.714 --> 00:17:15.180 align:middle line:90%
+AUDIENCE: It's not a real thing.
+
+00:17:15.180 --> 00:17:16.204 align:middle line:84%
+JONATHAN GRUBER: It's
+not a real thing.
+
+00:17:16.204 --> 00:17:17.670 align:middle line:84%
+AUDIENCE: But you
+could get it back.
+
+00:17:17.670 --> 00:17:18.960 align:middle line:90%
+You wouldn't have lost anything.
+
+00:17:18.960 --> 00:17:20.200 align:middle line:84%
+JONATHAN GRUBER: But
+it doesn't matter.
+
+00:17:20.200 --> 00:17:21.099 align:middle line:90%
+They're already gone.
+
+00:17:21.099 --> 00:17:23.310 align:middle line:84%
+So once again, let me
+think of it this way.
+
+00:17:23.310 --> 00:17:31.810 align:middle line:84%
+Let's say that the fact you've
+paid the costs makes you sad.
+
+00:17:31.810 --> 00:17:32.890 align:middle line:90%
+You've paid those costs.
+
+00:17:32.890 --> 00:17:33.670 align:middle line:90%
+You made them sad.
+
+00:17:33.670 --> 00:17:38.850 align:middle line:84%
+But right now, whatever
+you sell them for,
+
+00:17:38.850 --> 00:17:40.600 align:middle line:90%
+that's all you can get back.
+
+00:17:40.600 --> 00:17:42.700 align:middle line:90%
+So let me put it this way.
+
+00:17:42.700 --> 00:17:45.033 align:middle line:84%
+Let's say I could go online
+and sell them for $500 each.
+
+00:17:45.033 --> 00:17:46.950 align:middle line:84%
+Should I only sell them
+for 250 because that's
+
+00:17:46.950 --> 00:17:48.040 align:middle line:90%
+what I paid for them?
+
+00:17:48.040 --> 00:17:50.300 align:middle line:90%
+No, sell them 500.
+
+00:17:50.300 --> 00:17:52.070 align:middle line:84%
+So it's irrelevant
+that I paid 250.
+
+00:17:52.070 --> 00:17:53.600 align:middle line:84%
+If I go sell them for
+50, I'd sell them for 50.
+
+00:17:53.600 --> 00:17:55.600 align:middle line:84%
+If I can sell them for
+500, I sell them for 500.
+
+00:17:55.600 --> 00:17:57.980 align:middle line:84%
+What I paid is some
+amount I paid in the past.
+
+00:17:57.980 --> 00:17:59.120 align:middle line:90%
+I may be sad about it.
+
+00:17:59.120 --> 00:18:00.350 align:middle line:90%
+And look, let me be clear.
+
+00:18:00.350 --> 00:18:02.142 align:middle line:84%
+The way you're thinking
+about it is the way
+
+00:18:02.142 --> 00:18:05.170 align:middle line:84%
+that the world thinks
+about it, and it's wrong.
+
+00:18:05.170 --> 00:18:07.690 align:middle line:84%
+I got chastised by my
+advisor in graduate school
+
+00:18:07.690 --> 00:18:10.190 align:middle line:84%
+because I had plane tickets
+that I was going to cancel,
+
+00:18:10.190 --> 00:18:11.720 align:middle line:84%
+and I was suffering from
+the sunk cost fallacy.
+
+00:18:11.720 --> 00:18:14.130 align:middle line:84%
+I was going to say, well, I paid
+this much for them And he said,
+
+00:18:14.130 --> 00:18:15.838 align:middle line:84%
+it doesn't matter what
+you paid for them.
+
+00:18:15.838 --> 00:18:18.490 align:middle line:84%
+What matters is the value
+to you of flying home.
+
+00:18:18.490 --> 00:18:22.180 align:middle line:90%
+The sunk costs are gone.
+
+00:18:22.180 --> 00:18:23.083 align:middle line:90%
+Yeah?
+
+00:18:23.083 --> 00:18:24.500 align:middle line:84%
+AUDIENCE: So what's
+the difference
+
+00:18:24.500 --> 00:18:27.100 align:middle line:84%
+between selling the tickets
+and selling [INAUDIBLE].
+
+00:18:27.100 --> 00:18:28.923 align:middle line:84%
+JONATHAN GRUBER:
+Instead of selling what?
+
+00:18:28.923 --> 00:18:30.590 align:middle line:84%
+AUDIENCE: Like, the
+building [INAUDIBLE]
+
+00:18:30.590 --> 00:18:33.380 align:middle line:84%
+JONATHAN GRUBER: Oh,
+that's a great point.
+
+00:18:33.380 --> 00:18:39.520 align:middle line:84%
+The difference is with
+the building, when I--
+
+00:18:39.520 --> 00:18:43.430 align:middle line:84%
+The difference is
+with the building,
+
+00:18:43.430 --> 00:18:47.130 align:middle line:84%
+I buy it as an investment that
+I intend to use for a while
+
+00:18:47.130 --> 00:18:47.880 align:middle line:90%
+and then sell.
+
+00:18:47.880 --> 00:18:49.110 align:middle line:84%
+With the tickets,
+I just bought them.
+
+00:18:49.110 --> 00:18:50.410 align:middle line:84%
+I wasn't thinking
+about selling them.
+
+00:18:50.410 --> 00:18:51.490 align:middle line:84%
+I was thinking
+about buying them.
+
+00:18:51.490 --> 00:18:52.980 align:middle line:84%
+I mean, for example, I could
+have bought the Journey
+
+00:18:52.980 --> 00:18:54.910 align:middle line:84%
+tickets as an investment,
+like a building.
+
+00:18:54.910 --> 00:18:57.220 align:middle line:84%
+I could have bought the Journey
+tickets and said, well, look,
+
+00:18:57.220 --> 00:18:58.950 align:middle line:84%
+I'm going to pay this for
+them because I can get
+
+00:18:58.950 --> 00:19:00.040 align:middle line:90%
+that for my plan to sell them.
+
+00:19:00.040 --> 00:19:00.910 align:middle line:84%
+But I wasn't planning
+to sell them.
+
+00:19:00.910 --> 00:19:01.450 align:middle line:90%
+I just bought them.
+
+00:19:01.450 --> 00:19:02.440 align:middle line:90%
+I thought I was done.
+
+00:19:02.440 --> 00:19:03.850 align:middle line:90%
+Then things changed.
+
+00:19:03.850 --> 00:19:07.295 align:middle line:84%
+So from my new perspective,
+they were sunk.
+
+00:19:07.295 --> 00:19:08.920 align:middle line:84%
+That's a good question,
+good questions.
+
+00:19:08.920 --> 00:19:10.073 align:middle line:90%
+Yeah?
+
+00:19:10.073 --> 00:19:11.490 align:middle line:84%
+AUDIENCE: Sunk
+costs are basically
+
+00:19:11.490 --> 00:19:13.870 align:middle line:84%
+goods that you didn't want
+to sell in the first place?
+
+00:19:13.870 --> 00:19:16.830 align:middle line:84%
+JONATHAN GRUBER: Sunk costs are
+things, investments you make.
+
+00:19:16.830 --> 00:19:18.700 align:middle line:84%
+You decide, I want
+to go to med school.
+
+00:19:18.700 --> 00:19:20.490 align:middle line:90%
+I want to go to Journey.
+
+00:19:20.490 --> 00:19:25.170 align:middle line:84%
+And you make those decisions,
+and then things change,
+
+00:19:25.170 --> 00:19:26.590 align:middle line:90%
+or they don't change.
+
+00:19:26.590 --> 00:19:29.467 align:middle line:84%
+But the point is, whatever
+you want to do next,
+
+00:19:29.467 --> 00:19:31.300 align:middle line:84%
+it's irrelevant that
+you made that decision.
+
+00:19:31.300 --> 00:19:31.960 align:middle line:90%
+You already made it.
+
+00:19:31.960 --> 00:19:33.580 align:middle line:84%
+Now the question
+is, what to do next?
+
+00:19:33.580 --> 00:19:38.630 align:middle line:84%
+It's not an easy concept, but
+it's an important one, yeah?
+
+00:19:38.630 --> 00:19:41.130 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+like a type of investment
+
+00:19:41.130 --> 00:19:42.780 align:middle line:90%
+where you can use [INAUDIBLE]
+
+00:19:42.780 --> 00:19:44.113 align:middle line:90%
+JONATHAN GRUBER: Oh, you use it.
+
+00:19:44.113 --> 00:19:46.072 align:middle line:84%
+Buying Journey tickets
+was a kind of investment
+
+00:19:46.072 --> 00:19:47.880 align:middle line:84%
+that I would have
+used to go to Journey.
+
+00:19:47.880 --> 00:19:50.900 align:middle line:84%
+The difference if I decide I
+don't want to be a doctor--
+
+00:19:50.900 --> 00:19:53.700 align:middle line:84%
+let's say being a doctor is
+composed of three things.
+
+00:19:53.700 --> 00:19:57.560 align:middle line:84%
+Going to med school, buying an
+office, and working every day.
+
+00:19:57.560 --> 00:19:59.158 align:middle line:84%
+If I decide I want
+to be a doctor,
+
+00:19:59.158 --> 00:20:00.450 align:middle line:90%
+I could stop working every day.
+
+00:20:00.450 --> 00:20:02.742 align:middle line:84%
+I can sell the office, but
+I can't un-go to med school.
+
+00:20:02.742 --> 00:20:04.070 align:middle line:90%
+It's done.
+
+00:20:04.070 --> 00:20:07.640 align:middle line:84%
+So my decision tomorrow, do I
+want to stay being a doctor?
+
+00:20:07.640 --> 00:20:09.750 align:middle line:84%
+It's irrelevant if I
+went to med school.
+
+00:20:09.750 --> 00:20:12.120 align:middle line:84%
+I just say, well, how
+much do I like it,
+
+00:20:12.120 --> 00:20:13.703 align:middle line:84%
+and how much money
+I'm making relative
+
+00:20:13.703 --> 00:20:15.980 align:middle line:84%
+to the cost of the office
+and the cost of my time
+
+00:20:15.980 --> 00:20:20.150 align:middle line:90%
+and working every day, OK.
+
+00:20:20.150 --> 00:20:23.210 align:middle line:84%
+Guys, these are great questions
+because this is exactly
+
+00:20:23.210 --> 00:20:24.920 align:middle line:84%
+the kind of concept
+that I want you
+
+00:20:24.920 --> 00:20:27.587 align:middle line:84%
+to be able to think differently
+about coming out of this course.
+
+00:20:27.587 --> 00:20:28.123 align:middle line:90%
+yeah?
+
+00:20:28.123 --> 00:20:30.540 align:middle line:84%
+AUDIENCE: Wait until that
+concert, at least for sunk cost,
+
+00:20:30.540 --> 00:20:31.332 align:middle line:90%
+does intent matter?
+
+00:20:31.332 --> 00:20:32.540 align:middle line:90%
+JONATHAN GRUBER: What's that?
+
+00:20:32.540 --> 00:20:33.840 align:middle line:90%
+AUDIENCE: Does intent matter?
+
+00:20:33.840 --> 00:20:36.630 align:middle line:84%
+JONATHAN GRUBER:
+Well, intent matters
+
+00:20:36.630 --> 00:20:38.750 align:middle line:84%
+in whether we label
+it fixed or sunk.
+
+00:20:38.750 --> 00:20:40.410 align:middle line:90%
+That was the question here.
+
+00:20:40.410 --> 00:20:43.640 align:middle line:84%
+Intent matters-- if you intend
+to eventually use it and sell
+
+00:20:43.640 --> 00:20:45.020 align:middle line:90%
+it, then it's fixed.
+
+00:20:45.020 --> 00:20:49.560 align:middle line:84%
+If it can't be sold, or you
+don't intend to sell it,
+
+00:20:49.560 --> 00:20:50.310 align:middle line:90%
+then it's sunk.
+
+00:20:50.310 --> 00:20:53.150 align:middle line:90%
+But that's a fuzzy line.
+
+00:20:53.150 --> 00:20:54.050 align:middle line:90%
+AUDIENCE: OK.
+
+00:20:54.050 --> 00:20:56.610 align:middle line:84%
+JONATHAN GRUBER: All right,
+great discussion, let's go on.
+
+00:20:56.610 --> 00:20:59.780 align:middle line:84%
+So now, let's talk
+about the long run
+
+00:20:59.780 --> 00:21:06.250 align:middle line:84%
+versus the short run, the
+long run versus the short run.
+
+00:21:06.250 --> 00:21:09.080 align:middle line:90%
+
+
+00:21:09.080 --> 00:21:11.250 align:middle line:90%
+The difference in the long run--
+
+00:21:11.250 --> 00:21:12.760 align:middle line:90%
+let's put sunk costs aside now.
+
+00:21:12.760 --> 00:21:14.840 align:middle line:84%
+Having introduced, let's
+put them aside, OK.
+
+00:21:14.840 --> 00:21:16.340 align:middle line:84%
+That's more just a
+fun thing for you
+
+00:21:16.340 --> 00:21:17.850 align:middle line:84%
+to be thinking
+about in your life,
+
+00:21:17.850 --> 00:21:19.910 align:middle line:84%
+But for most of
+this class, we'll
+
+00:21:19.910 --> 00:21:22.230 align:middle line:84%
+talk about costs being
+fixed or variable, not sunk.
+
+00:21:22.230 --> 00:21:25.040 align:middle line:84%
+So let's go back to our just
+fixed and variable costs.
+
+00:21:25.040 --> 00:21:28.880 align:middle line:84%
+And we want to ask, how do
+costs differ in the long run
+
+00:21:28.880 --> 00:21:30.350 align:middle line:90%
+to short run?
+
+00:21:30.350 --> 00:21:36.110 align:middle line:84%
+And here, there's a relatively
+simple but important intuition,
+
+00:21:36.110 --> 00:21:44.510 align:middle line:84%
+which is that long-run costs
+will always be at the lower
+
+00:21:44.510 --> 00:21:47.360 align:middle line:90%
+bound of short-run costs.
+
+00:21:47.360 --> 00:21:49.400 align:middle line:84%
+The cost of production
+and long run
+
+00:21:49.400 --> 00:21:52.640 align:middle line:84%
+are always the same
+or lower than the cost
+
+00:21:52.640 --> 00:21:54.380 align:middle line:90%
+of production in the short run.
+
+00:21:54.380 --> 00:21:57.300 align:middle line:84%
+To see this, let's
+go to figure 6-2.
+
+00:21:57.300 --> 00:21:58.440 align:middle line:90%
+This is a hard intuition.
+
+00:21:58.440 --> 00:21:58.940 align:middle line:90%
+Let's go.
+
+00:21:58.940 --> 00:22:00.740 align:middle line:90%
+Figure 6-2.
+
+00:22:00.740 --> 00:22:03.290 align:middle line:84%
+In this figure,
+there's a firm that
+
+00:22:03.290 --> 00:22:05.700 align:middle line:84%
+has three possible
+scales of production.
+
+00:22:05.700 --> 00:22:09.380 align:middle line:84%
+Think of this as three different
+k bars they can choose.
+
+00:22:09.380 --> 00:22:11.700 align:middle line:84%
+And the way production
+work, is in the short run,
+
+00:22:11.700 --> 00:22:16.560 align:middle line:84%
+you choose a k bar, you then
+decide how much l to use,
+
+00:22:16.560 --> 00:22:17.730 align:middle line:90%
+and that's what you produce.
+
+00:22:17.730 --> 00:22:20.040 align:middle line:84%
+But in the long run you
+can change your k bar.
+
+00:22:20.040 --> 00:22:22.280 align:middle line:84%
+So think of a firm who
+has three different k bar
+
+00:22:22.280 --> 00:22:25.340 align:middle line:84%
+options, and those three
+different k bar options
+
+00:22:25.340 --> 00:22:27.330 align:middle line:84%
+give three different
+average cost curves.
+
+00:22:27.330 --> 00:22:31.380 align:middle line:84%
+Because you can see, if I
+change k bar from 1 to 2,
+
+00:22:31.380 --> 00:22:32.880 align:middle line:90%
+my average cost would change.
+
+00:22:32.880 --> 00:22:37.100 align:middle line:84%
+My average cost
+would no longer be--
+
+00:22:37.100 --> 00:22:40.470 align:middle line:84%
+would no longer be
+10 over q plus 5q.
+
+00:22:40.470 --> 00:22:47.010 align:middle line:84%
+My average costs would be 20
+over q plus 5q if k bar changed.
+
+00:22:47.010 --> 00:22:50.250 align:middle line:84%
+So think of these three curves
+as three different k bars.
+
+00:22:50.250 --> 00:22:52.882 align:middle line:84%
+Now, the firm, in
+the short run, has
+
+00:22:52.882 --> 00:22:54.090 align:middle line:90%
+to choose which one it wants.
+
+00:22:54.090 --> 00:22:58.200 align:middle line:84%
+So for example, SRAC 1, that's
+Short Run Aggregate Cost curve
+
+00:22:58.200 --> 00:22:58.700 align:middle line:90%
+1.
+
+00:22:58.700 --> 00:23:00.900 align:middle line:84%
+That would be the average
+cost curve they choose.
+
+00:23:00.900 --> 00:23:03.180 align:middle line:84%
+If they think they're not
+going to produce that much.
+
+00:23:03.180 --> 00:23:06.410 align:middle line:84%
+They think they don't have
+much demand for their good.
+
+00:23:06.410 --> 00:23:08.542 align:middle line:84%
+As opposed to SRAC 3,
+that's the cost curve
+
+00:23:08.542 --> 00:23:10.250 align:middle line:84%
+they'd choose if they
+think there's going
+
+00:23:10.250 --> 00:23:11.460 align:middle line:90%
+to be a lot of production.
+
+00:23:11.460 --> 00:23:12.810 align:middle line:84%
+They think there will be a
+lot of demand for the good.
+
+00:23:12.810 --> 00:23:15.480 align:middle line:84%
+So think of this about how
+big you build the plant.
+
+00:23:15.480 --> 00:23:17.280 align:middle line:84%
+If you think people aren't
+going to want much of your good,
+
+00:23:17.280 --> 00:23:18.280 align:middle line:90%
+you build a small plant.
+
+00:23:18.280 --> 00:23:20.760 align:middle line:84%
+You think they're going to
+want a lot of your good,
+
+00:23:20.760 --> 00:23:21.980 align:middle line:90%
+you build a big plant.
+
+00:23:21.980 --> 00:23:25.460 align:middle line:90%
+and SRAC 2 is in between.
+
+00:23:25.460 --> 00:23:27.950 align:middle line:84%
+So in other words,
+if the firm wants
+
+00:23:27.950 --> 00:23:33.380 align:middle line:84%
+to produce the amount little
+q1, the most efficient k bar
+
+00:23:33.380 --> 00:23:38.000 align:middle line:84%
+to choose is the k bar
+that yields SRAC 1.
+
+00:23:38.000 --> 00:23:41.790 align:middle line:84%
+If the firm wants to
+produce little q3,
+
+00:23:41.790 --> 00:23:46.010 align:middle line:84%
+the most efficient
+k bar to choose
+
+00:23:46.010 --> 00:23:49.460 align:middle line:90%
+is the k bar that yields SRAC 3.
+
+00:23:49.460 --> 00:23:51.870 align:middle line:84%
+But in the long
+run, no matter what,
+
+00:23:51.870 --> 00:23:53.630 align:middle line:84%
+since it can
+re-optimize over k, it
+
+00:23:53.630 --> 00:23:58.430 align:middle line:84%
+can always do better than the
+short run, or at least no worse.
+
+00:23:58.430 --> 00:24:02.840 align:middle line:84%
+So if it turns out then
+the long run demand is q1,
+
+00:24:02.840 --> 00:24:06.320 align:middle line:84%
+and you chose SRAC 1,
+great, the long-run costs
+
+00:24:06.320 --> 00:24:08.030 align:middle line:84%
+is the same as the
+short-run costs.
+
+00:24:08.030 --> 00:24:11.455 align:middle line:84%
+But if by mistake
+you chose SRAC 3,
+
+00:24:11.455 --> 00:24:12.830 align:middle line:84%
+you can do better
+in the long run
+
+00:24:12.830 --> 00:24:14.930 align:middle line:90%
+by re-optimizing your capital.
+
+00:24:14.930 --> 00:24:17.820 align:middle line:84%
+It's just like any
+general scientific rule,
+
+00:24:17.820 --> 00:24:19.530 align:middle line:84%
+the more variables
+you have to toy with,
+
+00:24:19.530 --> 00:24:21.120 align:middle line:90%
+the more you can optimize.
+
+00:24:21.120 --> 00:24:21.727 align:middle line:90%
+OK.
+
+00:24:21.727 --> 00:24:24.060 align:middle line:84%
+Here, you can toy with two
+variables, labor and capital,
+
+00:24:24.060 --> 00:24:27.890 align:middle line:84%
+so you can do better in
+terms of minimizing costs.
+
+00:24:27.890 --> 00:24:30.600 align:middle line:84%
+This is not just a
+theoretical concept.
+
+00:24:30.600 --> 00:24:33.110 align:middle line:84%
+Let's talk about one of the
+most important companies
+
+00:24:33.110 --> 00:24:35.630 align:middle line:84%
+in America today,
+which is Tesla.
+
+00:24:35.630 --> 00:24:39.770 align:middle line:84%
+When Tesla was founded
+in 2013, Elon Musk
+
+00:24:39.770 --> 00:24:42.110 align:middle line:84%
+had to decide how large
+a battery production
+
+00:24:42.110 --> 00:24:43.970 align:middle line:90%
+plant to build.
+
+00:24:43.970 --> 00:24:48.890 align:middle line:84%
+He built a plant which was the
+size such that he would sell
+
+00:24:48.890 --> 00:24:51.540 align:middle line:90%
+20,000 cars in 2017.
+
+00:24:51.540 --> 00:24:54.690 align:middle line:84%
+He figured his demand would
+be 20,000 cars in 2017.
+
+00:24:54.690 --> 00:24:57.870 align:middle line:84%
+So he built a plant,
+let's call it SRAC 1
+
+00:24:57.870 --> 00:25:00.410 align:middle line:90%
+because he expected q little 1.
+
+00:25:00.410 --> 00:25:03.770 align:middle line:84%
+What happened was
+he got q little 3.
+
+00:25:03.770 --> 00:25:09.770 align:middle line:84%
+By 2017, there was a 200,000
+person waiting list for Teslas
+
+00:25:09.770 --> 00:25:12.920 align:middle line:84%
+because they couldn't produce
+the batteries fast enough.
+
+00:25:12.920 --> 00:25:15.600 align:middle line:84%
+So Elon Musk realized he'd
+built too small a plant.
+
+00:25:15.600 --> 00:25:19.010 align:middle line:84%
+So he then has built the
+largest electric battery
+
+00:25:19.010 --> 00:25:20.970 align:middle line:90%
+plant in the world in Nevada.
+
+00:25:20.970 --> 00:25:24.260 align:middle line:90%
+He's gone from SRAC 1 to SRAC 3.
+
+00:25:24.260 --> 00:25:29.270 align:middle line:84%
+This plant can produce
+500,000 cars a year.
+
+00:25:29.270 --> 00:25:32.660 align:middle line:84%
+But what if people decide
+Elon Musk is an idiot,
+
+00:25:32.660 --> 00:25:35.437 align:middle line:84%
+and they don't want to
+buy Tesla's anymore?
+
+00:25:35.437 --> 00:25:37.020 align:middle line:84%
+And all of a sudden,
+Tesla sales fall.
+
+00:25:37.020 --> 00:25:38.730 align:middle line:90%
+Well, that one could be too big.
+
+00:25:38.730 --> 00:25:40.730 align:middle line:84%
+And maybe next time
+he'll sell that plant
+
+00:25:40.730 --> 00:25:42.650 align:middle line:90%
+and build one in between.
+
+00:25:42.650 --> 00:25:44.833 align:middle line:84%
+The point is, he can
+always re-optimize,
+
+00:25:44.833 --> 00:25:46.500 align:middle line:84%
+depending on how
+demand turns out to be,
+
+00:25:46.500 --> 00:25:47.670 align:middle line:90%
+so he can always do better.
+
+00:25:47.670 --> 00:25:52.490 align:middle line:84%
+Elon Musk did not produce most
+efficiently in the short run,
+
+00:25:52.490 --> 00:25:53.640 align:middle line:90%
+so he built a bigger plant.
+
+00:25:53.640 --> 00:25:55.470 align:middle line:84%
+Will he now produce
+most efficiently?
+
+00:25:55.470 --> 00:25:57.345 align:middle line:84%
+It depends on whether
+the demands is up at q3
+
+00:25:57.345 --> 00:25:58.970 align:middle line:90%
+or somewhere else.
+
+00:25:58.970 --> 00:26:03.050 align:middle line:90%
+OK, questions about that?
+
+00:26:03.050 --> 00:26:05.073 align:middle line:84%
+So basically the point
+is, in the long run,
+
+00:26:05.073 --> 00:26:06.740 align:middle line:84%
+it's just like the
+short run, except you
+
+00:26:06.740 --> 00:26:08.960 align:middle line:84%
+get to choose k
+bar, which means you
+
+00:26:08.960 --> 00:26:12.620 align:middle line:84%
+get to take multiple shots at
+what average-- but having chosen
+
+00:26:12.620 --> 00:26:14.160 align:middle line:84%
+k bar, you're back
+in the short run.
+
+00:26:14.160 --> 00:26:17.070 align:middle line:84%
+All you can do is vary
+the number of workers.
+
+00:26:17.070 --> 00:26:19.890 align:middle line:84%
+So think of the long run as
+a set of short-run games,
+
+00:26:19.890 --> 00:26:22.160 align:middle line:84%
+and each short run,
+you choose k bar,
+
+00:26:22.160 --> 00:26:25.380 align:middle line:84%
+you produce as
+efficiently as possible.
+
+00:26:25.380 --> 00:26:27.720 align:middle line:84%
+If it turns out you've
+chosen the wrong k bar,
+
+00:26:27.720 --> 00:26:29.720 align:middle line:84%
+you then choose a different
+one the next period,
+
+00:26:29.720 --> 00:26:34.250 align:middle line:90%
+the next long-run period, OK.
+
+00:26:34.250 --> 00:26:37.750 align:middle line:84%
+So now let's talk
+about long-run costs.
+
+00:26:37.750 --> 00:26:41.120 align:middle line:90%
+
+
+00:26:41.120 --> 00:26:44.420 align:middle line:84%
+Let's talk about how we think
+about firm production decisions
+
+00:26:44.420 --> 00:26:49.244 align:middle line:84%
+and costs in a world where both
+labor and capital is variable.
+
+00:26:49.244 --> 00:26:53.690 align:middle line:84%
+So remember last time,
+we developed an isoquant.
+
+00:26:53.690 --> 00:26:57.410 align:middle line:84%
+The isoquant was the
+choice of all l and k
+
+00:26:57.410 --> 00:27:02.210 align:middle line:84%
+that give the same little
+q, the choice of all l and k
+
+00:27:02.210 --> 00:27:05.870 align:middle line:84%
+that give the same little
+q was the isoquant.
+
+00:27:05.870 --> 00:27:09.230 align:middle line:90%
+And you could choose.
+
+00:27:09.230 --> 00:27:12.020 align:middle line:84%
+And basically the
+point was, along any
+
+00:27:12.020 --> 00:27:15.335 align:middle line:84%
+given isoquant, there are
+different combinations of l
+
+00:27:15.335 --> 00:27:16.710 align:middle line:84%
+and k that can
+give you little q,
+
+00:27:16.710 --> 00:27:19.740 align:middle line:84%
+just like along an
+indifference curve,
+
+00:27:19.740 --> 00:27:21.740 align:middle line:84%
+there are many combinations
+of pizza and cookies
+
+00:27:21.740 --> 00:27:23.390 align:middle line:90%
+that make you equally happy.
+
+00:27:23.390 --> 00:27:27.110 align:middle line:84%
+So the question is, how do you
+decide which combination to use?
+
+00:27:27.110 --> 00:27:31.800 align:middle line:84%
+Well to do so, we create--
+just like in consumer theory,
+
+00:27:31.800 --> 00:27:34.370 align:middle line:84%
+we solve the problem by
+creating a budget constraint.
+
+00:27:34.370 --> 00:27:36.170 align:middle line:84%
+In producer theory,
+we solve the problem
+
+00:27:36.170 --> 00:27:39.400 align:middle line:90%
+by creating an isocost line.
+
+00:27:39.400 --> 00:27:43.540 align:middle line:84%
+The isocost line, which is
+basically the firm's budget
+
+00:27:43.540 --> 00:27:45.020 align:middle line:90%
+constraint, if you will.
+
+00:27:45.020 --> 00:27:48.820 align:middle line:84%
+Isocost line is the
+line, which gives you
+
+00:27:48.820 --> 00:27:52.990 align:middle line:84%
+the cost of labor
+and capital that
+
+00:27:52.990 --> 00:27:55.030 align:middle line:84%
+help you choose
+which combination
+
+00:27:55.030 --> 00:27:56.090 align:middle line:90%
+you'd like to choose.
+
+00:27:56.090 --> 00:27:57.560 align:middle line:84%
+So I'm not saying
+it well in words.
+
+00:27:57.560 --> 00:27:58.640 align:middle line:90%
+Let's go to the graphs.
+
+00:27:58.640 --> 00:28:00.790 align:middle line:90%
+OK, here's some isocost lines.
+
+00:28:00.790 --> 00:28:03.850 align:middle line:84%
+Remember, I assumed
+that the wage was 5
+
+00:28:03.850 --> 00:28:07.000 align:middle line:84%
+and the rental rate
+of capital was 10.
+
+00:28:07.000 --> 00:28:11.320 align:middle line:84%
+So basically, these
+lines are combinations
+
+00:28:11.320 --> 00:28:15.730 align:middle line:84%
+of capital and labor that yield
+the same total level of costs.
+
+00:28:15.730 --> 00:28:17.830 align:middle line:84%
+The combination of
+capital and labor
+
+00:28:17.830 --> 00:28:19.760 align:middle line:84%
+that yields the same
+total level of costs.
+
+00:28:19.760 --> 00:28:24.740 align:middle line:84%
+So you see the $50 isocost,
+says if you want to spend $50,
+
+00:28:24.740 --> 00:28:30.280 align:middle line:84%
+you could either have 10
+units of labor and no capital,
+
+00:28:30.280 --> 00:28:34.750 align:middle line:84%
+5 units of capital and no labor,
+or some combination in between.
+
+00:28:34.750 --> 00:28:38.740 align:middle line:84%
+But if you want
+to spend $150, you
+
+00:28:38.740 --> 00:28:41.720 align:middle line:84%
+could then have 30 units
+of labor and no capital,
+
+00:28:41.720 --> 00:28:43.810 align:middle line:84%
+or 15 units of
+capital and no labor,
+
+00:28:43.810 --> 00:28:45.520 align:middle line:90%
+or some combination in between.
+
+00:28:45.520 --> 00:28:48.400 align:middle line:84%
+So it's basically the
+combination of capital and labor
+
+00:28:48.400 --> 00:28:53.130 align:middle line:90%
+that yields the same total cost.
+
+00:28:53.130 --> 00:28:55.880 align:middle line:84%
+And what is the slope
+of the isocost line?
+
+00:28:55.880 --> 00:29:01.060 align:middle line:84%
+Well, the slope
+is minus w over r,
+
+00:29:01.060 --> 00:29:05.830 align:middle line:84%
+minus the ratio of the price of
+labor to the price of capital.
+
+00:29:05.830 --> 00:29:07.760 align:middle line:90%
+What does this say?
+
+00:29:07.760 --> 00:29:12.700 align:middle line:84%
+This says that you have to
+give up half a unit of capital
+
+00:29:12.700 --> 00:29:14.150 align:middle line:90%
+to get a unit of labor.
+
+00:29:14.150 --> 00:29:16.300 align:middle line:90%
+It's back to opportunity costs.
+
+00:29:16.300 --> 00:29:19.010 align:middle line:84%
+For a given total
+cost of production,
+
+00:29:19.010 --> 00:29:21.520 align:middle line:84%
+if you want one
+more worker, you're
+
+00:29:21.520 --> 00:29:26.500 align:middle line:84%
+going to have to give up
+half a machine, for a given
+
+00:29:26.500 --> 00:29:27.620 align:middle line:90%
+total cost of production.
+
+00:29:27.620 --> 00:29:30.100 align:middle line:84%
+That's the slope of
+the isocost line.
+
+00:29:30.100 --> 00:29:35.080 align:middle line:84%
+So then we say the
+firm, to minimize costs,
+
+00:29:35.080 --> 00:29:41.500 align:middle line:84%
+will use the efficient decent
+combination of labor and capital
+
+00:29:41.500 --> 00:29:42.892 align:middle line:90%
+to produce any level of goods.
+
+00:29:42.892 --> 00:29:43.850 align:middle line:90%
+And how do we get that?
+
+00:29:43.850 --> 00:29:47.590 align:middle line:84%
+We get that by the tangency
+between the isoquant
+
+00:29:47.590 --> 00:29:49.340 align:middle line:90%
+and the isocost.
+
+00:29:49.340 --> 00:29:52.000 align:middle line:84%
+The tangent between the
+isoquant and the isocost,
+
+00:29:52.000 --> 00:29:54.820 align:middle line:84%
+gives us the efficient
+combination of capital and labor
+
+00:29:54.820 --> 00:29:57.670 align:middle line:84%
+for any level of
+production little q.
+
+00:29:57.670 --> 00:30:00.318 align:middle line:84%
+So for example, keeping
+these isocost lines
+
+00:30:00.318 --> 00:30:02.860 align:middle line:84%
+and going back to our production
+function, and our therefore,
+
+00:30:02.860 --> 00:30:11.180 align:middle line:84%
+cost function, we can draw
+the isoquant for production.
+
+00:30:11.180 --> 00:30:13.190 align:middle line:84%
+So we start with the
+production function.
+
+00:30:13.190 --> 00:30:15.220 align:middle line:84%
+We start with our
+production function q equals
+
+00:30:15.220 --> 00:30:17.110 align:middle line:90%
+square root of l times k.
+
+00:30:17.110 --> 00:30:23.740 align:middle line:84%
+We know that the slope of the
+isoquant, the isoquant slope we
+
+00:30:23.740 --> 00:30:34.270 align:middle line:84%
+defined last time, is minus
+mpl over mpk, mpl over mpk.
+
+00:30:34.270 --> 00:30:38.710 align:middle line:84%
+So at the tangency we set
+these two things equal.
+
+00:30:38.710 --> 00:30:43.870 align:middle line:84%
+We set mpl over mpk
+equal to w over r.
+
+00:30:43.870 --> 00:30:47.290 align:middle line:84%
+That is, in the optimum,
+with this example,
+
+00:30:47.290 --> 00:30:49.750 align:middle line:84%
+you set these things
+equal, you always
+
+00:30:49.750 --> 00:30:52.142 align:middle line:84%
+set the slope of
+the isocost line
+
+00:30:52.142 --> 00:30:53.600 align:middle line:84%
+equal to the slope
+of the isoquant.
+
+00:30:53.600 --> 00:30:56.200 align:middle line:84%
+But in this example,
+that is such
+
+00:30:56.200 --> 00:31:01.300 align:middle line:84%
+that you want to use half
+as much capital as labor.
+
+00:31:01.300 --> 00:31:03.230 align:middle line:90%
+You want to basically use--
+
+00:31:03.230 --> 00:31:09.440 align:middle line:84%
+because basically, if you look
+at mpl, if you use our example,
+
+00:31:09.440 --> 00:31:11.680 align:middle line:84%
+we defined last time,
+setting these equal
+
+00:31:11.680 --> 00:31:16.880 align:middle line:84%
+says, remember from last time,
+the mpl was minus l over 6.
+
+00:31:16.880 --> 00:31:20.110 align:middle line:84%
+Here, we're saying, till
+equal to minus w over r.
+
+00:31:20.110 --> 00:31:21.610 align:middle line:84%
+If you remember
+last time, we solved
+
+00:31:21.610 --> 00:31:23.836 align:middle line:90%
+for the marginal, the mrts.
+
+00:31:23.836 --> 00:31:31.610 align:middle line:84%
+I'm sorry, k over l,
+k over l, k over l.
+
+00:31:31.610 --> 00:31:34.210 align:middle line:84%
+So minus k over l
+equals minus w of r.
+
+00:31:34.210 --> 00:31:36.910 align:middle line:84%
+Minus k over l, we
+defined last time,
+
+00:31:36.910 --> 00:31:42.190 align:middle line:84%
+as the marginal rate of
+technical substitution, which
+
+00:31:42.190 --> 00:31:46.390 align:middle line:84%
+is generally this formula, but
+in our specific case, it's that.
+
+00:31:46.390 --> 00:31:49.030 align:middle line:90%
+Minus wr is the price ratio.
+
+00:31:49.030 --> 00:31:51.340 align:middle line:84%
+The marginal rate of
+technical substitution
+
+00:31:51.340 --> 00:31:53.230 align:middle line:90%
+is the slope of the isoquant.
+
+00:31:53.230 --> 00:31:56.560 align:middle line:84%
+Minus w over r is the
+slope of the price ratio.
+
+00:31:56.560 --> 00:32:00.910 align:middle line:84%
+Here, in our example, we know
+that equals minus one half.
+
+00:32:00.910 --> 00:32:06.810 align:middle line:84%
+So in this example, you want to
+set k over l equal to minus one
+
+00:32:06.810 --> 00:32:07.310 align:middle line:90%
+half.
+
+00:32:07.310 --> 00:32:09.405 align:middle line:84%
+You want half as much
+capital as labor.
+
+00:32:09.405 --> 00:32:12.110 align:middle line:90%
+
+
+00:32:12.110 --> 00:32:13.280 align:middle line:90%
+Why is that?
+
+00:32:13.280 --> 00:32:15.110 align:middle line:84%
+Well, same intuition
+is with consumers.
+
+00:32:15.110 --> 00:32:18.130 align:middle line:90%
+
+
+00:32:18.130 --> 00:32:22.630 align:middle line:84%
+The market is telling you it's
+going to cost half as much
+
+00:32:22.630 --> 00:32:25.690 align:middle line:90%
+to have a worker as a machine.
+
+00:32:25.690 --> 00:32:31.840 align:middle line:84%
+Your technology is
+telling you that you're
+
+00:32:31.840 --> 00:32:35.350 align:middle line:84%
+basically indifferent,
+that basically at the point
+
+00:32:35.350 --> 00:32:41.260 align:middle line:84%
+you're at, you're basically--
+the trade-off between workers
+
+00:32:41.260 --> 00:32:43.360 align:middle line:90%
+and machines is k over l.
+
+00:32:43.360 --> 00:32:47.860 align:middle line:84%
+So you set those equal,
+and that gives you the rule
+
+00:32:47.860 --> 00:32:51.010 align:middle line:84%
+that you want to set in
+our particular example,
+
+00:32:51.010 --> 00:32:53.210 align:middle line:84%
+k over l is equal
+to minus w over 2.
+
+00:32:53.210 --> 00:32:54.440 align:middle line:90%
+So let me review again.
+
+00:32:54.440 --> 00:32:59.350 align:middle line:84%
+A, the isoquant curve comes
+from the production function
+
+00:32:59.350 --> 00:33:02.170 align:middle line:84%
+and delivers the marginal rate
+of technical substitution, which
+
+00:33:02.170 --> 00:33:04.390 align:middle line:90%
+is this, step one.
+
+00:33:04.390 --> 00:33:08.800 align:middle line:84%
+Step two, the isocost
+has a slope of this.
+
+00:33:08.800 --> 00:33:12.400 align:middle line:84%
+Step three, you set them equal,
+so you get minus k over L which
+
+00:33:12.400 --> 00:33:16.030 align:middle line:84%
+is what this is, equals minus
+one half, which is what that is.
+
+00:33:16.030 --> 00:33:18.040 align:middle line:84%
+So you use capital
+and labor until using
+
+00:33:18.040 --> 00:33:20.650 align:middle line:90%
+half as much capital as labor.
+
+00:33:20.650 --> 00:33:23.410 align:middle line:84%
+And once again, you
+can use the same kind
+
+00:33:23.410 --> 00:33:26.570 align:middle line:84%
+of examples we use for consumer
+theory to show you why.
+
+00:33:26.570 --> 00:33:29.000 align:middle line:84%
+If you weren't using half
+as much capital as labor,
+
+00:33:29.000 --> 00:33:30.313 align:middle line:90%
+you'd be getting it wrong.
+
+00:33:30.313 --> 00:33:32.230 align:middle line:84%
+You saw yourself at
+home-- remember last time,
+
+00:33:32.230 --> 00:33:35.425 align:middle line:84%
+we had points where the
+indifference curve wasn't
+
+00:33:35.425 --> 00:33:36.800 align:middle line:84%
+tangent to the
+budget constraint,
+
+00:33:36.800 --> 00:33:38.090 align:middle line:90%
+we showed why they were wrong?
+
+00:33:38.090 --> 00:33:39.710 align:middle line:90%
+You can do the same thing here.
+
+00:33:39.710 --> 00:33:42.340 align:middle line:84%
+You can draw points
+where the isoquant is not
+
+00:33:42.340 --> 00:33:46.360 align:middle line:84%
+tangent to the isocost and show
+you why that's inefficient.
+
+00:33:46.360 --> 00:33:50.338 align:middle line:90%
+Why it's inefficient production.
+
+00:33:50.338 --> 00:33:52.960 align:middle line:90%
+Now, questions about that?
+
+00:33:52.960 --> 00:33:53.590 align:middle line:90%
+Yeah?
+
+00:33:53.590 --> 00:33:56.330 align:middle line:84%
+AUDIENCE: What are
+the substance for M?
+
+00:33:56.330 --> 00:33:59.830 align:middle line:84%
+JONATHAN GRUBER: Oh
+that's a K, oh, Jesus.
+
+00:33:59.830 --> 00:34:02.780 align:middle line:84%
+Let me make sure I get
+the inversion right.
+
+00:34:02.780 --> 00:34:08.000 align:middle line:84%
+It's MPL over MPK,
+sorry about that.
+
+00:34:08.000 --> 00:34:12.170 align:middle line:84%
+That's not any better,
+MPK, MPL over MPK.
+
+00:34:12.170 --> 00:34:13.100 align:middle line:90%
+Thank you for asking.
+
+00:34:13.100 --> 00:34:15.739 align:middle line:84%
+Once again, 70% of the class
+had no idea what those were,
+
+00:34:15.739 --> 00:34:16.850 align:middle line:90%
+so you did a good service.
+
+00:34:16.850 --> 00:34:17.810 align:middle line:90%
+Yeah, go ahead.
+
+00:34:17.810 --> 00:34:21.065 align:middle line:84%
+AUDIENCE: [INAUDIBLE] set MRTS
+has only for this situation?
+
+00:34:21.065 --> 00:34:22.690 align:middle line:84%
+JONATHAN GRUBER: For
+this example, yes.
+
+00:34:22.690 --> 00:34:25.509 align:middle line:84%
+The general formula
+is you set the MRTS
+
+00:34:25.509 --> 00:34:27.885 align:middle line:90%
+equal to the input price ratio.
+
+00:34:27.885 --> 00:34:30.610 align:middle line:90%
+
+
+00:34:30.610 --> 00:34:32.330 align:middle line:90%
+That's the general formula.
+
+00:34:32.330 --> 00:34:40.600 align:middle line:84%
+So the general formula is
+you set minus MPL over MPK
+
+00:34:40.600 --> 00:34:45.070 align:middle line:90%
+equal to minus w over r.
+
+00:34:45.070 --> 00:34:47.120 align:middle line:90%
+That's the general formula.
+
+00:34:47.120 --> 00:34:49.570 align:middle line:84%
+In our particular case,
+that amounts to K over L
+
+00:34:49.570 --> 00:34:51.790 align:middle line:90%
+equals one half.
+
+00:34:51.790 --> 00:34:52.719 align:middle line:90%
+Yeah?
+
+00:34:52.719 --> 00:34:56.402 align:middle line:84%
+AUDIENCE: So [INAUDIBLE]
+you're restructuring what cost
+
+00:34:56.402 --> 00:34:57.860 align:middle line:84%
+and what quantity
+you're producing.
+
+00:34:57.860 --> 00:34:59.590 align:middle line:84%
+Is there a version
+of the infinite
+
+00:34:59.590 --> 00:35:01.450 align:middle line:90%
+substitution [INAUDIBLE]
+
+00:35:01.450 --> 00:35:04.120 align:middle line:84%
+JONATHAN GRUBER: That's a
+really interesting question
+
+00:35:04.120 --> 00:35:06.500 align:middle line:90%
+that we won't really get into.
+
+00:35:06.500 --> 00:35:08.230 align:middle line:90%
+I think the difference is--
+
+00:35:08.230 --> 00:35:11.320 align:middle line:84%
+actually, I will teach you
+why I won't get into it.
+
+00:35:11.320 --> 00:35:14.150 align:middle line:84%
+It's a good segue to why firms
+are not the same as consumers,
+
+00:35:14.150 --> 00:35:16.990 align:middle line:84%
+and I'll talk about
+that in a minute.
+
+00:35:16.990 --> 00:35:18.460 align:middle line:90%
+Other questions?
+
+00:35:18.460 --> 00:35:20.740 align:middle line:84%
+OK, well, that's a
+great segue, which
+
+00:35:20.740 --> 00:35:25.550 align:middle line:84%
+is, when we did consumer
+theory, we were done here.
+
+00:35:25.550 --> 00:35:28.450 align:middle line:84%
+We said, well, I just find
+the point where this is true,
+
+00:35:28.450 --> 00:35:30.458 align:middle line:90%
+that's the optimal bundle.
+
+00:35:30.458 --> 00:35:32.500 align:middle line:84%
+And then in come the
+substitution effects and all
+
+00:35:32.500 --> 00:35:34.380 align:middle line:90%
+that, as was pointed out.
+
+00:35:34.380 --> 00:35:39.660 align:middle line:84%
+This is why producer theory is
+harder because we're not done.
+
+00:35:39.660 --> 00:35:40.860 align:middle line:90%
+Why aren't we done?
+
+00:35:40.860 --> 00:35:43.140 align:middle line:84%
+Because I didn't tell
+you the right isocost.
+
+00:35:43.140 --> 00:35:47.400 align:middle line:84%
+With consumer theory, I gave
+you a budget constraint.
+
+00:35:47.400 --> 00:35:49.740 align:middle line:84%
+I'm not giving you
+an isocost here.
+
+00:35:49.740 --> 00:35:53.170 align:middle line:84%
+I'm just saying there are
+multiple possible isocosts.
+
+00:35:53.170 --> 00:35:57.120 align:middle line:84%
+Therefore, there are
+multiple possible tangencies.
+
+00:35:57.120 --> 00:36:00.160 align:middle line:84%
+So with consumer theory, I
+gave you a budget constraint,
+
+00:36:00.160 --> 00:36:02.730 align:middle line:84%
+and therefore, I told you
+two equations, two unknowns
+
+00:36:02.730 --> 00:36:03.910 align:middle line:90%
+gives you the answer.
+
+00:36:03.910 --> 00:36:05.400 align:middle line:84%
+Here, two equations,
+two unknowns
+
+00:36:05.400 --> 00:36:06.640 align:middle line:90%
+does not give you the answer.
+
+00:36:06.640 --> 00:36:08.400 align:middle line:90%
+It just gives you a formula.
+
+00:36:08.400 --> 00:36:10.260 align:middle line:84%
+But how you apply
+that formula is
+
+00:36:10.260 --> 00:36:13.620 align:middle line:84%
+going to depend on how big
+you want your firm to be,
+
+00:36:13.620 --> 00:36:15.680 align:middle line:84%
+which isocost you
+want to choose.
+
+00:36:15.680 --> 00:36:17.680 align:middle line:84%
+Well, how the hell are
+you going to choose that?
+
+00:36:17.680 --> 00:36:19.750 align:middle line:84%
+That's where you have
+to add one more step.
+
+00:36:19.750 --> 00:36:23.190 align:middle line:84%
+That's where producer
+theory gets one step harder.
+
+00:36:23.190 --> 00:36:28.015 align:middle line:84%
+To see that, let's
+look at figure 6-5a.
+
+00:36:28.015 --> 00:36:31.740 align:middle line:90%
+
+
+00:36:31.740 --> 00:36:36.840 align:middle line:84%
+Figure 6-5a, shows for
+different isocosts,
+
+00:36:36.840 --> 00:36:40.420 align:middle line:84%
+how much capital and labor we
+want to use, for our example.
+
+00:36:40.420 --> 00:36:44.370 align:middle line:84%
+So the previous example,
+we were at point a.
+
+00:36:44.370 --> 00:36:47.280 align:middle line:90%
+We were choosing to spend $50.
+
+00:36:47.280 --> 00:36:52.990 align:middle line:84%
+That allowed us to produce
+square root of 12.5 units
+
+00:36:52.990 --> 00:36:56.520 align:middle line:84%
+at a tangency of 5 units of
+labor and 2 and 1/2 units
+
+00:36:56.520 --> 00:36:57.340 align:middle line:90%
+of capital.
+
+00:36:57.340 --> 00:36:59.440 align:middle line:84%
+You flip back and
+forth to figure 6-4,
+
+00:36:59.440 --> 00:37:03.240 align:middle line:84%
+you'll see that's
+where we were, right?
+
+00:37:03.240 --> 00:37:05.320 align:middle line:84%
+However, I could have
+said instead, no, I
+
+00:37:05.320 --> 00:37:06.070 align:middle line:90%
+want to be bigger.
+
+00:37:06.070 --> 00:37:07.090 align:middle line:90%
+I want to make more.
+
+00:37:07.090 --> 00:37:08.940 align:middle line:84%
+I'm going to choose
+to spend 100.
+
+00:37:08.940 --> 00:37:14.320 align:middle line:84%
+Then I would be at point b,
+where I could have 20 units.
+
+00:37:14.320 --> 00:37:18.450 align:middle line:84%
+Not 100, square root of
+50, it's four times-- yeah,
+
+00:37:18.450 --> 00:37:19.930 align:middle line:90%
+yeah, I'm going to spend 200.
+
+00:37:19.930 --> 00:37:23.400 align:middle line:84%
+So basically here,
+if I spend 200,
+
+00:37:23.400 --> 00:37:26.840 align:middle line:84%
+I can have 20 workers
+and 10 machines.
+
+00:37:26.840 --> 00:37:30.390 align:middle line:84%
+If I spend 220 workers
+at 10 machines, and then
+
+00:37:30.390 --> 00:37:32.490 align:middle line:90%
+I'll produce square root of 50.
+
+00:37:32.490 --> 00:37:33.850 align:middle line:90%
+Which is right?
+
+00:37:33.850 --> 00:37:34.510 align:middle line:90%
+I don't know.
+
+00:37:34.510 --> 00:37:36.030 align:middle line:90%
+I haven't told you yet.
+
+00:37:36.030 --> 00:37:37.870 align:middle line:90%
+How do you choose as a boss?
+
+00:37:37.870 --> 00:37:39.750 align:middle line:90%
+Remember, capital is fixed.
+
+00:37:39.750 --> 00:37:41.170 align:middle line:84%
+This is not the
+Elon Musk example.
+
+00:37:41.170 --> 00:37:41.980 align:middle line:90%
+It's not capital.
+
+00:37:41.980 --> 00:37:43.360 align:middle line:90%
+This is within the short run.
+
+00:37:43.360 --> 00:37:45.930 align:middle line:84%
+This is how many
+workers do you hire?
+
+00:37:45.930 --> 00:37:46.930 align:middle line:90%
+Well, you don't know.
+
+00:37:46.930 --> 00:37:50.350 align:middle line:84%
+You could hire 10 workers,
+20 workers, 30 workers.
+
+00:37:50.350 --> 00:37:52.620 align:middle line:84%
+It depends how much
+you want to produce.
+
+00:37:52.620 --> 00:37:54.220 align:middle line:90%
+How much do you want to produce?
+
+00:37:54.220 --> 00:37:59.160 align:middle line:84%
+That is the extra step we have
+to add for producer theory.
+
+00:37:59.160 --> 00:38:03.390 align:middle line:84%
+We call this the
+long-run expansion path.
+
+00:38:03.390 --> 00:38:07.740 align:middle line:84%
+This is essentially
+the combinations
+
+00:38:07.740 --> 00:38:14.770 align:middle line:84%
+of labor and capital, at every
+single q that you would choose.
+
+00:38:14.770 --> 00:38:17.220 align:middle line:84%
+In other words,
+you can map out--
+
+00:38:17.220 --> 00:38:19.690 align:middle line:84%
+I haven't told you which
+q you're going to choose,
+
+00:38:19.690 --> 00:38:24.720 align:middle line:84%
+but I've told you how to map
+out, for each q, how much l
+
+00:38:24.720 --> 00:38:27.120 align:middle line:90%
+and k you want to use.
+
+00:38:27.120 --> 00:38:30.070 align:middle line:84%
+If you decide the q you
+want is square root of 12.5,
+
+00:38:30.070 --> 00:38:32.140 align:middle line:84%
+you choose 10 workers
+and 5 machines.
+
+00:38:32.140 --> 00:38:34.710 align:middle line:84%
+If you decide it's
+a square root 112.5,
+
+00:38:34.710 --> 00:38:38.280 align:middle line:84%
+you choose 30 workers
+and 15 machines.
+
+00:38:38.280 --> 00:38:43.080 align:middle line:84%
+Ultimately, the question is,
+how much you want to produce?
+
+00:38:43.080 --> 00:38:46.440 align:middle line:84%
+Now, in this example, the
+long-run expansion path
+
+00:38:46.440 --> 00:38:49.840 align:middle line:84%
+is linear, but it
+doesn't have to be.
+
+00:38:49.840 --> 00:38:53.610 align:middle line:84%
+For example, consider
+figure 6-5.b.
+
+00:38:53.610 --> 00:38:56.010 align:middle line:84%
+This is a long-run
+expansion path
+
+00:38:56.010 --> 00:39:03.210 align:middle line:84%
+where capital is becoming less
+productive as you produce more.
+
+00:39:03.210 --> 00:39:06.460 align:middle line:84%
+OK, in 6-5a, no matter
+how much you produce,
+
+00:39:06.460 --> 00:39:09.340 align:middle line:84%
+you always want to use half
+as much capital as labor.
+
+00:39:09.340 --> 00:39:10.930 align:middle line:90%
+That ratio never changes.
+
+00:39:10.930 --> 00:39:12.250 align:middle line:90%
+In 6-5b, it does change.
+
+00:39:12.250 --> 00:39:14.520 align:middle line:84%
+That means it's a different
+production function.
+
+00:39:14.520 --> 00:39:16.410 align:middle line:84%
+I haven't written down the
+underlying production function
+
+00:39:16.410 --> 00:39:18.610 align:middle line:84%
+for 6-5b, but it's a
+different production function.
+
+00:39:18.610 --> 00:39:20.440 align:middle line:90%
+The isocosts are the same.
+
+00:39:20.440 --> 00:39:22.350 align:middle line:84%
+The cost of labor
+and capital, labor
+
+00:39:22.350 --> 00:39:24.223 align:middle line:84%
+is always half the
+price of capital.
+
+00:39:24.223 --> 00:39:25.890 align:middle line:84%
+But it's a different
+production function
+
+00:39:25.890 --> 00:39:28.260 align:middle line:84%
+which has the
+feature that as you
+
+00:39:28.260 --> 00:39:30.570 align:middle line:84%
+produce more and more capital,
+becomes less productive.
+
+00:39:30.570 --> 00:39:32.070 align:middle line:84%
+You might think of
+this as something
+
+00:39:32.070 --> 00:39:34.720 align:middle line:84%
+like a McDonald's
+long-run expansion path.
+
+00:39:34.720 --> 00:39:38.490 align:middle line:84%
+Once they've got the
+fry-o-later and the building,
+
+00:39:38.490 --> 00:39:40.230 align:middle line:84%
+then what really
+matters is how many
+
+00:39:40.230 --> 00:39:42.360 align:middle line:84%
+more workers you have,
+you employ there, cranking
+
+00:39:42.360 --> 00:39:43.712 align:middle line:90%
+stuff through.
+
+00:39:43.712 --> 00:39:46.170 align:middle line:84%
+So that's a case where, in some
+sense, each additional unit
+
+00:39:46.170 --> 00:39:48.520 align:middle line:84%
+of capital, the fry-o-later
+isn't that productive.
+
+00:39:48.520 --> 00:39:50.730 align:middle line:84%
+It's really labor
+which is really
+
+00:39:50.730 --> 00:39:53.610 align:middle line:84%
+the thing which you want more
+and more of as you expand.
+
+00:39:53.610 --> 00:39:59.820 align:middle line:84%
+Alternatively, you could have
+something like figure 6-5c,
+
+00:39:59.820 --> 00:40:04.290 align:middle line:84%
+which is an expansion path where
+capital becomes more productive
+
+00:40:04.290 --> 00:40:07.420 align:middle line:84%
+and labor becomes
+less productive.
+
+00:40:07.420 --> 00:40:13.170 align:middle line:84%
+So that is, you are choosing,
+relatively, more and more
+
+00:40:13.170 --> 00:40:15.220 align:middle line:90%
+capital compared to labor.
+
+00:40:15.220 --> 00:40:17.500 align:middle line:90%
+So let's compare 6-5b to 6-5c.
+
+00:40:17.500 --> 00:40:23.220 align:middle line:84%
+In 6-5b, when you go
+from point a to point c,
+
+00:40:23.220 --> 00:40:27.840 align:middle line:84%
+you go from 4 workers to 15
+workers but only 3 machines to 7
+
+00:40:27.840 --> 00:40:29.070 align:middle line:90%
+and 1/2 machines.
+
+00:40:29.070 --> 00:40:31.740 align:middle line:84%
+OK, go from point
+a to c in 6-5b,
+
+00:40:31.740 --> 00:40:34.710 align:middle line:84%
+The number of workers
+goes up almost four times.
+
+00:40:34.710 --> 00:40:38.580 align:middle line:84%
+The number of machines only
+goes up 2 and 1/2 times.
+
+00:40:38.580 --> 00:40:41.290 align:middle line:84%
+On the other hand,
+with figure 6-5c,
+
+00:40:41.290 --> 00:40:44.980 align:middle line:84%
+the number of workers going
+from a to c goes from 7 to 16,
+
+00:40:44.980 --> 00:40:46.500 align:middle line:84%
+which is a little
+more than twice.
+
+00:40:46.500 --> 00:40:49.630 align:middle line:84%
+But our machines
+goes from 1.5 to 7,
+
+00:40:49.630 --> 00:40:52.110 align:middle line:84%
+which is almost
+five times as much.
+
+00:40:52.110 --> 00:40:53.980 align:middle line:84%
+Capital is becoming
+more productive,
+
+00:40:53.980 --> 00:40:56.080 align:middle line:84%
+workers are becoming
+less productive in 6-5c.
+
+00:40:56.080 --> 00:40:59.580 align:middle line:84%
+This might be something you
+might have for a heavy machinery
+
+00:40:59.580 --> 00:41:04.270 align:middle line:84%
+plant, where over time, you
+want more and more machines,
+
+00:41:04.270 --> 00:41:07.170 align:middle line:84%
+and you need fewer and
+fewer workers to run them.
+
+00:41:07.170 --> 00:41:09.335 align:middle line:84%
+The point of this is not
+to say that I can tell you
+
+00:41:09.335 --> 00:41:11.460 align:middle line:84%
+what these specific examples
+are, and each of these
+
+00:41:11.460 --> 00:41:13.835 align:middle line:84%
+obviously have different
+production functions under them.
+
+00:41:13.835 --> 00:41:16.230 align:middle line:84%
+It's just to show you that
+long-run expansion paths
+
+00:41:16.230 --> 00:41:17.830 align:middle line:90%
+can vary in the real world.
+
+00:41:17.830 --> 00:41:22.080 align:middle line:84%
+It's basically the question of,
+as you want to produce more,
+
+00:41:22.080 --> 00:41:26.040 align:middle line:84%
+does labor and capital become
+equally more productive?
+
+00:41:26.040 --> 00:41:29.790 align:middle line:90%
+OK, questions about that?
+
+00:41:29.790 --> 00:41:30.700 align:middle line:90%
+Yeah?
+
+00:41:30.700 --> 00:41:34.320 align:middle line:84%
+AUDIENCE: So let's say around
+about 80% of startups that fail.
+
+00:41:34.320 --> 00:41:36.652 align:middle line:84%
+Do I choose mine shutdown
+if I can't jump from 80%
+
+00:41:36.652 --> 00:41:38.860 align:middle line:84%
+JONATHAN GRUBER: I haven't
+talked about shutdown yet.
+
+00:41:38.860 --> 00:41:40.050 align:middle line:90%
+You're a bit ahead of me.
+
+00:41:40.050 --> 00:41:43.390 align:middle line:84%
+That is related to how you're
+going to decide on your q.
+
+00:41:43.390 --> 00:41:45.360 align:middle line:84%
+And I'm going to get
+to that next lecture.
+
+00:41:45.360 --> 00:41:50.210 align:middle line:84%
+So I haven't told you how you
+choose q, but next lecture,
+
+00:41:50.210 --> 00:41:50.710 align:middle line:90%
+I will.
+
+00:41:50.710 --> 00:41:53.130 align:middle line:84%
+I'm going to introduce
+the one extra step that
+
+00:41:53.130 --> 00:41:54.430 align:middle line:90%
+lets you choose q.
+
+00:41:54.430 --> 00:41:59.490 align:middle line:84%
+But before I do, I want to ask
+a existential question, which
+
+00:41:59.490 --> 00:42:04.990 align:middle line:84%
+is how do we actually measure
+costs in the real world?
+
+00:42:04.990 --> 00:42:10.530 align:middle line:84%
+Step 4 measuring
+costs, and this is
+
+00:42:10.530 --> 00:42:14.850 align:middle line:84%
+where I get to tell
+you that economics
+
+00:42:14.850 --> 00:42:17.460 align:middle line:90%
+is just cooler than accounting.
+
+00:42:17.460 --> 00:42:21.270 align:middle line:90%
+And let me explain why.
+
+00:42:21.270 --> 00:42:28.350 align:middle line:84%
+Accounting only considers the
+cash-flow costs that you have
+
+00:42:28.350 --> 00:42:29.710 align:middle line:90%
+when you start a firm.
+
+00:42:29.710 --> 00:42:33.900 align:middle line:84%
+Economics more appropriately
+considers opportunity costs,
+
+00:42:33.900 --> 00:42:35.970 align:middle line:90%
+as well.
+
+00:42:35.970 --> 00:42:41.290 align:middle line:84%
+So profits is
+revenue minus cost.
+
+00:42:41.290 --> 00:42:43.230 align:middle line:84%
+We're going to focus
+on the costs here.
+
+00:42:43.230 --> 00:42:46.440 align:middle line:84%
+Costs in accounting are
+literally what you spend.
+
+00:42:46.440 --> 00:42:49.990 align:middle line:84%
+In economics, they're what
+your opportunity cost is.
+
+00:42:49.990 --> 00:42:51.750 align:middle line:90%
+And those could differ.
+
+00:42:51.750 --> 00:42:54.210 align:middle line:84%
+So let me give you
+a simple example.
+
+00:42:54.210 --> 00:42:57.490 align:middle line:84%
+You're going to start a website
+design firm when you graduate.
+
+00:42:57.490 --> 00:42:59.560 align:middle line:84%
+It's kind out of
+date but whatever.
+
+00:42:59.560 --> 00:43:02.100 align:middle line:84%
+OK, you start a website
+design firm when you graduate.
+
+00:43:02.100 --> 00:43:06.240 align:middle line:84%
+And that involves you
+working full time,
+
+00:43:06.240 --> 00:43:10.650 align:middle line:84%
+plus some slave programmer you
+can hire for $40,000 a year.
+
+00:43:10.650 --> 00:43:13.080 align:middle line:84%
+So you're going to work full
+time and hire the programmer
+
+00:43:13.080 --> 00:43:14.880 align:middle line:90%
+for $40,000 a year.
+
+00:43:14.880 --> 00:43:17.642 align:middle line:84%
+Moreover, you don't
+even need to buy
+
+00:43:17.642 --> 00:43:19.350 align:middle line:84%
+a computer for the
+programmer because you
+
+00:43:19.350 --> 00:43:21.990 align:middle line:84%
+have an extra computer
+that's got one more
+
+00:43:21.990 --> 00:43:23.650 align:middle line:90%
+year before it becomes useless.
+
+00:43:23.650 --> 00:43:26.500 align:middle line:84%
+So you can give that
+computer to the programmer,
+
+00:43:26.500 --> 00:43:28.090 align:middle line:84%
+and they can use
+that for the year.
+
+00:43:28.090 --> 00:43:30.570 align:middle line:84%
+So you can have a
+one-year company.
+
+00:43:30.570 --> 00:43:32.740 align:middle line:90%
+You're going to work full time.
+
+00:43:32.740 --> 00:43:34.573 align:middle line:84%
+You're going to pay
+your programmer $40,000,
+
+00:43:34.573 --> 00:43:37.073 align:middle line:84%
+and you give your programmer
+this computer you have that has
+
+00:43:37.073 --> 00:43:38.040 align:middle line:90%
+one more year to work.
+
+00:43:38.040 --> 00:43:40.680 align:middle line:84%
+And let's say your goal
+is, by the end of year one
+
+00:43:40.680 --> 00:43:42.967 align:middle line:90%
+I want to be making a profit.
+
+00:43:42.967 --> 00:43:44.550 align:middle line:84%
+My parents will be
+mad at me if I take
+
+00:43:44.550 --> 00:43:45.460 align:middle line:90%
+more than one year at this.
+
+00:43:45.460 --> 00:43:47.460 align:middle line:84%
+By the end of year one,
+I want to make a profit.
+
+00:43:47.460 --> 00:43:53.190 align:middle line:84%
+And let's say at the end of year
+one, your revenues are $60,000.
+
+00:43:53.190 --> 00:43:57.490 align:middle line:84%
+We can say to your parents,
+who are accountants, well, gee,
+
+00:43:57.490 --> 00:43:59.440 align:middle line:90%
+I earned $60,000.
+
+00:43:59.440 --> 00:44:02.200 align:middle line:90%
+I paid my programmer $40,000.
+
+00:44:02.200 --> 00:44:03.610 align:middle line:90%
+That's my cost.
+
+00:44:03.610 --> 00:44:09.600 align:middle line:90%
+So I made profit of $20,000.
+
+00:44:09.600 --> 00:44:12.043 align:middle line:90%
+See, my company is great.
+
+00:44:12.043 --> 00:44:14.460 align:middle line:84%
+Your accounting parents-- let's
+say you have an accounting
+
+00:44:14.460 --> 00:44:16.060 align:middle line:90%
+mom and an economics dad.
+
+00:44:16.060 --> 00:44:19.060 align:middle line:84%
+The accounting mom is fooled,
+but the economics dad is not.
+
+00:44:19.060 --> 00:44:21.110 align:middle line:84%
+Because what does
+economics dad point out?
+
+00:44:21.110 --> 00:44:24.060 align:middle line:90%
+
+
+00:44:24.060 --> 00:44:24.900 align:middle line:90%
+Yeah?
+
+00:44:24.900 --> 00:44:26.970 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:44:26.970 --> 00:44:29.590 align:middle line:84%
+JONATHAN GRUBER: Well, go on,
+let's talk about your time.
+
+00:44:29.590 --> 00:44:31.517 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+even though [INAUDIBLE]
+
+00:44:31.517 --> 00:44:33.350 align:middle line:84%
+JONATHAN GRUBER: There's
+an opportunity cost
+
+00:44:33.350 --> 00:44:34.892 align:middle line:84%
+of the year you
+spent with this firm,
+
+00:44:34.892 --> 00:44:36.780 align:middle line:84%
+and you're an MIT
+graduate, for God's sake.
+
+00:44:36.780 --> 00:44:37.320 align:middle line:90%
+Who knows?
+
+00:44:37.320 --> 00:44:38.195 align:middle line:90%
+You could have made--
+
+00:44:38.195 --> 00:44:39.720 align:middle line:90%
+I don't know, 100K, 200K.
+
+00:44:39.720 --> 00:44:41.480 align:middle line:84%
+Who knows what you
+guys make these days?
+
+00:44:41.480 --> 00:44:44.930 align:middle line:84%
+OK, let's say you
+could have made 100K.
+
+00:44:44.930 --> 00:44:47.610 align:middle line:84%
+You did not make 100K
+by starting this firm.
+
+00:44:47.610 --> 00:44:49.800 align:middle line:90%
+That is a true economic cost.
+
+00:44:49.800 --> 00:44:52.628 align:middle line:84%
+It's not an accounting cost,
+but it's a true economic cost.
+
+00:44:52.628 --> 00:44:53.670 align:middle line:90%
+It's an opportunity cost.
+
+00:44:53.670 --> 00:44:57.380 align:middle line:90%
+You gave up 100K to do this.
+
+00:44:57.380 --> 00:44:59.670 align:middle line:84%
+Moreover, that m instead
+of one year left,
+
+00:44:59.670 --> 00:45:01.290 align:middle line:84%
+you could have sold
+it for something.
+
+00:45:01.290 --> 00:45:03.630 align:middle line:84%
+There's an opportunity cost
+to giving it to this guy.
+
+00:45:03.630 --> 00:45:04.588 align:middle line:90%
+You could have sold it.
+
+00:45:04.588 --> 00:45:07.010 align:middle line:84%
+Let's say you could
+have sold it for $1,000.
+
+00:45:07.010 --> 00:45:11.640 align:middle line:84%
+So your opportunity costs
+are 101,000 plus the 40,000,
+
+00:45:11.640 --> 00:45:14.490 align:middle line:90%
+Your total costs are 141,000.
+
+00:45:14.490 --> 00:45:16.940 align:middle line:90%
+This was a terrible idea.
+
+00:45:16.940 --> 00:45:22.700 align:middle line:84%
+Your total cost of 141,000,
+you've lost $81,000.
+
+00:45:22.700 --> 00:45:26.930 align:middle line:84%
+OK, opportunity
+costs are real costs.
+
+00:45:26.930 --> 00:45:31.910 align:middle line:84%
+Opportunity costs are
+the value of the best--
+
+00:45:31.910 --> 00:45:33.327 align:middle line:84%
+the next best
+forgone alternative.
+
+00:45:33.327 --> 00:45:35.743 align:middle line:84%
+Remember, that's why we call
+economics the dismal science.
+
+00:45:35.743 --> 00:45:37.370 align:middle line:90%
+We point out nothing is free.
+
+00:45:37.370 --> 00:45:39.210 align:middle line:90%
+Your time wasn't free.
+
+00:45:39.210 --> 00:45:40.880 align:middle line:84%
+The time you
+dedicate to this firm
+
+00:45:40.880 --> 00:45:43.440 align:middle line:84%
+meant you could have been
+doing something else.
+
+00:45:43.440 --> 00:45:45.840 align:middle line:90%
+And that's not free.
+
+00:45:45.840 --> 00:45:49.050 align:middle line:84%
+And as a result, you are not
+making money in this company,
+
+00:45:49.050 --> 00:45:50.780 align:middle line:90%
+even if you think you are.
+
+00:45:50.780 --> 00:45:52.730 align:middle line:84%
+It's not saying we
+shouldn't do startups that
+
+00:45:52.730 --> 00:45:53.938 align:middle line:90%
+lose money in the first year.
+
+00:45:53.938 --> 00:45:56.553 align:middle line:84%
+Obviously, most startups
+lose money in the first year.
+
+00:45:56.553 --> 00:45:58.220 align:middle line:84%
+We'll get to that
+later in the semester,
+
+00:45:58.220 --> 00:45:59.960 align:middle line:84%
+about how you think
+about companies
+
+00:45:59.960 --> 00:46:01.070 align:middle line:84%
+that lose money
+in the first year,
+
+00:46:01.070 --> 00:46:02.320 align:middle line:90%
+make money in the second year.
+
+00:46:02.320 --> 00:46:03.322 align:middle line:90%
+We'll come back to that.
+
+00:46:03.322 --> 00:46:05.030 align:middle line:84%
+But in this simple
+example, you shouldn't
+
+00:46:05.030 --> 00:46:08.660 align:middle line:84%
+fool yourself to think that
+you actually made money because
+
+00:46:08.660 --> 00:46:10.340 align:middle line:90%
+of the opportunity cost.
+
+00:46:10.340 --> 00:46:13.790 align:middle line:90%
+OK, questions about that?
+
+00:46:13.790 --> 00:46:15.142 align:middle line:90%
+All right, let's stop there.
+
+00:46:15.142 --> 00:46:17.100 align:middle line:84%
+Thanks again for all the
+great questions today.
+
+00:46:17.100 --> 00:46:18.933 align:middle line:84%
+And we'll come back
+Wednesday and figure out
+
+00:46:18.933 --> 00:46:20.620 align:middle line:90%
+how we pick our q.
+
+00:46:20.620 --> 00:46:25.000 align:middle line:90%

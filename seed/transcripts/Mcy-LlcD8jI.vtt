@@ -1,0 +1,5097 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.960 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.960 --> 00:00:03.920 align:middle line:90%
+[RUSTLING]
+
+00:00:03.920 --> 00:00:15.550 align:middle line:90%
+[CLICKING]
+
+00:00:15.550 --> 00:00:20.320 align:middle line:84%
+BERTHOLD HORN: Briefly last
+time about tesselating spheres
+
+00:00:20.320 --> 00:00:23.830 align:middle line:90%
+in various dimensions.
+
+00:00:23.830 --> 00:00:29.890 align:middle line:84%
+We found that representing
+rotation as unit quaternions
+
+00:00:29.890 --> 00:00:31.100 align:middle line:90%
+was useful.
+
+00:00:31.100 --> 00:00:35.290 align:middle line:84%
+And so in exploring
+that space of rotation,
+
+00:00:35.290 --> 00:00:38.410 align:middle line:84%
+we're dealing with
+a sphere in 4D,
+
+00:00:38.410 --> 00:00:44.440 align:middle line:84%
+and it'd be good to divide
+it up into equal areas.
+
+00:00:44.440 --> 00:00:47.380 align:middle line:84%
+And in the process, we
+started talking about 3D,
+
+00:00:47.380 --> 00:00:49.780 align:middle line:84%
+which is slightly
+easier, but which is also
+
+00:00:49.780 --> 00:00:51.950 align:middle line:90%
+going to be important for us.
+
+00:00:51.950 --> 00:00:55.510 align:middle line:84%
+And tesselations of the
+surface of the sphere
+
+00:00:55.510 --> 00:00:59.560 align:middle line:84%
+can be based on the
+platonic solids, which
+
+00:00:59.560 --> 00:01:00.700 align:middle line:90%
+there are five of.
+
+00:01:00.700 --> 00:01:07.675 align:middle line:84%
+And they have equal area
+projections on the sphere.
+
+00:01:07.675 --> 00:01:09.550 align:middle line:84%
+So they're very nice
+from that point of view,
+
+00:01:09.550 --> 00:01:11.560 align:middle line:84%
+but the division's
+kind of coarse.
+
+00:01:11.560 --> 00:01:16.480 align:middle line:84%
+And so typically, we'll
+divide it more finely.
+
+00:01:16.480 --> 00:01:25.590 align:middle line:84%
+So one way is to go to
+the Archimedean solids.
+
+00:01:25.590 --> 00:01:30.660 align:middle line:84%
+And so here, we've
+got all of those.
+
+00:01:30.660 --> 00:01:35.340 align:middle line:84%
+I guess in this view,
+there are 13 of them.
+
+00:01:35.340 --> 00:01:38.760 align:middle line:84%
+As I mentioned last time,
+there are potentially 14
+
+00:01:38.760 --> 00:01:42.010 align:middle line:84%
+because this one is not
+equal to its mirror image.
+
+00:01:42.010 --> 00:01:45.420 align:middle line:84%
+So you could have two of those
+with different orientations.
+
+00:01:45.420 --> 00:01:52.020 align:middle line:84%
+And they have, again,
+regular polygons as facets,
+
+00:01:52.020 --> 00:01:54.990 align:middle line:84%
+but this time, you're allowed
+to use more than one flavor
+
+00:01:54.990 --> 00:01:55.800 align:middle line:90%
+of polygon.
+
+00:01:55.800 --> 00:01:59.700 align:middle line:84%
+So here, we even use triangles,
+squares, and pentagons,
+
+00:01:59.700 --> 00:02:02.460 align:middle line:84%
+and as a result, the
+areas aren't equal.
+
+00:02:02.460 --> 00:02:06.390 align:middle line:84%
+So this is a pretty
+extreme example
+
+00:02:06.390 --> 00:02:15.790 align:middle line:84%
+where we have triangles
+and dodecagons.
+
+00:02:15.790 --> 00:02:20.100 align:middle line:84%
+So those triangles obviously
+have a much smaller area
+
+00:02:20.100 --> 00:02:23.080 align:middle line:90%
+than the dodecagons, and so on.
+
+00:02:23.080 --> 00:02:26.130 align:middle line:84%
+Anyway, we can base a
+tessellation on that,
+
+00:02:26.130 --> 00:02:27.720 align:middle line:90%
+dividing up the sphere.
+
+00:02:27.720 --> 00:02:30.990 align:middle line:90%
+Also, this is relevant to--
+
+00:02:30.990 --> 00:02:33.450 align:middle line:84%
+when we're talking
+about rotations,
+
+00:02:33.450 --> 00:02:40.170 align:middle line:84%
+we're interested in the rotation
+groups of these objects.
+
+00:02:40.170 --> 00:02:43.100 align:middle line:84%
+And let's see, is there
+another one somewhere hidden
+
+00:02:43.100 --> 00:02:46.000 align:middle line:90%
+behind here?
+
+00:02:46.000 --> 00:02:46.580 align:middle line:90%
+No?
+
+00:02:46.580 --> 00:02:47.080 align:middle line:90%
+Well.
+
+00:02:47.080 --> 00:02:50.030 align:middle line:90%
+
+
+00:02:50.030 --> 00:02:56.650 align:middle line:84%
+And so there are 12
+elements of the rotation
+
+00:02:56.650 --> 00:02:58.360 align:middle line:90%
+group for the tetrahedron.
+
+00:02:58.360 --> 00:03:00.920 align:middle line:90%
+There are 24 for the hexahedron.
+
+00:03:00.920 --> 00:03:03.460 align:middle line:90%
+
+
+00:03:03.460 --> 00:03:10.150 align:middle line:84%
+And there are 60 for
+the dodecahedron.
+
+00:03:10.150 --> 00:03:13.990 align:middle line:84%
+So what about the octahedron
+and the icosahedron?
+
+00:03:13.990 --> 00:03:16.670 align:middle line:84%
+Well the octahedron is
+the dual of the cube,
+
+00:03:16.670 --> 00:03:19.540 align:middle line:84%
+so it has the same
+rotation group.
+
+00:03:19.540 --> 00:03:22.900 align:middle line:84%
+The icosahedron is the
+dual of the dodecahedron,
+
+00:03:22.900 --> 00:03:25.030 align:middle line:84%
+so it has the same
+rotation group.
+
+00:03:25.030 --> 00:03:28.900 align:middle line:84%
+And we'll define more precisely
+what "dual" means, but roughly
+
+00:03:28.900 --> 00:03:31.570 align:middle line:84%
+speaking, replace a
+face with a vertex,
+
+00:03:31.570 --> 00:03:34.660 align:middle line:84%
+replace a vertex with
+a face, replace an edge
+
+00:03:34.660 --> 00:03:36.950 align:middle line:90%
+with an edge at right angles.
+
+00:03:36.950 --> 00:03:38.980 align:middle line:84%
+So you can see how
+you can construct
+
+00:03:38.980 --> 00:03:42.440 align:middle line:90%
+one of these out of the other.
+
+00:03:42.440 --> 00:03:47.770 align:middle line:84%
+So that's not much-- we got
+groups of size 12, 24, and 60.
+
+00:03:47.770 --> 00:03:52.210 align:middle line:84%
+And we're talking about the
+surface of a sphere in 4D,
+
+00:03:52.210 --> 00:03:54.250 align:middle line:84%
+so that's a
+three-dimensional thing.
+
+00:03:54.250 --> 00:03:57.220 align:middle line:84%
+And we're only
+dividing it up into 60
+
+00:03:57.220 --> 00:03:58.670 align:middle line:90%
+regularly spaced points.
+
+00:03:58.670 --> 00:03:59.815 align:middle line:90%
+So we'll need more.
+
+00:03:59.815 --> 00:04:03.850 align:middle line:90%
+
+
+00:04:03.850 --> 00:04:11.290 align:middle line:84%
+Oh, by the way, one of
+these Archimedean solids
+
+00:04:11.290 --> 00:04:17.380 align:middle line:84%
+is one that's commonly
+used and kicked around.
+
+00:04:17.380 --> 00:04:20.680 align:middle line:84%
+Now, if we divide
+them up, we'll often
+
+00:04:20.680 --> 00:04:26.960 align:middle line:84%
+start off with one of these
+solids, either platonic
+
+00:04:26.960 --> 00:04:28.200 align:middle line:90%
+or Archimedean.
+
+00:04:28.200 --> 00:04:31.310 align:middle line:84%
+And here, for example,
+we've taken an icosahedron
+
+00:04:31.310 --> 00:04:36.350 align:middle line:84%
+and divided it up into
+lots of triangular areas.
+
+00:04:36.350 --> 00:04:38.300 align:middle line:90%
+And that's a popular thing.
+
+00:04:38.300 --> 00:04:41.810 align:middle line:90%
+So here is a geodesic dome.
+
+00:04:41.810 --> 00:04:44.540 align:middle line:84%
+And you'll notice that
+many of the vertices
+
+00:04:44.540 --> 00:04:49.850 align:middle line:84%
+have six edges coming in, but
+there are a few that have five.
+
+00:04:49.850 --> 00:04:52.880 align:middle line:84%
+And the precise rules
+affecting that--
+
+00:04:52.880 --> 00:04:56.180 align:middle line:84%
+there will be 12
+of those with five,
+
+00:04:56.180 --> 00:04:59.150 align:middle line:84%
+and everything else
+will be hexagonal.
+
+00:04:59.150 --> 00:05:03.770 align:middle line:84%
+And it looks very regular,
+but actually, the facets
+
+00:05:03.770 --> 00:05:05.075 align:middle line:90%
+aren't all the same size.
+
+00:05:05.075 --> 00:05:07.670 align:middle line:90%
+
+
+00:05:07.670 --> 00:05:09.010 align:middle line:90%
+Here's another one.
+
+00:05:09.010 --> 00:05:14.260 align:middle line:84%
+So this one, actually in a way,
+is better for our purposes.
+
+00:05:14.260 --> 00:05:16.900 align:middle line:84%
+When we divide the
+surface up, it's
+
+00:05:16.900 --> 00:05:22.270 align:middle line:84%
+kind of making
+histograms on the sphere.
+
+00:05:22.270 --> 00:05:25.120 align:middle line:84%
+And if we make a
+histogram in the plane,
+
+00:05:25.120 --> 00:05:28.120 align:middle line:84%
+we'll often just use
+square tessellation,
+
+00:05:28.120 --> 00:05:30.760 align:middle line:84%
+which isn't the best, but
+pretty straightforward.
+
+00:05:30.760 --> 00:05:33.800 align:middle line:84%
+Over here, it's not so
+obvious what to use.
+
+00:05:33.800 --> 00:05:36.400 align:middle line:84%
+But one of the things that's
+convenient about this type
+
+00:05:36.400 --> 00:05:40.510 align:middle line:84%
+of tessellation is that
+it's not very pointed.
+
+00:05:40.510 --> 00:05:43.150 align:middle line:84%
+So you don't have
+parts of a cell that
+
+00:05:43.150 --> 00:05:47.020 align:middle line:84%
+are far away from the center
+compared to other parts.
+
+00:05:47.020 --> 00:05:50.530 align:middle line:84%
+So actually, the tessellation,
+the triangular ones
+
+00:05:50.530 --> 00:05:53.500 align:middle line:84%
+aren't that great, the
+ones I've shown you.
+
+00:05:53.500 --> 00:05:57.210 align:middle line:84%
+This is a dual of a
+triangular tessellation.
+
+00:05:57.210 --> 00:06:01.540 align:middle line:84%
+We replace the center of
+each triangle by a vertex,
+
+00:06:01.540 --> 00:06:03.730 align:middle line:90%
+and so on.
+
+00:06:03.730 --> 00:06:08.230 align:middle line:84%
+And so in that respect, this
+one is a better tessellation.
+
+00:06:08.230 --> 00:06:11.460 align:middle line:90%
+And of course, it gets bigger.
+
+00:06:11.460 --> 00:06:18.240 align:middle line:84%
+So this was, I guess, the
+1968 Expo in Montreal.
+
+00:06:18.240 --> 00:06:20.490 align:middle line:90%
+They built this geodesic dome.
+
+00:06:20.490 --> 00:06:29.840 align:middle line:84%
+And what was interesting about
+it was that it was union built.
+
+00:06:29.840 --> 00:06:33.530 align:middle line:84%
+And the architect had made
+sure that all of the links
+
+00:06:33.530 --> 00:06:37.070 align:middle line:84%
+were labeled because they
+weren't all the same.
+
+00:06:37.070 --> 00:06:38.540 align:middle line:90%
+But the difference was small.
+
+00:06:38.540 --> 00:06:41.820 align:middle line:84%
+So the people working on
+it said, that's stupid.
+
+00:06:41.820 --> 00:06:44.630 align:middle line:90%
+Let's just work with it.
+
+00:06:44.630 --> 00:06:47.780 align:middle line:84%
+And it started not
+becoming a sphere
+
+00:06:47.780 --> 00:06:51.110 align:middle line:84%
+because they hadn't
+followed the labeling.
+
+00:06:51.110 --> 00:06:53.450 align:middle line:84%
+And so they had to actually
+take it apart again
+
+00:06:53.450 --> 00:06:55.940 align:middle line:90%
+and start over again.
+
+00:06:55.940 --> 00:06:58.050 align:middle line:90%
+I think this still exists.
+
+00:06:58.050 --> 00:07:01.520 align:middle line:84%
+I've been there a few
+years ago and it was there.
+
+00:07:01.520 --> 00:07:04.040 align:middle line:84%
+And that, of course,
+is Buckminster Fuller.
+
+00:07:04.040 --> 00:07:07.100 align:middle line:84%
+Here is, actually, a page of
+out of Buckminster Fuller's
+
+00:07:07.100 --> 00:07:14.150 align:middle line:84%
+original patent
+application of 1965,
+
+00:07:14.150 --> 00:07:19.660 align:middle line:84%
+where he describes how to
+build these geodesic domes.
+
+00:07:19.660 --> 00:07:24.972 align:middle line:84%
+And again, the geodesic dome
+for us has a number of features.
+
+00:07:24.972 --> 00:07:26.680 align:middle line:84%
+One of them is that
+the facets aren't all
+
+00:07:26.680 --> 00:07:29.380 align:middle line:84%
+exactly the same size,
+which is undesirable,
+
+00:07:29.380 --> 00:07:31.970 align:middle line:84%
+and then they're triangular,
+which is undesirable.
+
+00:07:31.970 --> 00:07:35.470 align:middle line:84%
+So we're likely to instead
+use the dual, which
+
+00:07:35.470 --> 00:07:38.710 align:middle line:84%
+would have a large number of
+hexagonal or approximately
+
+00:07:38.710 --> 00:07:41.620 align:middle line:84%
+hexagonal facets,
+and some number--
+
+00:07:41.620 --> 00:07:45.980 align:middle line:90%
+well, 12-- pentagonal facets.
+
+00:07:45.980 --> 00:07:47.530 align:middle line:90%
+Enough of that.
+
+00:07:47.530 --> 00:07:51.520 align:middle line:84%
+Then right now, we'll
+be talking about--
+
+00:07:51.520 --> 00:07:55.690 align:middle line:84%
+since I have the projector
+here, I thought I'd do this.
+
+00:07:55.690 --> 00:07:59.830 align:middle line:84%
+We're going to run across
+certain types of surfaces that
+
+00:07:59.830 --> 00:08:03.010 align:middle line:84%
+make some machine
+vision problems hard,
+
+00:08:03.010 --> 00:08:04.510 align:middle line:90%
+called "critical surfaces."
+
+00:08:04.510 --> 00:08:08.380 align:middle line:84%
+And they are hyperboloids
+of one sheet.
+
+00:08:08.380 --> 00:08:12.610 align:middle line:84%
+So I need to talk a
+little bit about--
+
+00:08:12.610 --> 00:08:15.880 align:middle line:90%
+it's not very well--
+
+00:08:15.880 --> 00:08:19.300 align:middle line:90%
+I'll blow it up.
+
+00:08:19.300 --> 00:08:26.540 align:middle line:84%
+So quadrics are surfaces defined
+by second-order equations.
+
+00:08:26.540 --> 00:08:29.890 align:middle line:84%
+So we've got x squared over
+a squared plus y squared
+
+00:08:29.890 --> 00:08:32.590 align:middle line:84%
+over b squared plus z
+squared over c squared is 1.
+
+00:08:32.590 --> 00:08:35.500 align:middle line:84%
+That's an ellipsoid,
+shown over here.
+
+00:08:35.500 --> 00:08:38.620 align:middle line:84%
+Special cases where a, b,
+and c are the same-- you
+
+00:08:38.620 --> 00:08:40.720 align:middle line:90%
+get a sphere.
+
+00:08:40.720 --> 00:08:46.390 align:middle line:84%
+And we're all familiar with
+that American football shape.
+
+00:08:46.390 --> 00:08:49.120 align:middle line:84%
+We're going to be interested
+in this surface, which
+
+00:08:49.120 --> 00:08:51.370 align:middle line:90%
+is a hyperboloid of one sheet.
+
+00:08:51.370 --> 00:08:54.040 align:middle line:84%
+And it's x squared over
+a squared plus y squared
+
+00:08:54.040 --> 00:08:59.260 align:middle line:84%
+over b squared minus z squared
+over c squared equals 1.
+
+00:08:59.260 --> 00:09:03.190 align:middle line:84%
+And this is a shape
+you may be familiar
+
+00:09:03.190 --> 00:09:10.500 align:middle line:84%
+with from certain kinds of
+furniture made out of rods.
+
+00:09:10.500 --> 00:09:14.340 align:middle line:84%
+And it has the feature
+that it's ruled--
+
+00:09:14.340 --> 00:09:18.890 align:middle line:84%
+that is, we can embed straight
+lines in the surface, which
+
+00:09:18.890 --> 00:09:20.690 align:middle line:90%
+obviously, you can't do here.
+
+00:09:20.690 --> 00:09:22.940 align:middle line:84%
+And actually there are
+two sets of rules that
+
+00:09:22.940 --> 00:09:24.540 align:middle line:90%
+are at an angle to each other.
+
+00:09:24.540 --> 00:09:28.280 align:middle line:84%
+And so you can make this
+beautiful, smooth, curved
+
+00:09:28.280 --> 00:09:31.887 align:middle line:84%
+surface out of straight sticks,
+which seems pretty strange.
+
+00:09:31.887 --> 00:09:33.470 align:middle line:84%
+But there are parts
+of the world where
+
+00:09:33.470 --> 00:09:37.460 align:middle line:84%
+this is used widely to make
+chairs, and tables, and so on.
+
+00:09:37.460 --> 00:09:40.250 align:middle line:90%
+
+
+00:09:40.250 --> 00:09:46.490 align:middle line:84%
+And then we have hyperboloid-
+of two sheets where
+
+00:09:46.490 --> 00:09:49.320 align:middle line:90%
+there are two minus signs.
+
+00:09:49.320 --> 00:09:54.960 align:middle line:84%
+So basically, you can classify
+them based on the signs.
+
+00:09:54.960 --> 00:09:56.960 align:middle line:90%
+These are all positive.
+
+00:09:56.960 --> 00:10:02.120 align:middle line:84%
+Here, there's one negative, and
+here, there are two negatives.
+
+00:10:02.120 --> 00:10:05.630 align:middle line:84%
+And obviously, it's
+called "two sheets"
+
+00:10:05.630 --> 00:10:07.730 align:middle line:90%
+because there are two surfaces.
+
+00:10:07.730 --> 00:10:11.050 align:middle line:84%
+You can't get from
+one to the other.
+
+00:10:11.050 --> 00:10:16.120 align:middle line:84%
+And let's see-- signs, so
+what's the other possibility?
+
+00:10:16.120 --> 00:10:19.450 align:middle line:84%
+We could have no negative
+signs, one negative sign,
+
+00:10:19.450 --> 00:10:20.560 align:middle line:90%
+two negative signs.
+
+00:10:20.560 --> 00:10:22.120 align:middle line:90%
+How about three negative signs?
+
+00:10:22.120 --> 00:10:26.190 align:middle line:84%
+What type of a surface
+do we get then?
+
+00:10:26.190 --> 00:10:28.500 align:middle line:84%
+Well, we get an
+imaginary ellipsoid
+
+00:10:28.500 --> 00:10:31.270 align:middle line:90%
+because it's all negative.
+
+00:10:31.270 --> 00:10:35.790 align:middle line:84%
+How can it be equal to 1, unless
+you allow complex numbers--
+
+00:10:35.790 --> 00:10:38.100 align:middle line:90%
+hence the term "imaginary."
+
+00:10:38.100 --> 00:10:40.770 align:middle line:84%
+So these are the
+sort of generic ones.
+
+00:10:40.770 --> 00:10:44.190 align:middle line:84%
+Now annoyingly, there are
+a lot of special cases.
+
+00:10:44.190 --> 00:10:47.100 align:middle line:84%
+And we already talked
+about the sphere.
+
+00:10:47.100 --> 00:10:49.950 align:middle line:84%
+That is a special case,
+and that's pretty obvious.
+
+00:10:49.950 --> 00:10:53.890 align:middle line:84%
+But then there's a whole
+slew of other special cases.
+
+00:10:53.890 --> 00:10:57.240 align:middle line:84%
+So let's see-- so that's
+just the ellipsoid.
+
+00:10:57.240 --> 00:10:59.250 align:middle line:90%
+We already saw that.
+
+00:10:59.250 --> 00:11:01.845 align:middle line:84%
+Then there's a special
+case of that, where
+
+00:11:01.845 --> 00:11:03.090 align:middle line:90%
+we're dealing with a cone.
+
+00:11:03.090 --> 00:11:06.570 align:middle line:90%
+
+
+00:11:06.570 --> 00:11:11.250 align:middle line:84%
+And then, we have
+where that neck
+
+00:11:11.250 --> 00:11:17.890 align:middle line:84%
+of the hyperboloid of one sheet
+becomes infinitesimally small.
+
+00:11:17.890 --> 00:11:22.810 align:middle line:84%
+And then, we have
+elliptic paraboloid.
+
+00:11:22.810 --> 00:11:27.910 align:middle line:84%
+And this one we've already seen,
+the hyperboloid of one sheet.
+
+00:11:27.910 --> 00:11:30.160 align:middle line:84%
+Then we have
+hyperbolic paraboloids.
+
+00:11:30.160 --> 00:11:33.640 align:middle line:84%
+So these, you see, don't
+have a quadratic term in z.
+
+00:11:33.640 --> 00:11:36.700 align:middle line:84%
+They just have a
+linear term in z.
+
+00:11:36.700 --> 00:11:39.700 align:middle line:90%
+And then, that's the other one.
+
+00:11:39.700 --> 00:11:42.130 align:middle line:84%
+And there are more
+special cases.
+
+00:11:42.130 --> 00:11:46.360 align:middle line:84%
+And most surprisingly,
+one special case
+
+00:11:46.360 --> 00:11:49.330 align:middle line:84%
+is planar, which seems
+weird because you've
+
+00:11:49.330 --> 00:11:50.920 align:middle line:90%
+got a second-order equation.
+
+00:11:50.920 --> 00:11:52.660 align:middle line:90%
+How can that be?
+
+00:11:52.660 --> 00:11:53.560 align:middle line:90%
+Hang on a second.
+
+00:11:53.560 --> 00:11:57.400 align:middle line:84%
+Well, imagine if you have
+two planes that intersect.
+
+00:11:57.400 --> 00:11:59.290 align:middle line:84%
+How can you describe
+that surface?
+
+00:11:59.290 --> 00:12:02.830 align:middle line:84%
+Well, one way, you could take
+the equations for one of them--
+
+00:12:02.830 --> 00:12:05.200 align:middle line:90%
+some linear thing equals 0--
+
+00:12:05.200 --> 00:12:07.060 align:middle line:84%
+and take the equation
+for the other one--
+
+00:12:07.060 --> 00:12:09.490 align:middle line:84%
+some linear thing equals
+0-- multiply them,
+
+00:12:09.490 --> 00:12:12.400 align:middle line:84%
+and that would
+describe that object.
+
+00:12:12.400 --> 00:12:15.340 align:middle line:84%
+And obviously, when you multiply
+the two linear equations,
+
+00:12:15.340 --> 00:12:16.180 align:middle line:90%
+you get quadratics.
+
+00:12:16.180 --> 00:12:20.830 align:middle line:90%
+So enough pretty pictures.
+
+00:12:20.830 --> 00:12:28.190 align:middle line:84%
+Let's talk about relative
+orientation and binocular
+
+00:12:28.190 --> 00:12:31.040 align:middle line:90%
+stereo.
+
+00:12:31.040 --> 00:12:34.970 align:middle line:84%
+So the problem
+we're interested in
+
+00:12:34.970 --> 00:12:42.575 align:middle line:84%
+is computing 3D from
+2D using two cameras.
+
+00:12:42.575 --> 00:12:56.360 align:middle line:90%
+
+
+00:12:56.360 --> 00:13:00.140 align:middle line:84%
+And we already said that if we
+know the geometry of these two
+
+00:13:00.140 --> 00:13:03.530 align:middle line:84%
+cameras, it's relatively
+easy because if you
+
+00:13:03.530 --> 00:13:07.040 align:middle line:84%
+have a point in the image plane
+where there's some feature,
+
+00:13:07.040 --> 00:13:09.890 align:middle line:84%
+you can connect it to
+the center of projection.
+
+00:13:09.890 --> 00:13:10.640 align:middle line:90%
+Gives you a line.
+
+00:13:10.640 --> 00:13:13.010 align:middle line:84%
+You extend that line out
+into the environment,
+
+00:13:13.010 --> 00:13:15.650 align:middle line:84%
+and the object is
+somewhere along that line.
+
+00:13:15.650 --> 00:13:17.528 align:middle line:84%
+And now you do that
+for the left camera,
+
+00:13:17.528 --> 00:13:19.070 align:middle line:84%
+and you do that for
+the right camera.
+
+00:13:19.070 --> 00:13:20.210 align:middle line:90%
+You have two rays.
+
+00:13:20.210 --> 00:13:22.580 align:middle line:84%
+And ideally, they'll
+intersect, and that gives you
+
+00:13:22.580 --> 00:13:26.810 align:middle line:84%
+the 3D position of the
+thing you're looking at.
+
+00:13:26.810 --> 00:13:29.390 align:middle line:90%
+So that's the easy part.
+
+00:13:29.390 --> 00:13:31.220 align:middle line:84%
+In order to do that,
+you need to know
+
+00:13:31.220 --> 00:13:33.950 align:middle line:84%
+the geometric relationships
+between the cameras.
+
+00:13:33.950 --> 00:13:37.740 align:middle line:84%
+And that's what relative
+orientation is about.
+
+00:13:37.740 --> 00:13:39.950 align:middle line:84%
+And so that's something
+that you would
+
+00:13:39.950 --> 00:13:44.510 align:middle line:84%
+do ahead of time before you
+install this thing in your car
+
+00:13:44.510 --> 00:13:48.680 align:middle line:84%
+and use it for autonomous
+vehicle purposes.
+
+00:13:48.680 --> 00:13:51.050 align:middle line:84%
+But you might have to
+do it again on the fly
+
+00:13:51.050 --> 00:13:55.280 align:middle line:84%
+because if the baseline isn't
+something incredibly rigid,
+
+00:13:55.280 --> 00:13:59.930 align:middle line:84%
+it's quite possible that
+things get misadjusted
+
+00:13:59.930 --> 00:14:03.830 align:middle line:90%
+when you use that vehicle.
+
+00:14:03.830 --> 00:14:08.480 align:middle line:84%
+So we may need to do
+this calibration again.
+
+00:14:08.480 --> 00:14:11.330 align:middle line:84%
+It's not just binocular
+stereo, though.
+
+00:14:11.330 --> 00:14:16.130 align:middle line:84%
+The whole same machinery applies
+to structure from motion,
+
+00:14:16.130 --> 00:14:18.260 align:middle line:84%
+where instead of a left
+and the right image,
+
+00:14:18.260 --> 00:14:21.590 align:middle line:84%
+we have an image before
+and an image after.
+
+00:14:21.590 --> 00:14:24.350 align:middle line:84%
+And again, there's a
+duality-- did the camera
+
+00:14:24.350 --> 00:14:26.600 align:middle line:90%
+move or the world move?
+
+00:14:26.600 --> 00:14:28.610 align:middle line:90%
+Doesn't matter-- the same math.
+
+00:14:28.610 --> 00:14:32.570 align:middle line:84%
+So let's look at the binocular
+stereo case, keeping in mind
+
+00:14:32.570 --> 00:14:37.790 align:middle line:84%
+that it's just the same
+as the finite motion case.
+
+00:14:37.790 --> 00:14:42.800 align:middle line:84%
+So infinitesimal
+motion is easier,
+
+00:14:42.800 --> 00:14:46.440 align:middle line:84%
+but we're talking about a
+substantial amount of motion.
+
+00:14:46.440 --> 00:14:51.740 align:middle line:84%
+So suppose that we have a
+left center of projection
+
+00:14:51.740 --> 00:14:54.400 align:middle line:84%
+and the right center
+of projection,
+
+00:14:54.400 --> 00:14:58.300 align:middle line:84%
+so those are the principal
+points of our cameras.
+
+00:14:58.300 --> 00:15:01.670 align:middle line:90%
+And then there's a baseline.
+
+00:15:01.670 --> 00:15:07.100 align:middle line:84%
+And we'll have a vector B
+that describes that baseline.
+
+00:15:07.100 --> 00:15:16.180 align:middle line:84%
+And now, we're looking out
+at a point in the world,
+
+00:15:16.180 --> 00:15:27.280 align:middle line:84%
+and we can determine where
+it is in the two cameras.
+
+00:15:27.280 --> 00:15:30.130 align:middle line:84%
+From the individual
+camera images,
+
+00:15:30.130 --> 00:15:34.000 align:middle line:84%
+we don't know how far
+along that ray is.
+
+00:15:34.000 --> 00:15:35.770 align:middle line:84%
+But of course, if we
+have both, then we
+
+00:15:35.770 --> 00:15:37.510 align:middle line:90%
+can find the intersection.
+
+00:15:37.510 --> 00:15:43.015 align:middle line:84%
+And here, I'm working in the
+right-hand coordinate system.
+
+00:15:43.015 --> 00:15:50.880 align:middle line:90%
+
+
+00:15:50.880 --> 00:15:53.190 align:middle line:84%
+I have to pick a
+coordinate system.
+
+00:15:53.190 --> 00:15:55.230 align:middle line:90%
+And I have several choices--
+
+00:15:55.230 --> 00:15:57.270 align:middle line:84%
+I could pick left,
+I could pick right,
+
+00:15:57.270 --> 00:16:03.210 align:middle line:84%
+or for symmetry, I might
+pick the center one.
+
+00:16:03.210 --> 00:16:05.520 align:middle line:84%
+But I do want to make sure,
+when I get the results,
+
+00:16:05.520 --> 00:16:10.630 align:middle line:84%
+that they're not biased by my
+choice of coordinate system.
+
+00:16:10.630 --> 00:16:13.830 align:middle line:84%
+So if instead I had picked
+the left coordinate system,
+
+00:16:13.830 --> 00:16:16.863 align:middle line:84%
+I should get the same
+answer as if I picked
+
+00:16:16.863 --> 00:16:18.030 align:middle line:90%
+the right coordinate system.
+
+00:16:18.030 --> 00:16:20.050 align:middle line:90%
+So we'll check on that.
+
+00:16:20.050 --> 00:16:23.490 align:middle line:84%
+So in this case,
+then, the baseline
+
+00:16:23.490 --> 00:16:26.910 align:middle line:84%
+is measured in the
+right coordinate system.
+
+00:16:26.910 --> 00:16:29.670 align:middle line:84%
+Then our r, is, of
+course, measured
+
+00:16:29.670 --> 00:16:31.060 align:middle line:90%
+in the right coordinate system.
+
+00:16:31.060 --> 00:16:34.590 align:middle line:84%
+And this prime indicates
+that we've converted it
+
+00:16:34.590 --> 00:16:37.650 align:middle line:84%
+from the left coordinate system
+to the right coordinate system.
+
+00:16:37.650 --> 00:16:41.490 align:middle line:90%
+
+
+00:16:41.490 --> 00:16:44.380 align:middle line:84%
+Let's talk about the
+geometry of this thing.
+
+00:16:44.380 --> 00:16:49.470 align:middle line:84%
+So if I have a point
+out in the world,
+
+00:16:49.470 --> 00:16:54.870 align:middle line:84%
+and I connect it to the
+baseline, that defines a plane.
+
+00:16:54.870 --> 00:16:59.740 align:middle line:84%
+And I can think about the image
+of that plane in both camera
+
+00:16:59.740 --> 00:17:00.240 align:middle line:90%
+systems.
+
+00:17:00.240 --> 00:17:05.069 align:middle line:84%
+So suppose we have an image
+plane here and an image
+
+00:17:05.069 --> 00:17:06.150 align:middle line:90%
+plane here.
+
+00:17:06.150 --> 00:17:13.230 align:middle line:84%
+Then we expect to see
+something like this--
+
+00:17:13.230 --> 00:17:15.940 align:middle line:90%
+
+
+00:17:15.940 --> 00:17:17.650 align:middle line:84%
+that this plane,
+which is defined
+
+00:17:17.650 --> 00:17:22.569 align:middle line:84%
+by these three points, L, R,
+and P, projects into a line.
+
+00:17:22.569 --> 00:17:28.620 align:middle line:84%
+And the point P is imaged
+somewhere along that line.
+
+00:17:28.620 --> 00:17:30.870 align:middle line:84%
+Or think of it
+another way-- suppose
+
+00:17:30.870 --> 00:17:37.410 align:middle line:84%
+that I go into the left image,
+and I use my interest operator,
+
+00:17:37.410 --> 00:17:41.730 align:middle line:84%
+like SIFT or SURF or something,
+and I define this point.
+
+00:17:41.730 --> 00:17:42.940 align:middle line:90%
+What do I know?
+
+00:17:42.940 --> 00:17:47.730 align:middle line:84%
+Well, I know that
+the world point has
+
+00:17:47.730 --> 00:17:49.930 align:middle line:90%
+to be along that straight line.
+
+00:17:49.930 --> 00:17:54.160 align:middle line:84%
+And then I wonder, what does
+that mean for the right camera?
+
+00:17:54.160 --> 00:17:57.460 align:middle line:84%
+Well, I project that straight
+line into the right camera.
+
+00:17:57.460 --> 00:17:59.500 align:middle line:84%
+And of course, I just
+get a straight line
+
+00:17:59.500 --> 00:18:01.210 align:middle line:90%
+in the right camera.
+
+00:18:01.210 --> 00:18:06.370 align:middle line:84%
+And so one conclusion
+is that when
+
+00:18:06.370 --> 00:18:09.520 align:middle line:84%
+we search for
+correspondences, we only
+
+00:18:09.520 --> 00:18:11.210 align:middle line:90%
+have to search along a line.
+
+00:18:11.210 --> 00:18:15.760 align:middle line:84%
+So instead of trying to look
+for that interesting point
+
+00:18:15.760 --> 00:18:18.160 align:middle line:84%
+all over the right-hand
+image, once we've
+
+00:18:18.160 --> 00:18:20.140 align:middle line:84%
+figured out the
+geometry, we only
+
+00:18:20.140 --> 00:18:22.460 align:middle line:90%
+have to search along that line.
+
+00:18:22.460 --> 00:18:27.130 align:middle line:84%
+And that gives us some measure
+of disparity, which we can turn
+
+00:18:27.130 --> 00:18:29.560 align:middle line:90%
+into a distance measurement.
+
+00:18:29.560 --> 00:18:36.230 align:middle line:90%
+
+
+00:18:36.230 --> 00:18:39.500 align:middle line:84%
+So those lines are
+called epipolar lines,
+
+00:18:39.500 --> 00:18:44.990 align:middle line:84%
+where there's a correspondence
+between two sets of lines.
+
+00:18:44.990 --> 00:18:48.830 align:middle line:84%
+One way to think about
+this is that there's
+
+00:18:48.830 --> 00:18:53.900 align:middle line:84%
+some line here between L and
+R. And now, imagine there's
+
+00:18:53.900 --> 00:18:55.100 align:middle line:90%
+a plane through it.
+
+00:18:55.100 --> 00:18:57.650 align:middle line:90%
+
+
+00:18:57.650 --> 00:19:00.300 align:middle line:90%
+And now we draw other planes.
+
+00:19:00.300 --> 00:19:03.170 align:middle line:84%
+So for example, there would
+be another plane here.
+
+00:19:03.170 --> 00:19:14.140 align:middle line:90%
+
+
+00:19:14.140 --> 00:19:18.180 align:middle line:84%
+So think of all
+of the planes that
+
+00:19:18.180 --> 00:19:21.450 align:middle line:84%
+have the property that they
+pass through that line.
+
+00:19:21.450 --> 00:19:24.520 align:middle line:84%
+Or we could take one
+plane and just rotate it.
+
+00:19:24.520 --> 00:19:27.030 align:middle line:84%
+Those are all the
+epipolar planes.
+
+00:19:27.030 --> 00:19:31.440 align:middle line:84%
+And when we look in
+the images, we're
+
+00:19:31.440 --> 00:19:34.920 align:middle line:84%
+intersecting the image
+plane with this arrangement.
+
+00:19:34.920 --> 00:19:38.700 align:middle line:84%
+And so we're going to
+get a set of lines,
+
+00:19:38.700 --> 00:19:40.650 align:middle line:84%
+each of them intersected
+with the image plane
+
+00:19:40.650 --> 00:19:42.330 align:middle line:90%
+gives us a line.
+
+00:19:42.330 --> 00:19:44.230 align:middle line:90%
+But the lines won't be parallel.
+
+00:19:44.230 --> 00:19:47.350 align:middle line:90%
+So we're going to end up with--
+
+00:19:47.350 --> 00:19:50.425 align:middle line:84%
+if I look at the actual images,
+it'll be something like this.
+
+00:19:50.425 --> 00:19:56.100 align:middle line:90%
+
+
+00:19:56.100 --> 00:19:57.200 align:middle line:90%
+This is my left image.
+
+00:19:57.200 --> 00:20:05.500 align:middle line:90%
+
+
+00:20:05.500 --> 00:20:09.630 align:middle line:84%
+So if they're not parallel,
+they're going to intersect.
+
+00:20:09.630 --> 00:20:13.170 align:middle line:84%
+And actually, they all
+intersect in the same place,
+
+00:20:13.170 --> 00:20:17.130 align:middle line:90%
+if I've drawn it properly.
+
+00:20:17.130 --> 00:20:20.660 align:middle line:84%
+And so this is my left image,
+and that's my right image.
+
+00:20:20.660 --> 00:20:28.720 align:middle line:84%
+So what is this point
+in the left image,
+
+00:20:28.720 --> 00:20:31.870 align:middle line:84%
+if you think about this
+geometric arrangement
+
+00:20:31.870 --> 00:20:34.165 align:middle line:90%
+of the sheaf of planes in 3D?
+
+00:20:34.165 --> 00:20:38.510 align:middle line:90%
+
+
+00:20:38.510 --> 00:20:41.400 align:middle line:84%
+So that must be where all
+these planes come together.
+
+00:20:41.400 --> 00:20:47.490 align:middle line:84%
+So that's the image
+of the right camera.
+
+00:20:47.490 --> 00:20:55.140 align:middle line:84%
+So this is the image of R.
+And this is, correspondingly,
+
+00:20:55.140 --> 00:20:57.780 align:middle line:90%
+the image of the left camera.
+
+00:20:57.780 --> 00:21:00.290 align:middle line:90%
+
+
+00:21:00.290 --> 00:21:03.290 align:middle line:84%
+Now, they don't necessarily
+have to actually appear
+
+00:21:03.290 --> 00:21:05.840 align:middle line:84%
+in the part of the image
+that you're scanning.
+
+00:21:05.840 --> 00:21:07.550 align:middle line:90%
+They could be outside the frame.
+
+00:21:07.550 --> 00:21:09.680 align:middle line:84%
+And typically they
+will be, particularly
+
+00:21:09.680 --> 00:21:11.840 align:middle line:84%
+if we make the camera's
+face more or less
+
+00:21:11.840 --> 00:21:13.730 align:middle line:90%
+parallel out at the world.
+
+00:21:13.730 --> 00:21:18.830 align:middle line:84%
+Then we would have this
+point move out that way,
+
+00:21:18.830 --> 00:21:20.510 align:middle line:84%
+and this point
+move out that way,
+
+00:21:20.510 --> 00:21:23.100 align:middle line:84%
+and these lines would
+be more like parallel.
+
+00:21:23.100 --> 00:21:26.330 align:middle line:84%
+So here, it's like your
+eyes are converging.
+
+00:21:26.330 --> 00:21:28.280 align:middle line:84%
+If you're looking
+at a nearby object,
+
+00:21:28.280 --> 00:21:32.270 align:middle line:84%
+the two eyes are not parallel,
+but they're converging.
+
+00:21:32.270 --> 00:21:34.640 align:middle line:84%
+So the way I've drawn
+it, I'm assuming
+
+00:21:34.640 --> 00:21:38.480 align:middle line:90%
+they are converged slightly.
+
+00:21:38.480 --> 00:21:40.730 align:middle line:84%
+They could also be
+parallel, in which case
+
+00:21:40.730 --> 00:21:42.410 align:middle line:90%
+these points would move out.
+
+00:21:42.410 --> 00:21:44.270 align:middle line:84%
+Or they could, in
+fact, be diverging,
+
+00:21:44.270 --> 00:21:46.460 align:middle line:84%
+except that's not
+the greatest thing.
+
+00:21:46.460 --> 00:21:48.380 align:middle line:90%
+Because then the overlap--
+
+00:21:48.380 --> 00:21:51.680 align:middle line:84%
+the part of this image
+that's actually appearing
+
+00:21:51.680 --> 00:21:54.090 align:middle line:90%
+in that image-- is reduced.
+
+00:21:54.090 --> 00:21:57.860 align:middle line:84%
+So part of the point of
+actually trying to converge
+
+00:21:57.860 --> 00:22:02.480 align:middle line:84%
+is that you try and have as
+much overlap between the two
+
+00:22:02.480 --> 00:22:03.710 align:middle line:90%
+images as possible.
+
+00:22:03.710 --> 00:22:05.160 align:middle line:90%
+But it's not necessary.
+
+00:22:05.160 --> 00:22:08.780 align:middle line:84%
+It just means that you don't
+have a lot of extraneous image
+
+00:22:08.780 --> 00:22:12.650 align:middle line:84%
+information that's of no use
+to you for recovering depth.
+
+00:22:12.650 --> 00:22:15.410 align:middle line:90%
+
+
+00:22:15.410 --> 00:22:18.590 align:middle line:84%
+Now, actually, I said that's the
+image of the right-hand side.
+
+00:22:18.590 --> 00:22:21.110 align:middle line:84%
+It's actually the
+whole baseline.
+
+00:22:21.110 --> 00:22:25.560 align:middle line:84%
+The whole baseline images in
+one point in the left image,
+
+00:22:25.560 --> 00:22:28.910 align:middle line:84%
+and in this point
+in the right image.
+
+00:22:28.910 --> 00:22:32.910 align:middle line:84%
+And the other projection center
+happens to be on the baseline,
+
+00:22:32.910 --> 00:22:35.690 align:middle line:90%
+so it ends up there, as well.
+
+00:22:35.690 --> 00:22:38.810 align:middle line:84%
+And so one of the
+properties that we mentioned
+
+00:22:38.810 --> 00:22:43.760 align:middle line:84%
+was that if we know
+the geometry, then
+
+00:22:43.760 --> 00:22:46.610 align:middle line:84%
+there's a correspondence
+between these lines.
+
+00:22:46.610 --> 00:22:51.740 align:middle line:84%
+And if you find anything on
+the line in the left image
+
+00:22:51.740 --> 00:22:53.780 align:middle line:84%
+marked in red,
+then you only need
+
+00:22:53.780 --> 00:22:57.350 align:middle line:84%
+to search along the
+corresponding line
+
+00:22:57.350 --> 00:22:58.550 align:middle line:90%
+in the right image.
+
+00:22:58.550 --> 00:23:06.840 align:middle line:84%
+So we're trying to find the
+relationship between these two
+
+00:23:06.840 --> 00:23:07.710 align:middle line:90%
+cameras.
+
+00:23:07.710 --> 00:23:10.170 align:middle line:84%
+And that involves,
+obviously, the baseline.
+
+00:23:10.170 --> 00:23:11.370 align:middle line:90%
+That's a translation.
+
+00:23:11.370 --> 00:23:14.890 align:middle line:90%
+
+
+00:23:14.890 --> 00:23:18.070 align:middle line:84%
+In the equivalent
+motion vision case,
+
+00:23:18.070 --> 00:23:21.550 align:middle line:84%
+there's a translation from
+that position to that position.
+
+00:23:21.550 --> 00:23:24.820 align:middle line:84%
+And the other thing is
+the relative rotation
+
+00:23:24.820 --> 00:23:27.680 align:middle line:84%
+of one camera
+relative to the other.
+
+00:23:27.680 --> 00:23:31.760 align:middle line:84%
+And so we know that rotation
+has 3 degrees of freedom.
+
+00:23:31.760 --> 00:23:38.170 align:middle line:84%
+So we might think that as
+in absolute orientation,
+
+00:23:38.170 --> 00:23:41.280 align:middle line:84%
+it's a 6 degree of
+freedom problem.
+
+00:23:41.280 --> 00:23:44.520 align:middle line:84%
+But it isn't quite,
+and the reason
+
+00:23:44.520 --> 00:23:48.700 align:middle line:84%
+is the scale factor
+ambiguity we talked about.
+
+00:23:48.700 --> 00:23:53.040 align:middle line:84%
+So if I take the whole
+world, and I just expand it
+
+00:23:53.040 --> 00:23:56.910 align:middle line:84%
+by some arbitrary factor,
+the image positions
+
+00:23:56.910 --> 00:23:59.970 align:middle line:84%
+won't be changed, because
+in perspective projection,
+
+00:23:59.970 --> 00:24:05.130 align:middle line:84%
+we're dividing x, y, z, and
+if you expand both x and z,
+
+00:24:05.130 --> 00:24:07.210 align:middle line:90%
+the result doesn't change.
+
+00:24:07.210 --> 00:24:13.170 align:middle line:84%
+So from the binocular
+situation here,
+
+00:24:13.170 --> 00:24:18.270 align:middle line:84%
+we can't get absolute size
+without some additional factor.
+
+00:24:18.270 --> 00:24:22.500 align:middle line:84%
+And so that means
+that we can't get
+
+00:24:22.500 --> 00:24:25.170 align:middle line:84%
+the absolute length
+of the baseline
+
+00:24:25.170 --> 00:24:26.772 align:middle line:84%
+unless we have some
+additional thing.
+
+00:24:26.772 --> 00:24:28.980 align:middle line:84%
+Now of course, in images,
+there might be other things
+
+00:24:28.980 --> 00:24:32.280 align:middle line:84%
+like you've imaged
+a Walmart and you
+
+00:24:32.280 --> 00:24:37.140 align:middle line:84%
+have an idea about how many
+acres of land Walmart occupies.
+
+00:24:37.140 --> 00:24:39.760 align:middle line:84%
+Then you can scale
+everything according to that.
+
+00:24:39.760 --> 00:24:42.540 align:middle line:84%
+But without that, we have
+to treat the baseline
+
+00:24:42.540 --> 00:24:43.930 align:middle line:90%
+as a unit vector.
+
+00:24:43.930 --> 00:24:49.060 align:middle line:84%
+And so we only have 2 degrees
+of freedom for that component.
+
+00:24:49.060 --> 00:24:52.300 align:middle line:84%
+So there's a total of
+5 degrees of freedom.
+
+00:24:52.300 --> 00:24:58.510 align:middle line:84%
+So we have five unknowns, unlike
+six for absolute orientation.
+
+00:24:58.510 --> 00:25:04.960 align:middle line:84%
+Then comes the question of how
+many measurements do I need?
+
+00:25:04.960 --> 00:25:07.420 align:middle line:84%
+What is the minimum
+number of correspondences
+
+00:25:07.420 --> 00:25:09.880 align:middle line:90%
+to pin this down?
+
+00:25:09.880 --> 00:25:15.460 align:middle line:84%
+And it's hard to come up with
+a good heuristic argument.
+
+00:25:15.460 --> 00:25:17.860 align:middle line:90%
+What's the mechanical analog?
+
+00:25:17.860 --> 00:25:22.000 align:middle line:84%
+Well, the mechanical analog is
+that we take the image points,
+
+00:25:22.000 --> 00:25:26.650 align:middle line:84%
+and we create a wire that goes
+in that direction, a wire that
+
+00:25:26.650 --> 00:25:27.800 align:middle line:90%
+goes in that direction.
+
+00:25:27.800 --> 00:25:31.250 align:middle line:84%
+And they have to intersect, but
+we don't know how far along.
+
+00:25:31.250 --> 00:25:35.200 align:middle line:84%
+So imagine passing
+these two wires
+
+00:25:35.200 --> 00:25:40.090 align:middle line:84%
+through a collar that forces
+them to intersect somewhere,
+
+00:25:40.090 --> 00:25:43.660 align:middle line:84%
+but the collar is free
+to move all along.
+
+00:25:43.660 --> 00:25:50.140 align:middle line:84%
+So if that's all I have, two
+rays, one correspondence,
+
+00:25:50.140 --> 00:25:53.050 align:middle line:84%
+one ray from the left and
+one ray from the right,
+
+00:25:53.050 --> 00:25:56.110 align:middle line:84%
+then it's obvious that I
+can play all kinds of games.
+
+00:25:56.110 --> 00:25:57.550 align:middle line:90%
+I can change the baseline.
+
+00:25:57.550 --> 00:26:00.160 align:middle line:84%
+I can move this
+around, rotate it.
+
+00:26:00.160 --> 00:26:03.520 align:middle line:84%
+I mean it's constrained,
+but it's only one degree
+
+00:26:03.520 --> 00:26:04.780 align:middle line:90%
+of freedom constraint.
+
+00:26:04.780 --> 00:26:08.380 align:middle line:90%
+So that obviously won't do.
+
+00:26:08.380 --> 00:26:12.920 align:middle line:84%
+So let's add a second
+correspondence.
+
+00:26:12.920 --> 00:26:20.210 align:middle line:84%
+So we have a second
+image point, and we
+
+00:26:20.210 --> 00:26:23.180 align:middle line:90%
+have a collar around there.
+
+00:26:23.180 --> 00:26:25.310 align:middle line:84%
+And that's going to
+be more constrained,
+
+00:26:25.310 --> 00:26:27.980 align:middle line:84%
+but you can already
+see a number of ways
+
+00:26:27.980 --> 00:26:29.450 align:middle line:90%
+that this can't be enough.
+
+00:26:29.450 --> 00:26:33.590 align:middle line:84%
+For example, you
+can draw this axis.
+
+00:26:33.590 --> 00:26:38.530 align:middle line:84%
+And you can rotate the right
+camera and all of its wires
+
+00:26:38.530 --> 00:26:42.820 align:middle line:84%
+coming out about this axis, and
+they will still pass through.
+
+00:26:42.820 --> 00:26:47.440 align:middle line:84%
+So that reduces the degree of
+freedom, but it's not enough.
+
+00:26:47.440 --> 00:26:48.970 align:middle line:90%
+So the answer is 5.
+
+00:26:48.970 --> 00:26:51.680 align:middle line:90%
+
+
+00:26:51.680 --> 00:26:57.080 align:middle line:84%
+And one hand-waving argument
+is that each correspondence
+
+00:26:57.080 --> 00:26:59.280 align:middle line:90%
+gives you one constraint.
+
+00:26:59.280 --> 00:27:02.160 align:middle line:90%
+And why is that?
+
+00:27:02.160 --> 00:27:05.490 align:middle line:84%
+Well, if you compare
+the two images,
+
+00:27:05.490 --> 00:27:09.780 align:middle line:84%
+you will often find that
+there is a disparity,
+
+00:27:09.780 --> 00:27:11.990 align:middle line:84%
+and the disparity
+has two components.
+
+00:27:11.990 --> 00:27:19.360 align:middle line:90%
+
+
+00:27:19.360 --> 00:27:22.870 align:middle line:84%
+So this is a situation
+where we're superimposing
+
+00:27:22.870 --> 00:27:25.220 align:middle line:90%
+the two images, left and right.
+
+00:27:25.220 --> 00:27:29.050 align:middle line:84%
+And we're comparing
+the image position
+
+00:27:29.050 --> 00:27:37.500 align:middle line:90%
+of some particular point.
+
+00:27:37.500 --> 00:27:40.740 align:middle line:84%
+And let's suppose that we
+approximately line things up--
+
+00:27:40.740 --> 00:27:45.300 align:middle line:84%
+that the optical axes are
+parallel, more or less,
+
+00:27:45.300 --> 00:27:48.460 align:middle line:84%
+and they're more or less
+perpendicular to the baseline,
+
+00:27:48.460 --> 00:27:51.810 align:middle line:84%
+so that if things are
+infinitely far away,
+
+00:27:51.810 --> 00:27:54.570 align:middle line:84%
+they would emerge in more
+or less the same place
+
+00:27:54.570 --> 00:27:56.370 align:middle line:90%
+in the image plane.
+
+00:27:56.370 --> 00:27:58.200 align:middle line:90%
+But in practice, they won't.
+
+00:27:58.200 --> 00:28:02.400 align:middle line:84%
+And so there'll be an error,
+disparity, in the horizontal
+
+00:28:02.400 --> 00:28:04.030 align:middle line:90%
+and the vertical direction.
+
+00:28:04.030 --> 00:28:07.710 align:middle line:84%
+Now the horizontal
+"disparity," as it's called--
+
+00:28:07.710 --> 00:28:11.430 align:middle line:84%
+should put that in quotation
+marks, but anyway--
+
+00:28:11.430 --> 00:28:13.350 align:middle line:90%
+corresponds to depth.
+
+00:28:13.350 --> 00:28:16.500 align:middle line:84%
+The closer the object is,
+the more those two rays
+
+00:28:16.500 --> 00:28:18.990 align:middle line:90%
+have to cross over.
+
+00:28:18.990 --> 00:28:24.510 align:middle line:84%
+The angle between them gets
+larger, and so the image
+
+00:28:24.510 --> 00:28:26.640 align:middle line:90%
+position changes.
+
+00:28:26.640 --> 00:28:29.190 align:middle line:90%
+If I don't converge my eyes--
+
+00:28:29.190 --> 00:28:31.210 align:middle line:90%
+I just keep my eyes parallel--
+
+00:28:31.210 --> 00:28:34.350 align:middle line:84%
+and then I bring an
+object closer and closer,
+
+00:28:34.350 --> 00:28:37.170 align:middle line:84%
+then the difference between
+where it images in the two eyes
+
+00:28:37.170 --> 00:28:38.950 align:middle line:90%
+gets further and further apart.
+
+00:28:38.950 --> 00:28:39.900 align:middle line:90%
+And we started there.
+
+00:28:39.900 --> 00:28:44.850 align:middle line:84%
+We had a formula where
+the depth was inversely
+
+00:28:44.850 --> 00:28:47.700 align:middle line:90%
+proportional to that disparity.
+
+00:28:47.700 --> 00:28:49.810 align:middle line:84%
+And so that's the
+horizontal disparity.
+
+00:28:49.810 --> 00:28:53.850 align:middle line:84%
+So that's the thing we're
+trying to use to get depth.
+
+00:28:53.850 --> 00:28:56.100 align:middle line:84%
+But there could also be
+a vertical disparity,
+
+00:28:56.100 --> 00:28:57.400 align:middle line:90%
+and what's that from?
+
+00:28:57.400 --> 00:28:59.700 align:middle line:84%
+Well, it shouldn't be there
+if we had things properly
+
+00:28:59.700 --> 00:29:00.540 align:middle line:90%
+lined up.
+
+00:29:00.540 --> 00:29:03.720 align:middle line:84%
+It's an indication that
+the two cameras are not
+
+00:29:03.720 --> 00:29:05.560 align:middle line:90%
+oriented the same way.
+
+00:29:05.560 --> 00:29:13.130 align:middle line:84%
+And so the vertical disparity
+provides the constraint.
+
+00:29:13.130 --> 00:29:17.480 align:middle line:84%
+And if we figure out the
+rotation and the baseline,
+
+00:29:17.480 --> 00:29:20.210 align:middle line:84%
+we should be able to zero
+out the vertical disparity
+
+00:29:20.210 --> 00:29:26.090 align:middle line:84%
+everywhere so that we don't
+ever see a vertical disparity.
+
+00:29:26.090 --> 00:29:29.630 align:middle line:84%
+In actual use, once we've
+got everything set up,
+
+00:29:29.630 --> 00:29:31.880 align:middle line:84%
+we should only have
+horizontal disparities,
+
+00:29:31.880 --> 00:29:34.520 align:middle line:84%
+which are then inversely
+proportional to depth.
+
+00:29:34.520 --> 00:29:36.440 align:middle line:84%
+And in order to set
+the instrument up,
+
+00:29:36.440 --> 00:29:41.330 align:middle line:84%
+one thing we can do is tune
+out those vertical disparities.
+
+00:29:41.330 --> 00:29:44.060 align:middle line:84%
+And that's how it actually
+worked for decades.
+
+00:29:44.060 --> 00:29:48.230 align:middle line:84%
+People had very carefully
+made optical equipment.
+
+00:29:48.230 --> 00:29:52.850 align:middle line:84%
+They'd plonk in two glass plates
+that were photographs taken
+
+00:29:52.850 --> 00:29:57.320 align:middle line:84%
+from the plane, and there
+was a binocular-like imaging
+
+00:29:57.320 --> 00:29:58.250 align:middle line:90%
+arrangement.
+
+00:29:58.250 --> 00:30:05.240 align:middle line:84%
+And you set it up by
+noticing that this church
+
+00:30:05.240 --> 00:30:08.420 align:middle line:84%
+tower is slightly higher
+in this image than that.
+
+00:30:08.420 --> 00:30:13.220 align:middle line:84%
+And there was a sequence of
+moves where you would tweak out
+
+00:30:13.220 --> 00:30:19.100 align:middle line:84%
+these five parameters in
+sequence, and iteratively.
+
+00:30:19.100 --> 00:30:21.140 align:middle line:84%
+And one of the
+nasty features of it
+
+00:30:21.140 --> 00:30:23.790 align:middle line:90%
+was that it might not converge.
+
+00:30:23.790 --> 00:30:27.350 align:middle line:84%
+And so there was an
+additional component
+
+00:30:27.350 --> 00:30:30.530 align:middle line:84%
+where you would record the
+five adjustments you made
+
+00:30:30.530 --> 00:30:33.470 align:middle line:84%
+and plonk them into
+a formula which
+
+00:30:33.470 --> 00:30:37.060 align:middle line:84%
+told you how to adjust things
+so that they do converge.
+
+00:30:37.060 --> 00:30:38.600 align:middle line:90%
+So it was pretty painful.
+
+00:30:38.600 --> 00:30:42.570 align:middle line:84%
+And it's too bad that there
+wasn't some easy solution.
+
+00:30:42.570 --> 00:30:47.810 align:middle line:84%
+But we're going to find a
+solution-- unfortunately,
+
+00:30:47.810 --> 00:30:48.590 align:middle line:90%
+not closed form.
+
+00:30:48.590 --> 00:30:51.780 align:middle line:84%
+But in any case, nobody
+does it that way anymore.
+
+00:30:51.780 --> 00:30:53.870 align:middle line:84%
+But it was interesting
+to think that there's
+
+00:30:53.870 --> 00:30:57.650 align:middle line:84%
+this complicated mechanical
+Heath Robinson-like
+
+00:30:57.650 --> 00:31:00.740 align:middle line:84%
+machine that had these
+knobs that you could tweak
+
+00:31:00.740 --> 00:31:04.070 align:middle line:84%
+to find the parameters
+of this transformation
+
+00:31:04.070 --> 00:31:05.285 align:middle line:90%
+in three-dimensional space.
+
+00:31:05.285 --> 00:31:10.010 align:middle line:90%
+
+
+00:31:10.010 --> 00:31:16.190 align:middle line:84%
+So that's the minimum number
+of correspondences we need.
+
+00:31:16.190 --> 00:31:18.320 align:middle line:84%
+In practice, of course,
+we want accuracy.
+
+00:31:18.320 --> 00:31:21.920 align:middle line:84%
+And so of course, we would
+like to have more points.
+
+00:31:21.920 --> 00:31:24.800 align:middle line:84%
+And then there won't
+be any arrangement that
+
+00:31:24.800 --> 00:31:27.360 align:middle line:84%
+makes them all work,
+so we'll do some sort
+
+00:31:27.360 --> 00:31:29.900 align:middle line:84%
+of least squares
+thing, in that we
+
+00:31:29.900 --> 00:31:34.500 align:middle line:84%
+will have the image positions
+match as closely as possible.
+
+00:31:34.500 --> 00:31:39.530 align:middle line:84%
+So it's important that the error
+is in our measurement of image
+
+00:31:39.530 --> 00:31:40.410 align:middle line:90%
+position.
+
+00:31:40.410 --> 00:31:43.160 align:middle line:84%
+And so the thing
+we want to minimize
+
+00:31:43.160 --> 00:31:44.990 align:middle line:84%
+is going to be
+the sum of squares
+
+00:31:44.990 --> 00:31:52.190 align:middle line:84%
+of errors in image position,
+not something out in space.
+
+00:31:52.190 --> 00:31:56.000 align:middle line:84%
+And we'll come
+back to that point.
+
+00:31:56.000 --> 00:31:58.840 align:middle line:84%
+So in practice, we use
+more than five points.
+
+00:31:58.840 --> 00:31:59.860 align:middle line:90%
+Five is the minimum.
+
+00:31:59.860 --> 00:32:06.320 align:middle line:84%
+And there's an old problem,
+which is it's nonlinear.
+
+00:32:06.320 --> 00:32:08.290 align:middle line:90%
+So how many solutions?
+
+00:32:08.290 --> 00:32:15.200 align:middle line:90%
+
+
+00:32:15.200 --> 00:32:21.930 align:middle line:84%
+And roughly speaking,
+we're dealing
+
+00:32:21.930 --> 00:32:24.240 align:middle line:90%
+with second-order equations.
+
+00:32:24.240 --> 00:32:28.710 align:middle line:84%
+And we end up with seven
+second-order equations,
+
+00:32:28.710 --> 00:32:33.420 align:middle line:84%
+these five plus two more having
+to do with the baseline being
+
+00:32:33.420 --> 00:32:35.940 align:middle line:90%
+a unit vector and so on.
+
+00:32:35.940 --> 00:32:39.780 align:middle line:84%
+And so by Bezout's theorem,
+we might have as many as 2
+
+00:32:39.780 --> 00:32:45.240 align:middle line:84%
+to the 7 solutions, 128,
+which is kind of scary.
+
+00:32:45.240 --> 00:32:47.760 align:middle line:84%
+And that's also one
+reason why you typically
+
+00:32:47.760 --> 00:32:49.880 align:middle line:90%
+don't use five correspondences.
+
+00:32:49.880 --> 00:32:53.040 align:middle line:84%
+You use more to try and
+get rid of that ambiguity.
+
+00:32:53.040 --> 00:32:56.550 align:middle line:84%
+Anyway, it was for a
+long time not known
+
+00:32:56.550 --> 00:32:58.560 align:middle line:90%
+what the actual answer was.
+
+00:32:58.560 --> 00:33:03.400 align:middle line:84%
+And also, there are
+different ways of counting.
+
+00:33:03.400 --> 00:33:08.170 align:middle line:90%
+But the true answer is 20.
+
+00:33:08.170 --> 00:33:12.510 align:middle line:84%
+Now, Kupka, a
+century ago, showed
+
+00:33:12.510 --> 00:33:16.020 align:middle line:84%
+that there can't be more than,
+in his way of numbering, 11,
+
+00:33:16.020 --> 00:33:18.690 align:middle line:84%
+which would be 22
+by our counting.
+
+00:33:18.690 --> 00:33:23.130 align:middle line:84%
+And it took almost a century
+to get it down from 22 to 20.
+
+00:33:23.130 --> 00:33:28.230 align:middle line:84%
+But in a way, for us
+this is kind of a curio.
+
+00:33:28.230 --> 00:33:30.300 align:middle line:84%
+It just shows you
+that it's nonlinear.
+
+00:33:30.300 --> 00:33:33.420 align:middle line:84%
+And it shows you that
+you have to be careful
+
+00:33:33.420 --> 00:33:34.960 align:middle line:90%
+when you get the solutions.
+
+00:33:34.960 --> 00:33:37.950 align:middle line:84%
+But in practice, when you
+take many more measurements
+
+00:33:37.950 --> 00:33:42.343 align:middle line:84%
+than needed, and when you have a
+rough idea of the arrangement--
+
+00:33:42.343 --> 00:33:44.010 align:middle line:84%
+I mean, you built
+this thing, typically,
+
+00:33:44.010 --> 00:33:48.360 align:middle line:84%
+so roughly what its
+geometry is-- then
+
+00:33:48.360 --> 00:33:51.540 align:middle line:90%
+it's not really a problem.
+
+00:33:51.540 --> 00:33:57.660 align:middle line:84%
+Except for people interested
+in obscure theoretical--
+
+00:33:57.660 --> 00:33:59.340 align:middle line:84%
+not that there's
+anything wrong with it.
+
+00:33:59.340 --> 00:34:02.520 align:middle line:84%
+It's a lot of fun trying
+to figure this out.
+
+00:34:02.520 --> 00:34:12.429 align:middle line:84%
+So how do we find the
+baseline and rotation
+
+00:34:12.429 --> 00:34:14.050 align:middle line:90%
+from correspondences?
+
+00:34:14.050 --> 00:34:20.080 align:middle line:90%
+
+
+00:34:20.080 --> 00:34:27.420 align:middle line:84%
+So we have our baseline
+again, L and R.
+
+00:34:27.420 --> 00:34:31.090 align:middle line:84%
+And then we have
+some point out there.
+
+00:34:31.090 --> 00:34:38.219 align:middle line:84%
+And this is r l1,
+and this is r l1.
+
+00:34:38.219 --> 00:34:39.716 align:middle line:90%
+This is the baseline.
+
+00:34:39.716 --> 00:34:42.429 align:middle line:90%
+
+
+00:34:42.429 --> 00:34:47.770 align:middle line:84%
+Now, one thing we
+can do is notice
+
+00:34:47.770 --> 00:34:50.595 align:middle line:84%
+right away that those
+three vectors are coplanar.
+
+00:34:50.595 --> 00:34:53.639 align:middle line:90%
+
+
+00:34:53.639 --> 00:34:55.920 align:middle line:84%
+That's one of these
+epipolar planes.
+
+00:34:55.920 --> 00:35:04.500 align:middle line:84%
+So what does that mean
+about the parallelepiped
+
+00:35:04.500 --> 00:35:06.850 align:middle line:84%
+that I can construct
+from those three vectors?
+
+00:35:06.850 --> 00:35:08.880 align:middle line:84%
+So maybe I should put
+arrows on these things.
+
+00:35:08.880 --> 00:35:12.430 align:middle line:90%
+
+
+00:35:12.430 --> 00:35:17.170 align:middle line:84%
+So we said that the volume
+of the distorted brick
+
+00:35:17.170 --> 00:35:23.080 align:middle line:84%
+shape that we get by using
+those three vectors as edges--
+
+00:35:23.080 --> 00:35:27.330 align:middle line:84%
+so here is the construction
+I'm talking about.
+
+00:35:27.330 --> 00:35:30.860 align:middle line:84%
+So you take these three
+vectors, and you build things
+
+00:35:30.860 --> 00:35:33.950 align:middle line:84%
+with parallelogram inside,
+and the whole thing
+
+00:35:33.950 --> 00:35:35.690 align:middle line:90%
+is called a "parallelepiped."
+
+00:35:35.690 --> 00:35:39.560 align:middle line:84%
+And its volume is
+the triple product.
+
+00:35:39.560 --> 00:35:48.420 align:middle line:90%
+
+
+00:35:48.420 --> 00:35:51.960 align:middle line:84%
+And so what do we expect for
+that triple product based
+
+00:35:51.960 --> 00:35:52.860 align:middle line:90%
+on that argument?
+
+00:35:52.860 --> 00:35:58.620 align:middle line:90%
+
+
+00:35:58.620 --> 00:36:01.545 align:middle line:84%
+It's a flat thing, so it
+should have no volume.
+
+00:36:01.545 --> 00:36:04.440 align:middle line:90%
+
+
+00:36:04.440 --> 00:36:06.750 align:middle line:84%
+Because these three
+vectors are coplanar.
+
+00:36:06.750 --> 00:36:10.530 align:middle line:84%
+So this object
+isn't something that
+
+00:36:10.530 --> 00:36:12.510 align:middle line:90%
+has three-dimensional volume.
+
+00:36:12.510 --> 00:36:13.500 align:middle line:90%
+It's flat.
+
+00:36:13.500 --> 00:36:17.955 align:middle line:84%
+And so in the ideal case,
+we expect that to be 0.
+
+00:36:17.955 --> 00:36:25.080 align:middle line:90%
+
+
+00:36:25.080 --> 00:36:28.320 align:middle line:84%
+And that's called the
+"coplanarity condition,"
+
+00:36:28.320 --> 00:36:31.500 align:middle line:84%
+and it's the basis
+of all of this stuff.
+
+00:36:31.500 --> 00:36:39.500 align:middle line:90%
+
+
+00:36:39.500 --> 00:36:45.170 align:middle line:84%
+So right away, you can imagine a
+potential least squares method.
+
+00:36:45.170 --> 00:36:49.160 align:middle line:84%
+All we need to do is for
+every correspondence we have,
+
+00:36:49.160 --> 00:36:52.230 align:middle line:90%
+we compute this triple product.
+
+00:36:52.230 --> 00:36:54.690 align:middle line:84%
+And it might be
+positive or negative,
+
+00:36:54.690 --> 00:36:57.660 align:middle line:84%
+depending on the directions
+of these arrows--
+
+00:36:57.660 --> 00:37:01.220 align:middle line:84%
+do they form a right-hand
+coordinate system or not?
+
+00:37:01.220 --> 00:37:03.160 align:middle line:90%
+So we can't just add them up.
+
+00:37:03.160 --> 00:37:05.130 align:middle line:90%
+But we can add up their squares.
+
+00:37:05.130 --> 00:37:09.450 align:middle line:84%
+And supposedly, if
+there are no errors,
+
+00:37:09.450 --> 00:37:12.180 align:middle line:84%
+the sum of those
+squares should be 0.
+
+00:37:12.180 --> 00:37:16.140 align:middle line:84%
+So a potential method here
+would be given, actually,
+
+00:37:16.140 --> 00:37:17.880 align:middle line:84%
+our measurement
+errors, let's minimize
+
+00:37:17.880 --> 00:37:19.060 align:middle line:90%
+the sum of those squares.
+
+00:37:19.060 --> 00:37:20.700 align:middle line:84%
+So we could take
+this triple product,
+
+00:37:20.700 --> 00:37:23.280 align:middle line:90%
+take the sum of squares.
+
+00:37:23.280 --> 00:37:27.990 align:middle line:84%
+And if our estimate of the
+baseline and our estimate
+
+00:37:27.990 --> 00:37:32.160 align:middle line:84%
+of the rotation, which is
+buried in here, is correct,
+
+00:37:32.160 --> 00:37:34.800 align:middle line:90%
+then it should be 0.
+
+00:37:34.800 --> 00:37:39.090 align:middle line:90%
+Now, that's a feasible approach.
+
+00:37:39.090 --> 00:37:43.410 align:middle line:84%
+It's not particularly
+good because--
+
+00:37:43.410 --> 00:37:44.910 align:middle line:84%
+well, let's put it
+this way-- if you
+
+00:37:44.910 --> 00:37:46.500 align:middle line:84%
+have absolutely
+perfect data, you
+
+00:37:46.500 --> 00:37:49.110 align:middle line:84%
+will get the perfectly
+correct answer.
+
+00:37:49.110 --> 00:37:50.620 align:middle line:90%
+But it's not a good method.
+
+00:37:50.620 --> 00:37:53.970 align:middle line:84%
+And the reason is that it
+has a very high noise gain.
+
+00:37:53.970 --> 00:37:58.650 align:middle line:84%
+And this typical of quite
+a number of bad methods
+
+00:37:58.650 --> 00:38:02.730 align:middle line:84%
+that have found their way
+into machine vision, where
+
+00:38:02.730 --> 00:38:07.920 align:middle line:84%
+mathematically, they're
+right because you give them
+
+00:38:07.920 --> 00:38:11.880 align:middle line:84%
+the correct measurements, they
+give you the correct answer.
+
+00:38:11.880 --> 00:38:15.780 align:middle line:84%
+But they are not
+practically useful
+
+00:38:15.780 --> 00:38:18.525 align:middle line:84%
+because with a small
+error in the measurement,
+
+00:38:18.525 --> 00:38:19.900 align:middle line:84%
+you don't get the
+correct answer,
+
+00:38:19.900 --> 00:38:22.290 align:middle line:84%
+and you often get
+an answer that's
+
+00:38:22.290 --> 00:38:25.270 align:middle line:90%
+wrong in quite a large degree.
+
+00:38:25.270 --> 00:38:29.220 align:middle line:84%
+And so we need to do a
+little bit better than that.
+
+00:38:29.220 --> 00:38:33.250 align:middle line:84%
+But we can start
+with that as a basis.
+
+00:38:33.250 --> 00:38:35.310 align:middle line:84%
+So what are we really
+trying to minimize?
+
+00:38:35.310 --> 00:38:38.310 align:middle line:84%
+Well, as I mentioned,
+the key is the image.
+
+00:38:38.310 --> 00:38:39.995 align:middle line:84%
+This is where we make
+the measurements.
+
+00:38:39.995 --> 00:38:41.370 align:middle line:84%
+And when we make
+the measurement,
+
+00:38:41.370 --> 00:38:44.520 align:middle line:84%
+then we know that that
+point is known, but only
+
+00:38:44.520 --> 00:38:46.230 align:middle line:90%
+within a certain accuracy.
+
+00:38:46.230 --> 00:38:48.930 align:middle line:84%
+And for our edges,
+we were saying
+
+00:38:48.930 --> 00:38:51.600 align:middle line:84%
+that if you do really
+well, we can determine them
+
+00:38:51.600 --> 00:38:53.070 align:middle line:90%
+to 1/40 of a pixel.
+
+00:38:53.070 --> 00:38:56.790 align:middle line:84%
+But whatever it is,
+whatever that quantity is,
+
+00:38:56.790 --> 00:38:59.040 align:middle line:84%
+it's in the image
+that we are trying
+
+00:38:59.040 --> 00:39:03.720 align:middle line:84%
+to match things up,
+not some triple product
+
+00:39:03.720 --> 00:39:05.160 align:middle line:90%
+volume of something.
+
+00:39:05.160 --> 00:39:10.500 align:middle line:84%
+It's true that if everything is
+correct, that volume will be 0,
+
+00:39:10.500 --> 00:39:13.650 align:middle line:84%
+but it's not true
+that that itself
+
+00:39:13.650 --> 00:39:15.240 align:middle line:90%
+is a good measurement of error.
+
+00:39:15.240 --> 00:39:17.170 align:middle line:90%
+It is proportional to the error.
+
+00:39:17.170 --> 00:39:20.520 align:middle line:84%
+So if we figure out the
+proportionality factor,
+
+00:39:20.520 --> 00:39:22.320 align:middle line:90%
+we could use it.
+
+00:39:22.320 --> 00:39:24.930 align:middle line:84%
+Well, let's go a little
+bit further, and say,
+
+00:39:24.930 --> 00:39:27.150 align:middle line:84%
+so the measurements
+aren't perfect,
+
+00:39:27.150 --> 00:39:30.330 align:middle line:84%
+or our baseline and
+rotation aren't perfect.
+
+00:39:30.330 --> 00:39:32.560 align:middle line:84%
+And then those two
+things won't intersect.
+
+00:39:32.560 --> 00:39:34.900 align:middle line:90%
+So let's see how that works out.
+
+00:39:34.900 --> 00:39:36.690 align:middle line:90%
+So we have r l prime here.
+
+00:39:36.690 --> 00:39:39.430 align:middle line:90%
+
+
+00:39:39.430 --> 00:39:43.150 align:middle line:84%
+So here, the two rays are
+not intersecting anymore.
+
+00:39:43.150 --> 00:39:49.040 align:middle line:84%
+And this minimum separation,
+that's a measure of error,
+
+00:39:49.040 --> 00:39:51.740 align:middle line:84%
+so we could think
+about minimizing that.
+
+00:39:51.740 --> 00:39:54.880 align:middle line:84%
+So let's take that
+idea little further.
+
+00:39:54.880 --> 00:39:57.580 align:middle line:90%
+
+
+00:39:57.580 --> 00:40:00.970 align:middle line:90%
+So it's pretty easy to prove--
+
+00:40:00.970 --> 00:40:05.290 align:middle line:84%
+I won't bother-- that
+this minimum approach
+
+00:40:05.290 --> 00:40:10.730 align:middle line:84%
+has the property that it's
+right angles to both of these.
+
+00:40:10.730 --> 00:40:13.400 align:middle line:84%
+Because if it isn't, then
+you can move it closer
+
+00:40:13.400 --> 00:40:15.780 align:middle line:90%
+and get a smaller distance.
+
+00:40:15.780 --> 00:40:20.180 align:middle line:84%
+And so that means
+that this direction
+
+00:40:20.180 --> 00:40:24.020 align:middle line:84%
+is perpendicular to both
+of these two vectors.
+
+00:40:24.020 --> 00:40:26.720 align:middle line:84%
+So it's parallel to
+the cross product.
+
+00:40:26.720 --> 00:40:31.180 align:middle line:90%
+
+
+00:40:31.180 --> 00:40:35.275 align:middle line:84%
+And so I can draw an equation
+that goes around this loop.
+
+00:40:35.275 --> 00:40:38.760 align:middle line:90%
+
+
+00:40:38.760 --> 00:40:41.040 align:middle line:84%
+So I start over
+here, and then I go
+
+00:40:41.040 --> 00:40:42.700 align:middle line:90%
+around this, along this vector.
+
+00:40:42.700 --> 00:40:46.260 align:middle line:84%
+Now, I don't know how far I
+have to go because I've only
+
+00:40:46.260 --> 00:40:48.300 align:middle line:90%
+got the direction, remember.
+
+00:40:48.300 --> 00:40:53.080 align:middle line:84%
+And I'm going to then
+add to that a vector that
+
+00:40:53.080 --> 00:40:55.480 align:middle line:90%
+goes in this error direction.
+
+00:40:55.480 --> 00:41:00.550 align:middle line:90%
+
+
+00:41:00.550 --> 00:41:06.450 align:middle line:84%
+And that's going to be equal
+to going the other way, which
+
+00:41:06.450 --> 00:41:10.800 align:middle line:84%
+is b plus, and then coming
+out along the right way.
+
+00:41:10.800 --> 00:41:13.460 align:middle line:90%
+
+
+00:41:13.460 --> 00:41:16.850 align:middle line:84%
+So all I'm saying is if I add
+up the vectors on the left here,
+
+00:41:16.850 --> 00:41:18.980 align:middle line:84%
+then they must equal the
+vectors on the right.
+
+00:41:18.980 --> 00:41:20.730 align:middle line:84%
+Or I could have just
+gone around the loop,
+
+00:41:20.730 --> 00:41:24.080 align:middle line:90%
+and said the result is 0.
+
+00:41:24.080 --> 00:41:30.380 align:middle line:84%
+So that's an equation I'm
+interested in, partly because I
+
+00:41:30.380 --> 00:41:34.080 align:middle line:90%
+would like to make this small.
+
+00:41:34.080 --> 00:41:41.077 align:middle line:84%
+I would like those rays to
+intersect or almost intersect.
+
+00:41:41.077 --> 00:41:42.660 align:middle line:84%
+So there I have got
+a vector equation.
+
+00:41:42.660 --> 00:41:45.060 align:middle line:84%
+What do I do with
+vector equations?
+
+00:41:45.060 --> 00:41:48.480 align:middle line:84%
+Well, the appendix
+teaches you some tricks.
+
+00:41:48.480 --> 00:41:51.240 align:middle line:84%
+One of them is convert
+it to things we know
+
+00:41:51.240 --> 00:41:53.220 align:middle line:90%
+a lot about, scalar equations.
+
+00:41:53.220 --> 00:41:54.640 align:middle line:90%
+And how do you do that?
+
+00:41:54.640 --> 00:41:56.650 align:middle line:90%
+Well, you take dot products.
+
+00:41:56.650 --> 00:41:59.518 align:middle line:84%
+So we can turn this
+into a scalar equation.
+
+00:41:59.518 --> 00:42:01.060 align:middle line:84%
+And actually, it's
+a vector equation.
+
+00:42:01.060 --> 00:42:03.130 align:middle line:84%
+So it provides three
+different constraints.
+
+00:42:03.130 --> 00:42:06.380 align:middle line:84%
+So we should be able
+to do that three times,
+
+00:42:06.380 --> 00:42:09.030 align:middle line:84%
+and so take a dot product
+with three different things,
+
+00:42:09.030 --> 00:42:11.790 align:middle line:84%
+and get three scalar
+equations, which correspond
+
+00:42:11.790 --> 00:42:13.840 align:middle line:90%
+to that single vector equation.
+
+00:42:13.840 --> 00:42:16.770 align:middle line:84%
+Now, when we do that, we'd
+like to pick something
+
+00:42:16.770 --> 00:42:19.020 align:middle line:84%
+that makes a lot of
+these terms disappear,
+
+00:42:19.020 --> 00:42:20.620 align:middle line:90%
+to simplify the equation.
+
+00:42:20.620 --> 00:42:23.670 align:middle line:84%
+So we want to pick something
+that makes a lot of these terms
+
+00:42:23.670 --> 00:42:25.200 align:middle line:90%
+drop out.
+
+00:42:25.200 --> 00:42:29.670 align:middle line:84%
+And so for example, if we
+take a dot product with--
+
+00:42:29.670 --> 00:42:34.410 align:middle line:90%
+
+
+00:42:34.410 --> 00:42:35.860 align:middle line:90%
+why is this good?
+
+00:42:35.860 --> 00:42:40.477 align:middle line:84%
+Well, r l cross r r
+is perpendicular to r
+
+00:42:40.477 --> 00:42:42.390 align:middle line:90%
+l and perpendicular to r r.
+
+00:42:42.390 --> 00:42:47.120 align:middle line:84%
+So when you dot it with this
+term, that term goes away.
+
+00:42:47.120 --> 00:42:49.760 align:middle line:84%
+When you dot it
+with that term, it
+
+00:42:49.760 --> 00:42:53.600 align:middle line:84%
+goes away, because it's
+perpendicular to r r.
+
+00:42:53.600 --> 00:42:55.910 align:middle line:90%
+So that's a simple one.
+
+00:42:55.910 --> 00:43:10.770 align:middle line:84%
+And we get-- so the first
+and the last term drop out.
+
+00:43:10.770 --> 00:43:12.330 align:middle line:90%
+And we're left with this.
+
+00:43:12.330 --> 00:43:14.400 align:middle line:90%
+And this is nice.
+
+00:43:14.400 --> 00:43:15.870 align:middle line:90%
+It's sort of intuitive.
+
+00:43:15.870 --> 00:43:18.690 align:middle line:84%
+It's saying that gamma,
+which is measuring
+
+00:43:18.690 --> 00:43:21.870 align:middle line:84%
+the error, the gap
+between the two rays,
+
+00:43:21.870 --> 00:43:23.910 align:middle line:84%
+is proportional to
+the triple product.
+
+00:43:23.910 --> 00:43:26.020 align:middle line:84%
+And we know that when
+things work correctly,
+
+00:43:26.020 --> 00:43:29.460 align:middle line:84%
+the triple product is 0, and
+then we expect gamma to be 0.
+
+00:43:29.460 --> 00:43:36.510 align:middle line:84%
+So this is a way of calculating
+the discrepancy in the gap
+
+00:43:36.510 --> 00:43:37.800 align:middle line:90%
+there.
+
+00:43:37.800 --> 00:43:42.470 align:middle line:84%
+Then we can also use
+the same sort of idea.
+
+00:43:42.470 --> 00:43:44.720 align:middle line:84%
+Let's multiply by something
+that makes a lot of terms
+
+00:43:44.720 --> 00:43:48.500 align:middle line:84%
+go away, i.e.: it's
+perpendicular to some
+
+00:43:48.500 --> 00:43:49.860 align:middle line:90%
+of these things.
+
+00:43:49.860 --> 00:43:52.940 align:middle line:84%
+We've already taken
+care of r l cross r r.
+
+00:43:52.940 --> 00:43:56.780 align:middle line:90%
+
+
+00:43:56.780 --> 00:43:58.610 align:middle line:84%
+That knocks out the
+first and last term.
+
+00:43:58.610 --> 00:44:01.070 align:middle line:84%
+What if we try and knock
+out these two terms?
+
+00:44:01.070 --> 00:44:02.870 align:middle line:84%
+Well, that means we
+need to take a dot
+
+00:44:02.870 --> 00:44:04.880 align:middle line:84%
+product with the cross
+product of those.
+
+00:44:04.880 --> 00:44:16.480 align:middle line:90%
+
+
+00:44:16.480 --> 00:44:17.815 align:middle line:90%
+And that gives us--
+
+00:44:17.815 --> 00:44:32.600 align:middle line:90%
+
+
+00:44:32.600 --> 00:44:35.260 align:middle line:84%
+and so that's a way
+of calculating beta.
+
+00:44:35.260 --> 00:44:38.680 align:middle line:84%
+So that's going to
+allow us to determine
+
+00:44:38.680 --> 00:44:42.700 align:middle line:84%
+how far out along the ray we get
+to the intersection, or almost
+
+00:44:42.700 --> 00:44:43.630 align:middle line:90%
+intersection.
+
+00:44:43.630 --> 00:44:46.720 align:middle line:84%
+And similarly for alpha,
+that'll tell us how far
+
+00:44:46.720 --> 00:44:49.000 align:middle line:90%
+we are out along the other one.
+
+00:44:49.000 --> 00:44:56.290 align:middle line:84%
+And so this is the third of our
+dot products, and it gives us--
+
+00:44:56.290 --> 00:45:12.180 align:middle line:90%
+
+
+00:45:12.180 --> 00:45:17.140 align:middle line:84%
+so this allows us to calculate
+the three quantities, alpha,
+
+00:45:17.140 --> 00:45:19.080 align:middle line:90%
+beta, and gamma.
+
+00:45:19.080 --> 00:45:21.950 align:middle line:90%
+And they're important.
+
+00:45:21.950 --> 00:45:23.700 align:middle line:84%
+So first of all,
+gamma is the thing
+
+00:45:23.700 --> 00:45:26.280 align:middle line:90%
+we're trying to make small.
+
+00:45:26.280 --> 00:45:28.350 align:middle line:90%
+And then there's alpha and beta.
+
+00:45:28.350 --> 00:45:33.510 align:middle line:84%
+And they give us the
+three-dimensional position.
+
+00:45:33.510 --> 00:45:36.340 align:middle line:84%
+But there's another
+important point here,
+
+00:45:36.340 --> 00:45:40.440 align:middle line:84%
+which is, are these things
+positive or negative?
+
+00:45:40.440 --> 00:45:44.336 align:middle line:90%
+
+
+00:45:44.336 --> 00:45:52.170 align:middle line:84%
+Now, in the case
+of gamma, it just
+
+00:45:52.170 --> 00:45:57.150 align:middle line:84%
+means does the right ray go
+below or above the left ray?
+
+00:45:57.150 --> 00:46:00.570 align:middle line:90%
+So that's not that interesting.
+
+00:46:00.570 --> 00:46:02.040 align:middle line:90%
+We just want to make it small.
+
+00:46:02.040 --> 00:46:07.940 align:middle line:84%
+But for alpha and beta, being
+negative is a real problem.
+
+00:46:07.940 --> 00:46:11.990 align:middle line:84%
+See, we're dealing with
+equations for lines.
+
+00:46:11.990 --> 00:46:17.840 align:middle line:84%
+Well, they don't stop
+or start anywhere,
+
+00:46:17.840 --> 00:46:21.350 align:middle line:84%
+so we're actually looking
+at the intersection
+
+00:46:21.350 --> 00:46:24.900 align:middle line:84%
+or near intersection of not
+just these line segments,
+
+00:46:24.900 --> 00:46:26.600 align:middle line:90%
+but these two infinite lines.
+
+00:46:26.600 --> 00:46:30.590 align:middle line:84%
+And depending on the
+geometry, it may end up that--
+
+00:46:30.590 --> 00:46:33.200 align:middle line:84%
+suppose these are
+turned outward--
+
+00:46:33.200 --> 00:46:35.930 align:middle line:84%
+they're actually
+intersecting behind you.
+
+00:46:35.930 --> 00:46:39.350 align:middle line:84%
+And so mathematically,
+you get a negative alpha
+
+00:46:39.350 --> 00:46:41.330 align:middle line:90%
+and a negative beta.
+
+00:46:41.330 --> 00:46:44.540 align:middle line:84%
+And then you have to
+decide if that's physically
+
+00:46:44.540 --> 00:46:46.310 align:middle line:90%
+reasonable in your case.
+
+00:46:46.310 --> 00:46:48.500 align:middle line:84%
+It typically won't
+be because it means
+
+00:46:48.500 --> 00:46:51.200 align:middle line:84%
+that you're imaging
+something behind the camera.
+
+00:46:51.200 --> 00:46:52.385 align:middle line:90%
+So remember the formula--
+
+00:46:52.385 --> 00:46:55.040 align:middle line:90%
+
+
+00:46:55.040 --> 00:46:56.900 align:middle line:90%
+big X over big Z--
+
+00:46:56.900 --> 00:46:59.510 align:middle line:84%
+if you make big X and
+big Z both negative,
+
+00:46:59.510 --> 00:47:03.350 align:middle line:84%
+you still get some result.
+But what does it mean?
+
+00:47:03.350 --> 00:47:06.380 align:middle line:84%
+You typically don't image
+stuff that's behind you.
+
+00:47:06.380 --> 00:47:13.820 align:middle line:84%
+So we typically check
+whether in the solution,
+
+00:47:13.820 --> 00:47:15.800 align:middle line:84%
+alpha and beta are
+greater than 0.
+
+00:47:15.800 --> 00:47:17.720 align:middle line:84%
+And remember, I said
+that there could
+
+00:47:17.720 --> 00:47:19.590 align:middle line:90%
+be as many as 20 solutions.
+
+00:47:19.590 --> 00:47:23.510 align:middle line:84%
+Well, one way to throw out most
+of them is to calculate this.
+
+00:47:23.510 --> 00:47:27.770 align:middle line:84%
+And a whole bunch of them will
+have negative values for alpha,
+
+00:47:27.770 --> 00:47:30.390 align:middle line:84%
+or negative values
+for beta, or both.
+
+00:47:30.390 --> 00:47:35.150 align:middle line:84%
+And so yes, in the
+mathematical sense
+
+00:47:35.150 --> 00:47:38.180 align:middle line:84%
+those equations have
+up to 20 solutions,
+
+00:47:38.180 --> 00:47:41.910 align:middle line:84%
+but some of the 20 solutions
+won't make physical sense.
+
+00:47:41.910 --> 00:47:44.060 align:middle line:84%
+And so you can
+just discard them.
+
+00:47:44.060 --> 00:47:51.580 align:middle line:90%
+
+
+00:47:51.580 --> 00:47:53.140 align:middle line:90%
+So we've got gamma.
+
+00:47:53.140 --> 00:47:58.370 align:middle line:84%
+Oh, I guess we haven't
+got the actual distance.
+
+00:47:58.370 --> 00:48:00.420 align:middle line:90%
+Gamma is just the multiplier.
+
+00:48:00.420 --> 00:48:03.950 align:middle line:84%
+So the actual error
+distance, d, is gamma--
+
+00:48:03.950 --> 00:48:09.920 align:middle line:90%
+
+
+00:48:09.920 --> 00:48:12.870 align:middle line:84%
+but we keep on coming back
+to that same triple product.
+
+00:48:12.870 --> 00:48:16.010 align:middle line:90%
+That's the key to everything.
+
+00:48:16.010 --> 00:48:22.940 align:middle line:90%
+
+
+00:48:22.940 --> 00:48:29.270 align:middle line:84%
+Now, what we'd like to do is
+have a closed form solution,
+
+00:48:29.270 --> 00:48:33.140 align:middle line:84%
+where we give five
+correspondences,
+
+00:48:33.140 --> 00:48:37.790 align:middle line:84%
+and we end up with
+five equations saying
+
+00:48:37.790 --> 00:48:41.700 align:middle line:90%
+gamma equals 0, and solve them.
+
+00:48:41.700 --> 00:48:45.240 align:middle line:84%
+But unfortunately,
+they're second order.
+
+00:48:45.240 --> 00:48:51.620 align:middle line:84%
+So we've got five quadratics,
+and so far, nobody's
+
+00:48:51.620 --> 00:48:55.580 align:middle line:84%
+come up with a
+closed form solution.
+
+00:48:55.580 --> 00:49:00.170 align:middle line:84%
+And there probably
+isn't one because you
+
+00:49:00.170 --> 00:49:04.760 align:middle line:84%
+can, somewhat painfully,
+reduce those five equations
+
+00:49:04.760 --> 00:49:08.720 align:middle line:84%
+to a single fifth-order
+equation, a quintic.
+
+00:49:08.720 --> 00:49:12.260 align:middle line:84%
+And we know that
+quintics don't have
+
+00:49:12.260 --> 00:49:14.370 align:middle line:84%
+solutions in terms
+of multiplication,
+
+00:49:14.370 --> 00:49:16.410 align:middle line:84%
+and addition, division,
+and square roots.
+
+00:49:16.410 --> 00:49:21.800 align:middle line:84%
+So now, of course, from a
+number-crunching point of view,
+
+00:49:21.800 --> 00:49:22.352 align:middle line:90%
+who cares?
+
+00:49:22.352 --> 00:49:23.810 align:middle line:84%
+If you have a
+fifth-order equation,
+
+00:49:23.810 --> 00:49:25.760 align:middle line:90%
+you can find its roots.
+
+00:49:25.760 --> 00:49:29.990 align:middle line:84%
+But in the strict way of
+saying, is there a closed form
+
+00:49:29.990 --> 00:49:32.090 align:middle line:90%
+solution, probably not.
+
+00:49:32.090 --> 00:49:37.830 align:middle line:84%
+Although I haven't seen a paper
+making a clean proof of that.
+
+00:49:37.830 --> 00:49:39.870 align:middle line:90%
+So what do we do?
+
+00:49:39.870 --> 00:49:44.870 align:middle line:84%
+Well, we know that we
+would like to minimize
+
+00:49:44.870 --> 00:49:48.350 align:middle line:84%
+the error in the image, not
+this error out in the world.
+
+00:49:48.350 --> 00:49:50.240 align:middle line:84%
+You can imagine that
+this could get huge.
+
+00:49:50.240 --> 00:49:55.400 align:middle line:84%
+For example, if there's some
+object that's very far away,
+
+00:49:55.400 --> 00:50:00.710 align:middle line:84%
+then that gap obviously
+gets large, even
+
+00:50:00.710 --> 00:50:02.900 align:middle line:84%
+for a small error
+in image position.
+
+00:50:02.900 --> 00:50:08.210 align:middle line:84%
+So this d, this quantity, is
+not the one we want to minimize.
+
+00:50:08.210 --> 00:50:10.050 align:middle line:90%
+But it's proportional to it.
+
+00:50:10.050 --> 00:50:14.990 align:middle line:84%
+And if the image position is
+correct, then d will be 0,
+
+00:50:14.990 --> 00:50:16.140 align:middle line:90%
+and vice versa.
+
+00:50:16.140 --> 00:50:18.680 align:middle line:84%
+So they're related, and
+we can take care of that
+
+00:50:18.680 --> 00:50:20.135 align:middle line:90%
+just by some weighting factor.
+
+00:50:20.135 --> 00:50:35.700 align:middle line:90%
+
+
+00:50:35.700 --> 00:50:38.940 align:middle line:84%
+So triple product, and
+we're going to add it up.
+
+00:50:38.940 --> 00:50:42.510 align:middle line:84%
+We're going to square it because
+it could have different signs.
+
+00:50:42.510 --> 00:50:44.760 align:middle line:84%
+So we're going to minimize
+sum of squared error.
+
+00:50:44.760 --> 00:50:46.260 align:middle line:90%
+And we're going to--
+
+00:50:46.260 --> 00:50:47.790 align:middle line:90%
+so what's that weighting factor?
+
+00:50:47.790 --> 00:50:50.220 align:middle line:84%
+Well, the weighting factor
+is the conversion factor
+
+00:50:50.220 --> 00:50:55.260 align:middle line:84%
+from an error out here
+to an error in the image.
+
+00:50:55.260 --> 00:50:57.540 align:middle line:84%
+And if I know these
+distances, I can figure out
+
+00:50:57.540 --> 00:51:00.840 align:middle line:90%
+what that weighting factor is.
+
+00:51:00.840 --> 00:51:02.970 align:middle line:84%
+However, the formula
+for it is a mess,
+
+00:51:02.970 --> 00:51:05.850 align:middle line:90%
+so I'll just not give it to you.
+
+00:51:05.850 --> 00:51:08.980 align:middle line:84%
+It's in the paper if
+you really want it.
+
+00:51:08.980 --> 00:51:10.480 align:middle line:90%
+And then I solve this problem.
+
+00:51:10.480 --> 00:51:13.200 align:middle line:84%
+So the problem here is,
+minimize this with respect
+
+00:51:13.200 --> 00:51:19.545 align:middle line:84%
+to b and the rotation,
+and subject to--
+
+00:51:19.545 --> 00:51:25.020 align:middle line:90%
+
+
+00:51:25.020 --> 00:51:28.800 align:middle line:84%
+so unfortunately, it's not
+an unconstrained optimization
+
+00:51:28.800 --> 00:51:30.710 align:middle line:90%
+problem.
+
+00:51:30.710 --> 00:51:36.580 align:middle line:84%
+Now, how do I actually do this,
+because this weight depends
+
+00:51:36.580 --> 00:51:37.550 align:middle line:90%
+on the solution.
+
+00:51:37.550 --> 00:51:42.020 align:middle line:84%
+So I'm going to do
+this iteratively.
+
+00:51:42.020 --> 00:51:44.410 align:middle line:84%
+So basically, that
+conversion factor
+
+00:51:44.410 --> 00:51:46.930 align:middle line:84%
+between error in the world
+and error in the image
+
+00:51:46.930 --> 00:51:48.830 align:middle line:90%
+changes with my solution.
+
+00:51:48.830 --> 00:51:54.220 align:middle line:84%
+And so I will use this
+particular set of weighting
+
+00:51:54.220 --> 00:51:57.880 align:middle line:84%
+factors, and solve
+this problem, and then
+
+00:51:57.880 --> 00:52:01.210 align:middle line:84%
+recompute the weighting
+factors, and solve that problem.
+
+00:52:01.210 --> 00:52:07.960 align:middle line:84%
+And fortunately, in most cases,
+it converges very quickly.
+
+00:52:07.960 --> 00:52:12.790 align:middle line:84%
+And that makes the
+whole thing feasible.
+
+00:52:12.790 --> 00:52:16.900 align:middle line:84%
+Without that, it's
+just intractable.
+
+00:52:16.900 --> 00:52:24.530 align:middle line:84%
+Yeah, what is-- oh, sorry,
+it's my way of saying rotation,
+
+00:52:24.530 --> 00:52:28.430 align:middle line:84%
+without specifying that it's
+a rotation vector or rotation
+
+00:52:28.430 --> 00:52:29.420 align:middle line:90%
+matrix.
+
+00:52:29.420 --> 00:52:35.330 align:middle line:84%
+So it's r parenthesis,
+dot, dot, dot.
+
+00:52:35.330 --> 00:52:39.200 align:middle line:84%
+So this is a square
+of a triple product.
+
+00:52:39.200 --> 00:52:43.910 align:middle line:90%
+
+
+00:52:43.910 --> 00:52:46.040 align:middle line:84%
+And of course, we can
+expand the triple product
+
+00:52:46.040 --> 00:52:48.390 align:middle line:90%
+in many different ways.
+
+00:52:48.390 --> 00:52:53.090 align:middle line:84%
+For example, let me
+expand it some other way
+
+00:52:53.090 --> 00:52:55.490 align:middle line:90%
+that's more useful.
+
+00:52:55.490 --> 00:53:04.260 align:middle line:90%
+
+
+00:53:04.260 --> 00:53:09.180 align:middle line:84%
+And now, we get to
+quaternions because we're
+
+00:53:09.180 --> 00:53:11.940 align:middle line:84%
+dealing with this
+quantity, which
+
+00:53:11.940 --> 00:53:14.760 align:middle line:84%
+is being rotated from the
+left coordinate system
+
+00:53:14.760 --> 00:53:16.570 align:middle line:84%
+into the right
+coordinate system.
+
+00:53:16.570 --> 00:53:19.620 align:middle line:90%
+And so we can introduce--
+
+00:53:19.620 --> 00:53:31.470 align:middle line:90%
+
+
+00:53:31.470 --> 00:53:34.920 align:middle line:84%
+so if r l is the thing
+that I'm actually
+
+00:53:34.920 --> 00:53:37.813 align:middle line:84%
+measuring in the left
+coordinate system,
+
+00:53:37.813 --> 00:53:39.480 align:middle line:84%
+since everything over
+there is expressed
+
+00:53:39.480 --> 00:53:41.165 align:middle line:84%
+in the right
+coordinate system, I
+
+00:53:41.165 --> 00:53:43.290 align:middle line:84%
+have to rotate it into the
+right coordinate system.
+
+00:53:43.290 --> 00:53:47.260 align:middle line:84%
+And I can do that
+using quaternions.
+
+00:53:47.260 --> 00:53:52.390 align:middle line:84%
+So let's call this triple
+product t for convenience.
+
+00:53:52.390 --> 00:53:57.270 align:middle line:90%
+
+
+00:53:57.270 --> 00:54:07.750 align:middle line:84%
+And so I'm going now from
+vectors to quaternions,
+
+00:54:07.750 --> 00:54:11.410 align:middle line:84%
+but these are quaternions
+with the special property
+
+00:54:11.410 --> 00:54:17.110 align:middle line:90%
+that they have zero scalar part.
+
+00:54:17.110 --> 00:54:20.290 align:middle line:90%
+
+
+00:54:20.290 --> 00:54:32.240 align:middle line:84%
+So remember that if I have
+two quaternions that represent
+
+00:54:32.240 --> 00:54:35.750 align:middle line:84%
+vectors, the formula for
+multiplication simplifies.
+
+00:54:35.750 --> 00:54:40.020 align:middle line:84%
+It's just the dot product
+and the cross product
+
+00:54:40.020 --> 00:54:45.180 align:middle line:84%
+So then one of the lemmas
+we stated without proof
+
+00:54:45.180 --> 00:54:50.160 align:middle line:84%
+was a way of moving one of these
+multipliers to the other side
+
+00:54:50.160 --> 00:54:51.480 align:middle line:90%
+by taking its conjugate.
+
+00:54:51.480 --> 00:54:59.860 align:middle line:90%
+
+
+00:54:59.860 --> 00:55:01.360 align:middle line:84%
+And the next thing
+I'm going to do
+
+00:55:01.360 --> 00:55:09.140 align:middle line:84%
+is define a new quantity,
+for convenience,
+
+00:55:09.140 --> 00:55:11.800 align:middle line:84%
+which is the product of the
+baseline and the rotation.
+
+00:55:11.800 --> 00:55:18.940 align:middle line:84%
+It sounds really weird, but
+this is a very useful quantity.
+
+00:55:18.940 --> 00:55:21.600 align:middle line:84%
+So I take a quaternion
+representing the baseline,
+
+00:55:21.600 --> 00:55:24.220 align:middle line:90%
+and why do I do this?
+
+00:55:24.220 --> 00:55:28.740 align:middle line:84%
+Well, because it simplifies
+it and makes it symmetric.
+
+00:55:28.740 --> 00:55:30.750 align:middle line:84%
+Yeah, I guess I'm
+mixing notations here.
+
+00:55:30.750 --> 00:55:41.550 align:middle line:84%
+I'm sorry, so this is actually
+r l, and similarly here.
+
+00:55:41.550 --> 00:55:43.380 align:middle line:84%
+It was coming from
+two different papers
+
+00:55:43.380 --> 00:55:44.745 align:middle line:90%
+which use different notation.
+
+00:55:44.745 --> 00:55:49.050 align:middle line:90%
+
+
+00:55:49.050 --> 00:55:51.670 align:middle line:90%
+So what's my job?
+
+00:55:51.670 --> 00:56:00.820 align:middle line:84%
+My job is to find the
+baseline and to find d.
+
+00:56:00.820 --> 00:56:02.930 align:middle line:90%
+And why is that enough?
+
+00:56:02.930 --> 00:56:07.240 align:middle line:84%
+Well, because if I
+find d, then I'm done.
+
+00:56:07.240 --> 00:56:11.000 align:middle line:84%
+I can recover-- so
+when I'm all done,
+
+00:56:11.000 --> 00:56:14.080 align:middle line:90%
+I can recover b by doing this.
+
+00:56:14.080 --> 00:56:32.050 align:middle line:90%
+
+
+00:56:32.050 --> 00:56:36.210 align:middle line:84%
+So when I'm done, I just
+multiply d by q star.
+
+00:56:36.210 --> 00:56:40.770 align:middle line:84%
+And that's equivalent
+to this expression.
+
+00:56:40.770 --> 00:56:44.220 align:middle line:84%
+And then, of
+course, q and q star
+
+00:56:44.220 --> 00:56:49.080 align:middle line:84%
+is this quaternion identity
+with zero vector part.
+
+00:56:49.080 --> 00:56:51.750 align:middle line:84%
+And b times the
+identity is just b.
+
+00:56:51.750 --> 00:56:56.970 align:middle line:84%
+So I have replaced
+the problem of finding
+
+00:56:56.970 --> 00:56:59.760 align:middle line:84%
+b and q with the problem
+of finding d and q.
+
+00:56:59.760 --> 00:57:04.820 align:middle line:90%
+
+
+00:57:04.820 --> 00:57:05.910 align:middle line:90%
+That doesn't sound right.
+
+00:57:05.910 --> 00:57:10.400 align:middle line:84%
+Because those quaternions
+have lots of components.
+
+00:57:10.400 --> 00:57:15.850 align:middle line:84%
+So b has four components
+and q has four components.
+
+00:57:15.850 --> 00:57:21.180 align:middle line:84%
+So it sounds like we've
+got eight unknowns.
+
+00:57:21.180 --> 00:57:24.420 align:middle line:84%
+And we know that the whole
+problem's constrained
+
+00:57:24.420 --> 00:57:26.080 align:middle line:90%
+by 5 degrees of freedom.
+
+00:57:26.080 --> 00:57:29.410 align:middle line:90%
+So what's going on?
+
+00:57:29.410 --> 00:57:33.050 align:middle line:84%
+Well, there are
+some constraints.
+
+00:57:33.050 --> 00:57:35.480 align:middle line:84%
+For example, we know the
+baseline is a unit vector.
+
+00:57:35.480 --> 00:57:45.800 align:middle line:90%
+
+
+00:57:45.800 --> 00:57:51.760 align:middle line:84%
+And it turns out we can
+constrain d to be 1.
+
+00:57:51.760 --> 00:57:54.590 align:middle line:90%
+And we can show--
+
+00:57:54.590 --> 00:57:56.980 align:middle line:84%
+we're not going
+to do that, but--
+
+00:57:56.980 --> 00:58:04.420 align:middle line:84%
+that these are
+perpendicular to each other.
+
+00:58:04.420 --> 00:58:06.315 align:middle line:90%
+That's fairly easy to show.
+
+00:58:06.315 --> 00:58:10.500 align:middle line:90%
+
+
+00:58:10.500 --> 00:58:14.040 align:middle line:84%
+Oh, well, this is
+really the same.
+
+00:58:14.040 --> 00:58:18.153 align:middle line:90%
+Forget that [INAUDIBLE].
+
+00:58:18.153 --> 00:58:20.070 align:middle line:84%
+So we've got that
+constraint, that constraint,
+
+00:58:20.070 --> 00:58:21.910 align:middle line:90%
+and that constraint.
+
+00:58:21.910 --> 00:58:23.820 align:middle line:90%
+So now the counting is right.
+
+00:58:23.820 --> 00:58:29.160 align:middle line:84%
+We've got eight quantities,
+eight variables,
+
+00:58:29.160 --> 00:58:34.580 align:middle line:90%
+and we have three constraints.
+
+00:58:34.580 --> 00:58:38.370 align:middle line:84%
+So there are only 5
+degrees of freedom.
+
+00:58:38.370 --> 00:58:43.920 align:middle line:84%
+But it does make it much worse
+than absolute orientation,
+
+00:58:43.920 --> 00:58:46.230 align:middle line:84%
+where the only
+constraint we had was
+
+00:58:46.230 --> 00:58:50.460 align:middle line:84%
+that q be a unit vector, which
+was very easy to implement.
+
+00:58:50.460 --> 00:58:58.300 align:middle line:84%
+Here now, we've got three
+quantities, three constraints.
+
+00:58:58.300 --> 00:59:03.770 align:middle line:84%
+There's some interesting
+symmetries here
+
+00:59:03.770 --> 00:59:06.920 align:middle line:84%
+that I want to just
+briefly talk about,
+
+00:59:06.920 --> 00:59:11.120 align:middle line:84%
+including the strange thing
+that you can replace--
+
+00:59:11.120 --> 00:59:14.420 align:middle line:84%
+you can interchange the
+left and right coordinates,
+
+00:59:14.420 --> 00:59:17.000 align:middle line:84%
+the left and right
+ray directions,
+
+00:59:17.000 --> 00:59:19.410 align:middle line:90%
+which doesn't make any sense.
+
+00:59:19.410 --> 00:59:20.340 align:middle line:90%
+How can that be?
+
+00:59:20.340 --> 00:59:22.460 align:middle line:84%
+It's like somebody
+screwed up and gave you
+
+00:59:22.460 --> 00:59:25.330 align:middle line:84%
+the data for the left eye and
+switched it to the right eye.
+
+00:59:25.330 --> 00:59:25.830 align:middle line:90%
+Yeah.
+
+00:59:25.830 --> 00:59:29.100 align:middle line:90%
+
+
+00:59:29.100 --> 00:59:34.170 align:middle line:84%
+Well, I'm not going to say
+how to calculate the weight.
+
+00:59:34.170 --> 00:59:36.780 align:middle line:90%
+Unfortunately, it's non-trivial.
+
+00:59:36.780 --> 00:59:38.380 align:middle line:90%
+So again, what is the weight?
+
+00:59:38.380 --> 00:59:41.100 align:middle line:84%
+The weight is the
+relationship between the error
+
+00:59:41.100 --> 00:59:43.590 align:middle line:84%
+in 3 space where the
+two rays intersect
+
+00:59:43.590 --> 00:59:45.840 align:middle line:90%
+and the error in image position.
+
+00:59:45.840 --> 00:59:48.120 align:middle line:84%
+And we can obviously
+calculate it
+
+00:59:48.120 --> 00:59:52.150 align:middle line:84%
+based on the rays and
+all of those things.
+
+00:59:52.150 --> 00:59:56.413 align:middle line:84%
+But it's a slightly
+complicated formula.
+
+00:59:56.413 --> 00:59:58.080 align:middle line:84%
+But the only important
+thing to remember
+
+00:59:58.080 --> 01:00:01.570 align:middle line:84%
+is that we have to
+adjust the weight.
+
+01:00:01.570 --> 01:00:06.420 align:middle line:84%
+So we do this calculation, we
+get an estimate of baseline
+
+01:00:06.420 --> 01:00:09.090 align:middle line:90%
+and b and d.
+
+01:00:09.090 --> 01:00:13.410 align:middle line:84%
+And based on that, we
+recalculate the weights.
+
+01:00:13.410 --> 01:00:16.860 align:middle line:84%
+Because depending
+on the orientation,
+
+01:00:16.860 --> 01:00:20.130 align:middle line:84%
+the relationship between error
+in 3D and area in the image
+
+01:00:20.130 --> 01:00:21.510 align:middle line:90%
+will change--
+
+01:00:21.510 --> 01:00:24.100 align:middle line:90%
+hopefully not a lot.
+
+01:00:24.100 --> 01:00:28.640 align:middle line:84%
+And so this is, obviously,
+then dependent on having
+
+01:00:28.640 --> 01:00:30.990 align:middle line:90%
+a good first guess.
+
+01:00:30.990 --> 01:00:34.110 align:middle line:84%
+And so we'll have to talk about
+that because that's always
+
+01:00:34.110 --> 01:00:36.300 align:middle line:84%
+a handicap if your
+iterative algorithm
+
+01:00:36.300 --> 01:00:37.960 align:middle line:90%
+needs a good first guess.
+
+01:00:37.960 --> 01:00:41.490 align:middle line:84%
+So we have a good first guess,
+we calculate the dot weights
+
+01:00:41.490 --> 01:00:42.960 align:middle line:90%
+based on that.
+
+01:00:42.960 --> 01:00:46.140 align:middle line:84%
+We solve this
+optimization problem.
+
+01:00:46.140 --> 01:00:50.220 align:middle line:84%
+We go back, recalculate
+the weights, do it again.
+
+01:00:50.220 --> 01:00:54.400 align:middle line:84%
+And typically, we don't have
+to do it too many times.
+
+01:00:54.400 --> 01:00:57.030 align:middle line:84%
+So what's this about
+interchanging left and right?
+
+01:00:57.030 --> 01:01:02.260 align:middle line:84%
+Well, it has to do with the
+idea that we're intersecting
+
+01:01:02.260 --> 01:01:04.070 align:middle line:90%
+lines, not line segments.
+
+01:01:04.070 --> 01:01:08.440 align:middle line:84%
+So when you interchange
+the left and right rays--
+
+01:01:08.440 --> 01:01:13.640 align:middle line:84%
+so here's our left and
+right ray drawn correctly--
+
+01:01:13.640 --> 01:01:15.760 align:middle line:84%
+and now suppose
+that somebody says,
+
+01:01:15.760 --> 01:01:19.180 align:middle line:84%
+actually, I've
+mixed up the data,
+
+01:01:19.180 --> 01:01:24.040 align:middle line:84%
+and I'm giving you that ray
+for the right eye and that ray
+
+01:01:24.040 --> 01:01:26.390 align:middle line:90%
+for the left eye.
+
+01:01:26.390 --> 01:01:32.090 align:middle line:84%
+Oh, they intersect-- if these
+intersect, these intersect.
+
+01:01:32.090 --> 01:01:36.680 align:middle line:84%
+So that happens to
+be behind the camera,
+
+01:01:36.680 --> 01:01:40.610 align:middle line:84%
+and so you would
+calculate alpha and beta
+
+01:01:40.610 --> 01:01:44.840 align:middle line:84%
+and say they're negative,
+so this is not right.
+
+01:01:44.840 --> 01:01:49.940 align:middle line:84%
+But there are several
+symmetries like this
+
+01:01:49.940 --> 01:01:53.510 align:middle line:84%
+which can be useful in
+the numerical calculation.
+
+01:01:53.510 --> 01:02:00.490 align:middle line:84%
+And so the triple product we're
+interested in is this thing.
+
+01:02:00.490 --> 01:02:02.990 align:middle line:90%
+Hopefully, you got it there.
+
+01:02:02.990 --> 01:02:14.460 align:middle line:84%
+And surprisingly, it's
+also that, where we've
+
+01:02:14.460 --> 01:02:17.360 align:middle line:90%
+interchanged the q and it.
+
+01:02:17.360 --> 01:02:20.910 align:middle line:84%
+It's sort of like interchanging
+rotation and translation.
+
+01:02:20.910 --> 01:02:24.250 align:middle line:90%
+That seems pretty weird.
+
+01:02:24.250 --> 01:02:27.330 align:middle line:84%
+And if you don't believe
+it, you can expand it out
+
+01:02:27.330 --> 01:02:30.990 align:middle line:90%
+in terms of components.
+
+01:02:30.990 --> 01:02:33.660 align:middle line:84%
+This is an expression
+in terms of quaternions,
+
+01:02:33.660 --> 01:02:40.270 align:middle line:84%
+but we can rewrite it in
+terms of the components
+
+01:02:40.270 --> 01:02:42.550 align:middle line:84%
+of the quaternions, which
+of course are these vectors.
+
+01:02:42.550 --> 01:02:45.810 align:middle line:90%
+
+
+01:02:45.810 --> 01:02:48.720 align:middle line:84%
+And then you'll see that
+it's perfectly symmetric.
+
+01:02:48.720 --> 01:03:04.580 align:middle line:90%
+
+
+01:03:04.580 --> 01:03:07.760 align:middle line:84%
+So if you look at this, you
+will see a number of symmetries.
+
+01:03:07.760 --> 01:03:12.890 align:middle line:84%
+One of them is
+between r l and r r.
+
+01:03:12.890 --> 01:03:16.550 align:middle line:84%
+If I interchange left and
+right, nothing changes.
+
+01:03:16.550 --> 01:03:19.430 align:middle line:84%
+And the other one
+is if I interchange
+
+01:03:19.430 --> 01:03:22.820 align:middle line:84%
+the rotation and the
+translation, d and q
+
+01:03:22.820 --> 01:03:26.970 align:middle line:90%
+appear symmetrically everywhere.
+
+01:03:26.970 --> 01:03:31.350 align:middle line:90%
+And why is this of interest?
+
+01:03:31.350 --> 01:03:33.480 align:middle line:84%
+One reason is that it
+means that if you're
+
+01:03:33.480 --> 01:03:36.960 align:middle line:84%
+searching the space
+of possible solutions,
+
+01:03:36.960 --> 01:03:39.270 align:middle line:84%
+and you have an
+approximate solution,
+
+01:03:39.270 --> 01:03:42.600 align:middle line:84%
+you can immediately generate
+other approximate solutions
+
+01:03:42.600 --> 01:03:44.970 align:middle line:90%
+by making use of this symmetry.
+
+01:03:44.970 --> 01:03:52.970 align:middle line:84%
+So altogether, I think there are
+eight, the symmetry of eight--
+
+01:03:52.970 --> 01:03:55.340 align:middle line:84%
+I think there's a
+symmetry of eight,
+
+01:03:55.340 --> 01:03:59.690 align:middle line:84%
+so that you will find
+your solution more
+
+01:03:59.690 --> 01:04:03.650 align:middle line:84%
+quickly because everything
+you've worked out
+
+01:04:03.650 --> 01:04:09.130 align:middle line:84%
+has eight different
+interpretations.
+
+01:04:09.130 --> 01:04:16.370 align:middle line:84%
+And so by the way, that
+means if this is a solution,
+
+01:04:16.370 --> 01:04:20.300 align:middle line:84%
+we know, of course,
+that this is a solution.
+
+01:04:20.300 --> 01:04:28.530 align:middle line:84%
+Because minus q represents
+the same rotation as q,
+
+01:04:28.530 --> 01:04:30.660 align:middle line:90%
+so that's not useful to us.
+
+01:04:30.660 --> 01:04:36.580 align:middle line:84%
+But out of the formulas, you're
+going to get those as well.
+
+01:04:36.580 --> 01:04:46.210 align:middle line:84%
+Then this is a solution
+and this is a solution.
+
+01:04:46.210 --> 01:04:48.730 align:middle line:90%
+
+
+01:04:48.730 --> 01:04:51.600 align:middle line:84%
+So this gives us a
+factor of 2 factor of 2--
+
+01:04:51.600 --> 01:04:54.470 align:middle line:90%
+
+
+01:04:54.470 --> 01:04:56.810 align:middle line:84%
+I guess that's where
+the 8 comes from.
+
+01:04:56.810 --> 01:04:59.750 align:middle line:84%
+So when you solve
+this numerically,
+
+01:04:59.750 --> 01:05:04.010 align:middle line:84%
+you may find that there
+are up to eight solutions.
+
+01:05:04.010 --> 01:05:07.320 align:middle line:90%
+
+
+01:05:07.320 --> 01:05:10.980 align:middle line:84%
+Now on Stellar,
+there are two papers
+
+01:05:10.980 --> 01:05:13.590 align:middle line:90%
+that describe this process.
+
+01:05:13.590 --> 01:05:17.700 align:middle line:84%
+And it's kind of annoying
+that it's this messy.
+
+01:05:17.700 --> 01:05:20.010 align:middle line:84%
+It would have been wonderful
+if someone had figured
+
+01:05:20.010 --> 01:05:22.680 align:middle line:90%
+out a closed form solution.
+
+01:05:22.680 --> 01:05:26.580 align:middle line:84%
+I have to admit that I
+don't think there is one.
+
+01:05:26.580 --> 01:05:30.520 align:middle line:90%
+I'm fairly convinced.
+
+01:05:30.520 --> 01:05:35.470 align:middle line:84%
+And so we're stuck with this
+kind of numerical calculation.
+
+01:05:35.470 --> 01:05:37.310 align:middle line:84%
+So how do you actually
+implement this?
+
+01:05:37.310 --> 01:05:40.795 align:middle line:84%
+Well, one approach
+is to assume you
+
+01:05:40.795 --> 01:05:42.490 align:middle line:90%
+know one of these two unknowns.
+
+01:05:42.490 --> 01:05:51.600 align:middle line:90%
+
+
+01:05:51.600 --> 01:05:56.730 align:middle line:84%
+It turns out if you fix one
+of them, then instead of being
+
+01:05:56.730 --> 01:05:58.950 align:middle line:90%
+quadratic, it's linear.
+
+01:05:58.950 --> 01:06:05.670 align:middle line:84%
+There's a simple least squares
+solution, closed form solution.
+
+01:06:05.670 --> 01:06:10.860 align:middle line:84%
+And then assume
+that d is known--
+
+01:06:10.860 --> 01:06:12.870 align:middle line:90%
+you just calculated it--
+
+01:06:12.870 --> 01:06:14.490 align:middle line:90%
+and solve for q.
+
+01:06:14.490 --> 01:06:18.060 align:middle line:84%
+And it's symmetric, so you
+would expect this to also
+
+01:06:18.060 --> 01:06:19.775 align:middle line:90%
+be a simple least squares.
+
+01:06:19.775 --> 01:06:22.830 align:middle line:90%
+
+
+01:06:22.830 --> 01:06:25.560 align:middle line:84%
+And then of course, you'll
+have to do this again
+
+01:06:25.560 --> 01:06:28.620 align:middle line:90%
+because now q has changed.
+
+01:06:28.620 --> 01:06:33.693 align:middle line:84%
+And giving a recipe like
+this doesn't prove at all
+
+01:06:33.693 --> 01:06:34.860 align:middle line:90%
+that it's going to converge.
+
+01:06:34.860 --> 01:06:36.720 align:middle line:90%
+But it does.
+
+01:06:36.720 --> 01:06:39.030 align:middle line:84%
+And I'm not going to
+prove that it does.
+
+01:06:39.030 --> 01:06:49.710 align:middle line:84%
+So that's a very heuristic,
+very simple method that works.
+
+01:06:49.710 --> 01:06:55.890 align:middle line:84%
+You can do better by using some
+nonlinear optimization package.
+
+01:06:55.890 --> 01:07:08.080 align:middle line:84%
+And a popular one is this one,
+mostly because there are free
+
+01:07:08.080 --> 01:07:11.980 align:middle line:84%
+implementations, freely
+available on the web.
+
+01:07:11.980 --> 01:07:15.390 align:middle line:90%
+
+
+01:07:15.390 --> 01:07:21.630 align:middle line:84%
+And I briefly had a roommate
+when I started, Marquardt,
+
+01:07:21.630 --> 01:07:23.610 align:middle line:84%
+and we had an
+interesting adventure
+
+01:07:23.610 --> 01:07:26.640 align:middle line:84%
+where I drove him across
+the border to Botswana
+
+01:07:26.640 --> 01:07:28.020 align:middle line:90%
+in the middle of the night.
+
+01:07:28.020 --> 01:07:31.050 align:middle line:84%
+And then I never was in
+contact with him again.
+
+01:07:31.050 --> 01:07:33.210 align:middle line:84%
+And he may be this
+Marquardt, but I
+
+01:07:33.210 --> 01:07:36.030 align:middle line:84%
+don't know because
+he's apparently
+
+01:07:36.030 --> 01:07:38.970 align:middle line:84%
+dropped out of sight,
+and not pursued science,
+
+01:07:38.970 --> 01:07:42.540 align:middle line:84%
+and found something more
+lucrative to do or whatever.
+
+01:07:42.540 --> 01:07:45.810 align:middle line:84%
+Anyway, this is a
+very nice package
+
+01:07:45.810 --> 01:07:49.200 align:middle line:84%
+which allows you to solve
+nonlinear optimization
+
+01:07:49.200 --> 01:07:49.920 align:middle line:90%
+problems.
+
+01:07:49.920 --> 01:07:52.800 align:middle line:84%
+And basically, you just have
+to give a bunch of equations
+
+01:07:52.800 --> 01:07:54.870 align:middle line:90%
+that are supposed to be 0.
+
+01:07:54.870 --> 01:07:58.210 align:middle line:84%
+And you have a bunch of
+knobs, a bunch of parameters.
+
+01:07:58.210 --> 01:08:05.190 align:middle line:84%
+And it will tune the parameters
+until those equations are as
+
+01:08:05.190 --> 01:08:07.260 align:middle line:90%
+close to being 0 as possible.
+
+01:08:07.260 --> 01:08:09.690 align:middle line:90%
+So it's like a black box--
+
+01:08:09.690 --> 01:08:16.710 align:middle line:84%
+you throw in your equations
+and hope for the best.
+
+01:08:16.710 --> 01:08:23.250 align:middle line:84%
+But it requires that you have a
+non-redundant parameterization.
+
+01:08:23.250 --> 01:08:27.390 align:middle line:90%
+
+
+01:08:27.390 --> 01:08:30.420 align:middle line:84%
+I only mentioned this one
+now because so far, we've
+
+01:08:30.420 --> 01:08:32.189 align:middle line:84%
+been able to do closed
+forms, so we didn't
+
+01:08:32.189 --> 01:08:34.260 align:middle line:90%
+need to do anything like this.
+
+01:08:34.260 --> 01:08:38.470 align:middle line:84%
+But this is useful not just
+for relative orientation.
+
+01:08:38.470 --> 01:08:41.939 align:middle line:84%
+Lots of these kinds of
+optimization problems
+
+01:08:41.939 --> 01:08:45.069 align:middle line:90%
+succumb to this approach.
+
+01:08:45.069 --> 01:08:46.029 align:middle line:90%
+So what's the problem?
+
+01:08:46.029 --> 01:08:47.670 align:middle line:90%
+Well, the problem is rotation.
+
+01:08:47.670 --> 01:08:50.640 align:middle line:84%
+If we do it as a
+normal matrix, we've
+
+01:08:50.640 --> 01:08:53.279 align:middle line:84%
+got that problem-- nine
+numbers and only three degrees
+
+01:08:53.279 --> 01:08:54.520 align:middle line:90%
+of freedom.
+
+01:08:54.520 --> 01:08:59.760 align:middle line:84%
+So one answer that is commonly
+given is Euler angles.
+
+01:08:59.760 --> 01:09:04.270 align:middle line:84%
+And you know what I
+think about those.
+
+01:09:04.270 --> 01:09:07.830 align:middle line:90%
+So let's x those out.
+
+01:09:07.830 --> 01:09:11.490 align:middle line:84%
+One that's actually used
+some is the Gibbs vector.
+
+01:09:11.490 --> 01:09:15.810 align:middle line:84%
+So the Gibbs vector is
+tan theta over 2 times
+
+01:09:15.810 --> 01:09:19.200 align:middle line:84%
+omega hat, where
+omega hat is the unit
+
+01:09:19.200 --> 01:09:21.819 align:middle line:90%
+vector in the axis direction.
+
+01:09:21.819 --> 01:09:26.760 align:middle line:84%
+And obviously, it's a
+vector, has three numbers,
+
+01:09:26.760 --> 01:09:28.740 align:middle line:90%
+3 degrees of freedom.
+
+01:09:28.740 --> 01:09:36.379 align:middle line:84%
+And unfortunately, it has a
+singularity at theta equals pi.
+
+01:09:36.379 --> 01:09:39.310 align:middle line:90%
+
+
+01:09:39.310 --> 01:09:41.649 align:middle line:84%
+And so that's a
+potential problem
+
+01:09:41.649 --> 01:09:44.050 align:middle line:84%
+because rotation
+about 180 degrees
+
+01:09:44.050 --> 01:09:47.380 align:middle line:84%
+is a perfectly
+legitimate rotation.
+
+01:09:47.380 --> 01:09:50.109 align:middle line:84%
+Now in this particular
+case, you typically
+
+01:09:50.109 --> 01:09:52.870 align:middle line:84%
+don't have the right
+camera rotated 180 degrees
+
+01:09:52.870 --> 01:09:54.680 align:middle line:90%
+relative to the left camera.
+
+01:09:54.680 --> 01:09:59.330 align:middle line:84%
+So in some sense, go ahead,
+use the Gibbs vector.
+
+01:09:59.330 --> 01:10:02.560 align:middle line:90%
+It'll probably work.
+
+01:10:02.560 --> 01:10:08.810 align:middle line:84%
+Of course, what I'd recommend
+instead is unit quaternions.
+
+01:10:08.810 --> 01:10:12.890 align:middle line:84%
+And we've worked out
+the details over there
+
+01:10:12.890 --> 01:10:14.600 align:middle line:90%
+using unit quaternions.
+
+01:10:14.600 --> 01:10:17.360 align:middle line:84%
+The only problem is
+they're redundant.
+
+01:10:17.360 --> 01:10:20.670 align:middle line:84%
+There are four numbers,
+3 degrees of freedom.
+
+01:10:20.670 --> 01:10:27.210 align:middle line:84%
+But this package allows you
+to add additional constraints.
+
+01:10:27.210 --> 01:10:31.560 align:middle line:84%
+So you just pretend that
+this is another equation.
+
+01:10:31.560 --> 01:10:38.370 align:middle line:84%
+And it will try and come close
+to satisfying that equation,
+
+01:10:38.370 --> 01:10:40.020 align:middle line:84%
+while satisfying
+the other equation.
+
+01:10:40.020 --> 01:10:42.270 align:middle line:84%
+You may need to
+play with weighting
+
+01:10:42.270 --> 01:10:48.790 align:middle line:84%
+of different components,
+and that works very well.
+
+01:10:48.790 --> 01:10:50.820 align:middle line:90%
+It converges pretty rapidly.
+
+01:10:50.820 --> 01:11:01.710 align:middle line:90%
+
+
+01:11:01.710 --> 01:11:04.710 align:middle line:84%
+Just wondering where to
+go next, given that we
+
+01:11:04.710 --> 01:11:07.440 align:middle line:90%
+don't have a lot of time.
+
+01:11:07.440 --> 01:11:08.340 align:middle line:90%
+We talked about that.
+
+01:11:08.340 --> 01:11:15.180 align:middle line:90%
+
+
+01:11:15.180 --> 01:11:17.280 align:middle line:84%
+And this probably doesn't
+come as a surprise,
+
+01:11:17.280 --> 01:11:19.710 align:middle line:84%
+if you know the
+rotation, there's
+
+01:11:19.710 --> 01:11:22.860 align:middle line:84%
+a straightforward least squares
+method to find the baseline.
+
+01:11:22.860 --> 01:11:26.250 align:middle line:84%
+And that's along the lines
+of what we said over here,
+
+01:11:26.250 --> 01:11:29.920 align:middle line:84%
+so I probably won't
+bother with that.
+
+01:11:29.920 --> 01:11:34.230 align:middle line:90%
+Well, not much beyond.
+
+01:11:34.230 --> 01:11:36.015 align:middle line:90%
+We have this formula here.
+
+01:11:36.015 --> 01:11:39.540 align:middle line:90%
+
+
+01:11:39.540 --> 01:11:45.310 align:middle line:84%
+So one of the ways we've
+been thinking about rotation
+
+01:11:45.310 --> 01:11:47.260 align:middle line:90%
+is axis and angle.
+
+01:11:47.260 --> 01:11:51.700 align:middle line:84%
+And that's a pretty intuitive
+way of thinking about it.
+
+01:11:51.700 --> 01:11:54.160 align:middle line:84%
+I mean, some people think
+all angles are intuitive.
+
+01:11:54.160 --> 01:11:55.570 align:middle line:90%
+I think this is more.
+
+01:11:55.570 --> 01:11:58.400 align:middle line:84%
+And from there, we can go to
+this pretty straightforwardly.
+
+01:11:58.400 --> 01:12:03.250 align:middle line:84%
+So the vector part is, in fact,
+in the direction of the axis.
+
+01:12:03.250 --> 01:12:07.540 align:middle line:84%
+And it's just scaled according
+to the amount of rotation.
+
+01:12:07.540 --> 01:12:10.450 align:middle line:90%
+And then the scalar part--
+
+01:12:10.450 --> 01:12:15.790 align:middle line:84%
+not sure what else
+you can say about it.
+
+01:12:15.790 --> 01:12:19.570 align:middle line:84%
+It has the nice property that
+if we combine two rotations,
+
+01:12:19.570 --> 01:12:23.290 align:middle line:84%
+we just multiply
+these in this form.
+
+01:12:23.290 --> 01:12:26.860 align:middle line:84%
+And the transformation of a
+vector is a little bit more
+
+01:12:26.860 --> 01:12:29.560 align:middle line:84%
+complicated, but we saw
+the formula for that.
+
+01:12:29.560 --> 01:12:32.100 align:middle line:90%
+
+
+01:12:32.100 --> 01:12:36.240 align:middle line:84%
+Then we use quaternions
+to represent vectors
+
+01:12:36.240 --> 01:12:40.740 align:middle line:84%
+by making the scalar part
+0, so that's a useful thing.
+
+01:12:40.740 --> 01:12:44.340 align:middle line:84%
+And if you wanted to, you could
+use them to represent scalars
+
+01:12:44.340 --> 01:12:46.920 align:middle line:90%
+by making the vector part 0.
+
+01:12:46.920 --> 01:12:49.810 align:middle line:90%
+But that's not that interesting.
+
+01:12:49.810 --> 01:12:54.222 align:middle line:84%
+So not sure if that
+answers your question.
+
+01:12:54.222 --> 01:12:57.140 align:middle line:90%
+STUDENT: Yes, definitely helped.
+
+01:12:57.140 --> 01:13:00.140 align:middle line:84%
+BERTHOLD HORN: Also,
+remember that there's
+
+01:13:00.140 --> 01:13:04.100 align:middle line:84%
+a short, four-page blurb that
+summarizes everything you'd
+
+01:13:04.100 --> 01:13:07.400 align:middle line:90%
+want to know about quaternions.
+
+01:13:07.400 --> 01:13:08.930 align:middle line:90%
+Quaternions can be intimidating.
+
+01:13:08.930 --> 01:13:10.640 align:middle line:84%
+I mean, when I looked
+at Hamilton's book,
+
+01:13:10.640 --> 01:13:13.400 align:middle line:84%
+it's like 800 pages
+of dense math.
+
+01:13:13.400 --> 01:13:16.190 align:middle line:84%
+And then I took an
+engineering approach,
+
+01:13:16.190 --> 01:13:18.180 align:middle line:84%
+and said, what do
+I do with this?
+
+01:13:18.180 --> 01:13:19.830 align:middle line:90%
+How do I actually use this?
+
+01:13:19.830 --> 01:13:24.020 align:middle line:84%
+And it turns out that this is
+all I needed to know about it.
+
+01:13:24.020 --> 01:13:28.840 align:middle line:84%
+I don't need to know all of the
+really, truly esoteric stuff.
+
+01:13:28.840 --> 01:13:30.090 align:middle line:90%
+Yeah, that's a great question.
+
+01:13:30.090 --> 01:13:34.160 align:middle line:84%
+So we've got several things we
+could use as an error measure.
+
+01:13:34.160 --> 01:13:36.920 align:middle line:84%
+They all have the properties
+that if things line up
+
+01:13:36.920 --> 01:13:38.090 align:middle line:90%
+perfectly, they're 0.
+
+01:13:38.090 --> 01:13:41.240 align:middle line:90%
+So why prefer one over another?
+
+01:13:41.240 --> 01:13:45.080 align:middle line:84%
+And I cautioned against
+using the triple product
+
+01:13:45.080 --> 01:13:46.770 align:middle line:90%
+in its raw form.
+
+01:13:46.770 --> 01:13:51.080 align:middle line:84%
+And the reason is that they
+have different amplification
+
+01:13:51.080 --> 01:13:51.930 align:middle line:90%
+factors.
+
+01:13:51.930 --> 01:13:55.910 align:middle line:84%
+So suppose that the rays, for
+example, are almost parallel,
+
+01:13:55.910 --> 01:13:58.610 align:middle line:84%
+and the object is
+one light year away.
+
+01:13:58.610 --> 01:14:01.490 align:middle line:84%
+Then an error of
+one arc second is
+
+01:14:01.490 --> 01:14:04.460 align:middle line:84%
+going to be hundreds of
+thousands of kilometers.
+
+01:14:04.460 --> 01:14:06.080 align:middle line:84%
+And you're going
+to try and minimize
+
+01:14:06.080 --> 01:14:09.110 align:middle line:84%
+that, where some other
+part of your image
+
+01:14:09.110 --> 01:14:11.240 align:middle line:84%
+might be an object
+that's closer by.
+
+01:14:11.240 --> 01:14:13.160 align:middle line:84%
+So you want to
+compensate for that.
+
+01:14:13.160 --> 01:14:17.420 align:middle line:84%
+And this way w is simply
+the relationship--
+
+01:14:17.420 --> 01:14:25.220 align:middle line:84%
+so here, very roughly
+speaking, z, f.
+
+01:14:25.220 --> 01:14:31.330 align:middle line:90%
+And so the weight w is f over z.
+
+01:14:31.330 --> 01:14:37.950 align:middle line:84%
+So the triple product
+measures this error.
+
+01:14:37.950 --> 01:14:42.000 align:middle line:84%
+And that can be huge
+just because z is large.
+
+01:14:42.000 --> 01:14:45.450 align:middle line:84%
+But we're interested in the
+error in the image position
+
+01:14:45.450 --> 01:14:48.900 align:middle line:84%
+that is the result
+of whatever algorithm
+
+01:14:48.900 --> 01:14:50.740 align:middle line:90%
+we use to find image position.
+
+01:14:50.740 --> 01:14:54.240 align:middle line:84%
+And so we can reduce
+that triple product area
+
+01:14:54.240 --> 01:14:57.780 align:middle line:84%
+into an image-relevant
+error by taking that.
+
+01:14:57.780 --> 01:15:00.065 align:middle line:84%
+And here, the
+calculation is trivial.
+
+01:15:00.065 --> 01:15:01.440 align:middle line:84%
+Unfortunately in
+our case, we got
+
+01:15:01.440 --> 01:15:03.150 align:middle line:90%
+ray's going at different angles.
+
+01:15:03.150 --> 01:15:06.840 align:middle line:84%
+And the calculation
+is in the paper online
+
+01:15:06.840 --> 01:15:10.900 align:middle line:90%
+if you want to see it.
+
+01:15:10.900 --> 01:15:15.160 align:middle line:84%
+So the thing that comes next,
+which I'll just touch upon,
+
+01:15:15.160 --> 01:15:17.770 align:middle line:90%
+is when does it fail?
+
+01:15:17.770 --> 01:15:19.100 align:middle line:90%
+We always get to that point.
+
+01:15:19.100 --> 01:15:22.210 align:middle line:90%
+So now we have a method--
+
+01:15:22.210 --> 01:15:25.060 align:middle line:84%
+well, we already know that
+we need five correspondences,
+
+01:15:25.060 --> 01:15:28.250 align:middle line:84%
+so if we don't have five
+correspondences, it will fail.
+
+01:15:28.250 --> 01:15:33.250 align:middle line:84%
+But is it possible that there's
+certain kinds of surfaces,
+
+01:15:33.250 --> 01:15:37.210 align:middle line:84%
+if we look at them with two
+eyes, there are ambiguities,
+
+01:15:37.210 --> 01:15:41.990 align:middle line:84%
+and/or high
+sensitivity to error,
+
+01:15:41.990 --> 01:15:44.960 align:middle line:84%
+so that we can't quite
+figure out what's going on?
+
+01:15:44.960 --> 01:15:50.770 align:middle line:84%
+And so those things we were
+discovered pretty early on,
+
+01:15:50.770 --> 01:15:54.830 align:middle line:84%
+like over a century ago,
+in an original paper
+
+01:15:54.830 --> 01:16:04.130 align:middle line:84%
+they called "Gefaerliche
+Flaechen," which
+
+01:16:04.130 --> 01:16:09.560 align:middle line:84%
+I guess properly translated
+means "dangerous surfaces"
+
+01:16:09.560 --> 01:16:11.360 align:middle line:90%
+or "planes."
+
+01:16:11.360 --> 01:16:13.820 align:middle line:84%
+And I guess the
+English terminology
+
+01:16:13.820 --> 01:16:17.280 align:middle line:90%
+is "critical surfaces."
+
+01:16:17.280 --> 01:16:21.280 align:middle line:84%
+So the idea is that there
+may be cases where you're
+
+01:16:21.280 --> 01:16:24.100 align:middle line:84%
+looking at an object
+of a certain shape that
+
+01:16:24.100 --> 01:16:27.130 align:middle line:84%
+make this problem
+hard, or actually
+
+01:16:27.130 --> 01:16:33.250 align:middle line:84%
+make your method fail, in that
+there is a lot of ambiguity.
+
+01:16:33.250 --> 01:16:36.250 align:middle line:84%
+And to make that
+plausible, imagine
+
+01:16:36.250 --> 01:16:40.630 align:middle line:84%
+we have a U-shaped
+valley, so like that.
+
+01:16:40.630 --> 01:16:44.390 align:middle line:84%
+And then we have an
+airplane up here.
+
+01:16:44.390 --> 01:16:46.100 align:middle line:90%
+And we have some landmarks.
+
+01:16:46.100 --> 01:16:52.680 align:middle line:90%
+
+
+01:16:52.680 --> 01:16:56.460 align:middle line:84%
+And you remember, our
+job here is to figure out
+
+01:16:56.460 --> 01:16:57.990 align:middle line:90%
+where the airplane is.
+
+01:16:57.990 --> 01:16:59.760 align:middle line:90%
+It's the relative orientation.
+
+01:16:59.760 --> 01:17:02.790 align:middle line:84%
+We have the plane flying
+along taking measurements,
+
+01:17:02.790 --> 01:17:04.950 align:middle line:84%
+and we're trying to
+relate those measurements.
+
+01:17:04.950 --> 01:17:10.980 align:middle line:84%
+Well, we have an
+ambiguity, in that
+
+01:17:10.980 --> 01:17:18.010 align:middle line:84%
+if we move that airplane along
+the surface of this circle,
+
+01:17:18.010 --> 01:17:19.260 align:middle line:90%
+we don't change this angle.
+
+01:17:19.260 --> 01:17:26.690 align:middle line:90%
+
+
+01:17:26.690 --> 01:17:30.290 align:middle line:84%
+So that what am I
+measuring in the image?
+
+01:17:30.290 --> 01:17:31.580 align:middle line:90%
+I can only measure angle.
+
+01:17:31.580 --> 01:17:33.120 align:middle line:90%
+I don't know distances.
+
+01:17:33.120 --> 01:17:38.130 align:middle line:84%
+So if I move and the
+angles don't change,
+
+01:17:38.130 --> 01:17:40.940 align:middle line:90%
+then I have a problem.
+
+01:17:40.940 --> 01:17:44.000 align:middle line:84%
+And I've done it for A and
+C, but obviously, the same
+
+01:17:44.000 --> 01:17:48.200 align:middle line:84%
+is true for A and B, and
+any other number of ground
+
+01:17:48.200 --> 01:17:50.070 align:middle line:90%
+points you want to add.
+
+01:17:50.070 --> 01:17:52.610 align:middle line:84%
+So that in this
+situation, where you're
+
+01:17:52.610 --> 01:17:58.970 align:middle line:84%
+flying right above the axis of a
+semi-circular valley, then it's
+
+01:17:58.970 --> 01:18:01.490 align:middle line:84%
+going to be impossible
+to distinguish
+
+01:18:01.490 --> 01:18:03.072 align:middle line:90%
+different positions along here.
+
+01:18:03.072 --> 01:18:04.280 align:middle line:90%
+Now, this is a cross-section.
+
+01:18:04.280 --> 01:18:05.030 align:middle line:90%
+This is 2D.
+
+01:18:05.030 --> 01:18:06.980 align:middle line:90%
+So this isn't the whole story.
+
+01:18:06.980 --> 01:18:10.520 align:middle line:84%
+But it gives you a plausible
+way of understanding
+
+01:18:10.520 --> 01:18:12.590 align:middle line:90%
+why there might be a problem.
+
+01:18:12.590 --> 01:18:15.800 align:middle line:84%
+And this is why
+when they lay out
+
+01:18:15.800 --> 01:18:19.220 align:middle line:84%
+the flight plans for
+mapping, they never do that.
+
+01:18:19.220 --> 01:18:22.370 align:middle line:90%
+They prefer to do this--
+
+01:18:22.370 --> 01:18:27.230 align:middle line:84%
+fly the plane over a ridge
+rather than over a valley.
+
+01:18:27.230 --> 01:18:30.950 align:middle line:84%
+Because here, when
+you move over,
+
+01:18:30.950 --> 01:18:34.910 align:middle line:84%
+the angles between different
+images of different surface
+
+01:18:34.910 --> 01:18:37.445 align:middle line:90%
+features do change a lot.
+
+01:18:37.445 --> 01:18:42.650 align:middle line:90%
+
+
+01:18:42.650 --> 01:18:46.820 align:middle line:84%
+And so what we would like to
+do is get the 3D generalization
+
+01:18:46.820 --> 01:18:49.730 align:middle line:90%
+of this problem.
+
+01:18:49.730 --> 01:18:53.000 align:middle line:84%
+And that's-- well, I kind of
+gave away the answer by showing
+
+01:18:53.000 --> 01:18:54.170 align:middle line:90%
+you those pictures.
+
+01:18:54.170 --> 01:18:56.150 align:middle line:90%
+It's a hyperboloid of one sheet.
+
+01:18:56.150 --> 01:19:03.080 align:middle line:90%
+
+
+01:19:03.080 --> 01:19:05.680 align:middle line:84%
+So we'll see that
+it's a second-order,
+
+01:19:05.680 --> 01:19:07.630 align:middle line:90%
+a quadric surface.
+
+01:19:07.630 --> 01:19:11.890 align:middle line:84%
+And it happens to be one with
+the right number of minus
+
+01:19:11.890 --> 01:19:13.210 align:middle line:90%
+signs, for the one sheet--
+
+01:19:13.210 --> 01:19:15.370 align:middle line:90%
+I guess it's one minus sign.
+
+01:19:15.370 --> 01:19:18.255 align:middle line:84%
+And so if we're looking
+at a surface like that,
+
+01:19:18.255 --> 01:19:19.630 align:middle line:84%
+then there's going
+to be problem.
+
+01:19:19.630 --> 01:19:21.560 align:middle line:90%
+You say, well, who cares?
+
+01:19:21.560 --> 01:19:23.530 align:middle line:90%
+I mean, how many surfaces?
+
+01:19:23.530 --> 01:19:25.990 align:middle line:84%
+How likely is it I'm
+going to be looking
+
+01:19:25.990 --> 01:19:28.390 align:middle line:90%
+at a hyperboloid of one sheet?
+
+01:19:28.390 --> 01:19:33.460 align:middle line:84%
+Well, that's true, but then if
+you're looking at a surface,
+
+01:19:33.460 --> 01:19:37.460 align:middle line:84%
+you only have a small portion
+of it, the difference between it
+
+01:19:37.460 --> 01:19:41.480 align:middle line:84%
+and a section of a hyperboloid
+of one sheet might be small.
+
+01:19:41.480 --> 01:19:44.030 align:middle line:84%
+And in that case, you
+will be approaching
+
+01:19:44.030 --> 01:19:47.390 align:middle line:90%
+this dangerous situation.
+
+01:19:47.390 --> 01:19:48.590 align:middle line:90%
+That's one argument.
+
+01:19:48.590 --> 01:19:53.790 align:middle line:84%
+And the other argument is that
+there are other special cases
+
+01:19:53.790 --> 01:19:56.970 align:middle line:84%
+of quadric surfaces, and in
+particular, of the hyperboloid
+
+01:19:56.970 --> 01:19:59.980 align:middle line:84%
+of one sheet, which
+are more common.
+
+01:19:59.980 --> 01:20:04.320 align:middle line:84%
+And the most common
+one is the plane.
+
+01:20:04.320 --> 01:20:15.710 align:middle line:84%
+So it turns out that one
+version of this quadric surface
+
+01:20:15.710 --> 01:20:18.320 align:middle line:90%
+is just two intersecting planes.
+
+01:20:18.320 --> 01:20:21.260 align:middle line:84%
+And you can see
+why that could be.
+
+01:20:21.260 --> 01:20:28.470 align:middle line:90%
+
+
+01:20:28.470 --> 01:20:32.510 align:middle line:84%
+So the equation for one plane
+could be a linear equation
+
+01:20:32.510 --> 01:20:36.230 align:middle line:90%
+like this, equals 0.
+
+01:20:36.230 --> 01:20:37.580 align:middle line:90%
+So that's one plane.
+
+01:20:37.580 --> 01:20:40.100 align:middle line:84%
+And this is the equation
+for a second plane.
+
+01:20:40.100 --> 01:20:44.300 align:middle line:84%
+I guess I wrote it in
+2D, but just add z.
+
+01:20:44.300 --> 01:20:48.350 align:middle line:84%
+So each of these planes has
+a linear equation like this.
+
+01:20:48.350 --> 01:20:51.080 align:middle line:84%
+And I can talk
+about it by saying,
+
+01:20:51.080 --> 01:20:56.810 align:middle line:84%
+this is the plane where ax plus
+by plus cz plus whatever is 0.
+
+01:20:56.810 --> 01:21:00.980 align:middle line:84%
+And if I multiply them together,
+of course, the product is 0.
+
+01:21:00.980 --> 01:21:03.050 align:middle line:90%
+And so what surface is that?
+
+01:21:03.050 --> 01:21:09.500 align:middle line:84%
+Well, this times that
+equals 0 is the combination
+
+01:21:09.500 --> 01:21:11.330 align:middle line:90%
+of two planes.
+
+01:21:11.330 --> 01:21:14.630 align:middle line:84%
+And in our case,
+one of the planes
+
+01:21:14.630 --> 01:21:17.540 align:middle line:84%
+goes through the
+center of projection,
+
+01:21:17.540 --> 01:21:20.150 align:middle line:90%
+so it projects into a line.
+
+01:21:20.150 --> 01:21:22.490 align:middle line:84%
+So if I have a plane,
+and I'm looking straight
+
+01:21:22.490 --> 01:21:25.430 align:middle line:84%
+along the plane,
+I just see a line.
+
+01:21:25.430 --> 01:21:29.300 align:middle line:84%
+So it's even weirder, because it
+means that a planar surface is
+
+01:21:29.300 --> 01:21:30.230 align:middle line:90%
+a problem.
+
+01:21:30.230 --> 01:21:33.230 align:middle line:84%
+And what's more common
+than the planar surface?
+
+01:21:33.230 --> 01:21:37.370 align:middle line:84%
+Well, maybe not in topography
+of Switzerland or something,
+
+01:21:37.370 --> 01:21:41.840 align:middle line:84%
+but man-made structures
+other than [INAUDIBLE]
+
+01:21:41.840 --> 01:21:44.420 align:middle line:84%
+and have lots of
+planar surfaces.
+
+01:21:44.420 --> 01:21:47.570 align:middle line:84%
+And so we can't
+dismiss this entirely.
+
+01:21:47.570 --> 01:21:52.560 align:middle line:84%
+We've got to talk a little bit
+about Gefaerliche Flaechen,
+
+01:21:52.560 --> 01:21:54.125 align:middle line:90%
+which we'll do next time.
+
+01:21:54.125 --> 01:21:57.130 align:middle line:90%
+
+
+01:21:57.130 --> 01:22:00.430 align:middle line:84%
+And there's a new
+homework problem, sadly.
+
+01:22:00.430 --> 01:22:05.050 align:middle line:84%
+I almost missed it because it
+seems like we just had one.
+
+01:22:05.050 --> 01:22:07.990 align:middle line:84%
+But then someone reminded
+me that it shouldn't be due
+
+01:22:07.990 --> 01:22:11.530 align:middle line:84%
+on Thanksgiving,
+and so it isn't.
+
+01:22:11.530 --> 01:22:15.750 align:middle line:84%
+It's, again, going
+the Tuesday after.
+
+01:22:15.750 --> 01:22:22.321 align:middle line:90%

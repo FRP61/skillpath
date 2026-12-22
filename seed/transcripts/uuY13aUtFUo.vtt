@@ -1,0 +1,3894 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.940 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.940 --> 00:00:03.395 align:middle line:90%
+[RUSTLING]
+
+00:00:03.395 --> 00:00:04.365 align:middle line:90%
+
+
+00:00:04.365 --> 00:00:05.820 align:middle line:90%
+[CLICKING]
+
+00:00:05.820 --> 00:00:10.490 align:middle line:90%
+
+
+00:00:10.490 --> 00:00:15.050 align:middle line:84%
+PROFESSOR: So today we are
+going to talk about where
+
+00:00:15.050 --> 00:00:16.650 align:middle line:90%
+consumer decisions come from.
+
+00:00:16.650 --> 00:00:20.220 align:middle line:84%
+Remember last lecture we built
+a supply curve and demand curve,
+
+00:00:20.220 --> 00:00:21.900 align:middle line:90%
+and I just sort of made them up.
+
+00:00:21.900 --> 00:00:23.990 align:middle line:84%
+And I said, now we're going to
+start to go back and build up
+
+00:00:23.990 --> 00:00:24.750 align:middle line:90%
+where they come from.
+
+00:00:24.750 --> 00:00:26.583 align:middle line:84%
+And today we'll start
+with the demand curve,
+
+00:00:26.583 --> 00:00:29.490 align:middle line:84%
+and start by talking about
+consumer preferences.
+
+00:00:29.490 --> 00:00:30.340 align:middle line:90%
+OK.
+
+00:00:30.340 --> 00:00:33.380 align:middle line:84%
+So the first thing
+we're going to do
+
+00:00:33.380 --> 00:00:36.420 align:middle line:84%
+is we're going to understand
+how consumers make choices.
+
+00:00:36.420 --> 00:00:38.220 align:middle line:84%
+Now essentially as I
+mentioned last time,
+
+00:00:38.220 --> 00:00:40.410 align:middle line:84%
+consumers make
+constrained choices.
+
+00:00:40.410 --> 00:00:43.970 align:middle line:84%
+They essentially make themselves
+as well off as possible,
+
+00:00:43.970 --> 00:00:46.880 align:middle line:90%
+subject to a limited budget.
+
+00:00:46.880 --> 00:00:48.380 align:middle line:84%
+What we're going
+to start with today
+
+00:00:48.380 --> 00:00:49.860 align:middle line:90%
+is forget the limited budget.
+
+00:00:49.860 --> 00:00:51.910 align:middle line:84%
+Imagine we just all
+won the Mega Millions.
+
+00:00:51.910 --> 00:00:52.410 align:middle line:90%
+OK.
+
+00:00:52.410 --> 00:00:53.460 align:middle line:90%
+There's no budget.
+
+00:00:53.460 --> 00:00:56.637 align:middle line:84%
+We're just going to ask, what
+do consumers want and not
+
+00:00:56.637 --> 00:00:58.470 align:middle line:84%
+worry about how they're
+going to pay for it.
+
+00:00:58.470 --> 00:00:59.150 align:middle line:90%
+OK.
+
+00:00:59.150 --> 00:01:01.660 align:middle line:84%
+So today we're going to
+talk about preferences.
+
+00:01:01.660 --> 00:01:04.140 align:middle line:84%
+We're going to talk
+about what consumers want
+
+00:01:04.140 --> 00:01:06.870 align:middle line:84%
+and how we translate
+those wants and desires
+
+00:01:06.870 --> 00:01:09.780 align:middle line:84%
+into a mathematical
+formulation that allows
+
+00:01:09.780 --> 00:01:11.530 align:middle line:90%
+us to derive demand curves.
+
+00:01:11.530 --> 00:01:13.240 align:middle line:90%
+OK.
+
+00:01:13.240 --> 00:01:14.890 align:middle line:84%
+So basically we're
+going to do this--
+
+00:01:14.890 --> 00:01:16.848 align:middle line:84%
+we're going to ultimately,
+for consumer demand,
+
+00:01:16.848 --> 00:01:18.370 align:middle line:90%
+proceed in three steps.
+
+00:01:18.370 --> 00:01:21.420 align:middle line:84%
+The first step is we're going
+to write down our underlying
+
+00:01:21.420 --> 00:01:23.980 align:middle line:84%
+assumptions about
+consumer preferences.
+
+00:01:23.980 --> 00:01:26.310 align:middle line:84%
+We're going to talk
+about how consumers--
+
+00:01:26.310 --> 00:01:30.480 align:middle line:84%
+talk about a set of axioms that
+determine the rules of consumer
+
+00:01:30.480 --> 00:01:32.850 align:middle line:90%
+preferences across goods.
+
+00:01:32.850 --> 00:01:35.340 align:middle line:84%
+We'll then translate
+those set of axioms
+
+00:01:35.340 --> 00:01:39.750 align:middle line:84%
+to a mathematical function we
+call the utility function, which
+
+00:01:39.750 --> 00:01:43.270 align:middle line:84%
+is a mathematical expression
+of consumer preferences.
+
+00:01:43.270 --> 00:01:47.190 align:middle line:84%
+And then next time, we'll
+introduce the budget constraint
+
+00:01:47.190 --> 00:01:49.840 align:middle line:84%
+and talk about how
+consumers make choices
+
+00:01:49.840 --> 00:01:51.870 align:middle line:84%
+given this mathematical
+utility function
+
+00:01:51.870 --> 00:01:53.650 align:middle line:84%
+and given the budget
+constraint they face.
+
+00:01:53.650 --> 00:01:54.150 align:middle line:90%
+OK.
+
+00:01:54.150 --> 00:01:56.790 align:middle line:84%
+So that's the roadmap
+of where we're going.
+
+00:01:56.790 --> 00:01:57.462 align:middle line:90%
+OK.
+
+00:01:57.462 --> 00:02:00.440 align:middle line:84%
+So today we're going to
+talk about preferences,
+
+00:02:00.440 --> 00:02:04.610 align:middle line:84%
+axiomatic rules of preferences,
+and how they translate
+
+00:02:04.610 --> 00:02:09.259 align:middle line:84%
+into the mathematical rules that
+govern individual decisions.
+
+00:02:09.259 --> 00:02:14.780 align:middle line:84%
+So to do this, let's start
+by talking about preferences.
+
+00:02:14.780 --> 00:02:18.590 align:middle line:84%
+And let's talk about
+the key assumptions
+
+00:02:18.590 --> 00:02:23.690 align:middle line:84%
+we are going to make in
+modeling consumer preferences.
+
+00:02:23.690 --> 00:02:27.810 align:middle line:84%
+So remember, all models make
+simplifying assumptions.
+
+00:02:27.810 --> 00:02:29.690 align:middle line:90%
+We're going to make--
+
+00:02:29.690 --> 00:02:31.918 align:middle line:84%
+all inexact models make
+simplifying assumptions.
+
+00:02:31.918 --> 00:02:33.710 align:middle line:84%
+We're going to make
+three assumptions here.
+
+00:02:33.710 --> 00:02:35.970 align:middle line:84%
+The first assumption
+we're going to make--
+
+00:02:35.970 --> 00:02:38.150 align:middle line:90%
+so what are the key assumptions?
+
+00:02:38.150 --> 00:02:41.106 align:middle line:84%
+The first assumption we're
+going to make is completeness.
+
+00:02:41.106 --> 00:02:45.560 align:middle line:90%
+
+
+00:02:45.560 --> 00:02:50.390 align:middle line:84%
+That is, we are going to assume
+that when consumers are faced
+
+00:02:50.390 --> 00:02:55.430 align:middle line:84%
+with two choices, they're either
+going to prefer one or prefer
+
+00:02:55.430 --> 00:02:58.038 align:middle line:84%
+the other or be
+indifferent, but they're
+
+00:02:58.038 --> 00:02:59.080 align:middle line:90%
+going to have an opinion.
+
+00:02:59.080 --> 00:03:00.600 align:middle line:84%
+They're not going to
+say, I don't know.
+
+00:03:00.600 --> 00:03:01.110 align:middle line:90%
+OK.
+
+00:03:01.110 --> 00:03:03.748 align:middle line:84%
+Consumers will have opinions
+over all possible choices.
+
+00:03:03.748 --> 00:03:05.290 align:middle line:84%
+They'll like one
+better than another,
+
+00:03:05.290 --> 00:03:06.660 align:middle line:84%
+or they'll be
+indifferent, but they'll
+
+00:03:06.660 --> 00:03:08.327 align:middle line:84%
+have opinions over
+all possible choices.
+
+00:03:08.327 --> 00:03:10.920 align:middle line:84%
+It's a complete
+set of preferences.
+
+00:03:10.920 --> 00:03:12.690 align:middle line:84%
+The second thing is
+the same assumption
+
+00:03:12.690 --> 00:03:14.910 align:middle line:84%
+we're making since
+kindergarten in all our math
+
+00:03:14.910 --> 00:03:19.660 align:middle line:84%
+classes, which is
+transitivity, OK,
+
+00:03:19.660 --> 00:03:22.090 align:middle line:84%
+which is the classic, if you
+prefer A to B and B to C,
+
+00:03:22.090 --> 00:03:25.200 align:middle line:84%
+you must for A to C. I'm pretty
+sure all MIT students know
+
+00:03:25.200 --> 00:03:26.710 align:middle line:90%
+transitivity by now.
+
+00:03:26.710 --> 00:03:28.096 align:middle line:90%
+OK.
+
+00:03:28.096 --> 00:03:31.080 align:middle line:84%
+So that is the second
+key assumption, which
+
+00:03:31.080 --> 00:03:33.340 align:middle line:90%
+is, once again, not a big deal.
+
+00:03:33.340 --> 00:03:36.450 align:middle line:84%
+The third assumption's where
+economics gets its power.
+
+00:03:36.450 --> 00:03:38.920 align:middle line:84%
+The third assumption
+is a new one,
+
+00:03:38.920 --> 00:03:42.750 align:middle line:84%
+which we call the assumption of
+non-satiation-- or new to you--
+
+00:03:42.750 --> 00:03:46.740 align:middle line:84%
+the assumption of non-satiation
+or basically, more
+
+00:03:46.740 --> 00:03:49.110 align:middle line:90%
+is always better.
+
+00:03:49.110 --> 00:03:50.130 align:middle line:90%
+OK.
+
+00:03:50.130 --> 00:03:52.005 align:middle line:84%
+So these assumptions
+are standard assumptions
+
+00:03:52.005 --> 00:03:55.280 align:middle line:84%
+you make math class, complete
+choice sets, transitivity.
+
+00:03:55.280 --> 00:03:57.270 align:middle line:90%
+Non-satiation is new to you.
+
+00:03:57.270 --> 00:04:01.260 align:middle line:84%
+That's the assumption that
+basically more is always better.
+
+00:04:01.260 --> 00:04:05.280 align:middle line:84%
+Now it doesn't mean more
+makes you equally happy.
+
+00:04:05.280 --> 00:04:08.300 align:middle line:84%
+It doesn't mean the 10th thing
+makes you as happy as the 9th
+
+00:04:08.300 --> 00:04:08.820 align:middle line:90%
+thing.
+
+00:04:08.820 --> 00:04:11.720 align:middle line:84%
+It just means the 10th thing is
+always better than not having
+
+00:04:11.720 --> 00:04:12.590 align:middle line:90%
+it.
+
+00:04:12.590 --> 00:04:15.000 align:middle line:90%
+More is always better.
+
+00:04:15.000 --> 00:04:16.206 align:middle line:90%
+OK.
+
+00:04:16.206 --> 00:04:18.390 align:middle line:84%
+So basically, if you're
+offered something for free,
+
+00:04:18.390 --> 00:04:19.560 align:middle line:90%
+you'll always take it.
+
+00:04:19.560 --> 00:04:19.780 align:middle line:90%
+OK.
+
+00:04:19.780 --> 00:04:21.363 align:middle line:84%
+It's always better
+than not having it.
+
+00:04:21.363 --> 00:04:23.400 align:middle line:84%
+That's because we live
+in a world of goods.
+
+00:04:23.400 --> 00:04:24.480 align:middle line:84%
+Now you might be
+thinking to yourself,
+
+00:04:24.480 --> 00:04:25.938 align:middle line:84%
+well if someone
+offered me for free
+
+00:04:25.938 --> 00:04:28.920 align:middle line:84%
+to stick me in the eye with a
+needle, I wouldn't take that.
+
+00:04:28.920 --> 00:04:32.130 align:middle line:84%
+And you're right, because that's
+a bad, for most people, I guess.
+
+00:04:32.130 --> 00:04:34.830 align:middle line:84%
+But we're going to operate
+in the world of goods.
+
+00:04:34.830 --> 00:04:38.270 align:middle line:84%
+So as long as things are
+goods, we always want more.
+
+00:04:38.270 --> 00:04:41.510 align:middle line:84%
+Now, with those in
+mind, we can develop
+
+00:04:41.510 --> 00:04:46.430 align:middle line:84%
+what we call indifference
+curves, which are essentially
+
+00:04:46.430 --> 00:04:48.645 align:middle line:90%
+preference maps.
+
+00:04:48.645 --> 00:04:50.270 align:middle line:84%
+We're going to map
+people's preferences
+
+00:04:50.270 --> 00:04:53.080 align:middle line:84%
+into a set of what we
+call indifference curves.
+
+00:04:53.080 --> 00:04:55.550 align:middle line:84%
+So to do this, let's start
+with a simple example.
+
+00:04:55.550 --> 00:04:56.936 align:middle line:90%
+OK.
+
+00:04:56.936 --> 00:04:58.780 align:middle line:84%
+Imagine it's the
+beginning of semester
+
+00:04:58.780 --> 00:05:02.080 align:middle line:84%
+and your parents are going
+to give you some money
+
+00:05:02.080 --> 00:05:03.720 align:middle line:84%
+to buy the two things
+you care about,
+
+00:05:03.720 --> 00:05:05.223 align:middle line:90%
+a slice of pizza and cookies.
+
+00:05:05.223 --> 00:05:06.890 align:middle line:84%
+That's all you care
+about in this world.
+
+00:05:06.890 --> 00:05:08.830 align:middle line:84%
+Once again, as someone
+asked last time,
+
+00:05:08.830 --> 00:05:11.540 align:middle line:84%
+we're working with simplifying
+two-dimensional assumptions.
+
+00:05:11.540 --> 00:05:13.373 align:middle line:84%
+In reality, of course,
+you care about buying
+
+00:05:13.373 --> 00:05:17.120 align:middle line:84%
+20 different things, but the
+underlying logic won't change.
+
+00:05:17.120 --> 00:05:19.300 align:middle line:84%
+The math will just get
+harder, and the graphs
+
+00:05:19.300 --> 00:05:20.900 align:middle line:84%
+will become multi-dimensional
+and hard to see.
+
+00:05:20.900 --> 00:05:23.608 align:middle line:84%
+So we're going to start with two
+goods, but everything we do here
+
+00:05:23.608 --> 00:05:26.030 align:middle line:84%
+works with three, four, five,
+six, et cetera goods, OK,
+
+00:05:26.030 --> 00:05:27.800 align:middle line:90%
+just harder math and graphics.
+
+00:05:27.800 --> 00:05:31.150 align:middle line:84%
+So let's say I have two
+goods, and let's say you're
+
+00:05:31.150 --> 00:05:32.780 align:middle line:90%
+going to face three choices.
+
+00:05:32.780 --> 00:05:38.620 align:middle line:84%
+Choice A is you can have two
+slices of pizza and one cookie.
+
+00:05:38.620 --> 00:05:41.060 align:middle line:84%
+Choice B is you can
+have two cookies--
+
+00:05:41.060 --> 00:05:45.320 align:middle line:84%
+you can have, I'm sorry, one
+slice of pizza and two cookies.
+
+00:05:45.320 --> 00:05:51.090 align:middle line:84%
+Or choice C is you can have two
+slices of pizza and two cookies.
+
+00:05:51.090 --> 00:05:53.870 align:middle line:84%
+Those are your three
+choices you're facing.
+
+00:05:53.870 --> 00:05:54.690 align:middle line:90%
+OK.
+
+00:05:54.690 --> 00:05:59.480 align:middle line:84%
+And let's assume,
+given my preferences,
+
+00:05:59.480 --> 00:06:03.452 align:middle line:84%
+that I'm indifferent
+between A and B. Let's
+
+00:06:03.452 --> 00:06:04.910 align:middle line:84%
+assume that given
+my preference I'm
+
+00:06:04.910 --> 00:06:06.300 align:middle line:90%
+indifferent between those two.
+
+00:06:06.300 --> 00:06:08.250 align:middle line:90%
+Now where does that come from?
+
+00:06:08.250 --> 00:06:11.040 align:middle line:84%
+Well, we're going to take
+preferences as primitive.
+
+00:06:11.040 --> 00:06:13.373 align:middle line:84%
+We're not going to question
+where preferences come from.
+
+00:06:13.373 --> 00:06:15.165 align:middle line:84%
+People are going to
+have their preferences.
+
+00:06:15.165 --> 00:06:17.310 align:middle line:84%
+It's genetics or nature
+or nurture or whatever.
+
+00:06:17.310 --> 00:06:20.180 align:middle line:84%
+That's something we deep
+delve more deeply into when we
+
+00:06:20.180 --> 00:06:21.540 align:middle line:90%
+think about deeper economics.
+
+00:06:21.540 --> 00:06:22.616 align:middle line:84%
+But for now, for
+this class, we're
+
+00:06:22.616 --> 00:06:23.949 align:middle line:90%
+going to do preference is given.
+
+00:06:23.949 --> 00:06:25.910 align:middle line:84%
+So I have a set of
+preferences such that I'm
+
+00:06:25.910 --> 00:06:27.750 align:middle line:84%
+indifferent between
+those two choices,
+
+00:06:27.750 --> 00:06:31.110 align:middle line:90%
+but I prefer option C to both.
+
+00:06:31.110 --> 00:06:31.610 align:middle line:90%
+OK.
+
+00:06:31.610 --> 00:06:34.950 align:middle line:84%
+I'm indifferent between A
+and B but I prefer C. OK.
+
+00:06:34.950 --> 00:06:37.080 align:middle line:84%
+So we can now graph
+my preferences.
+
+00:06:37.080 --> 00:06:39.560 align:middle line:84%
+Andrew, can I get a
+copy of the handout?
+
+00:06:39.560 --> 00:06:41.910 align:middle line:84%
+So we can now graph
+my preferences.
+
+00:06:41.910 --> 00:06:45.480 align:middle line:84%
+And the graph of my preferences
+is shown in figure 2-1.
+
+00:06:45.480 --> 00:06:45.980 align:middle line:90%
+OK.
+
+00:06:45.980 --> 00:06:46.920 align:middle line:90%
+Everyone should have a handout.
+
+00:06:46.920 --> 00:06:49.000 align:middle line:84%
+Remember, they'll always be
+in the back when you come in.
+
+00:06:49.000 --> 00:06:51.160 align:middle line:84%
+Please make sure you
+grab them as you come in.
+
+00:06:51.160 --> 00:06:54.670 align:middle line:84%
+Figure 2.1 is a map
+of my preferences.
+
+00:06:54.670 --> 00:06:59.483 align:middle line:84%
+OK, on the x-axis, OK, is,
+I believe-- let me just--
+
+00:06:59.483 --> 00:07:01.150 align:middle line:84%
+I'm going to look at
+yours for a second.
+
+00:07:01.150 --> 00:07:02.442 align:middle line:90%
+You can look at your neighbors.
+
+00:07:02.442 --> 00:07:05.310 align:middle line:90%
+On the x-axis is cookies.
+
+00:07:05.310 --> 00:07:07.920 align:middle line:84%
+On the y-axis is
+slices of pizza.
+
+00:07:07.920 --> 00:07:08.420 align:middle line:90%
+OK.
+
+00:07:08.420 --> 00:07:10.140 align:middle line:84%
+So different maps
+are essentially
+
+00:07:10.140 --> 00:07:14.730 align:middle line:84%
+maps of how you choose between
+two goods you're choosing from.
+
+00:07:14.730 --> 00:07:15.530 align:middle line:90%
+OK.
+
+00:07:15.530 --> 00:07:18.160 align:middle line:84%
+So basically this is
+your indifference map.
+
+00:07:18.160 --> 00:07:19.200 align:middle line:90%
+Thank you.
+
+00:07:19.200 --> 00:07:20.740 align:middle line:90%
+This is your indifference map.
+
+00:07:20.740 --> 00:07:24.840 align:middle line:84%
+And what you see is we have
+mapped the three points A, B,
+
+00:07:24.840 --> 00:07:30.323 align:middle line:84%
+and C. A is two slices
+of pizza and one cookie.
+
+00:07:30.323 --> 00:07:31.990 align:middle line:84%
+B is two cookies and
+one slice of pizza.
+
+00:07:31.990 --> 00:07:33.330 align:middle line:90%
+C is two of both.
+
+00:07:33.330 --> 00:07:36.640 align:middle line:84%
+And we have drawn a
+curve between A and B.
+
+00:07:36.640 --> 00:07:38.850 align:middle line:84%
+We label this an
+indifference curve.
+
+00:07:38.850 --> 00:07:40.530 align:middle line:84%
+It's an indifference
+curve because I
+
+00:07:40.530 --> 00:07:43.500 align:middle line:84%
+said you're indifferent
+between A and B
+
+00:07:43.500 --> 00:07:47.090 align:middle line:84%
+So one indifference curve
+goes through both A and B
+
+00:07:47.090 --> 00:07:49.140 align:middle line:84%
+because you're indifferent
+between those choices.
+
+00:07:49.140 --> 00:07:52.280 align:middle line:84%
+Remember, completeness
+says you can't not care.
+
+00:07:52.280 --> 00:07:54.720 align:middle line:84%
+Completeness says
+you have to choose.
+
+00:07:54.720 --> 00:07:56.420 align:middle line:90%
+But it's OK to be indifferent.
+
+00:07:56.420 --> 00:07:58.028 align:middle line:90%
+OK.
+
+00:07:58.028 --> 00:08:01.490 align:middle line:84%
+But point C is on a higher
+indifference curve, because you
+
+00:08:01.490 --> 00:08:03.765 align:middle line:90%
+prefer point C to both.
+
+00:08:03.765 --> 00:08:04.265 align:middle line:90%
+OK.
+
+00:08:04.265 --> 00:08:06.350 align:middle line:84%
+So there's going to be four
+properties of indifference
+
+00:08:06.350 --> 00:08:06.990 align:middle line:90%
+curves.
+
+00:08:06.990 --> 00:08:08.060 align:middle line:84%
+These are indifference
+curves, which you're
+
+00:08:08.060 --> 00:08:10.640 align:middle line:84%
+going to work with extensively
+throughout the semester,
+
+00:08:10.640 --> 00:08:12.186 align:middle line:84%
+are going to have
+four properties.
+
+00:08:12.186 --> 00:08:18.442 align:middle line:90%
+
+
+00:08:18.442 --> 00:08:19.900 align:middle line:84%
+Properties of
+indifference curves--
+
+00:08:19.900 --> 00:08:26.720 align:middle line:84%
+the first property, OK,
+is, consumers prefer
+
+00:08:26.720 --> 00:08:28.330 align:middle line:90%
+higher indifference curves.
+
+00:08:28.330 --> 00:08:31.040 align:middle line:90%
+
+
+00:08:31.040 --> 00:08:32.630 align:middle line:84%
+So the further out
+the indifference
+
+00:08:32.630 --> 00:08:35.240 align:middle line:84%
+curve is, the more
+preferred it is.
+
+00:08:35.240 --> 00:08:35.740 align:middle line:90%
+OK.
+
+00:08:35.740 --> 00:08:39.570 align:middle line:84%
+And that just follows
+from non-satiation.
+
+00:08:39.570 --> 00:08:45.720 align:middle line:84%
+More is better, so quantities
+that are further out away
+
+00:08:45.720 --> 00:08:47.650 align:middle line:90%
+from the origin are better.
+
+00:08:47.650 --> 00:08:49.298 align:middle line:90%
+OK.
+
+00:08:49.298 --> 00:08:51.955 align:middle line:84%
+The second property
+is indifference curves
+
+00:08:51.955 --> 00:08:52.830 align:middle line:90%
+are downward sloping.
+
+00:08:52.830 --> 00:08:58.350 align:middle line:90%
+
+
+00:08:58.350 --> 00:09:01.350 align:middle line:84%
+We're not saying anything about
+the shape yet, just the slope,
+
+00:09:01.350 --> 00:09:04.410 align:middle line:84%
+that indifference curves
+are downward sloping.
+
+00:09:04.410 --> 00:09:09.180 align:middle line:84%
+And once again, this
+follows from non-satiation.
+
+00:09:09.180 --> 00:09:10.230 align:middle line:90%
+Why?
+
+00:09:10.230 --> 00:09:13.770 align:middle line:84%
+Because if indifference
+curves were upward sloping,
+
+00:09:13.770 --> 00:09:15.840 align:middle line:84%
+you wouldn't satisfy
+non-satiation.
+
+00:09:15.840 --> 00:09:18.090 align:middle line:84%
+Look at figure 2-2 with an
+upward sloping indifference
+
+00:09:18.090 --> 00:09:19.547 align:middle line:90%
+curve.
+
+00:09:19.547 --> 00:09:21.630 align:middle line:84%
+This is just one particular
+kind of upward sloping
+
+00:09:21.630 --> 00:09:23.500 align:middle line:84%
+indifference curve, but
+it's true for all of them.
+
+00:09:23.500 --> 00:09:25.333 align:middle line:84%
+If the indifference
+curve is upward sloping,
+
+00:09:25.333 --> 00:09:27.808 align:middle line:84%
+that means you'd be indifferent
+between one cookie and one
+
+00:09:27.808 --> 00:09:30.100 align:middle line:84%
+slice of pizza and two cookies
+and two slices of pizza.
+
+00:09:30.100 --> 00:09:32.200 align:middle line:84%
+That would violate
+non-satiation.
+
+00:09:32.200 --> 00:09:34.630 align:middle line:84%
+You can't be indifferent
+between less and more.
+
+00:09:34.630 --> 00:09:36.480 align:middle line:84%
+You have to always
+like more better.
+
+00:09:36.480 --> 00:09:38.640 align:middle line:84%
+So indifference curves
+have to be downward sloping
+
+00:09:38.640 --> 00:09:40.560 align:middle line:90%
+through non-satiation.
+
+00:09:40.560 --> 00:09:42.216 align:middle line:90%
+OK.
+
+00:09:42.216 --> 00:09:45.303 align:middle line:84%
+The third is, indifference
+curves never cross.
+
+00:09:45.303 --> 00:09:51.440 align:middle line:90%
+
+
+00:09:51.440 --> 00:09:53.990 align:middle line:90%
+Indifference curves never cross.
+
+00:09:53.990 --> 00:09:56.420 align:middle line:84%
+And the reason indifference
+curves can't cross
+
+00:09:56.420 --> 00:09:59.360 align:middle line:84%
+is because that would
+violate transitivity,
+
+00:09:59.360 --> 00:10:00.630 align:middle line:90%
+and more is better.
+
+00:10:00.630 --> 00:10:05.240 align:middle line:84%
+So let's look at figure 2-3 with
+crossing indifference curves.
+
+00:10:05.240 --> 00:10:06.920 align:middle line:90%
+OK.
+
+00:10:06.920 --> 00:10:11.000 align:middle line:84%
+In this graph, figure 2-3, A and
+B are on the same indifference
+
+00:10:11.000 --> 00:10:14.450 align:middle line:84%
+curve, and A and C are on
+the same indifference curve.
+
+00:10:14.450 --> 00:10:17.150 align:middle line:84%
+That means you must be
+indifferent between A and B
+
+00:10:17.150 --> 00:10:18.950 align:middle line:84%
+and indifference
+between A and C.
+
+00:10:18.950 --> 00:10:21.200 align:middle line:84%
+Well if you're indifferent
+between A and B and B and C
+
+00:10:21.200 --> 00:10:23.880 align:middle line:84%
+by transitivity, you must be
+indifferent between B and C.
+
+00:10:23.880 --> 00:10:25.380 align:middle line:90%
+But that can't be true.
+
+00:10:25.380 --> 00:10:28.570 align:middle line:84%
+You can't be different from B
+and C because B is more than C.
+
+00:10:28.570 --> 00:10:29.070 align:middle line:90%
+OK?
+
+00:10:29.070 --> 00:10:32.000 align:middle line:84%
+B is a dominant-- you get the
+same amount of cookies and more
+
+00:10:32.000 --> 00:10:32.730 align:middle line:90%
+pizza.
+
+00:10:32.730 --> 00:10:36.080 align:middle line:84%
+So you, by definition, have to
+like B better than C. So you
+
+00:10:36.080 --> 00:10:36.920 align:middle line:90%
+can't be--
+
+00:10:36.920 --> 00:10:41.700 align:middle line:84%
+it violates jointly
+transitivity and non-satiation.
+
+00:10:41.700 --> 00:10:42.520 align:middle line:90%
+OK.
+
+00:10:42.520 --> 00:10:44.400 align:middle line:90%
+So that's the third property.
+
+00:10:44.400 --> 00:10:51.226 align:middle line:84%
+And the fourth property
+is basically completeness,
+
+00:10:51.226 --> 00:10:55.590 align:middle line:84%
+which we express as, only
+one indifference curve
+
+00:10:55.590 --> 00:10:57.037 align:middle line:90%
+through any given point.
+
+00:10:57.037 --> 00:10:58.620 align:middle line:84%
+You can't have two
+indifference curves
+
+00:10:58.620 --> 00:11:00.270 align:middle line:90%
+that cross through one point.
+
+00:11:00.270 --> 00:11:00.880 align:middle line:90%
+OK.
+
+00:11:00.880 --> 00:11:06.000 align:middle line:84%
+So one 1 IC through any
+given point per point.
+
+00:11:06.000 --> 00:11:09.060 align:middle line:84%
+Per precise allocation it will
+be 1, because otherwise you
+
+00:11:09.060 --> 00:11:10.560 align:middle line:90%
+wouldn't know how to feel.
+
+00:11:10.560 --> 00:11:11.350 align:middle line:90%
+OK.
+
+00:11:11.350 --> 00:11:14.460 align:middle line:84%
+There has to be one indifference
+curve for every precise point.
+
+00:11:14.460 --> 00:11:16.560 align:middle line:90%
+OK.
+
+00:11:16.560 --> 00:11:19.560 align:middle line:84%
+So with these rules
+in mind, let's talk
+
+00:11:19.560 --> 00:11:21.310 align:middle line:84%
+about how you can use
+indifference curves.
+
+00:11:21.310 --> 00:11:23.268 align:middle line:84%
+Here's how I learned
+about indifference curves.
+
+00:11:23.268 --> 00:11:25.020 align:middle line:84%
+When I was a student
+in 1401, here's
+
+00:11:25.020 --> 00:11:26.160 align:middle line:84%
+how I learned
+indifference curves.
+
+00:11:26.160 --> 00:11:27.220 align:middle line:84%
+Actually it was
+a semester later.
+
+00:11:27.220 --> 00:11:28.140 align:middle line:84%
+I still didn't quite
+understand when
+
+00:11:28.140 --> 00:11:30.260 align:middle line:84%
+I left 1401, because I
+wasn't as smart as you all.
+
+00:11:30.260 --> 00:11:30.760 align:middle line:90%
+OK.
+
+00:11:30.760 --> 00:11:32.880 align:middle line:84%
+But I had a year
+off, and my year off
+
+00:11:32.880 --> 00:11:34.140 align:middle line:90%
+was with a graduate student.
+
+00:11:34.140 --> 00:11:35.640 align:middle line:84%
+And this graduate
+student was trying
+
+00:11:35.640 --> 00:11:37.325 align:middle line:84%
+to decide on where
+to go for their job.
+
+00:11:37.325 --> 00:11:38.700 align:middle line:84%
+And they said to
+me, look, we can
+
+00:11:38.700 --> 00:11:39.910 align:middle line:90%
+express an indifference curve.
+
+00:11:39.910 --> 00:11:42.493 align:middle line:84%
+This is one of the few graphs
+I'll draw for you this semester.
+
+00:11:42.493 --> 00:11:45.040 align:middle line:84%
+He said, look, there's
+two things I care about.
+
+00:11:45.040 --> 00:11:49.570 align:middle line:84%
+I care about school quality,
+like how highly ranked is where
+
+00:11:49.570 --> 00:11:51.490 align:middle line:84%
+I'm going to go,
+are my colleagues
+
+00:11:51.490 --> 00:11:54.590 align:middle line:84%
+the smartest, et cetera,
+and I care about location,
+
+00:11:54.590 --> 00:11:56.740 align:middle line:90%
+which is, how's the weather?
+
+00:11:56.740 --> 00:11:59.260 align:middle line:90%
+Will, this is weather.
+
+00:11:59.260 --> 00:12:00.020 align:middle line:90%
+OK.
+
+00:12:00.020 --> 00:12:01.990 align:middle line:90%
+And he had two choices.
+
+00:12:01.990 --> 00:12:07.490 align:middle line:84%
+His choices were Princeton,
+great quality, mediocre weather,
+
+00:12:07.490 --> 00:12:10.363 align:middle line:84%
+or Santa Cruz, not as good
+quality, great weather.
+
+00:12:10.363 --> 00:12:11.780 align:middle line:84%
+If you've ever
+been to Santa Cruz,
+
+00:12:11.780 --> 00:12:13.405 align:middle line:84%
+I don't know how
+anybody studies there.
+
+00:12:13.405 --> 00:12:15.055 align:middle line:84%
+You can walk out,
+steps out and surf.
+
+00:12:15.055 --> 00:12:15.555 align:middle line:90%
+OK.
+
+00:12:15.555 --> 00:12:19.690 align:middle line:84%
+And he basically said, look,
+at this point I'm indifferent.
+
+00:12:19.690 --> 00:12:23.060 align:middle line:84%
+I'm indifferent between
+better job at Princeton,
+
+00:12:23.060 --> 00:12:27.200 align:middle line:84%
+but mediocre weather, and
+a worse job at Santa Cruz--
+
+00:12:27.200 --> 00:12:28.370 align:middle line:90%
+no offense to Santa Cruz.
+
+00:12:28.370 --> 00:12:29.360 align:middle line:90%
+Princeton's an amazing place.
+
+00:12:29.360 --> 00:12:31.520 align:middle line:84%
+Santa Cruz is still a great
+place, but it's not Princeton.
+
+00:12:31.520 --> 00:12:32.170 align:middle line:90%
+OK.
+
+00:12:32.170 --> 00:12:35.290 align:middle line:84%
+A worse job at Santa
+Cruz and awesome weather
+
+00:12:35.290 --> 00:12:37.420 align:middle line:84%
+and being able to
+surf every day.
+
+00:12:37.420 --> 00:12:38.863 align:middle line:90%
+So he said, I'm indifferent.
+
+00:12:38.863 --> 00:12:40.780 align:middle line:84%
+He said, in the end,
+what did he decide to do?
+
+00:12:40.780 --> 00:12:44.820 align:middle line:84%
+In the end he decided to go to
+a place called the IMF, which
+
+00:12:44.820 --> 00:12:47.050 align:middle line:84%
+is not the thing from
+the Tom Cruise movies,
+
+00:12:47.050 --> 00:12:49.990 align:middle line:84%
+but actually the
+International Monetary Fund,
+
+00:12:49.990 --> 00:12:54.540 align:middle line:84%
+because that was in DC,
+which had better weather.
+
+00:12:54.540 --> 00:12:57.460 align:middle line:84%
+So it wasn't as good a job as
+Princeton-- this is Princeton,
+
+00:12:57.460 --> 00:12:59.190 align:middle line:90%
+this is Santa Cruz--
+
+00:12:59.190 --> 00:13:00.310 align:middle line:90%
+but it was better weather.
+
+00:13:00.310 --> 00:13:01.690 align:middle line:84%
+It wasn't as good
+weather as Santa Cruz,
+
+00:13:01.690 --> 00:13:02.740 align:middle line:90%
+but it was a better job.
+
+00:13:02.740 --> 00:13:04.900 align:middle line:84%
+And he decided that
+combination made him happier.
+
+00:13:04.900 --> 00:13:05.638 align:middle line:90%
+Is he right?
+
+00:13:05.638 --> 00:13:06.430 align:middle line:90%
+No, he's not right.
+
+00:13:06.430 --> 00:13:07.513 align:middle line:90%
+There's no sense of right.
+
+00:13:07.513 --> 00:13:09.450 align:middle line:84%
+Preferences are
+your preferences.
+
+00:13:09.450 --> 00:13:10.030 align:middle line:90%
+OK.
+
+00:13:10.030 --> 00:13:11.190 align:middle line:84%
+You might all feel
+very differently
+
+00:13:11.190 --> 00:13:12.400 align:middle line:90%
+about this set of choices.
+
+00:13:12.400 --> 00:13:14.025 align:middle line:84%
+This isn't when
+everybody's preferences
+
+00:13:14.025 --> 00:13:15.250 align:middle line:90%
+are correct or wrong.
+
+00:13:15.250 --> 00:13:15.910 align:middle line:90%
+OK.
+
+00:13:15.910 --> 00:13:18.150 align:middle line:84%
+This is just how we thought
+about this job choice
+
+00:13:18.150 --> 00:13:21.960 align:middle line:84%
+and how we used an
+indifference map to explain it.
+
+00:13:21.960 --> 00:13:23.070 align:middle line:90%
+OK.
+
+00:13:23.070 --> 00:13:25.565 align:middle line:90%
+Questions about that?
+
+00:13:25.565 --> 00:13:27.690 align:middle line:84%
+Questions about how these
+indifference curves work?
+
+00:13:27.690 --> 00:13:28.995 align:middle line:90%
+Yeah.
+
+00:13:28.995 --> 00:13:30.300 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:13:30.300 --> 00:13:31.600 align:middle line:84%
+PROFESSOR: Speak loudly
+so everyone can hear.
+
+00:13:31.600 --> 00:13:32.190 align:middle line:90%
+Thanks.
+
+00:13:32.190 --> 00:13:33.900 align:middle line:84%
+AUDIENCE: What would
+an indifference
+
+00:13:33.900 --> 00:13:37.382 align:middle line:84%
+curve where you prioritize
+quality a little bit more?
+
+00:13:37.382 --> 00:13:38.840 align:middle line:84%
+PROFESSOR: That's
+a great question.
+
+00:13:38.840 --> 00:13:41.410 align:middle line:84%
+So basically, once
+again, the question
+
+00:13:41.410 --> 00:13:43.580 align:middle line:84%
+is, how do you put quality
+into this framework?
+
+00:13:43.580 --> 00:13:45.517 align:middle line:84%
+Well, essentially
+what you would do
+
+00:13:45.517 --> 00:13:47.350 align:middle line:84%
+is you would say then
+I have two dimensions.
+
+00:13:47.350 --> 00:13:48.670 align:middle line:84%
+It's be quality and
+quantity of one good.
+
+00:13:48.670 --> 00:13:50.650 align:middle line:84%
+You'd have to add
+either a third dimension
+
+00:13:50.650 --> 00:13:52.310 align:middle line:84%
+or you'd say it's
+a different choice.
+
+00:13:52.310 --> 00:13:53.600 align:middle line:84%
+So what we'll do a
+lot in this course--
+
+00:13:53.600 --> 00:13:55.160 align:middle line:84%
+you can think of
+sequential choices.
+
+00:13:55.160 --> 00:13:58.000 align:middle line:84%
+So let's say, for example,
+you want to decide
+
+00:13:58.000 --> 00:14:00.140 align:middle line:90%
+between cookies and pizza.
+
+00:14:00.140 --> 00:14:01.040 align:middle line:90%
+You decide.
+
+00:14:01.040 --> 00:14:03.310 align:middle line:84%
+And now within
+cookies, if you decide,
+
+00:14:03.310 --> 00:14:05.420 align:middle line:84%
+I want to allocate
+$6 to cookies,
+
+00:14:05.420 --> 00:14:08.620 align:middle line:84%
+now you say my choice
+is one unbelievable $6
+
+00:14:08.620 --> 00:14:11.510 align:middle line:84%
+cookie or six
+terrible $1 cookies.
+
+00:14:11.510 --> 00:14:12.980 align:middle line:90%
+That's a new indifference curve.
+
+00:14:12.980 --> 00:14:14.813 align:middle line:84%
+You've already decided
+first how many you're
+
+00:14:14.813 --> 00:14:16.580 align:middle line:90%
+going to spend on cookies.
+
+00:14:16.580 --> 00:14:19.090 align:middle line:84%
+So we can always break
+any monster decision
+
+00:14:19.090 --> 00:14:22.070 align:middle line:84%
+to a set of sequential,
+two dimensional decisions.
+
+00:14:22.070 --> 00:14:23.780 align:middle line:90%
+So that's how you do it.
+
+00:14:23.780 --> 00:14:24.280 align:middle line:90%
+OK.
+
+00:14:24.280 --> 00:14:25.310 align:middle line:90%
+Good question.
+
+00:14:25.310 --> 00:14:26.750 align:middle line:90%
+Other questions.
+
+00:14:26.750 --> 00:14:27.250 align:middle line:90%
+Yeah.
+
+00:14:27.250 --> 00:14:29.560 align:middle line:84%
+AUDIENCE: So, like,
+for number [INAUDIBLE].
+
+00:14:29.560 --> 00:14:30.260 align:middle line:90%
+PROFESSOR: Yeah.
+
+00:14:30.260 --> 00:14:32.490 align:middle line:90%
+AUDIENCE: One curve per point.
+
+00:14:32.490 --> 00:14:34.740 align:middle line:84%
+That's like saying that,
+like, they're never crossing.
+
+00:14:34.740 --> 00:14:35.407 align:middle line:90%
+PROFESSOR: Yeah.
+
+00:14:35.407 --> 00:14:36.532 align:middle line:90%
+I always get that question.
+
+00:14:36.532 --> 00:14:38.750 align:middle line:84%
+It's technically different,
+but effectively the same.
+
+00:14:38.750 --> 00:14:41.910 align:middle line:90%
+
+
+00:14:41.910 --> 00:14:42.530 align:middle line:90%
+OK.
+
+00:14:42.530 --> 00:14:43.030 align:middle line:90%
+Good.
+
+00:14:43.030 --> 00:14:44.460 align:middle line:84%
+If I don't see your hand,
+by the way, shout out.
+
+00:14:44.460 --> 00:14:45.670 align:middle line:90%
+It's a big classroom.
+
+00:14:45.670 --> 00:14:46.450 align:middle line:90%
+OK.
+
+00:14:46.450 --> 00:14:49.380 align:middle line:84%
+So now we're going to
+move on from preferences
+
+00:14:49.380 --> 00:14:51.986 align:middle line:84%
+and go on to talking
+about utility.
+
+00:14:51.986 --> 00:15:01.170 align:middle line:90%
+
+
+00:15:01.170 --> 00:15:01.770 align:middle line:90%
+OK.
+
+00:15:01.770 --> 00:15:04.780 align:middle line:90%
+Point two, topic two, utility.
+
+00:15:04.780 --> 00:15:05.986 align:middle line:90%
+OK.
+
+00:15:05.986 --> 00:15:11.220 align:middle line:84%
+So basically, underlying
+where preferences come from
+
+00:15:11.220 --> 00:15:15.780 align:middle line:84%
+is a mathematical function
+we call the utility function.
+
+00:15:15.780 --> 00:15:18.000 align:middle line:84%
+It's basically how
+we mathematically
+
+00:15:18.000 --> 00:15:22.350 align:middle line:84%
+represent these graphical
+indifference curves.
+
+00:15:22.350 --> 00:15:24.054 align:middle line:90%
+OK.
+
+00:15:24.054 --> 00:15:27.090 align:middle line:84%
+So, of example, a
+common form of utility
+
+00:15:27.090 --> 00:15:32.350 align:middle line:84%
+function we'll use a lot this
+semester is the log utility
+
+00:15:32.350 --> 00:15:35.080 align:middle line:84%
+function, which we
+express the form,
+
+00:15:35.080 --> 00:15:39.160 align:middle line:84%
+utility is the square root,
+in this case of pizza slices
+
+00:15:39.160 --> 00:15:41.560 align:middle line:90%
+times the number of cookies.
+
+00:15:41.560 --> 00:15:44.480 align:middle line:84%
+That is a mathematical
+representation of preferences.
+
+00:15:44.480 --> 00:15:47.800 align:middle line:84%
+It says my utility
+is a square root
+
+00:15:47.800 --> 00:15:51.280 align:middle line:84%
+of the number of slice of pizza
+times the number of cookies.
+
+00:15:51.280 --> 00:15:52.880 align:middle line:84%
+S stands for pizza
+because it slices,
+
+00:15:52.880 --> 00:15:54.463 align:middle line:84%
+because we use P
+elsewhere for prices.
+
+00:15:54.463 --> 00:15:55.690 align:middle line:90%
+I don't want to be confusing.
+
+00:15:55.690 --> 00:15:57.010 align:middle line:90%
+OK.
+
+00:15:57.010 --> 00:15:59.740 align:middle line:84%
+So that says-- note this
+is consistent with what
+
+00:15:59.740 --> 00:16:02.110 align:middle line:84%
+I wrote up there about
+indifference curves.
+
+00:16:02.110 --> 00:16:03.850 align:middle line:84%
+Two slices of pizza
+and one cookie
+
+00:16:03.850 --> 00:16:05.680 align:middle line:84%
+gives me the square
+root of 2 utility.
+
+00:16:05.680 --> 00:16:07.210 align:middle line:84%
+One slice of pizza
+and two cookies
+
+00:16:07.210 --> 00:16:08.793 align:middle line:84%
+gives me the square
+root of 2 utility.
+
+00:16:08.793 --> 00:16:09.940 align:middle line:90%
+So I'm indifferent.
+
+00:16:09.940 --> 00:16:12.710 align:middle line:84%
+Two slices of pizza and two
+cookies gives me 2 utility,
+
+00:16:12.710 --> 00:16:14.080 align:middle line:90%
+so I'm happier.
+
+00:16:14.080 --> 00:16:16.490 align:middle line:84%
+So this is consistent with
+the indifference curves.
+
+00:16:16.490 --> 00:16:16.990 align:middle line:90%
+Yeah.
+
+00:16:16.990 --> 00:16:18.340 align:middle line:90%
+AUDIENCE: What is [INAUDIBLE]?
+
+00:16:18.340 --> 00:16:20.490 align:middle line:90%
+
+
+00:16:20.490 --> 00:16:22.240 align:middle line:84%
+PROFESSOR: That's a
+different indifferent.
+
+00:16:22.240 --> 00:16:23.440 align:middle line:84%
+You could write
+down-- like I said,
+
+00:16:23.440 --> 00:16:24.860 align:middle line:84%
+I'm not judging
+anybody's preferences,
+
+00:16:24.860 --> 00:16:26.480 align:middle line:84%
+but that would be a different
+mathematical function.
+
+00:16:26.480 --> 00:16:28.710 align:middle line:84%
+This is one of an infinite
+set of mathematical functions
+
+00:16:28.710 --> 00:16:29.330 align:middle line:90%
+to write down.
+
+00:16:29.330 --> 00:16:31.450 align:middle line:84%
+This is not a true
+representation.
+
+00:16:31.450 --> 00:16:32.860 align:middle line:90%
+This is an example.
+
+00:16:32.860 --> 00:16:34.380 align:middle line:84%
+You can write any
+utility function
+
+00:16:34.380 --> 00:16:35.020 align:middle line:90%
+you guys want to think of.
+
+00:16:35.020 --> 00:16:36.600 align:middle line:84%
+We can write it down and
+we'll write down many of them
+
+00:16:36.600 --> 00:16:37.300 align:middle line:90%
+this semester.
+
+00:16:37.300 --> 00:16:38.520 align:middle line:84%
+But I need to work
+with this one first
+
+00:16:38.520 --> 00:16:39.850 align:middle line:90%
+until we understand the rules.
+
+00:16:39.850 --> 00:16:41.294 align:middle line:90%
+Yeah.
+
+00:16:41.294 --> 00:16:42.780 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:16:42.780 --> 00:16:44.500 align:middle line:90%
+
+
+00:16:44.500 --> 00:16:48.137 align:middle line:84%
+So why do you [INAUDIBLE]
+decipher [INAUDIBLE].
+
+00:16:48.137 --> 00:16:48.970 align:middle line:90%
+PROFESSOR: Well, no.
+
+00:16:48.970 --> 00:16:51.460 align:middle line:84%
+But it shows your
+indifferent between S And C.
+
+00:16:51.460 --> 00:16:57.550 align:middle line:84%
+But it would show that
+you prefer more of both.
+
+00:16:57.550 --> 00:16:58.180 align:middle line:90%
+But it's true.
+
+00:16:58.180 --> 00:16:59.940 align:middle line:84%
+It shows you're indifferent
+between S times C. That's
+
+00:16:59.940 --> 00:17:00.940 align:middle line:90%
+absolutely right.
+
+00:17:00.940 --> 00:17:02.356 align:middle line:90%
+AUDIENCE: I think [INAUDIBLE].
+
+00:17:02.356 --> 00:17:05.190 align:middle line:90%
+
+
+00:17:05.190 --> 00:17:06.390 align:middle line:90%
+PROFESSOR: Between what?
+
+00:17:06.390 --> 00:17:07.589 align:middle line:90%
+AUDIENCE: Like [INAUDIBLE].
+
+00:17:07.589 --> 00:17:10.829 align:middle line:90%
+
+
+00:17:10.829 --> 00:17:13.062 align:middle line:90%
+PROFESSOR: Same as what?
+
+00:17:13.062 --> 00:17:14.520 align:middle line:84%
+AUDIENCE: Because
+if we said, like,
+
+00:17:14.520 --> 00:17:17.760 align:middle line:84%
+[INAUDIBLE] equals a constant
+for both types of functions
+
+00:17:17.760 --> 00:17:18.510 align:middle line:90%
+and the--
+
+00:17:18.510 --> 00:17:19.920 align:middle line:84%
+AUDIENCE: Like why do we
+need square root [INAUDIBLE]?
+
+00:17:19.920 --> 00:17:20.560 align:middle line:90%
+AUDIENCE: Yeah.
+
+00:17:20.560 --> 00:17:22.060 align:middle line:84%
+PROFESSOR: Oh,
+that's a great point.
+
+00:17:22.060 --> 00:17:23.200 align:middle line:90%
+That's an excellent point.
+
+00:17:23.200 --> 00:17:24.950 align:middle line:84%
+The reason we're going
+to need square root
+
+00:17:24.950 --> 00:17:28.980 align:middle line:84%
+is because it's a
+form of preferences--
+
+00:17:28.980 --> 00:17:31.960 align:middle line:84%
+it's a rule on
+preference that going
+
+00:17:31.960 --> 00:17:34.207 align:middle line:84%
+to help us do a lot of
+things well in this semester.
+
+00:17:34.207 --> 00:17:35.540 align:middle line:90%
+I'll explain that in one minute.
+
+00:17:35.540 --> 00:17:35.990 align:middle line:90%
+It's a good question.
+
+00:17:35.990 --> 00:17:36.740 align:middle line:90%
+Now I understand.
+
+00:17:36.740 --> 00:17:37.310 align:middle line:90%
+Thank you.
+
+00:17:37.310 --> 00:17:37.810 align:middle line:90%
+Yes.
+
+00:17:37.810 --> 00:17:41.200 align:middle line:84%
+In fact, that question leads to
+a natural next question, which
+
+00:17:41.200 --> 00:17:42.980 align:middle line:90%
+is what the hell is utility?
+
+00:17:42.980 --> 00:17:44.390 align:middle line:90%
+What does it mean?
+
+00:17:44.390 --> 00:17:48.610 align:middle line:84%
+And the answer is, utility
+means nothing cardinally.
+
+00:17:48.610 --> 00:17:50.260 align:middle line:90%
+It only has meanings ordinally.
+
+00:17:50.260 --> 00:17:54.800 align:middle line:84%
+That's what I mean is a utility
+of 3 is a meaningless concept.
+
+00:17:54.800 --> 00:17:57.890 align:middle line:84%
+Utility only matters
+in an ordinal sense,
+
+00:17:57.890 --> 00:18:00.020 align:middle line:90%
+in the sense of ranking choices.
+
+00:18:00.020 --> 00:18:02.560 align:middle line:84%
+So utility functions
+will simply be mappings
+
+00:18:02.560 --> 00:18:05.290 align:middle line:84%
+that we use to rank choices,
+not mappings that we
+
+00:18:05.290 --> 00:18:08.080 align:middle line:84%
+use to say this choice is
+50% better than that choice.
+
+00:18:08.080 --> 00:18:09.170 align:middle line:90%
+It's only for ranking.
+
+00:18:09.170 --> 00:18:10.670 align:middle line:84%
+So the number itself
+doesn't matter.
+
+00:18:10.670 --> 00:18:12.670 align:middle line:84%
+And by that same question,
+well, the ranking of S times C
+
+00:18:12.670 --> 00:18:14.270 align:middle line:84%
+is the same as the ranking
+of squared S times C,
+
+00:18:14.270 --> 00:18:15.670 align:middle line:90%
+so why do we write it that way?
+
+00:18:15.670 --> 00:18:16.170 align:middle line:90%
+OK.
+
+00:18:16.170 --> 00:18:17.800 align:middle line:84%
+And the reason we
+write it that way
+
+00:18:17.800 --> 00:18:21.850 align:middle line:84%
+is because utility functions
+of this general form,
+
+00:18:21.850 --> 00:18:24.580 align:middle line:84%
+of this power form
+with less than 1,
+
+00:18:24.580 --> 00:18:28.090 align:middle line:84%
+will deliver an important
+real world consequence.
+
+00:18:28.090 --> 00:18:31.406 align:middle line:84%
+And we see that through the
+notion of marginal utility.
+
+00:18:31.406 --> 00:18:37.015 align:middle line:90%
+
+
+00:18:37.015 --> 00:18:37.515 align:middle line:90%
+OK.
+
+00:18:37.515 --> 00:18:40.660 align:middle line:84%
+So once again, this is just
+one form of preferences.
+
+00:18:40.660 --> 00:18:42.220 align:middle line:84%
+The question is
+absolutely right.
+
+00:18:42.220 --> 00:18:44.653 align:middle line:84%
+This mapping would work
+just fine as S times C
+
+00:18:44.653 --> 00:18:47.070 align:middle line:84%
+or S-squared times C-squared
+or S to the millionth times C
+
+00:18:47.070 --> 00:18:47.950 align:middle line:90%
+to the millionth.
+
+00:18:47.950 --> 00:18:49.700 align:middle line:84%
+Because the numbers
+don't matter.
+
+00:18:49.700 --> 00:18:50.950 align:middle line:90%
+It's the ranking that matters.
+
+00:18:50.950 --> 00:18:52.330 align:middle line:90%
+All those are the same ranking.
+
+00:18:52.330 --> 00:18:54.960 align:middle line:84%
+But those functions deliver
+something very different,
+
+00:18:54.960 --> 00:18:56.460 align:middle line:84%
+which would violate
+the way we think
+
+00:18:56.460 --> 00:18:59.760 align:middle line:84%
+about the real world,
+which is that basically
+
+00:18:59.760 --> 00:19:03.450 align:middle line:84%
+the fundamental driver of all
+consumer decisions we'll make
+
+00:19:03.450 --> 00:19:05.070 align:middle line:84%
+this semester--
+remember I said, I'm
+
+00:19:05.070 --> 00:19:07.448 align:middle line:84%
+going to tell you 100 times
+things are really important.
+
+00:19:07.448 --> 00:19:08.490 align:middle line:90%
+This is really important.
+
+00:19:08.490 --> 00:19:08.990 align:middle line:90%
+OK.
+
+00:19:08.990 --> 00:19:11.850 align:middle line:84%
+The fundamental driver
+is the key assumption
+
+00:19:11.850 --> 00:19:19.410 align:middle line:84%
+that we make of diminishing
+marginal utility.
+
+00:19:19.410 --> 00:19:22.710 align:middle line:84%
+That is, we assume
+more is better,
+
+00:19:22.710 --> 00:19:26.320 align:middle line:84%
+but the next unit is not quite
+as good as the one before.
+
+00:19:26.320 --> 00:19:29.150 align:middle line:84%
+We assume marginal
+utility diminishes.
+
+00:19:29.150 --> 00:19:31.150 align:middle line:84%
+We assume each
+additional unit makes
+
+00:19:31.150 --> 00:19:33.287 align:middle line:84%
+you less happy than
+the one before,
+
+00:19:33.287 --> 00:19:35.620 align:middle line:84%
+which wouldn't be true if we
+didn't have the square root
+
+00:19:35.620 --> 00:19:36.940 align:middle line:90%
+function there.
+
+00:19:36.940 --> 00:19:38.110 align:middle line:90%
+OK.
+
+00:19:38.110 --> 00:19:39.800 align:middle line:90%
+Why do we assume that?
+
+00:19:39.800 --> 00:19:40.890 align:middle line:90%
+Because it makes sense.
+
+00:19:40.890 --> 00:19:41.390 align:middle line:90%
+OK.
+
+00:19:41.390 --> 00:19:45.130 align:middle line:84%
+It makes sense that basically
+the 10th slice of pizza makes
+
+00:19:45.130 --> 00:19:47.620 align:middle line:84%
+you less happy than the
+ninth slice of pizza.
+
+00:19:47.620 --> 00:19:49.780 align:middle line:84%
+It makes sense that the
+fifth cookie makes you less
+
+00:19:49.780 --> 00:19:51.140 align:middle line:90%
+happy than the fourth cookie.
+
+00:19:51.140 --> 00:19:52.750 align:middle line:84%
+It makes sense that your
+fifth favorite movie
+
+00:19:52.750 --> 00:19:54.958 align:middle line:84%
+makes you less happy than
+your fourth favorite movie.
+
+00:19:54.958 --> 00:19:57.980 align:middle line:84%
+Now, it could be tiny
+increments between them,
+
+00:19:57.980 --> 00:20:00.260 align:middle line:84%
+but it makes sense that
+when you rank things,
+
+00:20:00.260 --> 00:20:02.200 align:middle line:90%
+the next one is worth less.
+
+00:20:02.200 --> 00:20:02.870 align:middle line:90%
+OK.
+
+00:20:02.870 --> 00:20:06.250 align:middle line:84%
+So, for example, let's
+go to figure 2-4,
+
+00:20:06.250 --> 00:20:09.007 align:middle line:84%
+and let's hold the
+number of pizza slices--
+
+00:20:09.007 --> 00:20:10.840 align:middle line:84%
+by the way Andrew, we
+should change that to,
+
+00:20:10.840 --> 00:20:13.310 align:middle line:84%
+instead of holding pizza, we
+should say hold pizza slices.
+
+00:20:13.310 --> 00:20:13.810 align:middle line:90%
+OK.
+
+00:20:13.810 --> 00:20:17.510 align:middle line:84%
+Let's change the number of
+pizza slices constant at 2.
+
+00:20:17.510 --> 00:20:20.960 align:middle line:84%
+Let's assume you for sure decide
+you want two slices of pizza.
+
+00:20:20.960 --> 00:20:22.520 align:middle line:84%
+Now you're going
+to ask yourself,
+
+00:20:22.520 --> 00:20:27.060 align:middle line:84%
+how does my utility vary as
+I have additional cookies?
+
+00:20:27.060 --> 00:20:29.190 align:middle line:84%
+The answer is, if
+I have one cookie,
+
+00:20:29.190 --> 00:20:31.650 align:middle line:84%
+my utility is 1.4
+square root of 2.
+
+00:20:31.650 --> 00:20:34.110 align:middle line:84%
+If I have two cookies,
+my utility's 2.
+
+00:20:34.110 --> 00:20:37.550 align:middle line:84%
+If I have three cookies,
+it's 2.45 and so on.
+
+00:20:37.550 --> 00:20:38.774 align:middle line:90%
+OK.
+
+00:20:38.774 --> 00:20:42.530 align:middle line:84%
+Basically what you see is
+that the incremental utility
+
+00:20:42.530 --> 00:20:44.550 align:middle line:84%
+from each additional
+cookie is falling.
+
+00:20:44.550 --> 00:20:47.240 align:middle line:90%
+That's shown in figure 2-5.
+
+00:20:47.240 --> 00:20:51.650 align:middle line:84%
+Figure 2-5 illustrates
+diminishing marginal utility.
+
+00:20:51.650 --> 00:20:54.720 align:middle line:84%
+Each additional cookie
+makes you less happy,
+
+00:20:54.720 --> 00:20:57.590 align:middle line:84%
+holding constant the
+number of pizzas.
+
+00:20:57.590 --> 00:20:59.075 align:middle line:90%
+OK.
+
+00:20:59.075 --> 00:21:06.180 align:middle line:84%
+So basically this is an
+enormously sensible assumption.
+
+00:21:06.180 --> 00:21:07.170 align:middle line:90%
+It's an assumption.
+
+00:21:07.170 --> 00:21:10.460 align:middle line:84%
+As I said, no one can tell you
+what your preferences should be.
+
+00:21:10.460 --> 00:21:14.450 align:middle line:84%
+But it turns out, we think
+most people's preferences
+
+00:21:14.450 --> 00:21:17.310 align:middle line:84%
+satisfy the principle of
+diminishing marginal utility.
+
+00:21:17.310 --> 00:21:19.550 align:middle line:84%
+And that is going to drive
+a lot of the mathematics
+
+00:21:19.550 --> 00:21:21.470 align:middle line:90%
+we're going to do this semester.
+
+00:21:21.470 --> 00:21:24.100 align:middle line:84%
+We will give you examples
+where it's not true.
+
+00:21:24.100 --> 00:21:26.350 align:middle line:84%
+We'll give you examples of
+increasing marginal utility
+
+00:21:26.350 --> 00:21:28.820 align:middle line:84%
+and constant marginal utility
+and have you discuss them.
+
+00:21:28.820 --> 00:21:30.820 align:middle line:84%
+But we're going to generally
+assume diminishing.
+
+00:21:30.820 --> 00:21:32.654 align:middle line:90%
+Question.
+
+00:21:32.654 --> 00:21:33.880 align:middle line:90%
+AUDIENCE: [INAUDIBLE].
+
+00:21:33.880 --> 00:21:37.150 align:middle line:90%
+
+
+00:21:37.150 --> 00:21:39.580 align:middle line:84%
+Doesn't it-- does it
+violate nonsatiation
+
+00:21:39.580 --> 00:21:43.370 align:middle line:84%
+because it implies that you have
+no pizza but you have cookies?
+
+00:21:43.370 --> 00:21:45.310 align:middle line:90%
+Then there's no utility?
+
+00:21:45.310 --> 00:21:47.440 align:middle line:84%
+PROFESSOR: That's
+a great question.
+
+00:21:47.440 --> 00:21:52.630 align:middle line:84%
+That's essentially,
+with these preferences,
+
+00:21:52.630 --> 00:21:55.300 align:middle line:84%
+it would say that essentially
+your preferences are
+
+00:21:55.300 --> 00:21:57.620 align:middle line:84%
+such that if you
+can't have a cookie,
+
+00:21:57.620 --> 00:21:59.210 align:middle line:84%
+you don't care how
+much pizza you get.
+
+00:21:59.210 --> 00:22:00.760 align:middle line:84%
+That doesn't
+violate nonsatiation
+
+00:22:00.760 --> 00:22:03.430 align:middle line:90%
+because basically that is--
+
+00:22:03.430 --> 00:22:05.762 align:middle line:84%
+nonsatiation says more
+of everything is better.
+
+00:22:05.762 --> 00:22:08.470 align:middle line:84%
+It doesn't say more of one thing
+is better, more of any one thing
+
+00:22:08.470 --> 00:22:08.960 align:middle line:90%
+is better.
+
+00:22:08.960 --> 00:22:10.640 align:middle line:84%
+Nonsatiation says more
+of everything is better.
+
+00:22:10.640 --> 00:22:12.170 align:middle line:84%
+It can't be true that if
+you get more of everything,
+
+00:22:12.170 --> 00:22:12.620 align:middle line:90%
+you're better off.
+
+00:22:12.620 --> 00:22:13.930 align:middle line:84%
+It can be true, getting
+more of one thing
+
+00:22:13.930 --> 00:22:15.310 align:middle line:90%
+doesn't make you better off.
+
+00:22:15.310 --> 00:22:17.890 align:middle line:84%
+So think about left
+shoes and right shoes.
+
+00:22:17.890 --> 00:22:18.440 align:middle line:90%
+OK.
+
+00:22:18.440 --> 00:22:19.880 align:middle line:90%
+It doesn't matter how many--
+
+00:22:19.880 --> 00:22:20.950 align:middle line:84%
+if you only have
+one left shoe, it
+
+00:22:20.950 --> 00:22:22.825 align:middle line:84%
+doesn't matter how many
+right shoes you have.
+
+00:22:22.825 --> 00:22:24.480 align:middle line:84%
+So it doesn't violate
+more is better
+
+00:22:24.480 --> 00:22:27.105 align:middle line:84%
+but you'd be better off with two
+left shoes and two right shoes
+
+00:22:27.105 --> 00:22:29.490 align:middle line:84%
+than one left shoe
+and one right shoe.
+
+00:22:29.490 --> 00:22:29.990 align:middle line:90%
+Yeah.
+
+00:22:29.990 --> 00:22:31.080 align:middle line:90%
+Good question.
+
+00:22:31.080 --> 00:22:31.580 align:middle line:90%
+Good.
+
+00:22:31.580 --> 00:22:32.538 align:middle line:90%
+I love these questions.
+
+00:22:32.538 --> 00:22:33.360 align:middle line:90%
+Thank you so much.
+
+00:22:33.360 --> 00:22:34.152 align:middle line:90%
+OK.
+
+00:22:34.152 --> 00:22:38.510 align:middle line:84%
+So basically, with that
+in mind, let's talk about,
+
+00:22:38.510 --> 00:22:41.070 align:middle line:84%
+how do we-- we can now
+go back and ask, well
+
+00:22:41.070 --> 00:22:44.360 align:middle line:84%
+what drives the shape and
+slope of indifference curves?
+
+00:22:44.360 --> 00:22:45.390 align:middle line:90%
+OK.
+
+00:22:45.390 --> 00:22:48.750 align:middle line:84%
+So what is the slope of
+the indifference curve?
+
+00:22:48.750 --> 00:22:50.690 align:middle line:84%
+The slope of the
+indifference curve
+
+00:22:50.690 --> 00:22:53.540 align:middle line:84%
+is the rate at which we're
+willing to trade off--
+
+00:22:53.540 --> 00:22:55.440 align:middle line:84%
+just definitionally,
+mathematically--
+
+00:22:55.440 --> 00:22:59.720 align:middle line:84%
+the rate at which we're willing
+to trade off slices of pizza
+
+00:22:59.720 --> 00:23:01.220 align:middle line:90%
+for cookies.
+
+00:23:01.220 --> 00:23:02.750 align:middle line:90%
+OK.
+
+00:23:02.750 --> 00:23:06.830 align:middle line:84%
+The rate at which we're
+willing to trade off,
+
+00:23:06.830 --> 00:23:08.390 align:middle line:90%
+basically one good for another.
+
+00:23:08.390 --> 00:23:08.890 align:middle line:90%
+OK.
+
+00:23:08.890 --> 00:23:12.290 align:middle line:84%
+So we'll call that
+delta-S, delta-C
+
+00:23:12.290 --> 00:23:14.630 align:middle line:84%
+is the slope-- at
+any point that's
+
+00:23:14.630 --> 00:23:16.400 align:middle line:84%
+the slope of the
+indifference curve.
+
+00:23:16.400 --> 00:23:19.540 align:middle line:84%
+The rate at which you're willing
+to trade the good on the y-axis
+
+00:23:19.540 --> 00:23:20.840 align:middle line:90%
+for the good on the x-axis.
+
+00:23:20.840 --> 00:23:22.520 align:middle line:84%
+We're going to just define
+it this way for convenience.
+
+00:23:22.520 --> 00:23:23.810 align:middle line:90%
+Obviously you can invert it.
+
+00:23:23.810 --> 00:23:24.620 align:middle line:90%
+It doesn't change anything.
+
+00:23:24.620 --> 00:23:26.870 align:middle line:84%
+But for convenience we'll
+always think of it this way.
+
+00:23:26.870 --> 00:23:30.130 align:middle line:84%
+The rate at which you're willing
+to trade the good on the y-axis
+
+00:23:30.130 --> 00:23:32.165 align:middle line:90%
+for the good on the x-axis.
+
+00:23:32.165 --> 00:23:32.665 align:middle line:90%
+OK.
+
+00:23:32.665 --> 00:23:39.880 align:middle line:84%
+And we're going to call this the
+marginal rate of substitution.
+
+00:23:39.880 --> 00:23:42.320 align:middle line:84%
+The MRS, a key concept
+for this class,
+
+00:23:42.320 --> 00:23:46.580 align:middle line:84%
+the MRS, the marginal
+rate of substitution.
+
+00:23:46.580 --> 00:23:47.080 align:middle line:90%
+OK.
+
+00:23:47.080 --> 00:23:50.020 align:middle line:84%
+That is the rate at which
+you're willing to trade off
+
+00:23:50.020 --> 00:23:53.647 align:middle line:84%
+the good on the y-axis for
+the good on the x-axis.
+
+00:23:53.647 --> 00:23:54.147 align:middle line:90%
+OK.
+
+00:23:54.147 --> 00:23:57.350 align:middle line:90%
+Now, you're not really trading.
+
+00:23:57.350 --> 00:24:00.040 align:middle line:84%
+We're not in some ancient
+barter system where you're
+
+00:24:00.040 --> 00:24:01.880 align:middle line:90%
+trading pizza for cookies.
+
+00:24:01.880 --> 00:24:05.570 align:middle line:84%
+But effectively you are
+because of opportunity cost.
+
+00:24:05.570 --> 00:24:07.700 align:middle line:84%
+Given a budget-- we haven't
+given you a budget yet,
+
+00:24:07.700 --> 00:24:09.890 align:middle line:84%
+but next time we
+will-- given a budget,
+
+00:24:09.890 --> 00:24:13.740 align:middle line:84%
+any money you spend on pizza you
+can't spend on cookies and vice
+
+00:24:13.740 --> 00:24:14.240 align:middle line:90%
+versa.
+
+00:24:14.240 --> 00:24:15.833 align:middle line:90%
+So effectively it's a trade.
+
+00:24:15.833 --> 00:24:17.750 align:middle line:84%
+By buying a slice of
+pizza, you're essentially
+
+00:24:17.750 --> 00:24:18.960 align:middle line:90%
+trading away cookies.
+
+00:24:18.960 --> 00:24:19.950 align:middle line:84%
+Not that you're
+trading them away
+
+00:24:19.950 --> 00:24:21.325 align:middle line:84%
+but you're trading
+away the money
+
+00:24:21.325 --> 00:24:22.880 align:middle line:90%
+you could use to buy cookies.
+
+00:24:22.880 --> 00:24:23.400 align:middle line:90%
+OK.
+
+00:24:23.400 --> 00:24:26.460 align:middle line:84%
+So in a world with only two
+goods, whenever you buy one,
+
+00:24:26.460 --> 00:24:28.110 align:middle line:90%
+you're trading away the other.
+
+00:24:28.110 --> 00:24:29.110 align:middle line:84%
+Now that doesn't
+operate directly.
+
+00:24:29.110 --> 00:24:30.780 align:middle line:84%
+It operates through
+the budget constraint.
+
+00:24:30.780 --> 00:24:32.322 align:middle line:84%
+But that's the way
+to think about it.
+
+00:24:32.322 --> 00:24:35.150 align:middle line:84%
+So you're substituting
+pizza for cookies.
+
+00:24:35.150 --> 00:24:39.150 align:middle line:84%
+Now how does this relate
+to the utility function?
+
+00:24:39.150 --> 00:24:40.620 align:middle line:90%
+Well here's what's kind of cool.
+
+00:24:40.620 --> 00:24:41.826 align:middle line:90%
+OK.
+
+00:24:41.826 --> 00:24:46.460 align:middle line:84%
+Think about an incremental move
+along an indifference curve.
+
+00:24:46.460 --> 00:24:48.710 align:middle line:84%
+An incremental move along
+an indifference curve
+
+00:24:48.710 --> 00:24:52.610 align:middle line:84%
+is essentially, you're giving
+up a little slice of pizza
+
+00:24:52.610 --> 00:24:54.810 align:middle line:84%
+to get a little more
+cookie on the margin.
+
+00:24:54.810 --> 00:25:01.070 align:middle line:84%
+So that's saying, you
+give up delta-S times
+
+00:25:01.070 --> 00:25:02.700 align:middle line:90%
+the marginal utility of slice.
+
+00:25:02.700 --> 00:25:05.070 align:middle line:84%
+So you give up a little
+bit of slice of pizza,
+
+00:25:05.070 --> 00:25:09.230 align:middle line:84%
+which you liked MUs, that's
+your marginal utility for pizza,
+
+00:25:09.230 --> 00:25:12.230 align:middle line:84%
+and you're getting a
+little more cookie, which
+
+00:25:12.230 --> 00:25:14.620 align:middle line:84%
+you value at your marginal
+utility for cookies.
+
+00:25:14.620 --> 00:25:15.120 align:middle line:90%
+OK.
+
+00:25:15.120 --> 00:25:17.990 align:middle line:84%
+That's the equation of-- that's
+a delta along that curve.
+
+00:25:17.990 --> 00:25:18.490 align:middle line:90%
+OK.
+
+00:25:18.490 --> 00:25:20.920 align:middle line:84%
+You give up a little
+pizza, which costs you
+
+00:25:20.920 --> 00:25:22.750 align:middle line:90%
+your marginal utility of pizza.
+
+00:25:22.750 --> 00:25:24.940 align:middle line:84%
+You get some cookies,
+which gains you
+
+00:25:24.940 --> 00:25:26.440 align:middle line:90%
+marginal utility of cookies.
+
+00:25:26.440 --> 00:25:27.160 align:middle line:90%
+OK.
+
+00:25:27.160 --> 00:25:32.530 align:middle line:84%
+Rewriting this, we get
+that delta-S delta-C,
+
+00:25:32.530 --> 00:25:45.050 align:middle line:84%
+which I said is the MRS, is
+equal to minus MUc over MUs
+
+00:25:45.050 --> 00:25:48.080 align:middle line:84%
+The MRS is the ratio
+of marginal utilities.
+
+00:25:48.080 --> 00:25:50.500 align:middle line:84%
+That is, the slope of
+the indifference curve
+
+00:25:50.500 --> 00:25:53.330 align:middle line:84%
+is the ratio of the
+marginal utilities.
+
+00:25:53.330 --> 00:25:57.210 align:middle line:84%
+And that's how we tie the
+math and the graph together.
+
+00:25:57.210 --> 00:25:58.960 align:middle line:84%
+That's how we bring
+the math and the graph
+
+00:25:58.960 --> 00:26:01.960 align:middle line:84%
+together, that basically the
+slope of the indifference curve
+
+00:26:01.960 --> 00:26:06.010 align:middle line:84%
+is the MRS is the negative
+opposite of the ratio
+
+00:26:06.010 --> 00:26:07.640 align:middle line:90%
+of marginal utilities.
+
+00:26:07.640 --> 00:26:10.168 align:middle line:90%
+Now this is very tricky.
+
+00:26:10.168 --> 00:26:11.710 align:middle line:84%
+Here's the one thing
+you need to keep
+
+00:26:11.710 --> 00:26:15.680 align:middle line:84%
+in mind, which is to remember
+that the reason there's
+
+00:26:15.680 --> 00:26:18.980 align:middle line:84%
+a negative sign is that
+marginal utilities are
+
+00:26:18.980 --> 00:26:21.950 align:middle line:90%
+negative functions of quantity.
+
+00:26:21.950 --> 00:26:25.650 align:middle line:84%
+The more you get, the lower
+your marginal utility is.
+
+00:26:25.650 --> 00:26:28.110 align:middle line:84%
+Utility is a positive
+function of quantity.
+
+00:26:28.110 --> 00:26:30.330 align:middle line:84%
+But because of diminishing
+marginal utility,
+
+00:26:30.330 --> 00:26:32.780 align:middle line:84%
+marginal utility is a
+negative function of quantity.
+
+00:26:32.780 --> 00:26:35.040 align:middle line:84%
+You got to embed
+that in your brain.
+
+00:26:35.040 --> 00:26:35.540 align:middle line:90%
+OK.
+
+00:26:35.540 --> 00:26:38.402 align:middle line:84%
+More is better says utility is
+a positive function of quantity,
+
+00:26:38.402 --> 00:26:40.235 align:middle line:84%
+except of course in
+this important case that
+
+00:26:40.235 --> 00:26:42.080 align:middle line:84%
+was pointed out there, positive
+function of both things going
+
+00:26:42.080 --> 00:26:42.600 align:middle line:90%
+on.
+
+00:26:42.600 --> 00:26:46.290 align:middle line:84%
+But marginal utility is a
+negative function of quantity.
+
+00:26:46.290 --> 00:26:46.850 align:middle line:90%
+OK.
+
+00:26:46.850 --> 00:26:49.460 align:middle line:84%
+You're less happy by the
+next incremental unit
+
+00:26:49.460 --> 00:26:51.350 align:middle line:84%
+than you were by
+the ones before.
+
+00:26:51.350 --> 00:26:52.541 align:middle line:90%
+OK.
+
+00:26:52.541 --> 00:26:57.840 align:middle line:84%
+So basically, as you get
+fewer slices and more cookies,
+
+00:26:57.840 --> 00:26:59.130 align:middle line:90%
+what is happening?
+
+00:26:59.130 --> 00:27:02.877 align:middle line:84%
+Well, the marginal utility
+of slices is rising.
+
+00:27:02.877 --> 00:27:05.210 align:middle line:84%
+You're giving up pizza slices
+so your marginal utility's
+
+00:27:05.210 --> 00:27:06.240 align:middle line:90%
+going up.
+
+00:27:06.240 --> 00:27:09.705 align:middle line:84%
+The marginal utility
+of cookies is falling.
+
+00:27:09.705 --> 00:27:10.205 align:middle line:90%
+OK.
+
+00:27:10.205 --> 00:27:16.180 align:middle line:84%
+So what you get is basically a
+decline in the value of the MRS.
+
+00:27:16.180 --> 00:27:19.800 align:middle line:84%
+The margin utility of
+pizzas is slightly rising.
+
+00:27:19.800 --> 00:27:20.300 align:middle line:90%
+OK.
+
+00:27:20.300 --> 00:27:22.310 align:middle line:84%
+Margin utility of cookies
+is slightly falling.
+
+00:27:22.310 --> 00:27:25.490 align:middle line:84%
+This ratio falls,
+so the MRS falls,
+
+00:27:25.490 --> 00:27:29.560 align:middle line:84%
+so you get this downward
+sloping indifference curve.
+
+00:27:29.560 --> 00:27:30.230 align:middle line:90%
+OK.
+
+00:27:30.230 --> 00:27:31.758 align:middle line:90%
+So this is sort of hard.
+
+00:27:31.758 --> 00:27:33.800 align:middle line:84%
+So let's see this
+mathematically and graphically.
+
+00:27:33.800 --> 00:27:35.020 align:middle line:90%
+Let's start with the math.
+
+00:27:35.020 --> 00:27:35.810 align:middle line:90%
+OK.
+
+00:27:35.810 --> 00:27:38.380 align:middle line:90%
+Let's start with the math.
+
+00:27:38.380 --> 00:27:39.290 align:middle line:90%
+OK.
+
+00:27:39.290 --> 00:27:44.570 align:middle line:84%
+We said utility is the
+square root of S times C. OK.
+
+00:27:44.570 --> 00:27:46.970 align:middle line:84%
+So what is the marginal
+utility of cookies?
+
+00:27:46.970 --> 00:27:49.870 align:middle line:84%
+We're just going to
+differentiate this with respect
+
+00:27:49.870 --> 00:27:51.940 align:middle line:84%
+to C. Differentiate
+this function
+
+00:27:51.940 --> 00:27:54.380 align:middle line:84%
+with respect to C,
+what do you get?
+
+00:27:54.380 --> 00:27:59.230 align:middle line:84%
+So delta-U, delta-C
+you get 0.5 times
+
+00:27:59.230 --> 00:28:02.650 align:middle line:84%
+the number of slices of pizza
+over the square root of S
+
+00:28:02.650 --> 00:28:05.825 align:middle line:90%
+times C.
+
+00:28:05.825 --> 00:28:06.325 align:middle line:90%
+OK.
+
+00:28:06.325 --> 00:28:11.210 align:middle line:84%
+What is the marginal utility
+of pizza, slice of pizza?
+
+00:28:11.210 --> 00:28:22.510 align:middle line:84%
+You get DU DS equals 0.5 times
+C over square root of S times C.
+
+00:28:22.510 --> 00:28:24.510 align:middle line:84%
+And once again, I apologize
+for the handwriting.
+
+00:28:24.510 --> 00:28:26.220 align:middle line:90%
+Please ask if it's not clear.
+
+00:28:26.220 --> 00:28:27.352 align:middle line:90%
+OK?
+
+00:28:27.352 --> 00:28:29.060 align:middle line:84%
+So I'm just differentiating
+this function
+
+00:28:29.060 --> 00:28:31.280 align:middle line:84%
+to get the two
+marginal utilities.
+
+00:28:31.280 --> 00:28:32.160 align:middle line:90%
+OK.
+
+00:28:32.160 --> 00:28:36.590 align:middle line:84%
+If I take, based on these two
+marginal utilities, the MRS,
+
+00:28:36.590 --> 00:28:39.690 align:middle line:84%
+which is the negative
+of the ratio,
+
+00:28:39.690 --> 00:28:47.505 align:middle line:84%
+the MRS equals minus S over C,
+for this particular example.
+
+00:28:47.505 --> 00:28:49.380 align:middle line:84%
+These aren't general
+rules I'm deriving here.
+
+00:28:49.380 --> 00:28:53.960 align:middle line:84%
+For this example the
+MRS is minus S over C.
+
+00:28:53.960 --> 00:29:00.260 align:middle line:84%
+So basically, what the MRS is
+showing you is that the MRS
+
+00:29:00.260 --> 00:29:02.090 align:middle line:90%
+for slice of cookies--
+
+00:29:02.090 --> 00:29:04.220 align:middle line:84%
+for slice of pizza
+opposed to cookies
+
+00:29:04.220 --> 00:29:06.410 align:middle line:84%
+is rising as you get
+more slices and falling
+
+00:29:06.410 --> 00:29:07.650 align:middle line:90%
+as you get more cookies.
+
+00:29:07.650 --> 00:29:11.710 align:middle line:90%
+So let's see this in figure 2-6.
+
+00:29:11.710 --> 00:29:12.370 align:middle line:90%
+OK.
+
+00:29:12.370 --> 00:29:15.410 align:middle line:84%
+Figure 2-6 shows the
+indifference curve again,
+
+00:29:15.410 --> 00:29:18.100 align:middle line:90%
+but now with the MRS is plotted.
+
+00:29:18.100 --> 00:29:20.930 align:middle line:84%
+Remember, the indifference curve
+is not linear in this case,
+
+00:29:20.930 --> 00:29:23.600 align:middle line:84%
+so the MRS changes along
+the indifference curve.
+
+00:29:23.600 --> 00:29:26.603 align:middle line:84%
+So I'm giving you local
+approximations to the MRS
+
+00:29:26.603 --> 00:29:28.520 align:middle line:84%
+at different points in
+the indifference curve.
+
+00:29:28.520 --> 00:29:30.062 align:middle line:84%
+But it's very
+important to remember--
+
+00:29:30.062 --> 00:29:32.200 align:middle line:84%
+this is key-- because
+the diminishing utility,
+
+00:29:32.200 --> 00:29:35.500 align:middle line:90%
+you are going to get-- yeah.
+
+00:29:35.500 --> 00:29:38.800 align:middle line:84%
+AUDIENCE: So, like,
+in this formula,
+
+00:29:38.800 --> 00:29:40.968 align:middle line:84%
+like the marginal
+utility is given that
+
+00:29:40.968 --> 00:29:42.260 align:middle line:90%
+by differentiating [INAUDIBLE].
+
+00:29:42.260 --> 00:29:42.700 align:middle line:90%
+Right?
+
+00:29:42.700 --> 00:29:43.408 align:middle line:90%
+PROFESSOR: Right.
+
+00:29:43.408 --> 00:29:48.393 align:middle line:84%
+AUDIENCE: But in figure
+2.5 by [INAUDIBLE].
+
+00:29:48.393 --> 00:29:49.060 align:middle line:90%
+PROFESSOR: Yeah.
+
+00:29:49.060 --> 00:29:49.560 align:middle line:90%
+Yes.
+
+00:29:49.560 --> 00:29:52.250 align:middle line:84%
+Figure 2.5 is just giving
+you local approximations.
+
+00:29:52.250 --> 00:29:54.500 align:middle line:84%
+Those points are solved
+by differentiation,
+
+00:29:54.500 --> 00:29:56.470 align:middle line:84%
+but those are local
+approximations.
+
+00:29:56.470 --> 00:29:57.080 align:middle line:90%
+OK.
+
+00:29:57.080 --> 00:29:57.730 align:middle line:90%
+Yep.
+
+00:29:57.730 --> 00:30:00.392 align:middle line:90%
+So basically, that's the thing.
+
+00:30:00.392 --> 00:30:02.725 align:middle line:84%
+Our graphs are never going
+to be as precise as our math,
+
+00:30:02.725 --> 00:30:05.170 align:middle line:84%
+because we essentially want
+to use linear mathematics
+
+00:30:05.170 --> 00:30:07.440 align:middle line:84%
+fo for nonlinear
+graphs, and so we're
+
+00:30:07.440 --> 00:30:10.210 align:middle line:84%
+going to end up with a lot
+of local approximations.
+
+00:30:10.210 --> 00:30:10.922 align:middle line:90%
+OK.
+
+00:30:10.922 --> 00:30:18.450 align:middle line:84%
+So basically, in other words,
+at point A, OK, at point A
+
+00:30:18.450 --> 00:30:21.580 align:middle line:84%
+you have four slice of
+pizza in one cookies.
+
+00:30:21.580 --> 00:30:23.310 align:middle line:90%
+At point B You have two of each.
+
+00:30:23.310 --> 00:30:25.810 align:middle line:84%
+And at point C you have four
+cookies and one slice of pizza.
+
+00:30:25.810 --> 00:30:28.880 align:middle line:84%
+And according to this utility
+function, you're indifferent.
+
+00:30:28.880 --> 00:30:29.380 align:middle line:90%
+Right?
+
+00:30:29.380 --> 00:30:31.292 align:middle line:90%
+All those give 2 as the utility.
+
+00:30:31.292 --> 00:30:33.250 align:middle line:84%
+All those combinations
+give you a utility of 2.
+
+00:30:33.250 --> 00:30:34.590 align:middle line:90%
+You're indifferent.
+
+00:30:34.590 --> 00:30:36.760 align:middle line:90%
+OK.
+
+00:30:36.760 --> 00:30:38.248 align:middle line:84%
+But at point A,
+even though you're
+
+00:30:38.248 --> 00:30:39.790 align:middle line:84%
+indifferent between
+all three points,
+
+00:30:39.790 --> 00:30:41.620 align:middle line:90%
+they have very different MRS'.
+
+00:30:41.620 --> 00:30:44.430 align:middle line:90%
+At point A, the MRS is minus 4.
+
+00:30:44.430 --> 00:30:48.390 align:middle line:84%
+You would be willing to
+give up four slices of pizza
+
+00:30:48.390 --> 00:30:50.640 align:middle line:90%
+to get one cookie.
+
+00:30:50.640 --> 00:30:54.390 align:middle line:84%
+At point C, the
+MRS is minus 1/4.
+
+00:30:54.390 --> 00:30:57.150 align:middle line:84%
+You'd be willing to give
+up only one slice of pizza
+
+00:30:57.150 --> 00:30:58.600 align:middle line:90%
+to get four cookies.
+
+00:30:58.600 --> 00:30:59.220 align:middle line:90%
+Why?
+
+00:30:59.220 --> 00:31:00.880 align:middle line:84%
+What's changed between
+points A and C?
+
+00:31:00.880 --> 00:31:03.180 align:middle line:84%
+Why has the MRS
+changed so radically
+
+00:31:03.180 --> 00:31:05.320 align:middle line:90%
+between points A and C?
+
+00:31:05.320 --> 00:31:05.820 align:middle line:90%
+Yeah.
+
+00:31:05.820 --> 00:31:07.583 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:31:07.583 --> 00:31:08.250 align:middle line:90%
+PROFESSOR: What?
+
+00:31:08.250 --> 00:31:08.800 align:middle line:90%
+I'm sorry?
+
+00:31:08.800 --> 00:31:10.185 align:middle line:84%
+AUDIENCE: You have
+less slices of pizza.
+
+00:31:10.185 --> 00:31:11.500 align:middle line:84%
+PROFESSOR: You have
+fewer slices of pizza.
+
+00:31:11.500 --> 00:31:12.180 align:middle line:90%
+Exactly.
+
+00:31:12.180 --> 00:31:15.960 align:middle line:84%
+So, basically, what's happening
+is, as your slices of pizza
+
+00:31:15.960 --> 00:31:18.630 align:middle line:84%
+falls, and then by definition
+your cookies goes up,
+
+00:31:18.630 --> 00:31:20.630 align:middle line:84%
+your marginal utility
+of pizza rises,
+
+00:31:20.630 --> 00:31:22.380 align:middle line:84%
+and your marginal
+utility of cookies fall.
+
+00:31:22.380 --> 00:31:24.520 align:middle line:84%
+When you're at point A,
+you really want pizza.
+
+00:31:24.520 --> 00:31:27.082 align:middle line:84%
+You're happy to give
+cookies to get pizza.
+
+00:31:27.082 --> 00:31:28.540 align:middle line:84%
+I'm sorry, you
+really want cookies.
+
+00:31:28.540 --> 00:31:28.900 align:middle line:90%
+I'm sorry.
+
+00:31:28.900 --> 00:31:29.500 align:middle line:90%
+My bad.
+
+00:31:29.500 --> 00:31:30.640 align:middle line:84%
+At point A, you
+really want cookies.
+
+00:31:30.640 --> 00:31:31.600 align:middle line:90%
+You got four slices of pizza.
+
+00:31:31.600 --> 00:31:32.560 align:middle line:90%
+You're full already.
+
+00:31:32.560 --> 00:31:33.630 align:middle line:90%
+You want a cookie.
+
+00:31:33.630 --> 00:31:34.130 align:middle line:90%
+OK.
+
+00:31:34.130 --> 00:31:36.130 align:middle line:84%
+When you're at
+point C, it's like,
+
+00:31:36.130 --> 00:31:37.330 align:middle line:84%
+what are you going to
+do with four cookies?
+
+00:31:37.330 --> 00:31:38.650 align:middle line:84%
+You're not going to have
+enough protein in your dinner.
+
+00:31:38.650 --> 00:31:39.870 align:middle line:90%
+Your mom will be upset.
+
+00:31:39.870 --> 00:31:40.370 align:middle line:90%
+OK.
+
+00:31:40.370 --> 00:31:42.600 align:middle line:84%
+So you basically want to
+trade some of those cookies
+
+00:31:42.600 --> 00:31:43.975 align:middle line:90%
+back for some pizza.
+
+00:31:43.975 --> 00:31:44.475 align:middle line:90%
+OK.
+
+00:31:44.475 --> 00:31:47.747 align:middle line:84%
+And then at point B, you
+see the MRS is minus 1,
+
+00:31:47.747 --> 00:31:49.830 align:middle line:84%
+because given this utility
+function, at that point
+
+00:31:49.830 --> 00:31:51.840 align:middle line:90%
+you're essentially indifferent.
+
+00:31:51.840 --> 00:31:57.550 align:middle line:84%
+You're indifferent between pizza
+and cookies at point B. OK.
+
+00:31:57.550 --> 00:32:09.200 align:middle line:84%
+So that is why we graph the
+indifference curves in this way
+
+00:32:09.200 --> 00:32:12.390 align:middle line:84%
+as concave indifference
+curves, concave to the origin,
+
+00:32:12.390 --> 00:32:16.210 align:middle line:84%
+because basically
+we want to satisfy
+
+00:32:16.210 --> 00:32:18.710 align:middle line:84%
+this principle of diminishing
+marginal rate of substitution.
+
+00:32:18.710 --> 00:32:21.200 align:middle line:84%
+For those who really
+want to be technical,
+
+00:32:21.200 --> 00:32:24.010 align:middle line:84%
+the real technical
+definition is diminishing
+
+00:32:24.010 --> 00:32:25.260 align:middle line:90%
+marginal rate of substitution.
+
+00:32:25.260 --> 00:32:27.343 align:middle line:84%
+You don't always have to
+have diminishing utility.
+
+00:32:27.343 --> 00:32:28.110 align:middle line:90%
+We generally do.
+
+00:32:28.110 --> 00:32:29.390 align:middle line:84%
+You can write down
+functions which
+
+00:32:29.390 --> 00:32:30.740 align:middle line:84%
+don't have diminishing
+utility but do
+
+00:32:30.740 --> 00:32:32.657 align:middle line:84%
+have diminishing marginal
+rate of substitution
+
+00:32:32.657 --> 00:32:34.200 align:middle line:90%
+if you are so inclined.
+
+00:32:34.200 --> 00:32:37.430 align:middle line:84%
+The technical
+definition is that what
+
+00:32:37.430 --> 00:32:38.930 align:middle line:84%
+drives utility
+theory is diminishing
+
+00:32:38.930 --> 00:32:40.110 align:middle line:90%
+marginal rates of substitution.
+
+00:32:40.110 --> 00:32:42.290 align:middle line:84%
+But almost always we'll have
+diminishing marginal utility
+
+00:32:42.290 --> 00:32:42.930 align:middle line:90%
+as well.
+
+00:32:42.930 --> 00:32:43.680 align:middle line:90%
+That's all I'll say about it.
+
+00:32:43.680 --> 00:32:45.972 align:middle line:84%
+You can forget it if you
+want, but if it's bugging you,
+
+00:32:45.972 --> 00:32:46.520 align:middle line:90%
+that's why.
+
+00:32:46.520 --> 00:32:47.430 align:middle line:90%
+OK?
+
+00:32:47.430 --> 00:32:50.650 align:middle line:84%
+Now, consider what
+it would be like--
+
+00:32:50.650 --> 00:32:51.150 align:middle line:90%
+I'm sorry.
+
+00:32:51.150 --> 00:32:52.710 align:middle line:90%
+So it's convex to the origin.
+
+00:32:52.710 --> 00:32:53.460 align:middle line:90%
+My bad, I'm sorry.
+
+00:32:53.460 --> 00:32:56.120 align:middle line:84%
+Convex to the origin
+indifference curves.
+
+00:32:56.120 --> 00:32:57.510 align:middle line:90%
+Convex indifference curves.
+
+00:32:57.510 --> 00:32:59.968 align:middle line:84%
+Consider what it would be like
+with a concave to the origin
+
+00:32:59.968 --> 00:33:03.270 align:middle line:84%
+indifference curve,
+as in figure 2-7.
+
+00:33:03.270 --> 00:33:04.750 align:middle line:84%
+Consider what life
+would be like.
+
+00:33:04.750 --> 00:33:06.460 align:middle line:84%
+We often do proofs
+by the negative.
+
+00:33:06.460 --> 00:33:07.060 align:middle line:90%
+OK.
+
+00:33:07.060 --> 00:33:08.920 align:middle line:84%
+This is for the
+utility function.
+
+00:33:08.920 --> 00:33:11.790 align:middle line:84%
+Figure 2-7 is drawn for
+the utility function,
+
+00:33:11.790 --> 00:33:17.010 align:middle line:84%
+x-squared plus
+y-squared equals 65.
+
+00:33:17.010 --> 00:33:19.980 align:middle line:84%
+That's the utility function
+of this graph there.
+
+00:33:19.980 --> 00:33:22.440 align:middle line:84%
+Well, I shouldn't
+say S-squared plus--
+
+00:33:22.440 --> 00:33:23.670 align:middle line:90%
+I shouldn't say x and y.
+
+00:33:23.670 --> 00:33:25.110 align:middle line:90%
+I should say S-squared.
+
+00:33:25.110 --> 00:33:31.140 align:middle line:84%
+S-squared plus
+C-squared equals 65.
+
+00:33:31.140 --> 00:33:31.840 align:middle line:90%
+OK.
+
+00:33:31.840 --> 00:33:34.020 align:middle line:84%
+Now once again,
+you can't tell me
+
+00:33:34.020 --> 00:33:36.070 align:middle line:90%
+that utility function is wrong.
+
+00:33:36.070 --> 00:33:37.960 align:middle line:84%
+People have different
+preferences.
+
+00:33:37.960 --> 00:33:40.950 align:middle line:84%
+But it doesn't
+satisfy what we would
+
+00:33:40.950 --> 00:33:43.470 align:middle line:84%
+think is a common
+sense principle, which
+
+00:33:43.470 --> 00:33:48.180 align:middle line:84%
+is that would say that when
+you have eight slices of pizza
+
+00:33:48.180 --> 00:33:53.160 align:middle line:84%
+and one cookie, you'd
+be willing to give up--
+
+00:33:53.160 --> 00:33:57.210 align:middle line:84%
+when you have eight slices
+of pizza and one cookie,
+
+00:33:57.210 --> 00:33:59.840 align:middle line:84%
+you would give up only an 1/8
+of a slice of pizza to get
+
+00:33:59.840 --> 00:34:00.793 align:middle line:90%
+a cookie.
+
+00:34:00.793 --> 00:34:03.210 align:middle line:84%
+So you really wouldn't give
+up much pizza to get a cookie.
+
+00:34:03.210 --> 00:34:04.940 align:middle line:84%
+And yet, when you're
+down all the way
+
+00:34:04.940 --> 00:34:07.168 align:middle line:84%
+of having seven cookies
+and four slices of pizza,
+
+00:34:07.168 --> 00:34:08.960 align:middle line:84%
+then you give up almost
+two slices of pizza
+
+00:34:08.960 --> 00:34:09.750 align:middle line:90%
+to have a cookie.
+
+00:34:09.750 --> 00:34:10.739 align:middle line:90%
+It doesn't make sense.
+
+00:34:10.739 --> 00:34:14.667 align:middle line:84%
+Why would you give up more
+pizza when you have less pizza?
+
+00:34:14.667 --> 00:34:16.500 align:middle line:84%
+When you already have
+eight slices of pizza,
+
+00:34:16.500 --> 00:34:18.949 align:middle line:84%
+why are you less willing to
+give a pizza for a cookie
+
+00:34:18.949 --> 00:34:21.642 align:middle line:84%
+than when you have
+more slice of pizza--
+
+00:34:21.642 --> 00:34:23.850 align:middle line:84%
+when you have fewer slices
+of pizza and more cookies?
+
+00:34:23.850 --> 00:34:26.179 align:middle line:90%
+It doesn't make sense.
+
+00:34:26.179 --> 00:34:28.405 align:middle line:90%
+Now, it doesn't make sense--
+
+00:34:28.405 --> 00:34:29.030 align:middle line:90%
+let's be clear.
+
+00:34:29.030 --> 00:34:31.524 align:middle line:84%
+I'm not saying it is
+inconsistent with reality.
+
+00:34:31.524 --> 00:34:32.024 align:middle line:90%
+OK.
+
+00:34:32.024 --> 00:34:34.909 align:middle line:84%
+Like I said, we don't have
+strict laws like E equals
+
+00:34:34.909 --> 00:34:36.590 align:middle line:90%
+MC-squared in this class.
+
+00:34:36.590 --> 00:34:38.969 align:middle line:84%
+There's someone out there
+who has these preferences.
+
+00:34:38.969 --> 00:34:40.290 align:middle line:90%
+I guarantee it.
+
+00:34:40.290 --> 00:34:43.260 align:middle line:84%
+What I'm saying is,
+most people do not.
+
+00:34:43.260 --> 00:34:45.750 align:middle line:84%
+And so we're going to try to,
+in this class like I said,
+
+00:34:45.750 --> 00:34:48.342 align:middle line:84%
+make a series of simplifying
+assumptions that explain
+
+00:34:48.342 --> 00:34:51.009 align:middle line:84%
+most of reality, even though it
+doesn't explain 100% of reality.
+
+00:34:51.009 --> 00:34:51.509 align:middle line:90%
+OK.
+
+00:34:51.509 --> 00:34:56.040 align:middle line:84%
+And diminishing MRS is one
+of those assumptions OK.
+
+00:34:56.040 --> 00:35:00.930 align:middle line:84%
+And that's why diminishing
+MRS makes sense
+
+00:35:00.930 --> 00:35:03.900 align:middle line:84%
+because it delivers the
+fact that the more you have
+
+00:35:03.900 --> 00:35:06.360 align:middle line:84%
+of one good, the less
+you care about having
+
+00:35:06.360 --> 00:35:07.890 align:middle line:90%
+the next unit of it.
+
+00:35:07.890 --> 00:35:08.710 align:middle line:90%
+OK.
+
+00:35:08.710 --> 00:35:09.515 align:middle line:90%
+Let me stop there.
+
+00:35:09.515 --> 00:35:10.390 align:middle line:90%
+Questions about that?
+
+00:35:10.390 --> 00:35:13.255 align:middle line:84%
+This is really, really important
+to all of consumer theory.
+
+00:35:13.255 --> 00:35:15.630 align:middle line:84%
+It's actually going to be
+important for production theory
+
+00:35:15.630 --> 00:35:18.273 align:middle line:84%
+to this general notion of
+diminishing-- production,
+
+00:35:18.273 --> 00:35:20.440 align:middle line:84%
+we're going to call it
+diminishing marginal product.
+
+00:35:20.440 --> 00:35:22.240 align:middle line:84%
+But it's going to be
+the same of thing.
+
+00:35:22.240 --> 00:35:24.560 align:middle line:84%
+So questions about where
+this all comes from.
+
+00:35:24.560 --> 00:35:27.240 align:middle line:90%
+
+
+00:35:27.240 --> 00:35:29.213 align:middle line:90%
+OK.
+
+00:35:29.213 --> 00:35:31.630 align:middle line:84%
+You know, throughout this
+class, you want to ask yourself,
+
+00:35:31.630 --> 00:35:32.858 align:middle line:90%
+does this pass the mom test?
+
+00:35:32.858 --> 00:35:34.650 align:middle line:84%
+That is, could you go
+home and explain this
+
+00:35:34.650 --> 00:35:36.322 align:middle line:90%
+to your non-economist mom?
+
+00:35:36.322 --> 00:35:38.655 align:middle line:84%
+And you should understand
+this well enough that you can.
+
+00:35:38.655 --> 00:35:39.060 align:middle line:90%
+OK.
+
+00:35:39.060 --> 00:35:40.600 align:middle line:84%
+I don't know if
+she'd be interested.
+
+00:35:40.600 --> 00:35:41.530 align:middle line:90%
+But it doesn't matter.
+
+00:35:41.530 --> 00:35:41.950 align:middle line:90%
+She's your mom.
+
+00:35:41.950 --> 00:35:43.120 align:middle line:90%
+She has to listen to you.
+
+00:35:43.120 --> 00:35:46.320 align:middle line:84%
+So basically, make sure you
+understand it that well.
+
+00:35:46.320 --> 00:35:47.110 align:middle line:90%
+OK.
+
+00:35:47.110 --> 00:35:49.450 align:middle line:90%
+Now, let's go to an example.
+
+00:35:49.450 --> 00:35:49.950 align:middle line:90%
+Yeah.
+
+00:35:49.950 --> 00:35:51.210 align:middle line:90%
+Sorry Go ahead.
+
+00:35:51.210 --> 00:35:53.967 align:middle line:84%
+AUDIENCE: What's the point of a
+concave indifference curve then?
+
+00:35:53.967 --> 00:35:55.800 align:middle line:84%
+PROFESSOR: The only
+point of a concave curve
+
+00:35:55.800 --> 00:35:58.490 align:middle line:84%
+would to represent the set
+of preferences I wrote there.
+
+00:35:58.490 --> 00:36:01.020 align:middle line:84%
+I mean, there's no
+point or not point.
+
+00:36:01.020 --> 00:36:03.650 align:middle line:84%
+It's just simply saying
+that there exists someone
+
+00:36:03.650 --> 00:36:05.620 align:middle line:84%
+in the world who has
+that utility function
+
+00:36:05.620 --> 00:36:06.870 align:middle line:90%
+and this is their preferences.
+
+00:36:06.870 --> 00:36:09.320 align:middle line:84%
+But you won't
+generally ever see one.
+
+00:36:09.320 --> 00:36:10.880 align:middle line:90%
+Does that make sense?
+
+00:36:10.880 --> 00:36:12.260 align:middle line:90%
+AUDIENCE: Yeah.
+
+00:36:12.260 --> 00:36:13.970 align:middle line:90%
+PROFESSOR: All right.
+
+00:36:13.970 --> 00:36:14.700 align:middle line:90%
+OK.
+
+00:36:14.700 --> 00:36:16.550 align:middle line:90%
+So let's go to an example.
+
+00:36:16.550 --> 00:36:18.235 align:middle line:84%
+There's actually a
+wonderful example
+
+00:36:18.235 --> 00:36:20.360 align:middle line:84%
+of diminishing marginal
+utility and how it operates
+
+00:36:20.360 --> 00:36:27.410 align:middle line:84%
+in the real world, which is
+different sizes of consumer
+
+00:36:27.410 --> 00:36:29.820 align:middle line:84%
+goods of consumer
+consumption goods.
+
+00:36:29.820 --> 00:36:32.570 align:middle line:84%
+So, for example, at
+Starbucks, according
+
+00:36:32.570 --> 00:36:36.110 align:middle line:84%
+to Alex's detailed research,
+you can get a tall iced coffee
+
+00:36:36.110 --> 00:36:40.820 align:middle line:84%
+for $4.55 or you can get
+twice as much coffee, whatever
+
+00:36:40.820 --> 00:36:43.650 align:middle line:84%
+the hell they call the big
+one, for 90 more cents.
+
+00:36:43.650 --> 00:36:47.030 align:middle line:84%
+So $4.55 for the
+smallest, 90 cents more
+
+00:36:47.030 --> 00:36:48.620 align:middle line:90%
+to double your amount of coffee.
+
+00:36:48.620 --> 00:36:50.220 align:middle line:90%
+Or McDonald's.
+
+00:36:50.220 --> 00:36:53.480 align:middle line:90%
+A small Coke is $2.29.
+
+00:36:53.480 --> 00:36:58.200 align:middle line:84%
+A large Coke, which is more
+than twice as big, is $2.99.
+
+00:36:58.200 --> 00:37:01.050 align:middle line:84%
+So essentially you
+are paying much less
+
+00:37:01.050 --> 00:37:02.680 align:middle line:90%
+to increase the quantity.
+
+00:37:02.680 --> 00:37:04.890 align:middle line:90%
+Why is that?
+
+00:37:04.890 --> 00:37:05.520 align:middle line:90%
+Yeah.
+
+00:37:05.520 --> 00:37:06.560 align:middle line:90%
+Loudly speaking here.
+
+00:37:06.560 --> 00:37:07.060 align:middle line:90%
+Go ahead.
+
+00:37:07.060 --> 00:37:09.900 align:middle line:84%
+AUDIENCE: Because you get less
+marginal utility as you're
+
+00:37:09.900 --> 00:37:11.878 align:middle line:90%
+getting the next unit of drink.
+
+00:37:11.878 --> 00:37:12.670 align:middle line:90%
+PROFESSOR: Exactly.
+
+00:37:12.670 --> 00:37:14.880 align:middle line:84%
+So you think about yourself
+walking to McDonald's
+
+00:37:14.880 --> 00:37:19.020 align:middle line:84%
+on a hot day, OK, or
+Starbucks on a cold day
+
+00:37:19.020 --> 00:37:21.610 align:middle line:90%
+and you really need to be sated.
+
+00:37:21.610 --> 00:37:23.710 align:middle line:84%
+You're either very,
+very cold or very hot.
+
+00:37:23.710 --> 00:37:24.910 align:middle line:90%
+You need to be sated.
+
+00:37:24.910 --> 00:37:27.580 align:middle line:84%
+But a small will get you
+most of the way there.
+
+00:37:27.580 --> 00:37:29.010 align:middle line:90%
+Now a large is better.
+
+00:37:29.010 --> 00:37:32.432 align:middle line:84%
+Buy more is better, but
+it's not as much better.
+
+00:37:32.432 --> 00:37:33.640 align:middle line:90%
+You just need it to be sated.
+
+00:37:33.640 --> 00:37:36.270 align:middle line:84%
+You need to make sure
+you got your liquids in.
+
+00:37:36.270 --> 00:37:38.970 align:middle line:84%
+So you are not
+willing to pay as much
+
+00:37:38.970 --> 00:37:41.460 align:middle line:90%
+for the incremental quantity.
+
+00:37:41.460 --> 00:37:42.970 align:middle line:84%
+You're not willing
+to pay as much.
+
+00:37:42.970 --> 00:37:51.130 align:middle line:84%
+And the key thing is basically
+that companies recognize this.
+
+00:37:51.130 --> 00:37:55.250 align:middle line:84%
+And this is where we start
+to dip into producer theory.
+
+00:37:55.250 --> 00:37:58.220 align:middle line:84%
+Companies are making
+their business decisions
+
+00:37:58.220 --> 00:38:00.600 align:middle line:84%
+based on what they know
+about consumer preferences.
+
+00:38:00.600 --> 00:38:03.173 align:middle line:84%
+This is why someone
+asks, why do we ever
+
+00:38:03.173 --> 00:38:04.590 align:middle line:84%
+have a concave
+indifference curve?
+
+00:38:04.590 --> 00:38:06.048 align:middle line:84%
+This is why companies
+don't believe
+
+00:38:06.048 --> 00:38:09.020 align:middle line:84%
+there are concave indifference
+curves, because they
+
+00:38:09.020 --> 00:38:10.340 align:middle line:90%
+price this way.
+
+00:38:10.340 --> 00:38:14.540 align:middle line:84%
+They know that most people care
+less about the additional 16
+
+00:38:14.540 --> 00:38:17.630 align:middle line:84%
+ounces than they do about
+the first 16 ounces.
+
+00:38:17.630 --> 00:38:20.250 align:middle line:84%
+Now if maybe you all thought
+that was common sense,
+
+00:38:20.250 --> 00:38:22.400 align:middle line:84%
+or maybe you never
+thought about why that is.
+
+00:38:22.400 --> 00:38:24.230 align:middle line:84%
+But this is, once
+again, an illustration
+
+00:38:24.230 --> 00:38:27.920 align:middle line:84%
+of how a common phenomenon in
+society that exists everywhere
+
+00:38:27.920 --> 00:38:30.835 align:middle line:84%
+can be explained by what's
+an incredibly simple model.
+
+00:38:30.835 --> 00:38:32.210 align:middle line:84%
+Remember, we came
+into this class
+
+00:38:32.210 --> 00:38:34.393 align:middle line:84%
+knowing nothing about
+utility and all that stuff.
+
+00:38:34.393 --> 00:38:35.810 align:middle line:84%
+I've already gone
+on and explained
+
+00:38:35.810 --> 00:38:38.150 align:middle line:84%
+an incredibly important
+phenomenon in the world.
+
+00:38:38.150 --> 00:38:40.460 align:middle line:84%
+And there's many other
+choices and things
+
+00:38:40.460 --> 00:38:43.340 align:middle line:84%
+that you'll see that can
+be explained by this model.
+
+00:38:43.340 --> 00:38:44.420 align:middle line:90%
+OK.
+
+00:38:44.420 --> 00:38:47.150 align:middle line:90%
+Questions about that.
+
+00:38:47.150 --> 00:38:47.870 align:middle line:90%
+Yeah.
+
+00:38:47.870 --> 00:38:50.478 align:middle line:84%
+AUDIENCE: So how does that
+benefit Starbucks or McDonald's,
+
+00:38:50.478 --> 00:38:52.770 align:middle line:84%
+because it still costs them
+the same amount to produce?
+
+00:38:52.770 --> 00:38:53.770 align:middle line:90%
+PROFESSOR: Great question.
+
+00:38:53.770 --> 00:38:54.550 align:middle line:90%
+Someone want to answer that?
+
+00:38:54.550 --> 00:38:56.425 align:middle line:84%
+How does it benefit
+Starbucks and McDonald's?
+
+00:38:56.425 --> 00:38:57.070 align:middle line:90%
+Yeah.
+
+00:38:57.070 --> 00:38:58.560 align:middle line:84%
+AUDIENCE: If they
+price it more, no one's
+
+00:38:58.560 --> 00:38:59.820 align:middle line:90%
+going to buy the larger sizes.
+
+00:38:59.820 --> 00:39:00.487 align:middle line:90%
+PROFESSOR: Yeah.
+
+00:39:00.487 --> 00:39:04.613 align:middle line:84%
+So basically, essentially
+the calculation--
+
+00:39:04.613 --> 00:39:06.280 align:middle line:84%
+we aren't going to
+produce a theory yet,
+
+00:39:06.280 --> 00:39:07.840 align:middle line:90%
+but I'll give you a heads up.
+
+00:39:07.840 --> 00:39:11.010 align:middle line:84%
+The calculation of McDonald's
+and Starbucks are doing are,
+
+00:39:11.010 --> 00:39:13.030 align:middle line:90%
+I want to-- you're right.
+
+00:39:13.030 --> 00:39:15.448 align:middle line:90%
+
+
+00:39:15.448 --> 00:39:17.740 align:middle line:84%
+I mean, the cost the inputs
+of this stuff are so cheap.
+
+00:39:17.740 --> 00:39:19.260 align:middle line:90%
+I mean, you'd be disgusted how--
+
+00:39:19.260 --> 00:39:20.670 align:middle line:84%
+McDonald's, for
+their sodas, it's
+
+00:39:20.670 --> 00:39:24.420 align:middle line:84%
+like probably about three
+to four cents for them
+
+00:39:24.420 --> 00:39:26.860 align:middle line:84%
+to make a soda, in terms of
+the marginal cost of a soda.
+
+00:39:26.860 --> 00:39:27.360 align:middle line:90%
+OK.
+
+00:39:27.360 --> 00:39:30.330 align:middle line:84%
+So let's say it's $0.03 for a
+small and $0.04 for a large.
+
+00:39:30.330 --> 00:39:31.090 align:middle line:90%
+OK.
+
+00:39:31.090 --> 00:39:35.473 align:middle line:84%
+So basically, if
+preferences were such--
+
+00:39:35.473 --> 00:39:37.140 align:middle line:84%
+and you could write
+preference this way,
+
+00:39:37.140 --> 00:39:39.300 align:middle line:84%
+where I never want
+anything more than a small.
+
+00:39:39.300 --> 00:39:41.950 align:middle line:84%
+Like literally our stomachs
+can't hold more than a small,
+
+00:39:41.950 --> 00:39:44.490 align:middle line:84%
+then nobody would pay a
+penny more for a large
+
+00:39:44.490 --> 00:39:45.990 align:middle line:90%
+and they wouldn't make it.
+
+00:39:45.990 --> 00:39:47.910 align:middle line:90%
+But nobody's that way.
+
+00:39:47.910 --> 00:39:49.675 align:middle line:84%
+Most people pay a
+penny more for a large.
+
+00:39:49.675 --> 00:39:51.300 align:middle line:84%
+So then your question
+is, how much more
+
+00:39:51.300 --> 00:39:54.520 align:middle line:84%
+can I charge before people
+don't want the larges anymore?
+
+00:39:54.520 --> 00:39:56.933 align:middle line:84%
+And that's essentially the
+calculation they're doing.
+
+00:39:56.933 --> 00:39:58.350 align:middle line:84%
+They've computed--
+and they've got
+
+00:39:58.350 --> 00:40:01.870 align:middle line:84%
+people, hundreds of people doing
+this all the time saying, look,
+
+00:40:01.870 --> 00:40:05.370 align:middle line:84%
+if we charge $0.69,
+people buy the large.
+
+00:40:05.370 --> 00:40:08.950 align:middle line:84%
+If we charge $0.70, people
+buy a couple fewer larges,
+
+00:40:08.950 --> 00:40:10.630 align:middle line:90%
+but we make $0.01 more.
+
+00:40:10.630 --> 00:40:12.910 align:middle line:84%
+But once we go above $0.71
+it no longer makes sense.
+
+00:40:12.910 --> 00:40:15.130 align:middle line:84%
+And that's essentially the
+business decision-making
+
+00:40:15.130 --> 00:40:16.980 align:middle line:84%
+we'll talk about in
+a few lectures, which
+
+00:40:16.980 --> 00:40:19.525 align:middle line:84%
+is, how do businesses decide
+how to set their prices?
+
+00:40:19.525 --> 00:40:21.900 align:middle line:84%
+Here we're just showing they
+set their prices in response
+
+00:40:21.900 --> 00:40:24.520 align:middle line:84%
+to a principle we now
+know is generally true,
+
+00:40:24.520 --> 00:40:27.750 align:middle line:84%
+which is diminishing marginal
+rate of substitution.
+
+00:40:27.750 --> 00:40:28.600 align:middle line:90%
+Other questions?
+
+00:40:28.600 --> 00:40:29.290 align:middle line:90%
+Good question.
+
+00:40:29.290 --> 00:40:31.470 align:middle line:90%
+Other questions.
+
+00:40:31.470 --> 00:40:32.110 align:middle line:90%
+All right.
+
+00:40:32.110 --> 00:40:33.993 align:middle line:90%
+Well let's stop there.
+
+00:40:33.993 --> 00:40:36.160 align:middle line:84%
+It's a little early, but
+that's all I got for today.
+
+00:40:36.160 --> 00:40:38.405 align:middle line:84%
+So we will come
+back on Wednesday
+
+00:40:38.405 --> 00:40:40.530 align:middle line:84%
+and we'll talk about what
+happens when you actually
+
+00:40:40.530 --> 00:40:43.010 align:middle line:84%
+have a limit on how
+much you can spend.
+
+00:40:43.010 --> 00:40:48.000 align:middle line:90%

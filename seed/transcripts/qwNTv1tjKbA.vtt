@@ -1,0 +1,3664 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.984 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.984 --> 00:00:03.968 align:middle line:90%
+[RUSTLING]
+
+00:00:03.968 --> 00:00:05.952 align:middle line:90%
+[CLICKING]
+
+00:00:05.952 --> 00:00:10.165 align:middle line:90%
+
+
+00:00:10.165 --> 00:00:11.540 align:middle line:84%
+JONATHAN GRUBER:
+So the new topic
+
+00:00:11.540 --> 00:00:15.080 align:middle line:84%
+we'll focus on
+today is uncertainty
+
+00:00:15.080 --> 00:00:18.050 align:middle line:84%
+and how you make decisions
+under uncertainty.
+
+00:00:18.050 --> 00:00:20.060 align:middle line:84%
+Now, the reason it's
+embarrassing we've
+
+00:00:20.060 --> 00:00:23.390 align:middle line:84%
+taken this long to get to
+it is most decisions in life
+
+00:00:23.390 --> 00:00:25.250 align:middle line:90%
+are made under uncertainty.
+
+00:00:25.250 --> 00:00:29.000 align:middle line:84%
+So consider, for
+example, your decision
+
+00:00:29.000 --> 00:00:32.030 align:middle line:84%
+to study for the
+final in this course.
+
+00:00:32.030 --> 00:00:36.770 align:middle line:84%
+If you knew exactly which
+proportion of the final
+
+00:00:36.770 --> 00:00:38.720 align:middle line:84%
+would come from
+which lecture, you
+
+00:00:38.720 --> 00:00:40.350 align:middle line:84%
+could study them in
+those proportions,
+
+00:00:40.350 --> 00:00:42.240 align:middle line:84%
+or figure out what
+you knew best and not
+
+00:00:42.240 --> 00:00:44.010 align:middle line:84%
+and you'd have a
+clear studying plan.
+
+00:00:44.010 --> 00:00:45.500 align:middle line:90%
+But you don't know that.
+
+00:00:45.500 --> 00:00:47.070 align:middle line:90%
+I do, but you don't.
+
+00:00:47.070 --> 00:00:51.630 align:middle line:84%
+So basically, you've got to
+figure out in an uncertain world
+
+00:00:51.630 --> 00:00:53.880 align:middle line:84%
+where you're not sure what's
+going to be on the final,
+
+00:00:53.880 --> 00:00:56.930 align:middle line:84%
+how should you allocate
+your time to study?
+
+00:00:56.930 --> 00:01:01.200 align:middle line:84%
+That is a decision
+under uncertainty.
+
+00:01:01.200 --> 00:01:04.000 align:middle line:84%
+If the forecast said a
+50% chance of rain today,
+
+00:01:04.000 --> 00:01:06.210 align:middle line:84%
+you have to decide whether
+to carry an umbrella.
+
+00:01:06.210 --> 00:01:08.980 align:middle line:84%
+The benefit is you're
+protected if it's wet.
+
+00:01:08.980 --> 00:01:10.590 align:middle line:84%
+The disadvantage is
+you might lose it
+
+00:01:10.590 --> 00:01:12.100 align:middle line:84%
+and it's a pain to
+carry it around.
+
+00:01:12.100 --> 00:01:14.190 align:middle line:84%
+That's a decision
+under uncertainty.
+
+00:01:14.190 --> 00:01:18.270 align:middle line:84%
+As you grow up, uncertainties
+multiply and multiply.
+
+00:01:18.270 --> 00:01:20.020 align:middle line:90%
+Whether to buy a house or rent.
+
+00:01:20.020 --> 00:01:21.400 align:middle line:90%
+Whether to get health insurance.
+
+00:01:21.400 --> 00:01:23.200 align:middle line:84%
+What kind of life
+insurance to buy.
+
+00:01:23.200 --> 00:01:26.640 align:middle line:84%
+Everything becomes
+larger and more uncertain
+
+00:01:26.640 --> 00:01:29.940 align:middle line:90%
+as you move into adult life.
+
+00:01:29.940 --> 00:01:32.670 align:middle line:84%
+And so we need, if
+we're going to have
+
+00:01:32.670 --> 00:01:35.650 align:middle line:84%
+a realistic model of
+people making decisions,
+
+00:01:35.650 --> 00:01:37.770 align:middle line:84%
+we need a model that
+allows for decision
+
+00:01:37.770 --> 00:01:39.910 align:middle line:90%
+making under uncertainty.
+
+00:01:39.910 --> 00:01:42.600 align:middle line:84%
+And that's what we'll
+spend today's lecture on.
+
+00:01:42.600 --> 00:01:46.300 align:middle line:84%
+Now, once again, while
+this is late in the course
+
+00:01:46.300 --> 00:01:47.900 align:middle line:84%
+and we're
+compartmentalizing, you'll
+
+00:01:47.900 --> 00:01:49.650 align:middle line:84%
+be able to see how you
+can take this model
+
+00:01:49.650 --> 00:01:53.247 align:middle line:84%
+and encode it into the
+other things we're doing.
+
+00:01:53.247 --> 00:01:55.080 align:middle line:84%
+Indeed, one thing we
+strive for in the final
+
+00:01:55.080 --> 00:01:57.667 align:middle line:84%
+is to get you to apply concepts
+across different lectures.
+
+00:01:57.667 --> 00:02:00.250 align:middle line:84%
+So a lot of things we'll talk
+about here about decision making
+
+00:02:00.250 --> 00:02:01.510 align:middle line:84%
+under uncertainty
+will immediately
+
+00:02:01.510 --> 00:02:04.052 align:middle line:84%
+tie back to some of the things
+we learned in consumer theory.
+
+00:02:04.052 --> 00:02:06.730 align:middle line:84%
+And you should be able to see
+how those things fit together.
+
+00:02:06.730 --> 00:02:12.800 align:middle line:84%
+So to understand this, let's
+start by me offering you a bet.
+
+00:02:12.800 --> 00:02:22.576 align:middle line:84%
+And the bet I'm going to offer
+you is heads, you get $125.
+
+00:02:22.576 --> 00:02:28.060 align:middle line:90%
+Tails, you pay me $100.
+
+00:02:28.060 --> 00:02:28.838 align:middle line:90%
+That's the bet.
+
+00:02:28.838 --> 00:02:31.130 align:middle line:84%
+Now, without thinking what
+the professor wants to hear,
+
+00:02:31.130 --> 00:02:33.315 align:middle line:84%
+just gut instinct, how
+many of you take that bet?
+
+00:02:33.315 --> 00:02:38.170 align:middle line:90%
+
+
+00:02:38.170 --> 00:02:41.480 align:middle line:84%
+OK, so that's about the
+proportion I always get.
+
+00:02:41.480 --> 00:02:44.270 align:middle line:84%
+That's about maybe 20% of
+the class takes the bet.
+
+00:02:44.270 --> 00:02:46.240 align:middle line:84%
+So let's think
+about that decision,
+
+00:02:46.240 --> 00:02:47.990 align:middle line:84%
+about whether to
+take the bet or not.
+
+00:02:47.990 --> 00:02:51.040 align:middle line:84%
+Well, the natural
+place to start is
+
+00:02:51.040 --> 00:02:54.310 align:middle line:84%
+to compute the bet's
+expected value.
+
+00:02:54.310 --> 00:02:59.060 align:middle line:84%
+Expected value is
+simply the probability
+
+00:02:59.060 --> 00:03:03.000 align:middle line:90%
+that you win times the payout.
+
+00:03:03.000 --> 00:03:07.310 align:middle line:84%
+So the probability you
+win times the value
+
+00:03:07.310 --> 00:03:16.130 align:middle line:84%
+if you win plus the probability
+that you lose times the value
+
+00:03:16.130 --> 00:03:17.630 align:middle line:90%
+if you lose.
+
+00:03:17.630 --> 00:03:24.600 align:middle line:84%
+Well, for this bet, the
+expected value is 50%.
+
+00:03:24.600 --> 00:03:27.270 align:middle line:84%
+I mean, I guess I should have
+specified I'm an honest guy.
+
+00:03:27.270 --> 00:03:28.560 align:middle line:90%
+It's an unweighted coin.
+
+00:03:28.560 --> 00:03:30.350 align:middle line:84%
+But I presume you
+guys assume that.
+
+00:03:30.350 --> 00:03:42.230 align:middle line:84%
+50% times winning $125 plus 50%
+times losing $100 or an expected
+
+00:03:42.230 --> 00:03:46.610 align:middle line:90%
+value of 12.50.
+
+00:03:46.610 --> 00:03:48.990 align:middle line:84%
+It's a positive
+expected value bet,
+
+00:03:48.990 --> 00:03:52.590 align:middle line:84%
+or what we call in economics
+a more than fair bet.
+
+00:03:52.590 --> 00:03:55.810 align:middle line:84%
+A fair bet is one with
+an expected value of 0.
+
+00:03:55.810 --> 00:03:57.695 align:middle line:90%
+This is a more than fair bet.
+
+00:03:57.695 --> 00:04:00.430 align:middle line:90%
+
+
+00:04:00.430 --> 00:04:02.710 align:middle line:84%
+So the definition of a fair
+bet is 0 expected value.
+
+00:04:02.710 --> 00:04:05.550 align:middle line:84%
+So this bet by definition
+is a more than fair bet.
+
+00:04:05.550 --> 00:04:07.620 align:middle line:84%
+But when I offered you
+this bet, most of you
+
+00:04:07.620 --> 00:04:09.352 align:middle line:90%
+didn't want to take it.
+
+00:04:09.352 --> 00:04:12.060 align:middle line:84%
+Now, I don't think it's that you
+can't do this math in your head.
+
+00:04:12.060 --> 00:04:15.430 align:middle line:90%
+I think it's that you're human.
+
+00:04:15.430 --> 00:04:19.440 align:middle line:84%
+And humans have a feature
+of their decision making
+
+00:04:19.440 --> 00:04:22.143 align:middle line:90%
+that we call risk aversion.
+
+00:04:22.143 --> 00:04:26.580 align:middle line:90%
+
+
+00:04:26.580 --> 00:04:29.130 align:middle line:90%
+Risk aversion.
+
+00:04:29.130 --> 00:04:33.270 align:middle line:84%
+Risk aversion means
+that individuals
+
+00:04:33.270 --> 00:04:38.220 align:middle line:84%
+value each dollar of
+winning less than they
+
+00:04:38.220 --> 00:04:39.757 align:middle line:90%
+devalue each dollar of losing.
+
+00:04:39.757 --> 00:04:41.340 align:middle line:84%
+They're made less
+happy by each dollar
+
+00:04:41.340 --> 00:04:45.570 align:middle line:84%
+of winning than they're made
+sad by each dollar of losing.
+
+00:04:45.570 --> 00:04:48.870 align:middle line:84%
+And the reason is
+actually pretty clear
+
+00:04:48.870 --> 00:04:50.592 align:middle line:84%
+when we go back to
+consumer theory.
+
+00:04:50.592 --> 00:04:52.050 align:middle line:84%
+And to do this,
+we're going to turn
+
+00:04:52.050 --> 00:04:57.250 align:middle line:84%
+to a new tool, which is going
+to be expected utility theory.
+
+00:04:57.250 --> 00:04:59.860 align:middle line:84%
+So it's a new tool which
+is expected utility theory.
+
+00:04:59.860 --> 00:05:01.860 align:middle line:84%
+The way expected utility
+theory is going to work
+
+00:05:01.860 --> 00:05:05.280 align:middle line:84%
+is we're going to rewrite this
+equation, but not in terms
+
+00:05:05.280 --> 00:05:08.230 align:middle line:84%
+of dollar values, but rather
+in terms of what matters,
+
+00:05:08.230 --> 00:05:09.430 align:middle line:90%
+which is utility.
+
+00:05:09.430 --> 00:05:11.080 align:middle line:90%
+Utility is not about dollars.
+
+00:05:11.080 --> 00:05:12.760 align:middle line:90%
+It's about utility.
+
+00:05:12.760 --> 00:05:14.980 align:middle line:84%
+So how do we rewrite
+this expected utility?
+
+00:05:14.980 --> 00:05:17.070 align:middle line:84%
+Well, we'd say, look,
+the expected utility
+
+00:05:17.070 --> 00:05:23.260 align:middle line:84%
+of a gamble is the probability
+that you win times your utility
+
+00:05:23.260 --> 00:05:31.080 align:middle line:84%
+if you win plus the probability
+that you lose times your utility
+
+00:05:31.080 --> 00:05:31.805 align:middle line:90%
+if you lose.
+
+00:05:31.805 --> 00:05:34.530 align:middle line:90%
+
+
+00:05:34.530 --> 00:05:38.880 align:middle line:84%
+Now, if utility
+functions were linear,
+
+00:05:38.880 --> 00:05:43.410 align:middle line:84%
+I hope you can see this would
+be the same as expected value.
+
+00:05:43.410 --> 00:05:47.745 align:middle line:84%
+If utility function was just a
+linear function of your money,
+
+00:05:47.745 --> 00:05:49.210 align:middle line:90%
+it's gonna be expected value.
+
+00:05:49.210 --> 00:05:51.830 align:middle line:84%
+But in fact, utility
+functions aren't linear.
+
+00:05:51.830 --> 00:05:54.890 align:middle line:84%
+We typically consider utility
+functions being concave.
+
+00:05:54.890 --> 00:05:58.360 align:middle line:84%
+That is, we typically assume
+diminishing marginal product
+
+00:05:58.360 --> 00:06:01.360 align:middle line:90%
+of consumption.
+
+00:06:01.360 --> 00:06:06.138 align:middle line:84%
+We typically assume diminishing
+marginal utility of consumption.
+
+00:06:06.138 --> 00:06:07.930 align:middle line:84%
+Diminishing marginal
+utility of consumption
+
+00:06:07.930 --> 00:06:10.430 align:middle line:84%
+or diminishing marginal
+rates of substitution,
+
+00:06:10.430 --> 00:06:13.160 align:middle line:90%
+going back to consumer theory.
+
+00:06:13.160 --> 00:06:18.790 align:middle line:84%
+And what that yields
+naturally without any new math
+
+00:06:18.790 --> 00:06:20.510 align:middle line:90%
+is risk aversion.
+
+00:06:20.510 --> 00:06:24.040 align:middle line:84%
+Someone who has
+a concave utility
+
+00:06:24.040 --> 00:06:27.940 align:middle line:84%
+or diminishing marginal
+utility of consumption
+
+00:06:27.940 --> 00:06:31.100 align:middle line:90%
+will naturally be risk averse.
+
+00:06:31.100 --> 00:06:32.690 align:middle line:90%
+Why is that?
+
+00:06:32.690 --> 00:06:39.310 align:middle line:84%
+Well, intuitively, it's because
+if you have a concave utility
+
+00:06:39.310 --> 00:06:43.720 align:middle line:84%
+function, each additional
+dollar makes you less happy
+
+00:06:43.720 --> 00:06:46.930 align:middle line:90%
+than losing $1 makes you sad.
+
+00:06:46.930 --> 00:06:50.310 align:middle line:84%
+And that yields
+naturally risk aversion.
+
+00:06:50.310 --> 00:06:52.470 align:middle line:84%
+So let's go through--
+let's do an example.
+
+00:06:52.470 --> 00:06:54.062 align:middle line:84%
+Let's use our typical
+utility function
+
+00:06:54.062 --> 00:06:56.270 align:middle line:84%
+form, which is utility is
+square root of consumption.
+
+00:06:56.270 --> 00:06:57.930 align:middle line:90%
+A one argument utility function.
+
+00:06:57.930 --> 00:06:58.950 align:middle line:90%
+Make life super easy.
+
+00:06:58.950 --> 00:07:00.680 align:middle line:84%
+All you care about
+is consumption.
+
+00:07:00.680 --> 00:07:03.360 align:middle line:84%
+Utility square root
+of consumption.
+
+00:07:03.360 --> 00:07:06.140 align:middle line:90%
+And let's say that C0 is 100.
+
+00:07:06.140 --> 00:07:09.060 align:middle line:90%
+So U0 equals 10.
+
+00:07:09.060 --> 00:07:14.100 align:middle line:84%
+You start with 100 and
+you end up with 10.
+
+00:07:14.100 --> 00:07:19.280 align:middle line:84%
+Now, let's calculate
+the expected utility
+
+00:07:19.280 --> 00:07:21.500 align:middle line:90%
+of the gamble I offered you.
+
+00:07:21.500 --> 00:07:25.490 align:middle line:84%
+The expected utility
+of the [INAUDIBLE]
+
+00:07:25.490 --> 00:07:30.990 align:middle line:84%
+would be a 50%
+chance that you win.
+
+00:07:30.990 --> 00:07:33.860 align:middle line:84%
+Well, if you win,
+someone raise their hand
+
+00:07:33.860 --> 00:07:37.970 align:middle line:84%
+and tell me, what's
+your utility if you win?
+
+00:07:37.970 --> 00:07:39.530 align:middle line:90%
+Yeah?
+
+00:07:39.530 --> 00:07:40.110 align:middle line:90%
+15.
+
+00:07:40.110 --> 00:07:41.810 align:middle line:90%
+How did you get that?
+
+00:07:41.810 --> 00:07:44.600 align:middle line:90%
+STUDENT: [INAUDIBLE]
+
+00:07:44.600 --> 00:07:46.685 align:middle line:90%
+JONATHAN GRUBER: You won 100.
+
+00:07:46.685 --> 00:07:47.560 align:middle line:90%
+You started with 100.
+
+00:07:47.560 --> 00:07:49.150 align:middle line:90%
+You won 125.
+
+00:07:49.150 --> 00:07:53.950 align:middle line:84%
+So it's the square
+root of 225 or 15.
+
+00:07:53.950 --> 00:07:56.760 align:middle line:90%
+That's exactly right.
+
+00:07:56.760 --> 00:08:01.770 align:middle line:90%
+What is your utility if--
+
+00:08:01.770 --> 00:08:06.720 align:middle line:84%
+what is your
+utility if you lose?
+
+00:08:06.720 --> 00:08:08.740 align:middle line:90%
+What is utility if you lose?
+
+00:08:08.740 --> 00:08:10.080 align:middle line:90%
+Yeah.
+
+00:08:10.080 --> 00:08:11.220 align:middle line:90%
+0.
+
+00:08:11.220 --> 00:08:13.540 align:middle line:84%
+It's 0.5 times the
+square root of 0.
+
+00:08:13.540 --> 00:08:14.680 align:middle line:90%
+You started with 100.
+
+00:08:14.680 --> 00:08:17.190 align:middle line:90%
+You lose 100.
+
+00:08:17.190 --> 00:08:23.340 align:middle line:84%
+So it's half of
+15 plus 0 or 7.5.
+
+00:08:23.340 --> 00:08:26.200 align:middle line:84%
+So your expected
+utility is lower.
+
+00:08:26.200 --> 00:08:28.050 align:middle line:90%
+You started with 10.
+
+00:08:28.050 --> 00:08:30.330 align:middle line:90%
+It fell to 7.5.
+
+00:08:30.330 --> 00:08:33.150 align:middle line:84%
+I offered you a
+more than fair bet
+
+00:08:33.150 --> 00:08:36.367 align:middle line:84%
+and you didn't take
+it simply because you
+
+00:08:36.367 --> 00:08:38.409 align:middle line:84%
+have diminishing marginal
+utility of consumption.
+
+00:08:38.409 --> 00:08:40.980 align:middle line:84%
+I'll come back to why some
+people might have taken it.
+
+00:08:40.980 --> 00:08:43.630 align:middle line:84%
+But the reason most
+people don't take that bet
+
+00:08:43.630 --> 00:08:46.120 align:middle line:84%
+is simply because the
+property that we all
+
+00:08:46.120 --> 00:08:48.820 align:middle line:84%
+derived as natural
+feature of utility
+
+00:08:48.820 --> 00:08:52.570 align:middle line:84%
+back in lecture two, which is
+diminishing marginal utility
+
+00:08:52.570 --> 00:08:55.030 align:middle line:90%
+of consumption.
+
+00:08:55.030 --> 00:08:57.260 align:middle line:84%
+I find a great way to
+see this as graphical.
+
+00:08:57.260 --> 00:09:00.082 align:middle line:84%
+So let's go to Figure 20-1,
+which I find a little confusing
+
+00:09:00.082 --> 00:09:01.040 align:middle line:90%
+but ultimately helpful.
+
+00:09:01.040 --> 00:09:02.710 align:middle line:90%
+So let's take our time on this.
+
+00:09:02.710 --> 00:09:04.990 align:middle line:84%
+Figure 20-1 is a different
+figure than we've ever seen
+
+00:09:04.990 --> 00:09:05.780 align:middle line:90%
+before.
+
+00:09:05.780 --> 00:09:08.720 align:middle line:84%
+On the x-axis is your
+wealth or your consumption.
+
+00:09:08.720 --> 00:09:10.960 align:middle line:84%
+In this case, you
+consume your wealth.
+
+00:09:10.960 --> 00:09:14.948 align:middle line:84%
+On the y-axis, we're
+just graphing your utils
+
+00:09:14.948 --> 00:09:17.240 align:middle line:84%
+And once again, we don't care
+about the level of utils.
+
+00:09:17.240 --> 00:09:18.820 align:middle line:84%
+We only care about
+the relationships
+
+00:09:18.820 --> 00:09:22.580 align:middle line:84%
+between different decisions
+and how they affect your utils.
+
+00:09:22.580 --> 00:09:32.530 align:middle line:84%
+So for example, you originally
+start at point A. You have $100.
+
+00:09:32.530 --> 00:09:37.060 align:middle line:84%
+That translates to
+utility of 10, 10 utils.
+
+00:09:37.060 --> 00:09:41.590 align:middle line:84%
+Now, I've given you a
+choice between a gamble
+
+00:09:41.590 --> 00:09:45.860 align:middle line:84%
+with a 50% chance
+of it ending up at 0
+
+00:09:45.860 --> 00:09:50.780 align:middle line:84%
+and a 50% chance of
+ending up at point B.
+
+00:09:50.780 --> 00:09:54.570 align:middle line:84%
+Well, if you value
+that, you just say,
+
+00:09:54.570 --> 00:09:56.870 align:middle line:84%
+well, a 50% chance
+of each means that I
+
+00:09:56.870 --> 00:10:01.320 align:middle line:84%
+end up at point C. I take 50%
+of point A. I say 50% of 0
+
+00:10:01.320 --> 00:10:03.560 align:middle line:84%
+or 50% of point B
+and point C, which
+
+00:10:03.560 --> 00:10:08.540 align:middle line:84%
+is below point A because of
+the concavity of the utility
+
+00:10:08.540 --> 00:10:09.210 align:middle line:90%
+function.
+
+00:10:09.210 --> 00:10:13.040 align:middle line:84%
+Because by going up towards
+225, it gets flatter.
+
+00:10:13.040 --> 00:10:14.670 align:middle line:90%
+So I don't get nearly as much.
+
+00:10:14.670 --> 00:10:16.830 align:middle line:84%
+But when I go down towards
+0, it gets steeper.
+
+00:10:16.830 --> 00:10:18.620 align:middle line:90%
+So I'm really sad about losing.
+
+00:10:18.620 --> 00:10:20.010 align:middle line:90%
+0 sucks.
+
+00:10:20.010 --> 00:10:25.310 align:middle line:84%
+225 is good, that's great, but
+I'm not nearly as happy with 125
+
+00:10:25.310 --> 00:10:28.160 align:middle line:84%
+as I am having nothing
+to eat this week.
+
+00:10:28.160 --> 00:10:32.550 align:middle line:84%
+So because of the
+concavity utility function,
+
+00:10:32.550 --> 00:10:36.120 align:middle line:84%
+you don't want to bet even
+though it's more than fair.
+
+00:10:36.120 --> 00:10:38.580 align:middle line:84%
+Even though it's the bet
+that's more than fair,
+
+00:10:38.580 --> 00:10:41.830 align:middle line:90%
+you still don't want it.
+
+00:10:41.830 --> 00:10:43.730 align:middle line:84%
+Once again, no new
+assumptions here.
+
+00:10:43.730 --> 00:10:45.520 align:middle line:90%
+No new math.
+
+00:10:45.520 --> 00:10:48.970 align:middle line:84%
+This is just using the property
+of diminishing marginal utility
+
+00:10:48.970 --> 00:10:50.000 align:middle line:90%
+of consumption.
+
+00:10:50.000 --> 00:10:53.020 align:middle line:90%
+Questions about that?
+
+00:10:53.020 --> 00:10:55.790 align:middle line:84%
+OK, what if utility function
+is in a different form?
+
+00:10:55.790 --> 00:10:57.910 align:middle line:84%
+What if your utility
+function instead
+
+00:10:57.910 --> 00:11:02.410 align:middle line:84%
+of the form of utility
+of square root of C,
+
+00:11:02.410 --> 00:11:04.440 align:middle line:84%
+what if utility
+function of the form--
+
+00:11:04.440 --> 00:11:07.990 align:middle line:90%
+
+
+00:11:07.990 --> 00:11:08.720 align:middle line:90%
+actually, no.
+
+00:11:08.720 --> 00:11:10.820 align:middle line:84%
+Let me cover
+something else first.
+
+00:11:10.820 --> 00:11:13.450 align:middle line:84%
+So what you see, like I said,
+you're better off at point A
+
+00:11:13.450 --> 00:11:16.660 align:middle line:84%
+than point C. That's why you
+choose not to take the gamble.
+
+00:11:16.660 --> 00:11:20.680 align:middle line:84%
+Indeed, here's a
+fascinating fact.
+
+00:11:20.680 --> 00:11:24.050 align:middle line:84%
+Imagine I came to you and I
+said, look, I'm your boss.
+
+00:11:24.050 --> 00:11:26.660 align:middle line:84%
+You're going to take this
+gamble unless you pay me not to.
+
+00:11:26.660 --> 00:11:28.063 align:middle line:90%
+So change the framing.
+
+00:11:28.063 --> 00:11:29.980 align:middle line:84%
+I say to you, you're
+going to take this gamble
+
+00:11:29.980 --> 00:11:33.220 align:middle line:90%
+unless you pay me not to.
+
+00:11:33.220 --> 00:11:34.840 align:middle line:84%
+Can anyone do the
+math and tell me
+
+00:11:34.840 --> 00:11:36.400 align:middle line:84%
+how much they'd be
+willing to pay me
+
+00:11:36.400 --> 00:11:40.138 align:middle line:84%
+with this utility function
+not to take this gamble?
+
+00:11:40.138 --> 00:11:41.680 align:middle line:84%
+Can anyone figure
+out how much they'd
+
+00:11:41.680 --> 00:11:44.415 align:middle line:84%
+be willing to pay me
+not to take this gamble?
+
+00:11:44.415 --> 00:11:51.070 align:middle line:90%
+
+
+00:11:51.070 --> 00:11:52.236 align:middle line:90%
+Yeah.
+
+00:11:52.236 --> 00:11:53.552 align:middle line:90%
+STUDENT: [INAUDIBLE]
+
+00:11:53.552 --> 00:11:54.760 align:middle line:90%
+JONATHAN GRUBER: What's that?
+
+00:11:54.760 --> 00:11:57.100 align:middle line:90%
+STUDENT: [INAUDIBLE]
+
+00:11:57.100 --> 00:11:58.710 align:middle line:90%
+JONATHAN GRUBER: No, not quite.
+
+00:11:58.710 --> 00:12:00.355 align:middle line:90%
+But let's keep going.
+
+00:12:00.355 --> 00:12:00.980 align:middle line:90%
+Think about it.
+
+00:12:00.980 --> 00:12:04.030 align:middle line:84%
+So let's work out
+the math of this.
+
+00:12:04.030 --> 00:12:06.620 align:middle line:90%
+You basically are saying--
+
+00:12:06.620 --> 00:12:09.950 align:middle line:84%
+I'm asking you
+what payment to me
+
+00:12:09.950 --> 00:12:15.070 align:middle line:84%
+plus the gamble leaves you
+back at this original point.
+
+00:12:15.070 --> 00:12:20.300 align:middle line:84%
+So if you take the gamble,
+that's as if your consumption--
+
+00:12:20.300 --> 00:12:23.350 align:middle line:84%
+if you take that gamble,
+if you look at the answers
+
+00:12:23.350 --> 00:12:26.530 align:middle line:84%
+here on the graph, you look
+at point C and go to the left.
+
+00:12:26.530 --> 00:12:30.130 align:middle line:84%
+That gamble leaves you at
+the same level of happiness
+
+00:12:30.130 --> 00:12:34.120 align:middle line:90%
+as having $56.25.
+
+00:12:34.120 --> 00:12:36.290 align:middle line:90%
+Yeah?
+
+00:12:36.290 --> 00:12:37.648 align:middle line:90%
+STUDENT: [INAUDIBLE]
+
+00:12:37.648 --> 00:12:38.690 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:12:38.690 --> 00:12:42.180 align:middle line:84%
+That gamble leaves you at
+the same level of have 56.
+
+00:12:42.180 --> 00:12:48.620 align:middle line:84%
+So therefore, you're willing to
+pay $43.75 to avoid that gamble.
+
+00:12:48.620 --> 00:12:52.670 align:middle line:84%
+Because by paying that, you
+end up-- by paying that--
+
+00:12:52.670 --> 00:12:57.370 align:middle line:84%
+because if you pay me,
+because if you pay me $43.75
+
+00:12:57.370 --> 00:12:59.870 align:middle line:84%
+and take the gamble, it leaves
+you indifferent to not taking
+
+00:12:59.870 --> 00:13:00.950 align:middle line:90%
+the gamble.
+
+00:13:00.950 --> 00:13:02.420 align:middle line:90%
+Can people see that?
+
+00:13:02.420 --> 00:13:03.930 align:middle line:90%
+Think about that for a second.
+
+00:13:03.930 --> 00:13:05.330 align:middle line:90%
+It's stunning.
+
+00:13:05.330 --> 00:13:09.980 align:middle line:84%
+I've offered you a
+more than fair gamble,
+
+00:13:09.980 --> 00:13:12.110 align:middle line:84%
+and yet you're willing
+to pay me almost half
+
+00:13:12.110 --> 00:13:15.680 align:middle line:90%
+your wealth to get out of it.
+
+00:13:15.680 --> 00:13:17.220 align:middle line:90%
+It's pretty amazing, right?
+
+00:13:17.220 --> 00:13:20.070 align:middle line:84%
+That is the power of concavity
+of utility functions.
+
+00:13:20.070 --> 00:13:23.960 align:middle line:84%
+You are so sad at 0
+that you'll give up
+
+00:13:23.960 --> 00:13:29.490 align:middle line:84%
+half your wealth to avoid a
+50% chance of ending up there.
+
+00:13:29.490 --> 00:13:31.310 align:middle line:90%
+Another way to see this.
+
+00:13:31.310 --> 00:13:33.950 align:middle line:84%
+How much would
+the winning payoff
+
+00:13:33.950 --> 00:13:38.700 align:middle line:84%
+have to be to get you
+to take the gamble?
+
+00:13:38.700 --> 00:13:39.820 align:middle line:90%
+Someone tell me that.
+
+00:13:39.820 --> 00:13:42.670 align:middle line:84%
+How much would the
+win-- lose 100, win x?
+
+00:13:42.670 --> 00:13:44.765 align:middle line:84%
+How big is x before
+you take the gamble?
+
+00:13:44.765 --> 00:13:51.070 align:middle line:90%
+
+
+00:13:51.070 --> 00:13:51.570 align:middle line:90%
+Yeah.
+
+00:13:51.570 --> 00:13:53.700 align:middle line:90%
+STUDENT: 400.
+
+00:13:53.700 --> 00:13:55.980 align:middle line:84%
+JONATHAN GRUBER:
+How did you get 400?
+
+00:13:55.980 --> 00:13:58.860 align:middle line:84%
+STUDENT: Because the
+expected value is--
+
+00:13:58.860 --> 00:14:00.460 align:middle line:90%
+you're trying to get--
+
+00:14:00.460 --> 00:14:05.110 align:middle line:84%
+you're trying to have your
+utility be 10 before and after.
+
+00:14:05.110 --> 00:14:08.550 align:middle line:84%
+So if it's half of 4, the
+square root of 400 is 20
+
+00:14:08.550 --> 00:14:10.180 align:middle line:90%
+and then half of 20 is 10.
+
+00:14:10.180 --> 00:14:13.840 align:middle line:84%
+So then if you add that
+to the expected value,
+
+00:14:13.840 --> 00:14:15.540 align:middle line:90%
+that's going to remain as 10.
+
+00:14:15.540 --> 00:14:17.832 align:middle line:84%
+JONATHAN GRUBER: That's
+exactly right with one wrinkle.
+
+00:14:17.832 --> 00:14:19.000 align:middle line:90%
+It's 300, not 400.
+
+00:14:19.000 --> 00:14:20.070 align:middle line:90%
+Why?
+
+00:14:20.070 --> 00:14:21.742 align:middle line:90%
+Because you start with 100.
+
+00:14:21.742 --> 00:14:22.450 align:middle line:90%
+STUDENT: Oh yeah.
+
+00:14:22.450 --> 00:14:23.825 align:middle line:84%
+JONATHAN GRUBER:
+So you're right.
+
+00:14:23.825 --> 00:14:29.620 align:middle line:84%
+You want 400 in that square
+root, but you start with 100.
+
+00:14:29.620 --> 00:14:31.920 align:middle line:84%
+So the point is, so another
+way to think of this
+
+00:14:31.920 --> 00:14:35.220 align:middle line:84%
+is literally this is how crazy
+I have to offer you to take it.
+
+00:14:35.220 --> 00:14:41.560 align:middle line:84%
+Literally tails you lose
+100, heads you win 300.
+
+00:14:41.560 --> 00:14:46.280 align:middle line:84%
+So that is a really
+massive fair bet
+
+00:14:46.280 --> 00:14:47.530 align:middle line:90%
+I have to give you to take it.
+
+00:14:47.530 --> 00:14:50.035 align:middle line:84%
+And that's the key
+lesson of this lecture.
+
+00:14:50.035 --> 00:14:52.410 align:middle line:84%
+Everything we talk about in
+this lecture and next lecture
+
+00:14:52.410 --> 00:14:54.430 align:middle line:84%
+is all driven by
+one simple thing.
+
+00:14:54.430 --> 00:14:57.070 align:middle line:90%
+It sucks to go to 0.
+
+00:14:57.070 --> 00:15:00.750 align:middle line:84%
+And the closer you get to 0,
+that makes you enormously sadder
+
+00:15:00.750 --> 00:15:04.800 align:middle line:84%
+than getting above where you
+are today makes you happier.
+
+00:15:04.800 --> 00:15:07.740 align:middle line:84%
+And I don't think that's
+unreasonable as a way
+
+00:15:07.740 --> 00:15:09.450 align:middle line:90%
+to think about the world.
+
+00:15:09.450 --> 00:15:14.670 align:middle line:84%
+Now, let's do some extensions
+and applications of this model
+
+00:15:14.670 --> 00:15:18.540 align:middle line:84%
+before we get to do some
+extensions and applications.
+
+00:15:18.540 --> 00:15:24.180 align:middle line:84%
+To talk about why
+this model can explain
+
+00:15:24.180 --> 00:15:25.840 align:middle line:90%
+lots of things in the world.
+
+00:15:25.840 --> 00:15:27.695 align:middle line:84%
+Why adding this
+wrinkle, essentially,
+
+00:15:27.695 --> 00:15:30.070 align:middle line:84%
+remember what I said about
+modeling in the first lecture?
+
+00:15:30.070 --> 00:15:32.470 align:middle line:84%
+We start with the
+simplest possible model
+
+00:15:32.470 --> 00:15:34.970 align:middle line:84%
+and then add wrinkles to allow
+it to explain more things.
+
+00:15:34.970 --> 00:15:35.678 align:middle line:90%
+Here's a wrinkle.
+
+00:15:35.678 --> 00:15:38.120 align:middle line:84%
+That's making our
+modeling harder.
+
+00:15:38.120 --> 00:15:41.060 align:middle line:84%
+But it's going to explain a
+lot more things by doing so.
+
+00:15:41.060 --> 00:15:45.165 align:middle line:84%
+So for example, let's change
+this to instead of utility
+
+00:15:45.165 --> 00:15:46.540 align:middle line:84%
+being the square
+root of C, let's
+
+00:15:46.540 --> 00:15:52.720 align:middle line:84%
+say utility is 0.1
+times C. That's utility.
+
+00:15:52.720 --> 00:16:01.780 align:middle line:84%
+So once again, you start with
+C0 equals 100, U0 equals 10.
+
+00:16:01.780 --> 00:16:06.860 align:middle line:84%
+But now if I offer you that
+gamble, do you take it?
+
+00:16:06.860 --> 00:16:09.520 align:middle line:90%
+What's your expected utility?
+
+00:16:09.520 --> 00:16:18.790 align:middle line:84%
+Well, there's a 50% chance
+you win times 0.1 times 225.
+
+00:16:18.790 --> 00:16:20.230 align:middle line:84%
+And there's a 50%
+chance you lose.
+
+00:16:20.230 --> 00:16:26.260 align:middle line:90%
+0.5 times 0.1 times 0.
+
+00:16:26.260 --> 00:16:29.540 align:middle line:90%
+What is that?
+
+00:16:29.540 --> 00:16:30.720 align:middle line:90%
+It's 12 and 1/2.
+
+00:16:30.720 --> 00:16:31.327 align:middle line:90%
+I'm sorry.
+
+00:16:31.327 --> 00:16:32.160 align:middle line:90%
+It's not 12 and 1/2.
+
+00:16:32.160 --> 00:16:36.410 align:middle line:90%
+If you do that, it's 11 and 1/4.
+
+00:16:36.410 --> 00:16:43.650 align:middle line:84%
+So this equals-- which
+is greater than 10.
+
+00:16:43.650 --> 00:16:47.480 align:middle line:90%
+So you do take the bet.
+
+00:16:47.480 --> 00:16:50.750 align:middle line:84%
+Why do you take the bet
+in this case and not
+
+00:16:50.750 --> 00:16:53.420 align:middle line:90%
+in the previous case?
+
+00:16:53.420 --> 00:16:53.927 align:middle line:90%
+Yeah.
+
+00:16:53.927 --> 00:16:55.760 align:middle line:84%
+STUDENT: The function
+isn't concave anymore.
+
+00:16:55.760 --> 00:16:56.468 align:middle line:90%
+It's linear.
+
+00:16:56.468 --> 00:16:57.510 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:16:57.510 --> 00:16:58.200 align:middle line:90%
+It's linear.
+
+00:16:58.200 --> 00:16:59.968 align:middle line:84%
+So all you care about
+is expected value.
+
+00:16:59.968 --> 00:17:01.260 align:middle line:90%
+The expected value is positive.
+
+00:17:01.260 --> 00:17:01.760 align:middle line:90%
+You're done.
+
+00:17:01.760 --> 00:17:05.540 align:middle line:90%
+
+
+00:17:05.540 --> 00:17:08.720 align:middle line:84%
+Now, what if we had a
+different utility function?
+
+00:17:08.720 --> 00:17:11.280 align:middle line:84%
+What if we had a
+utility function?
+
+00:17:11.280 --> 00:17:13.180 align:middle line:90%
+And we see that in figure 20-2.
+
+00:17:13.180 --> 00:17:13.680 align:middle line:90%
+I'm sorry.
+
+00:17:13.680 --> 00:17:17.310 align:middle line:84%
+This shows we call
+this risk neutrality.
+
+00:17:17.310 --> 00:17:19.490 align:middle line:90%
+So you're no longer risk averse.
+
+00:17:19.490 --> 00:17:22.530 align:middle line:84%
+With linear functions,
+you are risk neutral.
+
+00:17:22.530 --> 00:17:23.790 align:middle line:90%
+You just do expected value.
+
+00:17:23.790 --> 00:17:24.690 align:middle line:90%
+You don't care about the risk.
+
+00:17:24.690 --> 00:17:27.065 align:middle line:84%
+You're just taking expected
+value, and that's shown here.
+
+00:17:27.065 --> 00:17:29.260 align:middle line:84%
+That basically,
+look, I start at 10.
+
+00:17:29.260 --> 00:17:32.290 align:middle line:84%
+This bet leaves me at
+point C, which is 11.25,
+
+00:17:32.290 --> 00:17:33.540 align:middle line:90%
+so I'm better off.
+
+00:17:33.540 --> 00:17:37.860 align:middle line:84%
+So with concave functions,
+you get risk aversion
+
+00:17:37.860 --> 00:17:40.950 align:middle line:84%
+and unwillingness
+to take fair bets.
+
+00:17:40.950 --> 00:17:45.600 align:middle line:84%
+With risk neutrality, I'm
+sorry, with linear utility,
+
+00:17:45.600 --> 00:17:49.510 align:middle line:84%
+you get risk neutrality and
+an indifference towards risk.
+
+00:17:49.510 --> 00:17:51.640 align:middle line:84%
+But of course, there's
+also a third case,
+
+00:17:51.640 --> 00:17:56.460 align:middle line:84%
+which is what if your utility
+function was of the form--
+
+00:17:56.460 --> 00:17:59.450 align:middle line:84%
+what if utility function
+was of the form--
+
+00:17:59.450 --> 00:18:07.400 align:middle line:90%
+
+
+00:18:07.400 --> 00:18:07.900 align:middle line:90%
+oh yeah.
+
+00:18:07.900 --> 00:18:09.490 align:middle line:84%
+What if the function
+was the form
+
+00:18:09.490 --> 00:18:14.700 align:middle line:90%
+utility equals C squared over--
+
+00:18:14.700 --> 00:18:21.750 align:middle line:84%
+utility equals C
+squared over 1,000?
+
+00:18:21.750 --> 00:18:24.540 align:middle line:84%
+Utility equals C
+squared over 1,000.
+
+00:18:24.540 --> 00:18:28.180 align:middle line:84%
+I chose this particular
+function because, once again, C0
+
+00:18:28.180 --> 00:18:29.390 align:middle line:90%
+equals 100.
+
+00:18:29.390 --> 00:18:31.580 align:middle line:90%
+U0 equals 10.
+
+00:18:31.580 --> 00:18:33.147 align:middle line:84%
+That's why I chose
+that function.
+
+00:18:33.147 --> 00:18:33.980 align:middle line:90%
+Same starting point.
+
+00:18:33.980 --> 00:18:36.250 align:middle line:84%
+It makes it easier to
+start from the same point.
+
+00:18:36.250 --> 00:18:39.740 align:middle line:84%
+But now let's ask what
+happens with this function.
+
+00:18:39.740 --> 00:18:41.510 align:middle line:84%
+What's the expected
+utility to gamble?
+
+00:18:41.510 --> 00:18:48.830 align:middle line:84%
+Well, the expected utility
+is 0.5 times if you win.
+
+00:18:48.830 --> 00:18:56.600 align:middle line:84%
+That's 225 squared over 1,000
+plus 0.5 times if you lose,
+
+00:18:56.600 --> 00:18:59.530 align:middle line:90%
+which is 0.
+
+00:18:59.530 --> 00:19:01.310 align:middle line:90%
+What is the value of that?
+
+00:19:01.310 --> 00:19:04.840 align:middle line:90%
+It's 25.3.
+
+00:19:04.840 --> 00:19:07.960 align:middle line:84%
+You are really happy
+to take this gamble.
+
+00:19:07.960 --> 00:19:09.350 align:middle line:90%
+You've increased utility.
+
+00:19:09.350 --> 00:19:10.000 align:middle line:90%
+Why?
+
+00:19:10.000 --> 00:19:14.080 align:middle line:84%
+Figure 20-3, utility
+is now convex.
+
+00:19:14.080 --> 00:19:18.320 align:middle line:84%
+This is what we call a
+risk loving individual.
+
+00:19:18.320 --> 00:19:20.073 align:middle line:90%
+They're no longer risk averse.
+
+00:19:20.073 --> 00:19:20.990 align:middle line:90%
+Not even risk neutral.
+
+00:19:20.990 --> 00:19:21.823 align:middle line:90%
+They're risk loving.
+
+00:19:21.823 --> 00:19:23.450 align:middle line:84%
+They are made happier
+by taking risk.
+
+00:19:23.450 --> 00:19:28.500 align:middle line:84%
+That yields a convex
+utility function.
+
+00:19:28.500 --> 00:19:31.130 align:middle line:84%
+In that case, you
+are much better off
+
+00:19:31.130 --> 00:19:34.210 align:middle line:84%
+at point C than point
+A. Because in this case,
+
+00:19:34.210 --> 00:19:36.210 align:middle line:84%
+you don't have diminishing
+marginal consumption.
+
+00:19:36.210 --> 00:19:38.580 align:middle line:84%
+You have increasing marginal
+utility of consumption.
+
+00:19:38.580 --> 00:19:40.880 align:middle line:84%
+So going and getting
+$1 richer makes
+
+00:19:40.880 --> 00:19:45.650 align:middle line:84%
+you happier than getting
+$1 poorer makes you sad.
+
+00:19:45.650 --> 00:19:50.893 align:middle line:84%
+Now, this is really unreasonable
+as a description of people
+
+00:19:50.893 --> 00:19:53.060 align:middle line:84%
+in general, but it's not
+an unreasonable description
+
+00:19:53.060 --> 00:19:55.410 align:middle line:84%
+of some people in some
+places maybe risk loving.
+
+00:19:55.410 --> 00:19:59.010 align:middle line:84%
+And if you're risk loving, you
+will take an unfair gamble.
+
+00:19:59.010 --> 00:20:01.700 align:middle line:84%
+In this case,
+imagine I said, heads
+
+00:20:01.700 --> 00:20:05.780 align:middle line:90%
+you win 75, tails you lose 100.
+
+00:20:05.780 --> 00:20:07.770 align:middle line:90%
+That is an unfair bet.
+
+00:20:07.770 --> 00:20:09.900 align:middle line:84%
+That's a negative
+expected value bet.
+
+00:20:09.900 --> 00:20:13.370 align:middle line:84%
+Yet this person
+would still take it.
+
+00:20:13.370 --> 00:20:20.310 align:middle line:84%
+They would get an expected
+utility from that of 15.3.
+
+00:20:20.310 --> 00:20:26.790 align:middle line:84%
+So if I said heads 75, you
+get 75, tails, you pay me 100.
+
+00:20:26.790 --> 00:20:29.410 align:middle line:84%
+So it's a negative
+expected value of 12.5.
+
+00:20:29.410 --> 00:20:31.920 align:middle line:84%
+Yet with this utility
+function, that person
+
+00:20:31.920 --> 00:20:33.780 align:middle line:84%
+will take that bet
+because it yields
+
+00:20:33.780 --> 00:20:36.570 align:middle line:90%
+an expected utility of 15.3.
+
+00:20:36.570 --> 00:20:40.830 align:middle line:84%
+So if you're risk loving,
+you'll even take unfair gambles.
+
+00:20:40.830 --> 00:20:42.400 align:middle line:84%
+Indeed, it goes
+further than that.
+
+00:20:42.400 --> 00:20:44.670 align:middle line:84%
+You will pay me
+for the opportunity
+
+00:20:44.670 --> 00:20:46.920 align:middle line:90%
+to take an unfair gamble.
+
+00:20:46.920 --> 00:20:49.792 align:middle line:84%
+Risk loving implies that
+literally, if I'm walking along
+
+00:20:49.792 --> 00:20:52.500 align:middle line:84%
+and say, well, I might offer you
+this deal if you're really nice.
+
+00:20:52.500 --> 00:20:55.020 align:middle line:90%
+I might offer this unfair bet.
+
+00:20:55.020 --> 00:20:56.760 align:middle line:84%
+You'll pay me to
+take the unfair bet,
+
+00:20:56.760 --> 00:21:00.240 align:middle line:84%
+because it makes you
+happy to take that risk.
+
+00:21:00.240 --> 00:21:02.070 align:middle line:84%
+Now, you prefer a
+fair bet, obviously.
+
+00:21:02.070 --> 00:21:03.340 align:middle line:90%
+More is better.
+
+00:21:03.340 --> 00:21:07.110 align:middle line:84%
+But you prefer an unfair
+bet to not taking a bet.
+
+00:21:07.110 --> 00:21:10.350 align:middle line:90%
+OK, questions about that?
+
+00:21:10.350 --> 00:21:13.860 align:middle line:90%
+So that's the basics.
+
+00:21:13.860 --> 00:21:17.953 align:middle line:84%
+Let me do one more extension,
+which is very interesting.
+
+00:21:17.953 --> 00:21:19.120 align:middle line:90%
+Let me ask another question.
+
+00:21:19.120 --> 00:21:21.670 align:middle line:90%
+Once again, gut reaction.
+
+00:21:21.670 --> 00:21:24.230 align:middle line:84%
+Just give me the
+answer of your gut.
+
+00:21:24.230 --> 00:21:30.140 align:middle line:84%
+Let's say that I change the
+example, which is if you win,
+
+00:21:30.140 --> 00:21:32.510 align:middle line:90%
+you get $12.50.
+
+00:21:32.510 --> 00:21:35.510 align:middle line:90%
+If you lose, you pay me $10.
+
+00:21:35.510 --> 00:21:36.795 align:middle line:90%
+How many people take that bet?
+
+00:21:36.795 --> 00:21:40.790 align:middle line:90%
+
+
+00:21:40.790 --> 00:21:42.530 align:middle line:90%
+This always happens to.
+
+00:21:42.530 --> 00:21:44.560 align:middle line:84%
+Now you're all being
+a little inconsistent,
+
+00:21:44.560 --> 00:21:46.760 align:middle line:84%
+because many more of you
+should take that bet.
+
+00:21:46.760 --> 00:21:49.060 align:middle line:90%
+Why is that?
+
+00:21:49.060 --> 00:21:49.750 align:middle line:90%
+Why?
+
+00:21:49.750 --> 00:21:51.370 align:middle line:90%
+Yeah.
+
+00:21:51.370 --> 00:21:52.968 align:middle line:90%
+STUDENT: [INAUDIBLE]
+
+00:21:52.968 --> 00:21:55.010 align:middle line:84%
+JONATHAN GRUBER: It's the
+same bet divided by 10.
+
+00:21:55.010 --> 00:21:56.600 align:middle line:84%
+But why does being
+worth less money
+
+00:21:56.600 --> 00:22:00.160 align:middle line:84%
+make you more want to take it
+as a risk averse individual?
+
+00:22:00.160 --> 00:22:03.200 align:middle line:84%
+STUDENT: Less worse
+off [INAUDIBLE].
+
+00:22:03.200 --> 00:22:04.810 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:22:04.810 --> 00:22:10.210 align:middle line:84%
+Think about this concave utility
+function back in Figure 20-1.
+
+00:22:10.210 --> 00:22:16.510 align:middle line:84%
+Think about what happens
+as you shrink the gamble
+
+00:22:16.510 --> 00:22:18.560 align:middle line:90%
+towards the initial point.
+
+00:22:18.560 --> 00:22:19.920 align:middle line:90%
+What happens?
+
+00:22:19.920 --> 00:22:23.540 align:middle line:84%
+The function becomes
+locally linear.
+
+00:22:23.540 --> 00:22:26.730 align:middle line:84%
+So in fact, the
+smaller the gamble,
+
+00:22:26.730 --> 00:22:30.210 align:middle line:84%
+the less concave effectively
+is your decision making.
+
+00:22:30.210 --> 00:22:33.240 align:middle line:84%
+And once you're linear, you
+only care about expected value.
+
+00:22:33.240 --> 00:22:37.400 align:middle line:84%
+So indeed, in what I just said,
+if I just did that gamble I gave
+
+00:22:37.400 --> 00:22:41.150 align:middle line:84%
+you guys and put it on an
+original risk averse utility
+
+00:22:41.150 --> 00:22:46.550 align:middle line:84%
+function, the expected utility
+of that gamble was 0.5 times
+
+00:22:46.550 --> 00:23:02.100 align:middle line:84%
+the square root of 112.50 plus
+0.5 times the square root of 100
+
+00:23:02.100 --> 00:23:05.300 align:middle line:90%
+minus 10 or 90.
+
+00:23:05.300 --> 00:23:08.120 align:middle line:84%
+And if you add
+that, you actually
+
+00:23:08.120 --> 00:23:16.350 align:middle line:84%
+get 10.05, which is higher than
+your initial expected utility.
+
+00:23:16.350 --> 00:23:18.660 align:middle line:90%
+This is very important.
+
+00:23:18.660 --> 00:23:22.680 align:middle line:84%
+What matters is not
+the size of the gamble.
+
+00:23:22.680 --> 00:23:24.930 align:middle line:84%
+What matters is the
+size of the gamble
+
+00:23:24.930 --> 00:23:27.510 align:middle line:90%
+relative to your resources.
+
+00:23:27.510 --> 00:23:31.500 align:middle line:90%
+Risk aversion is relative.
+
+00:23:31.500 --> 00:23:33.360 align:middle line:84%
+What matters is not
+the size of the gamble.
+
+00:23:33.360 --> 00:23:35.068 align:middle line:84%
+It's a gamble relative
+to your resources.
+
+00:23:35.068 --> 00:23:38.760 align:middle line:84%
+Bill Gates and you feel
+differently about $100 gamble.
+
+00:23:38.760 --> 00:23:43.920 align:middle line:84%
+So basically, and that's because
+as the gamble gets smaller
+
+00:23:43.920 --> 00:23:46.530 align:middle line:84%
+relative to your initial
+wealth, utility function
+
+00:23:46.530 --> 00:23:50.730 align:middle line:84%
+becomes locally linear and
+you become risk neutral.
+
+00:23:50.730 --> 00:23:52.720 align:middle line:84%
+It's a very, very
+important insight.
+
+00:23:52.720 --> 00:23:54.640 align:middle line:84%
+You should be able to
+see this, actually,
+
+00:23:54.640 --> 00:23:55.848 align:middle line:90%
+I can you a couple of things.
+
+00:23:55.848 --> 00:23:59.070 align:middle line:84%
+You should be able to see
+the same insight answers
+
+00:23:59.070 --> 00:24:04.290 align:middle line:90%
+a couple of other questions.
+
+00:24:04.290 --> 00:24:06.840 align:middle line:84%
+So what this says
+is as the gamble--
+
+00:24:06.840 --> 00:24:09.460 align:middle line:84%
+basically the bottom line
+is as the gamble gets small,
+
+00:24:09.460 --> 00:24:11.380 align:middle line:84%
+or as your initial
+wealth gets bigger,
+
+00:24:11.380 --> 00:24:12.910 align:middle line:90%
+you become more risk neutral.
+
+00:24:12.910 --> 00:24:15.888 align:middle line:90%
+That's the key lesson.
+
+00:24:15.888 --> 00:24:18.420 align:middle line:90%
+Any questions about that?
+
+00:24:18.420 --> 00:24:21.120 align:middle line:90%
+Yeah.
+
+00:24:21.120 --> 00:24:26.190 align:middle line:90%
+STUDENT: [INAUDIBLE]
+
+00:24:26.190 --> 00:24:28.690 align:middle line:84%
+JONATHAN GRUBER: Ah, because
+we never care about the values.
+
+00:24:28.690 --> 00:24:30.315 align:middle line:84%
+We only care about
+comparing decisions.
+
+00:24:30.315 --> 00:24:33.220 align:middle line:84%
+Note I always said, well,
+it's 10.05 bigger than 10.
+
+00:24:33.220 --> 00:24:34.840 align:middle line:90%
+That's all I care about.
+
+00:24:34.840 --> 00:24:37.930 align:middle line:84%
+I never said anything
+about interpreting 10.05.
+
+00:24:37.930 --> 00:24:40.890 align:middle line:84%
+I just said, is it bigger
+than 10 or smaller than 10?
+
+00:24:40.890 --> 00:24:43.960 align:middle line:84%
+The key thing is we always
+compare cardinal values,
+
+00:24:43.960 --> 00:24:46.560 align:middle line:84%
+but it's only the relative
+implication that matters.
+
+00:24:46.560 --> 00:24:47.810 align:middle line:90%
+We're always comparing values.
+
+00:24:47.810 --> 00:24:49.893 align:middle line:84%
+When you calculate utility,
+you calculate a value.
+
+00:24:49.893 --> 00:24:51.820 align:middle line:84%
+It's just a value in a
+vacuum is meaningless.
+
+00:24:51.820 --> 00:24:54.070 align:middle line:84%
+It's only meaningful relative
+to an alternative choice
+
+00:24:54.070 --> 00:24:55.480 align:middle line:90%
+with a different utility value.
+
+00:24:55.480 --> 00:24:56.647 align:middle line:90%
+And that's how you evaluate.
+
+00:24:56.647 --> 00:24:58.440 align:middle line:90%
+Does that make sense?
+
+00:24:58.440 --> 00:25:00.630 align:middle line:84%
+STUDENT: [INAUDIBLE]
+if you average
+
+00:25:00.630 --> 00:25:02.730 align:middle line:90%
+the 10 and the 20 [INAUDIBLE].
+
+00:25:02.730 --> 00:25:06.420 align:middle line:90%
+
+
+00:25:06.420 --> 00:25:08.080 align:middle line:84%
+JONATHAN GRUBER:
+Excellent point.
+
+00:25:08.080 --> 00:25:09.070 align:middle line:90%
+That's a great point.
+
+00:25:09.070 --> 00:25:12.850 align:middle line:84%
+Expected utility theory is
+making a particular assumption
+
+00:25:12.850 --> 00:25:16.390 align:middle line:84%
+about how we combine
+utility in different states.
+
+00:25:16.390 --> 00:25:19.510 align:middle line:84%
+You could imagine, in fact,
+when you get into higher order
+
+00:25:19.510 --> 00:25:21.580 align:middle line:84%
+theory, it's a great
+question, there's
+
+00:25:21.580 --> 00:25:24.460 align:middle line:84%
+other kinds of models people use
+for expected utility theory that
+
+00:25:24.460 --> 00:25:27.220 align:middle line:84%
+don't make this simple linear
+combination assumption.
+
+00:25:27.220 --> 00:25:29.710 align:middle line:84%
+And you talked about one
+reason that assumption may not
+
+00:25:29.710 --> 00:25:30.518 align:middle line:90%
+be great.
+
+00:25:30.518 --> 00:25:32.560 align:middle line:84%
+It's an approximation,
+because it says that we're
+
+00:25:32.560 --> 00:25:33.680 align:middle line:90%
+combining cardinal things.
+
+00:25:33.680 --> 00:25:35.095 align:middle line:90%
+It's a cardinal sin.
+
+00:25:35.095 --> 00:25:36.970 align:middle line:84%
+We're combining things
+that we said we really
+
+00:25:36.970 --> 00:25:38.290 align:middle line:90%
+shouldn't be combining.
+
+00:25:38.290 --> 00:25:39.740 align:middle line:90%
+And that's a great point.
+
+00:25:39.740 --> 00:25:42.200 align:middle line:84%
+It works very well
+in 99% of cases,
+
+00:25:42.200 --> 00:25:48.770 align:middle line:84%
+but there are cases where you
+get paradoxes with this model.
+
+00:25:48.770 --> 00:25:51.850 align:middle line:84%
+And to explain them, you
+need more complicated models.
+
+00:25:51.850 --> 00:25:52.520 align:middle line:90%
+Great point.
+
+00:25:52.520 --> 00:25:53.770 align:middle line:90%
+Other questions?
+
+00:25:53.770 --> 00:25:57.980 align:middle line:84%
+Now, let's go on and talk
+about a couple of applications.
+
+00:25:57.980 --> 00:26:00.576 align:middle line:84%
+Let's start by talking
+about insurance.
+
+00:26:00.576 --> 00:26:04.000 align:middle line:90%
+
+
+00:26:04.000 --> 00:26:07.030 align:middle line:84%
+Insurance is big
+business in the US.
+
+00:26:07.030 --> 00:26:14.210 align:middle line:84%
+US consumers spend about 10% of
+GDP, or over $2 trillion a year,
+
+00:26:14.210 --> 00:26:16.130 align:middle line:90%
+on insurance.
+
+00:26:16.130 --> 00:26:18.320 align:middle line:90%
+Health insurance.
+
+00:26:18.320 --> 00:26:20.990 align:middle line:90%
+Life insurance.
+
+00:26:20.990 --> 00:26:23.180 align:middle line:90%
+Accident insurance.
+
+00:26:23.180 --> 00:26:27.360 align:middle line:84%
+Insurance against fire
+or theft, et cetera.
+
+00:26:27.360 --> 00:26:29.000 align:middle line:90%
+Auto insurance.
+
+00:26:29.000 --> 00:26:31.220 align:middle line:84%
+Insurance is big business,
+and it's literally
+
+00:26:31.220 --> 00:26:34.280 align:middle line:90%
+10% of our GDP is insurance.
+
+00:26:34.280 --> 00:26:35.370 align:middle line:90%
+Why do they do this?
+
+00:26:35.370 --> 00:26:38.190 align:middle line:84%
+I mean, that's a huge amount
+of money for this product,
+
+00:26:38.190 --> 00:26:41.180 align:middle line:84%
+more than many, many other
+sectors in the economy.
+
+00:26:41.180 --> 00:26:42.600 align:middle line:90%
+Why is that true?
+
+00:26:42.600 --> 00:26:45.650 align:middle line:84%
+Well, to understand that,
+let's go through an example.
+
+00:26:45.650 --> 00:26:48.758 align:middle line:84%
+Suppose that you're
+a 25-year-old,
+
+00:26:48.758 --> 00:26:51.050 align:middle line:84%
+and I'll explain why in a
+second why I'm being gendered
+
+00:26:51.050 --> 00:26:51.750 align:middle line:90%
+in a second.
+
+00:26:51.750 --> 00:26:55.160 align:middle line:84%
+You're a 25-year-old single
+male here in Cambridge.
+
+00:26:55.160 --> 00:26:57.810 align:middle line:84%
+The reason I picked male
+is because basically,
+
+00:26:57.810 --> 00:26:59.700 align:middle line:84%
+a 25-year-old single
+male is invincible.
+
+00:26:59.700 --> 00:27:00.860 align:middle line:84%
+The only risk to bad
+health is getting
+
+00:27:00.860 --> 00:27:02.735 align:middle line:84%
+hit by a car, whereas
+women can get pregnant,
+
+00:27:02.735 --> 00:27:04.530 align:middle line:84%
+and that's another
+risk to their health.
+
+00:27:04.530 --> 00:27:06.890 align:middle line:84%
+So let's pick a male who
+basically the only thing that
+
+00:27:06.890 --> 00:27:08.640 align:middle line:84%
+could cause medical
+expenditures would
+
+00:27:08.640 --> 00:27:10.560 align:middle line:84%
+be getting hit by a
+car, which unfortunately
+
+00:27:10.560 --> 00:27:13.150 align:middle line:90%
+is a real risk in Cambridge.
+
+00:27:13.150 --> 00:27:18.780 align:middle line:84%
+So imagine that you have a
+situation where your income is
+
+00:27:18.780 --> 00:27:20.730 align:middle line:90%
+$40,000 a year.
+
+00:27:20.730 --> 00:27:22.450 align:middle line:90%
+That's your initial income.
+
+00:27:22.450 --> 00:27:25.440 align:middle line:90%
+$40,000 a year.
+
+00:27:25.440 --> 00:27:31.920 align:middle line:84%
+And let's say that there's
+a 1% chance that you
+
+00:27:31.920 --> 00:27:33.743 align:middle line:90%
+get hit by a car every year.
+
+00:27:33.743 --> 00:27:35.910 align:middle line:84%
+Higher than we'd like, but
+probably not unreasonable
+
+00:27:35.910 --> 00:27:36.910 align:middle line:90%
+for Cambridge.
+
+00:27:36.910 --> 00:27:45.892 align:middle line:84%
+And if you get hit, you end up
+with a hospital bill of $30,000.
+
+00:27:45.892 --> 00:27:47.600 align:middle line:84%
+That's your hospital
+bill if you get hit.
+
+00:27:47.600 --> 00:27:50.280 align:middle line:90%
+
+
+00:27:50.280 --> 00:27:52.840 align:middle line:90%
+So how would you evaluate?
+
+00:27:52.840 --> 00:27:55.180 align:middle line:84%
+And I'm going to come along
+and offer you insurance.
+
+00:27:55.180 --> 00:27:58.850 align:middle line:84%
+And what that insurance
+is going to do is pay.
+
+00:27:58.850 --> 00:28:01.350 align:middle line:84%
+The way insurance is going to
+work is you're going to pay me
+
+00:28:01.350 --> 00:28:05.470 align:middle line:84%
+a certain amount, no matter what
+happens, if you get hit or not.
+
+00:28:05.470 --> 00:28:07.640 align:middle line:84%
+But if you get hit, I
+pay your medical bill.
+
+00:28:07.640 --> 00:28:08.630 align:middle line:90%
+So let's be clear.
+
+00:28:08.630 --> 00:28:10.190 align:middle line:84%
+Insurance you pay
+no matter what.
+
+00:28:10.190 --> 00:28:11.170 align:middle line:84%
+If you get hit or
+don't get hit, you
+
+00:28:11.170 --> 00:28:13.520 align:middle line:84%
+pay me an insurance premium,
+a certain amount of money.
+
+00:28:13.520 --> 00:28:15.170 align:middle line:90%
+We call that the premium.
+
+00:28:15.170 --> 00:28:17.980 align:middle line:84%
+So you pay me a premium
+whether you get hit or not.
+
+00:28:17.980 --> 00:28:23.000 align:middle line:84%
+In return, if you get hit,
+I pay your medical bill.
+
+00:28:23.000 --> 00:28:27.160 align:middle line:84%
+Well, let's ask, how
+much should someone be
+
+00:28:27.160 --> 00:28:30.977 align:middle line:90%
+willing to spend for insurance?
+
+00:28:30.977 --> 00:28:32.810 align:middle line:84%
+What is the amount
+they'd be willing to pay?
+
+00:28:32.810 --> 00:28:35.710 align:middle line:84%
+Well, imagine utility
+function is square root of C,
+
+00:28:35.710 --> 00:28:36.910 align:middle line:90%
+as we've been working with.
+
+00:28:36.910 --> 00:28:39.910 align:middle line:84%
+Square root of C. So
+your expected utility
+
+00:28:39.910 --> 00:28:44.750 align:middle line:84%
+is what happens
+if you do get hit?
+
+00:28:44.750 --> 00:28:49.240 align:middle line:84%
+Well, if you do get hit,
+there's a 0.01 chance of what?
+
+00:28:49.240 --> 00:28:51.115 align:middle line:84%
+That utility is the
+square root of what?
+
+00:28:51.115 --> 00:28:52.490 align:middle line:84%
+Well, you still
+earn your income.
+
+00:28:52.490 --> 00:28:54.080 align:middle line:84%
+I'm assuming you
+don't lose your job.
+
+00:28:54.080 --> 00:29:00.550 align:middle line:90%
+You still earn your 40,000.
+
+00:29:00.550 --> 00:29:03.890 align:middle line:84%
+And you still pay your insurance
+premium no matter what.
+
+00:29:03.890 --> 00:29:06.110 align:middle line:90%
+Let's call that x.
+
+00:29:06.110 --> 00:29:08.650 align:middle line:84%
+But you don't have
+any medical bill.
+
+00:29:08.650 --> 00:29:09.150 align:middle line:90%
+I'm sorry.
+
+00:29:09.150 --> 00:29:10.620 align:middle line:84%
+This is if you don't
+have insurance.
+
+00:29:10.620 --> 00:29:11.610 align:middle line:90%
+If you don't have insurance.
+
+00:29:11.610 --> 00:29:13.610 align:middle line:84%
+And then I'm sorry, if
+you don't have insurance,
+
+00:29:13.610 --> 00:29:16.860 align:middle line:84%
+you pay 40,000 minus
+the 30,000 medical bill.
+
+00:29:16.860 --> 00:29:19.350 align:middle line:90%
+This is the no insurance case.
+
+00:29:19.350 --> 00:29:22.610 align:middle line:84%
+It's expected
+utility, no insurance.
+
+00:29:22.610 --> 00:29:26.580 align:middle line:84%
+There's a 0.1 chance that you
+end up with 40,000 income,
+
+00:29:26.580 --> 00:29:27.690 align:middle line:90%
+30,000 medical bills.
+
+00:29:27.690 --> 00:29:31.940 align:middle line:84%
+There's a 99% chance that you
+end up with the square root
+
+00:29:31.940 --> 00:29:38.280 align:middle line:90%
+of 40,000.
+
+00:29:38.280 --> 00:29:42.470 align:middle line:84%
+And that is an expected
+utility of $199.
+
+00:29:42.470 --> 00:29:46.580 align:middle line:84%
+That's your expected utility
+if you don't buy insurance.
+
+00:29:46.580 --> 00:29:52.350 align:middle line:84%
+If you do buy insurance,
+expected utility yes insurance,
+
+00:29:52.350 --> 00:29:59.000 align:middle line:84%
+there's a 0.01 chance that
+you get your 40,000 minus
+
+00:29:59.000 --> 00:30:00.870 align:middle line:90%
+the insurance premium x.
+
+00:30:00.870 --> 00:30:02.460 align:middle line:84%
+We're going to
+come to what x is.
+
+00:30:02.460 --> 00:30:06.330 align:middle line:84%
+But you don't pay
+your medical bill.
+
+00:30:06.330 --> 00:30:09.520 align:middle line:84%
+And if you don't
+get hit by the car,
+
+00:30:09.520 --> 00:30:11.340 align:middle line:90%
+you actually get the same thing.
+
+00:30:11.340 --> 00:30:14.530 align:middle line:90%
+40,000 minus x.
+
+00:30:14.530 --> 00:30:20.190 align:middle line:84%
+So literally, this is just
+square root of 40,000 minus x.
+
+00:30:20.190 --> 00:30:25.320 align:middle line:84%
+So now we can ask,
+what is the price
+
+00:30:25.320 --> 00:30:30.540 align:middle line:84%
+you'd be willing to pay for
+insurance against getting hit
+
+00:30:30.540 --> 00:30:31.420 align:middle line:90%
+by a car?
+
+00:30:31.420 --> 00:30:33.420 align:middle line:84%
+And the answer is we
+answer that by setting
+
+00:30:33.420 --> 00:30:37.860 align:middle line:84%
+your expected utility equal
+with or without insurance.
+
+00:30:37.860 --> 00:30:43.020 align:middle line:84%
+So your expected utility with
+insurance is the square root
+
+00:30:43.020 --> 00:30:47.580 align:middle line:90%
+of 40,000 times x.
+
+00:30:47.580 --> 00:30:50.250 align:middle line:90%
+40k minus x.
+
+00:30:50.250 --> 00:30:55.830 align:middle line:84%
+Your expected utility
+without insurance is $199.
+
+00:30:55.830 --> 00:30:57.900 align:middle line:84%
+So this is one
+equation, one unknown.
+
+00:30:57.900 --> 00:31:02.390 align:middle line:90%
+40, 40k minus x equals 199.
+
+00:31:02.390 --> 00:31:08.860 align:middle line:84%
+And you solve that and
+you get that x equals 399.
+
+00:31:08.860 --> 00:31:11.450 align:middle line:90%
+You will pay $399.
+
+00:31:11.450 --> 00:31:12.290 align:middle line:90%
+Let's be clear.
+
+00:31:12.290 --> 00:31:14.170 align:middle line:84%
+The reason you will
+is because that's
+
+00:31:14.170 --> 00:31:17.227 align:middle line:84%
+the premium that equates
+your well-being in the state
+
+00:31:17.227 --> 00:31:18.435 align:middle line:90%
+with or without the accident.
+
+00:31:18.435 --> 00:31:22.620 align:middle line:90%
+
+
+00:31:22.620 --> 00:31:25.960 align:middle line:84%
+Think about that number
+for a second relative
+
+00:31:25.960 --> 00:31:28.300 align:middle line:90%
+to what the insurance is worth.
+
+00:31:28.300 --> 00:31:33.880 align:middle line:84%
+What's the expected
+value of this insurance?
+
+00:31:33.880 --> 00:31:36.720 align:middle line:84%
+What's the expected value of
+the insurance you're buying?
+
+00:31:36.720 --> 00:31:42.400 align:middle line:90%
+
+
+00:31:42.400 --> 00:31:43.370 align:middle line:90%
+What's the expected?
+
+00:31:43.370 --> 00:31:44.560 align:middle line:90%
+Yeah.
+
+00:31:44.560 --> 00:31:45.380 align:middle line:90%
+$300.
+
+00:31:45.380 --> 00:31:49.750 align:middle line:84%
+There's a 1% chance that
+they pay you $30,000.
+
+00:31:49.750 --> 00:31:55.000 align:middle line:84%
+So you are willing to
+pay 399 for insurance
+
+00:31:55.000 --> 00:31:56.870 align:middle line:90%
+with an expected value of 300.
+
+00:31:56.870 --> 00:31:57.550 align:middle line:90%
+Why?
+
+00:31:57.550 --> 00:32:00.500 align:middle line:90%
+Because you're risk averse.
+
+00:32:00.500 --> 00:32:02.930 align:middle line:84%
+You are happy to pay
+more-- just like you're
+
+00:32:02.930 --> 00:32:06.900 align:middle line:84%
+unhappy to take the
+gamble that's fair,
+
+00:32:06.900 --> 00:32:11.000 align:middle line:84%
+you're happy to buy
+insurance that's not fair.
+
+00:32:11.000 --> 00:32:13.680 align:middle line:84%
+Because this is the
+opposite of gambling.
+
+00:32:13.680 --> 00:32:15.750 align:middle line:84%
+Insurance is the
+opposite of gambling.
+
+00:32:15.750 --> 00:32:17.840 align:middle line:84%
+So just as a risk
+averse person will
+
+00:32:17.840 --> 00:32:22.020 align:middle line:84%
+take a gamble, won't take
+a gamble that's fair,
+
+00:32:22.020 --> 00:32:25.380 align:middle line:84%
+they're willing to buy
+insurance even if it's unfair.
+
+00:32:25.380 --> 00:32:29.670 align:middle line:84%
+And we call this extra
+$99 the risk premium.
+
+00:32:29.670 --> 00:32:33.823 align:middle line:84%
+So the extra 99 we
+call the risk premium.
+
+00:32:33.823 --> 00:32:37.010 align:middle line:90%
+
+
+00:32:37.010 --> 00:32:42.350 align:middle line:84%
+How much are individuals
+willing to pay through insurance
+
+00:32:42.350 --> 00:32:43.825 align:middle line:90%
+to avoid bearing risk?
+
+00:32:43.825 --> 00:32:48.260 align:middle line:90%
+
+
+00:32:48.260 --> 00:32:51.800 align:middle line:84%
+This is a striking fact, and
+it's consistent with the fact
+
+00:32:51.800 --> 00:32:55.040 align:middle line:84%
+that insurance is big
+business in America.
+
+00:32:55.040 --> 00:32:58.500 align:middle line:84%
+It's consistent with that,
+because risk averse individuals
+
+00:32:58.500 --> 00:33:03.120 align:middle line:90%
+will pay to have insurance.
+
+00:33:03.120 --> 00:33:06.030 align:middle line:84%
+Now, I would like you
+to do, as an exercise
+
+00:33:06.030 --> 00:33:08.980 align:middle line:84%
+to show yourself that the
+following things are true.
+
+00:33:08.980 --> 00:33:16.530 align:middle line:84%
+A, as the size of the loss
+rises holding income constant,
+
+00:33:16.530 --> 00:33:19.440 align:middle line:90%
+the risk premium rises.
+
+00:33:19.440 --> 00:33:25.600 align:middle line:84%
+B, holding the loss constant
+as your income rises,
+
+00:33:25.600 --> 00:33:28.290 align:middle line:90%
+the risk premium falls.
+
+00:33:28.290 --> 00:33:31.770 align:middle line:84%
+Both of those things simply
+follow from the intuition
+
+00:33:31.770 --> 00:33:34.650 align:middle line:90%
+we've developed in gambling.
+
+00:33:34.650 --> 00:33:37.510 align:middle line:90%
+Basically, the more you become--
+
+00:33:37.510 --> 00:33:40.320 align:middle line:84%
+the more the gamble
+is irrelevant,
+
+00:33:40.320 --> 00:33:42.700 align:middle line:84%
+relevant to your income,
+the less you care
+
+00:33:42.700 --> 00:33:45.300 align:middle line:84%
+and the less you're willing
+to do unfair things,
+
+00:33:45.300 --> 00:33:50.040 align:middle line:84%
+like take an unfair bet or
+pay or pay a risk premium.
+
+00:33:50.040 --> 00:33:52.920 align:middle line:90%
+Questions about that?
+
+00:33:52.920 --> 00:33:53.670 align:middle line:90%
+That's it.
+
+00:33:53.670 --> 00:33:55.635 align:middle line:84%
+Now, you're right,
+these are making
+
+00:33:55.635 --> 00:33:57.010 align:middle line:84%
+certain mathematical
+assumptions.
+
+00:33:57.010 --> 00:33:59.530 align:middle line:84%
+But the idea that people want
+a risk premium just comes--
+
+00:33:59.530 --> 00:34:00.510 align:middle line:84%
+the magnitude of
+this risk premium
+
+00:34:00.510 --> 00:34:02.385 align:middle line:84%
+will depend on what you
+assume about the form
+
+00:34:02.385 --> 00:34:05.380 align:middle line:84%
+of the expected utility function
+or the utility function itself.
+
+00:34:05.380 --> 00:34:07.130 align:middle line:84%
+But the notion that
+there's a risk premium
+
+00:34:07.130 --> 00:34:09.460 align:middle line:84%
+will always be true with
+risk averse individuals.
+
+00:34:09.460 --> 00:34:10.447 align:middle line:90%
+Yeah?
+
+00:34:10.447 --> 00:34:12.280 align:middle line:84%
+STUDENT: Without
+overcomplicating the model,
+
+00:34:12.280 --> 00:34:13.020 align:middle line:90%
+do people--
+
+00:34:13.020 --> 00:34:15.250 align:middle line:84%
+well, we won't even
+talk about people.
+
+00:34:15.250 --> 00:34:17.550 align:middle line:84%
+If you incorporated the
+fact that if you are paying
+
+00:34:17.550 --> 00:34:20.380 align:middle line:84%
+for insurance, that's preventing
+you from buying something else,
+
+00:34:20.380 --> 00:34:21.639 align:middle line:90%
+does that change how much?
+
+00:34:21.639 --> 00:34:22.597 align:middle line:90%
+JONATHAN GRUBER: Oh no.
+
+00:34:22.597 --> 00:34:24.550 align:middle line:90%
+That's incorporated.
+
+00:34:24.550 --> 00:34:27.489 align:middle line:84%
+It's square root of C. So by
+definition if I buy insurance,
+
+00:34:27.489 --> 00:34:28.830 align:middle line:90%
+I can't buy something else.
+
+00:34:28.830 --> 00:34:30.330 align:middle line:90%
+That's incorporated here.
+
+00:34:30.330 --> 00:34:33.270 align:middle line:90%
+
+
+00:34:33.270 --> 00:34:35.920 align:middle line:90%
+Now, that's one application.
+
+00:34:35.920 --> 00:34:37.560 align:middle line:84%
+Let's talk about
+another application.
+
+00:34:37.560 --> 00:34:41.040 align:middle line:90%
+Let's talk about the lottery.
+
+00:34:41.040 --> 00:34:44.170 align:middle line:84%
+The lottery in the United
+States is a total rip off.
+
+00:34:44.170 --> 00:34:46.889 align:middle line:84%
+The expected value of a lottery
+ticket of every dollar you spend
+
+00:34:46.889 --> 00:34:49.469 align:middle line:84%
+on the lottery in
+the US is $0.50.
+
+00:34:49.469 --> 00:34:52.350 align:middle line:90%
+It's a massively unfair bet.
+
+00:34:52.350 --> 00:34:56.409 align:middle line:84%
+Yet it's also massively popular,
+and a major source of revenue
+
+00:34:56.409 --> 00:34:58.990 align:middle line:90%
+for states is state lotteries.
+
+00:34:58.990 --> 00:35:00.620 align:middle line:90%
+Why is that?
+
+00:35:00.620 --> 00:35:04.690 align:middle line:84%
+How can you have
+a situation where
+
+00:35:04.690 --> 00:35:08.090 align:middle line:90%
+you have a popular unfair bet?
+
+00:35:08.090 --> 00:35:11.110 align:middle line:84%
+Now, there's four
+theories for why this is.
+
+00:35:11.110 --> 00:35:18.010 align:middle line:84%
+Theory one is people
+are risk loving.
+
+00:35:18.010 --> 00:35:20.710 align:middle line:84%
+They play the lottery
+because they're risk loving.
+
+00:35:20.710 --> 00:35:24.170 align:middle line:84%
+How can you use something I
+just talked about 37 seconds ago
+
+00:35:24.170 --> 00:35:25.640 align:middle line:90%
+disprove that theory?
+
+00:35:25.640 --> 00:35:28.420 align:middle line:84%
+How can you disprove the fact
+that people are risk loving?
+
+00:35:28.420 --> 00:35:31.150 align:middle line:84%
+How can you say Americans
+are clearly not risk loving?
+
+00:35:31.150 --> 00:35:34.250 align:middle line:84%
+They spend 1.5, they spend
+$2 trillion on insurance.
+
+00:35:34.250 --> 00:35:35.870 align:middle line:90%
+They're clearly not risk loving.
+
+00:35:35.870 --> 00:35:38.290 align:middle line:84%
+So that theory goes
+out the window.
+
+00:35:38.290 --> 00:35:43.700 align:middle line:84%
+The second theory is
+a little more subtle,
+
+00:35:43.700 --> 00:35:47.205 align:middle line:84%
+which is that people are both
+risk averse and risk loving.
+
+00:35:47.205 --> 00:35:52.460 align:middle line:90%
+
+
+00:35:52.460 --> 00:35:58.820 align:middle line:84%
+And to see this, we go to Figure
+20-4 of what's called Friedman
+
+00:35:58.820 --> 00:35:59.790 align:middle line:90%
+Savage preferences.
+
+00:35:59.790 --> 00:36:00.957 align:middle line:90%
+You don't need to know that.
+
+00:36:00.957 --> 00:36:02.420 align:middle line:90%
+That's just what they're called.
+
+00:36:02.420 --> 00:36:05.790 align:middle line:84%
+This is preferences developed
+to explain riddles like this.
+
+00:36:05.790 --> 00:36:07.460 align:middle line:84%
+And here are those
+preferences look.
+
+00:36:07.460 --> 00:36:11.390 align:middle line:84%
+They're preferences where they
+start concave and then become
+
+00:36:11.390 --> 00:36:13.520 align:middle line:90%
+convex.
+
+00:36:13.520 --> 00:36:16.560 align:middle line:84%
+So the way this works
+is, follow along with me,
+
+00:36:16.560 --> 00:36:21.770 align:middle line:84%
+imagine it's a small 50/50
+gamble between W1 and W3.
+
+00:36:21.770 --> 00:36:26.670 align:middle line:84%
+For that small gamble, people
+clearly don't want to take it.
+
+00:36:26.670 --> 00:36:29.270 align:middle line:84%
+They are worse off with
+the gamble of point B
+
+00:36:29.270 --> 00:36:31.572 align:middle line:90%
+than the utility of B star.
+
+00:36:31.572 --> 00:36:33.530 align:middle line:84%
+So the same logic I talked
+about before, people
+
+00:36:33.530 --> 00:36:35.690 align:middle line:90%
+won't take that small gamble.
+
+00:36:35.690 --> 00:36:40.210 align:middle line:90%
+Now imagine a giant gamble.
+
+00:36:40.210 --> 00:36:40.710 align:middle line:90%
+I'm sorry.
+
+00:36:40.710 --> 00:36:43.610 align:middle line:90%
+Now imagine going from W3 to W5.
+
+00:36:43.610 --> 00:36:46.640 align:middle line:84%
+Well, for that gamble,
+they become risk loving.
+
+00:36:46.640 --> 00:36:49.040 align:middle line:84%
+They're more than happy to
+take that gamble even though
+
+00:36:49.040 --> 00:36:49.840 align:middle line:90%
+it's 50-50.
+
+00:36:49.840 --> 00:36:51.420 align:middle line:90%
+It's above the utility.
+
+00:36:51.420 --> 00:36:55.170 align:middle line:84%
+So now imagine a
+gamble from W1 to W5.
+
+00:36:55.170 --> 00:36:57.750 align:middle line:84%
+If you do a giant gamble,
+people might end up
+
+00:36:57.750 --> 00:36:59.080 align:middle line:90%
+looking risk loving.
+
+00:36:59.080 --> 00:37:01.900 align:middle line:84%
+So it could be, yeah, they're
+risk averse over small things,
+
+00:37:01.900 --> 00:37:04.170 align:middle line:84%
+but they love those
+big gambles, and that's
+
+00:37:04.170 --> 00:37:05.760 align:middle line:90%
+why they play the lottery.
+
+00:37:05.760 --> 00:37:09.233 align:middle line:90%
+Why is that empirically false?
+
+00:37:09.233 --> 00:37:11.650 align:middle line:84%
+Why is it an empirically false
+description of the lottery?
+
+00:37:11.650 --> 00:37:14.430 align:middle line:84%
+Because 99% of the money
+made in the lottery
+
+00:37:14.430 --> 00:37:15.730 align:middle line:90%
+is not on Mega Millions.
+
+00:37:15.730 --> 00:37:20.740 align:middle line:84%
+It's on scratch tickets,
+which are you gamble for $100.
+
+00:37:20.740 --> 00:37:22.530 align:middle line:84%
+So people are in the
+range where they're
+
+00:37:22.530 --> 00:37:23.890 align:middle line:90%
+at the bottom of this function.
+
+00:37:23.890 --> 00:37:26.460 align:middle line:84%
+If that theory was true,
+we'd see lotteries, but only
+
+00:37:26.460 --> 00:37:27.520 align:middle line:90%
+Mega Millions.
+
+00:37:27.520 --> 00:37:30.247 align:middle line:84%
+You wouldn't see little
+lotteries and you do.
+
+00:37:30.247 --> 00:37:31.830 align:middle line:84%
+So that's how we can
+empirically prove
+
+00:37:31.830 --> 00:37:34.320 align:middle line:90%
+that this theory isn't right.
+
+00:37:34.320 --> 00:37:40.020 align:middle line:84%
+The third and fourth
+theories are in some sense
+
+00:37:40.020 --> 00:37:42.480 align:middle line:90%
+the flip sides of each other.
+
+00:37:42.480 --> 00:37:46.450 align:middle line:84%
+And the third theory is
+that this is entertainment.
+
+00:37:46.450 --> 00:37:51.130 align:middle line:90%
+
+
+00:37:51.130 --> 00:37:55.330 align:middle line:84%
+And this comes to how we go
+further in Microeconomics 1401.
+
+00:37:55.330 --> 00:37:57.700 align:middle line:84%
+Imagine that I put
+in a utility function
+
+00:37:57.700 --> 00:38:00.850 align:middle line:84%
+not just consumption, but the
+thrill of scratching something
+
+00:38:00.850 --> 00:38:04.670 align:middle line:84%
+off, the thrill of seeing,
+gee, maybe I won money.
+
+00:38:04.670 --> 00:38:08.290 align:middle line:84%
+And maybe it's worth $1
+to you just for a chance,
+
+00:38:08.290 --> 00:38:10.040 align:middle line:84%
+even though you know
+you'll probably lose.
+
+00:38:10.040 --> 00:38:12.500 align:middle line:84%
+Maybe utility function is
+the thrill you get from that.
+
+00:38:12.500 --> 00:38:14.620 align:middle line:84%
+There's nothing wrong or
+illegitimate about that.
+
+00:38:14.620 --> 00:38:16.870 align:middle line:84%
+It's just the way you write
+down the utility function.
+
+00:38:16.870 --> 00:38:18.495 align:middle line:84%
+So many people just
+gamble because they
+
+00:38:18.495 --> 00:38:19.630 align:middle line:90%
+find it entertaining.
+
+00:38:19.630 --> 00:38:22.160 align:middle line:84%
+The thrill is in the
+utility function.
+
+00:38:22.160 --> 00:38:25.390 align:middle line:84%
+The problem is there's
+another theory, which
+
+00:38:25.390 --> 00:38:28.893 align:middle line:84%
+is that people are uninformed
+or just making mistakes.
+
+00:38:28.893 --> 00:38:32.770 align:middle line:90%
+
+
+00:38:32.770 --> 00:38:35.090 align:middle line:84%
+Which is not that they get
+utility enjoyment from it.
+
+00:38:35.090 --> 00:38:36.800 align:middle line:84%
+They just don't understand
+what they're doing.
+
+00:38:36.800 --> 00:38:38.270 align:middle line:84%
+They don't understand
+what a bad deal.
+
+00:38:38.270 --> 00:38:40.020 align:middle line:84%
+It is, or if they do
+understand, they just
+
+00:38:40.020 --> 00:38:44.830 align:middle line:84%
+don't think it through properly
+and they're making a mistake.
+
+00:38:44.830 --> 00:38:47.690 align:middle line:90%
+Now, we can't really tell.
+
+00:38:47.690 --> 00:38:50.300 align:middle line:84%
+Both these are true
+to some extent.
+
+00:38:50.300 --> 00:38:52.710 align:middle line:84%
+Why does it matter
+which one is true?
+
+00:38:52.710 --> 00:38:54.320 align:middle line:90%
+Well, it matters enormously.
+
+00:38:54.320 --> 00:38:56.130 align:middle line:84%
+If we think the truth
+is one of these,
+
+00:38:56.130 --> 00:38:59.990 align:middle line:84%
+it matters enormously
+which one it is primarily.
+
+00:38:59.990 --> 00:39:01.140 align:middle line:90%
+And why is that?
+
+00:39:01.140 --> 00:39:03.890 align:middle line:84%
+Because it drives what
+the government should do.
+
+00:39:03.890 --> 00:39:06.920 align:middle line:84%
+If this is the correct
+view, government
+
+00:39:06.920 --> 00:39:08.460 align:middle line:90%
+should support lotteries.
+
+00:39:08.460 --> 00:39:09.780 align:middle line:90%
+It's a great way to make money.
+
+00:39:09.780 --> 00:39:12.120 align:middle line:84%
+It's what we call
+voluntary taxation.
+
+00:39:12.120 --> 00:39:15.620 align:middle line:84%
+If people like gambling, then
+why let the private sector
+
+00:39:15.620 --> 00:39:16.380 align:middle line:90%
+make the money?
+
+00:39:16.380 --> 00:39:19.160 align:middle line:84%
+The government can make the
+money by setting up a lottery.
+
+00:39:19.160 --> 00:39:21.960 align:middle line:84%
+So if that's true, we should
+be encouraging state lotteries.
+
+00:39:21.960 --> 00:39:24.590 align:middle line:84%
+If this is true, we should
+be discouraging them.
+
+00:39:24.590 --> 00:39:27.810 align:middle line:84%
+The government is sanctioning
+people to make bad decisions.
+
+00:39:27.810 --> 00:39:29.460 align:middle line:84%
+That's not the role
+of a government,
+
+00:39:29.460 --> 00:39:31.377 align:middle line:84%
+is not to set up more
+opportunities for people
+
+00:39:31.377 --> 00:39:33.470 align:middle line:90%
+to make bad decisions.
+
+00:39:33.470 --> 00:39:35.840 align:middle line:84%
+So it turns out it
+matters enormously
+
+00:39:35.840 --> 00:39:39.620 align:middle line:84%
+for government policy
+which of these are right.
+
+00:39:39.620 --> 00:39:42.420 align:middle line:84%
+It matters enormously
+which of these are right.
+
+00:39:42.420 --> 00:39:44.280 align:middle line:84%
+Because basically,
+it depends on is
+
+00:39:44.280 --> 00:39:48.390 align:middle line:84%
+this a voluntary tax or
+government encouraged mistakes?
+
+00:39:48.390 --> 00:39:50.640 align:middle line:90%
+And we don't know.
+
+00:39:50.640 --> 00:39:52.170 align:middle line:90%
+But the stakes are huge.
+
+00:39:52.170 --> 00:39:55.890 align:middle line:84%
+In some low income communities,
+people spend, I kid you
+
+00:39:55.890 --> 00:40:00.360 align:middle line:84%
+not, up to 20% of their
+income on the lottery.
+
+00:40:00.360 --> 00:40:03.220 align:middle line:84%
+These are huge stakes
+for many people's lives.
+
+00:40:03.220 --> 00:40:05.610 align:middle line:84%
+This is a very important
+question to be thinking about.
+
+00:40:05.610 --> 00:40:06.420 align:middle line:90%
+OK.
+
+00:40:06.420 --> 00:40:07.520 align:middle line:90%
+Questions about that?
+
+00:40:07.520 --> 00:40:10.710 align:middle line:90%
+
+
+00:40:10.710 --> 00:40:12.610 align:middle line:90%
+One last topic I want to cover.
+
+00:40:12.610 --> 00:40:14.640 align:middle line:84%
+And this is going to be
+a lead into we're going
+
+00:40:14.640 --> 00:40:15.918 align:middle line:90%
+to cover after Thanksgiving.
+
+00:40:15.918 --> 00:40:18.210 align:middle line:84%
+So you have to think about
+this and put it in your head
+
+00:40:18.210 --> 00:40:21.690 align:middle line:84%
+and chew it over for
+a week and a half.
+
+00:40:21.690 --> 00:40:25.506 align:middle line:84%
+Which is the problem of
+information asymmetry.
+
+00:40:25.506 --> 00:40:32.280 align:middle line:90%
+
+
+00:40:32.280 --> 00:40:35.310 align:middle line:90%
+Information asymmetry.
+
+00:40:35.310 --> 00:40:36.760 align:middle line:90%
+What do I mean by that?
+
+00:40:36.760 --> 00:40:39.810 align:middle line:84%
+Well, let's go back
+to our insurance fact.
+
+00:40:39.810 --> 00:40:43.885 align:middle line:84%
+I said that insurance is
+big business, 10% of GDP.
+
+00:40:43.885 --> 00:40:49.660 align:middle line:84%
+You know what else amounts
+to about 6% or 7% of GDP?
+
+00:40:49.660 --> 00:40:52.180 align:middle line:90%
+Government provided insurance.
+
+00:40:52.180 --> 00:40:56.075 align:middle line:84%
+That is, not only do people
+spend 2 point something
+
+00:40:56.075 --> 00:40:57.950 align:middle line:84%
+trillion dollars a year
+in private insurance,
+
+00:40:57.950 --> 00:41:00.310 align:middle line:84%
+the government spends
+almost another $2 trillion
+
+00:41:00.310 --> 00:41:02.680 align:middle line:90%
+on public insurance.
+
+00:41:02.680 --> 00:41:04.580 align:middle line:84%
+Well, you might
+say, wait a second.
+
+00:41:04.580 --> 00:41:06.050 align:middle line:90%
+How could that make sense?
+
+00:41:06.050 --> 00:41:07.490 align:middle line:90%
+People want insurance.
+
+00:41:07.490 --> 00:41:08.330 align:middle line:90%
+They're buying it.
+
+00:41:08.330 --> 00:41:10.467 align:middle line:84%
+What's the government
+doing in this business?
+
+00:41:10.467 --> 00:41:12.050 align:middle line:84%
+Why should there be
+a government role?
+
+00:41:12.050 --> 00:41:13.630 align:middle line:84%
+People are just buying the
+insurance they should buy it.
+
+00:41:13.630 --> 00:41:14.270 align:middle line:90%
+Some people are risk averse.
+
+00:41:14.270 --> 00:41:14.570 align:middle line:90%
+They buy it.
+
+00:41:14.570 --> 00:41:15.080 align:middle line:90%
+Some people aren't.
+
+00:41:15.080 --> 00:41:15.740 align:middle line:90%
+They don't.
+
+00:41:15.740 --> 00:41:17.740 align:middle line:84%
+What's the government
+doing with it?
+
+00:41:17.740 --> 00:41:22.300 align:middle line:84%
+And the reason is because
+private people buy
+
+00:41:22.300 --> 00:41:27.250 align:middle line:90%
+too little private insurance.
+
+00:41:27.250 --> 00:41:29.440 align:middle line:84%
+Not because they're
+not risk averse,
+
+00:41:29.440 --> 00:41:32.690 align:middle line:84%
+but because of an
+information asymmetry.
+
+00:41:32.690 --> 00:41:37.250 align:middle line:84%
+Because some parties have
+information that others do not,
+
+00:41:37.250 --> 00:41:40.980 align:middle line:84%
+and that can cause a failure
+of insurance markets.
+
+00:41:40.980 --> 00:41:42.720 align:middle line:84%
+And to see that,
+let's go to the best
+
+00:41:42.720 --> 00:41:44.637 align:middle line:84%
+example, the classic
+example, the example that
+
+00:41:44.637 --> 00:41:46.980 align:middle line:84%
+won the Nobel Prize for
+George Akerlof, which
+
+00:41:46.980 --> 00:41:49.110 align:middle line:90%
+is the lemons problem.
+
+00:41:49.110 --> 00:41:51.400 align:middle line:84%
+Akerlof set up the
+following problem.
+
+00:41:51.400 --> 00:41:53.760 align:middle line:84%
+And the lemons problem
+is basically the insight
+
+00:41:53.760 --> 00:41:57.730 align:middle line:84%
+that information asymmetry
+can cause market failure.
+
+00:41:57.730 --> 00:42:02.260 align:middle line:84%
+Remember, if markets don't fail,
+the governments just piss off.
+
+00:42:02.260 --> 00:42:06.450 align:middle line:84%
+Government is only
+useful if markets fail.
+
+00:42:06.450 --> 00:42:10.563 align:middle line:84%
+And Akerlof's insight was
+that information asymmetry,
+
+00:42:10.563 --> 00:42:12.730 align:middle line:84%
+much like monopoly or other
+things we'll talk about,
+
+00:42:12.730 --> 00:42:14.650 align:middle line:90%
+can create a market failure.
+
+00:42:14.650 --> 00:42:15.490 align:middle line:90%
+How does it do so?
+
+00:42:15.490 --> 00:42:18.000 align:middle line:84%
+Let's go through
+a simple example.
+
+00:42:18.000 --> 00:42:21.180 align:middle line:84%
+Imagine the world of George
+Akerlof was writing back
+
+00:42:21.180 --> 00:42:24.160 align:middle line:84%
+in the 1970s, where when
+you bought a used car,
+
+00:42:24.160 --> 00:42:24.993 align:middle line:90%
+there was no Carfax.
+
+00:42:24.993 --> 00:42:26.202 align:middle line:90%
+There was none of that stuff.
+
+00:42:26.202 --> 00:42:28.117 align:middle line:84%
+You had no idea what
+had happened to the car.
+
+00:42:28.117 --> 00:42:29.950 align:middle line:84%
+When you bought a used
+car when I was young,
+
+00:42:29.950 --> 00:42:31.720 align:middle line:84%
+you were basically
+taking a gamble.
+
+00:42:31.720 --> 00:42:32.880 align:middle line:90%
+How good was the car?
+
+00:42:32.880 --> 00:42:37.140 align:middle line:90%
+
+
+00:42:37.140 --> 00:42:42.810 align:middle line:84%
+So imagine that I have a
+10-year-old car that I keep
+
+00:42:42.810 --> 00:42:44.340 align:middle line:90%
+in pristine shape.
+
+00:42:44.340 --> 00:42:47.800 align:middle line:84%
+And let's say that
+that is worth $5,000.
+
+00:42:47.800 --> 00:42:54.480 align:middle line:84%
+So the value to John, the value
+of the car to John is $5,000.
+
+00:42:54.480 --> 00:42:59.730 align:middle line:84%
+That's what everyone says a
+good car in good shape is worth.
+
+00:42:59.730 --> 00:43:03.520 align:middle line:84%
+And let's say I'm going
+to sell to Andrew.
+
+00:43:03.520 --> 00:43:07.710 align:middle line:84%
+And let's say the value of
+the car to Andrew is $6,000.
+
+00:43:07.710 --> 00:43:11.700 align:middle line:84%
+For a pristine car, he's
+willing to pay $6,000.
+
+00:43:11.700 --> 00:43:16.320 align:middle line:84%
+This is a welfare
+improving transaction.
+
+00:43:16.320 --> 00:43:20.410 align:middle line:84%
+It makes Andrew happier
+than it makes me sad.
+
+00:43:20.410 --> 00:43:22.030 align:middle line:90%
+I am happy to sell it at 5,000.
+
+00:43:22.030 --> 00:43:23.410 align:middle line:90%
+He's happy to buy it at 6,000.
+
+00:43:23.410 --> 00:43:27.270 align:middle line:84%
+There's $1,000 of consumer
+surplus created by this
+
+00:43:27.270 --> 00:43:27.790 align:middle line:90%
+transaction.
+
+00:43:27.790 --> 00:43:29.640 align:middle line:90%
+It should happen.
+
+00:43:29.640 --> 00:43:34.440 align:middle line:84%
+Now, but imagine that Andrew
+also knows that most 10-year-old
+
+00:43:34.440 --> 00:43:36.240 align:middle line:90%
+cars are crappy.
+
+00:43:36.240 --> 00:43:38.050 align:middle line:84%
+They're not kept
+in good condition.
+
+00:43:38.050 --> 00:43:42.220 align:middle line:84%
+And he knows that on average,
+if you buy a 10-year-old car,
+
+00:43:42.220 --> 00:43:48.300 align:middle line:84%
+you'll have to put in $2,000
+of repairs to make it run.
+
+00:43:48.300 --> 00:43:52.772 align:middle line:84%
+So Andrew doesn't know
+that my car is not crappy.
+
+00:43:52.772 --> 00:43:53.980 align:middle line:90%
+I can tell him it's pristine.
+
+00:43:53.980 --> 00:43:54.670 align:middle line:90%
+I can show him things.
+
+00:43:54.670 --> 00:43:55.900 align:middle line:84%
+It's like, whatever, you
+could have gotten an accident.
+
+00:43:55.900 --> 00:43:56.320 align:middle line:90%
+I have no idea.
+
+00:43:56.320 --> 00:43:57.220 align:middle line:90%
+I don't have Carfax.
+
+00:43:57.220 --> 00:43:58.553 align:middle line:90%
+Carfax [INAUDIBLE] the internet.
+
+00:43:58.553 --> 00:44:00.190 align:middle line:90%
+None of that exists.
+
+00:44:00.190 --> 00:44:01.240 align:middle line:90%
+He said, I don't know.
+
+00:44:01.240 --> 00:44:03.610 align:middle line:84%
+All I know is if I
+buy a 10-year-old car,
+
+00:44:03.610 --> 00:44:08.310 align:middle line:84%
+my value is 6,000 minus the
+$2,000 I expect to put in to fix
+
+00:44:08.310 --> 00:44:09.600 align:middle line:90%
+it.
+
+00:44:09.600 --> 00:44:12.990 align:middle line:90%
+So I'm not buying your car.
+
+00:44:12.990 --> 00:44:16.610 align:middle line:84%
+The market has
+failed A transaction
+
+00:44:16.610 --> 00:44:19.410 align:middle line:84%
+that makes both parties
+better off has not happened.
+
+00:44:19.410 --> 00:44:20.400 align:middle line:90%
+Why?
+
+00:44:20.400 --> 00:44:22.240 align:middle line:90%
+Because information asymmetry.
+
+00:44:22.240 --> 00:44:25.230 align:middle line:84%
+Imagine now, in
+today's world, imagine
+
+00:44:25.230 --> 00:44:28.470 align:middle line:84%
+we have perfect information
+about how good a car is.
+
+00:44:28.470 --> 00:44:30.970 align:middle line:84%
+Then there's no more information
+asymmetry in today's world.
+
+00:44:30.970 --> 00:44:32.250 align:middle line:84%
+I could show them the
+Carfax and everything
+
+00:44:32.250 --> 00:44:33.790 align:middle line:90%
+and say, look, it's pristine.
+
+00:44:33.790 --> 00:44:36.260 align:middle line:84%
+They'd say, great, I know
+I want to put $2,000 in.
+
+00:44:36.260 --> 00:44:38.080 align:middle line:90%
+Let's do it.
+
+00:44:38.080 --> 00:44:41.470 align:middle line:84%
+But without that information,
+he doesn't do it.
+
+00:44:41.470 --> 00:44:45.710 align:middle line:84%
+The information asymmetry is
+that I know how good the car is,
+
+00:44:45.710 --> 00:44:47.650 align:middle line:90%
+but he doesn't.
+
+00:44:47.650 --> 00:44:49.360 align:middle line:84%
+And the fact that
+different parties
+
+00:44:49.360 --> 00:44:51.970 align:middle line:84%
+have different
+information just by itself
+
+00:44:51.970 --> 00:44:56.200 align:middle line:84%
+can cause an entire
+market to collapse.
+
+00:44:56.200 --> 00:44:57.392 align:middle line:90%
+This is very important.
+
+00:44:57.392 --> 00:44:58.850 align:middle line:84%
+This is an incredibly
+deep insight,
+
+00:44:58.850 --> 00:45:01.393 align:middle line:84%
+one of the deepest
+insights in all economics.
+
+00:45:01.393 --> 00:45:03.560 align:middle line:84%
+That basically a market
+where nothing else is wrong,
+
+00:45:03.560 --> 00:45:05.570 align:middle line:84%
+no monopoly, nothing
+else is wrong.
+
+00:45:05.570 --> 00:45:07.630 align:middle line:84%
+Just the fact that
+the buyer and seller
+
+00:45:07.630 --> 00:45:10.550 align:middle line:84%
+have different information can
+cause the market to collapse.
+
+00:45:10.550 --> 00:45:11.925 align:middle line:84%
+Here the market
+is just one sale,
+
+00:45:11.925 --> 00:45:13.383 align:middle line:84%
+but you can expand
+it to the market
+
+00:45:13.383 --> 00:45:14.620 align:middle line:90%
+to see how it could collapse.
+
+00:45:14.620 --> 00:45:18.080 align:middle line:84%
+And the intuition is
+with perfect information,
+
+00:45:18.080 --> 00:45:19.790 align:middle line:90%
+this transaction would happen.
+
+00:45:19.790 --> 00:45:21.640 align:middle line:84%
+But without perfect
+information, it doesn't.
+
+00:45:21.640 --> 00:45:23.140 align:middle line:84%
+Therefore, the
+information asymmetry
+
+00:45:23.140 --> 00:45:24.910 align:middle line:90%
+has caused a market failure.
+
+00:45:24.910 --> 00:45:27.220 align:middle line:90%
+Questions about that?
+
+00:45:27.220 --> 00:45:30.100 align:middle line:84%
+Now, let's think for
+a second about how
+
+00:45:30.100 --> 00:45:33.720 align:middle line:90%
+that applies to insurance.
+
+00:45:33.720 --> 00:45:35.410 align:middle line:84%
+Andrew's got his
+insurance company.
+
+00:45:35.410 --> 00:45:36.280 align:middle line:90%
+Andrew Co.
+
+00:45:36.280 --> 00:45:38.170 align:middle line:84%
+I walk in and I'm
+like, hey, I'm John.
+
+00:45:38.170 --> 00:45:39.130 align:middle line:90%
+I want insurance.
+
+00:45:39.130 --> 00:45:40.750 align:middle line:90%
+He's like, why?
+
+00:45:40.750 --> 00:45:42.760 align:middle line:90%
+Are you a skydiver?
+
+00:45:42.760 --> 00:45:44.970 align:middle line:84%
+Do you engage in
+risky sexual behavior?
+
+00:45:44.970 --> 00:45:47.710 align:middle line:84%
+Why aren't you buying insurance
+through MIT or someone else?
+
+00:45:47.710 --> 00:45:48.695 align:middle line:90%
+I'm worried.
+
+00:45:48.695 --> 00:45:50.820 align:middle line:84%
+I'm worried that there's
+a problem that we're going
+
+00:45:50.820 --> 00:45:52.876 align:middle line:90%
+to call adverse selection.
+
+00:45:52.876 --> 00:45:58.710 align:middle line:90%
+
+
+00:45:58.710 --> 00:46:00.880 align:middle line:84%
+I'm worried that there's
+adverse selection.
+
+00:46:00.880 --> 00:46:02.610 align:middle line:84%
+That is the set of
+people, the people who
+
+00:46:02.610 --> 00:46:04.530 align:middle line:84%
+come to me to want to
+buy insurance are only
+
+00:46:04.530 --> 00:46:05.950 align:middle line:90%
+the people who really need it.
+
+00:46:05.950 --> 00:46:08.790 align:middle line:84%
+And I'm going to lose money
+if I sell them insurance.
+
+00:46:08.790 --> 00:46:11.470 align:middle line:84%
+The information asymmetry
+is on the other foot now.
+
+00:46:11.470 --> 00:46:14.730 align:middle line:84%
+Now the buyer knows more
+than the seller does.
+
+00:46:14.730 --> 00:46:17.230 align:middle line:84%
+In the car example, the seller
+knew more than the buyer did.
+
+00:46:17.230 --> 00:46:19.855 align:middle line:84%
+Now, with insurance, the buyer
+knows more than the seller does,
+
+00:46:19.855 --> 00:46:22.320 align:middle line:90%
+but it's the same problem.
+
+00:46:22.320 --> 00:46:24.420 align:middle line:84%
+If Andrew knew
+that, in fact, I'm
+
+00:46:24.420 --> 00:46:27.653 align:middle line:84%
+a clean living,
+non-skydiving guy,
+
+00:46:27.653 --> 00:46:29.320 align:middle line:84%
+then he'd be happy
+to sell me insurance.
+
+00:46:29.320 --> 00:46:32.680 align:middle line:84%
+Say let's say I come and I
+say I'm willing to pay 399.
+
+00:46:32.680 --> 00:46:36.000 align:middle line:84%
+He says, great, I
+make $99 in profit.
+
+00:46:36.000 --> 00:46:37.530 align:middle line:84%
+But since he doesn't
+know that, he's
+
+00:46:37.530 --> 00:46:38.670 align:middle line:84%
+worried the fact
+I'm coming in means
+
+00:46:38.670 --> 00:46:39.750 align:middle line:84%
+I'm someone who runs in
+the middle of the street
+
+00:46:39.750 --> 00:46:41.490 align:middle line:84%
+and waves my arms,
+gets hit a lot.
+
+00:46:41.490 --> 00:46:44.110 align:middle line:84%
+So he's going to lose money
+if he gives me insurance.
+
+00:46:44.110 --> 00:46:48.780 align:middle line:84%
+Therefore, he won't insure
+me, even though society
+
+00:46:48.780 --> 00:46:49.840 align:middle line:90%
+would be better off--
+
+00:46:49.840 --> 00:46:52.150 align:middle line:84%
+if he had full information,
+he'd be happy to insure me.
+
+00:46:52.150 --> 00:46:54.400 align:middle line:84%
+Because partial
+information, he won't.
+
+00:46:54.400 --> 00:46:55.780 align:middle line:90%
+That's a market failure.
+
+00:46:55.780 --> 00:46:58.140 align:middle line:84%
+The reason government
+provides insurance
+
+00:46:58.140 --> 00:47:02.580 align:middle line:84%
+is because that market failure
+leads to underinsurance.
+
+00:47:02.580 --> 00:47:05.760 align:middle line:84%
+That market failure
+leads people who
+
+00:47:05.760 --> 00:47:09.780 align:middle line:84%
+could have insurance at a
+fair price not getting it.
+
+00:47:09.780 --> 00:47:11.820 align:middle line:84%
+What we'll talk about
+after Thanksgiving
+
+00:47:11.820 --> 00:47:13.620 align:middle line:84%
+is how the government
+specifically
+
+00:47:13.620 --> 00:47:16.840 align:middle line:84%
+addresses that market failure
+through things like mandates,
+
+00:47:16.840 --> 00:47:20.260 align:middle line:84%
+taxes, subsidies,
+single payer coverage.
+
+00:47:20.260 --> 00:47:23.070 align:middle line:84%
+We'll talk about that and
+how the government addresses
+
+00:47:23.070 --> 00:47:26.540 align:middle line:84%
+those market failures
+through government policy.
+
+00:47:26.540 --> 00:47:30.000 align:middle line:90%

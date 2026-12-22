@@ -1,0 +1,3855 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.490 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.490 --> 00:00:03.486 align:middle line:90%
+[RUSTLING]
+
+00:00:03.486 --> 00:00:10.460 align:middle line:90%
+[CLICKING]
+
+00:00:10.460 --> 00:00:12.470 align:middle line:84%
+JONATHAN GRUBER:
+Today we're going
+
+00:00:12.470 --> 00:00:15.990 align:middle line:84%
+to continue our application
+of what we've learned so far.
+
+00:00:15.990 --> 00:00:18.920 align:middle line:84%
+And today we are going
+to really dive in,
+
+00:00:18.920 --> 00:00:21.320 align:middle line:84%
+in some sense, what
+we could consider
+
+00:00:21.320 --> 00:00:23.480 align:middle line:84%
+the mother of all
+market failures, which
+
+00:00:23.480 --> 00:00:24.540 align:middle line:90%
+is externalities.
+
+00:00:24.540 --> 00:00:28.670 align:middle line:84%
+The classic, the single
+most classic example
+
+00:00:28.670 --> 00:00:32.689 align:middle line:84%
+that economists use when they
+talk about market failure
+
+00:00:32.689 --> 00:00:34.096 align:middle line:90%
+is externalities.
+
+00:00:34.096 --> 00:00:38.210 align:middle line:90%
+
+
+00:00:38.210 --> 00:00:41.270 align:middle line:84%
+And today we're going to
+talk about externalities--
+
+00:00:41.270 --> 00:00:44.190 align:middle line:84%
+what they are, why they
+represent market failures,
+
+00:00:44.190 --> 00:00:46.430 align:middle line:84%
+and what governments
+can do about them.
+
+00:00:46.430 --> 00:00:50.270 align:middle line:84%
+So an externality
+exists whenever
+
+00:00:50.270 --> 00:00:55.430 align:middle line:84%
+the actions of one party make
+another party better or worse
+
+00:00:55.430 --> 00:00:59.510 align:middle line:84%
+off, but the first party
+doesn't get the benefits
+
+00:00:59.510 --> 00:01:01.340 align:middle line:90%
+or consequences of doing so.
+
+00:01:01.340 --> 00:01:06.250 align:middle line:84%
+So do my actions make
+you better or worse?
+
+00:01:06.250 --> 00:01:08.690 align:middle line:84%
+But none of the benefits
+of making you better,
+
+00:01:08.690 --> 00:01:12.580 align:middle line:84%
+or the cost of making you worse
+accrue to me individually.
+
+00:01:12.580 --> 00:01:16.825 align:middle line:84%
+In that context,
+that's an externality.
+
+00:01:16.825 --> 00:01:21.520 align:middle line:84%
+And we will talk about why
+this is a fundamental source
+
+00:01:21.520 --> 00:01:22.640 align:middle line:90%
+of market failure.
+
+00:01:22.640 --> 00:01:24.723 align:middle line:84%
+And we're going to talk
+about four different types
+
+00:01:24.723 --> 00:01:26.110 align:middle line:90%
+of externalities.
+
+00:01:26.110 --> 00:01:28.630 align:middle line:84%
+So we're going to start with
+the most classic case, which
+
+00:01:28.630 --> 00:01:33.820 align:middle line:84%
+is a negative
+production externality.
+
+00:01:33.820 --> 00:01:38.310 align:middle line:84%
+This is the most classic
+example of externalities.
+
+00:01:38.310 --> 00:01:42.800 align:middle line:84%
+So suppose that there's a
+steel plant located on a river.
+
+00:01:42.800 --> 00:01:45.100 align:middle line:90%
+How many guys read The Lorax?
+
+00:01:45.100 --> 00:01:46.150 align:middle line:90%
+You guys-- oh, excellent.
+
+00:01:46.150 --> 00:01:47.180 align:middle line:90%
+Good job!
+
+00:01:47.180 --> 00:01:49.390 align:middle line:84%
+Doctor Seuss,
+second-greatest author
+
+00:01:49.390 --> 00:01:51.500 align:middle line:84%
+of history behind
+Shakespeare is Doctor Seuss.
+
+00:01:51.500 --> 00:01:55.645 align:middle line:84%
+OK, so The Lorax tells the
+story of this plant dumping crap
+
+00:01:55.645 --> 00:01:56.270 align:middle line:90%
+into the river.
+
+00:01:56.270 --> 00:01:57.470 align:middle line:90%
+Well, think about The Lorax.
+
+00:01:57.470 --> 00:02:00.610 align:middle line:84%
+Think about a steel
+plant in a river,
+
+00:02:00.610 --> 00:02:02.290 align:middle line:90%
+dumping sludge into the river.
+
+00:02:02.290 --> 00:02:04.420 align:middle line:84%
+It's a natural
+byproduct of the steel.
+
+00:02:04.420 --> 00:02:06.490 align:middle line:84%
+They're not making
+thneeds, he's making steel.
+
+00:02:06.490 --> 00:02:12.370 align:middle line:84%
+Natural byproduct of the
+steel plant is this sludge.
+
+00:02:12.370 --> 00:02:14.550 align:middle line:84%
+And every unit of
+steel that's made
+
+00:02:14.550 --> 00:02:17.190 align:middle line:84%
+produces one unit of sludge
+that gets dumped by a pipe
+
+00:02:17.190 --> 00:02:20.694 align:middle line:84%
+out the back into the river,
+just like in The Lorax.
+
+00:02:20.694 --> 00:02:24.970 align:middle line:84%
+However, the steel plant is not
+the only user of this river.
+
+00:02:24.970 --> 00:02:27.060 align:middle line:84%
+Farther downstream
+from the steel plant
+
+00:02:27.060 --> 00:02:28.500 align:middle line:90%
+is a set of fishermen.
+
+00:02:28.500 --> 00:02:32.940 align:middle line:84%
+And they fish in this river, and
+they make their living fishing
+
+00:02:32.940 --> 00:02:33.550 align:middle line:90%
+in this river.
+
+00:02:33.550 --> 00:02:36.840 align:middle line:84%
+And it turns out that the sludge
+that the steel plant is dumping
+
+00:02:36.840 --> 00:02:39.450 align:middle line:84%
+in is killing the
+fish and hurting
+
+00:02:39.450 --> 00:02:41.970 align:middle line:84%
+the livelihood of the
+fishermen down the river.
+
+00:02:41.970 --> 00:02:47.110 align:middle line:84%
+Now, this is a classic negative
+production externality.
+
+00:02:47.110 --> 00:02:50.820 align:middle line:84%
+It's negative because my
+action as a steel plant
+
+00:02:50.820 --> 00:02:53.610 align:middle line:84%
+affects another party,
+which is the fishermen.
+
+00:02:53.610 --> 00:02:56.070 align:middle line:84%
+It's production because it's
+a byproduct of the production
+
+00:02:56.070 --> 00:02:56.628 align:middle line:90%
+process.
+
+00:02:56.628 --> 00:02:58.670 align:middle line:84%
+We'll talk later about
+consumption externalities.
+
+00:02:58.670 --> 00:03:01.420 align:middle line:90%
+You'll see the difference.
+
+00:03:01.420 --> 00:03:05.180 align:middle line:84%
+And so this is a classic
+negative production externality.
+
+00:03:05.180 --> 00:03:09.340 align:middle line:84%
+And the way we analyze that
+is shown in figure 24-1,
+
+00:03:09.340 --> 00:03:12.040 align:middle line:90%
+once again, from my textbook.
+
+00:03:12.040 --> 00:03:14.510 align:middle line:84%
+We think about the
+market for steel.
+
+00:03:14.510 --> 00:03:18.310 align:middle line:84%
+The standard market diagram,
+you've got the quantity of steel
+
+00:03:18.310 --> 00:03:20.870 align:middle line:90%
+on the x-axis.
+
+00:03:20.870 --> 00:03:25.090 align:middle line:84%
+You've got the price
+of steel on the y-axis.
+
+00:03:25.090 --> 00:03:30.250 align:middle line:84%
+You've got a demand
+for steel, which
+
+00:03:30.250 --> 00:03:33.190 align:middle line:84%
+is the blue downward sloping
+line, and the supply of steel.
+
+00:03:33.190 --> 00:03:35.680 align:middle line:84%
+Now the key
+distinction we're going
+
+00:03:35.680 --> 00:03:38.680 align:middle line:84%
+to make here that we haven't
+drawn before is when we've
+
+00:03:38.680 --> 00:03:41.930 align:middle line:84%
+talked about what demand
+and supply represent,
+
+00:03:41.930 --> 00:03:46.160 align:middle line:84%
+we've talked about them
+as private concepts.
+
+00:03:46.160 --> 00:03:50.200 align:middle line:84%
+The demand curve is
+individuals' willingness to pay.
+
+00:03:50.200 --> 00:03:54.190 align:middle line:84%
+The supply curve is an
+individual firm's willingness
+
+00:03:54.190 --> 00:03:56.000 align:middle line:90%
+to supply.
+
+00:03:56.000 --> 00:03:59.300 align:middle line:84%
+But implicit in that-- and
+implicit in the welfare analysis
+
+00:03:59.300 --> 00:04:01.580 align:middle line:90%
+we did way back in lecture 12--
+
+00:04:01.580 --> 00:04:05.330 align:middle line:84%
+is the notion they also
+represent social curves.
+
+00:04:05.330 --> 00:04:08.120 align:middle line:84%
+Implicit in all the
+analysis we've done
+
+00:04:08.120 --> 00:04:12.530 align:middle line:84%
+is the assumption that the
+aggregation of individuals
+
+00:04:12.530 --> 00:04:13.890 align:middle line:90%
+represents society.
+
+00:04:13.890 --> 00:04:16.769 align:middle line:84%
+And therefore, what's best for
+individuals is best for society.
+
+00:04:16.769 --> 00:04:20.209 align:middle line:84%
+So implicit in what we've
+done is that private benefits
+
+00:04:20.209 --> 00:04:21.810 align:middle line:90%
+equals social benefits.
+
+00:04:21.810 --> 00:04:24.240 align:middle line:84%
+So the demand
+curve, for example,
+
+00:04:24.240 --> 00:04:27.980 align:middle line:84%
+the slope of the demand curve
+is the private marginal benefit
+
+00:04:27.980 --> 00:04:31.010 align:middle line:90%
+of another unit of steel.
+
+00:04:31.010 --> 00:04:33.030 align:middle line:84%
+It's also the social
+marginal benefit.
+
+00:04:33.030 --> 00:04:34.220 align:middle line:84%
+Now we haven't raised
+this before because it
+
+00:04:34.220 --> 00:04:35.150 align:middle line:90%
+didn't matter before.
+
+00:04:35.150 --> 00:04:36.800 align:middle line:90%
+But today, it will.
+
+00:04:36.800 --> 00:04:41.210 align:middle line:84%
+Likewise, the supply curve
+is the private marginal cost
+
+00:04:41.210 --> 00:04:42.668 align:middle line:84%
+of producing another
+unit of steel.
+
+00:04:42.668 --> 00:04:44.002 align:middle line:90%
+We just called it marginal cost.
+
+00:04:44.002 --> 00:04:46.070 align:middle line:84%
+We didn't call it private,
+but that's what it is.
+
+00:04:46.070 --> 00:04:48.918 align:middle line:84%
+And we also represent that
+as the social marginal cost
+
+00:04:48.918 --> 00:04:49.710 align:middle line:90%
+of producing steel.
+
+00:04:49.710 --> 00:04:51.502 align:middle line:84%
+It's what it costs
+society to produce steel
+
+00:04:51.502 --> 00:04:53.500 align:middle line:90%
+is what it costs the producer.
+
+00:04:53.500 --> 00:04:55.780 align:middle line:84%
+The difference
+with an externality
+
+00:04:55.780 --> 00:04:59.950 align:middle line:84%
+is social costs now
+deviate from private costs.
+
+00:04:59.950 --> 00:05:02.410 align:middle line:84%
+So if you think about what
+is the cost of producing
+
+00:05:02.410 --> 00:05:05.140 align:middle line:84%
+a unit of steel, well,
+there's the marginal cost
+
+00:05:05.140 --> 00:05:07.250 align:middle line:84%
+of that steel-- all the
+stuff that goes into it.
+
+00:05:07.250 --> 00:05:10.630 align:middle line:84%
+Plus there's the fact
+that every unit of steel
+
+00:05:10.630 --> 00:05:14.170 align:middle line:84%
+creates a unit of sludge,
+and that kills fish.
+
+00:05:14.170 --> 00:05:16.400 align:middle line:90%
+Now, that is not a private cost.
+
+00:05:16.400 --> 00:05:18.580 align:middle line:84%
+The steel plant owner
+couldn't give a shit.
+
+00:05:18.580 --> 00:05:21.440 align:middle line:90%
+It's a social cost.
+
+00:05:21.440 --> 00:05:24.860 align:middle line:84%
+But society is worse off
+because the fish are dying.
+
+00:05:24.860 --> 00:05:27.400 align:middle line:84%
+Society is comprised
+of everyone in society.
+
+00:05:27.400 --> 00:05:30.250 align:middle line:84%
+So the cost of producing
+steel, the social cost,
+
+00:05:30.250 --> 00:05:33.700 align:middle line:84%
+is now the manufacturer's
+private marginal cost,
+
+00:05:33.700 --> 00:05:36.380 align:middle line:90%
+plus the marginal damage.
+
+00:05:36.380 --> 00:05:39.970 align:middle line:84%
+So the social marginal
+cost is the manufacturer's
+
+00:05:39.970 --> 00:05:43.510 align:middle line:84%
+private marginal cost,
+plus the marginal damage
+
+00:05:43.510 --> 00:05:45.972 align:middle line:84%
+that that production
+does to society.
+
+00:05:45.972 --> 00:05:47.680 align:middle line:84%
+In this case, society
+is represented just
+
+00:05:47.680 --> 00:05:49.390 align:middle line:90%
+by the fishermen.
+
+00:05:49.390 --> 00:05:51.020 align:middle line:90%
+You have the rest of society.
+
+00:05:51.020 --> 00:05:53.670 align:middle line:84%
+We are going to assume,
+to make life easy,
+
+00:05:53.670 --> 00:05:55.393 align:middle line:84%
+that marginal
+damage is constant.
+
+00:05:55.393 --> 00:05:57.810 align:middle line:84%
+You can imagine upward or
+downward sloping marginal demand
+
+00:05:57.810 --> 00:05:58.150 align:middle line:90%
+curves.
+
+00:05:58.150 --> 00:05:58.780 align:middle line:90%
+Let's leave that alone.
+
+00:05:58.780 --> 00:05:59.660 align:middle line:90%
+That makes it harder.
+
+00:05:59.660 --> 00:06:01.660 align:middle line:84%
+All the math and all the
+intuition goes through.
+
+00:06:01.660 --> 00:06:02.770 align:middle line:90%
+We'll assume a constant.
+
+00:06:02.770 --> 00:06:05.910 align:middle line:84%
+Assume that every
+single unit of sludge
+
+00:06:05.910 --> 00:06:09.130 align:middle line:84%
+dumped causes a constant
+marginal damage--
+
+00:06:09.130 --> 00:06:13.200 align:middle line:90%
+MD-- in terms of killing fish.
+
+00:06:13.200 --> 00:06:19.810 align:middle line:84%
+What does that imply for both
+private and social welfare?
+
+00:06:19.810 --> 00:06:23.190 align:middle line:84%
+So for private welfare, for
+what the market delivers--
+
+00:06:23.190 --> 00:06:25.720 align:middle line:84%
+this is otherwise a perfectly
+competitive market--
+
+00:06:25.720 --> 00:06:28.170 align:middle line:84%
+it delivers the
+outcome at point A.
+
+00:06:28.170 --> 00:06:31.560 align:middle line:84%
+The perfectly competitive market
+delivers the outcome of point A.
+
+00:06:31.560 --> 00:06:33.720 align:middle line:84%
+With no externalities,
+that is also
+
+00:06:33.720 --> 00:06:35.020 align:middle line:90%
+the socially optimal outcome.
+
+00:06:35.020 --> 00:06:35.710 align:middle line:90%
+We covered that.
+
+00:06:35.710 --> 00:06:37.740 align:middle line:84%
+That's the first
+fundamental theorem.
+
+00:06:37.740 --> 00:06:42.640 align:middle line:84%
+But now we say no, the social
+cost is not the blue line,
+
+00:06:42.640 --> 00:06:43.890 align:middle line:90%
+it's the red line.
+
+00:06:43.890 --> 00:06:47.890 align:middle line:84%
+It's the private marginal
+cost plus the marginal damage,
+
+00:06:47.890 --> 00:06:49.090 align:middle line:90%
+which is a shift upwards.
+
+00:06:49.090 --> 00:06:51.257 align:middle line:84%
+It's a constant shift upwards
+because we're assuming
+
+00:06:51.257 --> 00:06:52.490 align:middle line:90%
+marginal damage is constant.
+
+00:06:52.490 --> 00:06:59.280 align:middle line:84%
+So the social optimum is not at
+A, it's at C. In other words,
+
+00:06:59.280 --> 00:07:03.290 align:middle line:84%
+from society's perspective,
+the steel company
+
+00:07:03.290 --> 00:07:05.870 align:middle line:90%
+overproduces steel.
+
+00:07:05.870 --> 00:07:07.140 align:middle line:90%
+Why does it overproduce steel?
+
+00:07:07.140 --> 00:07:08.640 align:middle line:84%
+Because the steel
+company is saying,
+
+00:07:08.640 --> 00:07:11.870 align:middle line:84%
+I'm going to produce
+steel until the cost to me
+
+00:07:11.870 --> 00:07:14.600 align:middle line:84%
+equals the benefits
+to consumers.
+
+00:07:14.600 --> 00:07:16.610 align:middle line:84%
+But from society's
+perspective, you
+
+00:07:16.610 --> 00:07:18.590 align:middle line:84%
+should produce steel
+until the cost to society
+
+00:07:18.590 --> 00:07:20.690 align:middle line:90%
+equals the benefits to society.
+
+00:07:20.690 --> 00:07:24.380 align:middle line:84%
+The benefit to society
+is the demand curve.
+
+00:07:24.380 --> 00:07:26.420 align:middle line:84%
+But the cost to
+society is supply curve
+
+00:07:26.420 --> 00:07:28.310 align:middle line:90%
+plus the marginal damage.
+
+00:07:28.310 --> 00:07:31.580 align:middle line:84%
+As a result, the steel
+plant is overproducing steel
+
+00:07:31.580 --> 00:07:34.320 align:middle line:84%
+because it's not accounting
+for the externality.
+
+00:07:34.320 --> 00:07:37.140 align:middle line:84%
+It's not accounting for the
+damage done to the other party.
+
+00:07:37.140 --> 00:07:39.440 align:middle line:84%
+And as a result, we
+get overproduction
+
+00:07:39.440 --> 00:07:42.620 align:middle line:90%
+of steel and a deadweight loss.
+
+00:07:42.620 --> 00:07:45.293 align:middle line:84%
+The deadweight loss
+is a new concept
+
+00:07:45.293 --> 00:07:47.210 align:middle line:84%
+because we haven't had
+private and social cost
+
+00:07:47.210 --> 00:07:48.030 align:middle line:90%
+deviating before.
+
+00:07:48.030 --> 00:07:49.870 align:middle line:84%
+We've seen deadweight
+losses before.
+
+00:07:49.870 --> 00:07:51.610 align:middle line:84%
+But this is a new kind
+of deadweight loss
+
+00:07:51.610 --> 00:07:55.450 align:middle line:84%
+that arises because the
+fact that the steel kills
+
+00:07:55.450 --> 00:08:01.030 align:middle line:84%
+fish creates an externality
+which causes the steel
+
+00:08:01.030 --> 00:08:03.080 align:middle line:90%
+producer to overproduce steel.
+
+00:08:03.080 --> 00:08:06.170 align:middle line:84%
+And as a result of that
+excess production of steel,
+
+00:08:06.170 --> 00:08:07.990 align:middle line:90%
+we get a deadweight loss.
+
+00:08:07.990 --> 00:08:10.150 align:middle line:84%
+Deadweight losses--
+here's the trick--
+
+00:08:10.150 --> 00:08:12.320 align:middle line:84%
+are done relative to
+social marginal cost.
+
+00:08:12.320 --> 00:08:16.390 align:middle line:84%
+The ultimate goal is to have
+social welfare maximization.
+
+00:08:16.390 --> 00:08:21.890 align:middle line:84%
+That's at C, not at A. So you've
+created a deadweight loss.
+
+00:08:21.890 --> 00:08:22.390 align:middle line:90%
+Questions?
+
+00:08:22.390 --> 00:08:24.130 align:middle line:84%
+It's a little mind
+blowing, different concept.
+
+00:08:24.130 --> 00:08:25.160 align:middle line:90%
+Question about how this works?
+
+00:08:25.160 --> 00:08:25.750 align:middle line:90%
+Yeah.
+
+00:08:25.750 --> 00:08:29.537 align:middle line:84%
+AUDIENCE: So does society have
+demand steel at point C or not?
+
+00:08:29.537 --> 00:08:30.370 align:middle line:90%
+JONATHAN GRUBER: No.
+
+00:08:30.370 --> 00:08:32.132 align:middle line:90%
+See, the thing is, society--
+
+00:08:32.132 --> 00:08:32.840 align:middle line:90%
+well, it depends.
+
+00:08:32.840 --> 00:08:33.559 align:middle line:90%
+Define society.
+
+00:08:33.559 --> 00:08:35.539 align:middle line:84%
+The market can only
+operate as the market.
+
+00:08:35.539 --> 00:08:37.400 align:middle line:84%
+The market is the
+market for steel.
+
+00:08:37.400 --> 00:08:38.659 align:middle line:90%
+That's what I've drawn here.
+
+00:08:38.659 --> 00:08:41.679 align:middle line:84%
+Society, being the government,
+could decide to address this,
+
+00:08:41.679 --> 00:08:43.039 align:middle line:90%
+and we'll talk about later.
+
+00:08:43.039 --> 00:08:47.080 align:middle line:84%
+But the market itself leads
+to point A. So the market's
+
+00:08:47.080 --> 00:08:48.585 align:middle line:90%
+leading us to overproduce steel.
+
+00:08:48.585 --> 00:08:51.550 align:middle line:90%
+
+
+00:08:51.550 --> 00:08:53.390 align:middle line:90%
+This is not a positive analysis.
+
+00:08:53.390 --> 00:08:55.430 align:middle line:84%
+The positive analysis we
+already know how to do.
+
+00:08:55.430 --> 00:08:56.350 align:middle line:84%
+Positive analysis,
+you get to point
+
+00:08:56.350 --> 00:08:58.180 align:middle line:84%
+A. This is a normative
+analysis, which
+
+00:08:58.180 --> 00:08:59.450 align:middle line:90%
+is point A is overproduction.
+
+00:08:59.450 --> 00:09:01.283 align:middle line:84%
+We're producing too
+much because they're not
+
+00:09:01.283 --> 00:09:05.110 align:middle line:84%
+accounting for the damage
+done to the fishermen.
+
+00:09:05.110 --> 00:09:08.240 align:middle line:84%
+Let's drill this intuition home
+by talking about another case.
+
+00:09:08.240 --> 00:09:13.453 align:middle line:84%
+Let's talk about a negative
+consumption externality.
+
+00:09:13.453 --> 00:09:15.620 align:middle line:84%
+Let's talk about a negative
+consumption externality,
+
+00:09:15.620 --> 00:09:18.670 align:middle line:84%
+the classic example
+of which is smoking.
+
+00:09:18.670 --> 00:09:25.780 align:middle line:84%
+When I smoke, I exert a
+negative effect on society,
+
+00:09:25.780 --> 00:09:28.990 align:middle line:84%
+partly because I raise
+the cost of medical care
+
+00:09:28.990 --> 00:09:32.110 align:middle line:84%
+for dealing with me when
+I'm old, partly because I
+
+00:09:32.110 --> 00:09:33.880 align:middle line:90%
+create secondhand smoke.
+
+00:09:33.880 --> 00:09:36.940 align:middle line:84%
+But for lots of
+reasons, my smoking
+
+00:09:36.940 --> 00:09:39.020 align:middle line:90%
+creates extra costs for society.
+
+00:09:39.020 --> 00:09:44.560 align:middle line:84%
+So my smoking decision is
+represented in figure 24-2,
+
+00:09:44.560 --> 00:09:48.300 align:middle line:84%
+the cost of
+producing cigarettes.
+
+00:09:48.300 --> 00:09:50.470 align:middle line:84%
+We're assuming no
+production externality here.
+
+00:09:50.470 --> 00:09:53.610 align:middle line:84%
+So the supply curve is both
+the private marginal cost
+
+00:09:53.610 --> 00:09:54.850 align:middle line:90%
+and the social marginal cost.
+
+00:09:54.850 --> 00:09:56.650 align:middle line:84%
+There's no production
+externality.
+
+00:09:56.650 --> 00:10:01.050 align:middle line:84%
+But I choose to smoke at point
+A-- or the market chooses
+
+00:10:01.050 --> 00:10:02.560 align:middle line:90%
+smoking at point A--
+
+00:10:02.560 --> 00:10:05.940 align:middle line:84%
+which is where the private
+marginal cost equals
+
+00:10:05.940 --> 00:10:08.190 align:middle line:90%
+the private marginal benefit.
+
+00:10:08.190 --> 00:10:10.950 align:middle line:84%
+However, the social
+marginal benefit
+
+00:10:10.950 --> 00:10:14.020 align:middle line:84%
+is lower than the
+private marginal benefit.
+
+00:10:14.020 --> 00:10:16.740 align:middle line:84%
+The social marginal
+benefit is equal
+
+00:10:16.740 --> 00:10:20.530 align:middle line:84%
+to the private marginal benefit
+minus the marginal damage--
+
+00:10:20.530 --> 00:10:22.980 align:middle line:84%
+which, once again, I
+assume is constant--
+
+00:10:22.980 --> 00:10:25.650 align:middle line:90%
+done by my smoking.
+
+00:10:25.650 --> 00:10:28.830 align:middle line:90%
+In other words, I over-smoke.
+
+00:10:28.830 --> 00:10:32.850 align:middle line:84%
+Because when I decide to smoke,
+I just compare my benefits
+
+00:10:32.850 --> 00:10:35.040 align:middle line:90%
+to the cost of cigarettes.
+
+00:10:35.040 --> 00:10:38.130 align:middle line:84%
+I don't consider the fact
+that I'm making you sick
+
+00:10:38.130 --> 00:10:41.490 align:middle line:84%
+and making your tax dollars
+go up by my smoking.
+
+00:10:41.490 --> 00:10:45.710 align:middle line:84%
+As a result, I smoke too much,
+from society's perspective.
+
+00:10:45.710 --> 00:10:48.450 align:middle line:84%
+Think of society as the
+bubble that includes everyone.
+
+00:10:48.450 --> 00:10:51.440 align:middle line:84%
+Whereas my decision is a
+bubble that just includes me.
+
+00:10:51.440 --> 00:10:53.340 align:middle line:84%
+So I'm only deciding
+based on me.
+
+00:10:53.340 --> 00:10:55.200 align:middle line:84%
+I'm ignoring the
+rest of that bubble.
+
+00:10:55.200 --> 00:10:58.250 align:middle line:84%
+If my decisions affect
+the rest of that bubble,
+
+00:10:58.250 --> 00:11:01.010 align:middle line:90%
+then I'm overconsuming.
+
+00:11:01.010 --> 00:11:04.350 align:middle line:84%
+And therefore, we get too
+many cigarettes consumed
+
+00:11:04.350 --> 00:11:07.548 align:middle line:90%
+and a parallel deadweight loss.
+
+00:11:07.548 --> 00:11:09.715 align:middle line:84%
+This time it comes from a
+shift in the demand curve.
+
+00:11:09.715 --> 00:11:12.686 align:middle line:90%
+
+
+00:11:12.686 --> 00:11:15.740 align:middle line:90%
+So that is another example.
+
+00:11:15.740 --> 00:11:17.310 align:middle line:90%
+You note here we used a number.
+
+00:11:17.310 --> 00:11:18.210 align:middle line:90%
+We use $0.40.
+
+00:11:18.210 --> 00:11:22.040 align:middle line:84%
+That's the best estimate. $0.40
+or $0.50 is the best estimate
+
+00:11:22.040 --> 00:11:24.480 align:middle line:84%
+of what the negative
+externality is from smoking,
+
+00:11:24.480 --> 00:11:26.130 align:middle line:90%
+about $0.40 to $0.50 a pack.
+
+00:11:26.130 --> 00:11:29.310 align:middle line:84%
+If you add up all the costs
+smokers impose on society,
+
+00:11:29.310 --> 00:11:30.900 align:middle line:90%
+it's $0.40 to $0.50 a pack.
+
+00:11:30.900 --> 00:11:33.680 align:middle line:84%
+And that's why we use that as a
+constant marginal damage here.
+
+00:11:33.680 --> 00:11:42.020 align:middle line:84%
+So given this, there's over
+consumption of cigarettes.
+
+00:11:42.020 --> 00:11:44.410 align:middle line:84%
+Externalities can
+also be positive.
+
+00:11:44.410 --> 00:11:49.486 align:middle line:84%
+We can have a positive
+production externality.
+
+00:11:49.486 --> 00:11:52.000 align:middle line:90%
+
+
+00:11:52.000 --> 00:11:55.930 align:middle line:84%
+The classic example of
+that, let's think about what
+
+00:11:55.930 --> 00:11:57.620 align:middle line:84%
+we're-- now you
+are in the concept.
+
+00:11:57.620 --> 00:11:58.700 align:middle line:84%
+Think about what I'm
+going to talk about here.
+
+00:11:58.700 --> 00:12:00.075 align:middle line:84%
+I'm going to talk
+about something
+
+00:12:00.075 --> 00:12:05.530 align:middle line:84%
+that firms do that has benefits
+on others that the firms don't
+
+00:12:05.530 --> 00:12:07.450 align:middle line:90%
+realize.
+
+00:12:07.450 --> 00:12:09.440 align:middle line:84%
+What's a classic
+example of that?
+
+00:12:09.440 --> 00:12:11.410 align:middle line:90%
+Research and development.
+
+00:12:11.410 --> 00:12:16.510 align:middle line:84%
+When a firm does R&D,
+it creates new science,
+
+00:12:16.510 --> 00:12:20.180 align:middle line:90%
+which benefits consumers.
+
+00:12:20.180 --> 00:12:21.650 align:middle line:90%
+But consumers pay for that.
+
+00:12:21.650 --> 00:12:25.600 align:middle line:84%
+But other firms learn and go
+further up the development
+
+00:12:25.600 --> 00:12:27.770 align:middle line:84%
+curve based on what
+the first firm did.
+
+00:12:27.770 --> 00:12:31.160 align:middle line:84%
+So if you think about--
+if you go to figure 23-4,
+
+00:12:31.160 --> 00:12:34.690 align:middle line:84%
+think about the market for R&D.
+When a firm is deciding how much
+
+00:12:34.690 --> 00:12:39.135 align:middle line:84%
+R&D to do, it considers what's
+the cost of R&D. R&D is a cost.
+
+00:12:39.135 --> 00:12:41.260 align:middle line:84%
+You got to hire scientists
+and build labs and shit.
+
+00:12:41.260 --> 00:12:45.060 align:middle line:84%
+So that's the private
+marginal cost.
+
+00:12:45.060 --> 00:12:48.720 align:middle line:84%
+And there's a benefit for
+R&D, which is how many patents
+
+00:12:48.720 --> 00:12:50.820 align:middle line:90%
+does it deliver for the firm.
+
+00:12:50.820 --> 00:12:53.100 align:middle line:84%
+That's going to
+drive the demand.
+
+00:12:53.100 --> 00:12:57.300 align:middle line:84%
+What the firm is ignoring
+is that by doing R&D,
+
+00:12:57.300 --> 00:13:01.770 align:middle line:84%
+they are actually producing
+knowledge that cannot be held
+
+00:13:01.770 --> 00:13:02.697 align:middle line:90%
+totally privately.
+
+00:13:02.697 --> 00:13:04.780 align:middle line:84%
+Eventually, when the patent
+runs out, it's public.
+
+00:13:04.780 --> 00:13:07.170 align:middle line:84%
+Or even before that,
+firms may learn.
+
+00:13:07.170 --> 00:13:09.400 align:middle line:84%
+And that's going to
+benefit other firms.
+
+00:13:09.400 --> 00:13:12.400 align:middle line:84%
+That's going to lower the cost
+of development for other firms.
+
+00:13:12.400 --> 00:13:16.800 align:middle line:84%
+So there's a social
+marginal benefit,
+
+00:13:16.800 --> 00:13:22.740 align:middle line:84%
+which effectively lowers
+the marginal cost of R&D.
+
+00:13:22.740 --> 00:13:27.490 align:middle line:84%
+From society's perspective,
+when firms do R&D,
+
+00:13:27.490 --> 00:13:30.840 align:middle line:84%
+it's more valuable than
+the firm itself sees.
+
+00:13:30.840 --> 00:13:34.080 align:middle line:84%
+Indeed, the best estimates
+are that the private rate
+
+00:13:34.080 --> 00:13:38.070 align:middle line:84%
+of return to firms is on the
+order of about 15% to 20%--
+
+00:13:38.070 --> 00:13:40.570 align:middle line:84%
+pretty high rate of return,
+because it's a risky investment.
+
+00:13:40.570 --> 00:13:44.070 align:middle line:84%
+The social rate of return,
+which is accounting
+
+00:13:44.070 --> 00:13:46.740 align:middle line:84%
+for the benefits other
+firms get from that R&D,
+
+00:13:46.740 --> 00:13:49.807 align:middle line:84%
+are something like two
+to three times as large.
+
+00:13:49.807 --> 00:13:52.390 align:middle line:84%
+Because of all the benefits to
+society, when one firm does it,
+
+00:13:52.390 --> 00:13:57.250 align:middle line:84%
+it, spills over and other
+firms benefit, as well.
+
+00:13:57.250 --> 00:14:00.460 align:middle line:84%
+So that is a positive
+production externality.
+
+00:14:00.460 --> 00:14:04.400 align:middle line:84%
+As a result, firms
+do too little R&D.
+
+00:14:04.400 --> 00:14:06.900 align:middle line:84%
+Just like a negative production
+externality causes the steel
+
+00:14:06.900 --> 00:14:08.680 align:middle line:84%
+plants to produce
+too much steel,
+
+00:14:08.680 --> 00:14:10.440 align:middle line:84%
+a positive production
+externality
+
+00:14:10.440 --> 00:14:15.220 align:middle line:84%
+causes firms to
+do too little R&D.
+
+00:14:15.220 --> 00:14:17.430 align:middle line:84%
+That's one reason why in
+the US we have a tax credit
+
+00:14:17.430 --> 00:14:23.520 align:middle line:84%
+to promote R&D. Finally,
+we have the last example,
+
+00:14:23.520 --> 00:14:27.125 align:middle line:84%
+which is a positive
+consumption externality.
+
+00:14:27.125 --> 00:14:29.250 align:middle line:84%
+And here, let me move
+away from the graphs
+
+00:14:29.250 --> 00:14:30.590 align:middle line:90%
+and talk about an example.
+
+00:14:30.590 --> 00:14:33.780 align:middle line:90%
+
+
+00:14:33.780 --> 00:14:36.220 align:middle line:84%
+I have a neighbor
+who I'm not fond of.
+
+00:14:36.220 --> 00:14:38.340 align:middle line:84%
+I may have mentioned
+this before.
+
+00:14:38.340 --> 00:14:40.587 align:middle line:90%
+I do not like my neighbor.
+
+00:14:40.587 --> 00:14:42.420 align:middle line:84%
+Part of the reason I
+do not like my neighbor
+
+00:14:42.420 --> 00:14:46.650 align:middle line:84%
+is my neighbor has a tendency
+to do big projects about halfway
+
+00:14:46.650 --> 00:14:48.392 align:middle line:84%
+and then stop because
+he gets bored.
+
+00:14:48.392 --> 00:14:50.350 align:middle line:84%
+One such project he
+started about 20 years ago.
+
+00:14:50.350 --> 00:14:53.490 align:middle line:84%
+He decided to do a massive
+landscaping job on his yard.
+
+00:14:53.490 --> 00:14:56.550 align:middle line:84%
+And as part of that job, he
+produced a giant mound of dirt
+
+00:14:56.550 --> 00:14:58.630 align:middle line:84%
+that was directly out the
+window of our kitchen.
+
+00:14:58.630 --> 00:15:00.150 align:middle line:90%
+And then he stopped.
+
+00:15:00.150 --> 00:15:02.592 align:middle line:84%
+And that dirt has sat
+there for 20 years.
+
+00:15:02.592 --> 00:15:04.050 align:middle line:84%
+Now at one point,
+my wife snuck out
+
+00:15:04.050 --> 00:15:06.970 align:middle line:84%
+and planted wildflowers on it
+so it wouldn't look so bad.
+
+00:15:06.970 --> 00:15:09.150 align:middle line:84%
+But the bottom line is,
+we got this pile of dirt
+
+00:15:09.150 --> 00:15:10.830 align:middle line:90%
+this guy created.
+
+00:15:10.830 --> 00:15:16.020 align:middle line:84%
+So let's think about his
+decision about whether to get
+
+00:15:16.020 --> 00:15:17.410 align:middle line:90%
+rid of that pile of dirt.
+
+00:15:17.410 --> 00:15:22.050 align:middle line:84%
+Imagine that it would cost him
+$1,000 to get rid of that pile
+
+00:15:22.050 --> 00:15:22.980 align:middle line:90%
+of dirt.
+
+00:15:22.980 --> 00:15:25.810 align:middle line:84%
+And imagine, because he
+doesn't mind looking at dirt,
+
+00:15:25.810 --> 00:15:28.350 align:middle line:84%
+it's only worth
+800 bucks to him.
+
+00:15:28.350 --> 00:15:30.700 align:middle line:90%
+So the marginal cost is $1,000.
+
+00:15:30.700 --> 00:15:32.160 align:middle line:84%
+The marginal
+benefit privately is
+
+00:15:32.160 --> 00:15:33.900 align:middle line:90%
+$800 if he won't get rid of it.
+
+00:15:33.900 --> 00:15:39.250 align:middle line:84%
+But what if it's also
+worth another $500 to me?
+
+00:15:39.250 --> 00:15:44.440 align:middle line:84%
+Well, in that case, the social
+marginal benefit is $1,300,
+
+00:15:44.440 --> 00:15:45.770 align:middle line:90%
+which is above the cost.
+
+00:15:45.770 --> 00:15:47.500 align:middle line:90%
+So he should remove the dirt.
+
+00:15:47.500 --> 00:15:50.150 align:middle line:84%
+But he won't
+because he's a jerk.
+
+00:15:50.150 --> 00:15:52.370 align:middle line:84%
+And he doesn't
+care what I think.
+
+00:15:52.370 --> 00:15:55.412 align:middle line:84%
+He's just his own--
+and look, he won't not
+
+00:15:55.412 --> 00:15:56.870 align:middle line:84%
+do it not just
+because he's a jerk,
+
+00:15:56.870 --> 00:15:59.260 align:middle line:84%
+but because he's considering
+his own, private, marginal cost
+
+00:15:59.260 --> 00:15:59.780 align:middle line:90%
+of benefits.
+
+00:15:59.780 --> 00:16:00.670 align:middle line:90%
+It's not worth it.
+
+00:16:00.670 --> 00:16:02.440 align:middle line:84%
+Because it's an x--
+because removing it
+
+00:16:02.440 --> 00:16:04.405 align:middle line:84%
+would have a positive
+effect on me.
+
+00:16:04.405 --> 00:16:05.780 align:middle line:84%
+And he's not
+accounting for that.
+
+00:16:05.780 --> 00:16:09.036 align:middle line:84%
+So he is under-using
+landscaping.
+
+00:16:09.036 --> 00:16:12.370 align:middle line:90%
+
+
+00:16:12.370 --> 00:16:15.070 align:middle line:90%
+Questions about any of this?
+
+00:16:15.070 --> 00:16:16.060 align:middle line:90%
+Yeah.
+
+00:16:16.060 --> 00:16:18.490 align:middle line:84%
+AUDIENCE: What's the
+difference between [INAUDIBLE]?
+
+00:16:18.490 --> 00:16:21.053 align:middle line:90%
+
+
+00:16:21.053 --> 00:16:23.470 align:middle line:84%
+JONATHAN GRUBER: They're just
+two totally different market
+
+00:16:23.470 --> 00:16:25.833 align:middle line:90%
+failures.
+
+00:16:25.833 --> 00:16:27.500 align:middle line:84%
+We could discuss that
+more another time,
+
+00:16:27.500 --> 00:16:30.025 align:middle line:84%
+but they're really not
+related in fundamental ways.
+
+00:16:30.025 --> 00:16:32.650 align:middle line:84%
+I mean, in some sense, you could
+think of information asymmetry
+
+00:16:32.650 --> 00:16:34.880 align:middle line:84%
+as creating things that
+look like externalities.
+
+00:16:34.880 --> 00:16:37.213 align:middle line:84%
+But they're just two different
+ways the market can fail.
+
+00:16:37.213 --> 00:16:40.770 align:middle line:90%
+
+
+00:16:40.770 --> 00:16:43.853 align:middle line:84%
+But my neighbor example raises
+a really interesting question.
+
+00:16:43.853 --> 00:16:46.618 align:middle line:90%
+
+
+00:16:46.618 --> 00:16:48.910 align:middle line:84%
+I now hopefully have convinced
+you externalities exist.
+
+00:16:48.910 --> 00:16:49.452 align:middle line:90%
+They're real.
+
+00:16:49.452 --> 00:16:50.740 align:middle line:90%
+They cause inefficiencies.
+
+00:16:50.740 --> 00:16:53.010 align:middle line:84%
+But do we need the
+government to fix them?
+
+00:16:53.010 --> 00:16:55.560 align:middle line:84%
+I mean, after all, I
+could go to my neighbor
+
+00:16:55.560 --> 00:16:58.690 align:middle line:84%
+and offer him 500 bucks to
+do the landscaping, right?
+
+00:16:58.690 --> 00:17:00.330 align:middle line:90%
+We don't need a government.
+
+00:17:00.330 --> 00:17:03.840 align:middle line:84%
+Indeed, there's a very
+famous lawyer and economist
+
+00:17:03.840 --> 00:17:07.950 align:middle line:84%
+named Ronald Coase
+who posed what
+
+00:17:07.950 --> 00:17:11.700 align:middle line:84%
+we call of the Coasean solution
+of externalities, which is just,
+
+00:17:11.700 --> 00:17:14.250 align:middle line:90%
+negotiate.
+
+00:17:14.250 --> 00:17:19.569 align:middle line:84%
+Basically, this
+fisherman could say, hey,
+
+00:17:19.569 --> 00:17:21.430 align:middle line:84%
+you're doing this
+damage to our fishing.
+
+00:17:21.430 --> 00:17:23.720 align:middle line:84%
+Let's negotiate and have
+you produce less steel.
+
+00:17:23.720 --> 00:17:26.910 align:middle line:90%
+
+
+00:17:26.910 --> 00:17:30.930 align:middle line:84%
+Basically, the idea is, we
+don't really necessarily need
+
+00:17:30.930 --> 00:17:32.790 align:middle line:84%
+a government with
+Coase's argument
+
+00:17:32.790 --> 00:17:35.420 align:middle line:84%
+because we can solve
+through negotiation.
+
+00:17:35.420 --> 00:17:37.430 align:middle line:90%
+In practice, he's wrong.
+
+00:17:37.430 --> 00:17:39.797 align:middle line:84%
+And he's wrong for
+a number of reasons.
+
+00:17:39.797 --> 00:17:41.630 align:middle line:84%
+The first reason he's
+wrong is that the most
+
+00:17:41.630 --> 00:17:44.255 align:middle line:84%
+important externalities are not
+things like me and my neighbor.
+
+00:17:44.255 --> 00:17:45.980 align:middle line:84%
+They're things like
+global warming.
+
+00:17:45.980 --> 00:17:49.710 align:middle line:84%
+Global warming is the
+ultimate externality.
+
+00:17:49.710 --> 00:17:54.350 align:middle line:84%
+When you drove your car last,
+you were ever so incrementally
+
+00:17:54.350 --> 00:17:57.320 align:middle line:90%
+putting Bangladesh under water--
+
+00:17:57.320 --> 00:17:58.460 align:middle line:90%
+even if it's an EV.
+
+00:17:58.460 --> 00:18:00.510 align:middle line:84%
+Less if it's an
+EV, but even still.
+
+00:18:00.510 --> 00:18:01.890 align:middle line:90%
+Did you think about that?
+
+00:18:01.890 --> 00:18:03.180 align:middle line:84%
+Did you think, well,
+I'm going to drive--
+
+00:18:03.180 --> 00:18:04.770 align:middle line:84%
+you thought about my
+drive, is it worth it?
+
+00:18:04.770 --> 00:18:07.395 align:middle line:84%
+Did you think, oh, but also I'm
+putting Bangladesh under water.
+
+00:18:07.395 --> 00:18:09.310 align:middle line:90%
+No, you didn't.
+
+00:18:09.310 --> 00:18:10.560 align:middle line:90%
+Because that's an externality.
+
+00:18:10.560 --> 00:18:12.230 align:middle line:90%
+You're not accounting for that.
+
+00:18:12.230 --> 00:18:14.063 align:middle line:84%
+The problem is, that's
+an externality that's
+
+00:18:14.063 --> 00:18:16.280 align:middle line:84%
+created every day by
+billions of people
+
+00:18:16.280 --> 00:18:17.850 align:middle line:90%
+and affects billions of people.
+
+00:18:17.850 --> 00:18:19.250 align:middle line:90%
+How would they negotiate?
+
+00:18:19.250 --> 00:18:21.667 align:middle line:84%
+How would the billions of
+people who create carbon
+
+00:18:21.667 --> 00:18:24.000 align:middle line:84%
+get to the billions of people
+who are affected by carbon
+
+00:18:24.000 --> 00:18:24.810 align:middle line:90%
+and negotiate?
+
+00:18:24.810 --> 00:18:25.500 align:middle line:90%
+They can't.
+
+00:18:25.500 --> 00:18:26.700 align:middle line:90%
+It's implausible.
+
+00:18:26.700 --> 00:18:28.790 align:middle line:84%
+So one problem with
+Coase is it's simply
+
+00:18:28.790 --> 00:18:31.370 align:middle line:84%
+implausible for the most
+important externalities, which
+
+00:18:31.370 --> 00:18:34.160 align:middle line:84%
+involve many parties
+on both sides.
+
+00:18:34.160 --> 00:18:35.660 align:middle line:84%
+That's the first
+problem with saying
+
+00:18:35.660 --> 00:18:37.285 align:middle line:84%
+we can have a private
+solution to this.
+
+00:18:37.285 --> 00:18:39.731 align:middle line:90%
+
+
+00:18:39.731 --> 00:18:43.722 align:middle line:84%
+The second problem is that
+it's kind of socially awkward.
+
+00:18:43.722 --> 00:18:46.430 align:middle line:84%
+I mean, you'll notice I haven't,
+in 20 years, gone to my neighbor
+
+00:18:46.430 --> 00:18:49.400 align:middle line:84%
+and offered him $500 to
+get rid of the dirt pile.
+
+00:18:49.400 --> 00:18:50.880 align:middle line:90%
+It's kind of socially awkward.
+
+00:18:50.880 --> 00:18:54.230 align:middle line:84%
+It'd be kind of a super
+bizarre thing to do, right?
+
+00:18:54.230 --> 00:18:57.133 align:middle line:84%
+There's a famous story of an
+economist who was on a plane.
+
+00:18:57.133 --> 00:18:58.550 align:middle line:84%
+Back before we had
+phones, we used
+
+00:18:58.550 --> 00:18:59.940 align:middle line:90%
+to talk to people on planes.
+
+00:18:59.940 --> 00:19:02.190 align:middle line:84%
+And he was on a plane trying
+to get some reading done.
+
+00:19:02.190 --> 00:19:04.107 align:middle line:84%
+And the guy next to him
+wouldn't stop talking,
+
+00:19:04.107 --> 00:19:05.930 align:middle line:84%
+so he offered him
+$10 to shut up.
+
+00:19:05.930 --> 00:19:08.970 align:middle line:84%
+Now we laugh because in
+reality, that can't be right.
+
+00:19:08.970 --> 00:19:10.170 align:middle line:90%
+No one would do that.
+
+00:19:10.170 --> 00:19:12.720 align:middle line:84%
+It's just because it's not how
+we really interact in society.
+
+00:19:12.720 --> 00:19:19.010 align:middle line:84%
+So there's both negotiating
+barriers and norms
+
+00:19:19.010 --> 00:19:20.130 align:middle line:90%
+that get in the way.
+
+00:19:20.130 --> 00:19:24.200 align:middle line:84%
+Think about a classic
+negative consumption
+
+00:19:24.200 --> 00:19:28.040 align:middle line:84%
+externality is when your
+neighbor in the dorm room
+
+00:19:28.040 --> 00:19:31.070 align:middle line:84%
+next to you plays
+their music too loud.
+
+00:19:31.070 --> 00:19:32.700 align:middle line:84%
+That is a consumption
+externality.
+
+00:19:32.700 --> 00:19:35.650 align:middle line:84%
+They are choosing the
+volume which optimizes
+
+00:19:35.650 --> 00:19:37.090 align:middle line:90%
+the music experience for them.
+
+00:19:37.090 --> 00:19:39.332 align:middle line:84%
+The benefits and costs,
+they're weighing off.
+
+00:19:39.332 --> 00:19:40.790 align:middle line:84%
+They're not accounting
+for the fact
+
+00:19:40.790 --> 00:19:42.910 align:middle line:84%
+it's making it harder
+for you to study.
+
+00:19:42.910 --> 00:19:46.250 align:middle line:84%
+Now do you ever go to your
+neighbor and say, look,
+
+00:19:46.250 --> 00:19:48.452 align:middle line:84%
+I've calculated that
+this louder music will
+
+00:19:48.452 --> 00:19:50.410 align:middle line:84%
+cause me to do 5 points
+worse on my test, which
+
+00:19:50.410 --> 00:19:52.660 align:middle line:84%
+will affect my lifetime
+earnings by this amount.
+
+00:19:52.660 --> 00:19:54.170 align:middle line:84%
+Pay me this or turn
+down the music.
+
+00:19:54.170 --> 00:19:54.670 align:middle line:90%
+No!
+
+00:19:54.670 --> 00:19:57.550 align:middle line:84%
+You either ignore it or
+tell them to stop it.
+
+00:19:57.550 --> 00:19:59.570 align:middle line:84%
+You go over there and
+tell them to shut it off.
+
+00:19:59.570 --> 00:20:03.040 align:middle line:84%
+We don't do Coasean
+negotiations in reality.
+
+00:20:03.040 --> 00:20:06.790 align:middle line:84%
+And as a result,
+this is why we need
+
+00:20:06.790 --> 00:20:08.866 align:middle line:84%
+to bring in
+government solutions.
+
+00:20:08.866 --> 00:20:13.420 align:middle line:90%
+
+
+00:20:13.420 --> 00:20:16.240 align:middle line:84%
+The government needs
+to step in and solve
+
+00:20:16.240 --> 00:20:19.030 align:middle line:90%
+the problem of externalities.
+
+00:20:19.030 --> 00:20:22.700 align:middle line:84%
+Now, how can the government
+solve this problem?
+
+00:20:22.700 --> 00:20:26.500 align:middle line:84%
+Well, one easy example is
+they can just regulate.
+
+00:20:26.500 --> 00:20:28.688 align:middle line:90%
+They can just regulate.
+
+00:20:28.688 --> 00:20:30.980 align:middle line:84%
+If the government knows what
+the socially optimal level
+
+00:20:30.980 --> 00:20:33.760 align:middle line:84%
+of production is, it
+can just impose it.
+
+00:20:33.760 --> 00:20:37.950 align:middle line:84%
+So for example, let's go back
+to our steel plant example.
+
+00:20:37.950 --> 00:20:41.090 align:middle line:90%
+Let's go back to figure 24-1.
+
+00:20:41.090 --> 00:20:43.590 align:middle line:84%
+What if the government just
+came in and said, you know what?
+
+00:20:43.590 --> 00:20:45.750 align:middle line:84%
+Steel plants,
+you're producing Q2.
+
+00:20:45.750 --> 00:20:47.770 align:middle line:84%
+That's a socially
+optimal amount.
+
+00:20:47.770 --> 00:20:49.902 align:middle line:90%
+Then boom, problem solved.
+
+00:20:49.902 --> 00:20:51.610 align:middle line:84%
+We've produced a
+socially optimal amount.
+
+00:20:51.610 --> 00:20:53.170 align:middle line:84%
+The government,
+through regulation,
+
+00:20:53.170 --> 00:20:55.830 align:middle line:90%
+has enforced the social optimum.
+
+00:20:55.830 --> 00:21:01.350 align:middle line:84%
+So that would be the
+theoretically easiest case.
+
+00:21:01.350 --> 00:21:05.370 align:middle line:84%
+The problem in practice
+is to determine what
+
+00:21:05.370 --> 00:21:08.350 align:middle line:90%
+Q2 is, you need to know a lot.
+
+00:21:08.350 --> 00:21:11.037 align:middle line:84%
+You need to know what the
+demand curve looks like.
+
+00:21:11.037 --> 00:21:13.120 align:middle line:84%
+You need to know what the
+supply curve looks like.
+
+00:21:13.120 --> 00:21:16.350 align:middle line:84%
+And you need to know the
+size of the marginal damage.
+
+00:21:16.350 --> 00:21:18.460 align:middle line:84%
+Those are three hard
+things to learn.
+
+00:21:18.460 --> 00:21:21.000 align:middle line:84%
+And in particular, we've
+talked before in the context
+
+00:21:21.000 --> 00:21:23.370 align:middle line:84%
+of regulation about why
+it's very hard to measure
+
+00:21:23.370 --> 00:21:24.863 align:middle line:90%
+these curves in practice.
+
+00:21:24.863 --> 00:21:27.280 align:middle line:84%
+The firms will lie to you about
+what the marginal cost is.
+
+00:21:27.280 --> 00:21:28.090 align:middle line:90%
+It's hard to measure it.
+
+00:21:28.090 --> 00:21:29.965 align:middle line:84%
+It's hard to get consumers
+to actually reveal
+
+00:21:29.965 --> 00:21:31.390 align:middle line:90%
+what stuff's worth to them.
+
+00:21:31.390 --> 00:21:32.890 align:middle line:84%
+For all the reasons
+we talked about,
+
+00:21:32.890 --> 00:21:36.360 align:middle line:84%
+it's very hard to actually, in
+practice, measure these curves.
+
+00:21:36.360 --> 00:21:38.040 align:middle line:84%
+So there's a lot of
+information you need
+
+00:21:38.040 --> 00:21:40.020 align:middle line:90%
+to gather to get that right.
+
+00:21:40.020 --> 00:21:42.960 align:middle line:84%
+But what if there was
+a simpler solution?
+
+00:21:42.960 --> 00:21:45.030 align:middle line:84%
+What if the
+government said, look,
+
+00:21:45.030 --> 00:21:48.120 align:middle line:84%
+I do know the
+marginal damage, but I
+
+00:21:48.120 --> 00:21:50.290 align:middle line:84%
+don't know what demand and
+supply curves look like.
+
+00:21:50.290 --> 00:21:52.170 align:middle line:84%
+In fact, you don't
+need to know that.
+
+00:21:52.170 --> 00:21:54.640 align:middle line:84%
+Because what the
+government can do--
+
+00:21:54.640 --> 00:21:59.770 align:middle line:84%
+like I said, it can regulate,
+which is easy in theory,
+
+00:21:59.770 --> 00:22:00.601 align:middle line:90%
+hard in practice.
+
+00:22:00.601 --> 00:22:02.643 align:middle line:84%
+The other thing it can do
+is corrective taxation.
+
+00:22:02.643 --> 00:22:07.230 align:middle line:90%
+
+
+00:22:07.230 --> 00:22:09.730 align:middle line:84%
+Imagine if the government went
+to the steel plant and said,
+
+00:22:09.730 --> 00:22:14.250 align:middle line:84%
+I am going to levy a
+tax of the amount MD
+
+00:22:14.250 --> 00:22:15.850 align:middle line:90%
+on every unit you produce.
+
+00:22:15.850 --> 00:22:16.630 align:middle line:90%
+All I know is MD.
+
+00:22:16.630 --> 00:22:18.630 align:middle line:90%
+I don't know anything else.
+
+00:22:18.630 --> 00:22:20.440 align:middle line:84%
+And this only works
+if MD is constant.
+
+00:22:20.440 --> 00:22:22.022 align:middle line:84%
+But let's say I
+know MD is constant.
+
+00:22:22.022 --> 00:22:23.730 align:middle line:84%
+Then I can go to the
+steel plant and say,
+
+00:22:23.730 --> 00:22:25.110 align:middle line:84%
+I'm going to levy
+a taxing of MD.
+
+00:22:25.110 --> 00:22:27.460 align:middle line:84%
+What would that do to the
+steel producers' decision?
+
+00:22:27.460 --> 00:22:30.850 align:middle line:90%
+Well, let's go to figure 24-4.
+
+00:22:30.850 --> 00:22:33.220 align:middle line:84%
+The steel producer,
+the former [INAUDIBLE]
+
+00:22:33.220 --> 00:22:37.250 align:middle line:84%
+was at A. Now the government
+is coming along and saying,
+
+00:22:37.250 --> 00:22:40.390 align:middle line:84%
+I'm going to levy a tax
+on every unit you produce,
+
+00:22:40.390 --> 00:22:43.150 align:middle line:90%
+a marginal tax of MD.
+
+00:22:43.150 --> 00:22:46.660 align:middle line:84%
+Well, that raises
+their marginal cost
+
+00:22:46.660 --> 00:22:49.390 align:middle line:84%
+by the amount MD,
+therefore, shifting
+
+00:22:49.390 --> 00:22:53.200 align:middle line:84%
+their private marginal
+cost curve up to the point
+
+00:22:53.200 --> 00:22:56.030 align:middle line:84%
+where it equals the social
+marginal cost curve.
+
+00:22:56.030 --> 00:22:58.510 align:middle line:84%
+What the government does
+through corrective taxation
+
+00:22:58.510 --> 00:23:04.300 align:middle line:84%
+is cause the firm to
+internalize the externality.
+
+00:23:04.300 --> 00:23:07.510 align:middle line:84%
+By basically pricing
+the externality,
+
+00:23:07.510 --> 00:23:09.700 align:middle line:84%
+it causes the firm
+to incorporate that
+
+00:23:09.700 --> 00:23:17.080 align:middle line:84%
+into their decisions,
+thereby doing so, getting
+
+00:23:17.080 --> 00:23:19.810 align:middle line:90%
+to the socially optimal outcome.
+
+00:23:19.810 --> 00:23:25.510 align:middle line:84%
+So the government
+can essentially
+
+00:23:25.510 --> 00:23:28.440 align:middle line:84%
+solve this problem with
+fairly limited information.
+
+00:23:28.440 --> 00:23:31.600 align:middle line:84%
+As long as it knows what
+MD is, it can solve this.
+
+00:23:31.600 --> 00:23:34.780 align:middle line:84%
+So for example, one of my former
+colleagues, Michael Greenstone,
+
+00:23:34.780 --> 00:23:37.000 align:middle line:84%
+served in the Obama
+administration.
+
+00:23:37.000 --> 00:23:39.570 align:middle line:84%
+And his main goal
+there was to measure
+
+00:23:39.570 --> 00:23:42.900 align:middle line:84%
+what he called the social
+cost of carbon, which was,
+
+00:23:42.900 --> 00:23:46.260 align:middle line:84%
+what is the marginal cost
+of what each unit of carbon
+
+00:23:46.260 --> 00:23:48.400 align:middle line:84%
+does in terms of damage
+through global warming?
+
+00:23:48.400 --> 00:23:50.310 align:middle line:84%
+Obviously incredibly
+hard calculation, but we
+
+00:23:50.310 --> 00:23:52.358 align:middle line:84%
+have lots of engineering
+models about how
+
+00:23:52.358 --> 00:23:53.650 align:middle line:90%
+carbon affects the environment.
+
+00:23:53.650 --> 00:23:56.290 align:middle line:84%
+And he computed the
+social cost of carbon.
+
+00:23:56.290 --> 00:24:00.120 align:middle line:84%
+This is incredibly important
+because this became a basis
+
+00:24:00.120 --> 00:24:03.480 align:middle line:84%
+for thinking about how we
+can tax the use of carbon.
+
+00:24:03.480 --> 00:24:05.560 align:middle line:84%
+If Greenstone's
+calculations were right--
+
+00:24:05.560 --> 00:24:09.900 align:middle line:84%
+he came up at the time, it was
+about $50 per ton of carbon.
+
+00:24:09.900 --> 00:24:12.490 align:middle line:84%
+$50 per ton of carbon
+is something like--
+
+00:24:12.490 --> 00:24:16.360 align:middle line:84%
+I forget, it's something
+like $0.25 a gallon of gas.
+
+00:24:16.360 --> 00:24:17.680 align:middle line:90%
+Maybe it's closer to $0.50.
+
+00:24:17.680 --> 00:24:19.050 align:middle line:90%
+I don't remember exactly.
+
+00:24:19.050 --> 00:24:22.150 align:middle line:84%
+We could just say,
+look, that's the tax.
+
+00:24:22.150 --> 00:24:24.008 align:middle line:84%
+Every time you
+use carbon, you're
+
+00:24:24.008 --> 00:24:25.800 align:middle line:84%
+going to pay this tax
+that's a social cost.
+
+00:24:25.800 --> 00:24:29.800 align:middle line:84%
+And we would cause people to
+internalize the externality.
+
+00:24:29.800 --> 00:24:34.980 align:middle line:84%
+We could address global
+warming with one calculation.
+
+00:24:34.980 --> 00:24:37.140 align:middle line:84%
+That one calculation
+is simply, what
+
+00:24:37.140 --> 00:24:40.420 align:middle line:84%
+is the damage the margin of
+carbon does to the world--
+
+00:24:40.420 --> 00:24:43.300 align:middle line:84%
+to the US or the world, we have
+to decide what we're optimizing.
+
+00:24:43.300 --> 00:24:44.410 align:middle line:90%
+And then we're done.
+
+00:24:44.410 --> 00:24:47.445 align:middle line:84%
+Incredibly powerful,
+if you think about it.
+
+00:24:47.445 --> 00:24:52.210 align:middle line:84%
+And this is the beauty
+of corrective taxation.
+
+00:24:52.210 --> 00:24:59.190 align:middle line:84%
+Note that what
+you have here is--
+
+00:24:59.190 --> 00:25:01.740 align:middle line:90%
+let's go back to last lecture.
+
+00:25:01.740 --> 00:25:06.630 align:middle line:84%
+Last lecture, we talked about
+the deadweight loss of taxation.
+
+00:25:06.630 --> 00:25:12.210 align:middle line:84%
+We talked about how taxes create
+deadweight loss because they
+
+00:25:12.210 --> 00:25:14.220 align:middle line:90%
+reduce the quantity produced.
+
+00:25:14.220 --> 00:25:17.670 align:middle line:84%
+Trades that are
+productive are not made.
+
+00:25:17.670 --> 00:25:20.500 align:middle line:84%
+Here we're saying, a tax gets
+rid of a deadweight loss.
+
+00:25:20.500 --> 00:25:22.290 align:middle line:90%
+It's exactly the opposite.
+
+00:25:22.290 --> 00:25:23.340 align:middle line:90%
+Why?
+
+00:25:23.340 --> 00:25:27.260 align:middle line:84%
+Because the trades it's
+getting rid of are not
+
+00:25:27.260 --> 00:25:29.180 align:middle line:90%
+socially valuable.
+
+00:25:29.180 --> 00:25:31.020 align:middle line:84%
+When you have a
+negative externality,
+
+00:25:31.020 --> 00:25:34.230 align:middle line:84%
+there are socially
+invaluable trades being made.
+
+00:25:34.230 --> 00:25:37.700 align:middle line:84%
+All the units consumed
+between Q1 and Q2
+
+00:25:37.700 --> 00:25:39.540 align:middle line:90%
+are losers for society.
+
+00:25:39.540 --> 00:25:42.510 align:middle line:84%
+So if you go back
+to figure 24-1,
+
+00:25:42.510 --> 00:25:49.560 align:middle line:84%
+everything to the right of Q2
+has a social marginal cost above
+
+00:25:49.560 --> 00:25:51.770 align:middle line:90%
+its social marginal benefit--
+
+00:25:51.770 --> 00:25:54.980 align:middle line:84%
+those units which
+are hurting society.
+
+00:25:54.980 --> 00:25:59.310 align:middle line:84%
+So by taxing the firm,
+we are bringing them
+
+00:25:59.310 --> 00:26:01.110 align:middle line:90%
+to the socially optimal outcome.
+
+00:26:01.110 --> 00:26:03.030 align:middle line:84%
+So taxes can create
+deadweight loss.
+
+00:26:03.030 --> 00:26:04.860 align:middle line:84%
+Taxes can also get rid
+of deadweight loss.
+
+00:26:04.860 --> 00:26:06.860 align:middle line:84%
+It depends on your
+starting point.
+
+00:26:06.860 --> 00:26:08.390 align:middle line:84%
+If your starting
+point is already
+
+00:26:08.390 --> 00:26:11.330 align:middle line:84%
+the socially optimal
+outcome, then taxes
+
+00:26:11.330 --> 00:26:12.570 align:middle line:90%
+create deadweight loss.
+
+00:26:12.570 --> 00:26:14.570 align:middle line:84%
+But if you're starting
+from a point of maybe too
+
+00:26:14.570 --> 00:26:19.650 align:middle line:84%
+much production, taxes can
+reduce deadweight loss.
+
+00:26:19.650 --> 00:26:24.280 align:middle line:84%
+And that's kind of
+how we think about it.
+
+00:26:24.280 --> 00:26:25.150 align:middle line:90%
+OK?
+
+00:26:25.150 --> 00:26:26.265 align:middle line:90%
+Questions about that.
+
+00:26:26.265 --> 00:26:30.010 align:middle line:90%
+
+
+00:26:30.010 --> 00:26:33.690 align:middle line:84%
+Now let's talk about
+government policy in practice.
+
+00:26:33.690 --> 00:26:35.940 align:middle line:84%
+Let's talk about what the
+government does in practice.
+
+00:26:35.940 --> 00:26:38.950 align:middle line:90%
+
+
+00:26:38.950 --> 00:26:41.770 align:middle line:84%
+Because this is one of
+the most important things
+
+00:26:41.770 --> 00:26:46.450 align:middle line:84%
+the government does, is regulate
+and address externalities.
+
+00:26:46.450 --> 00:26:47.980 align:middle line:84%
+And let's talk about
+the two biggest
+
+00:26:47.980 --> 00:26:50.510 align:middle line:84%
+sources of negative
+externalities that we have.
+
+00:26:50.510 --> 00:26:57.788 align:middle line:84%
+The first is environmental
+externalities, and of course,
+
+00:26:57.788 --> 00:26:59.830 align:middle line:84%
+as I said, the mother of
+all externalities, which
+
+00:26:59.830 --> 00:27:01.120 align:middle line:90%
+is global warming.
+
+00:27:01.120 --> 00:27:01.970 align:middle line:90%
+This is it.
+
+00:27:01.970 --> 00:27:04.700 align:middle line:84%
+This is the most important
+externality that exists.
+
+00:27:04.700 --> 00:27:08.180 align:middle line:84%
+It's an existential
+threat to life on earth.
+
+00:27:08.180 --> 00:27:14.060 align:middle line:84%
+And it is a classic externality
+because our use of carbon,
+
+00:27:14.060 --> 00:27:16.990 align:middle line:84%
+our little use of carbon,
+is creating damage
+
+00:27:16.990 --> 00:27:19.910 align:middle line:84%
+to the entire
+future of the world.
+
+00:27:19.910 --> 00:27:21.210 align:middle line:90%
+So it's a classic externality.
+
+00:27:21.210 --> 00:27:23.310 align:middle line:84%
+When I drive my car,
+I don't acknowledge
+
+00:27:23.310 --> 00:27:24.560 align:middle line:90%
+the damage that's being done.
+
+00:27:24.560 --> 00:27:28.352 align:middle line:90%
+
+
+00:27:28.352 --> 00:27:30.310 align:middle line:84%
+And we all know how
+terrible global warming is.
+
+00:27:30.310 --> 00:27:32.570 align:middle line:84%
+I don't have to give
+you the scary facts.
+
+00:27:32.570 --> 00:27:35.070 align:middle line:84%
+Carbon dioxide in the atmosphere
+is now at its highest level
+
+00:27:35.070 --> 00:27:37.710 align:middle line:90%
+in 400,000 years.
+
+00:27:37.710 --> 00:27:40.920 align:middle line:84%
+Temperatures have risen by
+more than 1 degree Fahrenheit
+
+00:27:40.920 --> 00:27:43.800 align:middle line:84%
+in the last 70 years, which
+is the most rapid increase
+
+00:27:43.800 --> 00:27:46.290 align:middle line:90%
+in the last 1,000 years.
+
+00:27:46.290 --> 00:27:50.100 align:middle line:84%
+What you might not know is
+how bad it's going to be.
+
+00:27:50.100 --> 00:27:53.230 align:middle line:84%
+Basically, scientists predict
+that by the end of the century,
+
+00:27:53.230 --> 00:27:55.870 align:middle line:84%
+20% to 40% of Bangladesh
+will be underwater.
+
+00:27:55.870 --> 00:27:57.190 align:middle line:90%
+Cape Cod will be gone.
+
+00:27:57.190 --> 00:27:59.310 align:middle line:90%
+Much of Florida will be gone.
+
+00:27:59.310 --> 00:28:03.120 align:middle line:84%
+And the economic
+damage to societies
+
+00:28:03.120 --> 00:28:09.040 align:middle line:84%
+on the order of $10 trillion,
+in terms of economic damage.
+
+00:28:09.040 --> 00:28:16.590 align:middle line:84%
+Indeed, the world as a whole
+will be about 10% poorer by 2100
+
+00:28:16.590 --> 00:28:21.000 align:middle line:84%
+through the physical damage
+done by global warming.
+
+00:28:21.000 --> 00:28:23.520 align:middle line:90%
+So what could the government do?
+
+00:28:23.520 --> 00:28:25.500 align:middle line:84%
+Well, I just described
+an easy answer--
+
+00:28:25.500 --> 00:28:27.530 align:middle line:90%
+corrective taxation.
+
+00:28:27.530 --> 00:28:29.720 align:middle line:84%
+We use engineering
+models to compute
+
+00:28:29.720 --> 00:28:33.410 align:middle line:84%
+the social cost of carbon,
+like Greenstone had us do.
+
+00:28:33.410 --> 00:28:38.490 align:middle line:84%
+And we say, OK, we're going
+to put that into a tax.
+
+00:28:38.490 --> 00:28:40.730 align:middle line:84%
+We'll basically compute
+for every carbon producing
+
+00:28:40.730 --> 00:28:43.050 align:middle line:84%
+activity how much
+carbon it produces,
+
+00:28:43.050 --> 00:28:44.490 align:middle line:90%
+and we'll tax it accordingly.
+
+00:28:44.490 --> 00:28:48.300 align:middle line:90%
+Indeed, Europe does this a lot.
+
+00:28:48.300 --> 00:28:50.190 align:middle line:84%
+If you've ever driven
+in Europe, gas,
+
+00:28:50.190 --> 00:28:52.610 align:middle line:84%
+even at today's high prices,
+is about twice as expensive
+
+00:28:52.610 --> 00:28:55.680 align:middle line:84%
+in Europe, about twice as much
+per gallon of gas in Europe.
+
+00:28:55.680 --> 00:28:57.312 align:middle line:84%
+It's misleading if
+you see the signs,
+
+00:28:57.312 --> 00:28:59.520 align:middle line:84%
+because it's done by liter
+and you've got to convert.
+
+00:28:59.520 --> 00:29:01.530 align:middle line:84%
+But it's basically about
+twice as expensive.
+
+00:29:01.530 --> 00:29:02.270 align:middle line:90%
+Why?
+
+00:29:02.270 --> 00:29:04.430 align:middle line:90%
+Because of taxes.
+
+00:29:04.430 --> 00:29:08.160 align:middle line:84%
+Because European nations
+significantly tax gasoline.
+
+00:29:08.160 --> 00:29:12.260 align:middle line:84%
+We tax gasoline, but at
+a much, much lower level.
+
+00:29:12.260 --> 00:29:15.150 align:middle line:90%
+They have much higher taxes.
+
+00:29:15.150 --> 00:29:18.740 align:middle line:84%
+So the easy answer is,
+let's just tax gas here.
+
+00:29:18.740 --> 00:29:21.590 align:middle line:90%
+The problem is political.
+
+00:29:21.590 --> 00:29:25.370 align:middle line:84%
+Bill Clinton, who was president,
+had a lot of controversies
+
+00:29:25.370 --> 00:29:26.550 align:middle line:90%
+during his presidency.
+
+00:29:26.550 --> 00:29:29.930 align:middle line:84%
+One that has isn't talked about
+a lot is he proposed a $0.30 per
+
+00:29:29.930 --> 00:29:32.250 align:middle line:90%
+gallon tax on gasoline.
+
+00:29:32.250 --> 00:29:35.540 align:middle line:84%
+And that was one of the most
+consequentially negative things
+
+00:29:35.540 --> 00:29:37.500 align:middle line:84%
+he ever did for his
+electoral prospects.
+
+00:29:37.500 --> 00:29:39.950 align:middle line:84%
+A lot of the reason the
+Republicans took Congress
+
+00:29:39.950 --> 00:29:44.930 align:middle line:84%
+in 1994 was because of Bill
+Clinton's $0.30 a gallon gas tax
+
+00:29:44.930 --> 00:29:46.370 align:middle line:90%
+proposal.
+
+00:29:46.370 --> 00:29:49.740 align:middle line:84%
+So basically, we know
+the right answer,
+
+00:29:49.740 --> 00:29:53.160 align:middle line:84%
+the answer economists have
+pushed for 50-plus years,
+
+00:29:53.160 --> 00:29:55.070 align:middle line:90%
+which is a carbon tax.
+
+00:29:55.070 --> 00:29:57.600 align:middle line:84%
+But politically, it's
+been challenging.
+
+00:29:57.600 --> 00:30:03.110 align:middle line:84%
+Therefore, the framework
+that's been adopted since 1992
+
+00:30:03.110 --> 00:30:07.700 align:middle line:84%
+is instead quantity
+regulation, and in particular,
+
+00:30:07.700 --> 00:30:13.230 align:middle line:84%
+a cap and trade system
+for regulating carbon.
+
+00:30:13.230 --> 00:30:16.940 align:middle line:84%
+What that means is
+we're going to limit--
+
+00:30:16.940 --> 00:30:21.440 align:middle line:84%
+each company is going to limit
+how much carbon it produces.
+
+00:30:21.440 --> 00:30:23.310 align:middle line:90%
+That's the cap part.
+
+00:30:23.310 --> 00:30:24.535 align:middle line:90%
+It's a regulatory target.
+
+00:30:24.535 --> 00:30:27.158 align:middle line:90%
+
+
+00:30:27.158 --> 00:30:29.780 align:middle line:84%
+But we're going
+to allow countries
+
+00:30:29.780 --> 00:30:34.140 align:middle line:84%
+to trade to take advantage
+of efficient opportunities.
+
+00:30:34.140 --> 00:30:35.960 align:middle line:90%
+Let me explain what this means.
+
+00:30:35.960 --> 00:30:44.060 align:middle line:84%
+So basically in the US,
+it is very expensive
+
+00:30:44.060 --> 00:30:47.070 align:middle line:90%
+to convert to clean energy.
+
+00:30:47.070 --> 00:30:49.430 align:middle line:84%
+And the reason is because
+we've built an entire economy
+
+00:30:49.430 --> 00:30:51.170 align:middle line:90%
+around dirty energy.
+
+00:30:51.170 --> 00:30:52.470 align:middle line:90%
+Think of a simple example.
+
+00:30:52.470 --> 00:30:53.750 align:middle line:84%
+If I want a natural
+gas plant, I got
+
+00:30:53.750 --> 00:30:55.125 align:middle line:84%
+to first tear down
+the coal plant
+
+00:30:55.125 --> 00:30:57.830 align:middle line:84%
+or retrofit the coal plant
+to get the natural gas plant.
+
+00:30:57.830 --> 00:31:03.150 align:middle line:84%
+If you take China, they're
+building new plants rapidly.
+
+00:31:03.150 --> 00:31:05.270 align:middle line:84%
+Well, it's not that
+much more expensive
+
+00:31:05.270 --> 00:31:07.650 align:middle line:84%
+to build a natural gas
+plant than a coal plant.
+
+00:31:07.650 --> 00:31:11.450 align:middle line:84%
+So for them, it's cheap to
+convert from coal to natural gas
+
+00:31:11.450 --> 00:31:13.375 align:middle line:84%
+because they're going
+to build a plant anyway.
+
+00:31:13.375 --> 00:31:15.000 align:middle line:84%
+They don't have to
+tear something down.
+
+00:31:15.000 --> 00:31:17.140 align:middle line:84%
+It's a very crude description
+of why it's cheaper.
+
+00:31:17.140 --> 00:31:22.840 align:middle line:84%
+But roughly speaking, it is
+cheaper for developing countries
+
+00:31:22.840 --> 00:31:25.140 align:middle line:84%
+to grow in a more
+environmentally sensitive way
+
+00:31:25.140 --> 00:31:28.020 align:middle line:84%
+than it is for us to
+retrofit our economy.
+
+00:31:28.020 --> 00:31:29.482 align:middle line:90%
+Now that's great.
+
+00:31:29.482 --> 00:31:31.440 align:middle line:84%
+But if you go to these
+countries, and say that,
+
+00:31:31.440 --> 00:31:32.140 align:middle line:90%
+they're like--
+
+00:31:32.140 --> 00:31:32.640 align:middle line:90%
+you!
+
+00:31:32.640 --> 00:31:34.510 align:middle line:90%
+You guys got to party.
+
+00:31:34.510 --> 00:31:36.010 align:middle line:84%
+You put all this
+carbon in the air.
+
+00:31:36.010 --> 00:31:37.860 align:middle line:90%
+Now you want us to fix it?
+
+00:31:37.860 --> 00:31:38.757 align:middle line:90%
+No way.
+
+00:31:38.757 --> 00:31:40.090 align:middle line:90%
+We get to have air conditioning.
+
+00:31:40.090 --> 00:31:41.020 align:middle line:90%
+We get to have refrigerators.
+
+00:31:41.020 --> 00:31:43.437 align:middle line:84%
+All the stuff you guys benefited
+from for all these years,
+
+00:31:43.437 --> 00:31:44.640 align:middle line:90%
+now we're going to get it.
+
+00:31:44.640 --> 00:31:50.400 align:middle line:84%
+So the challenge is, the
+quantity idea makes sense.
+
+00:31:50.400 --> 00:31:53.620 align:middle line:84%
+But the problem is, how do
+you get the world to buy in?
+
+00:31:53.620 --> 00:31:57.240 align:middle line:84%
+And the way you get the world
+to buy in is through trading.
+
+00:31:57.240 --> 00:32:00.360 align:middle line:84%
+The idea here is,
+let's have permits
+
+00:32:00.360 --> 00:32:03.030 align:middle line:84%
+of how much carbon
+can be polluted,
+
+00:32:03.030 --> 00:32:05.760 align:middle line:84%
+and let's make those
+permits tradable.
+
+00:32:05.760 --> 00:32:09.930 align:middle line:84%
+So the US can say to China,
+look, it's very expensive for us
+
+00:32:09.930 --> 00:32:11.140 align:middle line:90%
+to reduce carbon.
+
+00:32:11.140 --> 00:32:12.808 align:middle line:90%
+It's less expensive for you.
+
+00:32:12.808 --> 00:32:14.600 align:middle line:84%
+So what I'm going to
+do is I'm going to buy
+
+00:32:14.600 --> 00:32:18.030 align:middle line:90%
+from you your clean production.
+
+00:32:18.030 --> 00:32:21.050 align:middle line:84%
+I'm going to essentially
+pay you off to the reduction
+
+00:32:21.050 --> 00:32:23.120 align:middle line:84%
+that I would
+otherwise have to do.
+
+00:32:23.120 --> 00:32:27.680 align:middle line:84%
+So, in other words, instead of
+inefficiently, the US reducing
+
+00:32:27.680 --> 00:32:31.220 align:middle line:84%
+pollution a lot and
+China, not much,
+
+00:32:31.220 --> 00:32:34.412 align:middle line:84%
+we're going to more efficiently
+have the US send China
+
+00:32:34.412 --> 00:32:36.870 align:middle line:84%
+a bunch of money and have China
+do the pollution reduction.
+
+00:32:36.870 --> 00:32:39.630 align:middle line:84%
+And it's the same outcome
+because it's global warming.
+
+00:32:39.630 --> 00:32:41.090 align:middle line:84%
+A unit of carbon
+in the air doesn't
+
+00:32:41.090 --> 00:32:42.270 align:middle line:90%
+matter where it came from.
+
+00:32:42.270 --> 00:32:44.510 align:middle line:84%
+We are totally indifferent
+worldwide where
+
+00:32:44.510 --> 00:32:46.640 align:middle line:90%
+carbon comes from.
+
+00:32:46.640 --> 00:32:49.610 align:middle line:84%
+So if we have someone who can
+produce it more efficiently
+
+00:32:49.610 --> 00:32:50.940 align:middle line:84%
+and someone who can produce
+it less efficiently,
+
+00:32:50.940 --> 00:32:52.160 align:middle line:84%
+it makes sense for
+the less efficient guy
+
+00:32:52.160 --> 00:32:53.880 align:middle line:90%
+to bribe the more efficient guy.
+
+00:32:53.880 --> 00:32:58.140 align:middle line:84%
+And that's how we get
+this system to work.
+
+00:32:58.140 --> 00:33:01.400 align:middle line:84%
+Now this is a brilliant insight
+that economists, once again,
+
+00:33:01.400 --> 00:33:02.960 align:middle line:84%
+[INAUDIBLE]
+economists pioneered.
+
+00:33:02.960 --> 00:33:04.670 align:middle line:84%
+For many years,
+environmentalists
+
+00:33:04.670 --> 00:33:06.270 align:middle line:90%
+were against this.
+
+00:33:06.270 --> 00:33:07.970 align:middle line:90%
+They've adopted it.
+
+00:33:07.970 --> 00:33:09.990 align:middle line:84%
+And this is how we try
+to regulate carbon.
+
+00:33:09.990 --> 00:33:12.940 align:middle line:84%
+Now the problem is, it's
+still politically enormously
+
+00:33:12.940 --> 00:33:14.020 align:middle line:90%
+challenging.
+
+00:33:14.020 --> 00:33:17.800 align:middle line:84%
+Because ultimately, the
+cost of using carbon has to,
+
+00:33:17.800 --> 00:33:19.660 align:middle line:90%
+one way or another, go up.
+
+00:33:19.660 --> 00:33:22.900 align:middle line:84%
+We will never really solve
+the problem of global warming
+
+00:33:22.900 --> 00:33:26.650 align:middle line:84%
+until we make the
+costs of carbon
+
+00:33:26.650 --> 00:33:28.560 align:middle line:84%
+feature the damage
+they're doing.
+
+00:33:28.560 --> 00:33:31.210 align:middle line:90%
+
+
+00:33:31.210 --> 00:33:35.290 align:middle line:84%
+The Biden administration took a
+somewhat different tack to this.
+
+00:33:35.290 --> 00:33:37.900 align:middle line:84%
+They said, look, economists
+for years have been saying
+
+00:33:37.900 --> 00:33:39.220 align:middle line:90%
+tax carbon, regulate carbon.
+
+00:33:39.220 --> 00:33:40.700 align:middle line:84%
+Politically, we're
+getting nowhere.
+
+00:33:40.700 --> 00:33:42.020 align:middle line:90%
+Here's a different idea.
+
+00:33:42.020 --> 00:33:44.890 align:middle line:90%
+Let's subsidize green energy.
+
+00:33:44.890 --> 00:33:48.100 align:middle line:84%
+Remember, the opposite
+of a tax is subsidy.
+
+00:33:48.100 --> 00:33:51.230 align:middle line:84%
+So instead of trying
+to tax the bad stuff,
+
+00:33:51.230 --> 00:33:53.450 align:middle line:90%
+let's subsidize the good stuff.
+
+00:33:53.450 --> 00:33:56.690 align:middle line:84%
+And the Inflation Reduction
+Act, which was passed last year,
+
+00:33:56.690 --> 00:34:00.170 align:middle line:84%
+has hundreds of billions
+of dollars for subsidies,
+
+00:34:00.170 --> 00:34:04.300 align:middle line:84%
+things like a $7,500 tax credit
+if you buy a US-made electric
+
+00:34:04.300 --> 00:34:09.520 align:middle line:84%
+vehicle, subsidies for
+discovering new sources of green
+
+00:34:09.520 --> 00:34:12.790 align:middle line:84%
+energy, for carbon capture, for
+hydrogen development, et cetera.
+
+00:34:12.790 --> 00:34:14.920 align:middle line:84%
+Basically saying,
+look, politically it's
+
+00:34:14.920 --> 00:34:16.940 align:middle line:84%
+a lot easier to spend
+money than to tax money.
+
+00:34:16.940 --> 00:34:21.159 align:middle line:84%
+So let's spend money to try to
+jump start a green economy that
+
+00:34:21.159 --> 00:34:22.219 align:middle line:90%
+can move forward.
+
+00:34:22.219 --> 00:34:25.040 align:middle line:90%
+Politically, it was brilliant.
+
+00:34:25.040 --> 00:34:27.190 align:middle line:84%
+Practically, it's
+still not enough.
+
+00:34:27.190 --> 00:34:29.212 align:middle line:84%
+Ultimately, if we're going
+to truly, as a world,
+
+00:34:29.212 --> 00:34:30.670 align:middle line:84%
+address global
+warming, we're going
+
+00:34:30.670 --> 00:34:33.610 align:middle line:84%
+to have to make people face
+the true price for what they're
+
+00:34:33.610 --> 00:34:37.270 align:middle line:84%
+doing, which is to make
+carbon more expensive.
+
+00:34:37.270 --> 00:34:40.540 align:middle line:90%
+Questions about that?
+
+00:34:40.540 --> 00:34:41.860 align:middle line:90%
+All right.
+
+00:34:41.860 --> 00:34:45.159 align:middle line:84%
+Let's talk about the other big
+topic, the other big source
+
+00:34:45.159 --> 00:34:48.520 align:middle line:84%
+of negative externalities,
+which is negative health
+
+00:34:48.520 --> 00:34:49.760 align:middle line:90%
+externalities.
+
+00:34:49.760 --> 00:34:55.690 align:middle line:90%
+
+
+00:34:55.690 --> 00:34:59.210 align:middle line:84%
+There's a class of goods that
+are sometimes called sin goods--
+
+00:34:59.210 --> 00:35:04.930 align:middle line:84%
+smoking, drinking, driving--
+because it causes global
+
+00:35:04.930 --> 00:35:05.480 align:middle line:90%
+warming--
+
+00:35:05.480 --> 00:35:06.730 align:middle line:90%
+other drugs.
+
+00:35:06.730 --> 00:35:11.280 align:middle line:84%
+And much of the consumption
+that we do of these sin goods
+
+00:35:11.280 --> 00:35:13.752 align:middle line:84%
+imposes negative
+externalities on others.
+
+00:35:13.752 --> 00:35:15.210 align:middle line:84%
+So for smoking, I
+already mentioned
+
+00:35:15.210 --> 00:35:16.418 align:middle line:90%
+there's higher medical costs.
+
+00:35:16.418 --> 00:35:19.500 align:middle line:84%
+We spend about $80 billion
+a year in medical costs
+
+00:35:19.500 --> 00:35:22.650 align:middle line:90%
+due to smoking-related illness.
+
+00:35:22.650 --> 00:35:23.890 align:middle line:90%
+There's secondhand smoke.
+
+00:35:23.890 --> 00:35:25.000 align:middle line:90%
+There's fires.
+
+00:35:25.000 --> 00:35:26.670 align:middle line:84%
+Thousands of people
+die every year
+
+00:35:26.670 --> 00:35:29.400 align:middle line:84%
+in fires started by
+smokers, et cetera.
+
+00:35:29.400 --> 00:35:31.330 align:middle line:84%
+For drinking, there's
+drunk driving.
+
+00:35:31.330 --> 00:35:36.090 align:middle line:84%
+We have 13,000 deaths a year
+and 400,000 injuries a year due
+
+00:35:36.090 --> 00:35:37.240 align:middle line:90%
+to drunk driving.
+
+00:35:37.240 --> 00:35:42.250 align:middle line:84%
+Classic externality-- when I
+decided to get behind the wheel,
+
+00:35:42.250 --> 00:35:44.800 align:middle line:84%
+I'm weighing the benefits
+and costs of driving drunk.
+
+00:35:44.800 --> 00:35:47.258 align:middle line:84%
+I'm not accounting for the fact
+that I might ruin your life
+
+00:35:47.258 --> 00:35:49.720 align:middle line:90%
+or ruin your family's life.
+
+00:35:49.720 --> 00:35:52.770 align:middle line:84%
+We have gasoline-- we talked
+about that-- and other drugs.
+
+00:35:52.770 --> 00:35:55.020 align:middle line:84%
+Indeed, drug overdose deaths
+are now the largest cause
+
+00:35:55.020 --> 00:35:59.190 align:middle line:84%
+of accidental death in the US,
+about 100,000 people a year.
+
+00:35:59.190 --> 00:36:01.770 align:middle line:90%
+Here's the tricky thing.
+
+00:36:01.770 --> 00:36:04.440 align:middle line:84%
+When are things
+externalities is not obvious.
+
+00:36:04.440 --> 00:36:08.700 align:middle line:90%
+Because remember the definition.
+
+00:36:08.700 --> 00:36:11.055 align:middle line:84%
+It's when my actions
+affect you, but I
+
+00:36:11.055 --> 00:36:12.180 align:middle line:90%
+don't bear the consequence.
+
+00:36:12.180 --> 00:36:14.000 align:middle line:90%
+Think about drunk driving.
+
+00:36:14.000 --> 00:36:16.850 align:middle line:84%
+I do bear the consequences
+of getting caught.
+
+00:36:16.850 --> 00:36:18.960 align:middle line:84%
+So is that really
+an externality?
+
+00:36:18.960 --> 00:36:20.930 align:middle line:90%
+Because I bear the consequences.
+
+00:36:20.930 --> 00:36:26.120 align:middle line:84%
+Or let's take the
+interesting case of smoking.
+
+00:36:26.120 --> 00:36:30.110 align:middle line:84%
+Imagine that someone
+sat by themselves
+
+00:36:30.110 --> 00:36:32.850 align:middle line:84%
+on a rock in a non-flammable
+part of the world
+
+00:36:32.850 --> 00:36:35.870 align:middle line:90%
+and smoked themselves to death.
+
+00:36:35.870 --> 00:36:38.600 align:middle line:84%
+Would there be
+externalities from that?
+
+00:36:38.600 --> 00:36:41.040 align:middle line:90%
+No.
+
+00:36:41.040 --> 00:36:48.410 align:middle line:84%
+Or imagine that I smoke
+and it does ultimately
+
+00:36:48.410 --> 00:36:53.090 align:middle line:84%
+raise my medical costs, but
+my insurers charge me more.
+
+00:36:53.090 --> 00:36:54.780 align:middle line:84%
+Indeed, for the first
+time in history,
+
+00:36:54.780 --> 00:36:56.697 align:middle line:84%
+the Affordable Care Act,
+which I'll talk about
+
+00:36:56.697 --> 00:36:59.000 align:middle line:84%
+in the last lecture, allowed
+insurers to charge smokers
+
+00:36:59.000 --> 00:37:00.770 align:middle line:90%
+more for their health insurance.
+
+00:37:00.770 --> 00:37:04.670 align:middle line:84%
+Well, if the amount I
+pay in extra premiums
+
+00:37:04.670 --> 00:37:06.720 align:middle line:84%
+is equal to the damage
+I'm doing by smoking,
+
+00:37:06.720 --> 00:37:08.095 align:middle line:84%
+then there's no
+more externality.
+
+00:37:08.095 --> 00:37:09.160 align:middle line:90%
+I've internalized it.
+
+00:37:09.160 --> 00:37:12.670 align:middle line:84%
+So externalities only arise
+when they're not internalized.
+
+00:37:12.670 --> 00:37:16.540 align:middle line:84%
+That's a very important
+feature to think about.
+
+00:37:16.540 --> 00:37:22.540 align:middle line:84%
+So the key is that people
+don't bear the costs.
+
+00:37:22.540 --> 00:37:26.198 align:middle line:84%
+Let's talk about
+secondhand smoke.
+
+00:37:26.198 --> 00:37:28.490 align:middle line:84%
+The way secondhand smoke
+works, I smoke, you all cough.
+
+00:37:28.490 --> 00:37:30.073 align:middle line:84%
+Let's imagine the
+way secondhand smoke
+
+00:37:30.073 --> 00:37:32.140 align:middle line:84%
+worked was I took my
+cigarette and stabbed you
+
+00:37:32.140 --> 00:37:32.955 align:middle line:90%
+in the arm with it.
+
+00:37:32.955 --> 00:37:36.730 align:middle line:90%
+
+
+00:37:36.730 --> 00:37:39.320 align:middle line:84%
+Let's imagine secondhand smoke
+worked by taking my cigarette
+
+00:37:39.320 --> 00:37:39.862 align:middle line:90%
+and stabbing.
+
+00:37:39.862 --> 00:37:42.160 align:middle line:84%
+That's the only way secondhand
+smoke could affect you.
+
+00:37:42.160 --> 00:37:44.320 align:middle line:90%
+Would that be an externality?
+
+00:37:44.320 --> 00:37:47.300 align:middle line:84%
+Maybe not, because
+you could punch me.
+
+00:37:47.300 --> 00:37:48.940 align:middle line:90%
+You could sue me.
+
+00:37:48.940 --> 00:37:53.440 align:middle line:84%
+You could make me bear the
+cost of that secondhand smoke.
+
+00:37:53.440 --> 00:37:55.250 align:middle line:84%
+Why is secondhand
+smoke an externality?
+
+00:37:55.250 --> 00:37:57.460 align:middle line:90%
+Because no one owns the air.
+
+00:37:57.460 --> 00:38:00.880 align:middle line:84%
+So you can't sue me for smoking
+in the air unless there's a law
+
+00:38:00.880 --> 00:38:02.050 align:middle line:90%
+that says I can't.
+
+00:38:02.050 --> 00:38:05.880 align:middle line:84%
+So externalities
+arise when there's not
+
+00:38:05.880 --> 00:38:07.560 align:middle line:84%
+an individual
+remediation that can
+
+00:38:07.560 --> 00:38:10.350 align:middle line:90%
+make the person bear the cost--
+
+00:38:10.350 --> 00:38:12.660 align:middle line:90%
+an important distinction.
+
+00:38:12.660 --> 00:38:16.180 align:middle line:84%
+When we think about
+consumption of sin goods,
+
+00:38:16.180 --> 00:38:17.850 align:middle line:84%
+the government
+has a wide variety
+
+00:38:17.850 --> 00:38:24.405 align:middle line:84%
+of tools it can try to use
+to address the externalities.
+
+00:38:24.405 --> 00:38:25.780 align:middle line:84%
+So what are the
+government tools?
+
+00:38:25.780 --> 00:38:27.870 align:middle line:90%
+One tool is information.
+
+00:38:27.870 --> 00:38:31.410 align:middle line:84%
+The government can
+tell people, hey, what
+
+00:38:31.410 --> 00:38:35.285 align:middle line:90%
+you're doing is really bad.
+
+00:38:35.285 --> 00:38:38.130 align:middle line:90%
+
+
+00:38:38.130 --> 00:38:42.240 align:middle line:84%
+Indeed, for smoking,
+information has
+
+00:38:42.240 --> 00:38:43.660 align:middle line:90%
+played a huge role in the US.
+
+00:38:43.660 --> 00:38:47.580 align:middle line:84%
+In the 1950s, half of
+all Americans smoked.
+
+00:38:47.580 --> 00:38:49.660 align:middle line:90%
+Half of all Americans smoked.
+
+00:38:49.660 --> 00:38:51.450 align:middle line:84%
+And of all education
+groups, smoking rate
+
+00:38:51.450 --> 00:38:54.840 align:middle line:84%
+was pretty equal across the
+entire distribution of income.
+
+00:38:54.840 --> 00:38:57.090 align:middle line:84%
+Then we started realizing
+smoking was bad for you.
+
+00:38:57.090 --> 00:38:59.700 align:middle line:84%
+In about 1980, smoking
+started to fall.
+
+00:38:59.700 --> 00:39:01.210 align:middle line:90%
+But here's what's fascinating.
+
+00:39:01.210 --> 00:39:03.650 align:middle line:84%
+It fell differently
+by education group.
+
+00:39:03.650 --> 00:39:05.510 align:middle line:84%
+Smoking among the
+highly educated
+
+00:39:05.510 --> 00:39:07.430 align:middle line:90%
+has virtually disappeared.
+
+00:39:07.430 --> 00:39:09.590 align:middle line:84%
+Smoking among the less
+educated continues
+
+00:39:09.590 --> 00:39:12.480 align:middle line:84%
+to be lower, but
+still consequential.
+
+00:39:12.480 --> 00:39:15.230 align:middle line:84%
+Still about 18% of
+Americans smoke.
+
+00:39:15.230 --> 00:39:17.058 align:middle line:84%
+The limitation of
+information only
+
+00:39:17.058 --> 00:39:19.100 align:middle line:84%
+works if people process
+it and use it and account
+
+00:39:19.100 --> 00:39:21.480 align:middle line:90%
+for it in their decisions.
+
+00:39:21.480 --> 00:39:27.770 align:middle line:84%
+So the information solution has
+created just more inequality
+
+00:39:27.770 --> 00:39:29.750 align:middle line:90%
+in who smokes in America.
+
+00:39:29.750 --> 00:39:31.520 align:middle line:90%
+So that's one solution.
+
+00:39:31.520 --> 00:39:34.880 align:middle line:90%
+The other solution is taxes.
+
+00:39:34.880 --> 00:39:39.830 align:middle line:84%
+We can basically try to
+get smokers to internalize
+
+00:39:39.830 --> 00:39:43.610 align:middle line:90%
+the externality by taxing them.
+
+00:39:43.610 --> 00:39:45.870 align:middle line:84%
+And now that only
+works, of course,
+
+00:39:45.870 --> 00:39:48.320 align:middle line:84%
+if people respond to
+taxes by smoking less.
+
+00:39:48.320 --> 00:39:49.770 align:middle line:90%
+And it turns out, they do.
+
+00:39:49.770 --> 00:39:52.100 align:middle line:84%
+It turns out people
+are somewhat price
+
+00:39:52.100 --> 00:39:54.000 align:middle line:90%
+sensitive to cigarette price.
+
+00:39:54.000 --> 00:39:56.630 align:middle line:84%
+The estimated elasticity
+is about minus 0.4--
+
+00:39:56.630 --> 00:39:59.520 align:middle line:84%
+that for every 10% you
+raise cigarette prices,
+
+00:39:59.520 --> 00:40:01.820 align:middle line:90%
+people smoke about 4% less.
+
+00:40:01.820 --> 00:40:04.620 align:middle line:84%
+So one way to address
+those are taxes.
+
+00:40:04.620 --> 00:40:06.980 align:middle line:84%
+Indeed, smoking's
+declined enormously.
+
+00:40:06.980 --> 00:40:09.480 align:middle line:84%
+It declined slowly starting in
+the 1980s due to information.
+
+00:40:09.480 --> 00:40:12.620 align:middle line:84%
+It picked up rapidly after
+2000 due to a massive increase
+
+00:40:12.620 --> 00:40:15.620 align:middle line:84%
+in taxes on cigarettes
+is a lot of what
+
+00:40:15.620 --> 00:40:20.400 align:middle line:84%
+drove the decline in smoking
+in the US from 50% to 18%.
+
+00:40:20.400 --> 00:40:21.830 align:middle line:90%
+And that's great.
+
+00:40:21.830 --> 00:40:24.482 align:middle line:84%
+But while that's an easy
+answer for cigarettes,
+
+00:40:24.482 --> 00:40:26.190 align:middle line:84%
+it's much harder for
+other externalities.
+
+00:40:26.190 --> 00:40:27.830 align:middle line:90%
+Take drinking.
+
+00:40:27.830 --> 00:40:30.840 align:middle line:84%
+The first couple of drinks
+might actually be good for you.
+
+00:40:30.840 --> 00:40:31.590 align:middle line:90%
+We don't know.
+
+00:40:31.590 --> 00:40:35.090 align:middle line:84%
+But certainly many,
+many people think--
+
+00:40:35.090 --> 00:40:37.312 align:middle line:84%
+every cigarette you
+smoke is bad for you.
+
+00:40:37.312 --> 00:40:38.770 align:middle line:84%
+There's no such
+thing as cigarettes
+
+00:40:38.770 --> 00:40:39.900 align:middle line:84%
+are good for you or
+a harmless cigarette.
+
+00:40:39.900 --> 00:40:40.858 align:middle line:90%
+Every cigarette is bad.
+
+00:40:40.858 --> 00:40:44.990 align:middle line:84%
+Whereas drinks, much of
+drinking is not harmful to you.
+
+00:40:44.990 --> 00:40:47.240 align:middle line:84%
+Indeed, if you look at the
+big source of externalities
+
+00:40:47.240 --> 00:40:51.830 align:middle line:84%
+of drinking, the biggest source
+of externality is drunk driving.
+
+00:40:51.830 --> 00:40:54.080 align:middle line:84%
+Well, most of us will drink
+successfully in our lives
+
+00:40:54.080 --> 00:40:55.520 align:middle line:90%
+without driving drunk.
+
+00:40:55.520 --> 00:40:58.520 align:middle line:84%
+So if I deal with
+alcohol by taxing it,
+
+00:40:58.520 --> 00:40:59.670 align:middle line:90%
+it's a little bit harder.
+
+00:40:59.670 --> 00:41:02.253 align:middle line:84%
+Because what I'm doing is I'm
+collecting a lot of the revenues
+
+00:41:02.253 --> 00:41:04.180 align:middle line:84%
+from people who won't
+cause the damage.
+
+00:41:04.180 --> 00:41:06.500 align:middle line:84%
+So that's a harder issue
+to deal with politically.
+
+00:41:06.500 --> 00:41:08.560 align:middle line:84%
+That's a little
+more challenging.
+
+00:41:08.560 --> 00:41:11.410 align:middle line:84%
+Think about the
+number one health
+
+00:41:11.410 --> 00:41:14.380 align:middle line:84%
+externality facing our
+society in the next century--
+
+00:41:14.380 --> 00:41:17.290 align:middle line:90%
+obesity.
+
+00:41:17.290 --> 00:41:20.590 align:middle line:84%
+One in every three babies
+born in America today
+
+00:41:20.590 --> 00:41:22.520 align:middle line:84%
+will have diabetes
+before they die--
+
+00:41:22.520 --> 00:41:26.030 align:middle line:84%
+one in three-- because
+of the obesity crisis.
+
+00:41:26.030 --> 00:41:29.590 align:middle line:84%
+More than 35% of
+Americans are obese.
+
+00:41:29.590 --> 00:41:31.700 align:middle line:90%
+Once again, huge inequality.
+
+00:41:31.700 --> 00:41:33.760 align:middle line:84%
+I don't think I've taught
+an obese student at MIT
+
+00:41:33.760 --> 00:41:36.320 align:middle line:90%
+in 10 years.
+
+00:41:36.320 --> 00:41:39.560 align:middle line:84%
+But 35% of people your age
+or 30% of people your age
+
+00:41:39.560 --> 00:41:40.900 align:middle line:90%
+are obese.
+
+00:41:40.900 --> 00:41:45.470 align:middle line:84%
+So there's a huge amount
+of inequality in that.
+
+00:41:45.470 --> 00:41:47.812 align:middle line:84%
+The trick is, addressing that
+through taxation is hard.
+
+00:41:47.812 --> 00:41:50.270 align:middle line:84%
+Because we all know eating is
+actually pretty good for you.
+
+00:41:50.270 --> 00:41:51.850 align:middle line:90%
+You got to eat.
+
+00:41:51.850 --> 00:41:55.780 align:middle line:84%
+So addressing obesity through
+taxation is really hard.
+
+00:41:55.780 --> 00:41:57.633 align:middle line:90%
+We can't just tax food.
+
+00:41:57.633 --> 00:41:59.300 align:middle line:84%
+That's going to really
+hurt poor people.
+
+00:41:59.300 --> 00:42:01.350 align:middle line:84%
+So that becomes a place
+where it's even harder
+
+00:42:01.350 --> 00:42:02.517 align:middle line:90%
+to address through taxation.
+
+00:42:02.517 --> 00:42:04.860 align:middle line:90%
+
+
+00:42:04.860 --> 00:42:09.306 align:middle line:84%
+A third solution we
+can do is penalties--
+
+00:42:09.306 --> 00:42:12.060 align:middle line:90%
+
+
+00:42:12.060 --> 00:42:15.220 align:middle line:84%
+for example, losing your
+license if you drive drunk.
+
+00:42:15.220 --> 00:42:17.220 align:middle line:84%
+That's great because that
+targets the people who
+
+00:42:17.220 --> 00:42:19.110 align:middle line:90%
+are causing the externality.
+
+00:42:19.110 --> 00:42:21.910 align:middle line:84%
+If you guys drink a
+little and you're fine,
+
+00:42:21.910 --> 00:42:23.530 align:middle line:84%
+you're not causing
+the externality.
+
+00:42:23.530 --> 00:42:27.660 align:middle line:84%
+So this targets the person
+causing the externality.
+
+00:42:27.660 --> 00:42:29.970 align:middle line:84%
+The problem is,
+it doesn't really
+
+00:42:29.970 --> 00:42:33.930 align:middle line:84%
+help if penalties
+changing behavior
+
+00:42:33.930 --> 00:42:37.823 align:middle line:84%
+relies on me making a rational
+decision to say, wow, I better
+
+00:42:37.823 --> 00:42:39.490 align:middle line:84%
+not drunk drive because
+I'll get caught.
+
+00:42:39.490 --> 00:42:41.032 align:middle line:84%
+When you're drunk,
+you're not exactly
+
+00:42:41.032 --> 00:42:43.163 align:middle line:90%
+making rational decisions.
+
+00:42:43.163 --> 00:42:44.580 align:middle line:84%
+The problem with
+penalties is they
+
+00:42:44.580 --> 00:42:50.010 align:middle line:84%
+don't work if the sin good
+itself is causing irrationality.
+
+00:42:50.010 --> 00:42:52.870 align:middle line:84%
+A tax works because you just
+don't buy it in the first place.
+
+00:42:52.870 --> 00:42:54.340 align:middle line:84%
+You say, wow, I
+can't afford that.
+
+00:42:54.340 --> 00:42:56.613 align:middle line:84%
+A penalty doesn't work
+because it involves forward
+
+00:42:56.613 --> 00:42:58.530 align:middle line:84%
+thinking of the type
+that might not being done
+
+00:42:58.530 --> 00:42:59.770 align:middle line:90%
+while consuming these goods.
+
+00:42:59.770 --> 00:43:02.690 align:middle line:90%
+
+
+00:43:02.690 --> 00:43:06.446 align:middle line:90%
+Finally, we have illegality.
+
+00:43:06.446 --> 00:43:11.840 align:middle line:90%
+
+
+00:43:11.840 --> 00:43:14.100 align:middle line:84%
+Illegality-- we could just
+say, look, it's illegal.
+
+00:43:14.100 --> 00:43:16.910 align:middle line:84%
+And that's, in fact, what we do
+with hard drugs in this country,
+
+00:43:16.910 --> 00:43:19.850 align:middle line:84%
+and in most states
+still with marijuana.
+
+00:43:19.850 --> 00:43:21.330 align:middle line:90%
+We make it illegal.
+
+00:43:21.330 --> 00:43:25.350 align:middle line:84%
+We say, look, there's these
+externalities, consume it.
+
+00:43:25.350 --> 00:43:30.290 align:middle line:84%
+The problem with that is that
+is almost certainly not optimal.
+
+00:43:30.290 --> 00:43:35.220 align:middle line:84%
+Because remember, even
+if there's externalities,
+
+00:43:35.220 --> 00:43:39.500 align:middle line:84%
+unless those externalities
+are enormous or infinite,
+
+00:43:39.500 --> 00:43:43.940 align:middle line:84%
+some people still derive
+benefits above the social cost.
+
+00:43:43.940 --> 00:43:46.160 align:middle line:84%
+Some people-- still,
+right now-- say
+
+00:43:46.160 --> 00:43:48.120 align:middle line:84%
+cigarette taxes are
+close to optimal.
+
+00:43:48.120 --> 00:43:49.530 align:middle line:84%
+But people still
+choose to smoke.
+
+00:43:49.530 --> 00:43:51.120 align:middle line:84%
+Does that mean we
+should ban smoking?
+
+00:43:51.120 --> 00:43:52.330 align:middle line:90%
+Not necessarily.
+
+00:43:52.330 --> 00:43:54.080 align:middle line:84%
+It might mean that
+they just enjoy smoking
+
+00:43:54.080 --> 00:43:58.580 align:middle line:84%
+so much they're willing to
+pay $8 a pack for cigarettes.
+
+00:43:58.580 --> 00:44:01.010 align:middle line:84%
+So basically the
+question is whether you
+
+00:44:01.010 --> 00:44:05.330 align:middle line:84%
+should ban an activity is
+going to depend very much
+
+00:44:05.330 --> 00:44:09.620 align:middle line:84%
+on whether you think the
+externality is so large that it
+
+00:44:09.620 --> 00:44:13.130 align:middle line:84%
+overcomes any possible
+benefit of consuming the good.
+
+00:44:13.130 --> 00:44:14.927 align:middle line:84%
+That's exactly the
+debate we're having--
+
+00:44:14.927 --> 00:44:16.260 align:middle line:90%
+oh, and there's one other thing.
+
+00:44:16.260 --> 00:44:19.920 align:middle line:84%
+There's another wrinkle, which
+is, if you think about it,
+
+00:44:19.920 --> 00:44:24.140 align:middle line:84%
+what is the largest source of
+externalities for illegal drugs?
+
+00:44:24.140 --> 00:44:26.360 align:middle line:84%
+The crime associated with
+obtaining and distributing
+
+00:44:26.360 --> 00:44:30.110 align:middle line:84%
+those drugs, which would not
+happen if they were legal.
+
+00:44:30.110 --> 00:44:35.940 align:middle line:84%
+So not only might the
+externalities not be infinite,
+
+00:44:35.940 --> 00:44:37.610 align:middle line:84%
+actually making
+the goods illegal
+
+00:44:37.610 --> 00:44:41.900 align:middle line:84%
+creates externalities in a way
+that taxing them would not.
+
+00:44:41.900 --> 00:44:44.930 align:middle line:84%
+And this is the argument for
+why many people supported
+
+00:44:44.930 --> 00:44:47.180 align:middle line:90%
+legalization of marijuana.
+
+00:44:47.180 --> 00:44:49.370 align:middle line:84%
+Because basically the
+argument was, look,
+
+00:44:49.370 --> 00:44:51.030 align:middle line:84%
+there's externalities
+of marijuana.
+
+00:44:51.030 --> 00:44:52.830 align:middle line:84%
+People driving high
+still kill people.
+
+00:44:52.830 --> 00:44:54.480 align:middle line:84%
+It's less bad than
+drunk driving.
+
+00:44:54.480 --> 00:44:56.410 align:middle line:84%
+There's still some
+externalities,
+
+00:44:56.410 --> 00:44:59.560 align:middle line:84%
+but they are not large
+enough to rule out
+
+00:44:59.560 --> 00:45:02.350 align:middle line:84%
+the benefits some people get
+from consuming marijuana.
+
+00:45:02.350 --> 00:45:04.390 align:middle line:84%
+And we're creating
+new externalities
+
+00:45:04.390 --> 00:45:05.422 align:middle line:90%
+by making it illegal--
+
+00:45:05.422 --> 00:45:07.630 align:middle line:84%
+all the money we're spending
+on police, all the money
+
+00:45:07.630 --> 00:45:09.297 align:middle line:84%
+we spend on jails,
+all the damage that's
+
+00:45:09.297 --> 00:45:11.270 align:middle line:90%
+done by enforcing those laws.
+
+00:45:11.270 --> 00:45:14.828 align:middle line:84%
+And that was the argument
+for making marijuana legal.
+
+00:45:14.828 --> 00:45:16.870 align:middle line:84%
+And that's the argument
+that's won in some states
+
+00:45:16.870 --> 00:45:18.200 align:middle line:90%
+and not won in others.
+
+00:45:18.200 --> 00:45:19.840 align:middle line:84%
+You have to ask
+yourself, why does
+
+00:45:19.840 --> 00:45:24.910 align:middle line:84%
+[INAUDIBLE] apply to marijuana
+and not cocaine or heroin?
+
+00:45:24.910 --> 00:45:29.270 align:middle line:84%
+Well, if you really want to
+have a coherent argument,
+
+00:45:29.270 --> 00:45:33.790 align:middle line:84%
+you've got to argue that the
+externalities from cocaine
+
+00:45:33.790 --> 00:45:38.830 align:middle line:84%
+or heroin are so much
+larger than marijuana
+
+00:45:38.830 --> 00:45:41.110 align:middle line:84%
+that we should allow marijuana
+to be legal and cocaine
+
+00:45:41.110 --> 00:45:42.740 align:middle line:90%
+and heroin to not be legal.
+
+00:45:42.740 --> 00:45:45.880 align:middle line:90%
+And in fact, you'd be wrong.
+
+00:45:45.880 --> 00:45:48.460 align:middle line:84%
+In fact, the externalities
+from these goods
+
+00:45:48.460 --> 00:45:49.970 align:middle line:84%
+largely arrive from
+the illegality.
+
+00:45:49.970 --> 00:45:52.840 align:middle line:84%
+And that is why most economists
+think all drugs should be legal.
+
+00:45:52.840 --> 00:45:55.860 align:middle line:84%
+Not most economists, many
+economists think all drugs
+
+00:45:55.860 --> 00:45:59.880 align:middle line:84%
+should be legal but taxed, that
+we should follow the model that
+
+00:45:59.880 --> 00:46:02.580 align:middle line:90%
+we showed in figure 24-4.
+
+00:46:02.580 --> 00:46:04.140 align:middle line:84%
+We should have
+corrective taxation
+
+00:46:04.140 --> 00:46:06.840 align:middle line:84%
+account for the externality
+and not ban the good.
+
+00:46:06.840 --> 00:46:11.430 align:middle line:84%
+Now, I hope that discussion
+made you a little uncomfortable,
+
+00:46:11.430 --> 00:46:12.910 align:middle line:90%
+as it does me.
+
+00:46:12.910 --> 00:46:15.450 align:middle line:84%
+And the reason it
+made you uncomfortable
+
+00:46:15.450 --> 00:46:18.840 align:middle line:84%
+is because the
+framework we're using
+
+00:46:18.840 --> 00:46:22.365 align:middle line:84%
+embraces key
+assumptions that have
+
+00:46:22.365 --> 00:46:25.050 align:middle line:84%
+been unstated this whole
+semester, assumptions
+
+00:46:25.050 --> 00:46:27.880 align:middle line:90%
+like rationality.
+
+00:46:27.880 --> 00:46:29.640 align:middle line:84%
+What we're going
+to do next time is
+
+00:46:29.640 --> 00:46:32.260 align:middle line:84%
+ask how everything changes when
+we question those assumptions.
+
+00:46:32.260 --> 00:46:34.800 align:middle line:84%
+And we're talking about
+behavioral economics.
+
+00:46:34.800 --> 00:46:37.150 align:middle line:84%
+But I wanted to leave you
+with this to remember,
+
+00:46:37.150 --> 00:46:39.600 align:middle line:84%
+absent behavioral economics--
+which we'll talk about next
+
+00:46:39.600 --> 00:46:40.330 align:middle line:90%
+time--
+
+00:46:40.330 --> 00:46:41.790 align:middle line:84%
+it's really hard
+to justify making
+
+00:46:41.790 --> 00:46:45.720 align:middle line:84%
+something illegal on something
+like externality grounds alone.
+
+00:46:45.720 --> 00:46:47.290 align:middle line:90%
+All right, let's stop there.
+
+00:46:47.290 --> 00:46:50.570 align:middle line:84%
+We'll come back next time to
+talk about behavioral economics.
+
+00:46:50.570 --> 00:46:54.000 align:middle line:90%

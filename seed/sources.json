@@ -34,6 +34,90 @@
       "licence": "CC BY-NC-SA 4.0",
       "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/",
       "youtube_playlist_id": "PLUl4u3cNGP63pfpS1gV5P9tDxxL_e4W8O"
+    },
+    {
+      "key": "cs50sql",
+      "name": "CS50's Introduction to Databases with SQL",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://cs50.harvard.edu/sql/",
+      "youtube_playlist_id": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+    },
+    {
+      "key": "mit-6-006",
+      "name": "MIT OpenCourseWare 6.006 Introduction to Algorithms",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "youtube_playlist_id": "PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY"
+    },
+    {
+      "key": "mit-18-650",
+      "name": "MIT OpenCourseWare 18.650 Statistics for Applications",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/",
+      "youtube_playlist_id": "PLUl4u3cNGP60uVBMaoNERc6knT_MgPKS0"
+    },
+    {
+      "key": "mit-14-01",
+      "name": "MIT OpenCourseWare 14.01 Principles of Microeconomics (Economics)",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+      "youtube_playlist_id": "PLUl4u3cNGP60V7HxLYRaJMbFzP77bzEjb"
+    },
+    {
+      "key": "mit-7-016",
+      "name": "MIT OpenCourseWare 7.016 Introductory Biology",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+      "youtube_playlist_id": "PLUl4u3cNGP63LmSVIVzy584-ZbjbJ-Y63"
+    },
+    {
+      "key": "mit-9-00sc",
+      "name": "MIT OpenCourseWare 9.00SC Introduction to Psychology",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+      "youtube_playlist_id": "PL44ABC9278E2EE706"
+    },
+    {
+      "key": "yale-psyc-110",
+      "name": "Open Yale Courses: Introduction to Psychology",
+      "licence": "CC BY-NC-SA 3.0",
+      "url": "https://oyc.yale.edu/introduction-psychology/psyc-110",
+      "youtube_playlist_id": "PL6A08EB4EEFF3E91F"
+    },
+    {
+      "key": "yale-econ-159",
+      "name": "Open Yale Courses: Game Theory (Economics)",
+      "licence": "CC BY-NC-SA 3.0",
+      "url": "https://oyc.yale.edu/economics/econ-159",
+      "youtube_playlist_id": "PL6EF60E1027E1A10B"
+    },
+    {
+      "key": "yale-econ-251",
+      "name": "Open Yale Courses: Financial Theory (Economics and Finance)",
+      "licence": "CC BY-NC-SA 3.0",
+      "url": "https://oyc.yale.edu/economics/econ-251",
+      "youtube_playlist_id": "PLEDC55106E0BA18FC"
+    },
+    {
+      "key": "yale-eeb-122",
+      "name": "Open Yale Courses: Evolution, Ecology and Behavior (Biology)",
+      "licence": "CC BY-NC-SA 3.0",
+      "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122",
+      "youtube_playlist_id": "PL6299F3195349CCDA"
+    },
+    {
+      "key": "stanford-cs229",
+      "name": "Stanford Engineering Everywhere: CS229 Machine Learning",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://see.stanford.edu/Course/CS229",
+      "youtube_playlist_id": "PLA89DCFA6ADACE599"
+    },
+    {
+      "key": "stanford-cs106a",
+      "name": "Stanford Engineering Everywhere: CS106A Programming Methodology",
+      "licence": "CC BY-NC-SA 4.0",
+      "url": "https://see.stanford.edu/Course/CS106A",
+      "youtube_playlist_id": "PL84A56BC7F4A1F852"
     }
   ],
   "videos": []

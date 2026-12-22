@@ -1,0 +1,4099 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.485 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.485 --> 00:00:04.473 align:middle line:90%
+[RUSTLING]
+
+00:00:04.473 --> 00:00:07.455 align:middle line:90%
+[CLICKING]
+
+00:00:07.455 --> 00:00:11.290 align:middle line:90%
+
+
+00:00:11.290 --> 00:00:13.590 align:middle line:84%
+JONATHAN GRUBER:
+All right, today,
+
+00:00:13.590 --> 00:00:17.000 align:middle line:84%
+we are going to
+move on to really
+
+00:00:17.000 --> 00:00:19.770 align:middle line:84%
+we'll start the second
+half of the course.
+
+00:00:19.770 --> 00:00:22.760 align:middle line:84%
+The first half of the course
+was about, essentially,
+
+00:00:22.760 --> 00:00:26.330 align:middle line:84%
+following up on lecture 1 and
+deriving demand and supply
+
+00:00:26.330 --> 00:00:27.150 align:middle line:90%
+curves.
+
+00:00:27.150 --> 00:00:32.420 align:middle line:84%
+So you now know, and have
+been painfully tested on,
+
+00:00:32.420 --> 00:00:34.580 align:middle line:84%
+how you can come up with
+demand and supply curves,
+
+00:00:34.580 --> 00:00:38.180 align:middle line:84%
+on how you can take the
+primitives of consumer
+
+00:00:38.180 --> 00:00:41.960 align:middle line:84%
+preferences and the primitives
+of production functions
+
+00:00:41.960 --> 00:00:44.690 align:middle line:84%
+and come up with demand
+and supply curves,
+
+00:00:44.690 --> 00:00:48.410 align:middle line:84%
+how you can use those to draw a
+positive, as well as normative
+
+00:00:48.410 --> 00:00:51.350 align:middle line:84%
+conclusions about
+welfare, and how
+
+00:00:51.350 --> 00:00:53.670 align:middle line:84%
+that works with different
+kinds of market structure,
+
+00:00:53.670 --> 00:00:57.030 align:middle line:84%
+be it perfect competition,
+monopoly, or oligopoly.
+
+00:00:57.030 --> 00:01:01.660 align:middle line:84%
+And that is the basics of
+consumer and producer theory.
+
+00:01:01.660 --> 00:01:05.500 align:middle line:84%
+The second half of the
+course is essentially
+
+00:01:05.500 --> 00:01:09.250 align:middle line:84%
+applications of that
+model to various questions
+
+00:01:09.250 --> 00:01:11.560 align:middle line:84%
+that you might have
+raised as we were
+
+00:01:11.560 --> 00:01:13.370 align:middle line:90%
+thinking through the basics.
+
+00:01:13.370 --> 00:01:16.280 align:middle line:84%
+So for example, the
+next two lectures,
+
+00:01:16.280 --> 00:01:21.710 align:middle line:84%
+three lectures will be about
+factor demand, factor markets.
+
+00:01:21.710 --> 00:01:24.460 align:middle line:84%
+And in particular,
+we're not just
+
+00:01:24.460 --> 00:01:27.250 align:middle line:84%
+going to take w and
+r as given but ask
+
+00:01:27.250 --> 00:01:29.720 align:middle line:90%
+where do w and r come from?
+
+00:01:29.720 --> 00:01:33.010 align:middle line:84%
+Where does the wage rate and
+the rate of return on capital
+
+00:01:33.010 --> 00:01:34.520 align:middle line:90%
+actually come from?
+
+00:01:34.520 --> 00:01:35.980 align:middle line:90%
+We just took those as constants.
+
+00:01:35.980 --> 00:01:37.400 align:middle line:90%
+So we did producer theory.
+
+00:01:37.400 --> 00:01:39.170 align:middle line:90%
+I just gave them to you.
+
+00:01:39.170 --> 00:01:41.140 align:middle line:84%
+But now we're going
+to actually derive
+
+00:01:41.140 --> 00:01:45.020 align:middle line:84%
+where do we actually get the
+wage rate and the interest rate.
+
+00:01:45.020 --> 00:01:47.650 align:middle line:84%
+So we're going to go back,
+once again, to the basic model
+
+00:01:47.650 --> 00:01:49.570 align:middle line:90%
+but dive more deeply.
+
+00:01:49.570 --> 00:01:52.840 align:middle line:84%
+And in doing so, we're
+going to get introduced
+
+00:01:52.840 --> 00:01:55.010 align:middle line:90%
+to two new fields of economics.
+
+00:01:55.010 --> 00:01:57.880 align:middle line:84%
+One is the field of
+labor economics, which
+
+00:01:57.880 --> 00:02:01.100 align:middle line:84%
+is the study of labor
+markets, and one
+
+00:02:01.100 --> 00:02:04.858 align:middle line:84%
+is finance, which is the
+study of capital markets.
+
+00:02:04.858 --> 00:02:06.650 align:middle line:84%
+So we'll learn about
+two exciting new areas
+
+00:02:06.650 --> 00:02:12.110 align:middle line:84%
+of economics in the context of
+understanding factor markets.
+
+00:02:12.110 --> 00:02:15.560 align:middle line:84%
+So we're going to start by
+talking-- by factors, once
+
+00:02:15.560 --> 00:02:17.160 align:middle line:84%
+again, we mean
+capital and labor.
+
+00:02:17.160 --> 00:02:18.618 align:middle line:84%
+Obviously, in the
+real world, there
+
+00:02:18.618 --> 00:02:20.160 align:middle line:90%
+are many factors of production.
+
+00:02:20.160 --> 00:02:21.990 align:middle line:84%
+We're going to
+simplify them into two,
+
+00:02:21.990 --> 00:02:25.760 align:middle line:84%
+as we've been doing so far,
+which is capital and labor.
+
+00:02:25.760 --> 00:02:31.560 align:middle line:84%
+The basic theory of factor
+demand applies to both.
+
+00:02:31.560 --> 00:02:33.740 align:middle line:84%
+So I'm going to teach
+factor demand independently
+
+00:02:33.740 --> 00:02:35.210 align:middle line:90%
+of capital and labor.
+
+00:02:35.210 --> 00:02:38.870 align:middle line:84%
+Then I'm going to come back
+and teach labor supply and then
+
+00:02:38.870 --> 00:02:40.260 align:middle line:90%
+capital supply.
+
+00:02:40.260 --> 00:02:43.080 align:middle line:84%
+So factor demand, so demand
+for both labor and capital,
+
+00:02:43.080 --> 00:02:44.160 align:middle line:90%
+it's the same model.
+
+00:02:44.160 --> 00:02:45.680 align:middle line:84%
+But labor supply
+and capital supply
+
+00:02:45.680 --> 00:02:48.260 align:middle line:84%
+are different models, so
+I'll teach them separately.
+
+00:02:48.260 --> 00:02:52.040 align:middle line:84%
+So where does factor
+demand come from?
+
+00:02:52.040 --> 00:02:54.570 align:middle line:84%
+Well, let's start
+with labor demand,
+
+00:02:54.570 --> 00:02:56.810 align:middle line:84%
+although capital demand
+would be symmetric.
+
+00:02:56.810 --> 00:02:58.820 align:middle line:90%
+Let's start with labor demand.
+
+00:02:58.820 --> 00:03:02.680 align:middle line:84%
+And let's ask for
+a firm deciding
+
+00:03:02.680 --> 00:03:06.320 align:middle line:84%
+whether to employ the
+marginal unit of labor,
+
+00:03:06.320 --> 00:03:09.670 align:middle line:84%
+they have to consider the
+costs and the benefits
+
+00:03:09.670 --> 00:03:12.610 align:middle line:90%
+of that marginal unit of labor.
+
+00:03:12.610 --> 00:03:16.610 align:middle line:84%
+So what is the cost of a
+marginal unit of labor?
+
+00:03:16.610 --> 00:03:18.650 align:middle line:84%
+Well, the cost of
+marginal labor,
+
+00:03:18.650 --> 00:03:24.040 align:middle line:84%
+the marginal cost of a
+unit of labor, is the wage.
+
+00:03:24.040 --> 00:03:27.340 align:middle line:84%
+That's what it costs you to
+have the marginal unit of labor.
+
+00:03:27.340 --> 00:03:29.840 align:middle line:84%
+OK, you want to hire
+one more hour of labor,
+
+00:03:29.840 --> 00:03:32.710 align:middle line:84%
+you've got to pay the
+wage for that hour.
+
+00:03:32.710 --> 00:03:35.650 align:middle line:90%
+What's the marginal benefit?
+
+00:03:35.650 --> 00:03:38.270 align:middle line:84%
+Well, the marginal benefit
+has two components.
+
+00:03:38.270 --> 00:03:41.140 align:middle line:84%
+First of all, the
+marginal benefit
+
+00:03:41.140 --> 00:03:46.120 align:middle line:84%
+depends on the marginal
+product of labor.
+
+00:03:46.120 --> 00:03:49.900 align:middle line:84%
+If you hire one more unit of
+labor, how many more goods
+
+00:03:49.900 --> 00:03:52.270 align:middle line:90%
+will you produce?
+
+00:03:52.270 --> 00:03:55.512 align:middle line:84%
+So the cost is the
+wage, the benefit
+
+00:03:55.512 --> 00:03:56.720 align:middle line:90%
+to marginal product of labor.
+
+00:03:56.720 --> 00:03:59.220 align:middle line:90%
+We can't stop there.
+
+00:03:59.220 --> 00:04:02.200 align:middle line:84%
+Because firms don't care
+about units of goods.
+
+00:04:02.200 --> 00:04:05.130 align:middle line:90%
+Firms care about revenue.
+
+00:04:05.130 --> 00:04:09.000 align:middle line:84%
+So the marginal benefit of
+hiring another unit of labor,
+
+00:04:09.000 --> 00:04:13.890 align:middle line:84%
+is the product of the
+marginal product of labor
+
+00:04:13.890 --> 00:04:18.930 align:middle line:84%
+times the marginal revenue
+of one more unit of good.
+
+00:04:18.930 --> 00:04:22.800 align:middle line:84%
+So if I hire one
+more unit of labor,
+
+00:04:22.800 --> 00:04:26.160 align:middle line:84%
+I get one more unit of
+output, and then that output
+
+00:04:26.160 --> 00:04:28.290 align:middle line:90%
+itself has a marginal revenue.
+
+00:04:28.290 --> 00:04:29.890 align:middle line:84%
+So think about it
+this simple case,
+
+00:04:29.890 --> 00:04:32.290 align:middle line:84%
+think about this in a
+perfectly competitive market.
+
+00:04:32.290 --> 00:04:34.300 align:middle line:84%
+In a perfectly
+competitive market,
+
+00:04:34.300 --> 00:04:35.910 align:middle line:84%
+then the marginal
+benefit of labor
+
+00:04:35.910 --> 00:04:39.780 align:middle line:84%
+is marginal product of
+labor times the price.
+
+00:04:39.780 --> 00:04:42.430 align:middle line:84%
+So what's another
+unit of labor worth?
+
+00:04:42.430 --> 00:04:45.060 align:middle line:84%
+It's worth how much that
+worker can produce times
+
+00:04:45.060 --> 00:04:47.370 align:middle line:90%
+how much I could sell it for.
+
+00:04:47.370 --> 00:04:52.050 align:middle line:84%
+So in a perfectly
+competitive market,
+
+00:04:52.050 --> 00:04:54.780 align:middle line:84%
+the marginal benefit
+equals the marginal product
+
+00:04:54.780 --> 00:04:57.130 align:middle line:90%
+of labor times price.
+
+00:04:57.130 --> 00:05:00.140 align:middle line:84%
+So essentially what this says
+for the competitive market,
+
+00:05:00.140 --> 00:05:02.960 align:middle line:84%
+if you set marginal benefits
+equal to marginal costs,
+
+00:05:02.960 --> 00:05:07.930 align:middle line:84%
+you want to set the marginal
+product of labor times the price
+
+00:05:07.930 --> 00:05:10.090 align:middle line:90%
+equal to the wage.
+
+00:05:10.090 --> 00:05:13.240 align:middle line:84%
+And that's how you decide
+how many workers to hire.
+
+00:05:13.240 --> 00:05:17.980 align:middle line:84%
+You basically hire workers
+until their benefits, which
+
+00:05:17.980 --> 00:05:21.100 align:middle line:84%
+is the value of
+what they produce,
+
+00:05:21.100 --> 00:05:24.850 align:middle line:84%
+equals their cost,
+which is their wage.
+
+00:05:24.850 --> 00:05:27.430 align:middle line:84%
+Once again, pretty
+straightforward
+
+00:05:27.430 --> 00:05:29.270 align:middle line:90%
+when you think about it.
+
+00:05:29.270 --> 00:05:31.810 align:middle line:84%
+So basically, the
+value of a worker
+
+00:05:31.810 --> 00:05:34.605 align:middle line:84%
+is determined by how
+productive that worker is
+
+00:05:34.605 --> 00:05:38.690 align:middle line:84%
+or how many units she can make,
+times what those units sell for.
+
+00:05:38.690 --> 00:05:42.190 align:middle line:84%
+Another hour of labor
+making computer chips,
+
+00:05:42.190 --> 00:05:45.250 align:middle line:84%
+is more valuable than an hour
+of labor making potato chips.
+
+00:05:45.250 --> 00:05:49.430 align:middle line:84%
+Because computer chips sell
+for more than potato chips OK.
+
+00:05:49.430 --> 00:05:52.030 align:middle line:84%
+So basically, the
+labor you produce
+
+00:05:52.030 --> 00:05:54.820 align:middle line:84%
+is more valuable if the goods
+sell for a higher price.
+
+00:05:54.820 --> 00:05:56.540 align:middle line:84%
+A great way to
+illustrate this, and I'm
+
+00:05:56.540 --> 00:06:00.350 align:middle line:84%
+sorry for my
+pro-sports bias here,
+
+00:06:00.350 --> 00:06:04.220 align:middle line:84%
+is to think about
+basketball players.
+
+00:06:04.220 --> 00:06:08.270 align:middle line:84%
+Think about the National
+Basketball Association
+
+00:06:08.270 --> 00:06:13.550 align:middle line:84%
+as a set of firms that are
+trying to deliver the best
+
+00:06:13.550 --> 00:06:14.430 align:middle line:90%
+basketball products.
+
+00:06:14.430 --> 00:06:18.020 align:middle line:84%
+So you're a firm, you're
+a team in the NBA,
+
+00:06:18.020 --> 00:06:23.570 align:middle line:84%
+and you are trying to figure
+out how to set your payroll
+
+00:06:23.570 --> 00:06:25.050 align:middle line:90%
+to maximize profits.
+
+00:06:25.050 --> 00:06:27.900 align:middle line:84%
+You're trying to decide
+who to hire on your team.
+
+00:06:27.900 --> 00:06:29.660 align:middle line:90%
+You have 12 slots.
+
+00:06:29.660 --> 00:06:32.240 align:middle line:84%
+You're trying to decide
+who in those 12 slots
+
+00:06:32.240 --> 00:06:35.043 align:middle line:84%
+you want to hire to
+maximize your profits.
+
+00:06:35.043 --> 00:06:37.706 align:middle line:90%
+
+
+00:06:37.706 --> 00:06:40.550 align:middle line:84%
+So what you really
+want, is you want
+
+00:06:40.550 --> 00:06:43.190 align:middle line:84%
+to ask, well, what's
+the marginal product
+
+00:06:43.190 --> 00:06:47.190 align:middle line:84%
+of the next player times
+the value of that product?
+
+00:06:47.190 --> 00:06:49.970 align:middle line:84%
+Well, the marginal product is
+the number of wins they produce.
+
+00:06:49.970 --> 00:06:55.870 align:middle line:84%
+So you want to ask how many wins
+will a player add to my team?
+
+00:06:55.870 --> 00:06:58.330 align:middle line:84%
+And the value is
+how much more money
+
+00:06:58.330 --> 00:07:02.300 align:middle line:90%
+I'll make per win they add, OK.
+
+00:07:02.300 --> 00:07:04.630 align:middle line:84%
+The worst basketball teams
+do not make as much money
+
+00:07:04.630 --> 00:07:07.000 align:middle line:90%
+as the best basketball teams.
+
+00:07:07.000 --> 00:07:11.050 align:middle line:84%
+So basically, by
+hiring a player,
+
+00:07:11.050 --> 00:07:14.080 align:middle line:84%
+I'm asking how much
+that player increase
+
+00:07:14.080 --> 00:07:16.450 align:middle line:84%
+my wins, that's their
+marginal product,
+
+00:07:16.450 --> 00:07:18.140 align:middle line:90%
+and what's the value of a win?
+
+00:07:18.140 --> 00:07:20.140 align:middle line:84%
+The price, effectively,
+is how much profit
+
+00:07:20.140 --> 00:07:22.420 align:middle line:90%
+I'll make per additional win.
+
+00:07:22.420 --> 00:07:25.420 align:middle line:84%
+And that's the marginal product
+of an additional basketball
+
+00:07:25.420 --> 00:07:26.980 align:middle line:90%
+player.
+
+00:07:26.980 --> 00:07:33.110 align:middle line:84%
+So for example, LeBron James
+makes about $32 million a year.
+
+00:07:33.110 --> 00:07:36.160 align:middle line:84%
+LeBron James is not
+actually the best player
+
+00:07:36.160 --> 00:07:38.350 align:middle line:84%
+right now but over the
+last 20 years, the best
+
+00:07:38.350 --> 00:07:41.090 align:middle line:84%
+player in basketball, some
+would argue the best ever.
+
+00:07:41.090 --> 00:07:43.810 align:middle line:84%
+He makes about $32
+million a year.
+
+00:07:43.810 --> 00:07:49.220 align:middle line:84%
+It's a lot of money because his
+marginal product is enormous.
+
+00:07:49.220 --> 00:07:51.820 align:middle line:84%
+He's a great player,
+and the additional wins
+
+00:07:51.820 --> 00:07:54.010 align:middle line:84%
+are valuable in terms of
+additional advertising,
+
+00:07:54.010 --> 00:07:56.730 align:middle line:90%
+attendance, et cetera.
+
+00:07:56.730 --> 00:07:58.580 align:middle line:84%
+Now, other players
+don't make as much.
+
+00:07:58.580 --> 00:08:00.413 align:middle line:84%
+How many of you have
+heard of Nate Robinson?
+
+00:08:00.413 --> 00:08:03.570 align:middle line:90%
+
+
+00:08:03.570 --> 00:08:05.950 align:middle line:90%
+OK, good, I always like to see--
+
+00:08:05.950 --> 00:08:07.570 align:middle line:90%
+OK, mostly gender biased.
+
+00:08:07.570 --> 00:08:09.070 align:middle line:90%
+I saw one woman shake her head.
+
+00:08:09.070 --> 00:08:10.150 align:middle line:90%
+Hopefully, there's more.
+
+00:08:10.150 --> 00:08:12.790 align:middle line:84%
+OK, sorry, sorry for the
+gender-biased example.
+
+00:08:12.790 --> 00:08:15.720 align:middle line:84%
+But Nate Robinson is one of the
+shortest players in NBA history,
+
+00:08:15.720 --> 00:08:19.680 align:middle line:84%
+who's 5' 9", shorter than me, in
+a world where the typical player
+
+00:08:19.680 --> 00:08:21.640 align:middle line:90%
+is about, 6' 6", 6' 7".
+
+00:08:21.640 --> 00:08:24.130 align:middle line:84%
+So he's one of the shortest
+players in NBA history
+
+00:08:24.130 --> 00:08:26.430 align:middle line:84%
+but an excellent player,
+played for a number
+
+00:08:26.430 --> 00:08:29.320 align:middle line:90%
+of teams, very exciting player.
+
+00:08:29.320 --> 00:08:31.750 align:middle line:84%
+But no, LeBron James,
+let's put it that way.
+
+00:08:31.750 --> 00:08:34.000 align:middle line:84%
+By the end of his
+career, he wasn't great.
+
+00:08:34.000 --> 00:08:35.620 align:middle line:84%
+He made about two
+million a year.
+
+00:08:35.620 --> 00:08:39.340 align:middle line:84%
+Not bad, we'd all take
+it but not LeBron James.
+
+00:08:39.340 --> 00:08:40.720 align:middle line:84%
+He made about two
+million a year.
+
+00:08:40.720 --> 00:08:42.190 align:middle line:84%
+Why did he make
+two million a year?
+
+00:08:42.190 --> 00:08:44.440 align:middle line:84%
+Well, a win was
+still worth a win,
+
+00:08:44.440 --> 00:08:46.240 align:middle line:84%
+but his marginal
+product was low.
+
+00:08:46.240 --> 00:08:50.790 align:middle line:84%
+Nate Robinson contributed less
+to a win than did LeBron James.
+
+00:08:50.790 --> 00:08:53.800 align:middle line:84%
+Nate Robinson then
+quit the NBA and went
+
+00:08:53.800 --> 00:08:55.010 align:middle line:90%
+to play basketball in Israel.
+
+00:08:55.010 --> 00:08:56.690 align:middle line:90%
+Israel's basketball crazy.
+
+00:08:56.690 --> 00:08:57.730 align:middle line:90%
+They love basketball.
+
+00:08:57.730 --> 00:08:59.080 align:middle line:90%
+They have their own league.
+
+00:08:59.080 --> 00:09:01.038 align:middle line:90%
+In Israel, he was a superstar.
+
+00:09:01.038 --> 00:09:02.330 align:middle line:90%
+He was one of the best players.
+
+00:09:02.330 --> 00:09:04.750 align:middle line:84%
+He had maybe the highest
+marginal product in the league.
+
+00:09:04.750 --> 00:09:07.060 align:middle line:84%
+Because he was so much
+better than the other players
+
+00:09:07.060 --> 00:09:09.730 align:middle line:84%
+over there, he could
+massively contribute to wins.
+
+00:09:09.730 --> 00:09:14.920 align:middle line:84%
+And his salary went down
+from two million to 300,000.
+
+00:09:14.920 --> 00:09:16.180 align:middle line:90%
+Why?
+
+00:09:16.180 --> 00:09:19.540 align:middle line:84%
+Well, his marginal product
+went up, but the value of a win
+
+00:09:19.540 --> 00:09:21.250 align:middle line:90%
+went way down.
+
+00:09:21.250 --> 00:09:22.870 align:middle line:84%
+If you add wins
+in the US, that's
+
+00:09:22.870 --> 00:09:25.120 align:middle line:84%
+billions of dollars
+of advertising revenue
+
+00:09:25.120 --> 00:09:26.170 align:middle line:90%
+or attendance revenue.
+
+00:09:26.170 --> 00:09:28.570 align:middle line:84%
+In Israel, it's not
+such a big deal.
+
+00:09:28.570 --> 00:09:33.220 align:middle line:84%
+So here's an example where
+marginal product went up,
+
+00:09:33.220 --> 00:09:36.890 align:middle line:84%
+but the benefit of
+hiring went down.
+
+00:09:36.890 --> 00:09:41.470 align:middle line:84%
+And we call that benefit,
+marginal revenue product.
+
+00:09:41.470 --> 00:09:44.350 align:middle line:84%
+Marginal revenue product is
+the marginal product times
+
+00:09:44.350 --> 00:09:45.710 align:middle line:90%
+how much it's worth.
+
+00:09:45.710 --> 00:09:49.810 align:middle line:84%
+Nate Robinson in
+Israel, was worth less.
+
+00:09:49.810 --> 00:09:50.630 align:middle line:90%
+A ticket.
+
+00:09:50.630 --> 00:09:54.090 align:middle line:84%
+In Israel, the highest
+priced price ticket is $75.
+
+00:09:54.090 --> 00:09:56.640 align:middle line:84%
+The highest price ticket in the
+US for a regular season game
+
+00:09:56.640 --> 00:10:01.110 align:middle line:84%
+courtside for the Boston
+Celtics is about $2,000.
+
+00:10:01.110 --> 00:10:03.330 align:middle line:84%
+OK, so basically, there
+just wasn't that much money
+
+00:10:03.330 --> 00:10:05.325 align:middle line:84%
+to be made from
+basketball in Israel.
+
+00:10:05.325 --> 00:10:07.480 align:middle line:84%
+So Nate Roberts had a
+higher marginal product.
+
+00:10:07.480 --> 00:10:09.970 align:middle line:84%
+He had a lower marginal
+revenue product,
+
+00:10:09.970 --> 00:10:12.060 align:middle line:90%
+which is why he was paid less.
+
+00:10:12.060 --> 00:10:15.990 align:middle line:84%
+So that illustrates the
+important distinction
+
+00:10:15.990 --> 00:10:18.750 align:middle line:84%
+of marginal product and
+marginal revenue product.
+
+00:10:18.750 --> 00:10:20.920 align:middle line:90%
+OK, questions about that.
+
+00:10:20.920 --> 00:10:21.965 align:middle line:90%
+Yeah?
+
+00:10:21.965 --> 00:10:22.590 align:middle line:90%
+AUDIENCE: Wait.
+
+00:10:22.590 --> 00:10:31.620 align:middle line:84%
+So it'd say, [INAUDIBLE]
+I mean, how do [INAUDIBLE]
+
+00:10:31.620 --> 00:10:33.787 align:middle line:84%
+JONATHAN GRUBER: Well, this
+is a positive statement,
+
+00:10:33.787 --> 00:10:34.870 align:middle line:90%
+nit a normative statement.
+
+00:10:34.870 --> 00:10:36.430 align:middle line:84%
+We want is a
+normative statement.
+
+00:10:36.430 --> 00:10:40.420 align:middle line:84%
+The firm, when they optimize,
+they set for-- optimization,
+
+00:10:40.420 --> 00:10:42.930 align:middle line:84%
+involves setting marginal
+benefits equal to marginal cost,
+
+00:10:42.930 --> 00:10:45.940 align:middle line:84%
+in every state of the world,
+optimization for consumers,
+
+00:10:45.940 --> 00:10:47.260 align:middle line:90%
+optimization for firms.
+
+00:10:47.260 --> 00:10:49.810 align:middle line:84%
+I just said, well,
+instead of deriving this,
+
+00:10:49.810 --> 00:10:52.130 align:middle line:84%
+you could derive this also
+from firm optimization.
+
+00:10:52.130 --> 00:10:53.082 align:middle line:90%
+I just did a shortcut.
+
+00:10:53.082 --> 00:10:55.540 align:middle line:84%
+I said the marginal benefit of
+hiring another unit of labor
+
+00:10:55.540 --> 00:10:55.810 align:middle line:90%
+is this.
+
+00:10:55.810 --> 00:10:56.710 align:middle line:90%
+The marginal cost is this.
+
+00:10:56.710 --> 00:10:57.560 align:middle line:90%
+You set them equal.
+
+00:10:57.560 --> 00:11:03.580 align:middle line:84%
+That's the firm
+optimization decision, OK.
+
+00:11:03.580 --> 00:11:07.040 align:middle line:84%
+All right, now,
+that's labor demand.
+
+00:11:07.040 --> 00:11:10.990 align:middle line:84%
+Capital demand looks
+exactly the same.
+
+00:11:10.990 --> 00:11:16.120 align:middle line:84%
+The cost for capital,
+the marginal cost,
+
+00:11:16.120 --> 00:11:18.190 align:middle line:90%
+is the rental rate.
+
+00:11:18.190 --> 00:11:21.370 align:middle line:84%
+What it cost to rent
+a unit of capital.
+
+00:11:21.370 --> 00:11:25.240 align:middle line:84%
+The marginal benefit is the
+marginal revenue product
+
+00:11:25.240 --> 00:11:28.180 align:middle line:84%
+of capital, which is the
+marginal product of capital
+
+00:11:28.180 --> 00:11:30.970 align:middle line:90%
+times marginal revenue.
+
+00:11:30.970 --> 00:11:33.190 align:middle line:90%
+That's the benefit.
+
+00:11:33.190 --> 00:11:37.180 align:middle line:84%
+Now, this is just harder to--
+theoretically, we're done.
+
+00:11:37.180 --> 00:11:40.070 align:middle line:84%
+Conceptually, it's a little
+harder for two reasons.
+
+00:11:40.070 --> 00:11:43.330 align:middle line:84%
+First of all, as I said, it's
+hard to think about capital
+
+00:11:43.330 --> 00:11:44.447 align:middle line:90%
+as having a wage rate.
+
+00:11:44.447 --> 00:11:46.280 align:middle line:84%
+But once again, when
+we think about capital,
+
+00:11:46.280 --> 00:11:48.080 align:middle line:84%
+think about renting a
+machine every period.
+
+00:11:48.080 --> 00:11:52.733 align:middle line:84%
+So just like hiring a worker is
+essentially renting the worker,
+
+00:11:52.733 --> 00:11:54.900 align:middle line:84%
+we think of hiring a machine
+as renting the machine,
+
+00:11:54.900 --> 00:11:56.290 align:middle line:90%
+and we'll come back to that.
+
+00:11:56.290 --> 00:11:57.670 align:middle line:90%
+But r is the price.
+
+00:11:57.670 --> 00:12:00.400 align:middle line:84%
+But also to you
+guys, what's MPK?
+
+00:12:00.400 --> 00:12:02.740 align:middle line:84%
+What's the marginal
+product of capital?
+
+00:12:02.740 --> 00:12:07.290 align:middle line:84%
+Well, it's just what
+the next unit of capital
+
+00:12:07.290 --> 00:12:08.830 align:middle line:90%
+produced in terms of outputs.
+
+00:12:08.830 --> 00:12:10.690 align:middle line:90%
+It's the same as workers.
+
+00:12:10.690 --> 00:12:15.600 align:middle line:84%
+It's just if you have one more
+incremental unit of machine
+
+00:12:15.600 --> 00:12:20.970 align:middle line:84%
+that costs r, how much does
+that increment your quantity?
+
+00:12:20.970 --> 00:12:23.760 align:middle line:84%
+Just like if you have one more
+unit of labor that cost w,
+
+00:12:23.760 --> 00:12:25.510 align:middle line:84%
+how much does that
+increment your quality?
+
+00:12:25.510 --> 00:12:27.690 align:middle line:90%
+So it's just like the MPL.
+
+00:12:27.690 --> 00:12:33.510 align:middle line:84%
+It's the effective quantity of
+the marginal additional unit,
+
+00:12:33.510 --> 00:12:39.870 align:middle line:84%
+in this case of capital,
+OK, questions about that?
+
+00:12:39.870 --> 00:12:42.250 align:middle line:84%
+OK, that's all pretty
+straightforward.
+
+00:12:42.250 --> 00:12:45.120 align:middle line:84%
+The more interesting
+part of today's lecture,
+
+00:12:45.120 --> 00:12:47.430 align:middle line:84%
+is thinking about
+the supply side.
+
+00:12:47.430 --> 00:12:50.415 align:middle line:84%
+And we're going to start
+today with labor supply.
+
+00:12:50.415 --> 00:12:52.290 align:middle line:84%
+We'll do that for about
+a lecture and a half.
+
+00:12:52.290 --> 00:12:54.870 align:middle line:84%
+And the next time, we'll
+start on capital supply.
+
+00:12:54.870 --> 00:12:58.260 align:middle line:84%
+So let's talk
+about labor supply.
+
+00:12:58.260 --> 00:13:03.470 align:middle line:84%
+This is both some fun economics
+and some relevant economics
+
+00:13:03.470 --> 00:13:06.140 align:middle line:84%
+because you guys have to
+decide how hard to work.
+
+00:13:06.140 --> 00:13:08.900 align:middle line:84%
+Labor supply is
+fundamentally your decision
+
+00:13:08.900 --> 00:13:10.410 align:middle line:90%
+of how hard to work.
+
+00:13:10.410 --> 00:13:12.900 align:middle line:84%
+Now, your decision
+has many components.
+
+00:13:12.900 --> 00:13:16.970 align:middle line:84%
+There's whether you work,
+there's how many hours you work,
+
+00:13:16.970 --> 00:13:19.650 align:middle line:84%
+there's how hard
+you work every hour,
+
+00:13:19.650 --> 00:13:23.430 align:middle line:84%
+there's which job you
+take, lots of components.
+
+00:13:23.430 --> 00:13:26.000 align:middle line:84%
+OK, we're going to
+simplify things here
+
+00:13:26.000 --> 00:13:30.410 align:middle line:84%
+into one decision, which
+is how many hours you work.
+
+00:13:30.410 --> 00:13:36.867 align:middle line:90%
+| imagine you're going to work.
+
+00:13:36.867 --> 00:13:38.700 align:middle line:84%
+You're just deciding
+how many hours to work.
+
+00:13:38.700 --> 00:13:41.220 align:middle line:84%
+And we're also going to assume
+you can choose it freely.
+
+00:13:41.220 --> 00:13:42.180 align:middle line:90%
+Obviously, many jobs.
+
+00:13:42.180 --> 00:13:43.500 align:middle line:84%
+You can't freely
+choose your hours.
+
+00:13:43.500 --> 00:13:45.208 align:middle line:84%
+Your employer has a
+role, but we're going
+
+00:13:45.208 --> 00:13:46.940 align:middle line:90%
+to assume you choose it freely.
+
+00:13:46.940 --> 00:13:49.890 align:middle line:84%
+So we're going to
+think about you.
+
+00:13:49.890 --> 00:13:52.140 align:middle line:84%
+Forget all the other decisions
+you make about what job
+
+00:13:52.140 --> 00:13:54.098 align:middle line:84%
+you're going to take and
+how much effort you're
+
+00:13:54.098 --> 00:13:54.880 align:middle line:90%
+going to put in.
+
+00:13:54.880 --> 00:13:57.090 align:middle line:84%
+Just think about you
+deciding how many hours am I
+
+00:13:57.090 --> 00:13:58.590 align:middle line:90%
+going to work?
+
+00:13:58.590 --> 00:14:03.270 align:middle line:84%
+And we're going to think about
+the economics of that decision.
+
+00:14:03.270 --> 00:14:10.170 align:middle line:84%
+So we're trying to decide how
+many hours, H, an individual
+
+00:14:10.170 --> 00:14:11.610 align:middle line:90%
+wants to work.
+
+00:14:11.610 --> 00:14:15.180 align:middle line:84%
+OK, how do they
+make that decision?
+
+00:14:15.180 --> 00:14:19.920 align:middle line:84%
+Well, on the one hand, the
+more they work, the more shit
+
+00:14:19.920 --> 00:14:21.570 align:middle line:90%
+they can buy.
+
+00:14:21.570 --> 00:14:24.750 align:middle line:84%
+The more hours you work,
+you're in a wage per hour,
+
+00:14:24.750 --> 00:14:26.080 align:middle line:90%
+and so you can buy more stuff.
+
+00:14:26.080 --> 00:14:27.570 align:middle line:90%
+And we like stuff.
+
+00:14:27.570 --> 00:14:29.410 align:middle line:90%
+OK, more is better.
+
+00:14:29.410 --> 00:14:31.740 align:middle line:84%
+So on the one hand,
+we want to work more
+
+00:14:31.740 --> 00:14:33.580 align:middle line:90%
+because we want more stuff.
+
+00:14:33.580 --> 00:14:37.740 align:middle line:84%
+On the other hand, and here's
+what gets really hard at MIT,
+
+00:14:37.740 --> 00:14:41.700 align:middle line:84%
+normal people
+don't like to work.
+
+00:14:41.700 --> 00:14:44.340 align:middle line:90%
+We are not normal people here.
+
+00:14:44.340 --> 00:14:48.870 align:middle line:84%
+Most people actually think of
+work as a bad thing, I know,
+
+00:14:48.870 --> 00:14:49.790 align:middle line:90%
+amazing, huh?
+
+00:14:49.790 --> 00:14:53.030 align:middle line:84%
+Most people would
+rather not work.
+
+00:14:53.030 --> 00:14:58.040 align:middle line:84%
+So the trade-off is
+you'd rather not work.
+
+00:14:58.040 --> 00:15:01.670 align:middle line:84%
+But by not working,
+you have less stuff.
+
+00:15:01.670 --> 00:15:06.080 align:middle line:84%
+So the trade-off is a
+bad, which is working,
+
+00:15:06.080 --> 00:15:10.130 align:middle line:90%
+against a good, which is stuff.
+
+00:15:10.130 --> 00:15:14.030 align:middle line:84%
+The problem is, we don't
+know how to model that.
+
+00:15:14.030 --> 00:15:16.410 align:middle line:84%
+We don't model transient
+bads and goods.
+
+00:15:16.410 --> 00:15:17.460 align:middle line:90%
+That's too hard.
+
+00:15:17.460 --> 00:15:19.970 align:middle line:84%
+So we're going to
+use a modeling trick.
+
+00:15:19.970 --> 00:15:22.130 align:middle line:84%
+And the modeling
+trick is we're going
+
+00:15:22.130 --> 00:15:26.390 align:middle line:84%
+to define the complementary
+good to work, which is leisure.
+
+00:15:26.390 --> 00:15:30.120 align:middle line:84%
+Leisure, we;ll just
+call 24 minus H.
+
+00:15:30.120 --> 00:15:31.790 align:middle line:90%
+You have 24 hours a day.
+
+00:15:31.790 --> 00:15:36.140 align:middle line:84%
+The amount of leisure you take
+is 24 minus the hours you work.
+
+00:15:36.140 --> 00:15:39.418 align:middle line:84%
+By modeling leisure, if we
+solve for optimal leisure,
+
+00:15:39.418 --> 00:15:41.210 align:middle line:84%
+then we simply use this
+simple relationship
+
+00:15:41.210 --> 00:15:43.610 align:middle line:90%
+to solve for optimal hours.
+
+00:15:43.610 --> 00:15:47.760 align:middle line:84%
+But it's hard to think this
+way because fundamentally, I'm
+
+00:15:47.760 --> 00:15:49.260 align:middle line:84%
+asking how hard you
+work, but that's
+
+00:15:49.260 --> 00:15:50.530 align:middle line:90%
+not what I'm going to model.
+
+00:15:50.530 --> 00:15:52.540 align:middle line:84%
+I'm going to model
+how hard you party,
+
+00:15:52.540 --> 00:15:55.543 align:middle line:84%
+OK, I'm going to
+model leisure, OK.
+
+00:15:55.543 --> 00:15:57.960 align:middle line:84%
+And work is going to be residual
+we're going to solve for.
+
+00:15:57.960 --> 00:15:59.793 align:middle line:84%
+I'm going to make the
+mistake, occasionally,
+
+00:15:59.793 --> 00:16:02.380 align:middle line:84%
+of slipping into saying,
+it's a choice of work.
+
+00:16:02.380 --> 00:16:03.130 align:middle line:90%
+It's not.
+
+00:16:03.130 --> 00:16:05.190 align:middle line:90%
+It's a choice of leisure.
+
+00:16:05.190 --> 00:16:09.090 align:middle line:84%
+And if you don't think that way,
+you can get the modeling wrong.
+
+00:16:09.090 --> 00:16:11.270 align:middle line:84%
+Because once we put it
+in two-good framework,
+
+00:16:11.270 --> 00:16:12.520 align:middle line:90%
+we're back to consumer theory.
+
+00:16:12.520 --> 00:16:13.432 align:middle line:90%
+We know what to do.
+
+00:16:13.432 --> 00:16:14.890 align:middle line:84%
+We know how to
+trade-off two goods.
+
+00:16:14.890 --> 00:16:17.640 align:middle line:90%
+We're doing that all semester.
+
+00:16:17.640 --> 00:16:23.110 align:middle line:84%
+So we have two goods now,
+leisure and stuff, OK.
+
+00:16:23.110 --> 00:16:25.530 align:middle line:84%
+And that's the trade-off
+we want to make.
+
+00:16:25.530 --> 00:16:28.580 align:middle line:84%
+And that's the general
+modeling trick is, instead of
+
+00:16:28.580 --> 00:16:30.580 align:middle line:84%
+modeling a bad, we model
+the complementary good.
+
+00:16:30.580 --> 00:16:31.290 align:middle line:90%
+Yeah?
+
+00:16:31.290 --> 00:16:33.498 align:middle line:84%
+AUDIENCE: Would you say it's
+similar to the trade-off
+
+00:16:33.498 --> 00:16:35.970 align:middle line:84%
+between getting more points
+in the task versus getting
+
+00:16:35.970 --> 00:16:37.680 align:middle line:90%
+more sleep, like [INAUDIBLE]?
+
+00:16:37.680 --> 00:16:41.070 align:middle line:90%
+
+
+00:16:41.070 --> 00:16:44.190 align:middle line:84%
+JONATHAN GRUBER: Yes, that
+is a similar trade-off if you
+
+00:16:44.190 --> 00:16:46.110 align:middle line:90%
+think about sleep as leisure.
+
+00:16:46.110 --> 00:16:47.340 align:middle line:90%
+Leisure includes sleep.
+
+00:16:47.340 --> 00:16:49.110 align:middle line:84%
+You got to sleep
+in this 24 hours.
+
+00:16:49.110 --> 00:16:52.290 align:middle line:84%
+Sorry, guys, you do have
+to sleep in that 24 hours.
+
+00:16:52.290 --> 00:16:54.440 align:middle line:90%
+So that's a similar thing.
+
+00:16:54.440 --> 00:16:59.310 align:middle line:84%
+So basically, you
+have this trade-off.
+
+00:16:59.310 --> 00:17:03.240 align:middle line:84%
+So basically, we are
+going to model this.
+
+00:17:03.240 --> 00:17:05.930 align:middle line:84%
+Now, what that means
+is, we need to model--
+
+00:17:05.930 --> 00:17:08.369 align:middle line:84%
+we know how to model
+the demand for goods.
+
+00:17:08.369 --> 00:17:10.589 align:middle line:90%
+We've been doing that for weeks.
+
+00:17:10.589 --> 00:17:14.270 align:middle line:84%
+But how do we model
+the demand for leisure?
+
+00:17:14.270 --> 00:17:18.530 align:middle line:84%
+So we're going to model
+the supply of labor
+
+00:17:18.530 --> 00:17:23.869 align:middle line:84%
+by inverting it and
+modeling demand for leisure.
+
+00:17:23.869 --> 00:17:28.530 align:middle line:84%
+And so we're going to basically
+take our standard model.
+
+00:17:28.530 --> 00:17:31.230 align:middle line:84%
+And instead of trading off
+eating pizza and cookies,
+
+00:17:31.230 --> 00:17:34.380 align:middle line:84%
+you're going to trade-off
+between leisure and stuff.
+
+00:17:34.380 --> 00:17:38.000 align:middle line:90%
+And that is figure 15.1
+
+00:17:38.000 --> 00:17:40.760 align:middle line:84%
+Figure 15.1, and I've put all
+the stuff in one graph instead
+
+00:17:40.760 --> 00:17:42.090 align:middle line:90%
+of walking you through it.
+
+00:17:42.090 --> 00:17:45.280 align:middle line:90%
+On the y-axis, is consumption.
+
+00:17:45.280 --> 00:17:47.260 align:middle line:84%
+Now, when I think
+of consumption,
+
+00:17:47.260 --> 00:17:51.300 align:middle line:84%
+think of consumption as all the
+stuff you're going to consume,
+
+00:17:51.300 --> 00:17:54.690 align:middle line:90%
+your pizza and your cookies.
+
+00:17:54.690 --> 00:17:58.830 align:middle line:90%
+On the x-axis, is leisure.
+
+00:17:58.830 --> 00:18:03.520 align:middle line:84%
+You have a 24-hour maximum, so
+you can take between 0 and 24
+
+00:18:03.520 --> 00:18:04.750 align:middle line:90%
+hours of leisure.
+
+00:18:04.750 --> 00:18:07.230 align:middle line:84%
+So as you move to the
+right on the x-axis,
+
+00:18:07.230 --> 00:18:08.230 align:middle line:90%
+you're modeling leisure.
+
+00:18:08.230 --> 00:18:09.870 align:middle line:84%
+Of course, that
+means that hours,
+
+00:18:09.870 --> 00:18:11.410 align:middle line:84%
+you move to the
+left on the x-axis.
+
+00:18:11.410 --> 00:18:13.530 align:middle line:84%
+Once again, we're not modeling
+hours, We're modeling leisure.
+
+00:18:13.530 --> 00:18:14.810 align:middle line:90%
+Hours, we just get at the end.
+
+00:18:14.810 --> 00:18:17.754 align:middle line:90%
+
+
+00:18:17.754 --> 00:18:21.030 align:middle line:84%
+So you then have a
+budget constraint,
+
+00:18:21.030 --> 00:18:26.680 align:middle line:84%
+which is you can take 24 hours
+of leisure and consume nothing.
+
+00:18:26.680 --> 00:18:29.370 align:middle line:90%
+That's the x-intercept.
+
+00:18:29.370 --> 00:18:34.620 align:middle line:84%
+Or take no leisure and
+consume 24 times your wage.
+
+00:18:34.620 --> 00:18:37.470 align:middle line:90%
+That's the y-intercept.
+
+00:18:37.470 --> 00:18:40.260 align:middle line:90%
+Now, let me just make one point.
+
+00:18:40.260 --> 00:18:42.040 align:middle line:90%
+The y-axis is vague.
+
+00:18:42.040 --> 00:18:43.240 align:middle line:90%
+What is consumption?
+
+00:18:43.240 --> 00:18:45.740 align:middle line:84%
+And here's-- I'm going to come
+back to something I mentioned
+
+00:18:45.740 --> 00:18:47.250 align:middle line:90%
+earlier in the class.
+
+00:18:47.250 --> 00:18:50.010 align:middle line:84%
+We have complicated,
+multi-dimensional decisions.
+
+00:18:50.010 --> 00:18:51.530 align:middle line:90%
+We do them sequentially.
+
+00:18:51.530 --> 00:18:53.255 align:middle line:90%
+Earlier I gave you income.
+
+00:18:53.255 --> 00:18:55.880 align:middle line:84%
+Remember, I said consumer theory
+is easier than producer theory
+
+00:18:55.880 --> 00:18:57.380 align:middle line:84%
+because income is
+just given to you.
+
+00:18:57.380 --> 00:19:00.380 align:middle line:84%
+Now we're deriving where
+that income comes from.
+
+00:19:00.380 --> 00:19:02.047 align:middle line:84%
+So the idea is you
+use a model like this
+
+00:19:02.047 --> 00:19:04.255 align:middle line:84%
+to solve for your income,
+and then given your income,
+
+00:19:04.255 --> 00:19:06.330 align:middle line:84%
+you go back to your
+cookies versus pizza model.
+
+00:19:06.330 --> 00:19:08.270 align:middle line:84%
+So right now, you're solving
+for how much I'm worth
+
+00:19:08.270 --> 00:19:09.510 align:middle line:90%
+versus how much stuff I have.
+
+00:19:09.510 --> 00:19:11.825 align:middle line:84%
+Later, I'll decide how to
+spend my money on that stuff.
+
+00:19:11.825 --> 00:19:13.242 align:middle line:84%
+Right now, I'm
+deciding how much I
+
+00:19:13.242 --> 00:19:14.658 align:middle line:84%
+want to work versus
+how much stuff
+
+00:19:14.658 --> 00:19:15.830 align:middle line:90%
+I'm going to have in total.
+
+00:19:15.830 --> 00:19:17.747 align:middle line:84%
+OK, so think of this as
+a sequential decision.
+
+00:19:17.747 --> 00:19:21.290 align:middle line:84%
+We're now going back and taking
+that y that I gave to you
+
+00:19:21.290 --> 00:19:22.795 align:middle line:90%
+and making a decision variable.
+
+00:19:22.795 --> 00:19:26.230 align:middle line:90%
+
+
+00:19:26.230 --> 00:19:29.130 align:middle line:84%
+So that is the
+budget constraint.
+
+00:19:29.130 --> 00:19:31.380 align:middle line:84%
+What is the slope of
+the budget constraint?
+
+00:19:31.380 --> 00:19:35.450 align:middle line:90%
+The slope is minus w.
+
+00:19:35.450 --> 00:19:41.390 align:middle line:90%
+The slope is minus w, OK.
+
+00:19:41.390 --> 00:19:42.090 align:middle line:90%
+Oh, I'm sorry.
+
+00:19:42.090 --> 00:19:45.100 align:middle line:84%
+We're going to make one other
+assumption to make life easy.
+
+00:19:45.100 --> 00:19:49.078 align:middle line:84%
+We're going to assume the price
+of consumption goods is one.
+
+00:19:49.078 --> 00:19:51.370 align:middle line:84%
+That is, there's some aggregate
+consumption good you're
+
+00:19:51.370 --> 00:19:53.050 align:middle line:90%
+buying with a price of one.
+
+00:19:53.050 --> 00:19:56.120 align:middle line:84%
+This is a trick we call
+making a numerator good.
+
+00:19:56.120 --> 00:19:56.980 align:middle line:90%
+It makes life easy.
+
+00:19:56.980 --> 00:19:59.230 align:middle line:84%
+Otherwise, we'd have to track
+the price of consumption
+
+00:19:59.230 --> 00:19:59.990 align:middle line:90%
+throughout.
+
+00:19:59.990 --> 00:20:01.190 align:middle line:84%
+Remember when we did
+pizza versus cookies,
+
+00:20:01.190 --> 00:20:03.690 align:middle line:84%
+you had track the price of pizza
+versus the price of cookies
+
+00:20:03.690 --> 00:20:04.450 align:middle line:90%
+and that ratio?
+
+00:20:04.450 --> 00:20:07.360 align:middle line:84%
+By setting pc to 1, we
+no longer have a ratio
+
+00:20:07.360 --> 00:20:08.890 align:middle line:90%
+to track just the level.
+
+00:20:08.890 --> 00:20:12.100 align:middle line:84%
+So the slope of the
+budget constraint is then,
+
+00:20:12.100 --> 00:20:15.260 align:middle line:84%
+instead of being minus w
+over pc, it's just minus w.
+
+00:20:15.260 --> 00:20:17.870 align:middle line:84%
+Technically, it's
+minus w over pc, right?
+
+00:20:17.870 --> 00:20:20.020 align:middle line:84%
+It's the slope of the
+budget constraint.
+
+00:20:20.020 --> 00:20:24.010 align:middle line:90%
+But we're setting pc to 1.
+
+00:20:24.010 --> 00:20:27.640 align:middle line:84%
+So the slope of the budget
+constraint is minus w.
+
+00:20:27.640 --> 00:20:31.570 align:middle line:90%
+What does that mean?
+
+00:20:31.570 --> 00:20:39.070 align:middle line:84%
+That means that the price
+of leisure is the wage.
+
+00:20:39.070 --> 00:20:42.180 align:middle line:84%
+In what sense is the
+price of leisure the wage?
+
+00:20:42.180 --> 00:20:45.680 align:middle line:84%
+Why is the wage the
+price of leisure?
+
+00:20:45.680 --> 00:20:47.180 align:middle line:90%
+Yeah?
+
+00:20:47.180 --> 00:20:49.430 align:middle line:84%
+AUDIENCE: Because [INAUDIBLE]
+leisure means you're not
+
+00:20:49.430 --> 00:20:50.270 align:middle line:90%
+working, so--
+
+00:20:50.270 --> 00:20:53.420 align:middle line:84%
+JONATHAN GRUBER: Which
+we call opportunity cost.
+
+00:20:53.420 --> 00:20:55.620 align:middle line:84%
+This is why economics
+is annoying.
+
+00:20:55.620 --> 00:20:58.800 align:middle line:84%
+Because now every time
+you sit down to watch TV,
+
+00:20:58.800 --> 00:21:00.860 align:middle line:84%
+I want you to realize
+you are paying something
+
+00:21:00.860 --> 00:21:02.480 align:middle line:90%
+to watch that TV.
+
+00:21:02.480 --> 00:21:06.560 align:middle line:84%
+You're paying the opportunity
+cost of not working, OK.
+
+00:21:06.560 --> 00:21:08.510 align:middle line:90%
+Leisure has a price.
+
+00:21:08.510 --> 00:21:11.810 align:middle line:84%
+The price is the wage, what
+you could have been making
+
+00:21:11.810 --> 00:21:13.850 align:middle line:90%
+by working during that hour.
+
+00:21:13.850 --> 00:21:17.490 align:middle line:84%
+So the price of leisure,
+leisure is a good,
+
+00:21:17.490 --> 00:21:19.460 align:middle line:90%
+just like cookies are a good.
+
+00:21:19.460 --> 00:21:23.870 align:middle line:84%
+It's a good with a benefit
+in that it makes you happy
+
+00:21:23.870 --> 00:21:26.070 align:middle line:84%
+and a cost, which you
+have to pay for it.
+
+00:21:26.070 --> 00:21:27.630 align:middle line:90%
+Here, you don't pay explicitly.
+
+00:21:27.630 --> 00:21:29.190 align:middle line:90%
+I don't charge you to watch TV.
+
+00:21:29.190 --> 00:21:32.400 align:middle line:84%
+You pay an opportunity cost,
+which is you're not working.
+
+00:21:32.400 --> 00:21:35.810 align:middle line:84%
+You could have been
+working instead, OK.
+
+00:21:35.810 --> 00:21:39.140 align:middle line:90%
+Questions about that?
+
+00:21:39.140 --> 00:21:41.410 align:middle line:84%
+So that's your
+budget constraint.
+
+00:21:41.410 --> 00:21:44.548 align:middle line:84%
+Now, against this, you say you
+pay the well-defined utility
+
+00:21:44.548 --> 00:21:46.090 align:middle line:84%
+function, where your
+utility function
+
+00:21:46.090 --> 00:21:51.100 align:middle line:84%
+is u equals f of
+consumption and leisure.
+
+00:21:51.100 --> 00:21:52.600 align:middle line:84%
+That is, there's
+two things you care
+
+00:21:52.600 --> 00:21:55.420 align:middle line:84%
+about in life, how
+much stuff you have
+
+00:21:55.420 --> 00:21:57.310 align:middle line:90%
+and how much leisure you have.
+
+00:21:57.310 --> 00:21:59.252 align:middle line:84%
+That's the two positive
+things you care about.
+
+00:21:59.252 --> 00:21:59.960 align:middle line:90%
+You want leisure.
+
+00:21:59.960 --> 00:22:02.660 align:middle line:90%
+Remember, this is not MIT, OK?
+
+00:22:02.660 --> 00:22:04.090 align:middle line:90%
+You want leisure.
+
+00:22:04.090 --> 00:22:06.253 align:middle line:84%
+Those are the two things
+you care about in life,
+
+00:22:06.253 --> 00:22:07.670 align:middle line:84%
+and that's the
+trade-off you make.
+
+00:22:07.670 --> 00:22:11.690 align:middle line:84%
+And we know how to then maximize
+this utility function, OK.
+
+00:22:11.690 --> 00:22:16.030 align:middle line:84%
+So for example, suppose we
+write this in our favorite form,
+
+00:22:16.030 --> 00:22:18.680 align:middle line:90%
+square root of c times l.
+
+00:22:18.680 --> 00:22:21.790 align:middle line:84%
+Let's say that's your
+utility function.
+
+00:22:21.790 --> 00:22:24.550 align:middle line:90%
+What's your budget constraint?
+
+00:22:24.550 --> 00:22:28.188 align:middle line:84%
+Well, your budget constraint
+is that your consumption,
+
+00:22:28.188 --> 00:22:29.980 align:middle line:84%
+the total amount expended
+consumption, this
+
+00:22:29.980 --> 00:22:32.300 align:middle line:84%
+is really consumption
+times price of consumption.
+
+00:22:32.300 --> 00:22:34.740 align:middle line:90%
+But we set that to 1, OK.
+
+00:22:34.740 --> 00:22:36.740 align:middle line:84%
+Your consumption times
+the price of consumption,
+
+00:22:36.740 --> 00:22:42.560 align:middle line:84%
+that's what you want to
+spend, equals 24 minus l
+
+00:22:42.560 --> 00:22:44.270 align:middle line:90%
+times your wage.
+
+00:22:44.270 --> 00:22:46.520 align:middle line:90%
+This is what you're spending.
+
+00:22:46.520 --> 00:22:48.390 align:middle line:90%
+This is what you're making.
+
+00:22:48.390 --> 00:22:51.200 align:middle line:84%
+Remember, we're still
+assuming no savings.
+
+00:22:51.200 --> 00:22:52.880 align:middle line:90%
+We said that early on.
+
+00:22:52.880 --> 00:22:55.200 align:middle line:84%
+In this world, we're
+assuming people don't save.
+
+00:22:55.200 --> 00:22:58.280 align:middle line:84%
+So every period, you're
+going to spend what you make.
+
+00:22:58.280 --> 00:23:00.030 align:middle line:90%
+This is what you make.
+
+00:23:00.030 --> 00:23:03.050 align:middle line:90%
+24 liters minus l times w.
+
+00:23:03.050 --> 00:23:05.720 align:middle line:90%
+This is what you spend.
+
+00:23:05.720 --> 00:23:09.020 align:middle line:84%
+So that's your
+budget constraint.
+
+00:23:09.020 --> 00:23:13.160 align:middle line:84%
+We know how to solve this
+consumer optimization
+
+00:23:13.160 --> 00:23:18.740 align:middle line:84%
+problem, which is we
+know that to optimize,
+
+00:23:18.740 --> 00:23:22.730 align:middle line:84%
+you want to set the
+marginal utility, the ratio
+
+00:23:22.730 --> 00:23:26.180 align:middle line:84%
+of marginal utilities,
+equal to the ratio of prices
+
+00:23:26.180 --> 00:23:27.840 align:middle line:84%
+or the slope of the
+budget constraint.
+
+00:23:27.840 --> 00:23:32.420 align:middle line:84%
+So you want to set minus the
+marginal utility of leisure
+
+00:23:32.420 --> 00:23:34.550 align:middle line:84%
+over the marginal
+utility of consumption
+
+00:23:34.550 --> 00:23:36.440 align:middle line:90%
+equal to minus the wage.
+
+00:23:36.440 --> 00:23:38.190 align:middle line:84%
+Once again, over the
+price of consumption,
+
+00:23:38.190 --> 00:23:41.840 align:middle line:84%
+but price of consumption
+normalized to 1.
+
+00:23:41.840 --> 00:23:44.050 align:middle line:84%
+So you want to set the
+marginal utility of leisure
+
+00:23:44.050 --> 00:23:47.560 align:middle line:84%
+of the marginal utility of
+consumption equal to the wage.
+
+00:23:47.560 --> 00:23:49.250 align:middle line:84%
+That's the
+optimization condition.
+
+00:23:49.250 --> 00:23:51.290 align:middle line:84%
+That's just back to
+pizza and cookies, guys.
+
+00:23:51.290 --> 00:23:52.998 align:middle line:84%
+Same thing, instead
+of pizza and cookies,
+
+00:23:52.998 --> 00:23:55.670 align:middle line:84%
+it's leisure and
+consumption, OK.
+
+00:23:55.670 --> 00:23:57.940 align:middle line:84%
+Given the square
+root function, we
+
+00:23:57.940 --> 00:24:00.940 align:middle line:84%
+know how to solve
+this, which is we
+
+00:24:00.940 --> 00:24:04.480 align:middle line:84%
+know that this
+[INAUDIBLE] utility is
+
+00:24:04.480 --> 00:24:06.860 align:middle line:90%
+going to be minus c over l.
+
+00:24:06.860 --> 00:24:09.260 align:middle line:84%
+So we set minus c
+over l to the minus w.
+
+00:24:09.260 --> 00:24:11.590 align:middle line:84%
+To solve this, just plug-in,
+take your marginal roots.
+
+00:24:11.590 --> 00:24:14.750 align:middle line:84%
+We've done it a million times
+to the square root function.
+
+00:24:14.750 --> 00:24:17.830 align:middle line:84%
+So that's your optimization
+condition is that minus c
+
+00:24:17.830 --> 00:24:21.430 align:middle line:90%
+over l equals minus w.
+
+00:24:21.430 --> 00:24:24.710 align:middle line:84%
+We can then plug that into
+the budget constraint.
+
+00:24:24.710 --> 00:24:26.030 align:middle line:90%
+Plug this into the budget.
+
+00:24:26.030 --> 00:24:28.300 align:middle line:84%
+We have two equations
+and two unknowns.
+
+00:24:28.300 --> 00:24:29.990 align:middle line:90%
+This is the budget constraint.
+
+00:24:29.990 --> 00:24:31.460 align:middle line:84%
+This is the
+optimization condition.
+
+00:24:31.460 --> 00:24:33.380 align:middle line:84%
+So it's two equations
+and two unknowns.
+
+00:24:33.380 --> 00:24:39.920 align:middle line:84%
+We solve it, and we get
+that if we, for example--
+
+00:24:39.920 --> 00:24:48.750 align:middle line:84%
+so we solve that, and we get
+that leisure, in this case,
+
+00:24:48.750 --> 00:24:52.920 align:middle line:84%
+24 minus 3 times w is
+equal to [INAUDIBLE] w.
+
+00:24:52.920 --> 00:24:55.490 align:middle line:90%
+We get that leisure equals 12.
+
+00:24:55.490 --> 00:24:57.290 align:middle line:84%
+The amount of leisure
+does not depend
+
+00:24:57.290 --> 00:24:59.670 align:middle line:84%
+on the wage in this for this
+particular functional form
+
+00:24:59.670 --> 00:25:00.170 align:middle line:90%
+of utility.
+
+00:25:00.170 --> 00:25:01.590 align:middle line:90%
+It's generally not true.
+
+00:25:01.590 --> 00:25:03.480 align:middle line:84%
+Leisure will generally
+depend on the wage.
+
+00:25:03.480 --> 00:25:06.110 align:middle line:84%
+But for this particular
+model it doesn't.
+
+00:25:06.110 --> 00:25:08.070 align:middle line:90%
+So we get leisure equals 12.
+
+00:25:08.070 --> 00:25:09.830 align:middle line:90%
+You take 12 hours of leisure.
+
+00:25:09.830 --> 00:25:15.660 align:middle line:84%
+And consumption-- did
+I do something wrong?
+
+00:25:15.660 --> 00:25:16.550 align:middle line:90%
+One second, sorry.
+
+00:25:16.550 --> 00:25:21.620 align:middle line:90%
+
+
+00:25:21.620 --> 00:25:25.280 align:middle line:84%
+--equals 12w,
+yeah, that's right.
+
+00:25:25.280 --> 00:25:26.595 align:middle line:90%
+Leisure equals 12.
+
+00:25:26.595 --> 00:25:28.220 align:middle line:84%
+So for this particular
+case, you always
+
+00:25:28.220 --> 00:25:29.637 align:middle line:84%
+choose the same
+amount of leisure.
+
+00:25:29.637 --> 00:25:35.190 align:middle line:84%
+And consumption,
+therefore, is 12 times w.
+
+00:25:35.190 --> 00:25:36.930 align:middle line:90%
+So you take 12 hours of leisure.
+
+00:25:36.930 --> 00:25:40.690 align:middle line:84%
+You work 12 hours, and you
+get 12 times w in consumption.
+
+00:25:40.690 --> 00:25:41.870 align:middle line:90%
+That's mathematical.
+
+00:25:41.870 --> 00:25:45.080 align:middle line:84%
+We could see it
+graphically in figure 15.1.
+
+00:25:45.080 --> 00:25:49.210 align:middle line:84%
+You have an indifference curve,
+which is the ratio of marginal
+
+00:25:49.210 --> 00:25:56.020 align:middle line:84%
+utilities, where that is tangent
+to the budget constraint is that
+
+00:25:56.020 --> 00:26:00.320 align:middle line:84%
+12 hours of leisure
+and 12w consumption.
+
+00:26:00.320 --> 00:26:02.030 align:middle line:90%
+That is your optimal choice.
+
+00:26:02.030 --> 00:26:02.870 align:middle line:90%
+You're done.
+
+00:26:02.870 --> 00:26:04.190 align:middle line:90%
+How hard do you work?
+
+00:26:04.190 --> 00:26:05.360 align:middle line:90%
+Well, we have this equation.
+
+00:26:05.360 --> 00:26:07.270 align:middle line:90%
+You work 12 hours.
+
+00:26:07.270 --> 00:26:09.320 align:middle line:84%
+But we didn't get to
+that till the very end.
+
+00:26:09.320 --> 00:26:11.560 align:middle line:84%
+We only cared about leisure
+through the whole model.
+
+00:26:11.560 --> 00:26:14.360 align:middle line:84%
+OK, questions about
+that optimization?
+
+00:26:14.360 --> 00:26:17.020 align:middle line:90%
+
+
+00:26:17.020 --> 00:26:24.010 align:middle line:84%
+Now, what happens if
+the wage rate changes?
+
+00:26:24.010 --> 00:26:28.780 align:middle line:84%
+Well, we can't understand that
+without coming back and thinking
+
+00:26:28.780 --> 00:26:34.930 align:middle line:84%
+about income and
+substitution effects.
+
+00:26:34.930 --> 00:26:38.340 align:middle line:84%
+To understand the effect
+of a wage-rate change,
+
+00:26:38.340 --> 00:26:40.800 align:middle line:84%
+we need to come back to income
+and substitution effects.
+
+00:26:40.800 --> 00:26:41.830 align:middle line:90%
+So to do this--
+
+00:26:41.830 --> 00:26:45.510 align:middle line:84%
+this is an uninteresting
+case because leisure
+
+00:26:45.510 --> 00:26:46.840 align:middle line:90%
+doesn't depend on wage.
+
+00:26:46.840 --> 00:26:49.000 align:middle line:84%
+I'm going to now move
+to a different case.
+
+00:26:49.000 --> 00:26:51.300 align:middle line:84%
+I'm not going to do the math
+to show graphically where
+
+00:26:51.300 --> 00:26:52.960 align:middle line:90%
+leisure does depend on wage.
+
+00:26:52.960 --> 00:26:58.650 align:middle line:84%
+So now, we're going to come
+back to how do consumers
+
+00:26:58.650 --> 00:26:59.890 align:middle line:90%
+react when a price changes?
+
+00:26:59.890 --> 00:27:01.830 align:middle line:84%
+Well, we know how consumers
+react when a price changes.
+
+00:27:01.830 --> 00:27:03.400 align:middle line:84%
+They're substitution
+income effects.
+
+00:27:03.400 --> 00:27:05.050 align:middle line:90%
+So let's go to figure 15.2.
+
+00:27:05.050 --> 00:27:09.010 align:middle line:84%
+We have the original budget
+constraint 24 times w1.
+
+00:27:09.010 --> 00:27:12.570 align:middle line:84%
+And let's say the
+wage now rises to w2.
+
+00:27:12.570 --> 00:27:16.300 align:middle line:90%
+The wage rises to w2, OK.
+
+00:27:16.300 --> 00:27:19.740 align:middle line:84%
+The budget constraint
+pivots outward.
+
+00:27:19.740 --> 00:27:22.660 align:middle line:84%
+You have the same consumption,
+which is zero if you don't work.
+
+00:27:22.660 --> 00:27:26.160 align:middle line:84%
+But with every hour of work,
+you get more consumption.
+
+00:27:26.160 --> 00:27:28.680 align:middle line:90%
+This slope is steeper.
+
+00:27:28.680 --> 00:27:31.330 align:middle line:84%
+What effect does that
+have on how hard you work?
+
+00:27:31.330 --> 00:27:33.300 align:middle line:84%
+Don't look at the
+graph for a second.
+
+00:27:33.300 --> 00:27:38.020 align:middle line:84%
+If I said to you,
+hey, the wage went up,
+
+00:27:38.020 --> 00:27:40.660 align:middle line:84%
+you're going to work
+harder or less hard?
+
+00:27:40.660 --> 00:27:42.140 align:middle line:90%
+Most people would say,
+
+00:27:42.140 --> 00:27:43.042 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:27:43.042 --> 00:27:44.750 align:middle line:84%
+JONATHAN GRUBER: What
+would somebody say?
+
+00:27:44.750 --> 00:27:45.650 align:middle line:90%
+Tell me what you think.
+
+00:27:45.650 --> 00:27:46.180 align:middle line:90%
+Yeah?
+
+00:27:46.180 --> 00:27:46.970 align:middle line:90%
+AUDIENCE: You have less work.
+
+00:27:46.970 --> 00:27:48.040 align:middle line:90%
+JONATHAN GRUBER: Why?
+
+00:27:48.040 --> 00:27:49.340 align:middle line:84%
+AUDIENCE: Because you
+keep the work less time
+
+00:27:49.340 --> 00:27:50.240 align:middle line:90%
+at [INAUDIBLE] of money.
+
+00:27:50.240 --> 00:27:52.210 align:middle line:84%
+JONATHAN GRUBER:
+Fascinating, OK, most people
+
+00:27:52.210 --> 00:27:54.290 align:middle line:84%
+would say the opposite,
+actually, which is,
+
+00:27:54.290 --> 00:27:56.870 align:middle line:84%
+gee, I can make more,
+so I'll work harder.
+
+00:27:56.870 --> 00:27:58.820 align:middle line:90%
+There's a more return to work.
+
+00:27:58.820 --> 00:28:01.370 align:middle line:84%
+But you've also given
+a sensible answer, too.
+
+00:28:01.370 --> 00:28:05.410 align:middle line:84%
+which is, let's imagine I
+needed $1,000 to buy a computer.
+
+00:28:05.410 --> 00:28:08.450 align:middle line:84%
+If my wage just went up
+from $20 to $40 an hour,
+
+00:28:08.450 --> 00:28:12.100 align:middle line:84%
+I need to work less hours
+to buy that computer.
+
+00:28:12.100 --> 00:28:15.100 align:middle line:84%
+What you've just
+illustrated is that when
+
+00:28:15.100 --> 00:28:18.840 align:middle line:84%
+it comes to labor supply,
+Giffen goods are not rare.
+
+00:28:18.840 --> 00:28:21.745 align:middle line:90%
+
+
+00:28:21.745 --> 00:28:24.640 align:middle line:84%
+When we did income and
+substitution effects, remember,
+
+00:28:24.640 --> 00:28:28.840 align:middle line:84%
+the substitution effect always
+went the opposite direction
+
+00:28:28.840 --> 00:28:31.945 align:middle line:90%
+of the price increase.
+
+00:28:31.945 --> 00:28:35.250 align:middle line:84%
+The income effect depended
+on whether the good
+
+00:28:35.250 --> 00:28:37.800 align:middle line:90%
+was normal or inferior.
+
+00:28:37.800 --> 00:28:41.670 align:middle line:84%
+Now, that's not
+going to be true.
+
+00:28:41.670 --> 00:28:45.660 align:middle line:84%
+The substitution effect
+now, for leisure,
+
+00:28:45.660 --> 00:28:50.220 align:middle line:84%
+will always go the direction
+of the price increase.
+
+00:28:50.220 --> 00:28:51.300 align:middle line:90%
+Why?
+
+00:28:51.300 --> 00:28:54.300 align:middle line:90%
+Because a price increase--
+
+00:28:54.300 --> 00:28:55.060 align:middle line:90%
+I'm sorry.
+
+00:28:55.060 --> 00:28:56.145 align:middle line:84%
+The substitution
+effect will still
+
+00:28:56.145 --> 00:28:57.340 align:middle line:84%
+go the opposite direction
+of price decrease.
+
+00:28:57.340 --> 00:28:57.640 align:middle line:90%
+I'm sorry.
+
+00:28:57.640 --> 00:28:59.130 align:middle line:84%
+The substitution effect still
+goes the opposite direction
+
+00:28:59.130 --> 00:29:00.280 align:middle line:90%
+of price increase.
+
+00:29:00.280 --> 00:29:02.650 align:middle line:84%
+So let's do the
+substitution effect.
+
+00:29:02.650 --> 00:29:04.780 align:middle line:84%
+The price of
+leisure has gone up.
+
+00:29:04.780 --> 00:29:06.760 align:middle line:84%
+OK, so let's look
+at this graphically.
+
+00:29:06.760 --> 00:29:09.090 align:middle line:84%
+The price of
+leisure has gone up.
+
+00:29:09.090 --> 00:29:09.990 align:middle line:90%
+Why?
+
+00:29:09.990 --> 00:29:13.020 align:middle line:84%
+Because you give up
+more by having leisure.
+
+00:29:13.020 --> 00:29:14.850 align:middle line:84%
+We can do the
+substitution effect,
+
+00:29:14.850 --> 00:29:17.410 align:middle line:84%
+remember, by drawing the
+imaginary budget constraint,
+
+00:29:17.410 --> 00:29:23.520 align:middle line:84%
+bc prime, that is tangent to
+the original indifference curve,
+
+00:29:23.520 --> 00:29:25.720 align:middle line:90%
+but at the new price ratio.
+
+00:29:25.720 --> 00:29:28.320 align:middle line:84%
+And what you see is
+the substitution effect
+
+00:29:28.320 --> 00:29:30.960 align:middle line:90%
+is negative, like it always is.
+
+00:29:30.960 --> 00:29:34.135 align:middle line:84%
+When a price goes up, you
+want less of something.
+
+00:29:34.135 --> 00:29:35.760 align:middle line:84%
+Substitution effect
+is always negative.
+
+00:29:35.760 --> 00:29:37.380 align:middle line:84%
+When a price goes up, you
+want less of something.
+
+00:29:37.380 --> 00:29:38.790 align:middle line:84%
+In this case, the price
+of leisure went up,
+
+00:29:38.790 --> 00:29:39.623 align:middle line:90%
+you want less of it.
+
+00:29:39.623 --> 00:29:42.150 align:middle line:84%
+And that's the standard
+intuition many people have.
+
+00:29:42.150 --> 00:29:44.702 align:middle line:84%
+Most people, if you
+can earn more at work,
+
+00:29:44.702 --> 00:29:46.160 align:middle line:84%
+work less hard or
+more hard, people
+
+00:29:46.160 --> 00:29:51.260 align:middle line:84%
+say, I work more hard because
+I get more return for my work.
+
+00:29:51.260 --> 00:29:56.670 align:middle line:84%
+But the income effect,
+now goes the other way,
+
+00:29:56.670 --> 00:29:59.330 align:middle line:90%
+even if leisure is normal.
+
+00:29:59.330 --> 00:30:01.590 align:middle line:84%
+Before, to get the income
+effect to go the other way,
+
+00:30:01.590 --> 00:30:03.680 align:middle line:90%
+we need pizza to be inferior.
+
+00:30:03.680 --> 00:30:05.550 align:middle line:90%
+That's not true anymore.
+
+00:30:05.550 --> 00:30:06.470 align:middle line:90%
+Why?
+
+00:30:06.470 --> 00:30:09.230 align:middle line:84%
+Because think of what the
+income effect does here.
+
+00:30:09.230 --> 00:30:14.270 align:middle line:84%
+The income effect is as the
+wage goes up, I'm richer.
+
+00:30:14.270 --> 00:30:19.280 align:middle line:84%
+When I'm richer, I want
+more of all normal goods.
+
+00:30:19.280 --> 00:30:24.470 align:middle line:84%
+Leisure is a normal good,
+so I want more of it.
+
+00:30:24.470 --> 00:30:26.600 align:middle line:84%
+So if leisure is
+a normal good, is
+
+00:30:26.600 --> 00:30:29.390 align:middle line:84%
+this for everyone
+except MIT students,
+
+00:30:29.390 --> 00:30:32.370 align:middle line:84%
+that as your income goes
+up, you want more of it.
+
+00:30:32.370 --> 00:30:35.980 align:middle line:84%
+So here, the income effect
+offsets the substitution effect
+
+00:30:35.980 --> 00:30:37.330 align:middle line:90%
+without having a weird case.
+
+00:30:37.330 --> 00:30:38.560 align:middle line:90%
+You don't need to be ramen.
+
+00:30:38.560 --> 00:30:39.893 align:middle line:90%
+You don't need an inferior good.
+
+00:30:39.893 --> 00:30:42.630 align:middle line:84%
+For a normal good,
+the income effect
+
+00:30:42.630 --> 00:30:43.990 align:middle line:90%
+offsets the substitution effect.
+
+00:30:43.990 --> 00:30:45.720 align:middle line:84%
+And that's why we learn the
+fucking income-substitution
+
+00:30:45.720 --> 00:30:46.320 align:middle line:90%
+effects.
+
+00:30:46.320 --> 00:30:47.550 align:middle line:90%
+They're a pain in the ass.
+
+00:30:47.550 --> 00:30:48.940 align:middle line:84%
+It didn't matter
+for consumer theory,
+
+00:30:48.940 --> 00:30:50.410 align:middle line:84%
+because I said there
+are no Giffen goods.
+
+00:30:50.410 --> 00:30:52.410 align:middle line:84%
+That's why we learn them
+because they do matter
+
+00:30:52.410 --> 00:30:54.570 align:middle line:90%
+when it comes to factor supply.
+
+00:30:54.570 --> 00:30:56.850 align:middle line:84%
+Income substitution
+effects do matter.
+
+00:30:56.850 --> 00:31:00.300 align:middle line:84%
+So in fact, it's natural that
+I think of substitution effects
+
+00:31:00.300 --> 00:31:01.300 align:middle line:90%
+that offset each other.
+
+00:31:01.300 --> 00:31:03.610 align:middle line:84%
+Let's once again review
+what these effects are.
+
+00:31:03.610 --> 00:31:05.740 align:middle line:90%
+The substitution effect is g.
+
+00:31:05.740 --> 00:31:10.030 align:middle line:84%
+Every hour of work makes it
+more costly to sit at home.
+
+00:31:10.030 --> 00:31:11.970 align:middle line:90%
+So I'm going to work more.
+
+00:31:11.970 --> 00:31:16.770 align:middle line:84%
+The income effect is,
+wow, I'm richer now.
+
+00:31:16.770 --> 00:31:19.740 align:middle line:84%
+therefore, I want more
+of all normal goods.
+
+00:31:19.740 --> 00:31:22.232 align:middle line:84%
+Leisure is a normal good,
+so I want more leisure,
+
+00:31:22.232 --> 00:31:23.315 align:middle line:90%
+so I'm going to work less.
+
+00:31:23.315 --> 00:31:26.080 align:middle line:90%
+
+
+00:31:26.080 --> 00:31:28.300 align:middle line:84%
+I find that effect very
+hard to understand.
+
+00:31:28.300 --> 00:31:30.000 align:middle line:84%
+I think the best
+intuition is what
+
+00:31:30.000 --> 00:31:32.860 align:middle line:84%
+we call the target-income
+model, which is what
+
+00:31:32.860 --> 00:31:34.100 align:middle line:90%
+I used in the example here.
+
+00:31:34.100 --> 00:31:37.490 align:middle line:84%
+Imagine you just simply want
+to work hard enough to buy x.
+
+00:31:37.490 --> 00:31:39.760 align:middle line:90%
+You have a target income.
+
+00:31:39.760 --> 00:31:42.430 align:middle line:84%
+In that case, by
+definition, a higher wage
+
+00:31:42.430 --> 00:31:43.760 align:middle line:90%
+caused you to work less hard.
+
+00:31:43.760 --> 00:31:45.590 align:middle line:84%
+That was the intuition
+that was given here.
+
+00:31:45.590 --> 00:31:48.760 align:middle line:84%
+That was the
+target-income intuition.
+
+00:31:48.760 --> 00:31:51.370 align:middle line:84%
+That's the income effect
+dominating the substitution
+
+00:31:51.370 --> 00:31:52.930 align:middle line:90%
+effect.
+
+00:31:52.930 --> 00:31:56.170 align:middle line:84%
+So whether a higher
+wage leads you
+
+00:31:56.170 --> 00:32:00.100 align:middle line:84%
+to work harder or less harder,
+or in terms of the model,
+
+00:32:00.100 --> 00:32:02.980 align:middle line:84%
+leads you to take less
+leisure or more leisure,
+
+00:32:02.980 --> 00:32:07.870 align:middle line:84%
+will depend on the relative size
+of the income and substitution
+
+00:32:07.870 --> 00:32:08.810 align:middle line:90%
+effects.
+
+00:32:08.810 --> 00:32:13.300 align:middle line:84%
+So in figure 15.2, we've got
+a substitution effect that's
+
+00:32:13.300 --> 00:32:15.610 align:middle line:90%
+larger than an income effect.
+
+00:32:15.610 --> 00:32:19.100 align:middle line:84%
+Therefore, leisure
+overall goes down.
+
+00:32:19.100 --> 00:32:22.210 align:middle line:84%
+The higher wage causes
+you to take less leisure
+
+00:32:22.210 --> 00:32:23.570 align:middle line:90%
+and therefore, to work harder.
+
+00:32:23.570 --> 00:32:29.230 align:middle line:84%
+But in figure 15.3,
+we have the opposite.
+
+00:32:29.230 --> 00:32:31.750 align:middle line:84%
+We have an income effect that
+dominates the substitution
+
+00:32:31.750 --> 00:32:33.520 align:middle line:90%
+effect.
+
+00:32:33.520 --> 00:32:37.660 align:middle line:84%
+Therefore, a higher
+wage causes you
+
+00:32:37.660 --> 00:32:41.792 align:middle line:90%
+to take more leisure, not less.
+
+00:32:41.792 --> 00:32:42.500 align:middle line:90%
+Think about this.
+
+00:32:42.500 --> 00:32:44.210 align:middle line:90%
+This is a Giffen good.
+
+00:32:44.210 --> 00:32:46.210 align:middle line:84%
+This is saying a higher
+price causes you to want
+
+00:32:46.210 --> 00:32:47.900 align:middle line:90%
+more of something, right?
+
+00:32:47.900 --> 00:32:50.450 align:middle line:84%
+A higher price of leisure
+causes you to want more of it.
+
+00:32:50.450 --> 00:32:52.010 align:middle line:90%
+But it's not a weird case.
+
+00:32:52.010 --> 00:32:52.820 align:middle line:90%
+It seems sensible.
+
+00:32:52.820 --> 00:32:55.660 align:middle line:84%
+In fact, that was the intuition
+that was given to me first.
+
+00:32:55.660 --> 00:32:58.310 align:middle line:84%
+So here, Giffen goods are
+not rare and mythical.
+
+00:32:58.310 --> 00:32:59.890 align:middle line:90%
+They're real.
+
+00:32:59.890 --> 00:33:02.398 align:middle line:84%
+Because the income effect, you
+don't need an inferior good,
+
+00:33:02.398 --> 00:33:04.690 align:middle line:84%
+it's just the classic case
+of the income effect offsets
+
+00:33:04.690 --> 00:33:06.340 align:middle line:90%
+the substitution effect.
+
+00:33:06.340 --> 00:33:08.450 align:middle line:90%
+OK, let me pause there.
+
+00:33:08.450 --> 00:33:10.370 align:middle line:90%
+That is a hard intuition.
+
+00:33:10.370 --> 00:33:13.410 align:middle line:84%
+And let me see if people
+have questions about that.
+
+00:33:13.410 --> 00:33:18.130 align:middle line:90%
+
+
+00:33:18.130 --> 00:33:22.780 align:middle line:90%
+OK, so here's the key point.
+
+00:33:22.780 --> 00:33:26.740 align:middle line:84%
+If substitution
+effects dominate,
+
+00:33:26.740 --> 00:33:33.080 align:middle line:84%
+then a higher wage
+leads to less leisure.
+
+00:33:33.080 --> 00:33:39.900 align:middle line:84%
+So therefore, if we translate
+that to a leisure-demand curve,
+
+00:33:39.900 --> 00:33:44.420 align:middle line:84%
+that translates to a
+downward-sloping leisure-demand
+
+00:33:44.420 --> 00:33:45.950 align:middle line:90%
+curve.
+
+00:33:45.950 --> 00:33:48.750 align:middle line:90%
+Demand curve slopes down.
+
+00:33:48.750 --> 00:33:50.660 align:middle line:84%
+I put this in the
+handout, but if you've
+
+00:33:50.660 --> 00:33:54.260 align:middle line:84%
+got a leisure-demand curve where
+here's the amount of leisure,
+
+00:33:54.260 --> 00:33:57.120 align:middle line:84%
+and here's the price of
+leisure, which is the wage,
+
+00:33:57.120 --> 00:33:58.085 align:middle line:90%
+then it slopes down.
+
+00:33:58.085 --> 00:34:02.030 align:middle line:90%
+
+
+00:34:02.030 --> 00:34:06.800 align:middle line:84%
+Basically, the higher the wage,
+the less leisure you want.
+
+00:34:06.800 --> 00:34:08.370 align:middle line:90%
+But we don't care about leisure.
+
+00:34:08.370 --> 00:34:09.719 align:middle line:90%
+In the end, we care about labor.
+
+00:34:09.719 --> 00:34:17.630 align:middle line:84%
+This translates when we do labor
+to wage, to a rising supply
+
+00:34:17.630 --> 00:34:19.790 align:middle line:90%
+curve.
+
+00:34:19.790 --> 00:34:24.020 align:middle line:84%
+That is the wage goes
+up, you get more labor.
+
+00:34:24.020 --> 00:34:28.998 align:middle line:84%
+So once again, we model
+this, but we care about this.
+
+00:34:28.998 --> 00:34:30.790 align:middle line:84%
+We're talking about
+labor supply, remember,
+
+00:34:30.790 --> 00:34:31.707 align:middle line:90%
+at the end of the day.
+
+00:34:31.707 --> 00:34:33.989 align:middle line:84%
+That's what this part of
+the lecture is called.
+
+00:34:33.989 --> 00:34:37.330 align:middle line:84%
+So what it's saying is if
+substitution effects dominate,
+
+00:34:37.330 --> 00:34:39.570 align:middle line:84%
+we get the typical
+upward-sloping supply
+
+00:34:39.570 --> 00:34:41.050 align:middle line:90%
+curve we know and love.
+
+00:34:41.050 --> 00:34:44.380 align:middle line:84%
+Indeed, when I we talked
+about labor markets before,
+
+00:34:44.380 --> 00:34:46.710 align:middle line:90%
+that's what I assumed.
+
+00:34:46.710 --> 00:34:49.350 align:middle line:84%
+But in fact, that
+doesn't have to happen.
+
+00:34:49.350 --> 00:34:54.239 align:middle line:84%
+If income effects dominate,
+then in that case,
+
+00:34:54.239 --> 00:34:55.830 align:middle line:84%
+if income effects
+dominate, you're
+
+00:34:55.830 --> 00:34:58.260 align:middle line:84%
+going to get a
+downward-sloping demand.
+
+00:34:58.260 --> 00:35:00.540 align:middle line:84%
+If income effects dominate,
+you get a demand curve
+
+00:35:00.540 --> 00:35:06.405 align:middle line:84%
+that looks like that and a
+supply curve that's backwards.
+
+00:35:06.405 --> 00:35:08.280 align:middle line:84%
+You're going to get a
+downward-sloping supply
+
+00:35:08.280 --> 00:35:12.030 align:middle line:90%
+curve, which is pretty screwy.
+
+00:35:12.030 --> 00:35:14.200 align:middle line:90%
+But that's the implication.
+
+00:35:14.200 --> 00:35:17.910 align:middle line:84%
+If income effects
+dominate, then higher wages
+
+00:35:17.910 --> 00:35:23.160 align:middle line:84%
+lead to less work,
+which is pretty crazy.
+
+00:35:23.160 --> 00:35:25.500 align:middle line:84%
+Even though it was
+the initial intuition,
+
+00:35:25.500 --> 00:35:27.690 align:middle line:84%
+we were just used to
+upward-sloping supply curves
+
+00:35:27.690 --> 00:35:28.740 align:middle line:90%
+in this class.
+
+00:35:28.740 --> 00:35:33.410 align:middle line:84%
+This would end up with a
+downward-sloping supply curve.
+
+00:35:33.410 --> 00:35:37.970 align:middle line:90%
+OK, questions about that?
+
+00:35:37.970 --> 00:35:42.680 align:middle line:84%
+So this is really,
+really important
+
+00:35:42.680 --> 00:35:46.010 align:middle line:84%
+because fundamentally,
+one of the key policy
+
+00:35:46.010 --> 00:35:49.370 align:middle line:84%
+issues in America, is about
+how much workers get paid.
+
+00:35:49.370 --> 00:35:51.480 align:middle line:90%
+For example, should we tax work?
+
+00:35:51.480 --> 00:35:53.190 align:middle line:90%
+Should there be a minimum wage?
+
+00:35:53.190 --> 00:35:54.480 align:middle line:90%
+What about unions?
+
+00:35:54.480 --> 00:35:57.620 align:middle line:84%
+That's all about how
+much workers get paid.
+
+00:35:57.620 --> 00:35:59.840 align:middle line:84%
+Well, it's hard to
+evaluate that issue
+
+00:35:59.840 --> 00:36:01.953 align:middle line:84%
+if we don't know what
+effect that's going to have.
+
+00:36:01.953 --> 00:36:03.620 align:middle line:84%
+If paying workers
+more is going to cause
+
+00:36:03.620 --> 00:36:05.422 align:middle line:84%
+them to work more
+hard, or less hard,
+
+00:36:05.422 --> 00:36:07.880 align:middle line:84%
+that's pretty fundamental to
+understanding the implications
+
+00:36:07.880 --> 00:36:10.160 align:middle line:90%
+of raising the wage.
+
+00:36:10.160 --> 00:36:12.210 align:middle line:90%
+So what do we actually know?
+
+00:36:12.210 --> 00:36:14.850 align:middle line:84%
+Well, the evidence is
+actually fascinating.
+
+00:36:14.850 --> 00:36:16.920 align:middle line:84%
+What do we know
+about labor supply?
+
+00:36:16.920 --> 00:36:17.682 align:middle line:90%
+It's fascinating.
+
+00:36:17.682 --> 00:36:19.640 align:middle line:84%
+What I'm going to do to
+understand this, is I'm
+
+00:36:19.640 --> 00:36:21.830 align:middle line:90%
+going to talk about two groups.
+
+00:36:21.830 --> 00:36:27.960 align:middle line:84%
+Prime age, that is 25 to
+64-year-old married men
+
+00:36:27.960 --> 00:36:30.240 align:middle line:90%
+and married women.
+
+00:36:30.240 --> 00:36:31.740 align:middle line:84%
+Obviously, other
+groups aside, let's
+
+00:36:31.740 --> 00:36:33.360 align:middle line:84%
+just focus on
+those for a second.
+
+00:36:33.360 --> 00:36:36.730 align:middle line:84%
+I want you to start by casting
+your mind back to 50 years ago,
+
+00:36:36.730 --> 00:36:38.340 align:middle line:90%
+when I was a kid.
+
+00:36:38.340 --> 00:36:44.190 align:middle line:84%
+When I was a kid, almost
+every prime-age man worked,
+
+00:36:44.190 --> 00:36:49.170 align:middle line:84%
+and fewer than half
+prime-age women worked.
+
+00:36:49.170 --> 00:36:53.040 align:middle line:84%
+It was a very different labor
+market than it is today.
+
+00:36:53.040 --> 00:36:56.200 align:middle line:84%
+So what I want you to
+think about in that world,
+
+00:36:56.200 --> 00:37:00.330 align:middle line:84%
+I want you to think about and
+Intuit the size of substitution
+
+00:37:00.330 --> 00:37:01.450 align:middle line:90%
+and income effects.
+
+00:37:01.450 --> 00:37:07.835 align:middle line:84%
+So let's talk about married
+men and married women.
+
+00:37:07.835 --> 00:37:12.210 align:middle line:90%
+
+
+00:37:12.210 --> 00:37:18.540 align:middle line:84%
+And let's talk about
+their substitution effects
+
+00:37:18.540 --> 00:37:20.400 align:middle line:90%
+and their income effect.
+
+00:37:20.400 --> 00:37:23.580 align:middle line:84%
+And I just want you to
+think about relative sizes.
+
+00:37:23.580 --> 00:37:26.700 align:middle line:84%
+So let's start with the
+substitution effect.
+
+00:37:26.700 --> 00:37:29.690 align:middle line:84%
+Who do we think
+would have a bigger--
+
+00:37:29.690 --> 00:37:34.100 align:middle line:84%
+in the world of 50 years
+ago, the typical sexist world
+
+00:37:34.100 --> 00:37:37.400 align:middle line:84%
+where men were the breadwinners,
+women still worked but much less
+
+00:37:37.400 --> 00:37:42.560 align:middle line:84%
+than men, who do we think had
+the bigger substitution effect
+
+00:37:42.560 --> 00:37:43.820 align:middle line:90%
+and why?
+
+00:37:43.820 --> 00:37:47.460 align:middle line:84%
+Think about what drives
+the substitution effect,
+
+00:37:47.460 --> 00:37:48.835 align:middle line:84%
+and that'll help
+give the answer.
+
+00:37:48.835 --> 00:37:52.130 align:middle line:90%
+
+
+00:37:52.130 --> 00:37:53.714 align:middle line:90%
+Yeah?
+
+00:37:53.714 --> 00:37:57.180 align:middle line:84%
+AUDIENCE: Would women have a
+larger substitution effect?
+
+00:37:57.180 --> 00:37:59.220 align:middle line:84%
+Is it a better alternative
+to [INAUDIBLE]?
+
+00:37:59.220 --> 00:38:00.690 align:middle line:84%
+JONATHAN GRUBER: Well,
+not better is normative.
+
+00:38:00.690 --> 00:38:01.800 align:middle line:90%
+There's an alternative.
+
+00:38:01.800 --> 00:38:03.120 align:middle line:90%
+Men, there's no alternative.
+
+00:38:03.120 --> 00:38:05.220 align:middle line:84%
+If you were a man,
+[INAUDIBLE] good Lord,
+
+00:38:05.220 --> 00:38:07.880 align:middle line:84%
+you didn't spend time with
+your children, no man did that.
+
+00:38:07.880 --> 00:38:10.255 align:middle line:84%
+And you couldn't go golfing
+because your friends were all
+
+00:38:10.255 --> 00:38:10.800 align:middle line:90%
+working.
+
+00:38:10.800 --> 00:38:14.040 align:middle line:84%
+Basically, men 50 years
+ago, golfed and worked.
+
+00:38:14.040 --> 00:38:15.650 align:middle line:90%
+It's kind of what they did.
+
+00:38:15.650 --> 00:38:18.830 align:middle line:84%
+OK, so basically,
+there's no substitution.
+
+00:38:18.830 --> 00:38:19.830 align:middle line:90%
+You got to work.
+
+00:38:19.830 --> 00:38:21.090 align:middle line:90%
+What else are you going to do?
+
+00:38:21.090 --> 00:38:22.980 align:middle line:90%
+Women had alternatives.
+
+00:38:22.980 --> 00:38:25.002 align:middle line:84%
+They were the primary
+child rearing,
+
+00:38:25.002 --> 00:38:27.210 align:middle line:84%
+or even if they weren't,
+many women without kids just
+
+00:38:27.210 --> 00:38:28.180 align:middle line:90%
+simply didn't work.
+
+00:38:28.180 --> 00:38:29.350 align:middle line:90%
+That was an alternative.
+
+00:38:29.350 --> 00:38:32.070 align:middle line:84%
+It wasn't viewed
+negatively socially,
+
+00:38:32.070 --> 00:38:34.410 align:middle line:90%
+maybe not 60 years ago.
+
+00:38:34.410 --> 00:38:35.710 align:middle line:90%
+But it was the alternative.
+
+00:38:35.710 --> 00:38:40.050 align:middle line:84%
+So the substitution effect
+could be quite big for women
+
+00:38:40.050 --> 00:38:42.030 align:middle line:90%
+because they have alternatives.
+
+00:38:42.030 --> 00:38:47.100 align:middle line:84%
+So they can decide, gee,
+when the wage goes up,
+
+00:38:47.100 --> 00:38:48.830 align:middle line:84%
+that makes leisure
+more expensive,
+
+00:38:48.830 --> 00:38:49.990 align:middle line:90%
+might want to work more.
+
+00:38:49.990 --> 00:38:52.000 align:middle line:84%
+Whereas the men, they
+were already working,
+
+00:38:52.000 --> 00:38:53.750 align:middle line:84%
+there wasn't a lot of
+decision to be made.
+
+00:38:53.750 --> 00:38:54.540 align:middle line:90%
+AUDIENCE: [INAUDIBLE].
+
+00:38:54.540 --> 00:38:55.380 align:middle line:90%
+JONATHAN GRUBER: Yeah?
+
+00:38:55.380 --> 00:38:56.190 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:38:56.190 --> 00:38:57.607 align:middle line:84%
+JONATHAN GRUBER:
+Oh, women, sorry,
+
+00:38:57.607 --> 00:39:06.960 align:middle line:84%
+that's backwards, small,
+small, big, OK, Now, here's
+
+00:39:06.960 --> 00:39:08.460 align:middle line:90%
+an even harder one.
+
+00:39:08.460 --> 00:39:09.940 align:middle line:90%
+What about the income effect?
+
+00:39:09.940 --> 00:39:12.810 align:middle line:84%
+I'm not going to ask this
+one because it's hard.
+
+00:39:12.810 --> 00:39:19.050 align:middle line:84%
+The income effect is tricky
+because the income effect is not
+
+00:39:19.050 --> 00:39:23.080 align:middle line:84%
+just how responsive
+your work is to income,
+
+00:39:23.080 --> 00:39:26.570 align:middle line:84%
+but it also depends on how
+much you're already working.
+
+00:39:26.570 --> 00:39:33.590 align:middle line:84%
+If you're not working,
+if you are not working,
+
+00:39:33.590 --> 00:39:36.680 align:middle line:90%
+then there's no income effect.
+
+00:39:36.680 --> 00:39:40.220 align:middle line:84%
+Because my income doesn't
+change when the wage goes up.
+
+00:39:40.220 --> 00:39:45.120 align:middle line:84%
+So my income changes more
+the more I'm working.
+
+00:39:45.120 --> 00:39:48.050 align:middle line:84%
+So the income effect is
+really, technically, it's
+
+00:39:48.050 --> 00:40:00.170 align:middle line:84%
+measured as dl or dh dy time
+y0, times your initial income.
+
+00:40:00.170 --> 00:40:04.250 align:middle line:84%
+Well if you're women,
+many of them didn't work.
+
+00:40:04.250 --> 00:40:06.450 align:middle line:84%
+So they had a small
+income effect.
+
+00:40:06.450 --> 00:40:07.860 align:middle line:90%
+Men, they worked.
+
+00:40:07.860 --> 00:40:10.983 align:middle line:84%
+Sigma effect was bigger, now,
+maybe not big, but bigger.
+
+00:40:10.983 --> 00:40:12.650 align:middle line:84%
+So you might say here,
+the income effect
+
+00:40:12.650 --> 00:40:16.310 align:middle line:84%
+is bigger because women
+didn't have an income effect
+
+00:40:16.310 --> 00:40:19.310 align:middle line:90%
+because they weren't working.
+
+00:40:19.310 --> 00:40:24.730 align:middle line:84%
+So you've got a situation
+where men have--
+
+00:40:24.730 --> 00:40:27.660 align:middle line:84%
+I did this wrong
+again, shit, bigger.
+
+00:40:27.660 --> 00:40:30.310 align:middle line:90%
+
+
+00:40:30.310 --> 00:40:36.220 align:middle line:84%
+OK, so we have a situation where
+men have a small substitution
+
+00:40:36.220 --> 00:40:40.820 align:middle line:84%
+effect and plausibly,
+a bigger income effect.
+
+00:40:40.820 --> 00:40:43.150 align:middle line:84%
+Women have a big substitution
+effect and not much
+
+00:40:43.150 --> 00:40:44.620 align:middle line:90%
+of an income effect.
+
+00:40:44.620 --> 00:40:48.700 align:middle line:84%
+Based on that, what should
+be the relative shapes
+
+00:40:48.700 --> 00:40:51.610 align:middle line:90%
+of their labor supply curves?
+
+00:40:51.610 --> 00:40:54.920 align:middle line:84%
+Who's labor supply curve
+should for sure slope up,
+
+00:40:54.920 --> 00:40:58.810 align:middle line:84%
+and whose would
+be more uncertain?
+
+00:40:58.810 --> 00:40:59.965 align:middle line:90%
+Yeah?
+
+00:40:59.965 --> 00:41:01.090 align:middle line:90%
+AUDIENCE: Women's slope up.
+
+00:41:01.090 --> 00:41:03.130 align:middle line:84%
+JONATHAN GRUBER: Women's
+curve would slope up
+
+00:41:03.130 --> 00:41:06.220 align:middle line:84%
+because the substitution
+effect would dominate.
+
+00:41:06.220 --> 00:41:08.410 align:middle line:90%
+Men's, we don't know.
+
+00:41:08.410 --> 00:41:12.308 align:middle line:84%
+[? Social ?] effect small, the
+income effect might be big.
+
+00:41:12.308 --> 00:41:13.850 align:middle line:84%
+It's certainly bigger
+than for women.
+
+00:41:13.850 --> 00:41:14.780 align:middle line:90%
+We don't know.
+
+00:41:14.780 --> 00:41:17.590 align:middle line:84%
+So in fact, we'd
+expect, intuitively,
+
+00:41:17.590 --> 00:41:22.520 align:middle line:84%
+that women would have a strong
+upward-sloping supply curve.
+
+00:41:22.520 --> 00:41:27.831 align:middle line:84%
+And then we wouldn't know,
+probably backwards, yeah?
+
+00:41:27.831 --> 00:41:30.800 align:middle line:84%
+AUDIENCE: What are the effects,
+or why isn't the income
+
+00:41:30.800 --> 00:41:32.522 align:middle line:90%
+effects for men kind of small?
+
+00:41:32.522 --> 00:41:33.980 align:middle line:84%
+Because they're
+going to work for--
+
+00:41:33.980 --> 00:41:34.800 align:middle line:84%
+JONATHAN GRUBER:
+It might be small.
+
+00:41:34.800 --> 00:41:36.383 align:middle line:84%
+That's why it's
+saying it's uncertain.
+
+00:41:36.383 --> 00:41:42.500 align:middle line:84%
+It's bigger but still
+probably small, OK.
+
+00:41:42.500 --> 00:41:46.410 align:middle line:84%
+So we have for women, a clear
+big-- we'll call this zero.
+
+00:41:46.410 --> 00:41:48.660 align:middle line:84%
+OK, we have a clear big
+substitution effect zero here.
+
+00:41:48.660 --> 00:41:49.743 align:middle line:90%
+We know which way it goes.
+
+00:41:49.743 --> 00:41:51.410 align:middle line:90%
+Men it's not clear.
+
+00:41:51.410 --> 00:41:53.280 align:middle line:84%
+Well, what does
+the evidence say?
+
+00:41:53.280 --> 00:41:56.690 align:middle line:84%
+The evidence exactly lined
+up with our intuition, which
+
+00:41:56.690 --> 00:42:00.500 align:middle line:84%
+is women's labor supply
+curves were very strongly
+
+00:42:00.500 --> 00:42:01.680 align:middle line:90%
+upward sloping.
+
+00:42:01.680 --> 00:42:04.830 align:middle line:84%
+Women had fairly
+elastic labor supply.
+
+00:42:04.830 --> 00:42:09.050 align:middle line:84%
+The elasticity of labor supply
+for married women was about 0.5.
+
+00:42:09.050 --> 00:42:13.250 align:middle line:84%
+That is, for every 10% increase
+in wages, women were 5% harder.
+
+00:42:13.250 --> 00:42:15.630 align:middle line:84%
+For men, it was
+approximately zero,
+
+00:42:15.630 --> 00:42:20.630 align:middle line:84%
+maybe a little bit negative,
+but roughly speaking, zero.
+
+00:42:20.630 --> 00:42:24.940 align:middle line:84%
+So basically, labor
+supply curve shapes
+
+00:42:24.940 --> 00:42:28.870 align:middle line:84%
+comported with the intuition
+we get from theory.
+
+00:42:28.870 --> 00:42:31.840 align:middle line:84%
+Now, what do we
+think has happened
+
+00:42:31.840 --> 00:42:36.030 align:middle line:84%
+to the shape of women's labor
+supply curve over time and why?
+
+00:42:36.030 --> 00:42:38.910 align:middle line:90%
+
+
+00:42:38.910 --> 00:42:40.480 align:middle line:84%
+AUDIENCE: As supply
+increase, does
+
+00:42:40.480 --> 00:42:45.358 align:middle line:84%
+the substitution effect
+for men has also increased?
+
+00:42:45.358 --> 00:42:47.150 align:middle line:84%
+JONATHAN GRUBER: OK,
+you've skipped to men.
+
+00:42:47.150 --> 00:42:48.670 align:middle line:90%
+Let's focus just on women.
+
+00:42:48.670 --> 00:42:50.815 align:middle line:90%
+What's changed for women?
+
+00:42:50.815 --> 00:42:53.388 align:middle line:84%
+AUDIENCE: They have less
+domestic responsibilities
+
+00:42:53.388 --> 00:42:54.680 align:middle line:90%
+because they share it with men.
+
+00:42:54.680 --> 00:42:57.222 align:middle line:84%
+JONATHAN GRUBER: Right, but does
+that make their substitution
+
+00:42:57.222 --> 00:43:00.080 align:middle line:90%
+options better or worse?
+
+00:43:00.080 --> 00:43:02.440 align:middle line:84%
+Are women freer in
+some sense, or less
+
+00:43:02.440 --> 00:43:04.578 align:middle line:90%
+free to decide whether to work?
+
+00:43:04.578 --> 00:43:06.505 align:middle line:90%
+AUDIENCE: Freer.
+
+00:43:06.505 --> 00:43:07.990 align:middle line:84%
+JONATHAN GRUBER:
+I wouldn't say so.
+
+00:43:07.990 --> 00:43:10.360 align:middle line:84%
+I mean, certainly female
+labor participation
+
+00:43:10.360 --> 00:43:13.510 align:middle line:84%
+has gone up from less
+than 50%, to 80%.
+
+00:43:13.510 --> 00:43:15.710 align:middle line:84%
+I would say if you ask
+many women who work,
+
+00:43:15.710 --> 00:43:18.380 align:middle line:84%
+they wouldn't say they
+do so because it's free.
+
+00:43:18.380 --> 00:43:20.030 align:middle line:84%
+They'd say do so
+because they need to.
+
+00:43:20.030 --> 00:43:21.817 align:middle line:84%
+The family needs the
+money, or it's just,
+
+00:43:21.817 --> 00:43:24.150 align:middle line:84%
+women's work has become, in
+some sense, like men's work.
+
+00:43:24.150 --> 00:43:26.420 align:middle line:84%
+It's socially unacceptable
+to just hang out at home
+
+00:43:26.420 --> 00:43:29.597 align:middle line:84%
+if you're a woman, like it was
+socially unacceptable for a man.
+
+00:43:29.597 --> 00:43:31.430 align:middle line:84%
+So in some sense, their
+substitution effects
+
+00:43:31.430 --> 00:43:35.190 align:middle line:84%
+gone down because it's
+become more like men.
+
+00:43:35.190 --> 00:43:37.970 align:middle line:84%
+They basically-- now
+working is the default.
+
+00:43:37.970 --> 00:43:39.830 align:middle line:84%
+The women in this
+class all expect
+
+00:43:39.830 --> 00:43:41.280 align:middle line:84%
+to go to work when
+they graduate.
+
+00:43:41.280 --> 00:43:43.050 align:middle line:90%
+That was not true 60 years ago.
+
+00:43:43.050 --> 00:43:47.400 align:middle line:84%
+Maybe here at MIT, but
+not most places, OK.
+
+00:43:47.400 --> 00:43:50.330 align:middle line:84%
+So there's not much of
+a substitution effect
+
+00:43:50.330 --> 00:43:52.190 align:middle line:90%
+because you're going to work.
+
+00:43:52.190 --> 00:43:54.890 align:middle line:84%
+Likewise, your income
+effect has gone up
+
+00:43:54.890 --> 00:43:56.510 align:middle line:90%
+because now you have income.
+
+00:43:56.510 --> 00:44:01.220 align:middle line:84%
+So women's labor-supply
+curve has gotten steeper.
+
+00:44:01.220 --> 00:44:03.512 align:middle line:84%
+Their labor supply
+looks more like men.
+
+00:44:03.512 --> 00:44:05.220 align:middle line:84%
+The amount they work
+looks more like men,
+
+00:44:05.220 --> 00:44:08.240 align:middle line:84%
+so their labor-supply
+curve looks more like men.
+
+00:44:08.240 --> 00:44:09.770 align:middle line:84%
+Now, let me come
+back to that answer
+
+00:44:09.770 --> 00:44:11.900 align:middle line:84%
+because part of the
+reason why is that you're
+
+00:44:11.900 --> 00:44:14.240 align:middle line:90%
+wrong about one thing.
+
+00:44:14.240 --> 00:44:17.540 align:middle line:84%
+You might think, well, gee,
+then men's labor-supply curves
+
+00:44:17.540 --> 00:44:20.270 align:middle line:84%
+must be getting flatter,
+but they're not.
+
+00:44:20.270 --> 00:44:24.130 align:middle line:84%
+Because men still don't
+take care of the kids.
+
+00:44:24.130 --> 00:44:29.410 align:middle line:84%
+So basically, women work
+hard, and men work hard.
+
+00:44:29.410 --> 00:44:32.560 align:middle line:84%
+The difference is the kids
+are now in child care.
+
+00:44:32.560 --> 00:44:35.380 align:middle line:84%
+So your intuition, which
+is, gee, women and men will
+
+00:44:35.380 --> 00:44:37.990 align:middle line:84%
+trade off, men will become
+more flexible, that's wrong.
+
+00:44:37.990 --> 00:44:42.460 align:middle line:84%
+Women became more inflexible,
+and men stayed inflexible.
+
+00:44:42.460 --> 00:44:45.140 align:middle line:84%
+And the difference is
+child growth and childcare.
+
+00:44:45.140 --> 00:44:47.962 align:middle line:84%
+So basically, it's
+a fascinating--
+
+00:44:47.962 --> 00:44:49.670 align:middle line:84%
+your intuition on what
+happened to women,
+
+00:44:49.670 --> 00:44:51.420 align:middle line:84%
+and once they gave you
+the man factor, you
+
+00:44:51.420 --> 00:44:53.620 align:middle line:84%
+get the intuition of why
+women's labor supply became
+
+00:44:53.620 --> 00:44:56.780 align:middle line:84%
+more inelastic,
+became more vertical.
+
+00:44:56.780 --> 00:45:00.800 align:middle line:84%
+But partly, it's because
+men's didn't adjust either.
+
+00:45:00.800 --> 00:45:02.620 align:middle line:84%
+And we're now in a
+world where basically,
+
+00:45:02.620 --> 00:45:06.490 align:middle line:84%
+in almost all couples,
+both partners work.
+
+00:45:06.490 --> 00:45:10.630 align:middle line:90%
+OK, questions about that?
+
+00:45:10.630 --> 00:45:16.000 align:middle line:84%
+OK, I want to end with an
+interesting application
+
+00:45:16.000 --> 00:45:19.530 align:middle line:84%
+from one of my really favorite
+interesting empirical studies
+
+00:45:19.530 --> 00:45:24.552 align:middle line:84%
+in economics, which is thinking
+about free trade-- we haven't
+
+00:45:24.552 --> 00:45:25.510 align:middle line:90%
+talked about trade yet.
+
+00:45:25.510 --> 00:45:27.090 align:middle line:84%
+We'll come to that
+in a few lectures,
+
+00:45:27.090 --> 00:45:30.360 align:middle line:84%
+but I'll use some basic
+intuition, --and the impacts
+
+00:45:30.360 --> 00:45:33.450 align:middle line:90%
+on child labor.
+
+00:45:33.450 --> 00:45:37.720 align:middle line:84%
+Now, what I want to do, is I
+want to set up the problem,
+
+00:45:37.720 --> 00:45:40.270 align:middle line:84%
+but I don't want to rush,
+so we'll solve it next time.
+
+00:45:40.270 --> 00:45:42.090 align:middle line:84%
+So Andrew, let's have
+these last couple
+
+00:45:42.090 --> 00:45:44.130 align:middle line:84%
+diagrams be the first couple of
+diagrams in the next lecture's
+
+00:45:44.130 --> 00:45:44.890 align:middle line:90%
+handout.
+
+00:45:44.890 --> 00:45:45.990 align:middle line:84%
+So I want to set up
+the problem, but I
+
+00:45:45.990 --> 00:45:48.032 align:middle line:84%
+don't want to rush to
+solve because it's a really
+
+00:45:48.032 --> 00:45:50.400 align:middle line:90%
+important intuition, OK.
+
+00:45:50.400 --> 00:45:53.670 align:middle line:84%
+A common criticism
+of free trade,
+
+00:45:53.670 --> 00:45:57.990 align:middle line:84%
+is that it will
+induce child labor.
+
+00:45:57.990 --> 00:46:01.750 align:middle line:84%
+They will say,
+people will say, gee,
+
+00:46:01.750 --> 00:46:05.005 align:middle line:84%
+if there's more free trade,
+that means countries are going
+
+00:46:05.005 --> 00:46:06.630 align:middle line:84%
+to sell more stuff,
+that means kids are
+
+00:46:06.630 --> 00:46:07.840 align:middle line:90%
+going to have to go to work.
+
+00:46:07.840 --> 00:46:12.270 align:middle line:84%
+And that's a major reason
+to not allow free trade.
+
+00:46:12.270 --> 00:46:15.570 align:middle line:84%
+So we can actually
+analyze that and show why
+
+00:46:15.570 --> 00:46:19.300 align:middle line:90%
+that intuition may be wrong.
+
+00:46:19.300 --> 00:46:23.710 align:middle line:84%
+To see that, let's talk
+about the country of Vietnam.
+
+00:46:23.710 --> 00:46:26.320 align:middle line:84%
+I was just in
+Vietnam this spring.
+
+00:46:26.320 --> 00:46:35.540 align:middle line:84%
+Before the early 1990s, Vietnam
+could not export its main crop,
+
+00:46:35.540 --> 00:46:38.560 align:middle line:84%
+which is rice because
+there was all these--
+
+00:46:38.560 --> 00:46:40.100 align:middle line:90%
+because war was going on.
+
+00:46:40.100 --> 00:46:42.230 align:middle line:90%
+The US was still mad at Vietnam.
+
+00:46:42.230 --> 00:46:44.410 align:middle line:90%
+There was a lot of barriers.
+
+00:46:44.410 --> 00:46:47.800 align:middle line:84%
+So Vietnam could not export
+its main crop, which is rice.
+
+00:46:47.800 --> 00:46:53.420 align:middle line:84%
+So let's look at figure 15.4
+to show what effect that has.
+
+00:46:53.420 --> 00:46:56.197 align:middle line:84%
+And also Vietnam, also, wouldn't
+let farmers export rice.
+
+00:46:56.197 --> 00:46:58.280 align:middle line:84%
+It wasn't just other
+countries who didn't want it.
+
+00:46:58.280 --> 00:47:00.170 align:middle line:84%
+Vietnam wouldn't
+let it be exported.
+
+00:47:00.170 --> 00:47:02.420 align:middle line:84%
+Vietnam said no, we need the
+rice here for our people.
+
+00:47:02.420 --> 00:47:03.610 align:middle line:90%
+We won't export it.
+
+00:47:03.610 --> 00:47:07.370 align:middle line:84%
+So the rice market in Vietnam,
+is described in figure 15.4.
+
+00:47:07.370 --> 00:47:09.380 align:middle line:84%
+On the x-axis, you
+have quantity of rice.
+
+00:47:09.380 --> 00:47:11.380 align:middle line:84%
+On the y-axis, you
+have the price.
+
+00:47:11.380 --> 00:47:13.360 align:middle line:84%
+You have a supply
+of rice that will
+
+00:47:13.360 --> 00:47:16.420 align:middle line:84%
+be unchanged for this
+example, S sub v. That's
+
+00:47:16.420 --> 00:47:18.820 align:middle line:84%
+the domestic supply
+of rice in Vietnam.
+
+00:47:18.820 --> 00:47:21.430 align:middle line:84%
+And you had a domestic
+demand for rice.
+
+00:47:21.430 --> 00:47:23.820 align:middle line:90%
+That's D sub v.
+
+00:47:23.820 --> 00:47:27.850 align:middle line:84%
+And the government said,
+we cannot export rice.
+
+00:47:27.850 --> 00:47:29.730 align:middle line:84%
+So what that meant
+was the rice market
+
+00:47:29.730 --> 00:47:32.950 align:middle line:84%
+will be forced at equilibrium,
+at that quota line,
+
+00:47:32.950 --> 00:47:35.700 align:middle line:90%
+at a quantity Qv and a price Pv.
+
+00:47:35.700 --> 00:47:39.810 align:middle line:84%
+That would be the
+government-enforced equilibrium.
+
+00:47:39.810 --> 00:47:43.290 align:middle line:84%
+OK, what happened after 1989,
+is they let Vietnam export rice.
+
+00:47:43.290 --> 00:47:47.040 align:middle line:84%
+In particular, after 1994, when
+the US normalized relations
+
+00:47:47.040 --> 00:47:51.300 align:middle line:84%
+with Vietnam, they could
+export rice to the US.
+
+00:47:51.300 --> 00:47:55.170 align:middle line:84%
+What happened was that led to
+a massive increase in demand
+
+00:47:55.170 --> 00:47:57.510 align:middle line:84%
+for rice because the
+rest of the world
+
+00:47:57.510 --> 00:47:59.680 align:middle line:84%
+now wanted cheap
+Vietnamese rice.
+
+00:47:59.680 --> 00:48:05.580 align:middle line:84%
+That shifted out the
+demand curve from Dv to Dw.
+
+00:48:05.580 --> 00:48:08.340 align:middle line:84%
+Now it's the world
+demand for rice.
+
+00:48:08.340 --> 00:48:12.780 align:middle line:84%
+OK, shift f Dv to Dw, which
+meant that Vietnam now produced
+
+00:48:12.780 --> 00:48:16.240 align:middle line:90%
+more rice at a higher price.
+
+00:48:16.240 --> 00:48:20.240 align:middle line:84%
+And the criticism is, well,
+gee, to produce more rice,
+
+00:48:20.240 --> 00:48:21.680 align:middle line:90%
+you need more labor.
+
+00:48:21.680 --> 00:48:25.030 align:middle line:84%
+And a lot of that
+labor comes from kids.
+
+00:48:25.030 --> 00:48:29.270 align:middle line:84%
+And we see that criticism
+in a diagram in figure 15.5.
+
+00:48:29.270 --> 00:48:30.890 align:middle line:84%
+I think I will get
+through this now.
+
+00:48:30.890 --> 00:48:31.860 align:middle line:90%
+Just bear with me.
+
+00:48:31.860 --> 00:48:33.520 align:middle line:90%
+Might go one minute late.
+
+00:48:33.520 --> 00:48:37.030 align:middle line:84%
+Figure 15.5 is the diagram
+for child labor in Vietnam.
+
+00:48:37.030 --> 00:48:40.120 align:middle line:84%
+On the x-axis, the
+amount of child labor.
+
+00:48:40.120 --> 00:48:42.310 align:middle line:90%
+On the y-axis, is the wage.
+
+00:48:42.310 --> 00:48:45.820 align:middle line:84%
+In pre-trade, we're in
+equilibrium with L1 kids
+
+00:48:45.820 --> 00:48:49.570 align:middle line:84%
+working W1, working
+at a wage of W1.
+
+00:48:49.570 --> 00:48:51.020 align:middle line:90%
+Now, we have free trade.
+
+00:48:51.020 --> 00:48:56.080 align:middle line:84%
+What free trade does, is it
+increases the demand for labor.
+
+00:48:56.080 --> 00:48:59.680 align:middle line:84%
+The price has gone up, so if
+you flip back to figure 15.4,
+
+00:48:59.680 --> 00:49:01.060 align:middle line:90%
+you need more rice.
+
+00:49:01.060 --> 00:49:03.700 align:middle line:90%
+Q sub w is higher than Qv.
+
+00:49:03.700 --> 00:49:05.390 align:middle line:90%
+How do you produce more rice?
+
+00:49:05.390 --> 00:49:06.680 align:middle line:90%
+You have more workers.
+
+00:49:06.680 --> 00:49:08.450 align:middle line:90%
+Some of those workers are kids.
+
+00:49:08.450 --> 00:49:14.590 align:middle line:84%
+So that shifts up the demand
+for child labor from D1 to D2
+
+00:49:14.590 --> 00:49:17.220 align:middle line:84%
+and therefore, increases
+the amount of child labor
+
+00:49:17.220 --> 00:49:19.980 align:middle line:90%
+from L1 to L2.
+
+00:49:19.980 --> 00:49:22.680 align:middle line:84%
+And that is the story for
+why free trade increases
+
+00:49:22.680 --> 00:49:24.390 align:middle line:90%
+child labor.
+
+00:49:24.390 --> 00:49:26.520 align:middle line:90%
+What does it miss?
+
+00:49:26.520 --> 00:49:30.682 align:middle line:84%
+What it misses is the
+price of rice also went up.
+
+00:49:30.682 --> 00:49:32.890 align:middle line:84%
+And when the price of rice
+went up, what did that do?
+
+00:49:32.890 --> 00:49:34.720 align:middle line:90%
+It made the Vietnamese richer.
+
+00:49:34.720 --> 00:49:36.220 align:middle line:84%
+As an American, I
+was quite frankly,
+
+00:49:36.220 --> 00:49:38.137 align:middle line:84%
+as someone who grew up
+during the Vietnam War,
+
+00:49:38.137 --> 00:49:39.843 align:middle line:84%
+I was a little afraid
+to go to Vietnam.
+
+00:49:39.843 --> 00:49:41.260 align:middle line:84%
+What will they
+think of Americans?
+
+00:49:41.260 --> 00:49:42.790 align:middle line:90%
+They love Americans.
+
+00:49:42.790 --> 00:49:44.710 align:middle line:90%
+And their hero is Bill Clinton.
+
+00:49:44.710 --> 00:49:45.420 align:middle line:90%
+Why?
+
+00:49:45.420 --> 00:49:48.180 align:middle line:84%
+Because Bill Clinton normalized
+trade with Vietnam and let
+
+00:49:48.180 --> 00:49:50.370 align:middle line:84%
+them sell the rice in
+America, and their wealth
+
+00:49:50.370 --> 00:49:52.590 align:middle line:90%
+went up enormously.
+
+00:49:52.590 --> 00:49:55.500 align:middle line:84%
+What do you do
+when you're richer?
+
+00:49:55.500 --> 00:49:57.700 align:middle line:90%
+You buy more of normal goods.
+
+00:49:57.700 --> 00:49:59.530 align:middle line:90%
+What's a normal good?
+
+00:49:59.530 --> 00:50:01.600 align:middle line:90%
+Your kid not working.
+
+00:50:01.600 --> 00:50:02.730 align:middle line:90%
+[LAUGHTER]
+
+00:50:02.730 --> 00:50:05.590 align:middle line:84%
+People in Vietnam
+care about their kids.
+
+00:50:05.590 --> 00:50:07.750 align:middle line:84%
+They want their kids
+in school, not working.
+
+00:50:07.750 --> 00:50:11.200 align:middle line:84%
+So while it's true the demand
+for child labor went up,
+
+00:50:11.200 --> 00:50:15.040 align:middle line:84%
+the supply of child labor
+decreased because people
+
+00:50:15.040 --> 00:50:17.150 align:middle line:90%
+didn't want their kids to work.
+
+00:50:17.150 --> 00:50:22.360 align:middle line:84%
+So there was an opposite inward
+shift of the supply curve.
+
+00:50:22.360 --> 00:50:25.300 align:middle line:84%
+And indeed, if that
+shift was big enough,
+
+00:50:25.300 --> 00:50:27.620 align:middle line:90%
+you'd see a shift from S1 to S2.
+
+00:50:27.620 --> 00:50:31.065 align:middle line:84%
+If it was big enough all the way
+to S3, child labor could fall.
+
+00:50:31.065 --> 00:50:32.440 align:middle line:84%
+In other words,
+even though there
+
+00:50:32.440 --> 00:50:35.530 align:middle line:84%
+was more demand for child
+labor, the Vietnamese were so--
+
+00:50:35.530 --> 00:50:37.250 align:middle line:90%
+richer, so much richer.
+
+00:50:37.250 --> 00:50:39.190 align:middle line:84%
+They said, we don't
+want our kids to work.
+
+00:50:39.190 --> 00:50:42.940 align:middle line:84%
+So there's a reduction in
+child labor supply that
+
+00:50:42.940 --> 00:50:44.720 align:middle line:90%
+offset the increase in demand.
+
+00:50:44.720 --> 00:50:47.590 align:middle line:84%
+And you could actually
+see child labor falling.
+
+00:50:47.590 --> 00:50:49.510 align:middle line:84%
+There was a careful
+empirical study
+
+00:50:49.510 --> 00:50:51.440 align:middle line:84%
+done of trade
+liberalization in Vietnam,
+
+00:50:51.440 --> 00:50:53.380 align:middle line:90%
+and it found exactly that.
+
+00:50:53.380 --> 00:50:58.070 align:middle line:84%
+That freer trade led to
+less child labor, not more.
+
+00:50:58.070 --> 00:51:00.670 align:middle line:84%
+A fascinating example, I
+can use basic economics
+
+00:51:00.670 --> 00:51:03.890 align:middle line:84%
+to overcome what you might
+think is an easy intuition.
+
+00:51:03.890 --> 00:51:05.420 align:middle line:84%
+All right, I'm
+going to stop there.
+
+00:51:05.420 --> 00:51:06.560 align:middle line:90%
+Sorry to go long.
+
+00:51:06.560 --> 00:51:09.340 align:middle line:84%
+We'll come back and talk about
+the minimum wage and capital
+
+00:51:09.340 --> 00:51:11.430 align:middle line:90%
+supply next time.
+
+00:51:11.430 --> 00:51:14.000 align:middle line:90%

@@ -1,0 +1,3671 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.972 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.972 --> 00:00:03.451 align:middle line:90%
+[RUSTLING]
+
+00:00:03.451 --> 00:00:06.902 align:middle line:90%
+[CLICKING]
+
+00:00:06.902 --> 00:00:10.850 align:middle line:90%
+
+
+00:00:10.850 --> 00:00:13.310 align:middle line:84%
+JONATHAN GRUBER:
+So basically, we
+
+00:00:13.310 --> 00:00:16.340 align:middle line:84%
+proved that essentially,
+if you follow the steps
+
+00:00:16.340 --> 00:00:18.710 align:middle line:84%
+we followed so far in
+the course and derive
+
+00:00:18.710 --> 00:00:22.010 align:middle line:84%
+the perfectly competitive
+equilibrium outcome, that's
+
+00:00:22.010 --> 00:00:24.110 align:middle line:90%
+the best you can do.
+
+00:00:24.110 --> 00:00:28.010 align:middle line:84%
+Now, the best way to
+understand this example
+
+00:00:28.010 --> 00:00:33.620 align:middle line:84%
+is to ask how it gets messed
+up by government interventions.
+
+00:00:33.620 --> 00:00:37.530 align:middle line:84%
+In this world of perfectly
+competitive markets,
+
+00:00:37.530 --> 00:00:39.830 align:middle line:84%
+the government can
+only screw things up.
+
+00:00:39.830 --> 00:00:40.993 align:middle line:90%
+The market knows best.
+
+00:00:40.993 --> 00:00:42.660 align:middle line:84%
+The government can
+only screw things up.
+
+00:00:42.660 --> 00:00:45.502 align:middle line:84%
+And so I want to talk about
+a couple of examples of ways
+
+00:00:45.502 --> 00:00:47.210 align:middle line:84%
+the government could
+screw this market up
+
+00:00:47.210 --> 00:00:48.650 align:middle line:84%
+before coming back
+in a few lectures,
+
+00:00:48.650 --> 00:00:50.983 align:middle line:84%
+telling you why the government
+isn't always the bad guy.
+
+00:00:50.983 --> 00:00:54.060 align:middle line:90%
+But thus far, it is.
+
+00:00:54.060 --> 00:00:57.560 align:middle line:84%
+So for example, let's go
+back to our market for gas
+
+00:00:57.560 --> 00:00:59.980 align:middle line:90%
+and let's look at figure 10-1.
+
+00:00:59.980 --> 00:01:01.990 align:middle line:84%
+Imagine you're
+initially in equilibrium
+
+00:01:01.990 --> 00:01:05.890 align:middle line:90%
+in the market for gas at P1, Q1.
+
+00:01:05.890 --> 00:01:07.480 align:middle line:90%
+Point E1 is equilibrium.
+
+00:01:07.480 --> 00:01:08.230 align:middle line:90%
+Everybody's happy.
+
+00:01:08.230 --> 00:01:10.510 align:middle line:84%
+You're on the demand
+and supply curve.
+
+00:01:10.510 --> 00:01:12.550 align:middle line:84%
+And as I proved
+last time, that's
+
+00:01:12.550 --> 00:01:14.270 align:middle line:90%
+the welfare-maximizing outcome.
+
+00:01:14.270 --> 00:01:17.590 align:middle line:84%
+That's the outcome that
+maximizes the sum of producer
+
+00:01:17.590 --> 00:01:19.540 align:middle line:90%
+and consumer surpluses.
+
+00:01:19.540 --> 00:01:22.030 align:middle line:84%
+Now imagine there's a
+war in the Middle East,
+
+00:01:22.030 --> 00:01:24.700 align:middle line:90%
+as we unfortunately are having.
+
+00:01:24.700 --> 00:01:27.680 align:middle line:84%
+And that raises, as it will
+raise, the price of gas.
+
+00:01:27.680 --> 00:01:29.200 align:middle line:84%
+The price of gas
+is rising in the US
+
+00:01:29.200 --> 00:01:31.930 align:middle line:84%
+and will rise now because
+of these terrible events
+
+00:01:31.930 --> 00:01:33.760 align:middle line:90%
+in the Middle East.
+
+00:01:33.760 --> 00:01:38.020 align:middle line:84%
+And that results in a
+higher cost of getting oil.
+
+00:01:38.020 --> 00:01:41.230 align:middle line:90%
+That shifts up the supply curve.
+
+00:01:41.230 --> 00:01:45.285 align:middle line:84%
+And that leads to a
+higher price for gasoline.
+
+00:01:45.285 --> 00:01:46.660 align:middle line:84%
+So we went through
+these dynamics
+
+00:01:46.660 --> 00:01:48.640 align:middle line:84%
+last time, how
+that would happen.
+
+00:01:48.640 --> 00:01:52.150 align:middle line:90%
+And you move from E1 to E2.
+
+00:01:52.150 --> 00:01:57.160 align:middle line:84%
+Now, what does
+that do to welfare?
+
+00:01:57.160 --> 00:01:58.628 align:middle line:90%
+Positively we know what it does.
+
+00:01:58.628 --> 00:01:59.420 align:middle line:90%
+We've derived that.
+
+00:01:59.420 --> 00:02:00.520 align:middle line:90%
+What about normatively?
+
+00:02:00.520 --> 00:02:01.520 align:middle line:90%
+What's it do to welfare?
+
+00:02:01.520 --> 00:02:06.130 align:middle line:84%
+Well, before this supply
+shift, consumer surplus
+
+00:02:06.130 --> 00:02:09.850 align:middle line:90%
+was A plus B plus D plus E.
+
+00:02:09.850 --> 00:02:11.950 align:middle line:84%
+So before-- so we're
+talking about now government
+
+00:02:11.950 --> 00:02:13.900 align:middle line:90%
+interventions.
+
+00:02:13.900 --> 00:02:16.160 align:middle line:84%
+So let's say there's
+a supply shift.
+
+00:02:16.160 --> 00:02:23.590 align:middle line:84%
+So consumer surplus before the
+price rise, before the war,
+
+00:02:23.590 --> 00:02:29.500 align:middle line:84%
+the consumer surplus was
+A plus B plus D plus E.
+
+00:02:29.500 --> 00:02:33.290 align:middle line:84%
+And the producer surplus
+equaled consumer surplus.
+
+00:02:33.290 --> 00:02:40.990 align:middle line:84%
+And the producer surplus
+was C plus F plus G.
+
+00:02:40.990 --> 00:02:42.820 align:middle line:90%
+What has happened now?
+
+00:02:42.820 --> 00:02:45.760 align:middle line:84%
+Well, with the new
+equilibrium, E2,
+
+00:02:45.760 --> 00:02:51.340 align:middle line:84%
+consumer surplus has
+fallen to just A. We've
+
+00:02:51.340 --> 00:02:53.440 align:middle line:90%
+lost that entire trapezoid--
+
+00:02:53.440 --> 00:03:00.780 align:middle line:84%
+B plus D plus E.
+Producer surplus has--
+
+00:03:00.780 --> 00:03:07.060 align:middle line:84%
+producers have gained the area
+B because prices are higher.
+
+00:03:07.060 --> 00:03:11.250 align:middle line:84%
+But producers have
+lost F plus G.
+
+00:03:11.250 --> 00:03:18.660 align:middle line:84%
+So producer surplus has lost F
+plus G, but they've gained B.
+
+00:03:18.660 --> 00:03:30.840 align:middle line:84%
+So overall, society has
+lost D plus E plus F plus G.
+
+00:03:30.840 --> 00:03:34.380 align:middle line:84%
+That entire, if
+you will, sideways
+
+00:03:34.380 --> 00:03:38.250 align:middle line:90%
+trapezoid F, D, E, G is gone.
+
+00:03:38.250 --> 00:03:43.740 align:middle line:84%
+It's disappeared because
+now the price is higher.
+
+00:03:43.740 --> 00:03:45.498 align:middle line:90%
+And that's our welfare analysis.
+
+00:03:45.498 --> 00:03:47.290 align:middle line:84%
+And right now we're
+talking about good-bad.
+
+00:03:47.290 --> 00:03:49.368 align:middle line:84%
+We're not talking about
+how we feel about this.
+
+00:03:49.368 --> 00:03:51.160 align:middle line:84%
+We're just saying what
+happened positively.
+
+00:03:51.160 --> 00:03:52.827 align:middle line:84%
+What happened positively
+is welfare fell
+
+00:03:52.827 --> 00:03:57.700 align:middle line:90%
+by that trapezoid F, D, E, G.
+
+00:03:57.700 --> 00:04:00.565 align:middle line:84%
+However, imagine that
+voters are upset about this.
+
+00:04:00.565 --> 00:04:02.940 align:middle line:84%
+President Biden is up for
+reelection in a little bit more
+
+00:04:02.940 --> 00:04:04.030 align:middle line:90%
+than a year.
+
+00:04:04.030 --> 00:04:06.240 align:middle line:84%
+He may be worried that
+higher gas prices will hurt
+
+00:04:06.240 --> 00:04:09.290 align:middle line:90%
+his chances, as they often--
+
+00:04:09.290 --> 00:04:11.880 align:middle line:84%
+turns out, people's
+feelings about inflation
+
+00:04:11.880 --> 00:04:14.260 align:middle line:84%
+are heavily shaped by what
+happens to gas prices.
+
+00:04:14.260 --> 00:04:16.089 align:middle line:84%
+And he says, you know
+what we ought to do?
+
+00:04:16.089 --> 00:04:18.490 align:middle line:84%
+We ought to limit this
+price rise in gas.
+
+00:04:18.490 --> 00:04:20.880 align:middle line:84%
+Why don't we just
+tell the gas producers
+
+00:04:20.880 --> 00:04:23.550 align:middle line:84%
+that they can't
+raise their prices?
+
+00:04:23.550 --> 00:04:28.030 align:middle line:84%
+Why don't we set a price ceiling
+at P1 and just say, look,
+
+00:04:28.030 --> 00:04:29.600 align:middle line:84%
+the price of gas
+was, I don't know,
+
+00:04:29.600 --> 00:04:32.310 align:middle line:84%
+$3.50 before these
+latest events, $3,60.
+
+00:04:32.310 --> 00:04:33.610 align:middle line:90%
+You can't raise it.
+
+00:04:33.610 --> 00:04:34.943 align:middle line:90%
+It's got to stay $3.60 a gallon.
+
+00:04:34.943 --> 00:04:37.402 align:middle line:84%
+You can't raise it to $4.00 Or
+$4.50 or wherever it's going
+
+00:04:37.402 --> 00:04:38.220 align:middle line:90%
+to go to.
+
+00:04:38.220 --> 00:04:40.020 align:middle line:84%
+And then the voters
+will be happy
+
+00:04:40.020 --> 00:04:43.920 align:middle line:84%
+because they won't have
+to pay more for gas.
+
+00:04:43.920 --> 00:04:45.760 align:middle line:90%
+Well, what would that do?
+
+00:04:45.760 --> 00:04:53.240 align:middle line:84%
+We can show that
+in figure 10-2(ii).
+
+00:04:53.240 --> 00:04:55.140 align:middle line:84%
+So what is the effect
+of the price ceiling?
+
+00:04:55.140 --> 00:04:56.870 align:middle line:90%
+Let's walk through this slowly.
+
+00:04:56.870 --> 00:05:00.650 align:middle line:84%
+First thing is they set
+a price ceiling at P1.
+
+00:05:00.650 --> 00:05:02.750 align:middle line:84%
+So this is a price
+ceiling set at P1.
+
+00:05:02.750 --> 00:05:05.630 align:middle line:84%
+First question is, at
+a price ceiling of P1,
+
+00:05:05.630 --> 00:05:08.220 align:middle line:84%
+how much gas gets
+produced and why?
+
+00:05:08.220 --> 00:05:10.040 align:middle line:90%
+Someone tell me.
+
+00:05:10.040 --> 00:05:13.160 align:middle line:84%
+At a price ceiling of P1,
+if the government says
+
+00:05:13.160 --> 00:05:18.020 align:middle line:84%
+the price can't go above P1, how
+much gas gets produced and why?
+
+00:05:18.020 --> 00:05:20.005 align:middle line:84%
+What quantity of gas is
+produced in the market?
+
+00:05:20.005 --> 00:05:24.140 align:middle line:90%
+
+
+00:05:24.140 --> 00:05:24.925 align:middle line:90%
+And why?
+
+00:05:24.925 --> 00:05:27.405 align:middle line:90%
+
+
+00:05:27.405 --> 00:05:27.905 align:middle line:90%
+Yeah.
+
+00:05:27.905 --> 00:05:30.680 align:middle line:90%
+
+
+00:05:30.680 --> 00:05:31.550 align:middle line:90%
+You got to speak up.
+
+00:05:31.550 --> 00:05:33.148 align:middle line:90%
+AUDIENCE: A lower quantity.
+
+00:05:33.148 --> 00:05:35.690 align:middle line:84%
+JONATHAN GRUBER: Specifically,
+what quantity, lower quantity?
+
+00:05:35.690 --> 00:05:37.130 align:middle line:90%
+Q3 is produced.
+
+00:05:37.130 --> 00:05:39.500 align:middle line:90%
+And why is Q3 produced?
+
+00:05:39.500 --> 00:05:42.500 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:05:42.500 --> 00:05:45.410 align:middle line:84%
+JONATHAN GRUBER: Yeah, basically
+because in this situation
+
+00:05:45.410 --> 00:05:49.770 align:middle line:84%
+of disequilibrium,
+where at that price,
+
+00:05:49.770 --> 00:05:55.050 align:middle line:84%
+supply does not equal
+demand, firms are in charge.
+
+00:05:55.050 --> 00:05:57.560 align:middle line:84%
+You've basically said,
+look, we are going
+
+00:05:57.560 --> 00:05:59.610 align:middle line:90%
+to insist the price of P is P1.
+
+00:05:59.610 --> 00:06:00.870 align:middle line:90%
+Consumers are like, super!
+
+00:06:00.870 --> 00:06:03.488 align:middle line:84%
+We want to continue consuming
+Q1, and firms say, no.
+
+00:06:03.488 --> 00:06:05.030 align:middle line:84%
+We're not interested
+in producing Q1,
+
+00:06:05.030 --> 00:06:06.120 align:middle line:90%
+we're going to produce Q3.
+
+00:06:06.120 --> 00:06:08.537 align:middle line:84%
+And that's all we're going to
+produce, that's all you get.
+
+00:06:08.537 --> 00:06:10.260 align:middle line:84%
+It doesn't matter that
+consumers want Q1.
+
+00:06:10.260 --> 00:06:12.300 align:middle line:90%
+So we're out of equilibrium.
+
+00:06:12.300 --> 00:06:13.770 align:middle line:90%
+We have excess demand.
+
+00:06:13.770 --> 00:06:15.440 align:middle line:84%
+But unlike the case
+last time where
+
+00:06:15.440 --> 00:06:17.640 align:middle line:84%
+that excess demand led
+the equilibrium to adjust,
+
+00:06:17.640 --> 00:06:18.830 align:middle line:90%
+it can't this time.
+
+00:06:18.830 --> 00:06:21.200 align:middle line:84%
+Because the government
+set a price ceiling.
+
+00:06:21.200 --> 00:06:28.940 align:middle line:84%
+So now the new equilibrium is
+at E3 with only Q3 being sold.
+
+00:06:28.940 --> 00:06:33.290 align:middle line:84%
+So the key point is, when
+you're out of equilibrium,
+
+00:06:33.290 --> 00:06:38.010 align:middle line:84%
+you've got to look at who
+is the constrained party?
+
+00:06:38.010 --> 00:06:39.630 align:middle line:84%
+Who's going to
+determine what happens?
+
+00:06:39.630 --> 00:06:42.050 align:middle line:84%
+Well, basically it's going
+to be whichever party wants
+
+00:06:42.050 --> 00:06:43.542 align:middle line:90%
+to produce or consume less.
+
+00:06:43.542 --> 00:06:45.750 align:middle line:84%
+It doesn't matter how much
+consumers want to consume.
+
+00:06:45.750 --> 00:06:48.570 align:middle line:90%
+Producers will only produce Q3.
+
+00:06:48.570 --> 00:06:52.600 align:middle line:84%
+So only Q3 gets produced, and
+we have a new equilibrium at E3.
+
+00:06:52.600 --> 00:06:56.090 align:middle line:90%
+Well, what does this do?
+
+00:06:56.090 --> 00:07:00.330 align:middle line:84%
+Well, there are two
+costs and one benefit.
+
+00:07:00.330 --> 00:07:04.370 align:middle line:90%
+
+
+00:07:04.370 --> 00:07:08.000 align:middle line:84%
+The first cost-- so the
+government intervenes.
+
+00:07:08.000 --> 00:07:09.880 align:middle line:90%
+There's two costs.
+
+00:07:09.880 --> 00:07:13.270 align:middle line:84%
+The first cost is an
+efficiency reduction.
+
+00:07:13.270 --> 00:07:19.090 align:middle line:90%
+
+
+00:07:19.090 --> 00:07:21.110 align:middle line:84%
+What is the
+efficiency reduction?
+
+00:07:21.110 --> 00:07:27.340 align:middle line:84%
+Well, let's return-- so if
+you look at this diagram,
+
+00:07:27.340 --> 00:07:33.730 align:middle line:84%
+in the disequilibrium outcome,
+only E3 gets produced.
+
+00:07:33.730 --> 00:07:36.880 align:middle line:90%
+So what is the new--
+
+00:07:36.880 --> 00:07:41.570 align:middle line:84%
+so only Q3 amounts
+of gas are produced.
+
+00:07:41.570 --> 00:07:44.060 align:middle line:84%
+Compare equilibrium
+E3 to equilibrium E2.
+
+00:07:44.060 --> 00:07:45.920 align:middle line:84%
+Now remember, on the
+previous diagram,
+
+00:07:45.920 --> 00:07:48.045 align:middle line:84%
+the bottom of the previous
+page, we talked about E2
+
+00:07:48.045 --> 00:07:48.920 align:middle line:90%
+was worse than E1.
+
+00:07:48.920 --> 00:07:50.120 align:middle line:90%
+But that's done.
+
+00:07:50.120 --> 00:07:52.040 align:middle line:90%
+The war has happened.
+
+00:07:52.040 --> 00:07:54.290 align:middle line:84%
+We're now at E2 if the
+government doesn't do anything.
+
+00:07:54.290 --> 00:07:56.123 align:middle line:84%
+So now the relevant
+comparison is not to E1.
+
+00:07:56.123 --> 00:07:57.500 align:middle line:90%
+E1 doesn't exist anymore.
+
+00:07:57.500 --> 00:07:59.210 align:middle line:90%
+It's E3 to E2.
+
+00:07:59.210 --> 00:08:03.520 align:middle line:84%
+So I want to ask, what happens
+to total social welfare,
+
+00:08:03.520 --> 00:08:06.080 align:middle line:90%
+we move from E2 to E3?
+
+00:08:06.080 --> 00:08:10.450 align:middle line:84%
+Well, the answer is
+that consumers only
+
+00:08:10.450 --> 00:08:14.580 align:middle line:84%
+get Q3 amount of gas
+at a price of P1.
+
+00:08:14.580 --> 00:08:19.160 align:middle line:90%
+
+
+00:08:19.160 --> 00:08:22.570 align:middle line:84%
+So consumer surplus-- without
+the government intervention--
+
+00:08:22.570 --> 00:08:25.345 align:middle line:90%
+at this new price would be--
+
+00:08:25.345 --> 00:08:29.120 align:middle line:90%
+
+
+00:08:29.120 --> 00:08:35.210 align:middle line:84%
+so at E2, consumer surplus
+would be V plus Y at E2.
+
+00:08:35.210 --> 00:08:46.780 align:middle line:84%
+And producer surplus at E2
+would be W plus Z plus X.
+
+00:08:46.780 --> 00:08:49.320 align:middle line:90%
+Now we move to E3.
+
+00:08:49.320 --> 00:08:52.740 align:middle line:84%
+What is the new
+consumer surplus?
+
+00:08:52.740 --> 00:08:55.553 align:middle line:84%
+Can anyone tell me what the
+new consumer surplus is at E3?
+
+00:08:55.553 --> 00:08:58.135 align:middle line:90%
+
+
+00:08:58.135 --> 00:08:58.635 align:middle line:90%
+Yeah?
+
+00:08:58.635 --> 00:08:59.730 align:middle line:90%
+AUDIENCE: V plus W?
+
+00:08:59.730 --> 00:09:01.380 align:middle line:84%
+JONATHAN GRUBER: V
+plus W, excellent.
+
+00:09:01.380 --> 00:09:04.500 align:middle line:84%
+Because it's the area
+under the demand curve,
+
+00:09:04.500 --> 00:09:07.420 align:middle line:84%
+above the price line,
+but only for units sold.
+
+00:09:07.420 --> 00:09:12.870 align:middle line:84%
+It doesn't matter that
+the area Y and the area Z
+
+00:09:12.870 --> 00:09:16.880 align:middle line:84%
+is still under the demand
+curve above the price line.
+
+00:09:16.880 --> 00:09:18.880 align:middle line:84%
+That's irrelevant because
+the units aren't sold.
+
+00:09:18.880 --> 00:09:22.170 align:middle line:84%
+You can't derive surplus
+of something you don't buy.
+
+00:09:22.170 --> 00:09:25.060 align:middle line:84%
+So consumer surplus
+is now v plus w.
+
+00:09:25.060 --> 00:09:29.430 align:middle line:84%
+So consumers lose
+Y and they gain W.
+
+00:09:29.430 --> 00:09:30.790 align:middle line:90%
+But what about producers?
+
+00:09:30.790 --> 00:09:33.070 align:middle line:84%
+Same person, what's the
+new producer's surplus?
+
+00:09:33.070 --> 00:09:33.570 align:middle line:90%
+AUDIENCE: X
+
+00:09:33.570 --> 00:09:39.870 align:middle line:84%
+JONATHAN GRUBER: X Producers
+have lost W and Z. So
+
+00:09:39.870 --> 00:09:41.170 align:middle line:90%
+what has happened?
+
+00:09:41.170 --> 00:09:48.360 align:middle line:84%
+W has been transferred from
+producers to consumers.
+
+00:09:48.360 --> 00:09:52.110 align:middle line:84%
+Consumers are gaining
+W because they're now
+
+00:09:52.110 --> 00:09:54.900 align:middle line:90%
+paying lower prices for gas.
+
+00:09:54.900 --> 00:09:58.630 align:middle line:90%
+But Y plus Z is lost.
+
+00:09:58.630 --> 00:10:01.780 align:middle line:84%
+Y plus Z is what we
+call deadweight loss.
+
+00:10:01.780 --> 00:10:03.130 align:middle line:90%
+Remember from last time.
+
+00:10:03.130 --> 00:10:05.200 align:middle line:90%
+What's happened to Y plus Z?
+
+00:10:05.200 --> 00:10:08.820 align:middle line:84%
+They are trades that would make
+both parties better off that
+
+00:10:08.820 --> 00:10:10.360 align:middle line:90%
+are not allowed to happen.
+
+00:10:10.360 --> 00:10:16.170 align:middle line:84%
+Look, if you stayed at E2,
+both producers and consumers
+
+00:10:16.170 --> 00:10:18.930 align:middle line:84%
+would be happy to sell
+all the gallons of gas
+
+00:10:18.930 --> 00:10:20.950 align:middle line:90%
+between Q2 and Q3.
+
+00:10:20.950 --> 00:10:23.850 align:middle line:90%
+But you're not letting them.
+
+00:10:23.850 --> 00:10:26.620 align:middle line:84%
+Therefore, you're
+reducing welfare.
+
+00:10:26.620 --> 00:10:29.400 align:middle line:84%
+You're reducing the
+total social welfare
+
+00:10:29.400 --> 00:10:33.730 align:middle line:84%
+by not allowing those
+trades to happen.
+
+00:10:33.730 --> 00:10:37.390 align:middle line:84%
+So that is the first cost of
+this government intervention.
+
+00:10:37.390 --> 00:10:41.380 align:middle line:84%
+Trades that don't get made
+lead to an efficiency loss.
+
+00:10:41.380 --> 00:10:44.490 align:middle line:84%
+Trades that would make
+both parties better off,
+
+00:10:44.490 --> 00:10:49.250 align:middle line:84%
+but that don't get made,
+lead to an efficiency loss.
+
+00:10:49.250 --> 00:10:51.710 align:middle line:90%
+Shouldn't this radical idea--
+
+00:10:51.710 --> 00:10:58.210 align:middle line:84%
+if you've got your two playing
+cards you like and your friend
+
+00:10:58.210 --> 00:10:59.960 align:middle line:84%
+has two playing cards
+they like, and you'd
+
+00:10:59.960 --> 00:11:01.418 align:middle line:84%
+be happy to have
+your friend's card
+
+00:11:01.418 --> 00:11:03.030 align:middle line:84%
+and they'd be happy
+to have yours,
+
+00:11:03.030 --> 00:11:05.300 align:middle line:84%
+but your mom's upset with
+you and won't let you make
+
+00:11:05.300 --> 00:11:08.870 align:middle line:90%
+the trade, you're worse off.
+
+00:11:08.870 --> 00:11:10.700 align:middle line:84%
+You're worse off if
+you can't make trades
+
+00:11:10.700 --> 00:11:13.140 align:middle line:90%
+that make both parties happier.
+
+00:11:13.140 --> 00:11:14.580 align:middle line:90%
+That's the simple intuition.
+
+00:11:14.580 --> 00:11:15.770 align:middle line:90%
+Society has lost.
+
+00:11:15.770 --> 00:11:16.770 align:middle line:90%
+And what have they lost?
+
+00:11:16.770 --> 00:11:19.190 align:middle line:84%
+They've lost this
+deadweight loss amount--
+
+00:11:19.190 --> 00:11:23.480 align:middle line:90%
+Y plus Z. Questions about that?
+
+00:11:23.480 --> 00:11:25.850 align:middle line:90%
+But that's not the only cost.
+
+00:11:25.850 --> 00:11:34.190 align:middle line:84%
+There's a second cost, which
+is allocative inefficiency.
+
+00:11:34.190 --> 00:11:36.940 align:middle line:84%
+And this is a new
+idea, but it's really
+
+00:11:36.940 --> 00:11:38.690 align:middle line:84%
+following from the
+intuition we've already
+
+00:11:38.690 --> 00:11:42.080 align:middle line:84%
+developed in this
+class, which is
+
+00:11:42.080 --> 00:11:46.240 align:middle line:84%
+that in a world of
+equilibrium, we never
+
+00:11:46.240 --> 00:11:49.912 align:middle line:84%
+have to ask who gets the good
+and how much they value it,
+
+00:11:49.912 --> 00:11:52.370 align:middle line:84%
+and who doesn't get the good
+and how much do they value it.
+
+00:11:52.370 --> 00:11:53.600 align:middle line:90%
+We know from the diagram.
+
+00:11:53.600 --> 00:11:57.880 align:middle line:84%
+So if you look at figure 10-2
+without the price ceiling,
+
+00:11:57.880 --> 00:12:00.890 align:middle line:84%
+basically we know
+who gets the gas--
+
+00:12:00.890 --> 00:12:03.880 align:middle line:84%
+everyone who values
+it at above P2.
+
+00:12:03.880 --> 00:12:05.420 align:middle line:84%
+We know who doesn't
+get the gas--
+
+00:12:05.420 --> 00:12:07.310 align:middle line:90%
+everyone who values it below P2.
+
+00:12:07.310 --> 00:12:08.950 align:middle line:90%
+You're done.
+
+00:12:08.950 --> 00:12:14.380 align:middle line:84%
+But now look at the new
+out-of-equilibrium outcome E3.
+
+00:12:14.380 --> 00:12:19.430 align:middle line:84%
+You have Q1 units
+of gas people want,
+
+00:12:19.430 --> 00:12:21.680 align:middle line:90%
+but only Q3 that's provided.
+
+00:12:21.680 --> 00:12:24.457 align:middle line:90%
+So what determines who gets it?
+
+00:12:24.457 --> 00:12:26.540 align:middle line:84%
+It used to be you didn't
+have to worry about that.
+
+00:12:26.540 --> 00:12:27.530 align:middle line:90%
+The price determined it.
+
+00:12:27.530 --> 00:12:29.180 align:middle line:84%
+People who wanted it
+above the price got it.
+
+00:12:29.180 --> 00:12:30.320 align:middle line:84%
+People didn't want the
+price, didn't get it.
+
+00:12:30.320 --> 00:12:31.737 align:middle line:84%
+But now you've got
+more people who
+
+00:12:31.737 --> 00:12:34.670 align:middle line:84%
+want it at that price
+that is actually supplied.
+
+00:12:34.670 --> 00:12:36.940 align:middle line:84%
+So you've got a new
+question-- who gets it?
+
+00:12:36.940 --> 00:12:39.730 align:middle line:84%
+And the problem is,
+answering that question
+
+00:12:39.730 --> 00:12:41.560 align:middle line:90%
+creates a new inefficiency.
+
+00:12:41.560 --> 00:12:43.720 align:middle line:84%
+Because it's inefficient
+having to figure out
+
+00:12:43.720 --> 00:12:46.800 align:middle line:90%
+how to allocate the good.
+
+00:12:46.800 --> 00:12:51.500 align:middle line:84%
+So for example, in the 1970s,
+we put in a gas price ceiling.
+
+00:12:51.500 --> 00:12:53.800 align:middle line:84%
+There was a gas price
+shock due to the formation
+
+00:12:53.800 --> 00:12:57.490 align:middle line:84%
+of the Organization of Petroleum
+Exporting Countries or OPEC.
+
+00:12:57.490 --> 00:13:00.100 align:middle line:84%
+The countries in the
+Arab world got together
+
+00:13:00.100 --> 00:13:01.160 align:middle line:90%
+and formed a cartel.
+
+00:13:01.160 --> 00:13:03.310 align:middle line:84%
+We'll talk about all this
+in a couple of lectures.
+
+00:13:03.310 --> 00:13:07.060 align:middle line:84%
+Formed a cartel and
+that cartel reduced
+
+00:13:07.060 --> 00:13:09.890 align:middle line:84%
+the amount of oil being sold,
+raising the price of gas.
+
+00:13:09.890 --> 00:13:11.270 align:middle line:90%
+The US government was upset.
+
+00:13:11.270 --> 00:13:12.560 align:middle line:90%
+Gas had been cheap forever.
+
+00:13:12.560 --> 00:13:14.530 align:middle line:84%
+So they put in a
+gas price ceiling.
+
+00:13:14.530 --> 00:13:15.890 align:middle line:90%
+What happened?
+
+00:13:15.890 --> 00:13:18.820 align:middle line:84%
+Well, what happened was
+more people wanted gas
+
+00:13:18.820 --> 00:13:21.830 align:middle line:84%
+at that low price than the gas
+station was willing to sell.
+
+00:13:21.830 --> 00:13:25.870 align:middle line:84%
+So what resulted was
+giant lines of cars
+
+00:13:25.870 --> 00:13:29.240 align:middle line:84%
+waiting at gas stations,
+huge snaking lines of cars.
+
+00:13:29.240 --> 00:13:31.090 align:middle line:84%
+You could wait 15,
+20 minutes in a line
+
+00:13:31.090 --> 00:13:33.170 align:middle line:90%
+or longer to get your gas.
+
+00:13:33.170 --> 00:13:33.700 align:middle line:90%
+Why?
+
+00:13:33.700 --> 00:13:37.160 align:middle line:84%
+Because it was only Q3 amount
+of gas and Q1 people wanted it.
+
+00:13:37.160 --> 00:13:39.640 align:middle line:84%
+So the only way to allocate
+it was to wait in line.
+
+00:13:39.640 --> 00:13:42.870 align:middle line:84%
+Well, that waiting in
+line is inefficient.
+
+00:13:42.870 --> 00:13:47.970 align:middle line:84%
+Why is it inefficient that
+people waiting in line for gas?
+
+00:13:47.970 --> 00:13:49.780 align:middle line:90%
+What's the efficiency cost?
+
+00:13:49.780 --> 00:13:51.735 align:middle line:90%
+Yeah.
+
+00:13:51.735 --> 00:13:52.930 align:middle line:90%
+The opportunity cost.
+
+00:13:52.930 --> 00:13:54.780 align:middle line:84%
+They could be doing
+something else.
+
+00:13:54.780 --> 00:13:57.168 align:middle line:84%
+Clearly that is not
+the use of their time
+
+00:13:57.168 --> 00:13:58.210 align:middle line:90%
+that makes them happiest.
+
+00:13:58.210 --> 00:14:00.370 align:middle line:84%
+I highly doubt there was
+anyone who said, woo-hoo,
+
+00:14:00.370 --> 00:14:02.310 align:middle line:84%
+I want to go wait
+in a line for gas.
+
+00:14:02.310 --> 00:14:03.837 align:middle line:90%
+They could have been working.
+
+00:14:03.837 --> 00:14:05.170 align:middle line:90%
+They could have been having fun.
+
+00:14:05.170 --> 00:14:06.670 align:middle line:84%
+Whatever they could
+have been doing,
+
+00:14:06.670 --> 00:14:09.210 align:middle line:84%
+it would have been better
+than waiting in line for gas.
+
+00:14:09.210 --> 00:14:11.470 align:middle line:84%
+There's also a second
+order inefficiency cost--
+
+00:14:11.470 --> 00:14:12.880 align:middle line:90%
+second order means small--
+
+00:14:12.880 --> 00:14:15.547 align:middle line:84%
+which is, they're using up a lot
+of gas waiting in line for gas.
+
+00:14:15.547 --> 00:14:17.130 align:middle line:84%
+Remember, we had big
+gas guzzlers then
+
+00:14:17.130 --> 00:14:18.910 align:middle line:84%
+that got like, eight
+miles to the gallon.
+
+00:14:18.910 --> 00:14:20.743 align:middle line:84%
+So you could use up
+probably a gallon of gas
+
+00:14:20.743 --> 00:14:23.735 align:middle line:84%
+waiting to get your gas,
+sitting in line idling.
+
+00:14:23.735 --> 00:14:25.270 align:middle line:90%
+But that's a technical point.
+
+00:14:25.270 --> 00:14:27.550 align:middle line:84%
+The main point is there was
+a huge opportunity cost.
+
+00:14:27.550 --> 00:14:29.490 align:middle line:84%
+That opportunity
+cost is an efficiency
+
+00:14:29.490 --> 00:14:33.000 align:middle line:84%
+that has destroyed social
+surplus, social welfare.
+
+00:14:33.000 --> 00:14:34.860 align:middle line:84%
+That is happiness
+that could have
+
+00:14:34.860 --> 00:14:39.210 align:middle line:84%
+been derived working or
+in leisure that's gone.
+
+00:14:39.210 --> 00:14:40.980 align:middle line:84%
+So that's an
+additional inefficiency
+
+00:14:40.980 --> 00:14:44.530 align:middle line:84%
+that comes from this kind
+of government intervention.
+
+00:14:44.530 --> 00:14:47.170 align:middle line:84%
+Not only is there an inefficient
+amount of gas produced,
+
+00:14:47.170 --> 00:14:49.200 align:middle line:84%
+you're destroying
+efficiency further
+
+00:14:49.200 --> 00:14:52.050 align:middle line:84%
+through the mechanism
+that allocates the gas.
+
+00:14:52.050 --> 00:14:55.090 align:middle line:84%
+Why doesn't that happen in
+a competitive equilibrium?
+
+00:14:55.090 --> 00:14:56.993 align:middle line:84%
+Because the mechanism
+is the price.
+
+00:14:56.993 --> 00:14:57.910 align:middle line:90%
+You look at the price.
+
+00:14:57.910 --> 00:14:59.500 align:middle line:84%
+You either get it if you want
+it or you don't if you don't.
+
+00:14:59.500 --> 00:15:00.062 align:middle line:90%
+It's easy.
+
+00:15:00.062 --> 00:15:01.270 align:middle line:90%
+You drive by the gas station.
+
+00:15:01.270 --> 00:15:02.770 align:middle line:84%
+If you want it, you pull
+in, you get the gas.
+
+00:15:02.770 --> 00:15:04.030 align:middle line:84%
+If you don't want
+it, you drive by.
+
+00:15:04.030 --> 00:15:06.840 align:middle line:84%
+Now if you want it, you got to
+wait in line because there's not
+
+00:15:06.840 --> 00:15:08.550 align:middle line:90%
+enough to satisfy the demand.
+
+00:15:08.550 --> 00:15:11.340 align:middle line:84%
+So that government intervention
+has caused a new efficiency
+
+00:15:11.340 --> 00:15:16.860 align:middle line:84%
+loss, the opportunity cost of
+people waiting in line for gas.
+
+00:15:16.860 --> 00:15:18.480 align:middle line:90%
+OK?
+
+00:15:18.480 --> 00:15:20.790 align:middle line:90%
+Now what's the benefit?
+
+00:15:20.790 --> 00:15:28.530 align:middle line:84%
+The benefit of all this,
+presumably, is equity.
+
+00:15:28.530 --> 00:15:30.270 align:middle line:84%
+Presumably, the
+government has decided
+
+00:15:30.270 --> 00:15:35.980 align:middle line:84%
+that they care about
+consumers more than producers.
+
+00:15:35.980 --> 00:15:36.970 align:middle line:90%
+You can call it equity.
+
+00:15:36.970 --> 00:15:39.372 align:middle line:84%
+You can call it political
+calculation, whatever you want.
+
+00:15:39.372 --> 00:15:41.580 align:middle line:84%
+But the idea is the benefit
+is the government saying,
+
+00:15:41.580 --> 00:15:43.247 align:middle line:84%
+well yeah, you get
+all the inefficiency.
+
+00:15:43.247 --> 00:15:47.630 align:middle line:84%
+But look, we got to transfer W
+from those awful oil companies
+
+00:15:47.630 --> 00:15:51.110 align:middle line:84%
+to these wonderful consumers--
+who happen to vote.
+
+00:15:51.110 --> 00:15:53.070 align:middle line:90%
+And isn't that a good benefit?
+
+00:15:53.070 --> 00:15:55.100 align:middle line:90%
+And the answer is, well, maybe.
+
+00:15:55.100 --> 00:15:57.760 align:middle line:84%
+In what we've learned
+so far, it's not.
+
+00:15:57.760 --> 00:16:00.110 align:middle line:84%
+In what have we learned
+so far, social welfare
+
+00:16:00.110 --> 00:16:02.370 align:middle line:84%
+is just the sum of
+producer consumer surplus.
+
+00:16:02.370 --> 00:16:05.610 align:middle line:84%
+So transfers do not
+affect social welfare.
+
+00:16:05.610 --> 00:16:07.010 align:middle line:90%
+That's the key.
+
+00:16:07.010 --> 00:16:10.640 align:middle line:84%
+In our framework so far,
+we've defined welfare
+
+00:16:10.640 --> 00:16:15.710 align:middle line:84%
+as simply consumer surplus
+plus producer surplus,
+
+00:16:15.710 --> 00:16:18.300 align:middle line:84%
+then transferring from one
+party to the other doesn't help.
+
+00:16:18.300 --> 00:16:19.530 align:middle line:90%
+That's just an inefficiency.
+
+00:16:19.530 --> 00:16:22.410 align:middle line:84%
+But voters and politicians
+may not feel that way.
+
+00:16:22.410 --> 00:16:24.380 align:middle line:90%
+And maybe we shouldn't either.
+
+00:16:24.380 --> 00:16:27.200 align:middle line:84%
+This raises the really
+interesting question
+
+00:16:27.200 --> 00:16:30.260 align:middle line:84%
+that we will come
+back to about the fact
+
+00:16:30.260 --> 00:16:34.130 align:middle line:84%
+that in reality, we might not be
+indifferent between these two.
+
+00:16:34.130 --> 00:16:39.710 align:middle line:84%
+In reality, we might be willing
+to have a little inefficiency
+
+00:16:39.710 --> 00:16:41.600 align:middle line:84%
+to get goods in
+the hands of people
+
+00:16:41.600 --> 00:16:43.760 align:middle line:90%
+who we think deserve them more.
+
+00:16:43.760 --> 00:16:46.190 align:middle line:84%
+In other words,
+in reality, we may
+
+00:16:46.190 --> 00:16:49.850 align:middle line:84%
+be willing to sacrifice
+some efficiency for equity.
+
+00:16:49.850 --> 00:16:52.940 align:middle line:84%
+And that is the heart of what we
+call the equity-efficiency trade
+
+00:16:52.940 --> 00:16:56.360 align:middle line:84%
+off that we'll discuss
+later this semester.
+
+00:16:56.360 --> 00:16:58.618 align:middle line:84%
+So in reality, we might be
+willing to make this trade.
+
+00:16:58.618 --> 00:17:01.160 align:middle line:84%
+But from what you've learned in
+this class so far, we're not.
+
+00:17:01.160 --> 00:17:03.480 align:middle line:84%
+With this definition
+of social welfare,
+
+00:17:03.480 --> 00:17:06.230 align:middle line:84%
+we are not willing
+to make this trade.
+
+00:17:06.230 --> 00:17:10.730 align:middle line:84%
+And this is a fundamental
+concept in economics.
+
+00:17:10.730 --> 00:17:13.190 align:middle line:90%
+Questions about this?
+
+00:17:13.190 --> 00:17:15.680 align:middle line:84%
+Let's go through some
+real world examples.
+
+00:17:15.680 --> 00:17:19.010 align:middle line:84%
+Let's talk about
+ticket scalping.
+
+00:17:19.010 --> 00:17:20.810 align:middle line:84%
+A few years ago,
+Adele went on tour
+
+00:17:20.810 --> 00:17:23.270 align:middle line:84%
+for the first time in
+four years to back up
+
+00:17:23.270 --> 00:17:25.109 align:middle line:90%
+an incredibly successful album.
+
+00:17:25.109 --> 00:17:28.730 align:middle line:84%
+And folks, there was huge
+pent-up demand to see her live.
+
+00:17:28.730 --> 00:17:31.425 align:middle line:84%
+She said, look, I want to
+make sure my fans can see me.
+
+00:17:31.425 --> 00:17:33.300 align:middle line:84%
+So I'm going to price
+the tickets affordably.
+
+00:17:33.300 --> 00:17:35.030 align:middle line:84%
+Tickets are going
+to start at $40
+
+00:17:35.030 --> 00:17:37.410 align:middle line:84%
+and no ticket will
+be more than $150,
+
+00:17:37.410 --> 00:17:42.000 align:middle line:84%
+which is unbelievably cheap
+for major concerts these days.
+
+00:17:42.000 --> 00:17:43.850 align:middle line:84%
+She said, look, I
+know my fans are
+
+00:17:43.850 --> 00:17:46.050 align:middle line:84%
+willing to pay thousands
+of dollars to see me.
+
+00:17:46.050 --> 00:17:47.820 align:middle line:84%
+So I want to give
+them some surplus.
+
+00:17:47.820 --> 00:17:50.600 align:middle line:84%
+I'm not going make them pay
+more than $150 or even $40
+
+00:17:50.600 --> 00:17:53.880 align:middle line:84%
+if they're willing to
+sit in the cheap seats.
+
+00:17:53.880 --> 00:17:56.130 align:middle line:84%
+But did the fans
+get that surplus?
+
+00:17:56.130 --> 00:17:57.110 align:middle line:90%
+No.
+
+00:17:57.110 --> 00:17:59.880 align:middle line:84%
+What happened was, as soon
+as the tickets went on sale,
+
+00:17:59.880 --> 00:18:02.990 align:middle line:84%
+they were all immediately
+bought by scalpers.
+
+00:18:02.990 --> 00:18:06.590 align:middle line:84%
+Scalpers are basically
+secondary ticket sellers
+
+00:18:06.590 --> 00:18:10.370 align:middle line:84%
+who set up bots to instantly
+buy all tickets available
+
+00:18:10.370 --> 00:18:14.120 align:middle line:84%
+if they feel that they're
+priced below market value.
+
+00:18:14.120 --> 00:18:17.180 align:middle line:84%
+They then resell them through
+places like stubhub.com
+
+00:18:17.180 --> 00:18:21.440 align:middle line:84%
+and other places at the
+actual market value.
+
+00:18:21.440 --> 00:18:24.260 align:middle line:84%
+So what happened was the price
+for an Adele ticket was actually
+
+00:18:24.260 --> 00:18:26.850 align:middle line:84%
+not-- sure, if you got on
+and managed to beat the bots,
+
+00:18:26.850 --> 00:18:28.290 align:middle line:90%
+you got it for $150.
+
+00:18:28.290 --> 00:18:32.447 align:middle line:84%
+But if you didn't and went
+on StubHub, it was $1,500.
+
+00:18:32.447 --> 00:18:35.030 align:middle line:84%
+Because that's what people are
+willing to pay to go see Adele.
+
+00:18:35.030 --> 00:18:38.050 align:middle line:84%
+Don't get me started
+on Taylor Swift.
+
+00:18:38.050 --> 00:18:44.780 align:middle line:84%
+Taylor's tickets were
+priced between $50 and $500.
+
+00:18:44.780 --> 00:18:49.240 align:middle line:84%
+The tickets are now sold between
+$800 and $11,000 to go see
+
+00:18:49.240 --> 00:18:49.793 align:middle line:90%
+Taylor Swift.
+
+00:18:49.793 --> 00:18:51.710 align:middle line:84%
+Because that's what
+people are willing to pay.
+
+00:18:51.710 --> 00:18:54.320 align:middle line:84%
+So everyone's like oh, Taylor
+Swift said her tickets $500!
+
+00:18:54.320 --> 00:18:55.670 align:middle line:90%
+That was too cheap.
+
+00:18:55.670 --> 00:18:57.590 align:middle line:84%
+That was cheaper than
+the market wanted.
+
+00:18:57.590 --> 00:19:00.070 align:middle line:84%
+The market was willing
+to pay much more.
+
+00:19:00.070 --> 00:19:02.090 align:middle line:84%
+Now, it didn't have
+to be this way.
+
+00:19:02.090 --> 00:19:05.290 align:middle line:84%
+When I was a kid,
+scalping was illegal.
+
+00:19:05.290 --> 00:19:06.800 align:middle line:90%
+And there was no online market.
+
+00:19:06.800 --> 00:19:10.150 align:middle line:84%
+So you had to go to shady guys
+in raincoats outside the stadium
+
+00:19:10.150 --> 00:19:11.840 align:middle line:90%
+and buy the tickets from them.
+
+00:19:11.840 --> 00:19:13.190 align:middle line:90%
+That's the way it used to work.
+
+00:19:13.190 --> 00:19:15.260 align:middle line:84%
+So really, if you
+wanted tickets,
+
+00:19:15.260 --> 00:19:17.630 align:middle line:84%
+there's no online
+market-- what did you do?
+
+00:19:17.630 --> 00:19:19.450 align:middle line:90%
+You waited on line.
+
+00:19:19.450 --> 00:19:21.560 align:middle line:84%
+So literally, we'd
+stay up all night.
+
+00:19:21.560 --> 00:19:24.250 align:middle line:84%
+If a big band was touring,
+we'd camp out the night before
+
+00:19:24.250 --> 00:19:26.410 align:middle line:84%
+and stay up all
+night waiting on line
+
+00:19:26.410 --> 00:19:28.900 align:middle line:84%
+to be able to get a
+ticket the next day.
+
+00:19:28.900 --> 00:19:30.670 align:middle line:90%
+That's how they were allocated.
+
+00:19:30.670 --> 00:19:35.130 align:middle line:84%
+There's no more lines because
+now we do it by price.
+
+00:19:35.130 --> 00:19:37.020 align:middle line:90%
+Which system is better?
+
+00:19:37.020 --> 00:19:40.110 align:middle line:84%
+Well, in fact, the
+system when I was a kid
+
+00:19:40.110 --> 00:19:43.170 align:middle line:90%
+was much less efficient.
+
+00:19:43.170 --> 00:19:44.220 align:middle line:90%
+Why?
+
+00:19:44.220 --> 00:19:48.703 align:middle line:84%
+Because basically the people,
+the time we wasted on line
+
+00:19:48.703 --> 00:19:49.870 align:middle line:90%
+had a high opportunity cost.
+
+00:19:49.870 --> 00:19:50.880 align:middle line:90%
+Now we can just pay.
+
+00:19:50.880 --> 00:19:54.180 align:middle line:84%
+In some sense, essentially what
+the secondary online market does
+
+00:19:54.180 --> 00:19:58.720 align:middle line:84%
+has reintroduced efficiency
+to the allocation of tickets.
+
+00:19:58.720 --> 00:20:01.890 align:middle line:84%
+Now people pay
+what they're worth.
+
+00:20:01.890 --> 00:20:05.790 align:middle line:84%
+So in some sense, the good
+news is the market today
+
+00:20:05.790 --> 00:20:09.118 align:middle line:84%
+is much more efficient
+for allocating tickets
+
+00:20:09.118 --> 00:20:10.660 align:middle line:84%
+than was the market
+when I was a kid,
+
+00:20:10.660 --> 00:20:12.720 align:middle line:84%
+because we don't waste
+time sleeping in the cold,
+
+00:20:12.720 --> 00:20:13.415 align:middle line:90%
+waiting on line.
+
+00:20:13.415 --> 00:20:16.240 align:middle line:90%
+
+
+00:20:16.240 --> 00:20:20.190 align:middle line:84%
+However, it's not
+necessarily as equitable.
+
+00:20:20.190 --> 00:20:24.510 align:middle line:90%
+Because now who gets the money?
+
+00:20:24.510 --> 00:20:28.240 align:middle line:84%
+Well, when we slept on
+line, who got the surplus?
+
+00:20:28.240 --> 00:20:31.170 align:middle line:84%
+Well, the consumer
+got the surplus.
+
+00:20:31.170 --> 00:20:34.440 align:middle line:84%
+Presumably, those of us who
+are willing to sleep on line
+
+00:20:34.440 --> 00:20:38.940 align:middle line:84%
+could get tickets for
+less than our surplus.
+
+00:20:38.940 --> 00:20:42.720 align:middle line:84%
+If the value to us of seeing
+the show plus the disutility
+
+00:20:42.720 --> 00:20:45.935 align:middle line:90%
+of sleeping on line exceeded--
+
+00:20:45.935 --> 00:20:47.310 align:middle line:84%
+I'm sorry, if the
+value of seeing
+
+00:20:47.310 --> 00:20:50.940 align:middle line:84%
+the show minus the disutility
+of sleeping on line
+
+00:20:50.940 --> 00:20:54.810 align:middle line:84%
+exceeded the ticket price,
+we wouldn't sleep on line.
+
+00:20:54.810 --> 00:20:56.440 align:middle line:90%
+So we got the surplus.
+
+00:20:56.440 --> 00:21:00.995 align:middle line:84%
+Now the surplus largely goes
+to secondary ticket sellers.
+
+00:21:00.995 --> 00:21:03.120 align:middle line:84%
+It still goes to consumers
+because people don't buy
+
+00:21:03.120 --> 00:21:04.800 align:middle line:90%
+unless they get some surplus.
+
+00:21:04.800 --> 00:21:08.850 align:middle line:84%
+But who's not getting the
+surplus is performers.
+
+00:21:08.850 --> 00:21:11.500 align:middle line:84%
+So even Taylor Swift
+is making way--
+
+00:21:11.500 --> 00:21:14.380 align:middle line:84%
+even though she is now setting
+all-time record for a tour.
+
+00:21:14.380 --> 00:21:17.670 align:middle line:84%
+The previous record was
+Elton John at $1 billion.
+
+00:21:17.670 --> 00:21:20.170 align:middle line:84%
+Elton John, to be clear, has
+been making music for 50 years.
+
+00:21:20.170 --> 00:21:22.090 align:middle line:84%
+Taylor Swift is
+only 33 years old,
+
+00:21:22.090 --> 00:21:25.120 align:middle line:84%
+is now going to break the
+record at $1.5 billion.
+
+00:21:25.120 --> 00:21:30.590 align:middle line:84%
+And that is way under
+what her tour should make.
+
+00:21:30.590 --> 00:21:33.290 align:middle line:84%
+Way under what her tour
+should make because she is not
+
+00:21:33.290 --> 00:21:34.915 align:middle line:84%
+selling the tickets
+at the price people
+
+00:21:34.915 --> 00:21:37.230 align:middle line:90%
+are willing to pay for them.
+
+00:21:37.230 --> 00:21:38.580 align:middle line:90%
+So which system is better?
+
+00:21:38.580 --> 00:21:40.550 align:middle line:90%
+Well, it's hard to say.
+
+00:21:40.550 --> 00:21:42.740 align:middle line:84%
+On the one hand,
+tickets today get
+
+00:21:42.740 --> 00:21:44.630 align:middle line:84%
+allocated to those who
+value them the most,
+
+00:21:44.630 --> 00:21:47.150 align:middle line:90%
+according to price.
+
+00:21:47.150 --> 00:21:51.800 align:middle line:84%
+On the other hand, all that
+extra money goes to scalpers.
+
+00:21:51.800 --> 00:21:58.910 align:middle line:84%
+What could Adele or Taylor
+Swift do to address this point?
+
+00:21:58.910 --> 00:22:01.610 align:middle line:84%
+What could they do
+to at least make sure
+
+00:22:01.610 --> 00:22:04.500 align:middle line:84%
+that they got the money, rather
+than scalpers getting the money?
+
+00:22:04.500 --> 00:22:05.180 align:middle line:90%
+Yeah?
+
+00:22:05.180 --> 00:22:06.730 align:middle line:90%
+AUDIENCE: Sell them [INAUDIBLE].
+
+00:22:06.730 --> 00:22:07.855 align:middle line:90%
+JONATHAN GRUBER: I'm sorry?
+
+00:22:07.855 --> 00:22:09.200 align:middle line:84%
+AUDIENCE: Sell them
+at equilibrium price.
+
+00:22:09.200 --> 00:22:10.700 align:middle line:84%
+JONATHAN GRUBER:
+Well, basically, it's
+
+00:22:10.700 --> 00:22:12.492 align:middle line:84%
+hard to know what the
+equilibrium price is.
+
+00:22:12.492 --> 00:22:14.780 align:middle line:84%
+But they could, for
+example, set up an auction.
+
+00:22:14.780 --> 00:22:18.020 align:middle line:84%
+Why couldn't Taylor Swift
+say, I'm playing Boston,
+
+00:22:18.020 --> 00:22:20.190 align:middle line:84%
+I'm going to put my
+tickets up for auction.
+
+00:22:20.190 --> 00:22:24.620 align:middle line:84%
+People can bid and
+it'll be like eBay.
+
+00:22:24.620 --> 00:22:26.900 align:middle line:84%
+I'll just sell my tickets
+to the highest bidder.
+
+00:22:26.900 --> 00:22:29.480 align:middle line:84%
+You would end up with
+exactly the same outcomes
+
+00:22:29.480 --> 00:22:31.050 align:middle line:84%
+you get from the
+secondary market,
+
+00:22:31.050 --> 00:22:33.508 align:middle line:84%
+but all the money would go to
+Taylor Swift instead of going
+
+00:22:33.508 --> 00:22:36.055 align:middle line:90%
+to these shady StubHub guys.
+
+00:22:36.055 --> 00:22:39.590 align:middle line:90%
+
+
+00:22:39.590 --> 00:22:43.880 align:middle line:90%
+Why don't performers do this?
+
+00:22:43.880 --> 00:22:46.230 align:middle line:84%
+The answer is, I'm pretty
+sure, public relations.
+
+00:22:46.230 --> 00:22:48.170 align:middle line:84%
+There's no reason
+why they couldn't.
+
+00:22:48.170 --> 00:22:49.100 align:middle line:84%
+There's no reason
+Taylor Swift couldn't
+
+00:22:49.100 --> 00:22:50.420 align:middle line:84%
+hire an infinite
+number of programmers
+
+00:22:50.420 --> 00:22:52.560 align:middle line:84%
+to set up an online
+auction to make this work.
+
+00:22:52.560 --> 00:22:55.100 align:middle line:84%
+The answer is essentially
+public relations,
+
+00:22:55.100 --> 00:22:58.310 align:middle line:84%
+that basically, artists feel
+they're making plenty of money
+
+00:22:58.310 --> 00:23:01.827 align:middle line:84%
+and therefore, they look pretty
+bad if they were charging
+
+00:23:01.827 --> 00:23:03.410 align:middle line:84%
+these incredible
+prices, which is what
+
+00:23:03.410 --> 00:23:04.890 align:middle line:90%
+they get from these auctions.
+
+00:23:04.890 --> 00:23:09.300 align:middle line:84%
+Which is too bad because people
+are paying those prices anyway.
+
+00:23:09.300 --> 00:23:11.060 align:middle line:84%
+But in some sense,
+because they're hidden,
+
+00:23:11.060 --> 00:23:14.215 align:middle line:84%
+through paying with StubHub,
+Taylor Swift doesn't get as hard
+
+00:23:14.215 --> 00:23:16.340 align:middle line:84%
+a time as if she set up an
+auction and sold tickets
+
+00:23:16.340 --> 00:23:19.760 align:middle line:90%
+for $2,000 or $11,000 each.
+
+00:23:19.760 --> 00:23:22.620 align:middle line:84%
+But that's unfortunate because
+it's really the same outcome.
+
+00:23:22.620 --> 00:23:23.460 align:middle line:90%
+It's just who gets the money.
+
+00:23:23.460 --> 00:23:24.877 align:middle line:84%
+Taylor Swift should
+get the money.
+
+00:23:24.877 --> 00:23:25.650 align:middle line:90%
+It's her show.
+
+00:23:25.650 --> 00:23:27.460 align:middle line:84%
+She's the one adding
+value to society
+
+00:23:27.460 --> 00:23:30.950 align:middle line:84%
+by doing a three and a half
+hour show, not the scalpers.
+
+00:23:30.950 --> 00:23:32.420 align:middle line:90%
+She should get the money.
+
+00:23:32.420 --> 00:23:36.620 align:middle line:84%
+So the bottom line
+is, there are ways.
+
+00:23:36.620 --> 00:23:41.350 align:middle line:84%
+The bottom line lesson from this
+ticket scalping example is A, we
+
+00:23:41.350 --> 00:23:44.380 align:middle line:84%
+can see an example of shifting
+from an inefficient allocation
+
+00:23:44.380 --> 00:23:46.660 align:middle line:84%
+mechanism-- which
+is waiting on line--
+
+00:23:46.660 --> 00:23:48.400 align:middle line:84%
+to an efficient
+allocation mechanism--
+
+00:23:48.400 --> 00:23:49.910 align:middle line:90%
+which is using price.
+
+00:23:49.910 --> 00:23:53.035 align:middle line:84%
+But that shift did not
+necessarily deliver the surplus
+
+00:23:53.035 --> 00:23:55.477 align:middle line:84%
+to the folks we'd
+want to deliver it to.
+
+00:23:55.477 --> 00:23:57.310 align:middle line:84%
+It delivered it to a
+third set of actors who
+
+00:23:57.310 --> 00:24:00.160 align:middle line:90%
+set up this online marketplace.
+
+00:24:00.160 --> 00:24:01.290 align:middle line:90%
+Questions about that?
+
+00:24:01.290 --> 00:24:05.740 align:middle line:90%
+
+
+00:24:05.740 --> 00:24:10.060 align:middle line:84%
+Let's go to a much more
+complicated example, but one
+
+00:24:10.060 --> 00:24:12.460 align:middle line:84%
+which really lays
+out clearly how
+
+00:24:12.460 --> 00:24:14.920 align:middle line:84%
+to think about these
+trade offs, which is
+
+00:24:14.920 --> 00:24:20.620 align:middle line:90%
+the case of taxicab medallions.
+
+00:24:20.620 --> 00:24:24.820 align:middle line:84%
+Cast your mind back 20 years
+ago, notably before Uber
+
+00:24:24.820 --> 00:24:27.090 align:middle line:90%
+and Lyft and all these things.
+
+00:24:27.090 --> 00:24:29.580 align:middle line:84%
+In that world, if you want to
+get from point A to point B
+
+00:24:29.580 --> 00:24:32.800 align:middle line:84%
+and didn't have a
+car, you took a taxi.
+
+00:24:32.800 --> 00:24:36.810 align:middle line:84%
+Taxis should be a textbook
+example of a perfectly
+
+00:24:36.810 --> 00:24:38.970 align:middle line:90%
+competitive market.
+
+00:24:38.970 --> 00:24:42.070 align:middle line:84%
+To be a taxi driver, you just
+need a car and that's it.
+
+00:24:42.070 --> 00:24:42.990 align:middle line:90%
+Pretty low fixed cost.
+
+00:24:42.990 --> 00:24:45.120 align:middle line:90%
+Most people have cars anyway.
+
+00:24:45.120 --> 00:24:49.440 align:middle line:84%
+It should be a very, very
+perfectly competitive market.
+
+00:24:49.440 --> 00:24:52.050 align:middle line:90%
+But in fact, it was not.
+
+00:24:52.050 --> 00:24:54.150 align:middle line:84%
+It was a market that was
+not perfectly competitive
+
+00:24:54.150 --> 00:24:57.870 align:middle line:84%
+because it was heavily
+regulated by cities.
+
+00:24:57.870 --> 00:25:02.400 align:middle line:84%
+And in particular,
+what cities did is
+
+00:25:02.400 --> 00:25:05.850 align:middle line:84%
+they limited the amount
+of taxis to those
+
+00:25:05.850 --> 00:25:08.280 align:middle line:84%
+who held, essentially,
+certificates that
+
+00:25:08.280 --> 00:25:09.700 align:middle line:90%
+made them legal taxi drivers.
+
+00:25:09.700 --> 00:25:10.950 align:middle line:84%
+They were called
+medallions because they
+
+00:25:10.950 --> 00:25:13.450 align:middle line:84%
+were originally medallions, but
+now they're pieces of paper.
+
+00:25:13.450 --> 00:25:15.848 align:middle line:84%
+Essentially, cities issued
+pieces of paper that said,
+
+00:25:15.848 --> 00:25:17.140 align:middle line:90%
+you're an official taxi driver.
+
+00:25:17.140 --> 00:25:21.750 align:middle line:84%
+And only if you had one of
+these could you drive a taxi.
+
+00:25:21.750 --> 00:25:24.720 align:middle line:84%
+What we want to
+do is analyze what
+
+00:25:24.720 --> 00:25:27.510 align:middle line:84%
+are the welfare implications
+of these limited
+
+00:25:27.510 --> 00:25:29.950 align:middle line:90%
+number of taxicab medallions.
+
+00:25:29.950 --> 00:25:32.250 align:middle line:84%
+So let's go to figure 10-3,
+which is one of the more
+
+00:25:32.250 --> 00:25:35.130 align:middle line:84%
+complicated figures
+you'll see in this class.
+
+00:25:35.130 --> 00:25:37.120 align:middle line:84%
+It's one of these back
+and forth figures.
+
+00:25:37.120 --> 00:25:39.150 align:middle line:84%
+Bear with me, but
+please interrupt me
+
+00:25:39.150 --> 00:25:42.490 align:middle line:90%
+if there's questions.
+
+00:25:42.490 --> 00:25:48.030 align:middle line:84%
+So imagine that initially
+we had no taxicab medallions
+
+00:25:48.030 --> 00:25:51.670 align:middle line:90%
+and a free taxicab market.
+
+00:25:51.670 --> 00:25:55.410 align:middle line:84%
+Let's turn the diagram on
+the left of figure 10-3.
+
+00:25:55.410 --> 00:25:59.190 align:middle line:84%
+In such a market, price would
+equal marginal cost would
+
+00:25:59.190 --> 00:26:00.790 align:middle line:90%
+equal minimum average cost.
+
+00:26:00.790 --> 00:26:04.440 align:middle line:84%
+We'd be at equilibrium
+point little e1.
+
+00:26:04.440 --> 00:26:06.540 align:middle line:90%
+Price would be P1.
+
+00:26:06.540 --> 00:26:07.420 align:middle line:90%
+Why?
+
+00:26:07.420 --> 00:26:11.290 align:middle line:84%
+We'd have identical taxicabs
+producing identical market.
+
+00:26:11.290 --> 00:26:12.640 align:middle line:90%
+It'd be easy shopping.
+
+00:26:12.640 --> 00:26:14.160 align:middle line:90%
+It'd be perfect competition.
+
+00:26:14.160 --> 00:26:15.620 align:middle line:90%
+And we'd end up with price P1.
+
+00:26:15.620 --> 00:26:19.890 align:middle line:90%
+
+
+00:26:19.890 --> 00:26:22.550 align:middle line:84%
+At price P1, each of
+the identical caps
+
+00:26:22.550 --> 00:26:26.030 align:middle line:90%
+would produce little q1 rides.
+
+00:26:26.030 --> 00:26:29.340 align:middle line:84%
+Because each cab-- and once
+again, to make life easy,
+
+00:26:29.340 --> 00:26:31.510 align:middle line:84%
+I'm going to assume
+identical cabs.
+
+00:26:31.510 --> 00:26:34.430 align:middle line:90%
+
+
+00:26:34.430 --> 00:26:37.170 align:middle line:84%
+This is an assumption, but
+not too bad in this case.
+
+00:26:37.170 --> 00:26:38.880 align:middle line:84%
+Much better
+assumption than, say,
+
+00:26:38.880 --> 00:26:40.620 align:middle line:90%
+assuming identical factories.
+
+00:26:40.620 --> 00:26:43.470 align:middle line:84%
+The idea that cabs are kind of
+identical is not implausible.
+
+00:26:43.470 --> 00:26:45.360 align:middle line:90%
+So assume identical cabs.
+
+00:26:45.360 --> 00:26:47.900 align:middle line:84%
+They all have
+minimum average cost
+
+00:26:47.900 --> 00:26:52.770 align:middle line:84%
+at the point little q1 on
+the left-hand side diagram.
+
+00:26:52.770 --> 00:26:56.810 align:middle line:84%
+So the series of identical
+cabs, all of whom
+
+00:26:56.810 --> 00:27:01.340 align:middle line:84%
+have minimum average cost at
+amount little q1 and therefore,
+
+00:27:01.340 --> 00:27:03.290 align:middle line:90%
+set price equal to P1.
+
+00:27:03.290 --> 00:27:05.990 align:middle line:84%
+Now go over to the
+right-hand diagram.
+
+00:27:05.990 --> 00:27:08.540 align:middle line:90%
+We have a demand curve there.
+
+00:27:08.540 --> 00:27:13.550 align:middle line:84%
+With a price of P1, that means
+that a total of big Q1 rides
+
+00:27:13.550 --> 00:27:16.310 align:middle line:90%
+will be demanded.
+
+00:27:16.310 --> 00:27:19.730 align:middle line:84%
+Well, if big Q1
+rides are demanded
+
+00:27:19.730 --> 00:27:22.760 align:middle line:84%
+and each firm is going to
+produce little q1 rides,
+
+00:27:22.760 --> 00:27:26.180 align:middle line:84%
+that pins down the
+number of firms--
+
+00:27:26.180 --> 00:27:27.303 align:middle line:90%
+n1.
+
+00:27:27.303 --> 00:27:28.970 align:middle line:84%
+Once again, let me
+go through the logic.
+
+00:27:28.970 --> 00:27:30.810 align:middle line:90%
+And stop me if it isn't clear.
+
+00:27:30.810 --> 00:27:33.830 align:middle line:84%
+We know each firm will
+produce little q1.
+
+00:27:33.830 --> 00:27:37.280 align:middle line:84%
+We know at that price big
+Q1 rides are demanded.
+
+00:27:37.280 --> 00:27:41.210 align:middle line:84%
+Therefore, we can define the
+number of firms as big Q1
+
+00:27:41.210 --> 00:27:44.120 align:middle line:90%
+over little q1, which is n1.
+
+00:27:44.120 --> 00:27:48.360 align:middle line:84%
+So there's n1 firms
+providing little q1 rides,
+
+00:27:48.360 --> 00:27:52.730 align:middle line:84%
+each at a price of P1
+in the free market.
+
+00:27:52.730 --> 00:27:55.910 align:middle line:90%
+Questions about that?
+
+00:27:55.910 --> 00:27:58.390 align:middle line:84%
+Once again, as we learned
+a couple of lectures ago,
+
+00:27:58.390 --> 00:27:59.390 align:middle line:90%
+we know we end up there.
+
+00:27:59.390 --> 00:28:02.330 align:middle line:84%
+Because if there was less
+than little n1 firms,
+
+00:28:02.330 --> 00:28:05.420 align:middle line:84%
+the price would be higher,
+there'd be profits being made,
+
+00:28:05.420 --> 00:28:07.098 align:middle line:90%
+and new firms would enter.
+
+00:28:07.098 --> 00:28:09.140 align:middle line:84%
+And you could just be able
+to show yourself that.
+
+00:28:09.140 --> 00:28:11.070 align:middle line:84%
+There are less than
+little n1 firms.
+
+00:28:11.070 --> 00:28:13.350 align:middle line:84%
+You could see the
+quantity be lower.
+
+00:28:13.350 --> 00:28:15.480 align:middle line:84%
+At a lower quantity,
+price would be higher.
+
+00:28:15.480 --> 00:28:18.287 align:middle line:84%
+You'd move up the demand
+curve and therefore, profits
+
+00:28:18.287 --> 00:28:19.120 align:middle line:90%
+would be being made.
+
+00:28:19.120 --> 00:28:21.340 align:middle line:84%
+And therefore,
+firms would enter.
+
+00:28:21.340 --> 00:28:23.430 align:middle line:84%
+And there's not a lot of
+barriers to entry here.
+
+00:28:23.430 --> 00:28:25.680 align:middle line:84%
+So this is not a bad example
+for a competitive market.
+
+00:28:25.680 --> 00:28:28.410 align:middle line:90%
+
+
+00:28:28.410 --> 00:28:34.886 align:middle line:84%
+Now let's say the government
+comes in and says you know what?
+
+00:28:34.886 --> 00:28:38.830 align:middle line:90%
+
+
+00:28:38.830 --> 00:28:42.340 align:middle line:84%
+we are only going to
+be allowed there to be
+
+00:28:42.340 --> 00:28:45.050 align:middle line:90%
+little n2 numbers of cabs.
+
+00:28:45.050 --> 00:28:46.960 align:middle line:90%
+So the government comes in.
+
+00:28:46.960 --> 00:28:49.000 align:middle line:84%
+The government restriction
+here is in the form
+
+00:28:49.000 --> 00:28:52.720 align:middle line:84%
+not of price, but
+of number of firms.
+
+00:28:52.720 --> 00:28:56.263 align:middle line:84%
+The government says, only
+n2 cabs will be allowed.
+
+00:28:56.263 --> 00:28:57.680 align:middle line:84%
+This is a new kind
+of restriction.
+
+00:28:57.680 --> 00:28:58.847 align:middle line:90%
+We haven't done this before.
+
+00:28:58.847 --> 00:29:01.300 align:middle line:84%
+We talked about
+gas price ceiling.
+
+00:29:01.300 --> 00:29:03.230 align:middle line:90%
+That was a price restriction.
+
+00:29:03.230 --> 00:29:06.280 align:middle line:84%
+This is now a number
+of firms restriction.
+
+00:29:06.280 --> 00:29:08.535 align:middle line:84%
+Government says, only
+n2 cabs will be allowed.
+
+00:29:08.535 --> 00:29:11.380 align:middle line:90%
+
+
+00:29:11.380 --> 00:29:14.200 align:middle line:90%
+Now what happens there?
+
+00:29:14.200 --> 00:29:18.110 align:middle line:90%
+Well, up to n2--
+
+00:29:18.110 --> 00:29:20.500 align:middle line:84%
+if you look at the
+right-hand side diagram--
+
+00:29:20.500 --> 00:29:25.160 align:middle line:84%
+up to the first dashed line,
+which is little n2, little q1,
+
+00:29:25.160 --> 00:29:27.220 align:middle line:90%
+nothing has changed.
+
+00:29:27.220 --> 00:29:33.550 align:middle line:84%
+If the demand curve
+was such that big Q was
+
+00:29:33.550 --> 00:29:38.560 align:middle line:84%
+less than little n2, little
+q1, nothing would have changed.
+
+00:29:38.560 --> 00:29:41.810 align:middle line:84%
+But what happens once we
+get past that first point,
+
+00:29:41.810 --> 00:29:44.260 align:middle line:90%
+Little n2, little q1?
+
+00:29:44.260 --> 00:29:49.240 align:middle line:84%
+What happens is that now each
+cab has to produce more rides.
+
+00:29:49.240 --> 00:29:51.910 align:middle line:84%
+Because you can't add
+new cab companies.
+
+00:29:51.910 --> 00:29:57.190 align:middle line:84%
+Each cab can no longer produce
+at the efficient point.
+
+00:29:57.190 --> 00:30:00.140 align:middle line:84%
+Each cab company can no
+longer provide Q1 rides.
+
+00:30:00.140 --> 00:30:00.670 align:middle line:90%
+Why?
+
+00:30:00.670 --> 00:30:03.980 align:middle line:84%
+Because it won't meet demand
+and new firms can't enter.
+
+00:30:03.980 --> 00:30:07.568 align:middle line:84%
+So to meet demand, cabs
+need to drive more.
+
+00:30:07.568 --> 00:30:09.110 align:middle line:84%
+Well, if they're
+going to drive more,
+
+00:30:09.110 --> 00:30:11.030 align:middle line:84%
+they're no longer
+going to be efficient.
+
+00:30:11.030 --> 00:30:12.368 align:middle line:90%
+Q1 is the efficient amount.
+
+00:30:12.368 --> 00:30:13.910 align:middle line:84%
+In other words,
+think of it this way.
+
+00:30:13.910 --> 00:30:17.100 align:middle line:84%
+Q1 is the point at which drivers
+are maximally efficient driving.
+
+00:30:17.100 --> 00:30:19.777 align:middle line:84%
+Once you have to drive more,
+maybe they're more tired.
+
+00:30:19.777 --> 00:30:21.360 align:middle line:84%
+Maybe they have to
+drive at hours that
+
+00:30:21.360 --> 00:30:22.610 align:middle line:90%
+aren't as convenient for them.
+
+00:30:22.610 --> 00:30:24.580 align:middle line:84%
+They're less efficient
+at producing rides.
+
+00:30:24.580 --> 00:30:26.290 align:middle line:84%
+Think of cab
+drivers like a firm.
+
+00:30:26.290 --> 00:30:29.110 align:middle line:84%
+They have a perfectly efficient
+amount of rides to give.
+
+00:30:29.110 --> 00:30:31.420 align:middle line:84%
+Once you have them give
+more, they're less efficient.
+
+00:30:31.420 --> 00:30:33.960 align:middle line:84%
+Maybe because
+they're more tired.
+
+00:30:33.960 --> 00:30:35.820 align:middle line:84%
+Well, if they're
+less efficient, that
+
+00:30:35.820 --> 00:30:39.150 align:middle line:84%
+means they are providing
+them at a higher cost.
+
+00:30:39.150 --> 00:30:44.410 align:middle line:84%
+So the new supply curve
+is flat until n2, q1.
+
+00:30:44.410 --> 00:30:48.450 align:middle line:84%
+But the new supply
+curve S2 is no longer
+
+00:30:48.450 --> 00:30:50.260 align:middle line:90%
+S1, which is a horizontal line.
+
+00:30:50.260 --> 00:30:52.140 align:middle line:84%
+The new supply curve
+S2 is horizontal
+
+00:30:52.140 --> 00:30:56.020 align:middle line:84%
+to that first intersection and
+then becomes upward sloping.
+
+00:30:56.020 --> 00:30:59.310 align:middle line:84%
+The new supply curve S2
+has that horizontal segment
+
+00:30:59.310 --> 00:31:00.550 align:middle line:90%
+that becomes upward sloping.
+
+00:31:00.550 --> 00:31:03.220 align:middle line:84%
+And once again, these kind
+of kinked curves are hard.
+
+00:31:03.220 --> 00:31:04.500 align:middle line:90%
+So let's explain why.
+
+00:31:04.500 --> 00:31:07.710 align:middle line:84%
+The reason why it's
+flat is because as long
+
+00:31:07.710 --> 00:31:11.440 align:middle line:84%
+as there's less than
+Q1 rides per firm,
+
+00:31:11.440 --> 00:31:13.410 align:middle line:84%
+they produce at
+maximum efficiency.
+
+00:31:13.410 --> 00:31:17.700 align:middle line:84%
+But once you ask any taxi
+driver to work more than little
+
+00:31:17.700 --> 00:31:22.240 align:middle line:90%
+q1 rides, it's inefficient.
+
+00:31:22.240 --> 00:31:26.940 align:middle line:84%
+You can see this by now turning
+to the left-hand side diagram.
+
+00:31:26.940 --> 00:31:30.990 align:middle line:84%
+You see that to
+produce q2 rides,
+
+00:31:30.990 --> 00:31:39.750 align:middle line:84%
+they do so at a much higher
+point than the marginal cost
+
+00:31:39.750 --> 00:31:41.100 align:middle line:90%
+curve.
+
+00:31:41.100 --> 00:31:46.590 align:middle line:84%
+So if they're going to set
+marginal costs equal to price,
+
+00:31:46.590 --> 00:31:50.010 align:middle line:84%
+they are going to say-- so now
+go back to the right-hand side.
+
+00:31:50.010 --> 00:31:52.948 align:middle line:90%
+So with this new supply curve--
+
+00:31:52.948 --> 00:31:55.240 align:middle line:84%
+question about why the supply
+curve looks like it does?
+
+00:31:55.240 --> 00:31:56.290 align:middle line:90%
+Once again, this is hard.
+
+00:31:56.290 --> 00:31:59.520 align:middle line:84%
+So please let me know if
+there's questions about that.
+
+00:31:59.520 --> 00:32:01.290 align:middle line:84%
+OK, so with this
+new supply curve,
+
+00:32:01.290 --> 00:32:06.540 align:middle line:84%
+that hits demand at a
+new higher price P2.
+
+00:32:06.540 --> 00:32:07.053 align:middle line:90%
+Yeah?
+
+00:32:07.053 --> 00:32:07.720 align:middle line:90%
+AUDIENCE: Sorry.
+
+00:32:07.720 --> 00:32:08.410 align:middle line:90%
+Can I ask a question?
+
+00:32:08.410 --> 00:32:08.790 align:middle line:90%
+JONATHAN GRUBER: Yeah.
+
+00:32:08.790 --> 00:32:11.440 align:middle line:84%
+AUDIENCE: Why is the new supply
+curve flat and then curved?
+
+00:32:11.440 --> 00:32:14.040 align:middle line:84%
+JONATHAN GRUBER: It's flat
+to the left of that flat part
+
+00:32:14.040 --> 00:32:16.910 align:middle line:84%
+because as long if--
+imagine demand was shifted
+
+00:32:16.910 --> 00:32:21.728 align:middle line:84%
+way inwards and demand was
+less than little n2, little q1.
+
+00:32:21.728 --> 00:32:23.520 align:middle line:84%
+Even if you restricted
+the number of firms,
+
+00:32:23.520 --> 00:32:26.810 align:middle line:84%
+each firm would only
+provide Q1 rides.
+
+00:32:26.810 --> 00:32:30.300 align:middle line:84%
+The point is, you're only
+allowing up to n2 firms.
+
+00:32:30.300 --> 00:32:33.420 align:middle line:84%
+Let's say the demand
+intersected that line.
+
+00:32:33.420 --> 00:32:37.340 align:middle line:84%
+So I'm doing the risky thing
+of drawing a diagram here.
+
+00:32:37.340 --> 00:32:39.270 align:middle line:84%
+You've got this demand
+curve here, right?
+
+00:32:39.270 --> 00:32:41.700 align:middle line:84%
+And you've got this supply
+curve that looks like this
+
+00:32:41.700 --> 00:32:43.050 align:middle line:90%
+and then looks like this.
+
+00:32:43.050 --> 00:32:45.210 align:middle line:84%
+Imagine the demand
+curve came here.
+
+00:32:45.210 --> 00:32:50.125 align:middle line:84%
+And let's call this
+intersection little n3, q1.
+
+00:32:50.125 --> 00:32:51.500 align:middle line:84%
+Well then each
+firm will continue
+
+00:32:51.500 --> 00:32:53.113 align:middle line:84%
+to produce at their
+efficient level.
+
+00:32:53.113 --> 00:32:54.780 align:middle line:84%
+You just have a smaller
+number of firms.
+
+00:32:54.780 --> 00:32:56.520 align:middle line:84%
+There'd be no reason to
+produce inefficiently.
+
+00:32:56.520 --> 00:32:58.562 align:middle line:84%
+But the problem is, once
+you get past this point,
+
+00:32:58.562 --> 00:32:59.850 align:middle line:90%
+more firms can't enter.
+
+00:32:59.850 --> 00:33:04.020 align:middle line:84%
+What keeps this original supply
+curve S1 flat is entry of firms.
+
+00:33:04.020 --> 00:33:06.390 align:middle line:84%
+But firms can't enter
+past this point.
+
+00:33:06.390 --> 00:33:08.660 align:middle line:84%
+The existing firms
+have to produce more,
+
+00:33:08.660 --> 00:33:10.640 align:middle line:90%
+and they do so inefficiently.
+
+00:33:10.640 --> 00:33:14.780 align:middle line:84%
+So this is the efficient part
+of production for N1 firms--
+
+00:33:14.780 --> 00:33:17.720 align:middle line:84%
+sorry, the efficient
+production for N2 firms.
+
+00:33:17.720 --> 00:33:19.470 align:middle line:84%
+But for N2 firms, once
+you get past there,
+
+00:33:19.470 --> 00:33:22.610 align:middle line:84%
+they have to be more tired
+and produce less efficiently.
+
+00:33:22.610 --> 00:33:23.310 align:middle line:90%
+OK?
+
+00:33:23.310 --> 00:33:25.425 align:middle line:90%
+Other questions?
+
+00:33:25.425 --> 00:33:25.925 align:middle line:90%
+OK.
+
+00:33:25.925 --> 00:33:28.320 align:middle line:90%
+So the new price is P2.
+
+00:33:28.320 --> 00:33:30.050 align:middle line:84%
+Well now let's go
+back to the left.
+
+00:33:30.050 --> 00:33:32.570 align:middle line:84%
+At a price P2 set equal
+to marginal cost-- ignore
+
+00:33:32.570 --> 00:33:33.810 align:middle line:90%
+the EC2 curve for a minute.
+
+00:33:33.810 --> 00:33:34.810 align:middle line:90%
+We'll come back to that.
+
+00:33:34.810 --> 00:33:36.470 align:middle line:90%
+Stay with AC1.
+
+00:33:36.470 --> 00:33:39.570 align:middle line:84%
+If we set that new price
+P2 equal to marginal cost,
+
+00:33:39.570 --> 00:33:44.000 align:middle line:84%
+we get equilibrium E2 and
+a huge amount of profits.
+
+00:33:44.000 --> 00:33:47.390 align:middle line:84%
+The profits at that new
+price, P2 marginal cost,
+
+00:33:47.390 --> 00:33:48.690 align:middle line:90%
+is well above average cost.
+
+00:33:48.690 --> 00:33:49.890 align:middle line:90%
+Once again, ignore EC2.
+
+00:33:49.890 --> 00:33:51.860 align:middle line:90%
+Stay with AC1.
+
+00:33:51.860 --> 00:33:58.400 align:middle line:84%
+At that new price P2, marginal
+cost is well above average cost.
+
+00:33:58.400 --> 00:34:01.285 align:middle line:84%
+And you get a huge
+profit of the amount pi.
+
+00:34:01.285 --> 00:34:04.560 align:middle line:90%
+
+
+00:34:04.560 --> 00:34:08.810 align:middle line:90%
+So now they're making profit.
+
+00:34:08.810 --> 00:34:11.510 align:middle line:84%
+Now what's happened is by
+limiting the number of cabs,
+
+00:34:11.510 --> 00:34:13.210 align:middle line:90%
+they are now making profit.
+
+00:34:13.210 --> 00:34:15.409 align:middle line:84%
+What has this done
+to social welfare?
+
+00:34:15.409 --> 00:34:17.260 align:middle line:84%
+Well, let's go back to
+the right-hand side.
+
+00:34:17.260 --> 00:34:20.469 align:middle line:84%
+What was the old
+consumer surplus?
+
+00:34:20.469 --> 00:34:22.250 align:middle line:84%
+What was the old
+consumer surplus?
+
+00:34:22.250 --> 00:34:23.409 align:middle line:90%
+Somebody tell me.
+
+00:34:23.409 --> 00:34:25.400 align:middle line:84%
+Before we put in
+this restriction,
+
+00:34:25.400 --> 00:34:26.900 align:middle line:90%
+what was the consumer surplus?
+
+00:34:26.900 --> 00:34:30.130 align:middle line:90%
+Raise your hand and tell me.
+
+00:34:30.130 --> 00:34:31.280 align:middle line:90%
+You guys got this.
+
+00:34:31.280 --> 00:34:32.659 align:middle line:84%
+You need a little more
+confidence out of this class.
+
+00:34:32.659 --> 00:34:32.929 align:middle line:90%
+Come on.
+
+00:34:32.929 --> 00:34:33.650 align:middle line:90%
+You guys got into MIT?
+
+00:34:33.650 --> 00:34:34.310 align:middle line:90%
+You're wicked smart.
+
+00:34:34.310 --> 00:34:34.810 align:middle line:90%
+Go ahead.
+
+00:34:34.810 --> 00:34:36.067 align:middle line:90%
+AUDIENCE: A plus B plus C?
+
+00:34:36.067 --> 00:34:38.870 align:middle line:84%
+JONATHAN GRUBER: A Plus B plus
+C. C has two parts, it's weird.
+
+00:34:38.870 --> 00:34:42.489 align:middle line:84%
+But A plus B plus C. A plus
+B plus C. Same person, what's
+
+00:34:42.489 --> 00:34:44.614 align:middle line:90%
+the old producer surplus?
+
+00:34:44.614 --> 00:34:45.389 align:middle line:90%
+AUDIENCE: None?
+
+00:34:45.389 --> 00:34:46.639 align:middle line:90%
+JONATHAN GRUBER: There's none.
+
+00:34:46.639 --> 00:34:47.949 align:middle line:90%
+Why?
+
+00:34:47.949 --> 00:34:50.620 align:middle line:84%
+AUDIENCE: Because they're
+selling at perfect minimum.
+
+00:34:50.620 --> 00:34:52.787 align:middle line:84%
+JONATHAN GRUBER: In a
+perfectly competitive long run
+
+00:34:52.787 --> 00:34:55.659 align:middle line:84%
+equilibrium, there's
+zero profits.
+
+00:34:55.659 --> 00:34:59.470 align:middle line:84%
+So because of free entry and a
+perfectly competitive long run
+
+00:34:59.470 --> 00:35:01.660 align:middle line:90%
+equilibrium, there's no profits.
+
+00:35:01.660 --> 00:35:04.900 align:middle line:90%
+So producer surplus is zero.
+
+00:35:04.900 --> 00:35:07.010 align:middle line:84%
+Same person, what's the
+new consumer surplus
+
+00:35:07.010 --> 00:35:09.140 align:middle line:90%
+if we sell at price P2?
+
+00:35:09.140 --> 00:35:09.640 align:middle line:90%
+AUDIENCE: A.
+
+00:35:09.640 --> 00:35:13.150 align:middle line:84%
+JONATHAN GRUBER: A. What is
+the new producer surplus?
+
+00:35:13.150 --> 00:35:13.650 align:middle line:90%
+AUDIENCE: B.
+
+00:35:13.650 --> 00:35:17.950 align:middle line:84%
+JONATHAN GRUBER: B.
+So what has happened?
+
+00:35:17.950 --> 00:35:22.831 align:middle line:84%
+We have transferred B from
+consumers to producers.
+
+00:35:22.831 --> 00:35:23.873 align:middle line:90%
+That's their new profits.
+
+00:35:23.873 --> 00:35:27.021 align:middle line:90%
+
+
+00:35:27.021 --> 00:35:31.320 align:middle line:84%
+So B in aggregate would be the
+sum of the little pi triangles
+
+00:35:31.320 --> 00:35:33.040 align:middle line:90%
+on the left over all firms.
+
+00:35:33.040 --> 00:35:36.450 align:middle line:84%
+So if you took the profits
+made on the left multiplied
+
+00:35:36.450 --> 00:35:40.680 align:middle line:84%
+by n2 firms, that
+would give you B. B
+
+00:35:40.680 --> 00:35:43.090 align:middle line:90%
+is the total aggregate profits.
+
+00:35:43.090 --> 00:35:45.430 align:middle line:84%
+So we've taken money for
+consumers, give it to profits.
+
+00:35:45.430 --> 00:35:47.170 align:middle line:84%
+But we've created
+a deadweight loss.
+
+00:35:47.170 --> 00:35:50.460 align:middle line:84%
+The deadweight
+loss is C. So it's
+
+00:35:50.460 --> 00:35:57.360 align:middle line:84%
+an inefficient restriction It's
+an inefficient restriction.
+
+00:35:57.360 --> 00:36:00.210 align:middle line:90%
+So we have the efficiency loss.
+
+00:36:00.210 --> 00:36:02.010 align:middle line:90%
+We also have the allocation.
+
+00:36:02.010 --> 00:36:03.870 align:middle line:84%
+Now here we don't have
+an allocation loss,
+
+00:36:03.870 --> 00:36:05.707 align:middle line:84%
+I'm sorry, because
+we're in equilibrium.
+
+00:36:05.707 --> 00:36:07.790 align:middle line:84%
+So the people who are
+willing to pay for the rides
+
+00:36:07.790 --> 00:36:08.360 align:middle line:90%
+still get the rides.
+
+00:36:08.360 --> 00:36:09.777 align:middle line:84%
+We don't have the
+allocation issue
+
+00:36:09.777 --> 00:36:11.720 align:middle line:84%
+here because we have
+a new equilibrium.
+
+00:36:11.720 --> 00:36:13.178 align:middle line:84%
+We're not out of
+equilibrium, we're
+
+00:36:13.178 --> 00:36:16.930 align:middle line:84%
+in a new equilibrium, which is
+an equilibrium with fewer rides.
+
+00:36:16.930 --> 00:36:18.230 align:middle line:90%
+What about equity?
+
+00:36:18.230 --> 00:36:20.140 align:middle line:84%
+Well, that depends on
+how you feel about cab
+
+00:36:20.140 --> 00:36:22.030 align:middle line:90%
+riders versus drivers.
+
+00:36:22.030 --> 00:36:24.580 align:middle line:84%
+If you think in New York
+City all the cab riders
+
+00:36:24.580 --> 00:36:26.560 align:middle line:84%
+are rich investment
+bankers and the cab drivers
+
+00:36:26.560 --> 00:36:29.390 align:middle line:84%
+are poor immigrants, then
+maybe this is a good thing.
+
+00:36:29.390 --> 00:36:32.290 align:middle line:84%
+Maybe it's good we've
+taken area B away
+
+00:36:32.290 --> 00:36:35.387 align:middle line:84%
+from the rich investment bankers
+and given it to the cab drivers.
+
+00:36:35.387 --> 00:36:37.720 align:middle line:84%
+If, on the other hand, you
+think a lot of the cab riders
+
+00:36:37.720 --> 00:36:40.100 align:middle line:84%
+are also poor people
+who need to get to work,
+
+00:36:40.100 --> 00:36:42.820 align:middle line:84%
+it might not be
+such a good idea.
+
+00:36:42.820 --> 00:36:44.590 align:middle line:90%
+But guess what?
+
+00:36:44.590 --> 00:36:48.070 align:middle line:90%
+All that is irrelevant.
+
+00:36:48.070 --> 00:36:49.630 align:middle line:90%
+Why?
+
+00:36:49.630 --> 00:36:55.900 align:middle line:84%
+Because actually, there's a
+market for taxi cab medallions.
+
+00:36:55.900 --> 00:36:59.020 align:middle line:90%
+They sell in the market.
+
+00:36:59.020 --> 00:37:01.490 align:middle line:84%
+You can sell your
+taxi cab medallion.
+
+00:37:01.490 --> 00:37:03.970 align:middle line:84%
+Can anyone tell
+me in this diagram
+
+00:37:03.970 --> 00:37:07.740 align:middle line:84%
+what the market price of a
+taxicab medallion should be?
+
+00:37:07.740 --> 00:37:10.580 align:middle line:84%
+If there is a perfectly
+competitive taxicab medallion
+
+00:37:10.580 --> 00:37:16.340 align:middle line:84%
+market, what should the total
+cost of a taxicab medallion be?
+
+00:37:16.340 --> 00:37:18.830 align:middle line:90%
+Can anyone take a guess at that?
+
+00:37:18.830 --> 00:37:22.590 align:middle line:84%
+The answer is a
+letter, Greek or Roman,
+
+00:37:22.590 --> 00:37:25.170 align:middle line:84%
+on this diagram,
+which tells you.
+
+00:37:25.170 --> 00:37:25.670 align:middle line:90%
+Yeah?
+
+00:37:25.670 --> 00:37:26.712 align:middle line:90%
+AUDIENCE: [INAUDIBLE] pi?
+
+00:37:26.712 --> 00:37:27.800 align:middle line:90%
+JONATHAN GRUBER: Pi!
+
+00:37:27.800 --> 00:37:28.838 align:middle line:90%
+Why?
+
+00:37:28.838 --> 00:37:30.380 align:middle line:84%
+AUDIENCE: That's
+the profit you would
+
+00:37:30.380 --> 00:37:31.830 align:middle line:90%
+get if you had a medallion.
+
+00:37:31.830 --> 00:37:32.747 align:middle line:90%
+JONATHAN GRUBER: Yeah.
+
+00:37:32.747 --> 00:37:35.330 align:middle line:84%
+Because if I want
+to buy a medallion,
+
+00:37:35.330 --> 00:37:39.710 align:middle line:84%
+I'll be willing to pay up to
+pi minus epsilon to get it.
+
+00:37:39.710 --> 00:37:40.490 align:middle line:90%
+Why?
+
+00:37:40.490 --> 00:37:42.450 align:middle line:84%
+Because as long as I
+pay pi minus epsilon,
+
+00:37:42.450 --> 00:37:44.240 align:middle line:90%
+I still make profit.
+
+00:37:44.240 --> 00:37:46.820 align:middle line:84%
+So perfect competition
+has not driven profits
+
+00:37:46.820 --> 00:37:49.790 align:middle line:90%
+to zero through firm entry.
+
+00:37:49.790 --> 00:37:51.470 align:middle line:84%
+Perfect competition
+has driven profits
+
+00:37:51.470 --> 00:37:55.670 align:middle line:84%
+to zero by selling
+the barrier to entry.
+
+00:37:55.670 --> 00:37:57.783 align:middle line:84%
+There's a barrier
+to entry here, which
+
+00:37:57.783 --> 00:38:00.450 align:middle line:84%
+is a government restriction that
+covers the number of firms, n2.
+
+00:38:00.450 --> 00:38:02.280 align:middle line:84%
+We're now putting
+a market on that.
+
+00:38:02.280 --> 00:38:04.440 align:middle line:84%
+We're letting firms
+buy their way in.
+
+00:38:04.440 --> 00:38:05.880 align:middle line:90%
+How much will they pay?
+
+00:38:05.880 --> 00:38:07.850 align:middle line:84%
+They'll pay up to
+the profits they'd
+
+00:38:07.850 --> 00:38:10.190 align:middle line:90%
+make by buying their way in.
+
+00:38:10.190 --> 00:38:15.240 align:middle line:84%
+So, in fact, who
+is better off here?
+
+00:38:15.240 --> 00:38:17.990 align:middle line:90%
+It's not the taxi cab drivers.
+
+00:38:17.990 --> 00:38:20.750 align:middle line:90%
+They still make zero profit.
+
+00:38:20.750 --> 00:38:21.780 align:middle line:90%
+Who's better off?
+
+00:38:21.780 --> 00:38:24.440 align:middle line:90%
+It's the medallion owners.
+
+00:38:24.440 --> 00:38:25.380 align:middle line:90%
+And who are they?
+
+00:38:25.380 --> 00:38:29.210 align:middle line:84%
+A bunch of randos who happen
+to get issued the medallions
+
+00:38:29.210 --> 00:38:33.350 align:middle line:84%
+in 1930-whatever when the
+government set up this system.
+
+00:38:33.350 --> 00:38:36.270 align:middle line:84%
+Taxicab medallions are
+incredibly valuable.
+
+00:38:36.270 --> 00:38:43.890 align:middle line:84%
+So for example,
+in San Francisco,
+
+00:38:43.890 --> 00:38:48.650 align:middle line:84%
+you had to pay $12,000 a year
+to rent a taxi cab medallion.
+
+00:38:48.650 --> 00:38:54.158 align:middle line:84%
+In Boston, it was $400,000
+to buy a taxicab medallion.
+
+00:38:54.158 --> 00:38:56.450 align:middle line:84%
+So those taxi cab drivers
+who are not rich guys who are
+
+00:38:56.450 --> 00:38:58.350 align:middle line:84%
+driving you from place to
+place-- well, you were kids--
+
+00:38:58.350 --> 00:39:00.290 align:middle line:84%
+driving your parents
+from place to place,
+
+00:39:00.290 --> 00:39:05.770 align:middle line:84%
+they're paying $400,000 just for
+the right to drive you around.
+
+00:39:05.770 --> 00:39:10.790 align:middle line:84%
+And the estimated lost consumer
+surplus was about $2 billion.
+
+00:39:10.790 --> 00:39:14.273 align:middle line:84%
+There was about $2 billion
+in lost consumer surplus.
+
+00:39:14.273 --> 00:39:15.940 align:middle line:84%
+Partly it was
+inefficiency and partly it
+
+00:39:15.940 --> 00:39:17.648 align:middle line:84%
+was just going to
+these medallion owners.
+
+00:39:17.648 --> 00:39:20.780 align:middle line:90%
+
+
+00:39:20.780 --> 00:39:23.090 align:middle line:84%
+Why do we have
+restrictions like this?
+
+00:39:23.090 --> 00:39:25.040 align:middle line:84%
+Well, at one level,
+it makes sense.
+
+00:39:25.040 --> 00:39:29.980 align:middle line:84%
+You don't want any schmo driving
+around, giving people rides.
+
+00:39:29.980 --> 00:39:30.920 align:middle line:90%
+It could be dangerous.
+
+00:39:30.920 --> 00:39:32.045 align:middle line:90%
+They could be a bad driver.
+
+00:39:32.045 --> 00:39:33.100 align:middle line:90%
+They could be a criminal.
+
+00:39:33.100 --> 00:39:35.870 align:middle line:84%
+So it makes sense to have
+some regulations on this.
+
+00:39:35.870 --> 00:39:37.810 align:middle line:84%
+Indeed, this is an
+example of something
+
+00:39:37.810 --> 00:39:42.700 align:middle line:84%
+we call occupational licensing,
+which is a set of restrictions
+
+00:39:42.700 --> 00:39:44.650 align:middle line:84%
+that governments put
+in place to make sure
+
+00:39:44.650 --> 00:39:48.220 align:middle line:84%
+that people who say they're
+doing x can legitimately do x.
+
+00:39:48.220 --> 00:39:51.460 align:middle line:84%
+This makes a lot of sense,
+for example, for doctors.
+
+00:39:51.460 --> 00:39:53.950 align:middle line:84%
+We don't want a
+world of Dr. Nicks.
+
+00:39:53.950 --> 00:39:55.370 align:middle line:90%
+OK, question.
+
+00:39:55.370 --> 00:39:58.540 align:middle line:84%
+How many of you are well
+versed in The Simpsons?
+
+00:39:58.540 --> 00:40:01.450 align:middle line:90%
+OK, this is utterly depressing.
+
+00:40:01.450 --> 00:40:03.040 align:middle line:84%
+That is the single
+most important
+
+00:40:03.040 --> 00:40:05.860 align:middle line:84%
+cultural accomplishment of
+America in the last 50 years
+
+00:40:05.860 --> 00:40:06.843 align:middle line:90%
+is The Simpsons.
+
+00:40:06.843 --> 00:40:09.010 align:middle line:84%
+You guys should absolutely
+be watching and absorbing
+
+00:40:09.010 --> 00:40:11.930 align:middle line:84%
+that for all the lessons
+you need to know about life.
+
+00:40:11.930 --> 00:40:15.230 align:middle line:84%
+Dr. Nick is the terrible
+doctor on The Simpsons.
+
+00:40:15.230 --> 00:40:16.070 align:middle line:90%
+He's unqualified.
+
+00:40:16.070 --> 00:40:18.850 align:middle line:84%
+He went to Hollywood
+upstairs medical school.
+
+00:40:18.850 --> 00:40:21.370 align:middle line:90%
+He's totally unqualified.
+
+00:40:21.370 --> 00:40:23.952 align:middle line:84%
+And that's what happens when
+we didn't have some licensing,
+
+00:40:23.952 --> 00:40:25.910 align:middle line:84%
+saying doctors have to
+meet certain conditions.
+
+00:40:25.910 --> 00:40:27.020 align:middle line:90%
+They have to get recertified.
+
+00:40:27.020 --> 00:40:28.750 align:middle line:84%
+We have to get a
+license to drive a car.
+
+00:40:28.750 --> 00:40:30.927 align:middle line:84%
+That's not an
+occupation, et cetera.
+
+00:40:30.927 --> 00:40:33.010 align:middle line:84%
+So the idea is, occupational
+licensing makes sense
+
+00:40:33.010 --> 00:40:35.350 align:middle line:90%
+to some extent.
+
+00:40:35.350 --> 00:40:38.320 align:middle line:84%
+But having a random limit
+on the number of cab drivers
+
+00:40:38.320 --> 00:40:39.350 align:middle line:90%
+is not the way to do it.
+
+00:40:39.350 --> 00:40:42.650 align:middle line:84%
+You should have some
+licensing process.
+
+00:40:42.650 --> 00:40:49.145 align:middle line:84%
+So it makes sense to
+have some licensing.
+
+00:40:49.145 --> 00:40:50.770 align:middle line:84%
+On the other hand,
+what you're doing is
+
+00:40:50.770 --> 00:40:53.300 align:middle line:84%
+you're essentially
+taking $2 billion
+
+00:40:53.300 --> 00:40:55.820 align:middle line:84%
+and giving it to rich
+medallion owners.
+
+00:40:55.820 --> 00:40:57.470 align:middle line:90%
+However, we have good news--
+
+00:40:57.470 --> 00:40:59.560 align:middle line:84%
+bad news for the
+medallion king, good news
+
+00:40:59.560 --> 00:41:03.310 align:middle line:90%
+for consumers-- which is Uber.
+
+00:41:03.310 --> 00:41:07.420 align:middle line:84%
+Uber essentially
+turned the drive market
+
+00:41:07.420 --> 00:41:10.010 align:middle line:84%
+into a perfectly
+competitive market.
+
+00:41:10.010 --> 00:41:12.470 align:middle line:84%
+They said fine, if you limit
+the number of cabs to n2,
+
+00:41:12.470 --> 00:41:13.750 align:middle line:84%
+we're going to have a
+whole set of drivers
+
+00:41:13.750 --> 00:41:15.417 align:middle line:84%
+who are going to do
+the same things cabs
+
+00:41:15.417 --> 00:41:18.100 align:middle line:90%
+can do with free entry.
+
+00:41:18.100 --> 00:41:19.520 align:middle line:90%
+What happened?
+
+00:41:19.520 --> 00:41:22.000 align:middle line:84%
+Well, what happened
+was taxi drivers
+
+00:41:22.000 --> 00:41:24.430 align:middle line:84%
+and Uber drivers earned
+a little bit less.
+
+00:41:24.430 --> 00:41:26.780 align:middle line:84%
+But medallion
+owners got smacked.
+
+00:41:26.780 --> 00:41:30.340 align:middle line:84%
+The value of taxicab
+medallions fell by 90%.
+
+00:41:30.340 --> 00:41:30.940 align:middle line:90%
+Why?
+
+00:41:30.940 --> 00:41:32.510 align:middle line:90%
+Because profits went down.
+
+00:41:32.510 --> 00:41:37.655 align:middle line:84%
+Essentially, with free entry, we
+moved from P2 back towards P1.
+
+00:41:37.655 --> 00:41:40.030 align:middle line:84%
+Profits fell, and therefore
+they couldn't sell medallions
+
+00:41:40.030 --> 00:41:40.970 align:middle line:90%
+for as much.
+
+00:41:40.970 --> 00:41:43.120 align:middle line:84%
+So yes, cab drivers
+lost a little bit
+
+00:41:43.120 --> 00:41:44.570 align:middle line:90%
+and they bitch about Uber.
+
+00:41:44.570 --> 00:41:48.400 align:middle line:84%
+But the truth is, the big losers
+were medallion owners, who
+
+00:41:48.400 --> 00:41:50.290 align:middle line:90%
+were not a sympathetic crowd.
+
+00:41:50.290 --> 00:41:52.250 align:middle line:90%
+The big winners were consumers.
+
+00:41:52.250 --> 00:41:54.520 align:middle line:84%
+You have no idea how much
+life-- you guys are just
+
+00:41:54.520 --> 00:41:55.828 align:middle line:90%
+spoiled by life with Uber.
+
+00:41:55.828 --> 00:41:56.870 align:middle line:90%
+And we complain about it.
+
+00:41:56.870 --> 00:41:59.650 align:middle line:84%
+It's got problems, but you have
+no idea how much better it is--
+
+00:41:59.650 --> 00:42:01.020 align:middle line:84%
+how much cheaper it
+is to get from place
+
+00:42:01.020 --> 00:42:03.520 align:middle line:84%
+to place, how much easier it
+is to get from place to place--
+
+00:42:03.520 --> 00:42:06.910 align:middle line:84%
+than when we had these
+limited numbers of taxis.
+
+00:42:06.910 --> 00:42:11.460 align:middle line:84%
+So this is a classic example of
+a market innovation increasing
+
+00:42:11.460 --> 00:42:14.280 align:middle line:84%
+both total surplus
+and consumer surplus.
+
+00:42:14.280 --> 00:42:16.530 align:middle line:84%
+Total surplus is increased
+because we move back
+
+00:42:16.530 --> 00:42:18.270 align:middle line:90%
+towards price P1.
+
+00:42:18.270 --> 00:42:21.570 align:middle line:84%
+Consumer surplus is increased
+because price is falling.
+
+00:42:21.570 --> 00:42:23.695 align:middle line:84%
+Producer surplus actually
+isn't down that much
+
+00:42:23.695 --> 00:42:25.320 align:middle line:84%
+because the producers,
+the cab drivers,
+
+00:42:25.320 --> 00:42:27.278 align:middle line:84%
+weren't actually making
+that much money anyway.
+
+00:42:27.278 --> 00:42:30.900 align:middle line:84%
+The real losers are
+medallion owners.
+
+00:42:30.900 --> 00:42:32.105 align:middle line:90%
+Questions about that?
+
+00:42:32.105 --> 00:42:34.860 align:middle line:90%
+
+
+00:42:34.860 --> 00:42:36.900 align:middle line:84%
+So this is an
+example of how we use
+
+00:42:36.900 --> 00:42:43.710 align:middle line:84%
+the normative tools of
+economics to analyze
+
+00:42:43.710 --> 00:42:46.200 align:middle line:90%
+these kinds of interventions.
+
+00:42:46.200 --> 00:42:48.750 align:middle line:84%
+Let me end with one
+more example, which
+
+00:42:48.750 --> 00:42:51.390 align:middle line:84%
+is a really fun one
+about how we can actually
+
+00:42:51.390 --> 00:42:54.840 align:middle line:90%
+use markets to help the poor.
+
+00:42:54.840 --> 00:42:56.905 align:middle line:84%
+And the example comes
+from food banks.
+
+00:42:56.905 --> 00:42:58.280 align:middle line:84%
+Food banks are
+organizations that
+
+00:42:58.280 --> 00:43:00.950 align:middle line:90%
+give away food to needy people.
+
+00:43:00.950 --> 00:43:03.890 align:middle line:84%
+Feeding America is one
+of the largest food
+
+00:43:03.890 --> 00:43:05.010 align:middle line:90%
+banks in the country.
+
+00:43:05.010 --> 00:43:06.980 align:middle line:84%
+It has food banks
+all over the country.
+
+00:43:06.980 --> 00:43:09.350 align:middle line:84%
+And they were
+trying to decide how
+
+00:43:09.350 --> 00:43:12.920 align:middle line:84%
+to send the right food
+to the right places.
+
+00:43:12.920 --> 00:43:14.840 align:middle line:84%
+Well, the market
+does this naturally.
+
+00:43:14.840 --> 00:43:17.188 align:middle line:84%
+Places where they want
+hamburgers, the price is high,
+
+00:43:17.188 --> 00:43:18.980 align:middle line:84%
+they see hamburgers
+there, the price falls.
+
+00:43:18.980 --> 00:43:21.950 align:middle line:84%
+Places where there's a lot of
+vegetarians, price of hamburger
+
+00:43:21.950 --> 00:43:22.768 align:middle line:90%
+isn't as high.
+
+00:43:22.768 --> 00:43:24.060 align:middle line:90%
+The market does that naturally.
+
+00:43:24.060 --> 00:43:26.820 align:middle line:84%
+But Feeding America, it wasn't
+a market-based organization.
+
+00:43:26.820 --> 00:43:29.490 align:middle line:84%
+The whole idea was to give
+this food away for free.
+
+00:43:29.490 --> 00:43:32.420 align:middle line:84%
+So they ended up doing
+things like sending potatoes
+
+00:43:32.420 --> 00:43:35.360 align:middle line:84%
+to Idaho, which is the home
+of potato growing, which
+
+00:43:35.360 --> 00:43:37.310 align:middle line:90%
+was pretty inefficient.
+
+00:43:37.310 --> 00:43:39.950 align:middle line:84%
+And they were trying to think,
+how can we more efficiently
+
+00:43:39.950 --> 00:43:42.050 align:middle line:90%
+allocate the food to the needy?
+
+00:43:42.050 --> 00:43:46.760 align:middle line:84%
+So what they did is they
+made up a virtual market.
+
+00:43:46.760 --> 00:43:50.990 align:middle line:84%
+They said to each food bank,
+we're giving you a budget.
+
+00:43:50.990 --> 00:43:53.120 align:middle line:84%
+And we're going to let
+there be a market across all
+
+00:43:53.120 --> 00:43:56.430 align:middle line:84%
+the foodstuffs, and you guys
+can bid for what you want.
+
+00:43:56.430 --> 00:43:59.070 align:middle line:84%
+And there will be prices,
+but none of it's real.
+
+00:43:59.070 --> 00:44:01.590 align:middle line:90%
+It's not real money.
+
+00:44:01.590 --> 00:44:04.170 align:middle line:90%
+It's all going to be free.
+
+00:44:04.170 --> 00:44:06.163 align:middle line:84%
+If you're someone who
+really wants potatoes,
+
+00:44:06.163 --> 00:44:07.580 align:middle line:84%
+you will bid the
+most for potatoes
+
+00:44:07.580 --> 00:44:09.960 align:middle line:84%
+and use up more of your
+fake points to get potatoes.
+
+00:44:09.960 --> 00:44:11.480 align:middle line:84%
+And that will
+allocate the potatoes
+
+00:44:11.480 --> 00:44:13.520 align:middle line:84%
+to the folks who really
+need them the most.
+
+00:44:13.520 --> 00:44:17.690 align:middle line:84%
+So essentially, they created a
+scarcity where there was none.
+
+00:44:17.690 --> 00:44:19.110 align:middle line:90%
+Before, there was no scarcity.
+
+00:44:19.110 --> 00:44:20.550 align:middle line:90%
+You just said, I want potatoes.
+
+00:44:20.550 --> 00:44:22.800 align:middle line:84%
+You got potatoes until
+they ran out of potatoes.
+
+00:44:22.800 --> 00:44:24.508 align:middle line:84%
+And it didn't necessarily
+go to the place
+
+00:44:24.508 --> 00:44:25.790 align:middle line:90%
+that need potatoes the most.
+
+00:44:25.790 --> 00:44:27.770 align:middle line:84%
+Now the place that
+needs potatoes the most
+
+00:44:27.770 --> 00:44:30.380 align:middle line:84%
+will bid the most for
+potatoes and the potatoes
+
+00:44:30.380 --> 00:44:31.910 align:middle line:90%
+will be allocated there.
+
+00:44:31.910 --> 00:44:34.460 align:middle line:84%
+So that's an example of how
+you can use the price mechanism
+
+00:44:34.460 --> 00:44:36.143 align:middle line:90%
+while still helping the poor.
+
+00:44:36.143 --> 00:44:38.810 align:middle line:84%
+You can use the price mechanism
+to make sure the right goods get
+
+00:44:38.810 --> 00:44:40.700 align:middle line:84%
+allocated to the right
+places, but still
+
+00:44:40.700 --> 00:44:43.830 align:middle line:90%
+have things end up being free.
+
+00:44:43.830 --> 00:44:46.100 align:middle line:90%
+So let me stop with that.
+
+00:44:46.100 --> 00:44:48.500 align:middle line:84%
+And we will come back
+next week and we'll
+
+00:44:48.500 --> 00:44:51.910 align:middle line:90%
+turn to the case of monopoly.
+
+00:44:51.910 --> 00:44:56.000 align:middle line:90%

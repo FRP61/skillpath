@@ -1,0 +1,4144 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.390 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.390 --> 00:00:04.302 align:middle line:90%
+[RUSTLING]
+
+00:00:04.302 --> 00:00:07.170 align:middle line:90%
+[CLICKING]
+
+00:00:07.170 --> 00:00:09.837 align:middle line:90%
+
+
+00:00:09.837 --> 00:00:10.670 align:middle line:90%
+JONATHAN GRUBER: OK.
+
+00:00:10.670 --> 00:00:16.850 align:middle line:84%
+So today what we're going to do
+is talk about health economics.
+
+00:00:16.850 --> 00:00:20.720 align:middle line:84%
+Essentially, this is really
+just an applied lecture
+
+00:00:20.720 --> 00:00:24.320 align:middle line:84%
+where I want to talk about
+a particular policy topic
+
+00:00:24.320 --> 00:00:28.100 align:middle line:84%
+and throw in along
+the way what we've
+
+00:00:28.100 --> 00:00:29.930 align:middle line:84%
+learned in this
+course that informs
+
+00:00:29.930 --> 00:00:31.620 align:middle line:90%
+how you think about that topic.
+
+00:00:31.620 --> 00:00:33.110 align:middle line:84%
+So this is just
+an example of how
+
+00:00:33.110 --> 00:00:35.930 align:middle line:84%
+you can take the set of things
+we've learned in the semester
+
+00:00:35.930 --> 00:00:40.520 align:middle line:84%
+and help understand, really
+one of the two or three
+
+00:00:40.520 --> 00:00:43.080 align:middle line:84%
+most fundamental public
+policy issues of our time,
+
+00:00:43.080 --> 00:00:46.040 align:middle line:84%
+and also the one I happen
+to work on, so the one
+
+00:00:46.040 --> 00:00:49.830 align:middle line:84%
+that I find particularly
+important and appealing, OK?
+
+00:00:49.830 --> 00:00:52.825 align:middle line:84%
+So let's set the stage to
+talk about health economics
+
+00:00:52.825 --> 00:00:54.450 align:middle line:84%
+by talking about
+health care in the US.
+
+00:00:54.450 --> 00:00:56.510 align:middle line:84%
+And let's just throw
+out a couple of facts.
+
+00:00:56.510 --> 00:01:03.710 align:middle line:84%
+The US in 50 spent 4%
+of our GDP, in 1950,
+
+00:01:03.710 --> 00:01:06.530 align:middle line:84%
+we spend 4% of our
+GDP on health care.
+
+00:01:06.530 --> 00:01:08.352 align:middle line:90%
+That's pretty big.
+
+00:01:08.352 --> 00:01:09.560 align:middle line:90%
+That's a 25th of the economy.
+
+00:01:09.560 --> 00:01:13.300 align:middle line:84%
+But it was the 10th biggest
+sector of the economy.
+
+00:01:13.300 --> 00:01:19.880 align:middle line:84%
+Today, we spend more than 18%
+of our GDP on health care.
+
+00:01:19.880 --> 00:01:24.054 align:middle line:84%
+It's the largest single
+sector of the US economy, OK?
+
+00:01:24.054 --> 00:01:30.520 align:middle line:84%
+So spending on health
+care has grown enormously.
+
+00:01:30.520 --> 00:01:37.360 align:middle line:84%
+Now, the question
+is has it been worth
+
+00:01:37.360 --> 00:01:41.590 align:middle line:84%
+it, both overall and
+distributionally?
+
+00:01:41.590 --> 00:01:44.930 align:middle line:84%
+So overall, if you want to think
+about how it's been worth it--
+
+00:01:44.930 --> 00:01:47.180 align:middle line:84%
+many people look at these
+numbers and say, oh, my God,
+
+00:01:47.180 --> 00:01:48.440 align:middle line:90%
+we've got a crisis.
+
+00:01:48.440 --> 00:01:52.370 align:middle line:84%
+Well, that number does not
+tell you there's a crisis, OK?
+
+00:01:52.370 --> 00:01:54.070 align:middle line:84%
+What we care about
+is what has been
+
+00:01:54.070 --> 00:01:58.670 align:middle line:84%
+the benefit and cost of this
+growth in health care spending,
+
+00:01:58.670 --> 00:01:59.370 align:middle line:90%
+OK?
+
+00:01:59.370 --> 00:02:01.620 align:middle line:84%
+Maybe this number is
+just disturbingly low,
+
+00:02:01.620 --> 00:02:03.462 align:middle line:84%
+and maybe this number
+is still too low.
+
+00:02:03.462 --> 00:02:04.920 align:middle line:84%
+Maybe we're not at
+the right level.
+
+00:02:04.920 --> 00:02:06.480 align:middle line:84%
+You can't look at
+these big numbers--
+
+00:02:06.480 --> 00:02:09.830 align:middle line:84%
+and this is how we want you to
+think coming out of this class--
+
+00:02:09.830 --> 00:02:11.927 align:middle line:84%
+is to not have the knee
+jerk reaction people do
+
+00:02:11.927 --> 00:02:13.510 align:middle line:84%
+and say, oh, my God,
+we have a crisis.
+
+00:02:13.510 --> 00:02:14.910 align:middle line:84%
+Think, well, do
+we have a crisis?
+
+00:02:14.910 --> 00:02:15.930 align:middle line:90%
+It's been worth it.
+
+00:02:15.930 --> 00:02:19.220 align:middle line:90%
+And the answer to that is mixed.
+
+00:02:19.220 --> 00:02:25.460 align:middle line:84%
+On the one hand, if you look
+at the overall average health
+
+00:02:25.460 --> 00:02:29.670 align:middle line:84%
+of the US, the growth in
+spending has been worth it.
+
+00:02:29.670 --> 00:02:32.910 align:middle line:84%
+That is, as I've referred to
+a few times in this class,
+
+00:02:32.910 --> 00:02:35.780 align:middle line:84%
+economists have methods
+for trying to value health
+
+00:02:35.780 --> 00:02:38.430 align:middle line:84%
+improvements, trying
+to value life.
+
+00:02:38.430 --> 00:02:39.965 align:middle line:90%
+I talk about them more in 1441.
+
+00:02:39.965 --> 00:02:41.340 align:middle line:84%
+We'll get to the
+methodology now.
+
+00:02:41.340 --> 00:02:42.920 align:middle line:84%
+But we have
+methodologies for putting
+
+00:02:42.920 --> 00:02:46.500 align:middle line:84%
+a value on extending life,
+a value on improving health.
+
+00:02:46.500 --> 00:02:50.400 align:middle line:84%
+And by those estimates, it's
+been massively worth it.
+
+00:02:50.400 --> 00:02:53.130 align:middle line:90%
+Health care sucked in 1950.
+
+00:02:53.130 --> 00:02:56.530 align:middle line:84%
+Babies who were born
+prematurely were four times as
+
+00:02:56.530 --> 00:02:58.355 align:middle line:90%
+likely to die, OK?
+
+00:02:58.355 --> 00:03:00.730 align:middle line:84%
+I have a friend who just had
+a baby eight weeks premature
+
+00:03:00.730 --> 00:03:01.850 align:middle line:90%
+at four pounds.
+
+00:03:01.850 --> 00:03:03.767 align:middle line:84%
+That baby would have
+been dead in 1950.
+
+00:03:03.767 --> 00:03:04.850 align:middle line:90%
+They just went home today.
+
+00:03:04.850 --> 00:03:06.370 align:middle line:90%
+The baby is perfectly healthy.
+
+00:03:06.370 --> 00:03:09.880 align:middle line:84%
+If you had a heart
+attack in 1950, chances
+
+00:03:09.880 --> 00:03:11.260 align:middle line:90%
+you were going to die.
+
+00:03:11.260 --> 00:03:13.540 align:middle line:90%
+Today, you'll live.
+
+00:03:13.540 --> 00:03:15.910 align:middle line:84%
+Four times as many people
+live after heart attacks today
+
+00:03:15.910 --> 00:03:17.000 align:middle line:90%
+as they did in 1950.
+
+00:03:17.000 --> 00:03:18.435 align:middle line:90%
+The odds are four times higher.
+
+00:03:18.435 --> 00:03:20.810 align:middle line:84%
+Or you guys aren't having
+babies or having heart attacks.
+
+00:03:20.810 --> 00:03:22.040 align:middle line:90%
+Let's talk a relevant number.
+
+00:03:22.040 --> 00:03:22.540 align:middle line:90%
+OK.
+
+00:03:22.540 --> 00:03:24.970 align:middle line:90%
+How many skiers do we have here?
+
+00:03:24.970 --> 00:03:25.820 align:middle line:90%
+OK.
+
+00:03:25.820 --> 00:03:29.620 align:middle line:84%
+If you were skiing in 1950 and
+you crashed and tore your ACL
+
+00:03:29.620 --> 00:03:33.590 align:middle line:84%
+or sprained your MCL
+or one of those things,
+
+00:03:33.590 --> 00:03:35.630 align:middle line:84%
+you're in the
+hospital for a week.
+
+00:03:35.630 --> 00:03:37.750 align:middle line:84%
+You're on crutches
+for six weeks,
+
+00:03:37.750 --> 00:03:40.390 align:middle line:84%
+and your arthritis
+the rest of your life.
+
+00:03:40.390 --> 00:03:43.640 align:middle line:84%
+Today you get arthroscopic
+outpatient surgery within a day.
+
+00:03:43.640 --> 00:03:45.490 align:middle line:84%
+You go home that
+night, and you're
+
+00:03:45.490 --> 00:03:48.520 align:middle line:84%
+back on the slopes
+within a few weeks, OK?
+
+00:03:48.520 --> 00:03:51.140 align:middle line:84%
+Health care is just
+much, much better.
+
+00:03:51.140 --> 00:03:53.890 align:middle line:84%
+And if you look
+at a typical value
+
+00:03:53.890 --> 00:03:57.100 align:middle line:84%
+of how economists value improved
+health, it has been worth it.
+
+00:03:57.100 --> 00:04:01.740 align:middle line:84%
+We are better off as a
+nation spending 18% of GDP
+
+00:04:01.740 --> 00:04:04.510 align:middle line:84%
+on health care today than
+we were spending 4% in 1950.
+
+00:04:04.510 --> 00:04:06.052 align:middle line:84%
+But there's another
+way to test that.
+
+00:04:06.052 --> 00:04:08.552 align:middle line:84%
+What's the other way economists
+would say-- if someone says,
+
+00:04:08.552 --> 00:04:10.800 align:middle line:84%
+well, we're worse off today,
+how would an economist
+
+00:04:10.800 --> 00:04:13.380 align:middle line:90%
+challenge them?
+
+00:04:13.380 --> 00:04:18.755 align:middle line:84%
+How could you prove that people
+don't want 1950s health care
+
+00:04:18.755 --> 00:04:20.579 align:middle line:90%
+and 1950s prices?
+
+00:04:20.579 --> 00:04:21.082 align:middle line:90%
+Yeah.
+
+00:04:21.082 --> 00:04:22.540 align:middle line:84%
+AUDIENCE: People
+are paying for it.
+
+00:04:22.540 --> 00:04:24.960 align:middle line:84%
+PROFESSOR: No one's demanding
+1950s health care at 1950s
+
+00:04:24.960 --> 00:04:25.890 align:middle line:90%
+prices.
+
+00:04:25.890 --> 00:04:29.440 align:middle line:84%
+No one's out there
+saying, oh, yeah,
+
+00:04:29.440 --> 00:04:31.202 align:middle line:84%
+I want crappy health
+care for low prices.
+
+00:04:31.202 --> 00:04:32.910 align:middle line:84%
+It's the opposite of
+the airline example.
+
+00:04:32.910 --> 00:04:34.902 align:middle line:84%
+Remember with airlines
+we talked about people
+
+00:04:34.902 --> 00:04:35.860 align:middle line:90%
+bitching about service.
+
+00:04:35.860 --> 00:04:37.330 align:middle line:84%
+But the truth is, if it
+was really a problem,
+
+00:04:37.330 --> 00:04:39.280 align:middle line:84%
+there'd be expensive
+high-service airlines,
+
+00:04:39.280 --> 00:04:40.590 align:middle line:90%
+which there aren't.
+
+00:04:40.590 --> 00:04:43.080 align:middle line:84%
+It's the same thing
+with health care.
+
+00:04:43.080 --> 00:04:46.390 align:middle line:84%
+So fact one is we
+spend a lot more.
+
+00:04:46.390 --> 00:04:48.760 align:middle line:84%
+Fact two is overall
+it's been worth it.
+
+00:04:48.760 --> 00:04:53.600 align:middle line:84%
+Fact three is the distributional
+consequences have been very bad.
+
+00:04:53.600 --> 00:04:55.493 align:middle line:84%
+So the other fact,
+the reason people
+
+00:04:55.493 --> 00:04:57.410 align:middle line:84%
+say US health care is
+bad is you'll hear facts
+
+00:04:57.410 --> 00:05:00.740 align:middle line:84%
+like we are the most expensive--
+by the way, 18% plus,
+
+00:05:00.740 --> 00:05:03.530 align:middle line:84%
+we are on average about a
+third relative to what you'd
+
+00:05:03.530 --> 00:05:04.980 align:middle line:90%
+expect based on our income.
+
+00:05:04.980 --> 00:05:06.870 align:middle line:84%
+Richer countries spend
+more on health care.
+
+00:05:06.870 --> 00:05:10.130 align:middle line:90%
+It is a luxury good.
+
+00:05:10.130 --> 00:05:13.220 align:middle line:84%
+As your income goes up, you
+spend more of your income
+
+00:05:13.220 --> 00:05:15.350 align:middle line:90%
+on improving your health.
+
+00:05:15.350 --> 00:05:16.490 align:middle line:90%
+It's a luxury good.
+
+00:05:16.490 --> 00:05:18.480 align:middle line:84%
+The income elasticity
+is greater than 1.
+
+00:05:18.480 --> 00:05:21.170 align:middle line:84%
+So richer countries do spend
+a higher share of the GDP
+
+00:05:21.170 --> 00:05:21.840 align:middle line:90%
+on health care.
+
+00:05:21.840 --> 00:05:24.750 align:middle line:84%
+But if you draw a line,
+we're way off that line.
+
+00:05:24.750 --> 00:05:26.893 align:middle line:84%
+We spend about a third
+more than you'd expect.
+
+00:05:26.893 --> 00:05:29.310 align:middle line:84%
+Or the other way to put it is,
+relative to other countries
+
+00:05:29.310 --> 00:05:30.800 align:middle line:84%
+at our income level, we
+spend about a third more
+
+00:05:30.800 --> 00:05:31.860 align:middle line:90%
+than you expect.
+
+00:05:31.860 --> 00:05:33.908 align:middle line:84%
+And if you look at
+overall outcomes,
+
+00:05:33.908 --> 00:05:35.450 align:middle line:84%
+despite the fact
+that I just told you
+
+00:05:35.450 --> 00:05:38.090 align:middle line:84%
+about how we're healthier
+overall since 1950,
+
+00:05:38.090 --> 00:05:41.150 align:middle line:84%
+today our outcomes on
+international standards
+
+00:05:41.150 --> 00:05:42.650 align:middle line:90%
+are terrible.
+
+00:05:42.650 --> 00:05:46.520 align:middle line:84%
+We are about 16th in the
+world in infant mortality.
+
+00:05:46.520 --> 00:05:48.540 align:middle line:84%
+On any measure of
+health outcomes,
+
+00:05:48.540 --> 00:05:50.610 align:middle line:84%
+we look terrible
+than other countries.
+
+00:05:50.610 --> 00:05:56.817 align:middle line:84%
+So we spend a third more than
+we predict based on our income.
+
+00:05:56.817 --> 00:05:58.650 align:middle line:84%
+We have outcomes in
+international comparison
+
+00:05:58.650 --> 00:05:59.830 align:middle line:90%
+that are terrible.
+
+00:05:59.830 --> 00:06:01.780 align:middle line:84%
+Well, how is that
+consistent with the facts
+
+00:06:01.780 --> 00:06:03.070 align:middle line:90%
+I just said that's worth it?
+
+00:06:03.070 --> 00:06:06.510 align:middle line:84%
+It's consistent
+because the outcomes
+
+00:06:06.510 --> 00:06:10.890 align:middle line:84%
+that we point to are driven by
+the bottom of our society, which
+
+00:06:10.890 --> 00:06:12.400 align:middle line:90%
+is not true in other countries.
+
+00:06:12.400 --> 00:06:14.837 align:middle line:84%
+A white baby born
+in America today
+
+00:06:14.837 --> 00:06:16.920 align:middle line:84%
+has the same chance of
+seeing their first birthday
+
+00:06:16.920 --> 00:06:18.960 align:middle line:90%
+as a white baby born in Europe.
+
+00:06:18.960 --> 00:06:20.790 align:middle line:84%
+A Black baby born
+in America today
+
+00:06:20.790 --> 00:06:26.050 align:middle line:84%
+has a lower chance than a Black
+baby born in Barbados, OK?
+
+00:06:26.050 --> 00:06:28.230 align:middle line:84%
+And we talked in the
+inequality lecture about those
+
+00:06:28.230 --> 00:06:30.730 align:middle line:84%
+neighborhoods three miles apart,
+Freddie Gray's neighborhood
+
+00:06:30.730 --> 00:06:33.810 align:middle line:84%
+versus the rich neighborhood,
+a 17-year differential life
+
+00:06:33.810 --> 00:06:34.900 align:middle line:90%
+expectancy.
+
+00:06:34.900 --> 00:06:37.170 align:middle line:84%
+The bad outcomes
+in the US are not
+
+00:06:37.170 --> 00:06:39.420 align:middle line:84%
+relevant for the
+people in this room.
+
+00:06:39.420 --> 00:06:42.120 align:middle line:84%
+For the people in
+this room, the US
+
+00:06:42.120 --> 00:06:43.860 align:middle line:84%
+is where you want to
+be for health care
+
+00:06:43.860 --> 00:06:45.810 align:middle line:90%
+in terms of outcomes.
+
+00:06:45.810 --> 00:06:48.215 align:middle line:84%
+What's the way economists
+would test that?
+
+00:06:48.215 --> 00:06:52.040 align:middle line:90%
+
+
+00:06:52.040 --> 00:06:56.210 align:middle line:84%
+What would prove that for
+those who are in the system,
+
+00:06:56.210 --> 00:06:59.570 align:middle line:90%
+the US is the best place to be?
+
+00:06:59.570 --> 00:07:02.900 align:middle line:84%
+Well, every year about
+one million people
+
+00:07:02.900 --> 00:07:04.620 align:middle line:84%
+come to America to
+get medical care.
+
+00:07:04.620 --> 00:07:05.685 align:middle line:90%
+No one leaves.
+
+00:07:05.685 --> 00:07:07.560 align:middle line:84%
+They might go to Canada
+to get cheaper drugs.
+
+00:07:07.560 --> 00:07:09.660 align:middle line:84%
+But no one's flying
+to France for surgery.
+
+00:07:09.660 --> 00:07:11.040 align:middle line:90%
+They fly to America.
+
+00:07:11.040 --> 00:07:12.418 align:middle line:84%
+Once again, that's
+how economists
+
+00:07:12.418 --> 00:07:13.710 align:middle line:90%
+think about testing hypotheses.
+
+00:07:13.710 --> 00:07:14.790 align:middle line:90%
+We look at the data.
+
+00:07:14.790 --> 00:07:16.640 align:middle line:84%
+The real preference
+is for those who
+
+00:07:16.640 --> 00:07:18.570 align:middle line:84%
+are in the system we have the
+best health care in the world.
+
+00:07:18.570 --> 00:07:21.153 align:middle line:84%
+The reason our outcomes are so
+terrible off to other countries
+
+00:07:21.153 --> 00:07:23.720 align:middle line:84%
+is we have tail outcomes
+other countries don't have.
+
+00:07:23.720 --> 00:07:27.290 align:middle line:84%
+And that's about
+access and equity.
+
+00:07:27.290 --> 00:07:29.030 align:middle line:84%
+So the bottom line
+where we stand today
+
+00:07:29.030 --> 00:07:32.690 align:middle line:84%
+in a system that's
+expensive, that
+
+00:07:32.690 --> 00:07:36.090 align:middle line:84%
+delivers to those in the system
+as good outcomes as other places
+
+00:07:36.090 --> 00:07:38.540 align:middle line:90%
+but is highly inequitable.
+
+00:07:38.540 --> 00:07:42.077 align:middle line:84%
+Last point, I did say a
+white baby born America today
+
+00:07:42.077 --> 00:07:44.660 align:middle line:84%
+has the same chance of seeing
+their first birthday as one born
+
+00:07:44.660 --> 00:07:47.520 align:middle line:84%
+in Europe, but not
+a 50% better chance
+
+00:07:47.520 --> 00:07:49.660 align:middle line:84%
+even though we spend
+50% more in health care.
+
+00:07:49.660 --> 00:07:52.580 align:middle line:84%
+So while we spend 18%
+and it's been worth it,
+
+00:07:52.580 --> 00:07:54.700 align:middle line:90%
+we still may waste a lot.
+
+00:07:54.700 --> 00:07:57.220 align:middle line:84%
+The fact that it's worth
+that 18% doesn't mean we
+
+00:07:57.220 --> 00:07:59.400 align:middle line:84%
+couldn't have equally good
+outcomes at 12% or 13%.
+
+00:07:59.400 --> 00:08:01.400 align:middle line:84%
+It doesn't mean we're on
+the efficient frontier.
+
+00:08:01.400 --> 00:08:03.220 align:middle line:84%
+It doesn't mean we're using
+health care efficiently.
+
+00:08:03.220 --> 00:08:05.710 align:middle line:84%
+In other words, there were
+so many good opportunities
+
+00:08:05.710 --> 00:08:08.140 align:middle line:84%
+to improve health
+that even though we
+
+00:08:08.140 --> 00:08:11.870 align:middle line:84%
+might be wasting money, we're
+still better off spending it.
+
+00:08:11.870 --> 00:08:13.070 align:middle line:90%
+And that's the key point.
+
+00:08:13.070 --> 00:08:15.350 align:middle line:84%
+Remember, one lesson
+from this course,
+
+00:08:15.350 --> 00:08:16.850 align:middle line:90%
+is let's avoid extreme thinking.
+
+00:08:16.850 --> 00:08:19.810 align:middle line:84%
+If you have something
+that's wasteful
+
+00:08:19.810 --> 00:08:22.090 align:middle line:84%
+it doesn't mean it
+wasn't worth doing.
+
+00:08:22.090 --> 00:08:24.320 align:middle line:84%
+You've got to compare the
+benefits and the costs.
+
+00:08:24.320 --> 00:08:26.320 align:middle line:84%
+We are probably-- and
+I'll come back to this--
+
+00:08:26.320 --> 00:08:28.810 align:middle line:84%
+relative to the efficient
+frontier, wasting
+
+00:08:28.810 --> 00:08:29.810 align:middle line:90%
+a lot of money.
+
+00:08:29.810 --> 00:08:32.230 align:middle line:84%
+We could produce the same
+health care outcomes in the US
+
+00:08:32.230 --> 00:08:33.679 align:middle line:90%
+for a lot less money.
+
+00:08:33.679 --> 00:08:37.659 align:middle line:84%
+That doesn't mean we're worse
+off today than we used to be.
+
+00:08:37.659 --> 00:08:41.020 align:middle line:84%
+It just means we could
+be even better, OK?
+
+00:08:41.020 --> 00:08:44.650 align:middle line:90%
+Questions about any of that.
+
+00:08:44.650 --> 00:08:49.970 align:middle line:84%
+Now, what I want to do then
+is focus on two topics today.
+
+00:08:49.970 --> 00:08:52.130 align:middle line:84%
+The first topic is
+the fairness topic,
+
+00:08:52.130 --> 00:08:54.270 align:middle line:84%
+and that revolves around
+insurance coverage.
+
+00:08:54.270 --> 00:08:56.780 align:middle line:84%
+So I want to talk about the
+fact that the US is the only
+
+00:08:56.780 --> 00:08:59.120 align:middle line:84%
+developed nation in the world
+without universal coverage
+
+00:08:59.120 --> 00:09:02.688 align:middle line:84%
+by insurance and what
+we're doing about it.
+
+00:09:02.688 --> 00:09:04.730 align:middle line:84%
+The second topic is, what
+do we do about the fact
+
+00:09:04.730 --> 00:09:07.188 align:middle line:84%
+that we spend much more in
+health care than other countries
+
+00:09:07.188 --> 00:09:11.280 align:middle line:84%
+that have or at least
+comparable outcomes to ours?
+
+00:09:11.280 --> 00:09:13.370 align:middle line:84%
+So let's talk about
+the first topic.
+
+00:09:13.370 --> 00:09:18.380 align:middle line:84%
+The US is the only country in
+the world where citizens face
+
+00:09:18.380 --> 00:09:20.030 align:middle line:90%
+the risk of being uninsured.
+
+00:09:20.030 --> 00:09:21.860 align:middle line:84%
+So I want you to
+cast your mind back
+
+00:09:21.860 --> 00:09:25.800 align:middle line:84%
+to when you were little
+kids, before 2010, OK,
+
+00:09:25.800 --> 00:09:27.950 align:middle line:90%
+before the Affordable Care Act.
+
+00:09:27.950 --> 00:09:35.600 align:middle line:84%
+The way the US looked in 2009
+was about 60% of Americans
+
+00:09:35.600 --> 00:09:37.760 align:middle line:84%
+had employer-sponsored
+insurance.
+
+00:09:37.760 --> 00:09:39.510 align:middle line:84%
+They had insurance
+through their employer,
+
+00:09:39.510 --> 00:09:42.170 align:middle line:90%
+like I have through MIT.
+
+00:09:42.170 --> 00:09:49.040 align:middle line:84%
+About 20% of Americans
+had public insurance, OK?
+
+00:09:49.040 --> 00:09:51.704 align:middle line:84%
+That's insurance through
+two programs, Medicare--
+
+00:09:51.704 --> 00:09:55.630 align:middle line:90%
+
+
+00:09:55.630 --> 00:09:59.360 align:middle line:84%
+Medicare, which is universal
+coverage for the elderly.
+
+00:09:59.360 --> 00:10:02.000 align:middle line:84%
+So we do have universal
+coverage once you turn 65--
+
+00:10:02.000 --> 00:10:08.810 align:middle line:84%
+and Medicaid, which is health
+insurers coverage for the poor.
+
+00:10:08.810 --> 00:10:10.820 align:middle line:84%
+So we had public
+coverage entitlement,
+
+00:10:10.820 --> 00:10:14.780 align:middle line:84%
+but only if you were
+poor or elderly.
+
+00:10:14.780 --> 00:10:22.450 align:middle line:90%
+The other 20%, OK?
+
+00:10:22.450 --> 00:10:23.570 align:middle line:90%
+Why?
+
+00:10:23.570 --> 00:10:26.680 align:middle line:84%
+Because remember what I
+talked about insurance market
+
+00:10:26.680 --> 00:10:27.790 align:middle line:90%
+equilibrium.
+
+00:10:27.790 --> 00:10:30.310 align:middle line:84%
+When I talked about insurance
+market equilibrium I said,
+
+00:10:30.310 --> 00:10:35.510 align:middle line:84%
+given adverse selection,
+several things can happen, OK?
+
+00:10:35.510 --> 00:10:37.810 align:middle line:84%
+And the thing that
+is going to happen--
+
+00:10:37.810 --> 00:10:38.350 align:middle line:84%
+now, I don't know
+what they're going
+
+00:10:38.350 --> 00:10:39.260 align:middle line:90%
+to do with that on the video.
+
+00:10:39.260 --> 00:10:40.240 align:middle line:90%
+They bleep my swears--
+
+00:10:40.240 --> 00:10:42.145 align:middle line:84%
+I guess they're going
+to have to like--
+
+00:10:42.145 --> 00:10:44.080 align:middle line:84%
+sorry, I'll erase
+that because I'm going
+
+00:10:44.080 --> 00:10:45.500 align:middle line:90%
+to be in trouble on the video.
+
+00:10:45.500 --> 00:10:47.410 align:middle line:90%
+[LAUGHTER]
+
+00:10:47.410 --> 00:10:50.050 align:middle line:84%
+They'll have to white
+it out or something.
+
+00:10:50.050 --> 00:10:53.500 align:middle line:84%
+So I'll have you
+know, proudly, I'm
+
+00:10:53.500 --> 00:10:57.820 align:middle line:84%
+the most bleeped professor at
+MIT, at least who has videos
+
+00:10:57.820 --> 00:10:58.780 align:middle line:90%
+online.
+
+00:10:58.780 --> 00:11:04.310 align:middle line:84%
+So we have a situation, whereas
+the other 20% of people,
+
+00:11:04.310 --> 00:11:06.260 align:middle line:90%
+the insurance market is broken.
+
+00:11:06.260 --> 00:11:09.050 align:middle line:84%
+If you work for a big employer,
+the insurance market works.
+
+00:11:09.050 --> 00:11:11.630 align:middle line:84%
+Remember, we learned in
+our insurance lecture,
+
+00:11:11.630 --> 00:11:13.220 align:middle line:90%
+people want to be insured.
+
+00:11:13.220 --> 00:11:13.970 align:middle line:90%
+That's optimal.
+
+00:11:13.970 --> 00:11:16.280 align:middle line:84%
+They want to smooth their
+consumption across states.
+
+00:11:16.280 --> 00:11:19.120 align:middle line:84%
+If you work for a big
+employer like MIT, it works.
+
+00:11:19.120 --> 00:11:20.810 align:middle line:90%
+MIT offers me insurance.
+
+00:11:20.810 --> 00:11:23.410 align:middle line:84%
+They offer the insurance at
+basically a pretty fair rate
+
+00:11:23.410 --> 00:11:26.380 align:middle line:84%
+given the health risk
+of people at MIT.
+
+00:11:26.380 --> 00:11:31.240 align:middle line:84%
+And I buy it, and MIT subsidizes
+it for me to help me buy it.
+
+00:11:31.240 --> 00:11:33.730 align:middle line:84%
+Public insurance is
+typically free or low cost.
+
+00:11:33.730 --> 00:11:36.330 align:middle line:84%
+For everyone else, if
+you wanted insurance,
+
+00:11:36.330 --> 00:11:38.330 align:middle line:84%
+you have to walk into
+insurance company and say,
+
+00:11:38.330 --> 00:11:38.930 align:middle line:90%
+I want insurance.
+
+00:11:38.930 --> 00:11:40.490 align:middle line:84%
+They're like, whoa, why
+do you want insurance?
+
+00:11:40.490 --> 00:11:42.270 align:middle line:84%
+You must be sick if
+you want insurance.
+
+00:11:42.270 --> 00:11:44.280 align:middle line:84%
+I'm going to test
+the wazoo out of you,
+
+00:11:44.280 --> 00:11:45.735 align:middle line:90%
+deny if you're at all sick.
+
+00:11:45.735 --> 00:11:47.610 align:middle line:84%
+If you're not sick, I'll
+offer you insurance.
+
+00:11:47.610 --> 00:11:49.790 align:middle line:84%
+But if you get sick,
+I'm going to drop you.
+
+00:11:49.790 --> 00:11:51.630 align:middle line:84%
+So essentially, there
+was no insurance.
+
+00:11:51.630 --> 00:11:53.840 align:middle line:84%
+Essentially, the rest of
+this 20% of the population
+
+00:11:53.840 --> 00:11:56.160 align:middle line:90%
+had no access to insurance.
+
+00:11:56.160 --> 00:11:58.320 align:middle line:84%
+And we know that's a
+huge market failure.
+
+00:11:58.320 --> 00:12:00.050 align:middle line:84%
+We know that people
+are much worse
+
+00:12:00.050 --> 00:12:02.960 align:middle line:90%
+off uninsured than insured.
+
+00:12:02.960 --> 00:12:05.000 align:middle line:84%
+We had about 50
+million Americans,
+
+00:12:05.000 --> 00:12:09.500 align:middle line:84%
+about the majority of this
+number were uninsured.
+
+00:12:09.500 --> 00:12:15.620 align:middle line:84%
+And about another 4% to
+5% of Americans were--
+
+00:12:15.620 --> 00:12:17.340 align:middle line:84%
+about 15% of Americans
+were uninsured.
+
+00:12:17.340 --> 00:12:19.847 align:middle line:84%
+About 4% to 5% of Americans
+were buying insurance
+
+00:12:19.847 --> 00:12:22.430 align:middle line:84%
+because they were the healthy
+ones who could get in the market
+
+00:12:22.430 --> 00:12:24.560 align:middle line:90%
+and buy it.
+
+00:12:24.560 --> 00:12:27.900 align:middle line:84%
+So what did we propose
+to do about this?
+
+00:12:27.900 --> 00:12:31.950 align:middle line:84%
+What we proposed to do
+was first proposed here,
+
+00:12:31.950 --> 00:12:35.250 align:middle line:84%
+so by Governor Mitt
+Romney, a Republican,
+
+00:12:35.250 --> 00:12:37.320 align:middle line:84%
+and then eventually picked
+up by President Obama,
+
+00:12:37.320 --> 00:12:39.900 align:middle line:84%
+a Democrat, was
+to propose what I
+
+00:12:39.900 --> 00:12:42.850 align:middle line:84%
+call a three-legged stool
+solution to this problem.
+
+00:12:42.850 --> 00:12:45.660 align:middle line:84%
+I actually wrote a comic
+book to explain this--
+
+00:12:45.660 --> 00:12:48.840 align:middle line:84%
+it's called a graphic novel,
+but it's a comic book--
+
+00:12:48.840 --> 00:12:52.080 align:middle line:84%
+ambitiously entitled
+Health Care Reform.
+
+00:12:52.080 --> 00:12:54.215 align:middle line:90%
+It's like $9 on Amazon.
+
+00:12:54.215 --> 00:12:55.950 align:middle line:84%
+And to try to
+explain this, I think
+
+00:12:55.950 --> 00:12:58.210 align:middle line:84%
+a graphic image is about
+how we think about this law.
+
+00:12:58.210 --> 00:13:00.010 align:middle line:84%
+And I think it's a
+three-legged stool.
+
+00:13:00.010 --> 00:13:04.980 align:middle line:84%
+Leg one is to say, insurers,
+you can no longer discriminate.
+
+00:13:04.980 --> 00:13:08.190 align:middle line:84%
+Anyone of a given age--
+you can charge old people
+
+00:13:08.190 --> 00:13:09.820 align:middle line:84%
+more than young
+people, within reason,
+
+00:13:09.820 --> 00:13:11.945 align:middle line:84%
+and you can charge people
+in an expensive area more
+
+00:13:11.945 --> 00:13:13.900 align:middle line:84%
+than a less expensive
+area, within reason.
+
+00:13:13.900 --> 00:13:16.150 align:middle line:84%
+But for a given age
+and a given area,
+
+00:13:16.150 --> 00:13:18.370 align:middle line:84%
+if I come in coughing
+and hacking and sick,
+
+00:13:18.370 --> 00:13:21.280 align:middle line:84%
+you cannot charge me more than
+someone who comes in running--
+
+00:13:21.280 --> 00:13:23.710 align:middle line:84%
+having run in and
+looks healthy, OK?
+
+00:13:23.710 --> 00:13:25.140 align:middle line:90%
+You can no longer discriminate.
+
+00:13:25.140 --> 00:13:26.640 align:middle line:84%
+You can't charge
+women more than men
+
+00:13:26.640 --> 00:13:28.090 align:middle line:84%
+for health insurance,
+which they did.
+
+00:13:28.090 --> 00:13:30.298 align:middle line:84%
+You can't charge sick people
+more than healthy people
+
+00:13:30.298 --> 00:13:32.640 align:middle line:90%
+for health insurance, OK?
+
+00:13:32.640 --> 00:13:36.228 align:middle line:84%
+But we realized that
+alone would not work.
+
+00:13:36.228 --> 00:13:37.770 align:middle line:84%
+And in fact, we had
+evidence why that
+
+00:13:37.770 --> 00:13:40.620 align:middle line:84%
+wouldn't work because
+in 1997, states,
+
+00:13:40.620 --> 00:13:42.840 align:middle line:84%
+including Massachusetts,
+tried to do that.
+
+00:13:42.840 --> 00:13:46.070 align:middle line:84%
+They passed laws which
+said, for those--
+
+00:13:46.070 --> 00:13:47.400 align:middle line:90%
+we'll leave these people alone.
+
+00:13:47.400 --> 00:13:48.817 align:middle line:84%
+But for those
+remaining of people,
+
+00:13:48.817 --> 00:13:53.480 align:middle line:84%
+the people have to buy in what
+we call the nongroup market,
+
+00:13:53.480 --> 00:13:56.360 align:middle line:84%
+the people have to buy
+in the nongroup market,
+
+00:13:56.360 --> 00:13:59.540 align:middle line:84%
+for those people,
+we are going to say
+
+00:13:59.540 --> 00:14:02.210 align:middle line:90%
+insurers can't discriminate.
+
+00:14:02.210 --> 00:14:03.780 align:middle line:90%
+What do you think happened?
+
+00:14:03.780 --> 00:14:05.520 align:middle line:84%
+So think of yourself
+as an insurer.
+
+00:14:05.520 --> 00:14:07.645 align:middle line:84%
+You're the guy, like I set
+you up selling insurance
+
+00:14:07.645 --> 00:14:08.550 align:middle line:90%
+to MIT students.
+
+00:14:08.550 --> 00:14:12.360 align:middle line:84%
+You suffer a massive adverse
+selection or that risk.
+
+00:14:12.360 --> 00:14:15.170 align:middle line:84%
+And I tell you, you
+can't discriminate.
+
+00:14:15.170 --> 00:14:17.480 align:middle line:90%
+What do you do?
+
+00:14:17.480 --> 00:14:18.240 align:middle line:90%
+You quit.
+
+00:14:18.240 --> 00:14:19.320 align:middle line:90%
+You say, well, forget it.
+
+00:14:19.320 --> 00:14:20.640 align:middle line:90%
+The market's going to fail.
+
+00:14:20.640 --> 00:14:22.110 align:middle line:84%
+If you're going to tell
+me I can't discriminate,
+
+00:14:22.110 --> 00:14:23.660 align:middle line:84%
+I'm not going to make
+money because I know I'm
+
+00:14:23.660 --> 00:14:25.230 align:middle line:90%
+going to get selected against.
+
+00:14:25.230 --> 00:14:26.490 align:middle line:90%
+So I'm just going to beg.
+
+00:14:26.490 --> 00:14:27.630 align:middle line:90%
+And that's what happened.
+
+00:14:27.630 --> 00:14:30.900 align:middle line:84%
+The insurance markets
+collapsed in all these states,
+
+00:14:30.900 --> 00:14:34.730 align:middle line:84%
+which is you can't regulatorily
+enforce a pooling equilibrium
+
+00:14:34.730 --> 00:14:37.520 align:middle line:84%
+by just saying you should have
+to charge everyone the same.
+
+00:14:37.520 --> 00:14:39.620 align:middle line:84%
+That doesn't work if
+only the sick buy.
+
+00:14:39.620 --> 00:14:41.740 align:middle line:90%
+So the market collapsed.
+
+00:14:41.740 --> 00:14:45.037 align:middle line:84%
+So that's why I realized we need
+the second leg of the stool.
+
+00:14:45.037 --> 00:14:46.370 align:middle line:90%
+And by we I do actually mean we.
+
+00:14:46.370 --> 00:14:48.340 align:middle line:84%
+I worked with Governor
+Romney on this
+
+00:14:48.340 --> 00:14:50.150 align:middle line:90%
+and helped design this program.
+
+00:14:50.150 --> 00:14:53.290 align:middle line:84%
+We realized we need a second
+leg of the stool, which
+
+00:14:53.290 --> 00:14:57.910 align:middle line:84%
+was a mandate that individuals
+buy health insurance, which
+
+00:14:57.910 --> 00:15:00.790 align:middle line:84%
+was to say, look, if we're
+going to tell insurers they have
+
+00:15:00.790 --> 00:15:04.310 align:middle line:84%
+to charge the pooling price,
+then we got to enforce the pool.
+
+00:15:04.310 --> 00:15:06.460 align:middle line:84%
+And the way you enforce
+the pool is a mandate.
+
+00:15:06.460 --> 00:15:08.840 align:middle line:84%
+So an individual-- it's
+called an individual mandate,
+
+00:15:08.840 --> 00:15:11.620 align:middle line:84%
+a requirement that people
+buy health insurance,
+
+00:15:11.620 --> 00:15:15.988 align:middle line:84%
+or they have to
+pay a big fine, OK?
+
+00:15:15.988 --> 00:15:17.710 align:middle line:84%
+So that was the second
+leg of the stool
+
+00:15:17.710 --> 00:15:19.700 align:middle line:84%
+to say we're going to
+have a fair prices.
+
+00:15:19.700 --> 00:15:22.242 align:middle line:84%
+Insurers were able to offer a
+pooling price because they know
+
+00:15:22.242 --> 00:15:24.575 align:middle line:84%
+what the average price is
+going to be because everyone's
+
+00:15:24.575 --> 00:15:25.240 align:middle line:90%
+going to buy.
+
+00:15:25.240 --> 00:15:27.680 align:middle line:90%
+But that laid a third problem.
+
+00:15:27.680 --> 00:15:30.770 align:middle line:84%
+In 2004 when we were
+writing this law,
+
+00:15:30.770 --> 00:15:35.150 align:middle line:84%
+the average family health
+insurance plan was $12,000.
+
+00:15:35.150 --> 00:15:39.560 align:middle line:84%
+And the US poverty
+line, the family plan--
+
+00:15:39.560 --> 00:15:41.810 align:middle line:84%
+and the US poverty line for
+a family of four was about
+
+00:15:41.810 --> 00:15:43.580 align:middle line:90%
+$18,000.
+
+00:15:43.580 --> 00:15:47.870 align:middle line:84%
+You can't mandate a family pay
+2/3 of their income for health
+
+00:15:47.870 --> 00:15:48.390 align:middle line:90%
+insurance.
+
+00:15:48.390 --> 00:15:51.170 align:middle line:84%
+That's both infeasible
+and bad politics.
+
+00:15:51.170 --> 00:15:55.230 align:middle line:84%
+So we need the third leg of
+the stool, which was subsidies.
+
+00:15:55.230 --> 00:15:58.550 align:middle line:84%
+We need to make health insurance
+affordable for the lower income
+
+00:15:58.550 --> 00:15:59.660 align:middle line:90%
+groups.
+
+00:15:59.660 --> 00:16:02.150 align:middle line:84%
+So the pool was the
+three legs of the stool
+
+00:16:02.150 --> 00:16:08.180 align:middle line:84%
+were no discrimination, or what
+we call in health insurance
+
+00:16:08.180 --> 00:16:13.400 align:middle line:84%
+terms community
+rating, which means
+
+00:16:13.400 --> 00:16:16.730 align:middle line:84%
+you have to charge
+everyone the same thing,
+
+00:16:16.730 --> 00:16:23.330 align:middle line:84%
+that matched with the mandate
+was the second leg matched
+
+00:16:23.330 --> 00:16:32.720 align:middle line:84%
+with subsidies, OK, to
+basically make it affordable.
+
+00:16:32.720 --> 00:16:36.350 align:middle line:84%
+So essentially, the idea was, by
+doing all three things at once,
+
+00:16:36.350 --> 00:16:37.960 align:middle line:84%
+you make health
+insurance affordable
+
+00:16:37.960 --> 00:16:39.170 align:middle line:90%
+for low-income people.
+
+00:16:39.170 --> 00:16:41.650 align:middle line:84%
+We set up a program
+called Commonwealth Care.
+
+00:16:41.650 --> 00:16:44.110 align:middle line:84%
+Remember, I talked about the
+poverty line in our lecture
+
+00:16:44.110 --> 00:16:44.960 align:middle line:90%
+on inequality.
+
+00:16:44.960 --> 00:16:48.530 align:middle line:84%
+We said anyone who lived below
+three times the poverty line,
+
+00:16:48.530 --> 00:16:50.680 align:middle line:84%
+we would heavily subsidize
+their health insurance
+
+00:16:50.680 --> 00:16:51.952 align:middle line:90%
+to make it affordable.
+
+00:16:51.952 --> 00:16:53.660 align:middle line:84%
+Then we said, we're
+making it affordable.
+
+00:16:53.660 --> 00:16:54.650 align:middle line:90%
+We're going to make you buy it.
+
+00:16:54.650 --> 00:16:55.430 align:middle line:90%
+We're not making it free.
+
+00:16:55.430 --> 00:16:56.390 align:middle line:90%
+You make it affordable.
+
+00:16:56.390 --> 00:16:58.862 align:middle line:84%
+We set up what's called
+a sliding income scale.
+
+00:16:58.862 --> 00:17:00.820 align:middle line:84%
+You had to pay a certain
+percent of your income
+
+00:17:00.820 --> 00:17:02.290 align:middle line:90%
+to get health insurance.
+
+00:17:02.290 --> 00:17:03.793 align:middle line:90%
+We have a sliding income scale.
+
+00:17:03.793 --> 00:17:05.210 align:middle line:84%
+We're going to
+make it affordable.
+
+00:17:05.210 --> 00:17:07.210 align:middle line:84%
+We're going to make everyone
+buy it and make insurers offer
+
+00:17:07.210 --> 00:17:09.252 align:middle line:84%
+insurance with no
+discrimination, offer community
+
+00:17:09.252 --> 00:17:09.980 align:middle line:90%
+rating.
+
+00:17:09.980 --> 00:17:14.380 align:middle line:84%
+And we passed that
+law in 2005, OK?
+
+00:17:14.380 --> 00:17:15.650 align:middle line:90%
+What happened?
+
+00:17:15.650 --> 00:17:17.270 align:middle line:84%
+2000-- God, now
+my dates are bad.
+
+00:17:17.270 --> 00:17:18.140 align:middle line:90%
+Was it 2006?
+
+00:17:18.140 --> 00:17:19.182 align:middle line:90%
+I don't remember.
+
+00:17:19.182 --> 00:17:19.849 align:middle line:90%
+I'm getting old.
+
+00:17:19.849 --> 00:17:22.510 align:middle line:84%
+Anyway, 2005, 2006,
+I don't remember.
+
+00:17:22.510 --> 00:17:27.829 align:middle line:84%
+What happened was
+an enormous success.
+
+00:17:27.829 --> 00:17:31.430 align:middle line:84%
+Now, you won't find anyone more
+biased than me on this topic,
+
+00:17:31.430 --> 00:17:34.530 align:middle line:84%
+but I think it's hard to argue
+it was anything but a success.
+
+00:17:34.530 --> 00:17:35.890 align:middle line:90%
+How would you measure success?
+
+00:17:35.890 --> 00:17:37.660 align:middle line:90%
+First of all, was it popular?
+
+00:17:37.660 --> 00:17:40.620 align:middle line:84%
+Yes, it never had below
+60% public support.
+
+00:17:40.620 --> 00:17:43.540 align:middle line:84%
+Second of all, did
+it achieve its goals?
+
+00:17:43.540 --> 00:17:44.950 align:middle line:90%
+What were its two goals?
+
+00:17:44.950 --> 00:17:48.100 align:middle line:84%
+The first goal was
+covering uninsured people.
+
+00:17:48.100 --> 00:17:52.390 align:middle line:84%
+The Massachusetts
+uninsurance rate fell by 2/3,
+
+00:17:52.390 --> 00:17:55.500 align:middle line:84%
+bringing the uninsurance
+rate to 3% in Massachusetts,
+
+00:17:55.500 --> 00:17:57.900 align:middle line:84%
+which is as low as many
+countries in Europe.
+
+00:17:57.900 --> 00:17:59.260 align:middle line:90%
+That was a success.
+
+00:17:59.260 --> 00:18:03.180 align:middle line:84%
+The third element was did
+it fix the broken nongroup
+
+00:18:03.180 --> 00:18:06.262 align:middle line:84%
+market, the market we'd broken
+by just trying to do this alone?
+
+00:18:06.262 --> 00:18:08.470 align:middle line:84%
+We tried to do this alone
+first and broke the market.
+
+00:18:08.470 --> 00:18:09.880 align:middle line:84%
+And the answer
+is, it did fix it.
+
+00:18:09.880 --> 00:18:11.500 align:middle line:90%
+Many new insurers came in.
+
+00:18:11.500 --> 00:18:15.180 align:middle line:90%
+Prices came down 50%.
+
+00:18:15.180 --> 00:18:17.910 align:middle line:84%
+So what you had at the
+end of the day after this
+
+00:18:17.910 --> 00:18:20.350 align:middle line:84%
+was a state where anyone,
+regardless of health,
+
+00:18:20.350 --> 00:18:22.590 align:middle line:84%
+could get fairly-priced
+health insurance, subsidized
+
+00:18:22.590 --> 00:18:24.810 align:middle line:90%
+if they couldn't afford it.
+
+00:18:24.810 --> 00:18:27.160 align:middle line:84%
+So this was viewed
+as a huge success,
+
+00:18:27.160 --> 00:18:29.212 align:middle line:84%
+let me say, on the
+right and the left, OK,
+
+00:18:29.212 --> 00:18:30.920 align:middle line:84%
+if I can delve into
+politics a little bit
+
+00:18:30.920 --> 00:18:33.660 align:middle line:84%
+because I'm personally--
+personally upset about this.
+
+00:18:33.660 --> 00:18:37.110 align:middle line:84%
+This was a law signed by
+a Republican governor.
+
+00:18:37.110 --> 00:18:39.513 align:middle line:84%
+The speaker at the event
+where they signed it,
+
+00:18:39.513 --> 00:18:41.930 align:middle line:84%
+the main speaker on the podium
+was a conservative, someone
+
+00:18:41.930 --> 00:18:43.230 align:middle line:90%
+from a conservative think tank.
+
+00:18:43.230 --> 00:18:46.380 align:middle line:84%
+This was viewed as a victory
+for individual responsibility.
+
+00:18:46.380 --> 00:18:48.720 align:middle line:84%
+Conservatives praise
+individual responsibility.
+
+00:18:48.720 --> 00:18:50.000 align:middle line:84%
+We're going to make
+people take responsibility
+
+00:18:50.000 --> 00:18:52.500 align:middle line:84%
+for their own health care by
+having this individual mandate.
+
+00:18:52.500 --> 00:18:55.370 align:middle line:84%
+And indeed, it was so successful
+that many other states
+
+00:18:55.370 --> 00:18:56.385 align:middle line:90%
+wanted to replicate it.
+
+00:18:56.385 --> 00:18:58.010 align:middle line:84%
+Probably my favorite
+experience on this
+
+00:18:58.010 --> 00:18:59.850 align:middle line:84%
+was getting to
+work in California.
+
+00:18:59.850 --> 00:19:01.433 align:middle line:84%
+Now, as a child of
+'80s action movies,
+
+00:19:01.433 --> 00:19:03.892 align:middle line:84%
+getting to work personally with
+Governor Schwarzenegger was
+
+00:19:03.892 --> 00:19:04.400 align:middle line:90%
+pretty cool.
+
+00:19:04.400 --> 00:19:06.650 align:middle line:84%
+Indeed, in the ante room
+before you meet him,
+
+00:19:06.650 --> 00:19:08.700 align:middle line:84%
+he has the sword from
+Conan the Barbarian.
+
+00:19:08.700 --> 00:19:09.450 align:middle line:90%
+So I got to hold--
+
+00:19:09.450 --> 00:19:10.950 align:middle line:84%
+I have a picture holding
+the sword from Conan,
+
+00:19:10.950 --> 00:19:11.970 align:middle line:90%
+which was really cool.
+
+00:19:11.970 --> 00:19:13.490 align:middle line:84%
+And Schwarzenegger
+really does-- he
+
+00:19:13.490 --> 00:19:15.780 align:middle line:84%
+says we must cover all the
+uninsured in California.
+
+00:19:15.780 --> 00:19:17.270 align:middle line:90%
+It really sounds like that.
+
+00:19:17.270 --> 00:19:19.738 align:middle line:90%
+And that was very cool.
+
+00:19:19.738 --> 00:19:21.780 align:middle line:84%
+And I worked with California,
+among other states,
+
+00:19:21.780 --> 00:19:23.460 align:middle line:84%
+and we'd get almost
+to the finish line.
+
+00:19:23.460 --> 00:19:25.110 align:middle line:84%
+And then every time
+they'd say, wait a second,
+
+00:19:25.110 --> 00:19:26.485 align:middle line:84%
+how are we going
+to pay for this?
+
+00:19:26.485 --> 00:19:27.980 align:middle line:90%
+This is really expensive.
+
+00:19:27.980 --> 00:19:29.700 align:middle line:84%
+In Massachusetts,
+it turned out we
+
+00:19:29.700 --> 00:19:32.812 align:middle line:84%
+had a cheat, which is we were
+already spending a lot of money
+
+00:19:32.812 --> 00:19:33.520 align:middle line:90%
+on the uninsured.
+
+00:19:33.520 --> 00:19:35.490 align:middle line:90%
+We could just rededicate.
+
+00:19:35.490 --> 00:19:37.330 align:middle line:84%
+Other states didn't
+have that benefit.
+
+00:19:37.330 --> 00:19:38.730 align:middle line:84%
+So every state when they
+got to the finish line
+
+00:19:38.730 --> 00:19:39.610 align:middle line:90%
+were like, yeah, it sounds good.
+
+00:19:39.610 --> 00:19:40.390 align:middle line:90%
+In theory, we can't afford it.
+
+00:19:40.390 --> 00:19:40.800 align:middle line:90%
+And they stopped.
+
+00:19:40.800 --> 00:19:43.300 align:middle line:84%
+And we realized that if you're
+going to do this nationally,
+
+00:19:43.300 --> 00:19:45.310 align:middle line:84%
+there had to be a national
+source of financing.
+
+00:19:45.310 --> 00:19:48.120 align:middle line:84%
+And that's what led President
+Obama to propose the Affordable
+
+00:19:48.120 --> 00:19:49.090 align:middle line:90%
+Care Act.
+
+00:19:49.090 --> 00:19:52.710 align:middle line:84%
+The Affordable Care Act was
+basically the Massachusetts law
+
+00:19:52.710 --> 00:19:53.683 align:middle line:90%
+with three more zeros.
+
+00:19:53.683 --> 00:19:56.100 align:middle line:84%
+It's basically the Massachusetts
+law at the federal level.
+
+00:19:56.100 --> 00:19:57.900 align:middle line:84%
+What does the
+Affordable Care Act do?
+
+00:19:57.900 --> 00:20:01.650 align:middle line:84%
+It imposes community
+rating and insurance.
+
+00:20:01.650 --> 00:20:06.990 align:middle line:84%
+It mandated individuals
+to have health insurance.
+
+00:20:06.990 --> 00:20:09.840 align:middle line:84%
+And it set up subsidies
+to make that health
+
+00:20:09.840 --> 00:20:12.820 align:middle line:84%
+insurance affordable,
+in particular,
+
+00:20:12.820 --> 00:20:13.930 align:middle line:90%
+subsidized in two ways.
+
+00:20:13.930 --> 00:20:16.150 align:middle line:84%
+One is it expanded
+the Medicaid program.
+
+00:20:16.150 --> 00:20:19.360 align:middle line:84%
+The Medicaid program used to be
+only for very, very poor people,
+
+00:20:19.360 --> 00:20:21.480 align:middle line:84%
+people living below like
+a quarter of the poverty
+
+00:20:21.480 --> 00:20:23.230 align:middle line:90%
+line, super poor people.
+
+00:20:23.230 --> 00:20:26.890 align:middle line:84%
+Now it was available to everyone
+up to 133% of the poverty line,
+
+00:20:26.890 --> 00:20:28.940 align:middle line:90%
+so like $30,000 for a family.
+
+00:20:28.940 --> 00:20:31.260 align:middle line:84%
+Still poor, but
+many more people.
+
+00:20:31.260 --> 00:20:34.560 align:middle line:84%
+And we set up subsidies,
+like in Massachusetts,
+
+00:20:34.560 --> 00:20:37.350 align:middle line:84%
+for those who were above
+133% of the poverty line
+
+00:20:37.350 --> 00:20:39.450 align:middle line:84%
+but below four times
+the poverty line.
+
+00:20:39.450 --> 00:20:40.980 align:middle line:90%
+So it was a three-tier system.
+
+00:20:40.980 --> 00:20:44.300 align:middle line:84%
+If you're below 133% of the
+poverty line, insurance is free.
+
+00:20:44.300 --> 00:20:46.830 align:middle line:84%
+From 133 to four times
+the poverty line,
+
+00:20:46.830 --> 00:20:49.080 align:middle line:84%
+we're going to subsidize
+insurance on a sliding scale.
+
+00:20:49.080 --> 00:20:50.872 align:middle line:84%
+And then above four
+times the poverty line,
+
+00:20:50.872 --> 00:20:51.860 align:middle line:90%
+you're on your own.
+
+00:20:51.860 --> 00:20:57.050 align:middle line:84%
+But we did one other thing,
+which we set up exchanges
+
+00:20:57.050 --> 00:21:00.720 align:middle line:84%
+so people could easily find
+and shop for insurance.
+
+00:21:00.720 --> 00:21:02.340 align:middle line:84%
+So they could go
+into the exchange.
+
+00:21:02.340 --> 00:21:03.090 align:middle line:90%
+We set up these exchanges.
+
+00:21:03.090 --> 00:21:05.298 align:middle line:84%
+People could easily find
+and shop for their insurance
+
+00:21:05.298 --> 00:21:08.270 align:middle line:84%
+using these subsidies
+to buy health insurance.
+
+00:21:08.270 --> 00:21:11.360 align:middle line:84%
+And that's basically what
+the Affordable Care Act did.
+
+00:21:11.360 --> 00:21:14.760 align:middle line:84%
+Now, let's talk about
+the Affordable Care Act.
+
+00:21:14.760 --> 00:21:18.350 align:middle line:84%
+On policy front, it was
+an enormous success.
+
+00:21:18.350 --> 00:21:20.270 align:middle line:84%
+Within several
+years of-- the law
+
+00:21:20.270 --> 00:21:25.280 align:middle line:84%
+was passed in 2010,
+implemented in 2014.
+
+00:21:25.280 --> 00:21:29.500 align:middle line:84%
+By 2016, we'd covered
+about 20 million Americans
+
+00:21:29.500 --> 00:21:33.520 align:middle line:84%
+with health insurance
+coverage, OK, which was--
+
+00:21:33.520 --> 00:21:35.320 align:middle line:90%
+and we had fixed discrimination.
+
+00:21:35.320 --> 00:21:36.795 align:middle line:84%
+There was no longer
+discrimination
+
+00:21:36.795 --> 00:21:37.670 align:middle line:90%
+in insurance markets.
+
+00:21:37.670 --> 00:21:39.430 align:middle line:90%
+I cannot emphasize this enough.
+
+00:21:39.430 --> 00:21:40.930 align:middle line:84%
+People do not talk
+about this enough
+
+00:21:40.930 --> 00:21:41.900 align:middle line:84%
+when they talk about
+the Affordable Care Act.
+
+00:21:41.900 --> 00:21:43.820 align:middle line:84%
+They talk about its effects
+on costs or coverage.
+
+00:21:43.820 --> 00:21:46.445 align:middle line:84%
+They don't talk about the most
+important part of the Affordable
+
+00:21:46.445 --> 00:21:50.080 align:middle line:84%
+Care Act, which is the US
+is no longer a nation where
+
+00:21:50.080 --> 00:21:52.220 align:middle line:84%
+you can be denied insurance
+because you're sick.
+
+00:21:52.220 --> 00:21:54.190 align:middle line:84%
+It's no longer a nation
+where women get charged
+
+00:21:54.190 --> 00:21:55.640 align:middle line:90%
+more for insurance than men.
+
+00:21:55.640 --> 00:21:58.645 align:middle line:90%
+And these are critical change.
+
+00:21:58.645 --> 00:22:00.770 align:middle line:84%
+Every other nation in the
+world has this principle.
+
+00:22:00.770 --> 00:22:03.078 align:middle line:84%
+No other nation in the
+world allowed insurers
+
+00:22:03.078 --> 00:22:04.370 align:middle line:90%
+to discriminate the way we did.
+
+00:22:04.370 --> 00:22:05.620 align:middle line:90%
+And that ended.
+
+00:22:05.620 --> 00:22:08.180 align:middle line:84%
+So on policy grounds,
+enormous success.
+
+00:22:08.180 --> 00:22:10.990 align:middle line:90%
+Politically, massive failure.
+
+00:22:10.990 --> 00:22:11.800 align:middle line:90%
+Why?
+
+00:22:11.800 --> 00:22:13.160 align:middle line:90%
+Why a massive failure?
+
+00:22:13.160 --> 00:22:14.980 align:middle line:84%
+Well, books have
+been written and will
+
+00:22:14.980 --> 00:22:17.050 align:middle line:90%
+continue to be written on this.
+
+00:22:17.050 --> 00:22:21.460 align:middle line:84%
+I think a couple of
+interesting lessons.
+
+00:22:21.460 --> 00:22:23.990 align:middle line:84%
+One lesson is-- we
+don't talk in this class
+
+00:22:23.990 --> 00:22:27.663 align:middle line:84%
+about political economy, which
+is the study of how voters
+
+00:22:27.663 --> 00:22:29.330 align:middle line:84%
+make their decisions
+and how politicians
+
+00:22:29.330 --> 00:22:30.590 align:middle line:90%
+make their decisions.
+
+00:22:30.590 --> 00:22:32.460 align:middle line:84%
+But if you go back
+to these numbers,
+
+00:22:32.460 --> 00:22:34.085 align:middle line:84%
+the idea of both the
+Massachusetts Bill
+
+00:22:34.085 --> 00:22:37.260 align:middle line:84%
+and the Affordable Care Act
+was, look, for 80% of people,
+
+00:22:37.260 --> 00:22:38.940 align:middle line:90%
+the system is working.
+
+00:22:38.940 --> 00:22:40.820 align:middle line:90%
+Let's leave them alone.
+
+00:22:40.820 --> 00:22:44.270 align:middle line:84%
+Let's focus on the 20%
+it's not working for.
+
+00:22:44.270 --> 00:22:46.340 align:middle line:84%
+In Massachusetts,
+that worked great
+
+00:22:46.340 --> 00:22:47.840 align:middle line:84%
+because 80% said,
+hey, look, I don't
+
+00:22:47.840 --> 00:22:49.590 align:middle line:84%
+care when you're helping
+uninsured people.
+
+00:22:49.590 --> 00:22:50.660 align:middle line:90%
+Great, I'll support it.
+
+00:22:50.660 --> 00:22:53.720 align:middle line:84%
+Nationally, we had
+the problem that there
+
+00:22:53.720 --> 00:22:57.210 align:middle line:84%
+were many people out there
+saying this law was terrible.
+
+00:22:57.210 --> 00:22:58.545 align:middle line:90%
+And the 80% said, wait a second.
+
+00:22:58.545 --> 00:22:59.420 align:middle line:90%
+Maybe it is terrible.
+
+00:22:59.420 --> 00:23:00.980 align:middle line:90%
+It's not doing anything for me.
+
+00:23:00.980 --> 00:23:03.170 align:middle line:84%
+So maybe this law
+isn't so great.
+
+00:23:03.170 --> 00:23:05.270 align:middle line:84%
+So the conversation
+was changed in a way
+
+00:23:05.270 --> 00:23:07.100 align:middle line:90%
+it wasn't in Massachusetts.
+
+00:23:07.100 --> 00:23:11.160 align:middle line:84%
+So essentially, by leaving
+80% of the people alone,
+
+00:23:11.160 --> 00:23:14.460 align:middle line:84%
+the theory was, gee,
+they'll at worst be neutral,
+
+00:23:14.460 --> 00:23:16.710 align:middle line:84%
+at best be supportive because
+we're doing good things.
+
+00:23:16.710 --> 00:23:20.240 align:middle line:84%
+We missed the fact that they
+were up to being persuaded.
+
+00:23:20.240 --> 00:23:22.190 align:middle line:84%
+And they're easily
+persuaded because
+
+00:23:22.190 --> 00:23:24.040 align:middle line:90%
+of these important numbers.
+
+00:23:24.040 --> 00:23:28.185 align:middle line:84%
+If you pass a law in 2010 and
+don't implement until 2014,
+
+00:23:28.185 --> 00:23:29.560 align:middle line:84%
+you give four
+years to people who
+
+00:23:29.560 --> 00:23:31.560 align:middle line:84%
+don't like the law to
+talk about how terrible it
+
+00:23:31.560 --> 00:23:32.777 align:middle line:90%
+is with nothing to point to.
+
+00:23:32.777 --> 00:23:35.360 align:middle line:84%
+So for four years, people said
+this is going to be a disaster.
+
+00:23:35.360 --> 00:23:38.350 align:middle line:84%
+It's destroying the US
+economy, da, da, da.
+
+00:23:38.350 --> 00:23:39.920 align:middle line:84%
+And all the
+supporters says, well,
+
+00:23:39.920 --> 00:23:41.960 align:middle line:84%
+wait, after 2014
+things will be better.
+
+00:23:41.960 --> 00:23:44.680 align:middle line:84%
+But by then opinions
+had hardened.
+
+00:23:44.680 --> 00:23:46.850 align:middle line:84%
+So it's interesting
+lessons, politics.
+
+00:23:46.850 --> 00:23:49.480 align:middle line:90%
+What's the economics of this?
+
+00:23:49.480 --> 00:23:55.540 align:middle line:84%
+The economics of this
+is that basically
+
+00:23:55.540 --> 00:23:58.690 align:middle line:84%
+that in some sense, when
+thinking about optimal policy
+
+00:23:58.690 --> 00:24:03.400 align:middle line:84%
+design, politics is another
+constraint that we can't
+
+00:24:03.400 --> 00:24:05.630 align:middle line:84%
+just as economists and
+policy advisors say, well,
+
+00:24:05.630 --> 00:24:06.650 align:middle line:90%
+I studied 1401.
+
+00:24:06.650 --> 00:24:07.978 align:middle line:90%
+Here's the optimal policy.
+
+00:24:07.978 --> 00:24:10.270 align:middle line:84%
+We have to recognize that
+optimal policy is constrained
+
+00:24:10.270 --> 00:24:14.150 align:middle line:84%
+by what politicians want to do
+and voters want, and that's OK.
+
+00:24:14.150 --> 00:24:16.370 align:middle line:84%
+That just means that
+when you optimize,
+
+00:24:16.370 --> 00:24:18.730 align:middle line:84%
+there's another constraint
+on optimization, which
+
+00:24:18.730 --> 00:24:21.690 align:middle line:84%
+is recognizing that
+you need to think
+
+00:24:21.690 --> 00:24:26.640 align:middle line:84%
+about the real-world political
+consequences of decisions
+
+00:24:26.640 --> 00:24:30.000 align:middle line:84%
+you make, like delaying four
+years to have the law take
+
+00:24:30.000 --> 00:24:33.360 align:middle line:84%
+effect, or like doing
+nothing for these 80%
+
+00:24:33.360 --> 00:24:35.880 align:middle line:90%
+of the public, et cetera.
+
+00:24:35.880 --> 00:24:37.770 align:middle line:90%
+Now, a funny thing happened.
+
+00:24:37.770 --> 00:24:40.030 align:middle line:84%
+In 2016-- well, not a
+funny thing happened.
+
+00:24:40.030 --> 00:24:42.488 align:middle line:84%
+First, in 2016, partly
+as a result of this,
+
+00:24:42.488 --> 00:24:45.030 align:middle line:84%
+the Republicans took over both
+the presidency and both houses
+
+00:24:45.030 --> 00:24:45.820 align:middle line:90%
+of the Congress.
+
+00:24:45.820 --> 00:24:47.460 align:middle line:84%
+And their number
+one policy platform
+
+00:24:47.460 --> 00:24:49.680 align:middle line:84%
+was repealing the
+Affordable Care Act.
+
+00:24:49.680 --> 00:24:52.783 align:middle line:84%
+And so we pretty much figured,
+all the supporters figured,
+
+00:24:52.783 --> 00:24:54.700 align:middle line:84%
+well, it's been a good
+run, but it's over now.
+
+00:24:54.700 --> 00:24:56.320 align:middle line:90%
+But then a funny thing happened.
+
+00:24:56.320 --> 00:24:58.347 align:middle line:84%
+By the time 2017 rolled
+around, the law had
+
+00:24:58.347 --> 00:25:00.430 align:middle line:84%
+been in place for years
+and people were like, gee,
+
+00:25:00.430 --> 00:25:01.960 align:middle line:90%
+this law isn't so bad.
+
+00:25:01.960 --> 00:25:03.160 align:middle line:90%
+We kind of like it.
+
+00:25:03.160 --> 00:25:04.690 align:middle line:90%
+We don't want it to go away.
+
+00:25:04.690 --> 00:25:08.460 align:middle line:84%
+And so actual repeal
+never happened.
+
+00:25:08.460 --> 00:25:11.410 align:middle line:84%
+In fact, in 2017,
+support went above water,
+
+00:25:11.410 --> 00:25:13.450 align:middle line:84%
+went above 50% for
+the first time.
+
+00:25:13.450 --> 00:25:16.770 align:middle line:84%
+And the law was not repealed
+and now will not be repealed.
+
+00:25:16.770 --> 00:25:18.600 align:middle line:84%
+Candidate Trump
+has talked recently
+
+00:25:18.600 --> 00:25:20.943 align:middle line:84%
+about wanting to
+repeal the law again.
+
+00:25:20.943 --> 00:25:23.360 align:middle line:84%
+It's going to be politically
+very challenging because it's
+
+00:25:23.360 --> 00:25:24.253 align:middle line:90%
+now popular.
+
+00:25:24.253 --> 00:25:25.920 align:middle line:84%
+It's now a popular
+piece of legislation.
+
+00:25:25.920 --> 00:25:28.500 align:middle line:84%
+It's now embedded
+into our system.
+
+00:25:28.500 --> 00:25:31.520 align:middle line:84%
+It's an interesting lesson here
+in some behavioral economics as
+
+00:25:31.520 --> 00:25:33.410 align:middle line:84%
+applied to political
+economy, which
+
+00:25:33.410 --> 00:25:36.885 align:middle line:84%
+is we talked about loss aversion
+and the endowment effect.
+
+00:25:36.885 --> 00:25:38.510 align:middle line:84%
+Another version of
+the endowment effect
+
+00:25:38.510 --> 00:25:41.060 align:middle line:84%
+is what's called
+status quo bias, which
+
+00:25:41.060 --> 00:25:45.230 align:middle line:84%
+is once a law is in place,
+it is harder to take it away
+
+00:25:45.230 --> 00:25:48.500 align:middle line:84%
+than it is to implement
+it in the first place.
+
+00:25:48.500 --> 00:25:53.000 align:middle line:84%
+So one of the main
+criticisms you heard
+
+00:25:53.000 --> 00:25:55.580 align:middle line:84%
+of the Affordable Care Act is,
+oh, it's socialized medicine.
+
+00:25:55.580 --> 00:25:58.710 align:middle line:84%
+And those same critics would say
+it should be more like Medicare.
+
+00:25:58.710 --> 00:26:00.810 align:middle line:84%
+Well, Medicare is
+socialized medicine.
+
+00:26:00.810 --> 00:26:04.050 align:middle line:84%
+Medicare is government-provided
+health care for the elderly.
+
+00:26:04.050 --> 00:26:05.340 align:middle line:90%
+It's a government system.
+
+00:26:05.340 --> 00:26:08.068 align:middle line:84%
+And one of the most famous
+moments in the Affordable Care
+
+00:26:08.068 --> 00:26:10.610 align:middle line:84%
+Act is people holding up a sign
+saying, keep the government's
+
+00:26:10.610 --> 00:26:13.640 align:middle line:84%
+hands off my Medicare, which is
+ironic because it's a government
+
+00:26:13.640 --> 00:26:14.580 align:middle line:90%
+program.
+
+00:26:14.580 --> 00:26:16.320 align:middle line:90%
+But it's embedded.
+
+00:26:16.320 --> 00:26:17.400 align:middle line:90%
+It's in our endowment.
+
+00:26:17.400 --> 00:26:19.940 align:middle line:84%
+It's in the status quo,
+so we kind of like it.
+
+00:26:19.940 --> 00:26:24.370 align:middle line:84%
+So it does speak to how
+behavioral economics matters
+
+00:26:24.370 --> 00:26:27.280 align:middle line:84%
+in real-world political
+decisions as well.
+
+00:26:27.280 --> 00:26:29.920 align:middle line:90%
+That's what I want to say.
+
+00:26:29.920 --> 00:26:32.800 align:middle line:84%
+Just last thing on
+coverage, obviously, there's
+
+00:26:32.800 --> 00:26:37.610 align:middle line:84%
+still about on the order of 25
+million uninsured Americans,
+
+00:26:37.610 --> 00:26:39.513 align:middle line:84%
+maybe 30 million
+uninsured Americans.
+
+00:26:39.513 --> 00:26:41.180 align:middle line:84%
+We still do not have
+universal coverage.
+
+00:26:41.180 --> 00:26:43.960 align:middle line:84%
+We've cut the number almost in
+half with the Affordable Care
+
+00:26:43.960 --> 00:26:45.110 align:middle line:90%
+Act, which is great.
+
+00:26:45.110 --> 00:26:47.590 align:middle line:90%
+But it's still much too large.
+
+00:26:47.590 --> 00:26:49.910 align:middle line:90%
+The question is, what next?
+
+00:26:49.910 --> 00:26:51.970 align:middle line:84%
+And that becomes the
+debate that your generation
+
+00:26:51.970 --> 00:26:55.090 align:middle line:84%
+will have to engage
+in, which is how do we
+
+00:26:55.090 --> 00:27:00.113 align:middle line:84%
+take it all the way to
+getting everyone insured, OK?
+
+00:27:00.113 --> 00:27:02.030 align:middle line:84%
+So that's what I say
+about insurance coverage.
+
+00:27:02.030 --> 00:27:02.905 align:middle line:90%
+Questions about that.
+
+00:27:02.905 --> 00:27:05.440 align:middle line:90%
+
+
+00:27:05.440 --> 00:27:08.480 align:middle line:84%
+All right, now let's talk
+about the other big topic.
+
+00:27:08.480 --> 00:27:10.470 align:middle line:84%
+Let's talk about
+health care costs.
+
+00:27:10.470 --> 00:27:13.420 align:middle line:90%
+
+
+00:27:13.420 --> 00:27:18.240 align:middle line:84%
+By most estimates-- this is
+imprecise-- by most estimates,
+
+00:27:18.240 --> 00:27:21.350 align:middle line:84%
+about a third of what we
+spend on health care in the US
+
+00:27:21.350 --> 00:27:23.960 align:middle line:84%
+does not actually
+improve health,
+
+00:27:23.960 --> 00:27:25.820 align:middle line:84%
+which is consistent
+with the notion
+
+00:27:25.820 --> 00:27:27.890 align:middle line:84%
+that we spend a third
+more than other countries
+
+00:27:27.890 --> 00:27:30.695 align:middle line:90%
+at our income level, OK?
+
+00:27:30.695 --> 00:27:32.570 align:middle line:84%
+About a third of what
+we spend in health care
+
+00:27:32.570 --> 00:27:34.580 align:middle line:84%
+is not actually
+health-improving.
+
+00:27:34.580 --> 00:27:37.220 align:middle line:90%
+So what is going on?
+
+00:27:37.220 --> 00:27:41.990 align:middle line:84%
+What's going on is that
+there is no market that
+
+00:27:41.990 --> 00:27:45.740 align:middle line:84%
+exists in history, which
+is as rife with market
+
+00:27:45.740 --> 00:27:47.460 align:middle line:90%
+failures as health care.
+
+00:27:47.460 --> 00:27:49.760 align:middle line:84%
+Every market failure we
+learn about in this class
+
+00:27:49.760 --> 00:27:50.850 align:middle line:90%
+is central to health care.
+
+00:27:50.850 --> 00:27:51.780 align:middle line:90%
+Let's go through them.
+
+00:27:51.780 --> 00:27:54.680 align:middle line:84%
+What's the first market failure
+we learned about market power
+
+00:27:54.680 --> 00:27:55.950 align:middle line:90%
+and monopoly?
+
+00:27:55.950 --> 00:27:58.400 align:middle line:84%
+Well, talk about
+market power, what
+
+00:27:58.400 --> 00:28:00.265 align:middle line:84%
+defeats market power
+is the ability to shop.
+
+00:28:00.265 --> 00:28:01.890 align:middle line:84%
+When you're in the
+back of an ambulance
+
+00:28:01.890 --> 00:28:04.820 align:middle line:84%
+having had a heart attack,
+you're not a very good shopper.
+
+00:28:04.820 --> 00:28:06.720 align:middle line:90%
+There's no shopping in health.
+
+00:28:06.720 --> 00:28:09.270 align:middle line:90%
+Information is incredibly bad.
+
+00:28:09.270 --> 00:28:11.160 align:middle line:90%
+Transaction costs are huge.
+
+00:28:11.160 --> 00:28:13.310 align:middle line:84%
+There are very few
+competitive pressures
+
+00:28:13.310 --> 00:28:16.110 align:middle line:84%
+in the health care market,
+leading to massive market power.
+
+00:28:16.110 --> 00:28:18.480 align:middle line:84%
+Some of the market power
+is geographical, OK?
+
+00:28:18.480 --> 00:28:21.030 align:middle line:84%
+If you have a heart
+attack on Nantucket,
+
+00:28:21.030 --> 00:28:22.960 align:middle line:84%
+there is one hospital
+on Nantucket.
+
+00:28:22.960 --> 00:28:23.460 align:middle line:90%
+You're done.
+
+00:28:23.460 --> 00:28:25.860 align:middle line:84%
+Talk about ultimate
+market power.
+
+00:28:25.860 --> 00:28:28.640 align:middle line:84%
+Some of it is not
+geographic, but reputational.
+
+00:28:28.640 --> 00:28:30.590 align:middle line:84%
+Boston has probably
+the highest density
+
+00:28:30.590 --> 00:28:32.280 align:middle line:84%
+of hospital beds per
+capita of anywhere.
+
+00:28:32.280 --> 00:28:35.100 align:middle line:84%
+You cannot fall down without
+hitting a hospital, OK?
+
+00:28:35.100 --> 00:28:38.070 align:middle line:84%
+Yet, when David Ortiz was
+shot in the Dominican Republic
+
+00:28:38.070 --> 00:28:40.320 align:middle line:84%
+and flown to America for
+treatment-- because remember,
+
+00:28:40.320 --> 00:28:42.695 align:middle line:84%
+we do have the best health
+care if you're in the system--
+
+00:28:42.695 --> 00:28:45.650 align:middle line:84%
+did he go to the official
+hospital of the Red Sox, Beth
+
+00:28:45.650 --> 00:28:48.240 align:middle line:84%
+Israel, one of the nation's
+top-rated hospitals?
+
+00:28:48.240 --> 00:28:52.220 align:middle line:84%
+No, he went to MGH, which is
+slightly higher in the nation's
+
+00:28:52.220 --> 00:28:56.010 align:middle line:84%
+rankings and paid
+considerably more, OK?
+
+00:28:56.010 --> 00:28:57.810 align:middle line:84%
+There's also
+reputational monopolies.
+
+00:28:57.810 --> 00:28:59.940 align:middle line:84%
+Monopolies don't have
+to be purely natural.
+
+00:28:59.940 --> 00:29:01.905 align:middle line:84%
+They can come for
+other reasons, which
+
+00:29:01.905 --> 00:29:03.780 align:middle line:84%
+is people always want
+the very best hospital,
+
+00:29:03.780 --> 00:29:05.405 align:middle line:84%
+and that gives market
+power to the very
+
+00:29:05.405 --> 00:29:09.030 align:middle line:84%
+best hospital in Boston, which
+is MGH, Mass General Hospital.
+
+00:29:09.030 --> 00:29:12.840 align:middle line:84%
+So basically, first market
+failure, massive market power.
+
+00:29:12.840 --> 00:29:15.550 align:middle line:84%
+Second market failure,
+information imperfections.
+
+00:29:15.550 --> 00:29:17.280 align:middle line:84%
+We talked about the
+imperfect information
+
+00:29:17.280 --> 00:29:18.400 align:middle line:90%
+in insurance markets.
+
+00:29:18.400 --> 00:29:20.980 align:middle line:84%
+What is the imperfect
+information in medical markets?
+
+00:29:20.980 --> 00:29:21.788 align:middle line:90%
+I go to the doctor.
+
+00:29:21.788 --> 00:29:23.080 align:middle line:90%
+They tell me what tests I need.
+
+00:29:23.080 --> 00:29:24.535 align:middle line:90%
+How do I know if they're right?
+
+00:29:24.535 --> 00:29:27.160 align:middle line:84%
+How do I know whether that's--
+whether I need that test or not?
+
+00:29:27.160 --> 00:29:28.952 align:middle line:84%
+How do I know whether
+I need the treatment?
+
+00:29:28.952 --> 00:29:31.960 align:middle line:84%
+There's enormous information
+asymmetries in health care.
+
+00:29:31.960 --> 00:29:35.520 align:middle line:84%
+Third market failure we
+talked about, externalities.
+
+00:29:35.520 --> 00:29:37.210 align:middle line:84%
+Health care is a
+classic externality.
+
+00:29:37.210 --> 00:29:39.480 align:middle line:84%
+If I don't have health
+insurance and I get sick
+
+00:29:39.480 --> 00:29:42.340 align:middle line:84%
+and I come and cough
+on you, you get sick.
+
+00:29:42.340 --> 00:29:44.500 align:middle line:84%
+That is a classic
+negative externality.
+
+00:29:44.500 --> 00:29:47.370 align:middle line:84%
+Or more realistically,
+if I'm uninsured,
+
+00:29:47.370 --> 00:29:49.870 align:middle line:84%
+there's a law in
+America called EMTALA,
+
+00:29:49.870 --> 00:29:51.660 align:middle line:84%
+which says emergency
+rooms must treat
+
+00:29:51.660 --> 00:29:54.270 align:middle line:84%
+everyone who shows up regardless
+of their insurance coverage.
+
+00:29:54.270 --> 00:29:56.118 align:middle line:84%
+So when uninsured people
+go to the hospital,
+
+00:29:56.118 --> 00:29:57.160 align:middle line:90%
+they have to get treated.
+
+00:29:57.160 --> 00:29:58.380 align:middle line:90%
+How does that get paid for?
+
+00:29:58.380 --> 00:30:01.350 align:middle line:84%
+By the hospital charging more
+to their insured patients.
+
+00:30:01.350 --> 00:30:03.540 align:middle line:90%
+That's an externality.
+
+00:30:03.540 --> 00:30:05.760 align:middle line:84%
+So every market
+failure we talked about
+
+00:30:05.760 --> 00:30:07.390 align:middle line:90%
+is rife in health care.
+
+00:30:07.390 --> 00:30:10.950 align:middle line:84%
+You would never
+find a market, which
+
+00:30:10.950 --> 00:30:16.240 align:middle line:84%
+is less well-suited to
+the classic analysis we
+
+00:30:16.240 --> 00:30:18.340 align:middle line:84%
+did in the first
+half of this class.
+
+00:30:18.340 --> 00:30:21.620 align:middle line:84%
+And yet, unlike the
+rest of the world,
+
+00:30:21.620 --> 00:30:24.490 align:middle line:84%
+we allow the free market to
+determine many of our outcomes
+
+00:30:24.490 --> 00:30:26.710 align:middle line:90%
+in health care settings.
+
+00:30:26.710 --> 00:30:30.850 align:middle line:84%
+And in particular, there
+is a fundamental difference
+
+00:30:30.850 --> 00:30:33.440 align:middle line:84%
+from the rest of
+the world in the US.
+
+00:30:33.440 --> 00:30:36.910 align:middle line:84%
+We're the only country in the
+world that does not regulate
+
+00:30:36.910 --> 00:30:38.660 align:middle line:90%
+our health care prices.
+
+00:30:38.660 --> 00:30:41.060 align:middle line:84%
+Let's go back to the
+monopoly analysis.
+
+00:30:41.060 --> 00:30:44.020 align:middle line:84%
+We talked about how
+with monopoly you
+
+00:30:44.020 --> 00:30:46.840 align:middle line:84%
+have a situation where
+you can improve outcomes
+
+00:30:46.840 --> 00:30:47.990 align:middle line:90%
+through regulation.
+
+00:30:47.990 --> 00:30:48.740 align:middle line:90%
+Not necessarily.
+
+00:30:48.740 --> 00:30:49.532 align:middle line:90%
+You can go too far.
+
+00:30:49.532 --> 00:30:51.198 align:middle line:84%
+But basically, there's
+a deadweight loss
+
+00:30:51.198 --> 00:30:53.763 align:middle line:84%
+from underproduction, and
+regulation can improve outcomes.
+
+00:30:53.763 --> 00:30:55.430 align:middle line:84%
+We talked about
+information asymmetries.
+
+00:30:55.430 --> 00:30:57.850 align:middle line:84%
+We talked about regulations
+like mandates and subsidies
+
+00:30:57.850 --> 00:30:58.850 align:middle line:90%
+can improve outcomes.
+
+00:30:58.850 --> 00:31:01.370 align:middle line:84%
+Externalities, we talked
+about corrective taxation.
+
+00:31:01.370 --> 00:31:04.250 align:middle line:84%
+When there's market failures,
+you need government involvement.
+
+00:31:04.250 --> 00:31:05.920 align:middle line:90%
+And the US--
+
+00:31:05.920 --> 00:31:07.730 align:middle line:84%
+Now to be clear, let
+me be very clear.
+
+00:31:07.730 --> 00:31:10.390 align:middle line:84%
+The US does not have a purely
+private health care system.
+
+00:31:10.390 --> 00:31:12.900 align:middle line:84%
+Literally, if you look at
+US health care spending, 50%
+
+00:31:12.900 --> 00:31:14.800 align:middle line:84%
+is government, and
+50% is private.
+
+00:31:14.800 --> 00:31:16.507 align:middle line:90%
+We're a very mixed system.
+
+00:31:16.507 --> 00:31:18.840 align:middle line:84%
+The difference from-- and
+other countries are mixed too.
+
+00:31:18.840 --> 00:31:20.507 align:middle line:84%
+Every other country
+also has some public
+
+00:31:20.507 --> 00:31:21.820 align:middle line:90%
+and some private spending.
+
+00:31:21.820 --> 00:31:24.810 align:middle line:84%
+The difference is other
+countries regulate the private
+
+00:31:24.810 --> 00:31:26.350 align:middle line:90%
+sector in a way we don't.
+
+00:31:26.350 --> 00:31:29.580 align:middle line:84%
+Other countries set the prices
+that doctors and hospitals
+
+00:31:29.580 --> 00:31:31.200 align:middle line:90%
+and drugs can charge.
+
+00:31:31.200 --> 00:31:33.450 align:middle line:90%
+And the US does not.
+
+00:31:33.450 --> 00:31:35.380 align:middle line:90%
+And that is the fundamental--
+
+00:31:35.380 --> 00:31:37.510 align:middle line:84%
+I think, where health
+economists now are,
+
+00:31:37.510 --> 00:31:39.100 align:middle line:84%
+that is the
+fundamental difference,
+
+00:31:39.100 --> 00:31:41.370 align:middle line:84%
+the fundamental
+challenge that we face.
+
+00:31:41.370 --> 00:31:44.380 align:middle line:84%
+It's a challenge that leads
+to a number of problems.
+
+00:31:44.380 --> 00:31:47.220 align:middle line:84%
+The first problem is
+we know in the monopoly
+
+00:31:47.220 --> 00:31:49.117 align:middle line:90%
+case prices will be too high.
+
+00:31:49.117 --> 00:31:50.950 align:middle line:84%
+The first problem,
+prices are just too high.
+
+00:31:50.950 --> 00:31:52.750 align:middle line:84%
+Price too high, we
+spend too much money.
+
+00:31:52.750 --> 00:31:56.140 align:middle line:84%
+So for example, for a
+typical drug or procedure,
+
+00:31:56.140 --> 00:31:59.190 align:middle line:84%
+we pay two to three times
+what they pay in Europe, OK?
+
+00:31:59.190 --> 00:32:02.650 align:middle line:84%
+An MRI in a Boston
+hospital is $1,500.
+
+00:32:02.650 --> 00:32:04.770 align:middle line:90%
+In Japan is $75.
+
+00:32:04.770 --> 00:32:07.390 align:middle line:90%
+We have massive differences.
+
+00:32:07.390 --> 00:32:09.260 align:middle line:90%
+That's the first problem.
+
+00:32:09.260 --> 00:32:11.790 align:middle line:84%
+The second problem
+is more subtle,
+
+00:32:11.790 --> 00:32:14.190 align:middle line:84%
+but it's important that we
+think about market design,
+
+00:32:14.190 --> 00:32:16.970 align:middle line:84%
+thinking about more
+sophisticated models of markets
+
+00:32:16.970 --> 00:32:21.380 align:middle line:84%
+than we cover in this class,
+which is when you have imperfect
+
+00:32:21.380 --> 00:32:24.690 align:middle line:84%
+information, and so when selling
+goods and buying the good,
+
+00:32:24.690 --> 00:32:26.720 align:middle line:84%
+there will emerge a
+class of middlemen
+
+00:32:26.720 --> 00:32:30.980 align:middle line:84%
+which will help negotiate
+between the informed
+
+00:32:30.980 --> 00:32:33.145 align:middle line:84%
+seller and the uninformed
+buyer of the good, which
+
+00:32:33.145 --> 00:32:34.020 align:middle line:90%
+in principle is good.
+
+00:32:34.020 --> 00:32:35.070 align:middle line:84%
+They can help squeeze
+the rents out.
+
+00:32:35.070 --> 00:32:36.620 align:middle line:84%
+The problem is, in practice,
+a whole extra layer
+
+00:32:36.620 --> 00:32:38.260 align:middle line:84%
+of expenses you
+add in America you
+
+00:32:38.260 --> 00:32:40.640 align:middle line:90%
+don't have in other countries.
+
+00:32:40.640 --> 00:32:43.595 align:middle line:84%
+The bottom line is we spend
+a lot more simply because we
+
+00:32:43.595 --> 00:32:46.100 align:middle line:90%
+do not regulate prices, OK?
+
+00:32:46.100 --> 00:32:48.538 align:middle line:90%
+And the answer is really easy.
+
+00:32:48.538 --> 00:32:49.830 align:middle line:90%
+We just need to regulate price.
+
+00:32:49.830 --> 00:32:51.740 align:middle line:84%
+We do what the rest
+of the world does.
+
+00:32:51.740 --> 00:32:52.950 align:middle line:90%
+They regulate prices.
+
+00:32:52.950 --> 00:32:55.530 align:middle line:90%
+The problem is the politics.
+
+00:32:55.530 --> 00:32:57.660 align:middle line:84%
+And it's, once again,
+the status quo bias.
+
+00:32:57.660 --> 00:33:01.410 align:middle line:84%
+It's one thing to set up a new
+system with regulated prices.
+
+00:33:01.410 --> 00:33:03.680 align:middle line:84%
+It's another thing to
+take an existing system
+
+00:33:03.680 --> 00:33:05.540 align:middle line:90%
+and regulate the prices.
+
+00:33:05.540 --> 00:33:09.090 align:middle line:84%
+And the reason, as the famous
+health economist Uwe Reinhart
+
+00:33:09.090 --> 00:33:12.300 align:middle line:84%
+once said, is that health
+care costs are also
+
+00:33:12.300 --> 00:33:13.920 align:middle line:90%
+health care income.
+
+00:33:13.920 --> 00:33:17.140 align:middle line:84%
+And when you cut costs, you're
+often cutting someone's income.
+
+00:33:17.140 --> 00:33:19.650 align:middle line:84%
+And that person will
+get politically involved
+
+00:33:19.650 --> 00:33:20.590 align:middle line:90%
+to stop you.
+
+00:33:20.590 --> 00:33:24.960 align:middle line:84%
+So let me give a classic,
+depressing example.
+
+00:33:24.960 --> 00:33:27.550 align:middle line:84%
+Some drugs we buy
+at the pharmacy.
+
+00:33:27.550 --> 00:33:29.670 align:middle line:90%
+Some drugs are injected.
+
+00:33:29.670 --> 00:33:32.550 align:middle line:84%
+Those injected drugs are
+at the doctor's office.
+
+00:33:32.550 --> 00:33:35.880 align:middle line:84%
+Those injected drugs are
+reimbursed by Medicare
+
+00:33:35.880 --> 00:33:38.730 align:middle line:84%
+for elderly with a
+specific rule, which
+
+00:33:38.730 --> 00:33:40.750 align:middle line:84%
+is when the doctor gets
+you with those drugs,
+
+00:33:40.750 --> 00:33:42.600 align:middle line:90%
+the doctor's reimbursed.
+
+00:33:42.600 --> 00:33:44.880 align:middle line:84%
+Besides the cost of
+drugs, the doctor's effort
+
+00:33:44.880 --> 00:33:48.133 align:middle line:84%
+is reimbursed at 7.5%
+of the cost of the drug.
+
+00:33:48.133 --> 00:33:49.300 align:middle line:90%
+Think about what that means.
+
+00:33:49.300 --> 00:33:52.480 align:middle line:84%
+That means if I give Andrew
+a shot that costs $100,
+
+00:33:52.480 --> 00:33:54.570 align:middle line:90%
+I get $7.50.
+
+00:33:54.570 --> 00:33:58.390 align:middle line:84%
+If I give Andrew a shot that
+cost $1,000, same effort,
+
+00:33:58.390 --> 00:34:02.760 align:middle line:84%
+same risk of carpal
+tunnels, OK, I get $75.
+
+00:34:02.760 --> 00:34:04.400 align:middle line:90%
+That makes no sense.
+
+00:34:04.400 --> 00:34:05.400 align:middle line:90%
+Remember?
+
+00:34:05.400 --> 00:34:06.895 align:middle line:90%
+We should reward marginal cost.
+
+00:34:06.895 --> 00:34:09.270 align:middle line:84%
+We should set the marginal
+benefits of the marginal cost.
+
+00:34:09.270 --> 00:34:11.895 align:middle line:84%
+Well, here the marginal benefit
+of my giving the more expensive
+
+00:34:11.895 --> 00:34:13.080 align:middle line:90%
+shot is way higher.
+
+00:34:13.080 --> 00:34:14.989 align:middle line:90%
+My marginal cost is the same.
+
+00:34:14.989 --> 00:34:16.500 align:middle line:90%
+That makes no sense.
+
+00:34:16.500 --> 00:34:19.370 align:middle line:84%
+So 20 senators wrote a
+letter to President Obama
+
+00:34:19.370 --> 00:34:22.409 align:middle line:84%
+shortly after he entered office
+saying, this system is broken,
+
+00:34:22.409 --> 00:34:23.159 align:middle line:90%
+we need to fix it.
+
+00:34:23.159 --> 00:34:25.560 align:middle line:84%
+And President Obama then
+developed a proposal to fix it.
+
+00:34:25.560 --> 00:34:28.800 align:middle line:84%
+He said, no, we should pay
+doctors the fixed amount.
+
+00:34:28.800 --> 00:34:31.310 align:middle line:84%
+It's a fixed amount of
+effort, so it should
+
+00:34:31.310 --> 00:34:33.500 align:middle line:90%
+be a fixed reimbursement.
+
+00:34:33.500 --> 00:34:35.130 align:middle line:90%
+Makes sense.
+
+00:34:35.130 --> 00:34:38.600 align:middle line:84%
+Every economist in the world
+said that was sensible, OK?
+
+00:34:38.600 --> 00:34:42.560 align:middle line:84%
+Shortly after he made that
+proposal, 80 senators, including
+
+00:34:42.560 --> 00:34:45.060 align:middle line:84%
+almost all of the original 20,
+wrote a letter to him saying,
+
+00:34:45.060 --> 00:34:49.792 align:middle line:84%
+how dare you propose such a
+radical and destructive reform
+
+00:34:49.792 --> 00:34:51.000 align:middle line:90%
+to the US health care system?
+
+00:34:51.000 --> 00:34:53.389 align:middle line:84%
+You'll destroy the
+US health care system
+
+00:34:53.389 --> 00:34:54.449 align:middle line:90%
+with such a proposal.
+
+00:34:54.449 --> 00:34:55.375 align:middle line:90%
+What happened?
+
+00:34:55.375 --> 00:34:57.500 align:middle line:84%
+Well, the guys who give
+the $1,000 shots are called
+
+00:34:57.500 --> 00:34:58.440 align:middle line:90%
+oncologists.
+
+00:34:58.440 --> 00:34:59.610 align:middle line:90%
+They're cancer doctors.
+
+00:34:59.610 --> 00:35:00.720 align:middle line:90%
+They lobbied.
+
+00:35:00.720 --> 00:35:02.670 align:middle line:84%
+They got to their
+congressmen and said, look,
+
+00:35:02.670 --> 00:35:05.030 align:middle line:84%
+we want to keep getting
+$75 for $1,000 shot.
+
+00:35:05.030 --> 00:35:08.410 align:middle line:84%
+We'll make up some bullshit
+reason why it's a bad idea.
+
+00:35:08.410 --> 00:35:10.420 align:middle line:84%
+And you'll advocate
+for us because we
+
+00:35:10.420 --> 00:35:11.630 align:middle line:90%
+contribute to your campaigns.
+
+00:35:11.630 --> 00:35:13.380 align:middle line:84%
+And they did, and the
+proposal was killed.
+
+00:35:13.380 --> 00:35:17.090 align:middle line:84%
+We're still paying
+this broken way, OK?
+
+00:35:17.090 --> 00:35:20.330 align:middle line:84%
+That's the difficulty
+that the status quo bias.
+
+00:35:20.330 --> 00:35:22.390 align:middle line:84%
+So while status quo
+bias in some sense
+
+00:35:22.390 --> 00:35:24.580 align:middle line:84%
+was my friend, as a fan
+of the Affordable Care Act
+
+00:35:24.580 --> 00:35:27.010 align:middle line:84%
+and preserving the
+Affordable Care Act,
+
+00:35:27.010 --> 00:35:29.680 align:middle line:84%
+as someone who wants to
+ultimately rationally regulate
+
+00:35:29.680 --> 00:35:31.190 align:middle line:84%
+health care prices,
+it's an enemy.
+
+00:35:31.190 --> 00:35:33.070 align:middle line:90%
+It makes it hard to go forward.
+
+00:35:33.070 --> 00:35:34.970 align:middle line:90%
+So what do you do?
+
+00:35:34.970 --> 00:35:40.160 align:middle line:84%
+Well, it's very hard, and I
+don't really know the answer.
+
+00:35:40.160 --> 00:35:43.160 align:middle line:84%
+This is really, in some sense,
+the struggle of your generation.
+
+00:35:43.160 --> 00:35:44.210 align:middle line:90%
+Let me be clear.
+
+00:35:44.210 --> 00:35:46.990 align:middle line:90%
+This 18% number we can afford.
+
+00:35:46.990 --> 00:35:49.720 align:middle line:84%
+We can afford to spend 18%
+on health care in the US.
+
+00:35:49.720 --> 00:35:53.450 align:middle line:84%
+The projections by the end of
+the century, this number is 40%.
+
+00:35:53.450 --> 00:35:55.330 align:middle line:90%
+We cannot afford that.
+
+00:35:55.330 --> 00:35:57.100 align:middle line:90%
+Something has to give.
+
+00:35:57.100 --> 00:35:58.880 align:middle line:84%
+We are going to
+have to take steps.
+
+00:35:58.880 --> 00:36:00.760 align:middle line:84%
+The burden on-- I like
+to say there's only
+
+00:36:00.760 --> 00:36:02.130 align:middle line:84%
+two things in the world
+that really matter
+
+00:36:02.130 --> 00:36:04.530 align:middle line:84%
+for the long run, which is
+global warming and health care
+
+00:36:04.530 --> 00:36:07.110 align:middle line:84%
+costs because either
+way you're underwater.
+
+00:36:07.110 --> 00:36:10.770 align:middle line:84%
+We cannot, as a nation, afford
+to spend 40% of our health care
+
+00:36:10.770 --> 00:36:11.680 align:middle line:90%
+spending--
+
+00:36:11.680 --> 00:36:13.720 align:middle line:90%
+40% of our GDP on health care.
+
+00:36:13.720 --> 00:36:15.630 align:middle line:84%
+Something's going
+to have to give.
+
+00:36:15.630 --> 00:36:17.740 align:middle line:90%
+So how do you do this?
+
+00:36:17.740 --> 00:36:20.740 align:middle line:84%
+Well, the first
+step, the first ba--
+
+00:36:20.740 --> 00:36:22.830 align:middle line:84%
+the first victory
+has already been
+
+00:36:22.830 --> 00:36:26.610 align:middle line:84%
+struck, which is that
+the place where people
+
+00:36:26.610 --> 00:36:30.460 align:middle line:84%
+are most interested in
+regulating prices in drugs,
+
+00:36:30.460 --> 00:36:31.705 align:middle line:90%
+pharmaceutical sector.
+
+00:36:31.705 --> 00:36:34.080 align:middle line:84%
+Why are they most interested
+in regulating pharmaceutical
+
+00:36:34.080 --> 00:36:35.020 align:middle line:90%
+prices?
+
+00:36:35.020 --> 00:36:37.160 align:middle line:84%
+Well, the theory
+most people give
+
+00:36:37.160 --> 00:36:39.660 align:middle line:84%
+is because they're the most
+transparent prices in the health
+
+00:36:39.660 --> 00:36:40.390 align:middle line:90%
+care sector.
+
+00:36:40.390 --> 00:36:41.440 align:middle line:84%
+You don't know--
+when you get surgery,
+
+00:36:41.440 --> 00:36:42.600 align:middle line:84%
+you have no idea
+what the doctors get
+
+00:36:42.600 --> 00:36:43.360 align:middle line:90%
+and what the hospitals get.
+
+00:36:43.360 --> 00:36:45.485 align:middle line:84%
+When you buy a drug, you
+see the price of the drug.
+
+00:36:45.485 --> 00:36:47.880 align:middle line:84%
+So that transparency in
+the enormous high prices
+
+00:36:47.880 --> 00:36:51.850 align:middle line:84%
+make people upset, and
+that's why they come at it.
+
+00:36:51.850 --> 00:36:53.310 align:middle line:90%
+I have another theory.
+
+00:36:53.310 --> 00:36:55.770 align:middle line:84%
+My theory is that people are
+mad at the drug companies
+
+00:36:55.770 --> 00:36:56.830 align:middle line:90%
+because their ads.
+
+00:36:56.830 --> 00:36:59.170 align:middle line:84%
+Now, you kids are a little
+bit younger than my kids
+
+00:36:59.170 --> 00:37:00.790 align:middle line:90%
+but grew up in a similar era.
+
+00:37:00.790 --> 00:37:04.318 align:middle line:84%
+Did you ever ask your parents
+as my kids did, what's viagra?
+
+00:37:04.318 --> 00:37:06.610 align:middle line:84%
+And why is that guy throwing
+that ball through the tire
+
+00:37:06.610 --> 00:37:09.230 align:middle line:90%
+over and over again, OK?
+
+00:37:09.230 --> 00:37:10.010 align:middle line:90%
+I got pissed.
+
+00:37:10.010 --> 00:37:12.160 align:middle line:84%
+I was like, why are they
+putting this stuff on TV?
+
+00:37:12.160 --> 00:37:13.940 align:middle line:90%
+Indeed, I have a friend--
+
+00:37:13.940 --> 00:37:14.840 align:middle line:90%
+true story.
+
+00:37:14.840 --> 00:37:17.085 align:middle line:84%
+He's a pediatrician in
+Lexington, where I live.
+
+00:37:17.085 --> 00:37:19.460 align:middle line:84%
+And he said a nine-year-old
+come into his office and say,
+
+00:37:19.460 --> 00:37:21.263 align:middle line:84%
+I'd like to talk to
+you about Cialis,
+
+00:37:21.263 --> 00:37:23.930 align:middle line:84%
+which is an erectile dysfunction
+drug, for those who don't know.
+
+00:37:23.930 --> 00:37:25.772 align:middle line:90%
+And the pediatrician said, why?
+
+00:37:25.772 --> 00:37:27.230 align:middle line:84%
+And he said, well,
+it's said on TV.
+
+00:37:27.230 --> 00:37:28.605 align:middle line:84%
+Talk to your doctor
+about Cialis.
+
+00:37:28.605 --> 00:37:29.650 align:middle line:90%
+[LAUGHTER]
+
+00:37:29.650 --> 00:37:30.160 align:middle line:90%
+OK?
+
+00:37:30.160 --> 00:37:32.180 align:middle line:84%
+I think people are mad
+at the drug companies.
+
+00:37:32.180 --> 00:37:33.350 align:middle line:90%
+The prices are high.
+
+00:37:33.350 --> 00:37:36.530 align:middle line:84%
+And so, in the recently passed
+Inflation Reduction Act,
+
+00:37:36.530 --> 00:37:38.540 align:middle line:84%
+for the first time in
+our nation's history,
+
+00:37:38.540 --> 00:37:41.980 align:middle line:84%
+we came in and regulated drug
+prices on a very small set--
+
+00:37:41.980 --> 00:37:44.420 align:middle line:84%
+10 drugs, 10 of the
+thousands we take.
+
+00:37:44.420 --> 00:37:47.090 align:middle line:84%
+It was an incremental step,
+but it was a step forward.
+
+00:37:47.090 --> 00:37:50.540 align:middle line:84%
+So maybe that's a good sign that
+we can move forward to this.
+
+00:37:50.540 --> 00:37:53.170 align:middle line:84%
+By the way, editorializing,
+many economists
+
+00:37:53.170 --> 00:37:56.600 align:middle line:84%
+would not agree with my
+position on this, OK?
+
+00:37:56.600 --> 00:37:58.530 align:middle line:84%
+But I think that
+that's a step forward.
+
+00:37:58.530 --> 00:38:02.100 align:middle line:84%
+Now, why would other
+economists not agree with me?
+
+00:38:02.100 --> 00:38:07.210 align:middle line:84%
+What is the best counterargument
+against regulating prices?
+
+00:38:07.210 --> 00:38:08.320 align:middle line:90%
+Well, there's two.
+
+00:38:08.320 --> 00:38:10.343 align:middle line:84%
+The first is the government
+will screw it up.
+
+00:38:10.343 --> 00:38:12.010 align:middle line:84%
+And that's an absolutely
+valid argument.
+
+00:38:12.010 --> 00:38:14.580 align:middle line:84%
+Remember, we talked about
+monopoly price regulation.
+
+00:38:14.580 --> 00:38:16.440 align:middle line:84%
+If the government
+set the price too low
+
+00:38:16.440 --> 00:38:18.750 align:middle line:84%
+it was worse than not
+regulating it at all.
+
+00:38:18.750 --> 00:38:22.430 align:middle line:90%
+Totally valid point.
+
+00:38:22.430 --> 00:38:24.130 align:middle line:90%
+We can debate that all day.
+
+00:38:24.130 --> 00:38:26.020 align:middle line:84%
+There's a second point,
+which is less valid,
+
+00:38:26.020 --> 00:38:28.300 align:middle line:84%
+which is it will
+kill innovation.
+
+00:38:28.300 --> 00:38:30.220 align:middle line:84%
+And here's how
+the argument goes.
+
+00:38:30.220 --> 00:38:33.280 align:middle line:84%
+The US has the highest
+drug prices in the world.
+
+00:38:33.280 --> 00:38:36.850 align:middle line:84%
+We also do the most
+drug R&D in the world.
+
+00:38:36.850 --> 00:38:39.360 align:middle line:84%
+Indeed, a huge share of
+all the R&D done in America
+
+00:38:39.360 --> 00:38:41.310 align:middle line:84%
+is pharmaceutical
+R&D. It's the largest
+
+00:38:41.310 --> 00:38:44.852 align:middle line:84%
+source of manufacturing R&D
+in America is pharmaceutical.
+
+00:38:44.852 --> 00:38:46.560 align:middle line:84%
+Where do they get the
+money from that R&D
+
+00:38:46.560 --> 00:38:49.410 align:middle line:84%
+from the excessive prices
+they get for their drugs?
+
+00:38:49.410 --> 00:38:53.540 align:middle line:84%
+So the argument was if
+we regulate drug prices,
+
+00:38:53.540 --> 00:38:56.040 align:middle line:84%
+pharmaceutical companies will
+no longer innovate and deliver
+
+00:38:56.040 --> 00:38:59.490 align:middle line:84%
+the incredible drugs that
+are amazing, miraculous, OK?
+
+00:38:59.490 --> 00:39:02.060 align:middle line:84%
+The drugs we have are
+miraculous now, OK?
+
+00:39:02.060 --> 00:39:04.220 align:middle line:84%
+Look no further than
+the COVID vaccine
+
+00:39:04.220 --> 00:39:08.600 align:middle line:84%
+to see the miracle that we
+get from drug development.
+
+00:39:08.600 --> 00:39:12.780 align:middle line:84%
+That argument is,
+in theory right,
+
+00:39:12.780 --> 00:39:15.020 align:middle line:90%
+in practice very misleading.
+
+00:39:15.020 --> 00:39:16.260 align:middle line:90%
+And why is that?
+
+00:39:16.260 --> 00:39:18.560 align:middle line:84%
+And once again, I want to
+think about how we apply
+
+00:39:18.560 --> 00:39:19.410 align:middle line:90%
+what we learn in this class.
+
+00:39:19.410 --> 00:39:20.118 align:middle line:90%
+Think about that.
+
+00:39:20.118 --> 00:39:23.550 align:middle line:84%
+So you can see the argument,
+which is monopoly profits.
+
+00:39:23.550 --> 00:39:26.370 align:middle line:84%
+The rents monopolists earn
+have a different effect
+
+00:39:26.370 --> 00:39:28.260 align:middle line:84%
+because remember I showed
+you an externality.
+
+00:39:28.260 --> 00:39:31.260 align:middle line:90%
+We underinvest in R&D, right?
+
+00:39:31.260 --> 00:39:32.250 align:middle line:90%
+We underinvest in R&D.
+
+00:39:32.250 --> 00:39:35.600 align:middle line:84%
+So it's a totally economic
+legitimate argument
+
+00:39:35.600 --> 00:39:40.370 align:middle line:84%
+that the costs of the distortion
+from monopolists making
+
+00:39:40.370 --> 00:39:44.510 align:middle line:84%
+too much money is worth it
+because we subsidize R&D. That's
+
+00:39:44.510 --> 00:39:45.520 align:middle line:90%
+a positive externality.
+
+00:39:45.520 --> 00:39:46.850 align:middle line:90%
+The externalities could cancel.
+
+00:39:46.850 --> 00:39:48.320 align:middle line:84%
+The market failure
+of monopolists
+
+00:39:48.320 --> 00:39:50.480 align:middle line:84%
+getting too much money
+could be canceled
+
+00:39:50.480 --> 00:39:55.630 align:middle line:84%
+by the positive externality of
+producing more R&D. People, see?
+
+00:39:55.630 --> 00:39:58.710 align:middle line:84%
+So that's just a classic
+externalities argument.
+
+00:39:58.710 --> 00:40:02.890 align:middle line:84%
+What it misses is R&D
+consists of two parts.
+
+00:40:02.890 --> 00:40:07.080 align:middle line:84%
+The basic science and
+applying the science.
+
+00:40:07.080 --> 00:40:09.930 align:middle line:84%
+And in fact, the
+basic science is not
+
+00:40:09.930 --> 00:40:11.560 align:middle line:90%
+paid for by the drug companies.
+
+00:40:11.560 --> 00:40:13.410 align:middle line:90%
+It's paid for by the government.
+
+00:40:13.410 --> 00:40:16.350 align:middle line:84%
+And it turns out the
+rate of return innovation
+
+00:40:16.350 --> 00:40:19.650 align:middle line:84%
+to basic science
+is incredibly high.
+
+00:40:19.650 --> 00:40:23.100 align:middle line:84%
+So here's a super cool empirical
+study done here at MIT.
+
+00:40:23.100 --> 00:40:25.980 align:middle line:84%
+Give you an example of the kind
+of empirical work economists do.
+
+00:40:25.980 --> 00:40:31.265 align:middle line:84%
+They looked at NIH grants that
+got funded and get funded,
+
+00:40:31.265 --> 00:40:33.640 align:middle line:84%
+that were very similar, got
+funded and didn't get funded.
+
+00:40:33.640 --> 00:40:35.740 align:middle line:84%
+And they followed on
+and found what happened.
+
+00:40:35.740 --> 00:40:38.070 align:middle line:84%
+And what they found is
+that NIH funding, funding
+
+00:40:38.070 --> 00:40:40.420 align:middle line:84%
+from the National Institute
+of Health for basic science,
+
+00:40:40.420 --> 00:40:43.170 align:middle line:84%
+is incredibly productive
+in causing innovation.
+
+00:40:43.170 --> 00:40:47.370 align:middle line:84%
+And by their estimates, if
+we regulated drug prices
+
+00:40:47.370 --> 00:40:49.530 align:middle line:84%
+and took that money and
+gave it to the government
+
+00:40:49.530 --> 00:40:52.240 align:middle line:84%
+to fund basic science,
+we'd be way better off.
+
+00:40:52.240 --> 00:40:55.770 align:middle line:84%
+In other words, the notion
+that you in some sense
+
+00:40:55.770 --> 00:41:00.030 align:middle line:84%
+have to give monopoly profits
+to fund R&D is not right.
+
+00:41:00.030 --> 00:41:01.688 align:middle line:84%
+You can fund R&D
+with public dollars,
+
+00:41:01.688 --> 00:41:03.230 align:middle line:84%
+and you raise a lot
+of public dollars
+
+00:41:03.230 --> 00:41:04.585 align:middle line:90%
+by regulating those drug prices.
+
+00:41:04.585 --> 00:41:05.960 align:middle line:84%
+This is an argument--
+if you want
+
+00:41:05.960 --> 00:41:08.335 align:middle line:84%
+to see this fleshed out much
+more in my book Jumpstarting
+
+00:41:08.335 --> 00:41:10.490 align:middle line:84%
+America with Simon
+Johnson, we talk
+
+00:41:10.490 --> 00:41:15.530 align:middle line:84%
+about how public R&D is an
+incredibly important part
+
+00:41:15.530 --> 00:41:17.510 align:middle line:90%
+of the American growth story.
+
+00:41:17.510 --> 00:41:20.430 align:middle line:84%
+And these are places
+where it could play out.
+
+00:41:20.430 --> 00:41:25.220 align:middle line:84%
+So that is a very rapid overview
+of the US health care system.
+
+00:41:25.220 --> 00:41:28.370 align:middle line:84%
+If you want to learn more,
+there's lots of resources.
+
+00:41:28.370 --> 00:41:30.870 align:middle line:84%
+You want to learn about the
+ACA, you can read my comic book.
+
+00:41:30.870 --> 00:41:32.940 align:middle line:84%
+If you want to learn
+more about health care,
+
+00:41:32.940 --> 00:41:34.520 align:middle line:90%
+you can take my class, 1441.
+
+00:41:34.520 --> 00:41:36.753 align:middle line:84%
+I spend about four
+lectures on this topic.
+
+00:41:36.753 --> 00:41:39.420 align:middle line:84%
+We don't currently have a health
+economics class, unfortunately,
+
+00:41:39.420 --> 00:41:40.490 align:middle line:90%
+at MIT.
+
+00:41:40.490 --> 00:41:41.840 align:middle line:90%
+We may have one eventually.
+
+00:41:41.840 --> 00:41:44.340 align:middle line:84%
+But there's lots of resources
+you can look at to learn more.
+
+00:41:44.340 --> 00:41:46.440 align:middle line:84%
+And this, as I said,
+is the key public--
+
+00:41:46.440 --> 00:41:49.340 align:middle line:84%
+this and global climate change
+are the two key public policy
+
+00:41:49.340 --> 00:41:51.730 align:middle line:84%
+issues facing your
+generation going forward.
+
+00:41:51.730 --> 00:41:52.790 align:middle line:90%
+OK.
+
+00:41:52.790 --> 00:41:53.510 align:middle line:90%
+Stop there.
+
+00:41:53.510 --> 00:41:54.170 align:middle line:90%
+New material.
+
+00:41:54.170 --> 00:41:55.220 align:middle line:90%
+Here's the good news.
+
+00:41:55.220 --> 00:41:57.130 align:middle line:84%
+OK-- hate to say
+it now-- nothing
+
+00:41:57.130 --> 00:41:58.990 align:middle line:84%
+I taught you today
+is on the exam, OK?
+
+00:41:58.990 --> 00:42:03.140 align:middle line:84%
+This is all for
+"fun," in quotes, OK?
+
+00:42:03.140 --> 00:42:06.850 align:middle line:84%
+So I hope you enjoyed learning
+that for pure learning's sake.
+
+00:42:06.850 --> 00:42:12.550 align:middle line:84%
+OK, last thing I want to
+say, which is what I hope you
+
+00:42:12.550 --> 00:42:14.560 align:middle line:90%
+got out of this course.
+
+00:42:14.560 --> 00:42:16.210 align:middle line:84%
+What I hope you got
+out of this course
+
+00:42:16.210 --> 00:42:18.320 align:middle line:84%
+was learning how to
+think like an economist.
+
+00:42:18.320 --> 00:42:21.110 align:middle line:84%
+I hope I inspired you
+to take more economics.
+
+00:42:21.110 --> 00:42:22.040 align:middle line:90%
+That's awesome.
+
+00:42:22.040 --> 00:42:26.330 align:middle line:84%
+Even if I didn't, I hope that
+you will take from this course
+
+00:42:26.330 --> 00:42:28.510 align:middle line:84%
+the ability to think like
+an economist, the ability
+
+00:42:28.510 --> 00:42:31.485 align:middle line:84%
+to think critically about
+the important problems
+
+00:42:31.485 --> 00:42:33.860 align:middle line:84%
+and to recognize that everything
+has an opportunity cost.
+
+00:42:33.860 --> 00:42:34.985 align:middle line:90%
+Everything has a trade-off.
+
+00:42:34.985 --> 00:42:37.130 align:middle line:90%
+Nothing is easy, OK?
+
+00:42:37.130 --> 00:42:38.810 align:middle line:90%
+Everything requires thought.
+
+00:42:38.810 --> 00:42:40.420 align:middle line:84%
+Everything requires
+some subtlety
+
+00:42:40.420 --> 00:42:42.320 align:middle line:90%
+in trying to figure it out, OK?
+
+00:42:42.320 --> 00:42:44.952 align:middle line:84%
+And we've given you the
+tools to do that, OK?
+
+00:42:44.952 --> 00:42:46.660 align:middle line:84%
+We've given you the
+tools to always think
+
+00:42:46.660 --> 00:42:48.250 align:middle line:84%
+about the marginal cost
+and marginal benefits
+
+00:42:48.250 --> 00:42:49.310 align:middle line:90%
+of different decisions.
+
+00:42:49.310 --> 00:42:51.768 align:middle line:84%
+We've given you the tools to
+think about where markets work
+
+00:42:51.768 --> 00:42:54.710 align:middle line:84%
+and where they don't, and to use
+those tools in everyday life.
+
+00:42:54.710 --> 00:42:57.010 align:middle line:84%
+And the best way I think we
+can do this is with a joke.
+
+00:42:57.010 --> 00:42:58.892 align:middle line:84%
+And the joke--
+which quite frankly,
+
+00:42:58.892 --> 00:43:01.100 align:middle line:84%
+could be told about engineering
+as well as economics,
+
+00:43:01.100 --> 00:43:04.750 align:middle line:84%
+but I like economics-- is
+about the priest, the doctor,
+
+00:43:04.750 --> 00:43:06.640 align:middle line:84%
+and the economist
+who go golfing.
+
+00:43:06.640 --> 00:43:08.703 align:middle line:84%
+They go golfing, and they
+get on the golf course.
+
+00:43:08.703 --> 00:43:10.120 align:middle line:84%
+And they're behind
+one guy golfing
+
+00:43:10.120 --> 00:43:11.660 align:middle line:90%
+alone, which is already unusual.
+
+00:43:11.660 --> 00:43:13.610 align:middle line:84%
+What's more unusual
+is he's awful.
+
+00:43:13.610 --> 00:43:15.363 align:middle line:84%
+He takes about 30
+shots per hole.
+
+00:43:15.363 --> 00:43:16.780 align:middle line:84%
+And what's even
+more unusual is he
+
+00:43:16.780 --> 00:43:18.655 align:middle line:84%
+won't let the people
+behind him play through.
+
+00:43:18.655 --> 00:43:20.920 align:middle line:84%
+Good golfers are
+supposed to-- if you're
+
+00:43:20.920 --> 00:43:22.040 align:middle line:84%
+much worse than the
+people in front of you,
+
+00:43:22.040 --> 00:43:23.270 align:middle line:84%
+you're suppose to let the
+people behind you play through.
+
+00:43:23.270 --> 00:43:24.200 align:middle line:90%
+He wouldn't let them.
+
+00:43:24.200 --> 00:43:26.117 align:middle line:84%
+So after nine holes, the
+queue behind this guy
+
+00:43:26.117 --> 00:43:27.530 align:middle line:90%
+is like 100 people.
+
+00:43:27.530 --> 00:43:29.300 align:middle line:84%
+These guys are so
+pissed they just quit.
+
+00:43:29.300 --> 00:43:30.290 align:middle line:90%
+They go back to the clubhouse.
+
+00:43:30.290 --> 00:43:30.860 align:middle line:90%
+They're so mad.
+
+00:43:30.860 --> 00:43:32.570 align:middle line:84%
+They're pounding their
+fists like, what an asshole.
+
+00:43:32.570 --> 00:43:33.830 align:middle line:84%
+Why did he not let
+us play through?
+
+00:43:33.830 --> 00:43:35.330 align:middle line:84%
+Someone comes up
+to him and says,
+
+00:43:35.330 --> 00:43:36.860 align:middle line:84%
+you must be new
+at the club here.
+
+00:43:36.860 --> 00:43:38.000 align:middle line:90%
+And they said, yes, we are.
+
+00:43:38.000 --> 00:43:39.010 align:middle line:84%
+And they said, well,
+I can tell you're
+
+00:43:39.010 --> 00:43:40.660 align:middle line:84%
+new because if you weren't
+new, you'd know the guy who's
+
+00:43:40.660 --> 00:43:42.430 align:middle line:90%
+playing ahead of you was blind.
+
+00:43:42.430 --> 00:43:44.590 align:middle line:84%
+And actually, it's
+pretty amazing he can get
+
+00:43:44.590 --> 00:43:46.040 align:middle line:90%
+the ball in the hole at all.
+
+00:43:46.040 --> 00:43:49.625 align:middle line:84%
+And you should be
+pretty upset at yourself
+
+00:43:49.625 --> 00:43:51.250 align:middle line:84%
+that you would
+criticize this guy who's
+
+00:43:51.250 --> 00:43:53.180 align:middle line:84%
+actually a pretty amazing
+golfer, given that he's blind.
+
+00:43:53.180 --> 00:43:55.013 align:middle line:84%
+He walks away, and
+there's a hushed silence.
+
+00:43:55.013 --> 00:43:57.887 align:middle line:84%
+And the doctor goes
+like, I feel terrible.
+
+00:43:57.887 --> 00:44:00.470 align:middle line:84%
+I can't believe-- I'm someone
+who's supposed to heal the sick.
+
+00:44:00.470 --> 00:44:03.260 align:middle line:84%
+And here I am
+insulting the sick.
+
+00:44:03.260 --> 00:44:06.110 align:middle line:84%
+I'm going to dedicate a wing
+of my hospital to the blind.
+
+00:44:06.110 --> 00:44:08.143 align:middle line:84%
+And the priest goes,
+you feel terrible?
+
+00:44:08.143 --> 00:44:08.810 align:middle line:90%
+I feel terrible.
+
+00:44:08.810 --> 00:44:11.448 align:middle line:84%
+I'm supposed to be giving
+comfort to the ill and the sick,
+
+00:44:11.448 --> 00:44:12.740 align:middle line:90%
+and here I'm insulting the man?
+
+00:44:12.740 --> 00:44:14.540 align:middle line:84%
+I'm going to have a free
+soup kitchen for the blind.
+
+00:44:14.540 --> 00:44:15.820 align:middle line:84%
+And they go to the
+economist, and the economist
+
+00:44:15.820 --> 00:44:18.405 align:middle line:84%
+says, well, if he's blind,
+why doesn't he golf at night?
+
+00:44:18.405 --> 00:44:20.590 align:middle line:90%
+[LAUGHTER]
+
+00:44:20.590 --> 00:44:23.860 align:middle line:84%
+Which points out that
+the role of economists
+
+00:44:23.860 --> 00:44:27.040 align:middle line:84%
+is to be a pain
+in the ass, OK, is
+
+00:44:27.040 --> 00:44:29.410 align:middle line:84%
+to actually ask the
+difficult questions,
+
+00:44:29.410 --> 00:44:32.290 align:middle line:84%
+point out the
+challenges, and to really
+
+00:44:32.290 --> 00:44:33.670 align:middle line:84%
+think through the
+trade-offs that
+
+00:44:33.670 --> 00:44:35.678 align:middle line:84%
+are inherent in every
+decision we make in life.
+
+00:44:35.678 --> 00:44:37.220 align:middle line:84%
+And I hope you'll
+take that with you.
+
+00:44:37.220 --> 00:44:39.303 align:middle line:84%
+I hope it will inspire you
+to take more economics.
+
+00:44:39.303 --> 00:44:41.590 align:middle line:84%
+And thank you very much
+for coming to class.
+
+00:44:41.590 --> 00:44:44.640 align:middle line:90%
+[APPLAUSE]
+
+00:44:44.640 --> 00:44:48.000 align:middle line:90%

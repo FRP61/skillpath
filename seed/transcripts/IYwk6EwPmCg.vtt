@@ -1,0 +1,3869 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.420 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.420 --> 00:00:04.840 align:middle line:90%
+[RUSTLING]
+
+00:00:04.840 --> 00:00:07.260 align:middle line:90%
+[CLICKING]
+
+00:00:07.260 --> 00:00:11.225 align:middle line:90%
+
+
+00:00:11.225 --> 00:00:13.100 align:middle line:84%
+PROFESSOR: So today,
+we're going to continue,
+
+00:00:13.100 --> 00:00:15.300 align:middle line:90%
+once again, the roadmap.
+
+00:00:15.300 --> 00:00:17.280 align:middle line:90%
+We talked about consumer theory.
+
+00:00:17.280 --> 00:00:19.200 align:middle line:84%
+Then we started talking
+about producer theory.
+
+00:00:19.200 --> 00:00:22.130 align:middle line:84%
+And we got to the point where we
+realized the one place producer
+
+00:00:22.130 --> 00:00:24.560 align:middle line:84%
+theory is harder than
+consumer theory is you're not
+
+00:00:24.560 --> 00:00:26.130 align:middle line:90%
+given a budget constraint.
+
+00:00:26.130 --> 00:00:27.630 align:middle line:84%
+You're not told
+how much you have.
+
+00:00:27.630 --> 00:00:29.130 align:middle line:84%
+You get to choose
+how much you have.
+
+00:00:29.130 --> 00:00:31.130 align:middle line:84%
+You get to choose
+how much to produce.
+
+00:00:31.130 --> 00:00:35.310 align:middle line:84%
+And we know for any quantity
+the way you'll produce it.
+
+00:00:35.310 --> 00:00:37.340 align:middle line:84%
+We know the efficient
+combination of inputs
+
+00:00:37.340 --> 00:00:38.340 align:middle line:90%
+to produce any quantity.
+
+00:00:38.340 --> 00:00:39.870 align:middle line:90%
+We developed that last time.
+
+00:00:39.870 --> 00:00:41.360 align:middle line:84%
+What we don't know
+is, how do you
+
+00:00:41.360 --> 00:00:43.020 align:middle line:90%
+choose what quantity to produce?
+
+00:00:43.020 --> 00:00:45.645 align:middle line:84%
+And to get that, we're going to
+add a third-- instead of having
+
+00:00:45.645 --> 00:00:47.187 align:middle line:84%
+two equations and
+two unknowns, we're
+
+00:00:47.187 --> 00:00:48.960 align:middle line:84%
+going to add a third
+element to the model.
+
+00:00:48.960 --> 00:00:52.520 align:middle line:84%
+And the element we're going
+to add is market structure.
+
+00:00:52.520 --> 00:00:57.350 align:middle line:84%
+We're going to add an element of
+how firms compete in the market,
+
+00:00:57.350 --> 00:00:58.170 align:middle line:90%
+OK?
+
+00:00:58.170 --> 00:01:00.310 align:middle line:84%
+And essentially,
+that is where we're
+
+00:01:00.310 --> 00:01:03.400 align:middle line:84%
+going to go for the
+next several lectures is
+
+00:01:03.400 --> 00:01:07.000 align:middle line:84%
+to think about the structure
+of the market itself
+
+00:01:07.000 --> 00:01:10.390 align:middle line:84%
+and how that feeds back
+into firms' decisions
+
+00:01:10.390 --> 00:01:12.550 align:middle line:90%
+on how much to produce.
+
+00:01:12.550 --> 00:01:15.760 align:middle line:84%
+And so that's kind of
+where we're going today
+
+00:01:15.760 --> 00:01:19.300 align:middle line:84%
+is to ask, how do
+we take the market,
+
+00:01:19.300 --> 00:01:22.090 align:middle line:84%
+impose it on the
+firm's decisions
+
+00:01:22.090 --> 00:01:24.200 align:middle line:84%
+from last time on that
+long run expansion path
+
+00:01:24.200 --> 00:01:26.950 align:middle line:84%
+we developed last time to
+determine how much they actually
+
+00:01:26.950 --> 00:01:28.030 align:middle line:90%
+produce?
+
+00:01:28.030 --> 00:01:31.150 align:middle line:84%
+We're going to start with
+a particular assumption.
+
+00:01:31.150 --> 00:01:33.400 align:middle line:84%
+We're going to start by
+talking about short run profit
+
+00:01:33.400 --> 00:01:36.580 align:middle line:90%
+maximization.
+
+00:01:36.580 --> 00:01:40.060 align:middle line:84%
+And we're going to start
+in the particular example
+
+00:01:40.060 --> 00:01:43.530 align:middle line:84%
+of a market that features
+perfect competition.
+
+00:01:43.530 --> 00:01:47.410 align:middle line:90%
+
+
+00:01:47.410 --> 00:01:49.700 align:middle line:84%
+I'll define this more
+technically in a minute.
+
+00:01:49.700 --> 00:01:52.570 align:middle line:84%
+But basically,
+stepping back, it's
+
+00:01:52.570 --> 00:01:56.200 align:middle line:84%
+going to turn out the firm's
+decisions on how much to produce
+
+00:01:56.200 --> 00:01:59.530 align:middle line:84%
+is going to depend on the
+kind of market they face.
+
+00:01:59.530 --> 00:02:01.480 align:middle line:84%
+And there's different
+types of markets.
+
+00:02:01.480 --> 00:02:05.160 align:middle line:84%
+One extreme that we'll focus
+on for much of this class
+
+00:02:05.160 --> 00:02:07.380 align:middle line:84%
+is the extreme of
+perfect competition--
+
+00:02:07.380 --> 00:02:12.720 align:middle line:84%
+basically, many firms competing
+to produce identical goods.
+
+00:02:12.720 --> 00:02:15.690 align:middle line:84%
+The other extreme
+would be monopoly--
+
+00:02:15.690 --> 00:02:19.050 align:middle line:90%
+one firm that produces the good.
+
+00:02:19.050 --> 00:02:21.712 align:middle line:84%
+And then there's a whole
+host of examples in between.
+
+00:02:21.712 --> 00:02:23.920 align:middle line:84%
+Indeed, in between is my
+favorite word in economics--
+
+00:02:23.920 --> 00:02:26.640 align:middle line:84%
+oligopoly-- just a
+great-sounding word.
+
+00:02:26.640 --> 00:02:29.220 align:middle line:84%
+Oligopoly is really
+the way markets
+
+00:02:29.220 --> 00:02:32.470 align:middle line:84%
+almost all look, which is a
+number of firms competing,
+
+00:02:32.470 --> 00:02:33.930 align:middle line:90%
+but not too many.
+
+00:02:33.930 --> 00:02:35.490 align:middle line:84%
+So it says we have
+one extreme where
+
+00:02:35.490 --> 00:02:37.660 align:middle line:84%
+there's a huge numbers
+of firms competing.
+
+00:02:37.660 --> 00:02:39.220 align:middle line:90%
+That's perfect competition.
+
+00:02:39.220 --> 00:02:41.830 align:middle line:84%
+The other extreme is just
+one firm in the market.
+
+00:02:41.830 --> 00:02:43.120 align:middle line:90%
+That's monopoly.
+
+00:02:43.120 --> 00:02:45.460 align:middle line:84%
+And in between,
+we have oligopoly,
+
+00:02:45.460 --> 00:02:47.020 align:middle line:90%
+which is most industries.
+
+00:02:47.020 --> 00:02:48.280 align:middle line:90%
+Think of the auto industry.
+
+00:02:48.280 --> 00:02:49.697 align:middle line:84%
+There's more than
+one car company,
+
+00:02:49.697 --> 00:02:51.550 align:middle line:84%
+but there aren't
+1,000 car companies.
+
+00:02:51.550 --> 00:02:54.270 align:middle line:84%
+Think about most
+of the industries
+
+00:02:54.270 --> 00:02:57.750 align:middle line:84%
+that we feature in a
+modern developed economy
+
+00:02:57.750 --> 00:02:59.350 align:middle line:90%
+are oligopolistic.
+
+00:02:59.350 --> 00:03:02.112 align:middle line:84%
+And that'll be the
+third place we turn.
+
+00:03:02.112 --> 00:03:03.570 align:middle line:84%
+So we're going to
+start by thinking
+
+00:03:03.570 --> 00:03:05.170 align:middle line:90%
+about perfect competition.
+
+00:03:05.170 --> 00:03:06.700 align:middle line:90%
+Then we'll turn to monopoly.
+
+00:03:06.700 --> 00:03:09.340 align:middle line:84%
+Oh, as always, it's easiest
+to trace out the extremes.
+
+00:03:09.340 --> 00:03:11.680 align:middle line:84%
+Start with one extreme,
+which is perfect competition.
+
+00:03:11.680 --> 00:03:14.230 align:middle line:84%
+We'll then shift to the other
+extreme, which is monopoly.
+
+00:03:14.230 --> 00:03:16.440 align:middle line:84%
+You'll then take your
+midterm, and then we'll
+
+00:03:16.440 --> 00:03:20.260 align:middle line:84%
+talk about the middle
+case, which is oligopoly.
+
+00:03:20.260 --> 00:03:24.240 align:middle line:84%
+So let's talk about
+what are the assumptions
+
+00:03:24.240 --> 00:03:27.060 align:middle line:90%
+of perfect competition?
+
+00:03:27.060 --> 00:03:32.370 align:middle line:84%
+What are the assumptions that
+underlie perfect competition?
+
+00:03:32.370 --> 00:03:39.240 align:middle line:84%
+Basically, the key--
+the technical definition
+
+00:03:39.240 --> 00:03:41.910 align:middle line:84%
+of a perfectly
+competitive market--
+
+00:03:41.910 --> 00:03:51.030 align:middle line:84%
+is one where all firms are
+price-takers, price-takers.
+
+00:03:51.030 --> 00:03:54.650 align:middle line:90%
+
+
+00:03:54.650 --> 00:03:56.600 align:middle line:90%
+What do I mean by that?
+
+00:03:56.600 --> 00:04:02.930 align:middle line:84%
+What I mean by that is that no
+action that any given firm does
+
+00:04:02.930 --> 00:04:05.990 align:middle line:84%
+can affect the
+price in the market.
+
+00:04:05.990 --> 00:04:09.410 align:middle line:84%
+Any given firm is sufficiently
+small relative to the market
+
+00:04:09.410 --> 00:04:11.600 align:middle line:84%
+that no action on
+the individual firm
+
+00:04:11.600 --> 00:04:14.690 align:middle line:90%
+takes affects the market price.
+
+00:04:14.690 --> 00:04:17.959 align:middle line:90%
+Well, when would this be true?
+
+00:04:17.959 --> 00:04:22.100 align:middle line:84%
+This would be true in
+the case where when
+
+00:04:22.100 --> 00:04:30.330 align:middle line:84%
+demand for a firm's output
+is perfectly elastic.
+
+00:04:30.330 --> 00:04:32.970 align:middle line:84%
+Demand for a firm's output--
+not the market demand--
+
+00:04:32.970 --> 00:04:36.150 align:middle line:84%
+but demand for a given
+firm is perfectly elastic.
+
+00:04:36.150 --> 00:04:38.540 align:middle line:90%
+And we show that in Figure 7-1.
+
+00:04:38.540 --> 00:04:43.820 align:middle line:84%
+In Figure 7-1, here is a case--
+and notice the x-axis is little
+
+00:04:43.820 --> 00:04:47.160 align:middle line:84%
+q, not big Q. Little q is a
+firm, big Q is the market.
+
+00:04:47.160 --> 00:04:52.750 align:middle line:84%
+This is a firm-level diagram of
+the firm's production decision,
+
+00:04:52.750 --> 00:04:54.700 align:middle line:84%
+how much to produce
+at what price.
+
+00:04:54.700 --> 00:04:56.810 align:middle line:84%
+In a perfectly
+competitive market,
+
+00:04:56.810 --> 00:05:00.700 align:middle line:84%
+the firm faces a perfectly
+elastic demand at some price, p.
+
+00:05:00.700 --> 00:05:03.250 align:middle line:84%
+We'll talk about
+where p comes from.
+
+00:05:03.250 --> 00:05:05.988 align:middle line:84%
+But just by the
+end of the lecture,
+
+00:05:05.988 --> 00:05:07.280 align:middle line:90%
+you'll know where p comes from.
+
+00:05:07.280 --> 00:05:09.580 align:middle line:84%
+But now just say
+there's some price, p.
+
+00:05:09.580 --> 00:05:14.260 align:middle line:84%
+And at that price, demand
+is perfectly elastic.
+
+00:05:14.260 --> 00:05:17.290 align:middle line:90%
+As a result, supply--
+
+00:05:17.290 --> 00:05:21.650 align:middle line:84%
+shifts in supply have no
+impact on the price charts.
+
+00:05:21.650 --> 00:05:24.190 align:middle line:84%
+You always charge
+the same price.
+
+00:05:24.190 --> 00:05:29.090 align:middle line:84%
+So when does it make sense that
+demand be perfectly elastic?
+
+00:05:29.090 --> 00:05:31.160 align:middle line:84%
+What are the assumptions
+of perfect competition?
+
+00:05:31.160 --> 00:05:33.470 align:middle line:84%
+When does it make sense
+that firms are price-takers?
+
+00:05:33.470 --> 00:05:36.320 align:middle line:84%
+Well, we make three
+key assumptions.
+
+00:05:36.320 --> 00:05:39.043 align:middle line:90%
+The first is identical products.
+
+00:05:39.043 --> 00:05:44.290 align:middle line:90%
+
+
+00:05:44.290 --> 00:05:46.000 align:middle line:84%
+The first assumption
+is that firms
+
+00:05:46.000 --> 00:05:49.470 align:middle line:90%
+are selling identical products.
+
+00:05:49.470 --> 00:05:54.570 align:middle line:84%
+The second assumption
+is that there's full--
+
+00:05:54.570 --> 00:06:02.160 align:middle line:84%
+transparent, full
+knowledge of prices.
+
+00:06:02.160 --> 00:06:07.290 align:middle line:84%
+That is, every consumer
+knows every firm's price.
+
+00:06:07.290 --> 00:06:10.290 align:middle line:84%
+Identical products,
+every consumer
+
+00:06:10.290 --> 00:06:15.400 align:middle line:84%
+knows every firm's price, and
+finally, no transaction costs--
+
+00:06:15.400 --> 00:06:24.120 align:middle line:84%
+the third assumption, no
+transaction costs meaning you
+
+00:06:24.120 --> 00:06:28.500 align:middle line:84%
+can easily shop at
+any firm you want.
+
+00:06:28.500 --> 00:06:30.232 align:middle line:90%
+The products are identical.
+
+00:06:30.232 --> 00:06:32.190 align:middle line:84%
+You know every firm's
+price, and you can easily
+
+00:06:32.190 --> 00:06:36.130 align:middle line:84%
+shop at as many
+firms as you want.
+
+00:06:36.130 --> 00:06:39.600 align:middle line:84%
+Now this is obviously untrue
+for any market in the world.
+
+00:06:39.600 --> 00:06:42.970 align:middle line:84%
+But once again, the extremes
+provide a useful example.
+
+00:06:42.970 --> 00:06:45.960 align:middle line:90%
+A close example would be eBay.
+
+00:06:45.960 --> 00:06:48.970 align:middle line:84%
+Think about eBay for
+a very common good,
+
+00:06:48.970 --> 00:06:51.610 align:middle line:84%
+buying a certain type
+of silicon chip on eBay,
+
+00:06:51.610 --> 00:06:54.780 align:middle line:84%
+or a certain type
+of kind of food,
+
+00:06:54.780 --> 00:06:58.870 align:middle line:84%
+or a certain type of a shirt
+of a certain size and style.
+
+00:06:58.870 --> 00:07:01.120 align:middle line:90%
+The products are identical.
+
+00:07:01.120 --> 00:07:04.013 align:middle line:84%
+The prices are all listed
+there, and it's easy to shop.
+
+00:07:04.013 --> 00:07:05.680 align:middle line:84%
+There's no trick,
+just look at the list.
+
+00:07:05.680 --> 00:07:07.270 align:middle line:90%
+There's no transaction costs.
+
+00:07:07.270 --> 00:07:11.562 align:middle line:84%
+So in theory, eBay
+fits these conditions.
+
+00:07:11.562 --> 00:07:12.520 align:middle line:90%
+In practice it doesn't.
+
+00:07:12.520 --> 00:07:14.400 align:middle line:90%
+And why is that?
+
+00:07:14.400 --> 00:07:16.060 align:middle line:90%
+How does eBay violate--
+
+00:07:16.060 --> 00:07:18.250 align:middle line:84%
+how does shop at eBay
+violate all these conditions?
+
+00:07:18.250 --> 00:07:20.670 align:middle line:84%
+What are some reasons
+why shopping on eBay
+
+00:07:20.670 --> 00:07:23.430 align:middle line:90%
+isn't perfectly competitive?
+
+00:07:23.430 --> 00:07:25.350 align:middle line:90%
+Yeah.
+
+00:07:25.350 --> 00:07:27.850 align:middle line:84%
+Yeah, basically, you don't
+really know the price.
+
+00:07:27.850 --> 00:07:31.380 align:middle line:84%
+Indeed, for many years,
+eBay would rank firms
+
+00:07:31.380 --> 00:07:34.560 align:middle line:84%
+by the price,
+excluding shipping.
+
+00:07:34.560 --> 00:07:37.342 align:middle line:84%
+We call that a shrouded
+attribute in technical terms.
+
+00:07:37.342 --> 00:07:39.300 align:middle line:84%
+They would hide the cost
+of shipping so really,
+
+00:07:39.300 --> 00:07:41.220 align:middle line:84%
+you weren't really
+competing on prices.
+
+00:07:41.220 --> 00:07:42.005 align:middle line:90%
+What else?
+
+00:07:42.005 --> 00:07:46.730 align:middle line:90%
+
+
+00:07:46.730 --> 00:07:49.200 align:middle line:84%
+Well, it's hard to find truly
+identical products on eBay.
+
+00:07:49.200 --> 00:07:51.900 align:middle line:84%
+Every product is a
+little bit different.
+
+00:07:51.900 --> 00:07:54.090 align:middle line:84%
+So there's a lot-- and if
+products are different,
+
+00:07:54.090 --> 00:07:54.870 align:middle line:90%
+you have to look into it.
+
+00:07:54.870 --> 00:07:55.950 align:middle line:90%
+Suddenly that takes time.
+
+00:07:55.950 --> 00:07:57.450 align:middle line:90%
+That's a transaction cost.
+
+00:07:57.450 --> 00:08:00.290 align:middle line:84%
+So even eBay, which is the
+canonical example of perfectly
+
+00:08:00.290 --> 00:08:01.730 align:middle line:90%
+competitive market, isn't.
+
+00:08:01.730 --> 00:08:07.470 align:middle line:84%
+Probably my favorite example
+is if you go to a tourist site,
+
+00:08:07.470 --> 00:08:10.800 align:middle line:84%
+particularly in developing--
+in many countries,
+
+00:08:10.800 --> 00:08:14.000 align:middle line:84%
+there'll be lots of people
+selling the same shit
+
+00:08:14.000 --> 00:08:15.420 align:middle line:90%
+around the tourist site.
+
+00:08:15.420 --> 00:08:17.070 align:middle line:90%
+So think of the Eiffel Tower.
+
+00:08:17.070 --> 00:08:18.572 align:middle line:84%
+There are literally
+hundreds of guys
+
+00:08:18.572 --> 00:08:20.030 align:middle line:84%
+who have spread
+out blankets saying
+
+00:08:20.030 --> 00:08:24.570 align:middle line:84%
+the sales on the same damn
+little Eiffel Tower keychain.
+
+00:08:24.570 --> 00:08:28.025 align:middle line:84%
+Now there, I can easily see
+what people are charging.
+
+00:08:28.025 --> 00:08:29.400 align:middle line:84%
+They're right next
+to each other.
+
+00:08:29.400 --> 00:08:30.775 align:middle line:84%
+There's little
+transaction costs.
+
+00:08:30.775 --> 00:08:32.600 align:middle line:84%
+I can see it's the
+same damn keychain
+
+00:08:32.600 --> 00:08:35.450 align:middle line:84%
+and it's not that hard just
+to ask what the price is.
+
+00:08:35.450 --> 00:08:36.720 align:middle line:90%
+So that is an example.
+
+00:08:36.720 --> 00:08:39.630 align:middle line:84%
+In fact, I taught that example
+in my online class and a student
+
+00:08:39.630 --> 00:08:40.130 align:middle line:90%
+actually--
+
+00:08:40.130 --> 00:08:42.825 align:middle line:84%
+I got a package in the
+mail once, and I opened it.
+
+00:08:42.825 --> 00:08:45.200 align:middle line:84%
+It was a bunch of little Eiffel
+Tower keychains fell out.
+
+00:08:45.200 --> 00:08:47.670 align:middle line:84%
+And someone said they'd gone
+and done the exploration.
+
+00:08:47.670 --> 00:08:50.480 align:middle line:84%
+And it turns out all the sellers
+right near the Eiffel Tower
+
+00:08:50.480 --> 00:08:52.080 align:middle line:90%
+did charge identical price.
+
+00:08:52.080 --> 00:08:55.400 align:middle line:84%
+But once you got further away,
+it was a different price.
+
+00:08:55.400 --> 00:08:55.940 align:middle line:90%
+Why?
+
+00:08:55.940 --> 00:08:57.090 align:middle line:84%
+Because that was not
+identical anymore.
+
+00:08:57.090 --> 00:08:58.320 align:middle line:90%
+You're in a different spot.
+
+00:08:58.320 --> 00:08:59.840 align:middle line:84%
+But everyone right
+around the Eiffel Tower
+
+00:08:59.840 --> 00:09:02.007 align:middle line:84%
+charged exactly the same
+price for the Eiffel Tower,
+
+00:09:02.007 --> 00:09:05.250 align:middle line:84%
+for the little Eiffel Tower
+statuette, which is pretty cool.
+
+00:09:05.250 --> 00:09:08.910 align:middle line:84%
+So that's the kind of
+market we have in mind.
+
+00:09:08.910 --> 00:09:12.570 align:middle line:84%
+Now, let me highlight
+one thing once again.
+
+00:09:12.570 --> 00:09:17.150 align:middle line:84%
+This is little q, not
+big Q. This does not
+
+00:09:17.150 --> 00:09:20.130 align:middle line:84%
+say the market demand
+is perfectly elastic.
+
+00:09:20.130 --> 00:09:22.770 align:middle line:84%
+The demand for any given
+firm is very elastic.
+
+00:09:22.770 --> 00:09:24.530 align:middle line:84%
+I'm not saying the
+demand for Eiffel Tower
+
+00:09:24.530 --> 00:09:27.710 align:middle line:84%
+statuettes in general
+is perfectly elastic.
+
+00:09:27.710 --> 00:09:31.940 align:middle line:84%
+I'm saying that across sellers,
+the firm-specific demand
+
+00:09:31.940 --> 00:09:35.330 align:middle line:90%
+is perfectly elastic.
+
+00:09:35.330 --> 00:09:38.600 align:middle line:84%
+Armed with these assumptions,
+and what a competitive market
+
+00:09:38.600 --> 00:09:43.453 align:middle line:84%
+is, we can now talk about how
+do firms maximize profits?
+
+00:09:43.453 --> 00:09:46.680 align:middle line:90%
+
+
+00:09:46.680 --> 00:09:49.000 align:middle line:90%
+How do firms maximize profits?
+
+00:09:49.000 --> 00:09:54.300 align:middle line:84%
+Well, basically, firms want
+to choose the optimal quantity
+
+00:09:54.300 --> 00:09:57.870 align:middle line:84%
+to maximize profits as
+a function of q which
+
+00:09:57.870 --> 00:10:03.360 align:middle line:84%
+equals revenue as a function of
+q minus costs a function of q.
+
+00:10:03.360 --> 00:10:05.320 align:middle line:90%
+All firms are choosing as q.
+
+00:10:05.320 --> 00:10:07.480 align:middle line:84%
+They're not price-makers,
+they're price-takers.
+
+00:10:07.480 --> 00:10:08.830 align:middle line:90%
+They don't choose the price.
+
+00:10:08.830 --> 00:10:10.420 align:middle line:84%
+They just-- the
+price is whatever.
+
+00:10:10.420 --> 00:10:12.920 align:middle line:84%
+When they set up their blanket
+in front of the Eiffel Tower,
+
+00:10:12.920 --> 00:10:14.850 align:middle line:84%
+they find out what
+everyone is charging.
+
+00:10:14.850 --> 00:10:19.033 align:middle line:84%
+There's basically no
+scope to set the price.
+
+00:10:19.033 --> 00:10:21.450 align:middle line:84%
+All they can decide is how
+much quantity they want to sell
+
+00:10:21.450 --> 00:10:23.170 align:middle line:90%
+and how they want to make it.
+
+00:10:23.170 --> 00:10:24.850 align:middle line:84%
+They have control
+over their costs.
+
+00:10:24.850 --> 00:10:28.390 align:middle line:84%
+So basically, if we take the
+derivative and set equal to 0,
+
+00:10:28.390 --> 00:10:31.380 align:middle line:84%
+this says that if we set--
+if we take the derivative
+
+00:10:31.380 --> 00:10:33.220 align:middle line:84%
+and set equal to 0
+to optimize this,
+
+00:10:33.220 --> 00:10:36.780 align:middle line:84%
+that says that
+dR/dq equals dC/dq.
+
+00:10:36.780 --> 00:10:38.500 align:middle line:90%
+And this is it.
+
+00:10:38.500 --> 00:10:41.480 align:middle line:84%
+This is profit maximization
+in one equation.
+
+00:10:41.480 --> 00:10:45.530 align:middle line:84%
+Basically, you want to
+set the marginal revenue
+
+00:10:45.530 --> 00:10:48.950 align:middle line:90%
+equal to the marginal cost.
+
+00:10:48.950 --> 00:10:51.170 align:middle line:84%
+Well, in a
+competitive market, we
+
+00:10:51.170 --> 00:10:52.928 align:middle line:84%
+know what the
+marginal revenue is.
+
+00:10:52.928 --> 00:10:54.720 align:middle line:84%
+What do you get from
+selling the next unit?
+
+00:10:54.720 --> 00:10:56.960 align:middle line:84%
+Well, you get the
+market price, p.
+
+00:10:56.960 --> 00:10:58.110 align:middle line:90%
+It's given to you.
+
+00:10:58.110 --> 00:10:59.520 align:middle line:84%
+The marginal
+revenue is always p.
+
+00:10:59.520 --> 00:11:01.530 align:middle line:84%
+Whenever you sell the
+next unit, you get p.
+
+00:11:01.530 --> 00:11:03.960 align:middle line:84%
+We'll talk later about
+markets where that's not true,
+
+00:11:03.960 --> 00:11:06.615 align:middle line:84%
+where the price you get
+depends on how much you sell.
+
+00:11:06.615 --> 00:11:08.490 align:middle line:84%
+But in a competitive
+market, that's not true.
+
+00:11:08.490 --> 00:11:09.948 align:middle line:84%
+No matter what you
+sell, you get p.
+
+00:11:09.948 --> 00:11:11.750 align:middle line:90%
+It's a flat line.
+
+00:11:11.750 --> 00:11:17.150 align:middle line:84%
+And we know what dC/dq
+is, it's marginal cost.
+
+00:11:17.150 --> 00:11:21.140 align:middle line:84%
+So profit maximization in a
+perfectly competitive market
+
+00:11:21.140 --> 00:11:24.500 align:middle line:84%
+means setting price
+equal to marginal cost.
+
+00:11:24.500 --> 00:11:27.770 align:middle line:84%
+This is the rule for profit
+maximization in a perfectly
+
+00:11:27.770 --> 00:11:28.590 align:middle line:90%
+competitive market.
+
+00:11:28.590 --> 00:11:30.660 align:middle line:84%
+This is the general
+rule for any market.
+
+00:11:30.660 --> 00:11:33.050 align:middle line:84%
+Any market is going to set
+marginal revenue equals
+
+00:11:33.050 --> 00:11:33.832 align:middle line:90%
+marginal cost.
+
+00:11:33.832 --> 00:11:36.290 align:middle line:84%
+That's going to translate in
+a perfectly competitive market
+
+00:11:36.290 --> 00:11:40.160 align:middle line:90%
+into price equals marginal cost.
+
+00:11:40.160 --> 00:11:42.950 align:middle line:84%
+For example, let's go
+back to a cost curve
+
+00:11:42.950 --> 00:11:44.490 align:middle line:90%
+we were using last time.
+
+00:11:44.490 --> 00:11:48.448 align:middle line:84%
+Let's imagine cost equals
+10 plus 5q squared.
+
+00:11:48.448 --> 00:11:49.740 align:middle line:90%
+And we know how to derive that.
+
+00:11:49.740 --> 00:11:51.590 align:middle line:90%
+We did that last time.
+
+00:11:51.590 --> 00:11:53.090 align:middle line:90%
+So let's go to figure 7-2.
+
+00:11:53.090 --> 00:11:56.570 align:middle line:90%
+
+
+00:11:56.570 --> 00:12:00.680 align:middle line:84%
+And let's assume p equals
+30, just to make life easy.
+
+00:12:00.680 --> 00:12:02.370 align:middle line:90%
+We'll assume p equals 30.
+
+00:12:02.370 --> 00:12:04.710 align:middle line:84%
+Assume, and I'll tell you
+later where that comes from.
+
+00:12:04.710 --> 00:12:08.030 align:middle line:84%
+But for now, just
+take it as given.
+
+00:12:08.030 --> 00:12:10.790 align:middle line:90%
+The left panel shows--
+
+00:12:10.790 --> 00:12:14.210 align:middle line:84%
+the left panel of this graph
+shows how costs and revenues
+
+00:12:14.210 --> 00:12:17.300 align:middle line:90%
+evolve as costs increase.
+
+00:12:17.300 --> 00:12:22.760 align:middle line:84%
+So basically, when you--
+for every-- the revenue line
+
+00:12:22.760 --> 00:12:24.570 align:middle line:90%
+is a line with the slope of 30.
+
+00:12:24.570 --> 00:12:25.070 align:middle line:90%
+Why?
+
+00:12:25.070 --> 00:12:26.737 align:middle line:84%
+Because every unit
+you sell, you get 30.
+
+00:12:26.737 --> 00:12:27.570 align:middle line:90%
+That's the price.
+
+00:12:27.570 --> 00:12:30.170 align:middle line:84%
+The cost line is the graph
+we saw last time of the cost
+
+00:12:30.170 --> 00:12:33.830 align:middle line:90%
+function 10 plus 5q squared.
+
+00:12:33.830 --> 00:12:37.580 align:middle line:90%
+So basically, what you see--
+
+00:12:37.580 --> 00:12:40.960 align:middle line:84%
+and so you can translate that
+to the right-hand graph, which
+
+00:12:40.960 --> 00:12:46.540 align:middle line:84%
+is what is the profit you
+want on every unit sold?
+
+00:12:46.540 --> 00:12:50.020 align:middle line:84%
+So basically, what that
+says is the first--
+
+00:12:50.020 --> 00:12:54.370 align:middle line:84%
+if you're selling 0 units,
+you're losing money.
+
+00:12:54.370 --> 00:12:57.580 align:middle line:90%
+Because what's the revenue?
+
+00:12:57.580 --> 00:12:58.360 align:middle line:90%
+0.
+
+00:12:58.360 --> 00:12:59.600 align:middle line:90%
+What's the cost?
+
+00:12:59.600 --> 00:13:00.761 align:middle line:90%
+10.
+
+00:13:00.761 --> 00:13:03.050 align:middle line:90%
+10 plus 5q squared is 10.
+
+00:13:03.050 --> 00:13:05.830 align:middle line:90%
+So your profit is negative 10.
+
+00:13:05.830 --> 00:13:08.410 align:middle line:84%
+But as you sell
+units, your profits
+
+00:13:08.410 --> 00:13:13.660 align:middle line:84%
+rise until you get
+to the third unit
+
+00:13:13.660 --> 00:13:17.270 align:middle line:84%
+where each of the first,
+second, and third units,
+
+00:13:17.270 --> 00:13:20.980 align:middle line:84%
+each of those first three units,
+the money you make by selling
+
+00:13:20.980 --> 00:13:27.550 align:middle line:84%
+the next unit is higher than the
+cost of producing the next unit.
+
+00:13:27.550 --> 00:13:29.710 align:middle line:84%
+The money you make from
+selling the next unit
+
+00:13:29.710 --> 00:13:31.870 align:middle line:84%
+is higher than the cost of
+producing the next unit.
+
+00:13:31.870 --> 00:13:37.630 align:middle line:84%
+But once you've reached three
+units, that's no longer true.
+
+00:13:37.630 --> 00:13:40.170 align:middle line:84%
+When you go to producing
+the fourth unit,
+
+00:13:40.170 --> 00:13:42.840 align:middle line:84%
+the money you make
+on the fourth unit
+
+00:13:42.840 --> 00:13:47.268 align:middle line:84%
+is less than the cost
+of the fourth unit.
+
+00:13:47.268 --> 00:13:48.810 align:middle line:84%
+The money you make
+on the fourth unit
+
+00:13:48.810 --> 00:13:51.120 align:middle line:84%
+is less than the cost
+of the fourth unit.
+
+00:13:51.120 --> 00:13:55.420 align:middle line:84%
+That's why profit maximization--
+much like utility maximization--
+
+00:13:55.420 --> 00:13:57.480 align:middle line:90%
+is a hill-climbing exercise.
+
+00:13:57.480 --> 00:14:00.480 align:middle line:84%
+Remember I said in economics,
+you do marginal decision-making.
+
+00:14:00.480 --> 00:14:05.700 align:middle line:84%
+Here is an example, of
+marginal decision-making.
+
+00:14:05.700 --> 00:14:07.200 align:middle line:84%
+The idea of marginal
+decision-making
+
+00:14:07.200 --> 00:14:10.560 align:middle line:84%
+is-- you think of yourself
+as climbing a mountain that's
+
+00:14:10.560 --> 00:14:11.143 align:middle line:90%
+in the clouds.
+
+00:14:11.143 --> 00:14:13.310 align:middle line:84%
+And you're trying to get
+to the top of the mountain,
+
+00:14:13.310 --> 00:14:15.690 align:middle line:84%
+but you can't see more than
+one step in front of you.
+
+00:14:15.690 --> 00:14:18.120 align:middle line:84%
+If you take a step
+forward and you go up,
+
+00:14:18.120 --> 00:14:19.810 align:middle line:84%
+you know you're heading
+up the mountain.
+
+00:14:19.810 --> 00:14:21.070 align:middle line:84%
+Take a step forward
+and you go down,
+
+00:14:21.070 --> 00:14:22.500 align:middle line:84%
+you're heading
+down the mountain.
+
+00:14:22.500 --> 00:14:25.210 align:middle line:84%
+You don't need to know where
+the top of the mountain is.
+
+00:14:25.210 --> 00:14:26.860 align:middle line:84%
+You just need to know where
+you're heading up or down.
+
+00:14:26.860 --> 00:14:28.530 align:middle line:84%
+And when you've reached a point
+where the next step takes you
+
+00:14:28.530 --> 00:14:30.540 align:middle line:90%
+down, then you're at the top.
+
+00:14:30.540 --> 00:14:31.810 align:middle line:90%
+That's what we're doing here.
+
+00:14:31.810 --> 00:14:35.060 align:middle line:84%
+We're not saying-- we don't look
+at what the profit maximizing
+
+00:14:35.060 --> 00:14:36.840 align:middle line:90%
+quantity is, we solve for it.
+
+00:14:36.840 --> 00:14:40.200 align:middle line:84%
+We ask, does the
+next unit make money?
+
+00:14:40.200 --> 00:14:42.770 align:middle line:84%
+Does the revenue made
+off the next unit
+
+00:14:42.770 --> 00:14:44.790 align:middle line:84%
+exceed the cost of
+producing the next unit?
+
+00:14:44.790 --> 00:14:48.110 align:middle line:84%
+Is that next step taking you
+up the hill or down the hill?
+
+00:14:48.110 --> 00:14:51.950 align:middle line:84%
+And that's how we do
+profit maximization.
+
+00:14:51.950 --> 00:14:53.570 align:middle line:90%
+You can see this in figure 7-3.
+
+00:14:53.570 --> 00:14:56.450 align:middle line:90%
+
+
+00:14:56.450 --> 00:15:01.530 align:middle line:84%
+Here, we are actually taking our
+cost curves and adding revenue.
+
+00:15:01.530 --> 00:15:04.160 align:middle line:84%
+So the curves on figure 7-3
+are the same as the ones we
+
+00:15:04.160 --> 00:15:07.010 align:middle line:84%
+developed last time, same as
+the first figure in the last
+
+00:15:07.010 --> 00:15:07.940 align:middle line:90%
+lecture.
+
+00:15:07.940 --> 00:15:12.830 align:middle line:84%
+All I've done here is I've
+added a line at p equals 30.
+
+00:15:12.830 --> 00:15:14.430 align:middle line:84%
+I've added a line
+at p equals 30.
+
+00:15:14.430 --> 00:15:16.370 align:middle line:84%
+That dashed line,
+by the way, should
+
+00:15:16.370 --> 00:15:17.580 align:middle line:90%
+go all the way to the y-axis.
+
+00:15:17.580 --> 00:15:19.247 align:middle line:84%
+We're missing a little
+connection there.
+
+00:15:19.247 --> 00:15:20.980 align:middle line:84%
+But there's a line
+at p equals 30.
+
+00:15:20.980 --> 00:15:24.560 align:middle line:90%
+
+
+00:15:24.560 --> 00:15:27.210 align:middle line:84%
+How do we solve for
+a firm's decision?
+
+00:15:27.210 --> 00:15:29.910 align:middle line:84%
+Well, what's the approximate
+profit maximization?
+
+00:15:29.910 --> 00:15:32.340 align:middle line:84%
+You set price equal
+to marginal cost.
+
+00:15:32.340 --> 00:15:34.140 align:middle line:84%
+Where does price
+equal marginal cost?
+
+00:15:34.140 --> 00:15:37.130 align:middle line:84%
+Well, it happens when
+marginal cost equals 30.
+
+00:15:37.130 --> 00:15:39.500 align:middle line:84%
+So the first step is you
+find the point at which
+
+00:15:39.500 --> 00:15:40.790 align:middle line:90%
+marginal cost equals price.
+
+00:15:40.790 --> 00:15:43.610 align:middle line:90%
+That is producing three units.
+
+00:15:43.610 --> 00:15:46.680 align:middle line:84%
+That is the point at which
+price equals marginal cost.
+
+00:15:46.680 --> 00:15:50.030 align:middle line:84%
+That is the
+profit-maximizing point.
+
+00:15:50.030 --> 00:15:54.770 align:middle line:84%
+The second question is, what
+are the profits at that point?
+
+00:15:54.770 --> 00:15:56.460 align:middle line:84%
+What are the profits
+at that point?
+
+00:15:56.460 --> 00:16:00.690 align:middle line:84%
+Well, what is the average
+cost at that point?
+
+00:16:00.690 --> 00:16:04.490 align:middle line:84%
+The average cost when
+you're producing three units
+
+00:16:04.490 --> 00:16:14.000 align:middle line:84%
+is 10 over 3 plus 10
+over 3 plus 5 times 3,
+
+00:16:14.000 --> 00:16:16.130 align:middle line:90%
+10 over 3 plus 5 times--
+
+00:16:16.130 --> 00:16:19.220 align:middle line:84%
+5 times 9, sorry, because
+q decisions squared.
+
+00:16:19.220 --> 00:16:24.510 align:middle line:84%
+The average cost is 10
+over 3 plus 5 times 9.
+
+00:16:24.510 --> 00:16:25.885 align:middle line:84%
+Let me see what
+I got wrong here.
+
+00:16:25.885 --> 00:16:29.407 align:middle line:90%
+
+
+00:16:29.407 --> 00:16:29.990 align:middle line:90%
+Oh, I'm sorry.
+
+00:16:29.990 --> 00:16:30.950 align:middle line:90%
+No, you divide by q.
+
+00:16:30.950 --> 00:16:33.190 align:middle line:84%
+Sorry, you divide by--
+average cost is 5 times 3.
+
+00:16:33.190 --> 00:16:36.490 align:middle line:84%
+Because average cost
+is 10 over 3 plus 5q.
+
+00:16:36.490 --> 00:16:42.200 align:middle line:84%
+Average cost is 10 over--
+is dividing this by 3, by q.
+
+00:16:42.200 --> 00:16:44.900 align:middle line:84%
+So it's 10 over 3 plus
+5q is the average cost.
+
+00:16:44.900 --> 00:16:47.390 align:middle line:84%
+The total costs are
+10 plus 5 times 9.
+
+00:16:47.390 --> 00:16:51.040 align:middle line:84%
+The average costs are 10
+over 3 plus 5 times 3,
+
+00:16:51.040 --> 00:16:54.670 align:middle line:90%
+which equals 18.33.
+
+00:16:54.670 --> 00:16:57.790 align:middle line:90%
+That's the average cost.
+
+00:16:57.790 --> 00:17:02.930 align:middle line:84%
+What-- so on average, each
+unit you sell costs you 18.33.
+
+00:17:02.930 --> 00:17:04.520 align:middle line:90%
+What do you sell it for?
+
+00:17:04.520 --> 00:17:06.430 align:middle line:90%
+Well, you sell it for 30.
+
+00:17:06.430 --> 00:17:09.609 align:middle line:90%
+So your profits per unit--
+
+00:17:09.609 --> 00:17:19.210 align:middle line:84%
+profits per unit-- is 30 minus
+18.33, which equals 11.67.
+
+00:17:19.210 --> 00:17:21.710 align:middle line:90%
+You're making 11.67 per unit.
+
+00:17:21.710 --> 00:17:25.300 align:middle line:84%
+And that is the height
+of the blue box.
+
+00:17:25.300 --> 00:17:29.160 align:middle line:84%
+So your profit is
+the profit per unit
+
+00:17:29.160 --> 00:17:31.390 align:middle line:90%
+times the number of units sold.
+
+00:17:31.390 --> 00:17:34.830 align:middle line:90%
+You're making 11.67 per unit.
+
+00:17:34.830 --> 00:17:36.460 align:middle line:90%
+You're selling three units.
+
+00:17:36.460 --> 00:17:40.710 align:middle line:84%
+So your total profit is 40,
+which is the area of that box.
+
+00:17:40.710 --> 00:17:42.010 align:middle line:90%
+Let's go over it again.
+
+00:17:42.010 --> 00:17:44.290 align:middle line:84%
+You set price equal
+to marginal cost.
+
+00:17:44.290 --> 00:17:47.340 align:middle line:84%
+That determines-- that
+determines the top of the hill.
+
+00:17:47.340 --> 00:17:50.220 align:middle line:84%
+That is true for
+producing three units.
+
+00:17:50.220 --> 00:17:55.500 align:middle line:84%
+At three units, your profits are
+your revenues minus your costs.
+
+00:17:55.500 --> 00:17:58.020 align:middle line:84%
+We can divide both by q,
+say it's revenue per unit
+
+00:17:58.020 --> 00:17:59.730 align:middle line:90%
+minus cost per unit times q.
+
+00:17:59.730 --> 00:18:03.280 align:middle line:84%
+So profits is
+revenue minus cost.
+
+00:18:03.280 --> 00:18:05.820 align:middle line:84%
+We can also write
+that as revenue
+
+00:18:05.820 --> 00:18:09.640 align:middle line:84%
+over q minus cost
+over q times q,
+
+00:18:09.640 --> 00:18:12.220 align:middle line:84%
+just pulling out,
+multiplying-- dividing by q.
+
+00:18:12.220 --> 00:18:16.325 align:middle line:90%
+Well, revenue per q at 3 is 30.
+
+00:18:16.325 --> 00:18:17.200 align:middle line:90%
+That's a flat number.
+
+00:18:17.200 --> 00:18:18.190 align:middle line:90%
+It's a flat line.
+
+00:18:18.190 --> 00:18:22.810 align:middle line:90%
+Costs per q at 30 are 18.33.
+
+00:18:22.810 --> 00:18:26.610 align:middle line:84%
+So revenues-- profits
+per unit are 11.67.
+
+00:18:26.610 --> 00:18:29.070 align:middle line:84%
+You sell three units,
+that gets you to 40.
+
+00:18:29.070 --> 00:18:29.570 align:middle line:90%
+OK?
+
+00:18:29.570 --> 00:18:30.520 align:middle line:90%
+Questions about that?
+
+00:18:30.520 --> 00:18:33.620 align:middle line:90%
+
+
+00:18:33.620 --> 00:18:36.860 align:middle line:84%
+So that's how we determine
+the firm's profits.
+
+00:18:36.860 --> 00:18:40.010 align:middle line:84%
+So let me stress
+test you on this.
+
+00:18:40.010 --> 00:18:44.360 align:middle line:84%
+Someone tell me what
+happens to the cost function
+
+00:18:44.360 --> 00:18:50.930 align:middle line:84%
+if a firm has to pay a tax
+of $10 per unit it sells?
+
+00:18:50.930 --> 00:18:53.390 align:middle line:84%
+We start with this
+cost function.
+
+00:18:53.390 --> 00:18:57.030 align:middle line:84%
+Now I want to add a
+tax of $10 per unit.
+
+00:18:57.030 --> 00:18:58.970 align:middle line:90%
+What is the new cost function?
+
+00:18:58.970 --> 00:18:59.780 align:middle line:90%
+Yeah.
+
+00:18:59.780 --> 00:19:02.960 align:middle line:84%
+AUDIENCE: 10 plus
+5q squared plus 10q.
+
+00:19:02.960 --> 00:19:03.770 align:middle line:90%
+PROFESSOR: Exactly.
+
+00:19:03.770 --> 00:19:10.200 align:middle line:84%
+The new cost function is 10
+plus 5q squared plus 10q.
+
+00:19:10.200 --> 00:19:12.773 align:middle line:84%
+Many people often say
+20 plus 5q squared.
+
+00:19:12.773 --> 00:19:14.690 align:middle line:84%
+Usually that's the typical
+first answer I get.
+
+00:19:14.690 --> 00:19:15.540 align:middle line:90%
+That's wrong.
+
+00:19:15.540 --> 00:19:17.082 align:middle line:84%
+That'd would be true
+if the firm only
+
+00:19:17.082 --> 00:19:21.200 align:middle line:84%
+had to pay an extra $10 flat,
+but they pay $10 per unit.
+
+00:19:21.200 --> 00:19:25.360 align:middle line:84%
+So it's 10 plus 5q
+squared plus 10q.
+
+00:19:25.360 --> 00:19:29.240 align:middle line:90%
+What does that do to our case?
+
+00:19:29.240 --> 00:19:33.010 align:middle line:84%
+Well, what that means
+is now marginal cost--
+
+00:19:33.010 --> 00:19:35.770 align:middle line:84%
+if we differentiate
+this with respect to q--
+
+00:19:35.770 --> 00:19:38.860 align:middle line:90%
+is 10q plus 10.
+
+00:19:38.860 --> 00:19:41.870 align:middle line:90%
+Marginal cost used to be 10a.
+
+00:19:41.870 --> 00:19:43.400 align:middle line:90%
+Now it's 10q plus 10.
+
+00:19:43.400 --> 00:19:45.680 align:middle line:84%
+So the marginal cost
+curve has shifted up.
+
+00:19:45.680 --> 00:19:47.390 align:middle line:84%
+All the cost curves
+are shifted up.
+
+00:19:47.390 --> 00:19:51.670 align:middle line:84%
+So now, marginal
+cost equals price--
+
+00:19:51.670 --> 00:19:53.770 align:middle line:90%
+equals price at two units.
+
+00:19:53.770 --> 00:20:02.380 align:middle line:84%
+10q plus 10 equals 30, which is
+the price at q star equals 2.
+
+00:20:02.380 --> 00:20:04.040 align:middle line:84%
+I set marginal cost
+equal to the price.
+
+00:20:04.040 --> 00:20:06.190 align:middle line:84%
+This is the new marginal
+cost, 10q plus 10.
+
+00:20:06.190 --> 00:20:08.590 align:middle line:84%
+I set that equal to
+30, which is the price.
+
+00:20:08.590 --> 00:20:10.220 align:middle line:90%
+I get the new q star is 2.
+
+00:20:10.220 --> 00:20:13.690 align:middle line:84%
+So quantity has
+fallen from 3 to 2.
+
+00:20:13.690 --> 00:20:15.880 align:middle line:90%
+The price hasn't changed.
+
+00:20:15.880 --> 00:20:17.560 align:middle line:90%
+Why has quantity fallen?
+
+00:20:17.560 --> 00:20:20.210 align:middle line:84%
+Because it's more
+expensive to produce.
+
+00:20:20.210 --> 00:20:22.750 align:middle line:84%
+And you're always
+trading off the benefit
+
+00:20:22.750 --> 00:20:25.930 align:middle line:84%
+of producing the next unit
+against the cost of producing
+
+00:20:25.930 --> 00:20:26.870 align:middle line:90%
+the next unit.
+
+00:20:26.870 --> 00:20:28.550 align:middle line:90%
+The benefit hasn't changed.
+
+00:20:28.550 --> 00:20:33.700 align:middle line:84%
+The cost has gone up, so
+you produce fewer units.
+
+00:20:33.700 --> 00:20:35.787 align:middle line:90%
+What does that mean for profits?
+
+00:20:35.787 --> 00:20:37.370 align:middle line:84%
+Well, look what's
+happened to profits.
+
+00:20:37.370 --> 00:20:40.180 align:middle line:84%
+They've shrunken from the
+larger rectangle to the smaller
+
+00:20:40.180 --> 00:20:41.090 align:middle line:90%
+rectangle.
+
+00:20:41.090 --> 00:20:42.890 align:middle line:90%
+Two things have changed.
+
+00:20:42.890 --> 00:20:46.420 align:middle line:84%
+First of all, you're
+selling fewer units.
+
+00:20:46.420 --> 00:20:50.170 align:middle line:84%
+So the width of the
+rectangles changed.
+
+00:20:50.170 --> 00:20:50.830 align:middle line:90%
+I see triangle?
+
+00:20:50.830 --> 00:20:51.470 align:middle line:90%
+Rectangles.
+
+00:20:51.470 --> 00:20:53.530 align:middle line:84%
+The width, the
+rectangles changed.
+
+00:20:53.530 --> 00:20:56.750 align:middle line:84%
+Second of all, you're
+making less money per unit.
+
+00:20:56.750 --> 00:20:58.820 align:middle line:84%
+Why are you making
+less money per unit?
+
+00:20:58.820 --> 00:21:01.750 align:middle line:84%
+Because average
+costs are up, too.
+
+00:21:01.750 --> 00:21:04.490 align:middle line:84%
+Marginal costs are up, but
+average costs are up, too.
+
+00:21:04.490 --> 00:21:10.630 align:middle line:84%
+So in this case, you make
+less profit per unit.
+
+00:21:10.630 --> 00:21:12.168 align:middle line:84%
+So you make less
+profits per unit
+
+00:21:12.168 --> 00:21:13.460 align:middle line:90%
+and you're selling fewer units.
+
+00:21:13.460 --> 00:21:16.270 align:middle line:84%
+So the profit rectangle
+has shrunk from the larger
+
+00:21:16.270 --> 00:21:18.130 align:middle line:90%
+one to the smaller one.
+
+00:21:18.130 --> 00:21:20.770 align:middle line:84%
+That's an example of how
+change in cost structure--
+
+00:21:20.770 --> 00:21:22.728 align:middle line:84%
+I'd have to make the tax,
+I can make any change
+
+00:21:22.728 --> 00:21:25.620 align:middle line:84%
+in cost structure-- how
+changes in cost structure
+
+00:21:25.620 --> 00:21:29.730 align:middle line:90%
+can impact a firm's profits.
+
+00:21:29.730 --> 00:21:33.150 align:middle line:90%
+OK, questions about that?
+
+00:21:33.150 --> 00:21:35.100 align:middle line:90%
+All right.
+
+00:21:35.100 --> 00:21:40.350 align:middle line:84%
+Now, there's one additional
+feature to make this even harder
+
+00:21:40.350 --> 00:21:43.350 align:middle line:84%
+in the short run,
+which is we need
+
+00:21:43.350 --> 00:21:46.805 align:middle line:84%
+to decide whether the
+firm will shut down.
+
+00:21:46.805 --> 00:21:50.280 align:middle line:90%
+
+
+00:21:50.280 --> 00:21:52.410 align:middle line:84%
+I've just told you how
+to maximize profits
+
+00:21:52.410 --> 00:21:55.560 align:middle line:84%
+at p equal to marginal cost,
+but we're not quite done.
+
+00:21:55.560 --> 00:21:58.570 align:middle line:84%
+And that's because
+in the short run,
+
+00:21:58.570 --> 00:22:04.290 align:middle line:84%
+losing money is not necessarily
+a reason to shut down.
+
+00:22:04.290 --> 00:22:07.650 align:middle line:84%
+You can lose money and
+want to stay in business.
+
+00:22:07.650 --> 00:22:10.440 align:middle line:84%
+And the reason is because
+staying in the business
+
+00:22:10.440 --> 00:22:13.050 align:middle line:84%
+allows you to re-optimize
+in the long run.
+
+00:22:13.050 --> 00:22:16.410 align:middle line:84%
+So, for example, imagine
+the price for this good
+
+00:22:16.410 --> 00:22:18.560 align:middle line:90%
+suddenly dropped to $10.
+
+00:22:18.560 --> 00:22:20.580 align:middle line:84%
+Let's go-- let's
+not have the tax.
+
+00:22:20.580 --> 00:22:25.730 align:middle line:84%
+Let's go back to
+marginal cost equals 10q.
+
+00:22:25.730 --> 00:22:33.290 align:middle line:84%
+And imagine the margin
+being-- the price
+
+00:22:33.290 --> 00:22:34.740 align:middle line:90%
+has just fallen to $10.
+
+00:22:34.740 --> 00:22:37.740 align:middle line:90%
+The price is $10 equals 10.
+
+00:22:37.740 --> 00:22:41.090 align:middle line:84%
+So that says that
+q star equals 1.
+
+00:22:41.090 --> 00:22:43.160 align:middle line:90%
+Marginal cost equals the price.
+
+00:22:43.160 --> 00:22:45.090 align:middle line:84%
+Marginal cost that
+says q star equals 1.
+
+00:22:45.090 --> 00:22:47.190 align:middle line:84%
+What is your
+profits producing 1?
+
+00:22:47.190 --> 00:22:52.440 align:middle line:84%
+Well profits are fixed costs--
+are 10 plus 5q squared,
+
+00:22:52.440 --> 00:22:55.020 align:middle line:84%
+which is 5, or the
+costs, I'm sorry.
+
+00:22:55.020 --> 00:22:56.330 align:middle line:90%
+That's the cost.
+
+00:22:56.330 --> 00:23:00.120 align:middle line:84%
+You get a revenue of 10 and
+you have costs of 10 plus 5.
+
+00:23:00.120 --> 00:23:03.770 align:middle line:90%
+So your profits are negative 5.
+
+00:23:03.770 --> 00:23:05.280 align:middle line:90%
+Your profits are negative 5.
+
+00:23:05.280 --> 00:23:07.950 align:middle line:84%
+You're losing money
+because you sell for 10.
+
+00:23:07.950 --> 00:23:11.000 align:middle line:84%
+And the cost-- remember
+our cost formula--
+
+00:23:11.000 --> 00:23:15.090 align:middle line:84%
+it's 10 plus 5q squared,
+so your costs are 15.
+
+00:23:15.090 --> 00:23:17.560 align:middle line:90%
+So you lose money.
+
+00:23:17.560 --> 00:23:20.805 align:middle line:90%
+Should you stop production?
+
+00:23:20.805 --> 00:23:21.680 align:middle line:90%
+And the answer is no.
+
+00:23:21.680 --> 00:23:22.960 align:middle line:90%
+And why not?
+
+00:23:22.960 --> 00:23:27.850 align:middle line:84%
+Why should you keep going even
+though you're losing money?
+
+00:23:27.850 --> 00:23:29.835 align:middle line:84%
+And remember, the key
+is opportunity cost.
+
+00:23:29.835 --> 00:23:30.335 align:middle line:90%
+Yeah?
+
+00:23:30.335 --> 00:23:31.710 align:middle line:84%
+AUDIENCE: Because
+you're covering
+
+00:23:31.710 --> 00:23:33.050 align:middle line:90%
+the cost of the variable?
+
+00:23:33.050 --> 00:23:35.882 align:middle line:84%
+PROFESSOR: Yeah, well,
+you're one step ahead.
+
+00:23:35.882 --> 00:23:37.340 align:middle line:84%
+What would happen
+if you produce 0?
+
+00:23:37.340 --> 00:23:38.673 align:middle line:90%
+What would your profits be then?
+
+00:23:38.673 --> 00:23:40.990 align:middle line:90%
+
+
+00:23:40.990 --> 00:23:41.782 align:middle line:90%
+No.
+
+00:23:41.782 --> 00:23:43.615 align:middle line:84%
+What would your profits
+be if you produce 0?
+
+00:23:43.615 --> 00:23:46.450 align:middle line:90%
+
+
+00:23:46.450 --> 00:23:47.457 align:middle line:90%
+Minus 10.
+
+00:23:47.457 --> 00:23:49.790 align:middle line:84%
+Because you've got to pay the
+fixed cost no matter what.
+
+00:23:49.790 --> 00:23:51.590 align:middle line:90%
+Just plug 0 into this formula.
+
+00:23:51.590 --> 00:23:54.260 align:middle line:84%
+If you produce 0, your
+profits are minus 10.
+
+00:23:54.260 --> 00:23:57.430 align:middle line:84%
+So you're better off
+producing 1 than 0.
+
+00:23:57.430 --> 00:23:59.980 align:middle line:84%
+You've already given
+me the answer why.
+
+00:23:59.980 --> 00:24:02.140 align:middle line:84%
+But you're better
+off producing 1
+
+00:24:02.140 --> 00:24:03.800 align:middle line:90%
+even though you're losing money.
+
+00:24:03.800 --> 00:24:08.450 align:middle line:84%
+The opportunity cost of shutting
+down is you actually lose 10.
+
+00:24:08.450 --> 00:24:11.650 align:middle line:90%
+So you're better off losing 5.
+
+00:24:11.650 --> 00:24:12.500 align:middle line:90%
+And why is that?
+
+00:24:12.500 --> 00:24:13.730 align:middle line:84%
+Why would you want to
+produce losing money?
+
+00:24:13.730 --> 00:24:15.130 align:middle line:84%
+It's because in
+the long run, you
+
+00:24:15.130 --> 00:24:16.790 align:middle line:90%
+could change your fixed costs.
+
+00:24:16.790 --> 00:24:19.900 align:middle line:84%
+So you can come back the
+next period and make it up.
+
+00:24:19.900 --> 00:24:22.090 align:middle line:84%
+So when you want to
+shut down is not about
+
+00:24:22.090 --> 00:24:23.950 align:middle line:90%
+whether you lose money.
+
+00:24:23.950 --> 00:24:28.330 align:middle line:84%
+It's about whether you
+lose so much money that it
+
+00:24:28.330 --> 00:24:29.900 align:middle line:90%
+overcomes your fixed costs.
+
+00:24:29.900 --> 00:24:31.460 align:middle line:90%
+When that be true?
+
+00:24:31.460 --> 00:24:33.070 align:middle line:84%
+Well, this gentleman
+gave the answer.
+
+00:24:33.070 --> 00:24:36.350 align:middle line:84%
+That will be true when
+ignoring fixed costs,
+
+00:24:36.350 --> 00:24:37.730 align:middle line:90%
+you still lose money.
+
+00:24:37.730 --> 00:24:40.690 align:middle line:84%
+That will be true when
+your variable costs
+
+00:24:40.690 --> 00:24:42.260 align:middle line:90%
+are below revenue.
+
+00:24:42.260 --> 00:24:49.220 align:middle line:84%
+It will be true when pq is
+less than your variable costs.
+
+00:24:49.220 --> 00:24:51.740 align:middle line:84%
+Fixed costs are, in
+the short run, sunk.
+
+00:24:51.740 --> 00:24:52.880 align:middle line:90%
+They're irrelevant.
+
+00:24:52.880 --> 00:24:54.340 align:middle line:90%
+You already paid them.
+
+00:24:54.340 --> 00:24:56.690 align:middle line:84%
+You just want to ask
+for the next unit.
+
+00:24:56.690 --> 00:24:59.660 align:middle line:90%
+Will I make money money?
+
+00:24:59.660 --> 00:25:01.840 align:middle line:84%
+Or, in other words,
+you will keep
+
+00:25:01.840 --> 00:25:06.850 align:middle line:84%
+producing as long as p is-- as
+long as p isn't less than VC
+
+00:25:06.850 --> 00:25:09.700 align:middle line:84%
+over q, the variable
+costs over q.
+
+00:25:09.700 --> 00:25:11.270 align:middle line:90%
+As long as the price--
+
+00:25:11.270 --> 00:25:15.390 align:middle line:84%
+which we call average
+variable costs--
+
+00:25:15.390 --> 00:25:18.460 align:middle line:84%
+as long as the price is
+above average variable costs,
+
+00:25:18.460 --> 00:25:20.010 align:middle line:90%
+you will keep producing.
+
+00:25:20.010 --> 00:25:23.520 align:middle line:84%
+Only once price drops below
+average variable costs will
+
+00:25:23.520 --> 00:25:24.460 align:middle line:90%
+you stop producing.
+
+00:25:24.460 --> 00:25:27.720 align:middle line:90%
+We call this the shutdown rule.
+
+00:25:27.720 --> 00:25:31.680 align:middle line:84%
+Now it turns out in our
+case, that's never true.
+
+00:25:31.680 --> 00:25:35.860 align:middle line:84%
+Because if you look at our
+formula, variable costs--
+
+00:25:35.860 --> 00:25:39.930 align:middle line:84%
+so our cost function is C
+equals 10 plus 5q squared.
+
+00:25:39.930 --> 00:25:44.010 align:middle line:84%
+So variable costs
+are 5q squared.
+
+00:25:44.010 --> 00:25:46.060 align:middle line:90%
+Average variable costs are 5q.
+
+00:25:46.060 --> 00:25:48.790 align:middle line:90%
+
+
+00:25:48.790 --> 00:25:52.650 align:middle line:90%
+Average variable costs are 5q.
+
+00:25:52.650 --> 00:25:56.320 align:middle line:84%
+I'm sorry, 5-- average
+variable costs are 5q.
+
+00:25:56.320 --> 00:25:59.340 align:middle line:90%
+Now remember for our case--
+
+00:25:59.340 --> 00:26:02.370 align:middle line:84%
+for this case, the general
+formula for optimization
+
+00:26:02.370 --> 00:26:03.910 align:middle line:90%
+is marginal cost equals price.
+
+00:26:03.910 --> 00:26:06.220 align:middle line:90%
+So that's 10q equals p.
+
+00:26:06.220 --> 00:26:09.100 align:middle line:84%
+That's our optimization
+condition, 10q equals p,
+
+00:26:09.100 --> 00:26:11.090 align:middle line:90%
+marginal cost equals price.
+
+00:26:11.090 --> 00:26:13.170 align:middle line:90%
+Well, if you plug--
+
+00:26:13.170 --> 00:26:16.580 align:middle line:84%
+so if you plug that in, you
+get that average variable cost
+
+00:26:16.580 --> 00:26:20.660 align:middle line:84%
+in terms of price
+is 0.5 times p.
+
+00:26:20.660 --> 00:26:23.840 align:middle line:84%
+So what I did here, I
+created the variable cost.
+
+00:26:23.840 --> 00:26:26.700 align:middle line:84%
+I divided to make average
+variable costs, which is 5q.
+
+00:26:26.700 --> 00:26:29.660 align:middle line:84%
+I then substituted it in for
+the optimization condition
+
+00:26:29.660 --> 00:26:33.020 align:middle line:84%
+to get average variable
+cost 0.5 times p.
+
+00:26:33.020 --> 00:26:38.540 align:middle line:84%
+Well, 0.5 times p can
+never be greater than p.
+
+00:26:38.540 --> 00:26:41.180 align:middle line:84%
+Average-- this
+number is 0.5 times p
+
+00:26:41.180 --> 00:26:43.500 align:middle line:90%
+can never be greater than price.
+
+00:26:43.500 --> 00:26:45.830 align:middle line:90%
+This condition can never hold.
+
+00:26:45.830 --> 00:26:47.970 align:middle line:84%
+As a result with
+this cost function,
+
+00:26:47.970 --> 00:26:50.480 align:middle line:90%
+you'll never shut down.
+
+00:26:50.480 --> 00:26:53.270 align:middle line:84%
+It doesn't matter what profits
+are, you will not shut down.
+
+00:26:53.270 --> 00:26:54.240 align:middle line:90%
+OK?
+
+00:26:54.240 --> 00:26:57.950 align:middle line:84%
+This is a confusing concept
+that you need to work on,
+
+00:26:57.950 --> 00:27:02.660 align:middle line:84%
+but it's important to remember
+that when we develop supply
+
+00:27:02.660 --> 00:27:05.600 align:middle line:84%
+curves, we have to consider
+both what the supply curve looks
+
+00:27:05.600 --> 00:27:08.933 align:middle line:84%
+like and in the short run,
+whether you want to shut down.
+
+00:27:08.933 --> 00:27:10.350 align:middle line:84%
+So something you
+have to practice.
+
+00:27:10.350 --> 00:27:12.110 align:middle line:84%
+It's always a confusing
+concept, but we'll
+
+00:27:12.110 --> 00:27:14.390 align:middle line:90%
+give you some practice on that.
+
+00:27:14.390 --> 00:27:18.200 align:middle line:84%
+Now, armed with all
+this, we can come back
+
+00:27:18.200 --> 00:27:21.390 align:middle line:84%
+to actually creating
+what you wanted.
+
+00:27:21.390 --> 00:27:22.170 align:middle line:90%
+You are demanding.
+
+00:27:22.170 --> 00:27:24.420 align:middle line:84%
+You said John, where does
+that supply curve come from?
+
+00:27:24.420 --> 00:27:25.487 align:middle line:90%
+I need to know.
+
+00:27:25.487 --> 00:27:26.945 align:middle line:84%
+And I'm going to
+tell you now where
+
+00:27:26.945 --> 00:27:27.830 align:middle line:90%
+the supply curves comes from.
+
+00:27:27.830 --> 00:27:29.038 align:middle line:90%
+Now we get to wrap it all up.
+
+00:27:29.038 --> 00:27:31.050 align:middle line:84%
+Where the supply
+curve come from, well,
+
+00:27:31.050 --> 00:27:33.860 align:middle line:90%
+that's in figure 7-5.
+
+00:27:33.860 --> 00:27:41.090 align:middle line:84%
+Figure 7-5 shows you how much
+the firm wants to produce
+
+00:27:41.090 --> 00:27:44.240 align:middle line:90%
+at different levels of prices.
+
+00:27:44.240 --> 00:27:46.340 align:middle line:84%
+Well, when the
+price is 30, we know
+
+00:27:46.340 --> 00:27:48.470 align:middle line:90%
+it wants to produce three units.
+
+00:27:48.470 --> 00:27:51.720 align:middle line:84%
+When the price is 40, it says
+marginal cost equals the price,
+
+00:27:51.720 --> 00:27:53.630 align:middle line:90%
+that turns out to be 4 units.
+
+00:27:53.630 --> 00:27:57.080 align:middle line:84%
+It turns out the firm's
+production decision is--
+
+00:27:57.080 --> 00:28:00.650 align:middle line:84%
+price production curve is
+the marginal cost curve.
+
+00:28:00.650 --> 00:28:04.860 align:middle line:84%
+The supply curve is the
+marginal cost curve that--
+
+00:28:04.860 --> 00:28:06.710 align:middle line:84%
+so we already, two
+lectures ago told you,
+
+00:28:06.710 --> 00:28:09.080 align:middle line:84%
+or maybe it was last lecture--
+told you what supply is.
+
+00:28:09.080 --> 00:28:11.300 align:middle line:84%
+Supply curve is the
+marginal cost curve.
+
+00:28:11.300 --> 00:28:12.610 align:middle line:90%
+And think about the intuition.
+
+00:28:12.610 --> 00:28:14.800 align:middle line:84%
+The demand curve-- one
+second-- the demand
+
+00:28:14.800 --> 00:28:18.310 align:middle line:84%
+curve was the marginal
+willingness to pay for a good.
+
+00:28:18.310 --> 00:28:19.810 align:middle line:84%
+The demand curve
+was how much you're
+
+00:28:19.810 --> 00:28:21.350 align:middle line:84%
+willing to pay
+for the next good.
+
+00:28:21.350 --> 00:28:25.010 align:middle line:84%
+The supply curve is the marginal
+cost of producing the next good.
+
+00:28:25.010 --> 00:28:26.800 align:middle line:84%
+The supply curve is
+what does it cost
+
+00:28:26.800 --> 00:28:28.010 align:middle line:90%
+you to produce the next good.
+
+00:28:28.010 --> 00:28:29.878 align:middle line:84%
+So demand and supply
+meet with-- and I'll
+
+00:28:29.878 --> 00:28:31.420 align:middle line:84%
+get to that in a
+couple of lectures--
+
+00:28:31.420 --> 00:28:32.795 align:middle line:84%
+where marginal
+willingness to pay
+
+00:28:32.795 --> 00:28:34.628 align:middle line:84%
+for the good, how much
+you're willing to pay
+
+00:28:34.628 --> 00:28:37.180 align:middle line:84%
+for the next good, equals the
+marginal cost of producing
+
+00:28:37.180 --> 00:28:37.910 align:middle line:90%
+that next good.
+
+00:28:37.910 --> 00:28:39.710 align:middle line:84%
+That's where we get
+equilibrium Yes.
+
+00:28:39.710 --> 00:28:40.750 align:middle line:90%
+Question here.
+
+00:28:40.750 --> 00:28:43.750 align:middle line:84%
+AUDIENCE: So for that, p
+is less than VC over q.
+
+00:28:43.750 --> 00:28:48.040 align:middle line:84%
+So for the right-hand
+side is the average--
+
+00:28:48.040 --> 00:28:50.030 align:middle line:84%
+PROFESSOR: Average
+variable cost.
+
+00:28:50.030 --> 00:28:51.598 align:middle line:84%
+AUDIENCE: So could
+the left-hand also
+
+00:28:51.598 --> 00:28:54.075 align:middle line:84%
+be price instead of
+price times unit?
+
+00:28:54.075 --> 00:28:55.450 align:middle line:84%
+PROFESSOR: No,
+because I divided.
+
+00:28:55.450 --> 00:28:56.800 align:middle line:90%
+It's-- let me do it.
+
+00:28:56.800 --> 00:28:59.030 align:middle line:84%
+I did p times q is less
+than variable cost.
+
+00:28:59.030 --> 00:29:00.910 align:middle line:90%
+I then divided both sides by q.
+
+00:29:00.910 --> 00:29:02.680 align:middle line:84%
+So price should be
+less than variable--
+
+00:29:02.680 --> 00:29:04.680 align:middle line:90%
+than average variable cost.
+
+00:29:04.680 --> 00:29:07.515 align:middle line:84%
+AUDIENCE: So is that form of
+p would be like [INAUDIBLE].
+
+00:29:07.515 --> 00:29:11.250 align:middle line:90%
+
+
+00:29:11.250 --> 00:29:12.150 align:middle line:90%
+PROFESSOR: No.
+
+00:29:12.150 --> 00:29:13.000 align:middle line:90%
+Let me back up.
+
+00:29:13.000 --> 00:29:14.710 align:middle line:90%
+This is a general formula.
+
+00:29:14.710 --> 00:29:17.640 align:middle line:84%
+You'll shut down when price
+is less than variable costs.
+
+00:29:17.640 --> 00:29:19.240 align:middle line:90%
+That's the general formula.
+
+00:29:19.240 --> 00:29:23.020 align:middle line:84%
+Then I said in our case, what
+is average variable cost?
+
+00:29:23.020 --> 00:29:25.360 align:middle line:90%
+It's 5q, OK?
+
+00:29:25.360 --> 00:29:29.370 align:middle line:84%
+Now in equilibrium,
+we know what q is.
+
+00:29:29.370 --> 00:29:31.740 align:middle line:90%
+We know q is p over 10.
+
+00:29:31.740 --> 00:29:34.650 align:middle line:90%
+So I can just plug that in.
+
+00:29:34.650 --> 00:29:39.866 align:middle line:84%
+And then I show for our case,
+this formula never hold.
+
+00:29:39.866 --> 00:29:42.960 align:middle line:84%
+AUDIENCE: So then,
+in [INAUDIBLE]?
+
+00:29:42.960 --> 00:29:44.505 align:middle line:90%
+PROFESSOR: Giving q what?
+
+00:29:44.505 --> 00:29:46.080 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:29:46.080 --> 00:29:47.788 align:middle line:84%
+PROFESSOR: q at-- no,
+not at equilibrium,
+
+00:29:47.788 --> 00:29:49.290 align:middle line:90%
+at profit maximization.
+
+00:29:49.290 --> 00:29:52.260 align:middle line:84%
+Given q, if a firm
+is profit-maximizing,
+
+00:29:52.260 --> 00:29:55.180 align:middle line:84%
+they'll use this rule,
+marginal cost equals price.
+
+00:29:55.180 --> 00:29:58.110 align:middle line:84%
+If they use that rule,
+they'll never shut down.
+
+00:29:58.110 --> 00:29:59.260 align:middle line:90%
+Does that make sense?
+
+00:29:59.260 --> 00:29:59.760 align:middle line:90%
+OK.
+
+00:29:59.760 --> 00:30:00.343 align:middle line:90%
+Good question.
+
+00:30:00.343 --> 00:30:01.210 align:middle line:90%
+Good clarification.
+
+00:30:01.210 --> 00:30:02.640 align:middle line:90%
+Other questions about this?
+
+00:30:02.640 --> 00:30:04.190 align:middle line:90%
+AUDIENCE: What is--
+
+00:30:04.190 --> 00:30:09.000 align:middle line:84%
+[INAUDIBLE] maybe
+happiness or something?
+
+00:30:09.000 --> 00:30:11.057 align:middle line:90%
+But [INAUDIBLE] this is--
+
+00:30:11.057 --> 00:30:12.390 align:middle line:90%
+PROFESSOR: That's a great point.
+
+00:30:12.390 --> 00:30:14.430 align:middle line:84%
+We are-- we're dealing
+in integer worlds.
+
+00:30:14.430 --> 00:30:16.680 align:middle line:84%
+You can-- but you can do the
+whole thing fractionally.
+
+00:30:16.680 --> 00:30:19.490 align:middle line:84%
+The mathematics still holds,
+the mathematics still holds.
+
+00:30:19.490 --> 00:30:20.990 align:middle line:84%
+You just want--
+really, we're always
+
+00:30:20.990 --> 00:30:22.980 align:middle line:84%
+doing-- it's a
+derivative, ultimately.
+
+00:30:22.980 --> 00:30:27.740 align:middle line:84%
+The question is for the next
+epsilon unit of production,
+
+00:30:27.740 --> 00:30:31.040 align:middle line:84%
+is the variable cost
+greater than the price
+
+00:30:31.040 --> 00:30:33.300 align:middle line:90%
+you can sell it for?
+
+00:30:33.300 --> 00:30:33.800 align:middle line:90%
+OK?
+
+00:30:33.800 --> 00:30:35.420 align:middle line:90%
+Yeah.
+
+00:30:35.420 --> 00:30:38.610 align:middle line:84%
+AUDIENCE: So at the very bottom
+of the board on the left,
+
+00:30:38.610 --> 00:30:43.370 align:middle line:84%
+you said that ABC of
+equal to [INAUDIBLE]?
+
+00:30:43.370 --> 00:30:49.850 align:middle line:84%
+PROFESSOR: Yes, because it
+implies ABC equals 5q and 10q
+
+00:30:49.850 --> 00:30:51.110 align:middle line:90%
+equals p.
+
+00:30:51.110 --> 00:30:52.947 align:middle line:90%
+So I plugged in.
+
+00:30:52.947 --> 00:30:53.780 align:middle line:90%
+AUDIENCE: Thank you.
+
+00:30:53.780 --> 00:30:56.150 align:middle line:90%
+PROFESSOR: Yep.
+
+00:30:56.150 --> 00:30:56.970 align:middle line:90%
+OK.
+
+00:30:56.970 --> 00:31:00.850 align:middle line:84%
+So now, so the point is,
+the short-run supply curve
+
+00:31:00.850 --> 00:31:02.780 align:middle line:84%
+is simply the
+marginal cost curve,
+
+00:31:02.780 --> 00:31:05.620 align:middle line:90%
+but above the shutdown point.
+
+00:31:05.620 --> 00:31:07.547 align:middle line:84%
+So the supply curve
+has two things.
+
+00:31:07.547 --> 00:31:09.130 align:middle line:84%
+It's the marginal
+cost curve, but only
+
+00:31:09.130 --> 00:31:10.040 align:middle line:90%
+above the shutdown point.
+
+00:31:10.040 --> 00:31:11.707 align:middle line:84%
+In our case, there
+is no shutdown point,
+
+00:31:11.707 --> 00:31:12.500 align:middle line:90%
+so it's irrelevant.
+
+00:31:12.500 --> 00:31:16.840 align:middle line:84%
+But in general, the rule is
+the short-run supply curve
+
+00:31:16.840 --> 00:31:21.160 align:middle line:84%
+is the marginal cost curve
+above the shutdown point
+
+00:31:21.160 --> 00:31:23.720 align:middle line:84%
+is the technical definition
+of the short-run supply curve.
+
+00:31:23.720 --> 00:31:26.980 align:middle line:84%
+So it's above minimum
+average variable cost.
+
+00:31:26.980 --> 00:31:28.990 align:middle line:84%
+So technically, the
+short-run supply curve
+
+00:31:28.990 --> 00:31:35.050 align:middle line:84%
+is the marginal cost curve above
+minimum average variable costs.
+
+00:31:35.050 --> 00:31:38.020 align:middle line:84%
+And that's where the
+supply curve comes from.
+
+00:31:38.020 --> 00:31:41.223 align:middle line:84%
+Now, that is the
+firm's supply curve.
+
+00:31:41.223 --> 00:31:42.890 align:middle line:84%
+But we started this
+course with markets.
+
+00:31:42.890 --> 00:31:44.270 align:middle line:90%
+So let's go to markets.
+
+00:31:44.270 --> 00:31:48.190 align:middle line:84%
+What does the market
+supply curve look like?
+
+00:31:48.190 --> 00:31:50.330 align:middle line:84%
+I showed you this firm's
+supply is Figure 7-6.
+
+00:31:50.330 --> 00:31:52.163 align:middle line:84%
+What does the market
+supply curve look like?
+
+00:31:52.163 --> 00:31:54.670 align:middle line:90%
+Well, let's go to Figure 7-7.
+
+00:31:54.670 --> 00:31:57.700 align:middle line:84%
+Imagine initially,
+we have one firm.
+
+00:31:57.700 --> 00:31:59.580 align:middle line:90%
+That's S1.
+
+00:31:59.580 --> 00:32:01.660 align:middle line:84%
+We know what that firm's
+supply curve looks like.
+
+00:32:01.660 --> 00:32:02.670 align:middle line:90%
+We just developed it.
+
+00:32:02.670 --> 00:32:04.320 align:middle line:84%
+At a price of 10,
+they produce 1.
+
+00:32:04.320 --> 00:32:06.640 align:middle line:84%
+At a price of 30, they
+produce 3, and so on.
+
+00:32:06.640 --> 00:32:08.220 align:middle line:90%
+That's S1.
+
+00:32:08.220 --> 00:32:12.360 align:middle line:84%
+Now let's add a
+second identical firm.
+
+00:32:12.360 --> 00:32:16.330 align:middle line:84%
+Well, now at a price of 10, you
+get 1 produced by each firm.
+
+00:32:16.330 --> 00:32:17.700 align:middle line:90%
+That's 2.
+
+00:32:17.700 --> 00:32:20.500 align:middle line:84%
+And at a price of 30, you
+get 3 produced by each firm.
+
+00:32:20.500 --> 00:32:22.290 align:middle line:90%
+That's six.
+
+00:32:22.290 --> 00:32:26.310 align:middle line:84%
+Now let's add a third
+identical firm, and so on.
+
+00:32:26.310 --> 00:32:30.720 align:middle line:84%
+As you add identical firms,
+the market supply curve
+
+00:32:30.720 --> 00:32:34.510 align:middle line:84%
+is a flatter version of
+the firm's supply curve.
+
+00:32:34.510 --> 00:32:38.640 align:middle line:84%
+In other words, market supply
+is a more elastic version
+
+00:32:38.640 --> 00:32:42.000 align:middle line:90%
+of firm's supply.
+
+00:32:42.000 --> 00:32:45.040 align:middle line:84%
+Market supply is a more elastic
+version of firm's supply.
+
+00:32:45.040 --> 00:32:48.810 align:middle line:84%
+So as more identical
+firms produce the good,
+
+00:32:48.810 --> 00:32:52.350 align:middle line:84%
+as more identical
+firms produce the good,
+
+00:32:52.350 --> 00:32:55.160 align:middle line:84%
+the more elastic is
+the supply curve.
+
+00:32:55.160 --> 00:32:59.568 align:middle line:90%
+
+
+00:32:59.568 --> 00:33:03.250 align:middle line:84%
+Now, this will give you a hint
+to where we head next time.
+
+00:33:03.250 --> 00:33:05.650 align:middle line:84%
+Just want to ask a
+question about next time.
+
+00:33:05.650 --> 00:33:08.940 align:middle line:84%
+If I said competitive markets
+have an infinite number of firms
+
+00:33:08.940 --> 00:33:11.280 align:middle line:84%
+and I said the more firms
+are, the more elastic
+
+00:33:11.280 --> 00:33:12.770 align:middle line:84%
+the supply curve,
+think about what
+
+00:33:12.770 --> 00:33:14.520 align:middle line:84%
+that implies to the
+supply curve and we'll
+
+00:33:14.520 --> 00:33:17.280 align:middle line:84%
+talk about that next time
+about how that works.
+
+00:33:17.280 --> 00:33:20.980 align:middle line:84%
+But for now, let's talk
+about one more thing.
+
+00:33:20.980 --> 00:33:23.500 align:middle line:84%
+And then I want to go back and
+redo it all to make it clear.
+
+00:33:23.500 --> 00:33:24.958 align:middle line:84%
+The last thing I
+want to talk about
+
+00:33:24.958 --> 00:33:26.560 align:middle line:90%
+is the long-run supply curve.
+
+00:33:26.560 --> 00:33:30.000 align:middle line:84%
+So far, I've been talking
+about the short-run only.
+
+00:33:30.000 --> 00:33:32.200 align:middle line:84%
+What about the
+long-run supply curve?
+
+00:33:32.200 --> 00:33:34.500 align:middle line:84%
+Well, it turns out the
+long-run supply curve is just
+
+00:33:34.500 --> 00:33:37.180 align:middle line:84%
+the marginal cost curve, but
+without the shutdown rule,
+
+00:33:37.180 --> 00:33:39.550 align:middle line:84%
+because in the long run,
+if profits are negative,
+
+00:33:39.550 --> 00:33:40.680 align:middle line:90%
+you do shut down.
+
+00:33:40.680 --> 00:33:43.290 align:middle line:84%
+Because the long-run fixed
+costs aren't fixed, right?
+
+00:33:43.290 --> 00:33:45.690 align:middle line:84%
+So in the long run,
+the supply curve
+
+00:33:45.690 --> 00:33:48.930 align:middle line:84%
+is just the marginal
+cost curve, full stop.
+
+00:33:48.930 --> 00:33:52.080 align:middle line:84%
+As long as profits
+are greater than 0,
+
+00:33:52.080 --> 00:33:53.230 align:middle line:90%
+there's no shutdown rule.
+
+00:33:53.230 --> 00:33:54.753 align:middle line:84%
+As long as you're
+making money, you
+
+00:33:54.753 --> 00:33:56.670 align:middle line:84%
+pick a point where price
+equals marginal cost.
+
+00:33:56.670 --> 00:33:58.130 align:middle line:84%
+The only difference in the
+short run and the long run
+
+00:33:58.130 --> 00:33:59.710 align:middle line:84%
+here is that in
+the long run, you
+
+00:33:59.710 --> 00:34:02.330 align:middle line:84%
+don't have this extra
+annoying shutdown rule.
+
+00:34:02.330 --> 00:34:04.610 align:middle line:84%
+It's just basically--
+the long and supply
+
+00:34:04.610 --> 00:34:06.863 align:middle line:84%
+curve is marginal cost
+as long as marginal--
+
+00:34:06.863 --> 00:34:08.780 align:middle line:84%
+as long as price is
+above-- as long as profits
+
+00:34:08.780 --> 00:34:10.699 align:middle line:90%
+are greater than 0.
+
+00:34:10.699 --> 00:34:15.389 align:middle line:90%
+So that is the long run.
+
+00:34:15.389 --> 00:34:17.150 align:middle line:84%
+So the idea is in
+the short run, you're
+
+00:34:17.150 --> 00:34:18.983 align:middle line:84%
+willing to lose money
+because you can always
+
+00:34:18.983 --> 00:34:20.340 align:middle line:90%
+re-optimize your capital.
+
+00:34:20.340 --> 00:34:22.558 align:middle line:84%
+You can always go back and
+change your fixed costs.
+
+00:34:22.558 --> 00:34:24.600 align:middle line:84%
+But in the long run, you've
+already optimized it.
+
+00:34:24.600 --> 00:34:25.500 align:middle line:84%
+If you've done all
+your optimizing,
+
+00:34:25.500 --> 00:34:27.833 align:middle line:84%
+you're still losing money,
+you're just shit out of luck.
+
+00:34:27.833 --> 00:34:29.929 align:middle line:84%
+You just-- you should
+get out of the business
+
+00:34:29.929 --> 00:34:32.780 align:middle line:84%
+because there's no more
+optimization you can do.
+
+00:34:32.780 --> 00:34:33.870 align:middle line:90%
+All right?
+
+00:34:33.870 --> 00:34:36.710 align:middle line:90%
+Questions about that.
+
+00:34:36.710 --> 00:34:41.389 align:middle line:84%
+All right, so let's now
+put this all together
+
+00:34:41.389 --> 00:34:44.175 align:middle line:84%
+to derive the
+short-run equilibrium.
+
+00:34:44.175 --> 00:34:50.989 align:middle line:90%
+
+
+00:34:50.989 --> 00:34:52.730 align:middle line:84%
+I'm going to
+mathematically get you
+
+00:34:52.730 --> 00:34:56.505 align:middle line:84%
+back to where we started
+in the first lecture.
+
+00:34:56.505 --> 00:34:59.740 align:middle line:90%
+
+
+00:34:59.740 --> 00:35:01.753 align:middle line:84%
+I'm going to start
+with the primitives.
+
+00:35:01.753 --> 00:35:03.170 align:middle line:84%
+How do you find
+short equilibrium?
+
+00:35:03.170 --> 00:35:07.875 align:middle line:84%
+The first is Step A is
+you get the supply curve.
+
+00:35:07.875 --> 00:35:10.990 align:middle line:90%
+
+
+00:35:10.990 --> 00:35:12.590 align:middle line:90%
+How do you get the supply curve?
+
+00:35:12.590 --> 00:35:13.940 align:middle line:90%
+Well, we know all the steps.
+
+00:35:13.940 --> 00:35:15.565 align:middle line:84%
+You start with the
+production function.
+
+00:35:15.565 --> 00:35:18.130 align:middle line:84%
+Step 1, start with the
+production function.
+
+00:35:18.130 --> 00:35:19.630 align:middle line:84%
+In our case, the
+production function
+
+00:35:19.630 --> 00:35:24.400 align:middle line:84%
+was q equals square
+root of l times k.
+
+00:35:24.400 --> 00:35:27.970 align:middle line:90%
+That's step 1.
+
+00:35:27.970 --> 00:35:30.977 align:middle line:84%
+Step 2 is you get input prices,
+which once again, are still
+
+00:35:30.977 --> 00:35:31.810 align:middle line:90%
+given at this point.
+
+00:35:31.810 --> 00:35:33.410 align:middle line:90%
+We haven't endogenized them.
+
+00:35:33.410 --> 00:35:34.250 align:middle line:90%
+They're still given.
+
+00:35:34.250 --> 00:35:38.950 align:middle line:84%
+And we had w equals
+5, r equals 10.
+
+00:35:38.950 --> 00:35:40.690 align:middle line:90%
+OK?
+
+00:35:40.690 --> 00:35:43.015 align:middle line:84%
+Step 3-- I'm sorry, you
+have your assumptions.
+
+00:35:43.015 --> 00:35:45.640 align:middle line:84%
+And then the third thing is you
+have a fixed amount of capital,
+
+00:35:45.640 --> 00:35:47.180 align:middle line:90%
+k bar equals 1.
+
+00:35:47.180 --> 00:35:49.250 align:middle line:84%
+So you start with
+production function.
+
+00:35:49.250 --> 00:35:51.190 align:middle line:90%
+You have your three assumptions.
+
+00:35:51.190 --> 00:35:53.770 align:middle line:84%
+Once again, we know where
+k bar equals 1 comes from.
+
+00:35:53.770 --> 00:35:56.430 align:middle line:84%
+That comes from
+long-run optimization
+
+00:35:56.430 --> 00:35:59.520 align:middle line:84%
+where w and r come from,
+you haven't learned yet.
+
+00:35:59.520 --> 00:36:01.012 align:middle line:84%
+But in the short
+run, k is fixed.
+
+00:36:01.012 --> 00:36:02.220 align:middle line:90%
+So you start with production.
+
+00:36:02.220 --> 00:36:03.387 align:middle line:90%
+You have those three things.
+
+00:36:03.387 --> 00:36:07.750 align:middle line:84%
+We know based on that how to
+develop a cost function, OK?
+
+00:36:07.750 --> 00:36:09.460 align:middle line:84%
+We know how to develop
+a cost function.
+
+00:36:09.460 --> 00:36:12.760 align:middle line:84%
+We know that with these
+three we develop--
+
+00:36:12.760 --> 00:36:15.270 align:middle line:84%
+we developed in a previous
+lecture that with this
+
+00:36:15.270 --> 00:36:18.310 align:middle line:84%
+production function and
+these three assumptions,
+
+00:36:18.310 --> 00:36:22.500 align:middle line:84%
+you get that the cost as a
+function of quantity is 10 plus
+
+00:36:22.500 --> 00:36:23.890 align:middle line:90%
+5q squared.
+
+00:36:23.890 --> 00:36:27.040 align:middle line:84%
+We developed that in
+the previous lecture.
+
+00:36:27.040 --> 00:36:32.070 align:middle line:84%
+So as I said, if I give
+you a production function,
+
+00:36:32.070 --> 00:36:36.250 align:middle line:84%
+I give you an amount of capital,
+and I give you input prices,
+
+00:36:36.250 --> 00:36:38.430 align:middle line:84%
+you can solve for the
+firm's cost function.
+
+00:36:38.430 --> 00:36:40.680 align:middle line:90%
+You know how to do that now.
+
+00:36:40.680 --> 00:36:43.640 align:middle line:84%
+Now, if you know the
+firm's cost function,
+
+00:36:43.640 --> 00:36:45.880 align:middle line:90%
+you know marginal cost.
+
+00:36:45.880 --> 00:36:49.080 align:middle line:84%
+Well, marginal cost is just
+the derivative of cost respect
+
+00:36:49.080 --> 00:36:51.043 align:middle line:84%
+to quantity, which
+in our case is 10q.
+
+00:36:51.043 --> 00:36:55.770 align:middle line:90%
+
+
+00:36:55.770 --> 00:37:03.570 align:middle line:84%
+We also know that in the
+firm's maximized profits
+
+00:37:03.570 --> 00:37:05.345 align:middle line:90%
+when marginal cost equals price.
+
+00:37:05.345 --> 00:37:07.890 align:middle line:90%
+
+
+00:37:07.890 --> 00:37:16.725 align:middle line:84%
+In other words, the supply curve
+is q equals 10 equals p over 10.
+
+00:37:16.725 --> 00:37:19.520 align:middle line:90%
+
+
+00:37:19.520 --> 00:37:22.810 align:middle line:84%
+q equals p over 10
+is our supply curve.
+
+00:37:22.810 --> 00:37:24.990 align:middle line:84%
+We've just developed
+the supply curve.
+
+00:37:24.990 --> 00:37:27.360 align:middle line:84%
+All I had to tell you
+to get the supply curve
+
+00:37:27.360 --> 00:37:30.150 align:middle line:84%
+was a production function
+and those three key input
+
+00:37:30.150 --> 00:37:31.200 align:middle line:90%
+assumptions.
+
+00:37:31.200 --> 00:37:34.950 align:middle line:84%
+Based on that, you have all you
+need to develop a supply curve.
+
+00:37:34.950 --> 00:37:38.010 align:middle line:84%
+You then have to check the
+shutdown condition, which
+
+00:37:38.010 --> 00:37:39.940 align:middle line:84%
+we know in this
+case is irrelevant.
+
+00:37:39.940 --> 00:37:41.370 align:middle line:90%
+But you have to check it.
+
+00:37:41.370 --> 00:37:47.310 align:middle line:84%
+So it's q plus p over 10 where
+average variable cost is greater
+
+00:37:47.310 --> 00:37:49.590 align:middle line:84%
+than price, which
+we know is always--
+
+00:37:49.590 --> 00:37:53.010 align:middle line:90%
+which we know is always true.
+
+00:37:53.010 --> 00:37:54.825 align:middle line:84%
+I'm sorry, where price
+is greater, less--
+
+00:37:54.825 --> 00:37:56.200 align:middle line:84%
+everywhere costs
+less than price.
+
+00:37:56.200 --> 00:37:59.010 align:middle line:84%
+I'm sorry, which we know is
+always true in this case.
+
+00:37:59.010 --> 00:38:02.190 align:middle line:90%
+So that's the supply curve.
+
+00:38:02.190 --> 00:38:03.963 align:middle line:90%
+We've just developed it.
+
+00:38:03.963 --> 00:38:05.130 align:middle line:90%
+And I only had to give you--
+
+00:38:05.130 --> 00:38:07.800 align:middle line:84%
+I only had to give you two
+things, the production function
+
+00:38:07.800 --> 00:38:09.970 align:middle line:84%
+and those-- and those
+three assumptions.
+
+00:38:09.970 --> 00:38:10.960 align:middle line:90%
+Questions about that?
+
+00:38:10.960 --> 00:38:11.960 align:middle line:90%
+Yeah.
+
+00:38:11.960 --> 00:38:13.493 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+5q squared?
+
+00:38:13.493 --> 00:38:14.410 align:middle line:90%
+PROFESSOR: 5q squared.
+
+00:38:14.410 --> 00:38:18.153 align:middle line:84%
+So basically, just quick,
+quick math on this.
+
+00:38:18.153 --> 00:38:20.070 align:middle line:84%
+OK, let's go back and
+do the math on this real
+
+00:38:20.070 --> 00:38:22.270 align:middle line:90%
+quickly just to review.
+
+00:38:22.270 --> 00:38:24.690 align:middle line:90%
+Take this production function.
+
+00:38:24.690 --> 00:38:27.040 align:middle line:90%
+q equals square root of k to l.
+
+00:38:27.040 --> 00:38:28.080 align:middle line:90%
+Break out l.
+
+00:38:28.080 --> 00:38:31.530 align:middle line:90%
+That's q squared over k bar.
+
+00:38:31.530 --> 00:38:34.210 align:middle line:90%
+l is q squared over k bar.
+
+00:38:34.210 --> 00:38:38.340 align:middle line:84%
+Then re-express--
+then write a cost
+
+00:38:38.340 --> 00:38:42.280 align:middle line:84%
+equation as a
+function of just q.
+
+00:38:42.280 --> 00:38:46.810 align:middle line:84%
+You can write that as
+cost, k and q, I'm sorry.
+
+00:38:46.810 --> 00:38:56.200 align:middle line:84%
+M cost equals 10 k bar
+plus 5q squared over k bar.
+
+00:38:56.200 --> 00:38:57.790 align:middle line:84%
+I just-- because
+that's the amount--
+
+00:38:57.790 --> 00:39:00.373 align:middle line:84%
+that's the right-- that's the
+amount of labor you want to use.
+
+00:39:00.373 --> 00:39:01.760 align:middle line:90%
+So that's your cost function.
+
+00:39:01.760 --> 00:39:07.660 align:middle line:84%
+You plug in k bar equals 1,
+and you get C equals 10 plus 5q
+
+00:39:07.660 --> 00:39:09.250 align:middle line:90%
+squared.
+
+00:39:09.250 --> 00:39:10.930 align:middle line:90%
+OK?
+
+00:39:10.930 --> 00:39:12.130 align:middle line:90%
+Does that make sense?
+
+00:39:12.130 --> 00:39:13.960 align:middle line:90%
+AUDIENCE: Yeah, you bet.
+
+00:39:13.960 --> 00:39:15.190 align:middle line:90%
+PROFESSOR: OK.
+
+00:39:15.190 --> 00:39:20.170 align:middle line:84%
+So now we have the firm's supply
+curve, the firm's supply curve,
+
+00:39:20.170 --> 00:39:27.310 align:middle line:84%
+leads us to Step B, which is,
+we got to make a market supply
+
+00:39:27.310 --> 00:39:27.810 align:middle line:90%
+curve.
+
+00:39:27.810 --> 00:39:31.810 align:middle line:90%
+
+
+00:39:31.810 --> 00:39:34.030 align:middle line:84%
+Well, to make the
+market supply curve,
+
+00:39:34.030 --> 00:39:37.300 align:middle line:84%
+we need to know how many
+firms are in the market.
+
+00:39:37.300 --> 00:39:39.700 align:middle line:84%
+Now I'm going to have to throw
+another assumption at you.
+
+00:39:39.700 --> 00:39:42.167 align:middle line:84%
+Next time I'll tell you
+where to get this from.
+
+00:39:42.167 --> 00:39:43.750 align:middle line:84%
+All the assumptions
+I'm making, you'll
+
+00:39:43.750 --> 00:39:44.950 align:middle line:84%
+eventually going to know
+where they come from.
+
+00:39:44.950 --> 00:39:47.680 align:middle line:84%
+You know where w comes from, and
+r comes from, and k comes from.
+
+00:39:47.680 --> 00:39:48.750 align:middle line:84%
+Another subject I'm
+going to throw at you
+
+00:39:48.750 --> 00:39:51.280 align:middle line:84%
+is little n, the number
+of firms in the market.
+
+00:39:51.280 --> 00:39:55.500 align:middle line:84%
+And let's just assume for
+now little n equals 6.
+
+00:39:55.500 --> 00:39:58.522 align:middle line:84%
+And I'll tell you next
+lecture how you get that.
+
+00:39:58.522 --> 00:40:00.730 align:middle line:84%
+But for now, it's useful to
+start with an assumption.
+
+00:40:00.730 --> 00:40:02.760 align:middle line:84%
+Assume there's six
+firms in the market.
+
+00:40:02.760 --> 00:40:05.500 align:middle line:84%
+So what is the total
+quantity in the market?
+
+00:40:05.500 --> 00:40:09.450 align:middle line:84%
+Well, the total quantity
+is just six little qs.
+
+00:40:09.450 --> 00:40:13.440 align:middle line:84%
+And we know little
+q equals p over 10.
+
+00:40:13.440 --> 00:40:15.630 align:middle line:84%
+We know little q
+equals p over-- we
+
+00:40:15.630 --> 00:40:17.350 align:middle line:90%
+know little q equals p over 10.
+
+00:40:17.350 --> 00:40:21.900 align:middle line:84%
+So the supply curve is
+q equals 3/5 times p.
+
+00:40:21.900 --> 00:40:25.560 align:middle line:84%
+That's the market supply curve,
+which is just the firm's supply
+
+00:40:25.560 --> 00:40:28.110 align:middle line:90%
+curve applied to six firms.
+
+00:40:28.110 --> 00:40:31.290 align:middle line:90%
+That's the market supply curve.
+
+00:40:31.290 --> 00:40:33.270 align:middle line:90%
+That's Step 2.
+
+00:40:33.270 --> 00:40:36.793 align:middle line:84%
+Step 3 is you have
+a demand curve.
+
+00:40:36.793 --> 00:40:39.210 align:middle line:84%
+Now I'm not going to go back
+through all the math of that.
+
+00:40:39.210 --> 00:40:40.930 align:middle line:84%
+We spent a couple
+of lectures on this.
+
+00:40:40.930 --> 00:40:42.388 align:middle line:84%
+But you know how
+to derive a demand
+
+00:40:42.388 --> 00:40:45.875 align:middle line:84%
+curve as long as I give you
+prices and income and utility.
+
+00:40:45.875 --> 00:40:47.640 align:middle line:84%
+You know how to
+derive a demand curve.
+
+00:40:47.640 --> 00:40:48.472 align:middle line:90%
+You've done that.
+
+00:40:48.472 --> 00:40:49.680 align:middle line:90%
+You do it on the problem set.
+
+00:40:49.680 --> 00:40:51.200 align:middle line:90%
+You'll do it a bunch of times.
+
+00:40:51.200 --> 00:40:54.210 align:middle line:84%
+Let's say, in this case,
+just to make life easy,
+
+00:40:54.210 --> 00:40:57.840 align:middle line:84%
+the demand curve I get if I do
+that is 48q equals 48 minus p,
+
+00:40:57.840 --> 00:41:02.060 align:middle line:84%
+the market demand curve I'm not
+going to go back through all
+
+00:41:02.060 --> 00:41:03.930 align:middle line:84%
+those steps because
+that would be too much.
+
+00:41:03.930 --> 00:41:06.513 align:middle line:84%
+But hopefully, you can go back
+and review your consumer theory
+
+00:41:06.513 --> 00:41:08.160 align:middle line:90%
+to get that.
+
+00:41:08.160 --> 00:41:11.070 align:middle line:84%
+And I'm just-- I mean, just
+making this up for this example.
+
+00:41:11.070 --> 00:41:12.800 align:middle line:84%
+But how to derive
+a demand curve.
+
+00:41:12.800 --> 00:41:21.470 align:middle line:84%
+So now, we get equilibrium is
+where demand equals supply,
+
+00:41:21.470 --> 00:41:27.280 align:middle line:90%
+where 48 minus p equals 3/5 p.
+
+00:41:27.280 --> 00:41:32.090 align:middle line:84%
+Two equations-- we
+had two-- we set--
+
+00:41:32.090 --> 00:41:35.120 align:middle line:84%
+we set these equal to each
+other to get equilibrium.
+
+00:41:35.120 --> 00:41:42.920 align:middle line:90%
+So we get that q star equals 18.
+
+00:41:42.920 --> 00:41:47.720 align:middle line:84%
+The market-- the equilibrium
+quantity in the market is 18.
+
+00:41:47.720 --> 00:41:48.590 align:middle line:90%
+Why?
+
+00:41:48.590 --> 00:41:51.917 align:middle line:84%
+Because I know the
+market supply curve.
+
+00:41:51.917 --> 00:41:53.750 align:middle line:84%
+I know the market demand
+curve, which I just
+
+00:41:53.750 --> 00:41:55.020 align:middle line:90%
+made up for this case.
+
+00:41:55.020 --> 00:41:57.390 align:middle line:90%
+But you know how to get one.
+
+00:41:57.390 --> 00:41:58.980 align:middle line:90%
+I set them equal to each other.
+
+00:41:58.980 --> 00:42:02.360 align:middle line:90%
+And I get q star equals 18.
+
+00:42:02.360 --> 00:42:06.660 align:middle line:90%
+But that's the market supply.
+
+00:42:06.660 --> 00:42:08.040 align:middle line:90%
+What about each firm?
+
+00:42:08.040 --> 00:42:10.400 align:middle line:84%
+You want to know what each
+firm is going to produce.
+
+00:42:10.400 --> 00:42:15.980 align:middle line:84%
+Well, we know that there's
+six firms in this market,
+
+00:42:15.980 --> 00:42:18.500 align:middle line:90%
+and they're identical.
+
+00:42:18.500 --> 00:42:23.300 align:middle line:84%
+So that means that in this
+market, each firm for q star
+
+00:42:23.300 --> 00:42:27.220 align:middle line:84%
+to be 18, little
+q star must be 3.
+
+00:42:27.220 --> 00:42:29.930 align:middle line:90%
+
+
+00:42:29.930 --> 00:42:32.490 align:middle line:84%
+Well, how do we know
+if that's the case?
+
+00:42:32.490 --> 00:42:41.600 align:middle line:84%
+Well, we know that if q star
+equals 18, what's the price?
+
+00:42:41.600 --> 00:42:47.260 align:middle line:90%
+Well, we know q equals 3/5 p.
+
+00:42:47.260 --> 00:42:51.143 align:middle line:84%
+So if q star equals
+18, p star equals what?
+
+00:42:51.143 --> 00:42:51.643 align:middle line:90%
+30.
+
+00:42:51.643 --> 00:42:56.230 align:middle line:90%
+
+
+00:42:56.230 --> 00:42:58.490 align:middle line:84%
+There's two equations
+and two unknowns.
+
+00:42:58.490 --> 00:43:01.340 align:middle line:84%
+One equation was q
+equals 48 minus p.
+
+00:43:01.340 --> 00:43:04.150 align:middle line:90%
+One equation was q equals 3/5 p.
+
+00:43:04.150 --> 00:43:07.030 align:middle line:84%
+I solved them for q star, but
+I can also solve for p star.
+
+00:43:07.030 --> 00:43:08.202 align:middle line:90%
+p star is 30.
+
+00:43:08.202 --> 00:43:09.910 align:middle line:84%
+You can get it from
+the demand curve too.
+
+00:43:09.910 --> 00:43:13.010 align:middle line:90%
+48 minus 18 is 30.
+
+00:43:13.010 --> 00:43:15.340 align:middle line:90%
+So p star is 30.
+
+00:43:15.340 --> 00:43:19.355 align:middle line:84%
+Well, we know each firm sets
+price equal to marginal cost.
+
+00:43:19.355 --> 00:43:21.313 align:middle line:84%
+So now we can go back to
+get the firm's supply.
+
+00:43:21.313 --> 00:43:25.390 align:middle line:90%
+
+
+00:43:25.390 --> 00:43:28.510 align:middle line:84%
+Firm supply is where price
+equals marginal cost.
+
+00:43:28.510 --> 00:43:30.370 align:middle line:90%
+Price is 30.
+
+00:43:30.370 --> 00:43:32.180 align:middle line:90%
+Marginal cost is 10q.
+
+00:43:32.180 --> 00:43:39.810 align:middle line:84%
+So optimal firm production is
+3, which is what it has to be.
+
+00:43:39.810 --> 00:43:42.545 align:middle line:84%
+The magic of this
+market is that each firm
+
+00:43:42.545 --> 00:43:44.670 align:middle line:84%
+is producing exactly what
+the aggregate market says
+
+00:43:44.670 --> 00:43:45.503 align:middle line:90%
+they should produce.
+
+00:43:45.503 --> 00:43:48.760 align:middle line:90%
+
+
+00:43:48.760 --> 00:43:53.040 align:middle line:84%
+So basically we solved-- we
+took a firm-- we took firms.
+
+00:43:53.040 --> 00:43:56.380 align:middle line:84%
+We built them up to the firms
+that were taking a given price.
+
+00:43:56.380 --> 00:43:57.670 align:middle line:90%
+Remember, we went to the firm.
+
+00:43:57.670 --> 00:43:58.980 align:middle line:90%
+We didn't specify price.
+
+00:43:58.980 --> 00:44:00.970 align:middle line:90%
+Prices-- they're price-takers.
+
+00:44:00.970 --> 00:44:03.640 align:middle line:84%
+That's just a given from
+God from their perspective
+
+00:44:03.640 --> 00:44:05.890 align:middle line:84%
+When you set up your blanket
+outside the Eiffel Tower,
+
+00:44:05.890 --> 00:44:09.510 align:middle line:84%
+just look at what
+everybody else is charging.
+
+00:44:09.510 --> 00:44:12.970 align:middle line:84%
+We then-- so we left
+p to be solved for.
+
+00:44:12.970 --> 00:44:14.673 align:middle line:90%
+We then used demand.
+
+00:44:14.673 --> 00:44:16.090 align:middle line:84%
+We then take that
+firm's decision,
+
+00:44:16.090 --> 00:44:18.630 align:middle line:90%
+make it a market decision.
+
+00:44:18.630 --> 00:44:23.820 align:middle line:84%
+We then said we'll set that
+market decision equal to market
+
+00:44:23.820 --> 00:44:25.320 align:middle line:90%
+demand.
+
+00:44:25.320 --> 00:44:31.080 align:middle line:84%
+And that gives you an optimal
+market supply and market price.
+
+00:44:31.080 --> 00:44:33.670 align:middle line:90%
+
+
+00:44:33.670 --> 00:44:36.560 align:middle line:84%
+And that market supply
+implies that each firm
+
+00:44:36.560 --> 00:44:37.890 align:middle line:90%
+must be producing 3.
+
+00:44:37.890 --> 00:44:40.890 align:middle line:84%
+Well, it turns out at that
+price, each firm is producing 3.
+
+00:44:40.890 --> 00:44:43.980 align:middle line:84%
+So you're at an equilibrium
+where everybody's satisfied.
+
+00:44:43.980 --> 00:44:46.860 align:middle line:84%
+Consumers are satisfied because
+the demand is being met.
+
+00:44:46.860 --> 00:44:49.740 align:middle line:84%
+Consumer's willingness
+to pay is 48 minus p.
+
+00:44:49.740 --> 00:44:51.910 align:middle line:90%
+Well, the price is 18.
+
+00:44:51.910 --> 00:44:52.410 align:middle line:90%
+I'm sorry.
+
+00:44:52.410 --> 00:44:53.790 align:middle line:84%
+The price is 30,
+so they want 18.
+
+00:44:53.790 --> 00:44:55.040 align:middle line:90%
+That's what they get.
+
+00:44:55.040 --> 00:44:59.330 align:middle line:84%
+Firms are satisfied because
+aggregate supply is 3/5 p.
+
+00:44:59.330 --> 00:45:01.220 align:middle line:84%
+And each individual
+firm is satisfied
+
+00:45:01.220 --> 00:45:03.030 align:middle line:84%
+because price equals
+marginal cost.
+
+00:45:03.030 --> 00:45:04.170 align:middle line:90%
+We're done.
+
+00:45:04.170 --> 00:45:07.250 align:middle line:84%
+That's the magic
+of the market, OK?
+
+00:45:07.250 --> 00:45:12.162 align:middle line:84%
+And this is the beauty of
+being at MIT and teaching you
+
+00:45:12.162 --> 00:45:14.370 align:middle line:84%
+what is usually taught in
+intermediate microeconomics
+
+00:45:14.370 --> 00:45:15.210 align:middle line:90%
+at most universities.
+
+00:45:15.210 --> 00:45:17.293 align:middle line:84%
+You'll never find an
+introductory economics course
+
+00:45:17.293 --> 00:45:20.060 align:middle line:84%
+that does this OK, which
+this is the magic of bringing
+
+00:45:20.060 --> 00:45:21.630 align:middle line:90%
+mathematics to economics.
+
+00:45:21.630 --> 00:45:23.970 align:middle line:84%
+Before Paul Samuelson
+taught this class,
+
+00:45:23.970 --> 00:45:26.810 align:middle line:84%
+people would teach the
+graph and be done with it.
+
+00:45:26.810 --> 00:45:29.900 align:middle line:84%
+And what we've done is we've
+said, you guys want the math?
+
+00:45:29.900 --> 00:45:30.900 align:middle line:90%
+I'm giving you the math.
+
+00:45:30.900 --> 00:45:33.770 align:middle line:84%
+I have never, ever gotten
+a complaint in this course
+
+00:45:33.770 --> 00:45:35.010 align:middle line:90%
+that I do too much math.
+
+00:45:35.010 --> 00:45:37.112 align:middle line:84%
+I only get complaints I
+do too little math, which
+
+00:45:37.112 --> 00:45:38.070 align:middle line:90%
+is unbelievably unique.
+
+00:45:38.070 --> 00:45:40.112 align:middle line:84%
+I can't imagine any other
+university in the world
+
+00:45:40.112 --> 00:45:42.650 align:middle line:84%
+where the major complaint you
+get is you do too little math.
+
+00:45:42.650 --> 00:45:43.440 align:middle line:90%
+OK?
+
+00:45:43.440 --> 00:45:45.558 align:middle line:84%
+So I wanted to explicitly
+write out here the math
+
+00:45:45.558 --> 00:45:47.850 align:middle line:84%
+because I think this is a
+helpful way to understand it.
+
+00:45:47.850 --> 00:45:50.360 align:middle line:84%
+But you should have the
+intuition, the graphics,
+
+00:45:50.360 --> 00:45:51.770 align:middle line:90%
+and the math.
+
+00:45:51.770 --> 00:45:53.160 align:middle line:90%
+Questions about that?
+
+00:45:53.160 --> 00:45:54.207 align:middle line:90%
+Yeah.
+
+00:45:54.207 --> 00:45:56.765 align:middle line:84%
+AUDIENCE: What is
+the 3/5p about?
+
+00:45:56.765 --> 00:45:58.980 align:middle line:84%
+PROFESSOR: The 3/5p is
+the aggregate quantity.
+
+00:45:58.980 --> 00:46:01.050 align:middle line:84%
+I assume there's
+six identical firms.
+
+00:46:01.050 --> 00:46:04.160 align:middle line:84%
+Each firm, I said, was
+producing 10 over p.
+
+00:46:04.160 --> 00:46:07.940 align:middle line:90%
+So six times 10 over p is 3/5 p.
+
+00:46:07.940 --> 00:46:09.390 align:middle line:90%
+Good clarifying question.
+
+00:46:09.390 --> 00:46:09.920 align:middle line:90%
+Yeah.
+
+00:46:09.920 --> 00:46:12.380 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:46:12.380 --> 00:46:13.710 align:middle line:90%
+PROFESSOR: q star equals 18.
+
+00:46:13.710 --> 00:46:14.660 align:middle line:90%
+Well, I solved here.
+
+00:46:14.660 --> 00:46:16.380 align:middle line:84%
+I had two equations
+and two unknown.
+
+00:46:16.380 --> 00:46:20.540 align:middle line:84%
+One is the demand curve,
+Hugo's 48 minus p.
+
+00:46:20.540 --> 00:46:22.070 align:middle line:90%
+The other supply curve--
+
+00:46:22.070 --> 00:46:23.930 align:middle line:90%
+q equals 3/5p.
+
+00:46:23.930 --> 00:46:26.370 align:middle line:84%
+So I set 48 minus
+p equal to 3/5p,
+
+00:46:26.370 --> 00:46:28.450 align:middle line:84%
+and I get q star equals
+18 and p star equals 30.
+
+00:46:28.450 --> 00:46:31.180 align:middle line:90%
+
+
+00:46:31.180 --> 00:46:31.847 align:middle line:90%
+Other questions?
+
+00:46:31.847 --> 00:46:33.388 align:middle line:84%
+These are great
+clarifying questions.
+
+00:46:33.388 --> 00:46:36.020 align:middle line:84%
+Remember, if you're confused,
+most of the class is confused.
+
+00:46:36.020 --> 00:46:37.880 align:middle line:84%
+You're representative
+of the class,
+
+00:46:37.880 --> 00:46:39.350 align:middle line:90%
+so please ask those questions.
+
+00:46:39.350 --> 00:46:40.070 align:middle line:90%
+Other questions?
+
+00:46:40.070 --> 00:46:40.795 align:middle line:90%
+Yeah.
+
+00:46:40.795 --> 00:46:43.983 align:middle line:84%
+AUDIENCE: In solving
+for price, [INAUDIBLE]?
+
+00:46:43.983 --> 00:46:46.400 align:middle line:84%
+PROFESSOR: Well, you saw it's
+two equations, two unknowns.
+
+00:46:46.400 --> 00:46:48.350 align:middle line:90%
+You're solving for both, right?
+
+00:46:48.350 --> 00:46:49.340 align:middle line:90%
+So it's a two-equation.
+
+00:46:49.340 --> 00:46:52.562 align:middle line:84%
+We have two equations-- q equals
+3/5p and q equals 48 minus p.
+
+00:46:52.562 --> 00:46:54.520 align:middle line:84%
+You're solving for two
+unknowns-- two equations
+
+00:46:54.520 --> 00:46:55.228 align:middle line:90%
+and two unknowns.
+
+00:46:55.228 --> 00:46:57.850 align:middle line:90%
+
+
+00:46:57.850 --> 00:46:59.220 align:middle line:90%
+Yeah.
+
+00:46:59.220 --> 00:47:02.020 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+by supply curve?
+
+00:47:02.020 --> 00:47:03.520 align:middle line:84%
+PROFESSOR: The
+supply curve, all you
+
+00:47:03.520 --> 00:47:06.250 align:middle line:84%
+need is the firm's
+production function,
+
+00:47:06.250 --> 00:47:09.350 align:middle line:84%
+input prices, and the
+initial level of capital.
+
+00:47:09.350 --> 00:47:12.010 align:middle line:84%
+And the rest is math you've
+done and should keep doing
+
+00:47:12.010 --> 00:47:14.170 align:middle line:90%
+if you're not sure about it.
+
+00:47:14.170 --> 00:47:15.350 align:middle line:90%
+Great questions.
+
+00:47:15.350 --> 00:47:16.190 align:middle line:90%
+OK?
+
+00:47:16.190 --> 00:47:17.390 align:middle line:90%
+Let's stop there.
+
+00:47:17.390 --> 00:47:19.990 align:middle line:90%
+And I hope you guys--
+
+00:47:19.990 --> 00:47:22.370 align:middle line:84%
+this is a-- once again, it's
+a great month for concerts.
+
+00:47:22.370 --> 00:47:24.828 align:middle line:84%
+I hope you guys are getting
+out to at least one this month,
+
+00:47:24.828 --> 00:47:27.060 align:middle line:90%
+and I'll see you next week.
+
+00:47:27.060 --> 00:47:31.000 align:middle line:90%

@@ -1,0 +1,3864 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.415 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.415 --> 00:00:04.347 align:middle line:90%
+[RUSTLING]
+
+00:00:04.347 --> 00:00:07.728 align:middle line:90%
+[CLICKING]
+
+00:00:07.728 --> 00:00:11.730 align:middle line:90%
+
+
+00:00:11.730 --> 00:00:15.087 align:middle line:84%
+JONATHAN GRUBER: So today,
+despite my admonition,
+
+00:00:15.087 --> 00:00:16.920 align:middle line:84%
+it doesn't look like a
+very good attendance.
+
+00:00:16.920 --> 00:00:18.620 align:middle line:84%
+So I'm going to give you all
+the answers to the midterm
+
+00:00:18.620 --> 00:00:19.870 align:middle line:90%
+just to reward you for coming.
+
+00:00:19.870 --> 00:00:20.610 align:middle line:90%
+I'm joking.
+
+00:00:20.610 --> 00:00:24.170 align:middle line:84%
+But I'm glad you decided to
+come because it's a fun lecture.
+
+00:00:24.170 --> 00:00:27.650 align:middle line:84%
+And it's very
+relevant to what we're
+
+00:00:27.650 --> 00:00:30.920 align:middle line:84%
+going to be learning really for
+the next few lectures, which
+
+00:00:30.920 --> 00:00:35.490 align:middle line:84%
+is thinking about
+models of oligopoly.
+
+00:00:35.490 --> 00:00:39.380 align:middle line:84%
+Once again, an
+awesome word, which
+
+00:00:39.380 --> 00:00:42.620 align:middle line:84%
+is really just a description
+of what most markets in America
+
+00:00:42.620 --> 00:00:43.320 align:middle line:90%
+are.
+
+00:00:43.320 --> 00:00:45.060 align:middle line:90%
+So we've covered two extremes.
+
+00:00:45.060 --> 00:00:46.800 align:middle line:84%
+We've covered one
+extreme for markets,
+
+00:00:46.800 --> 00:00:48.320 align:middle line:90%
+which is perfect competition.
+
+00:00:48.320 --> 00:00:49.850 align:middle line:90%
+Doesn't really exist.
+
+00:00:49.850 --> 00:00:51.350 align:middle line:84%
+We've covered another
+extreme, which
+
+00:00:51.350 --> 00:00:56.370 align:middle line:84%
+is monopoly, which does exist
+but is still fairly rare.
+
+00:00:56.370 --> 00:00:58.550 align:middle line:84%
+The more common
+form of markets is
+
+00:00:58.550 --> 00:01:00.700 align:middle line:84%
+what we call oligopoly,
+which is when
+
+00:01:00.700 --> 00:01:05.740 align:middle line:84%
+there's a small number of firms
+competing to provide the good.
+
+00:01:05.740 --> 00:01:08.120 align:middle line:90%
+So it's more than one firm.
+
+00:01:08.120 --> 00:01:12.530 align:middle line:84%
+So it's more than monopoly,
+but it's less than free entry.
+
+00:01:12.530 --> 00:01:16.030 align:middle line:84%
+It's less than a large number of
+firms driving profits to zero.
+
+00:01:16.030 --> 00:01:18.130 align:middle line:84%
+So let's think about
+the prototypical example
+
+00:01:18.130 --> 00:01:21.400 align:middle line:84%
+of oligopolistic industry,
+the auto industry.
+
+00:01:21.400 --> 00:01:28.240 align:middle line:84%
+Most cars in America are sold
+by fewer than 20 companies,
+
+00:01:28.240 --> 00:01:30.740 align:middle line:84%
+but they're sold by,
+well, more than one.
+
+00:01:30.740 --> 00:01:35.300 align:middle line:84%
+So if you drive on the road,
+you see cars from primarily 10,
+
+00:01:35.300 --> 00:01:38.140 align:middle line:84%
+but maybe even up to 20
+different car companies.
+
+00:01:38.140 --> 00:01:43.122 align:middle line:84%
+So is that enough to drive us to
+a perfectly competitive outcome?
+
+00:01:43.122 --> 00:01:44.830 align:middle line:84%
+That is, are those 10
+to 20 car companies
+
+00:01:44.830 --> 00:01:48.160 align:middle line:84%
+enough to drive us
+to zero profits?
+
+00:01:48.160 --> 00:01:49.820 align:middle line:90%
+Probably not.
+
+00:01:49.820 --> 00:01:53.260 align:middle line:84%
+But is that enough that each
+company can simply set its price
+
+00:01:53.260 --> 00:01:55.570 align:middle line:84%
+and pick its point
+on the demand curve?
+
+00:01:55.570 --> 00:01:57.320 align:middle line:90%
+Probably not either.
+
+00:01:57.320 --> 00:01:59.760 align:middle line:90%
+So we're somewhere in between.
+
+00:01:59.760 --> 00:02:02.160 align:middle line:90%
+We're an oligopolistic market.
+
+00:02:02.160 --> 00:02:06.900 align:middle line:84%
+Now, an oligopolistic market,
+firms can behave two ways.
+
+00:02:06.900 --> 00:02:11.190 align:middle line:84%
+They can behave cooperatively
+or non-cooperatively.
+
+00:02:11.190 --> 00:02:13.138 align:middle line:84%
+When there's one firm,
+there's no issue.
+
+00:02:13.138 --> 00:02:13.930 align:middle line:90%
+It's just yourself.
+
+00:02:13.930 --> 00:02:15.450 align:middle line:84%
+When there's thousands
+of firms, you
+
+00:02:15.450 --> 00:02:18.440 align:middle line:84%
+can't figure out
+how to get together.
+
+00:02:18.440 --> 00:02:20.190 align:middle line:84%
+But when you have a
+small number of firms,
+
+00:02:20.190 --> 00:02:22.080 align:middle line:84%
+you can imagine
+behaving cooperatively
+
+00:02:22.080 --> 00:02:23.320 align:middle line:90%
+or non-cooperatively.
+
+00:02:23.320 --> 00:02:26.590 align:middle line:84%
+Cooperatively would
+be to form a cartel.
+
+00:02:26.590 --> 00:02:29.910 align:middle line:84%
+So if you wanted
+to cooperate, you'd
+
+00:02:29.910 --> 00:02:33.270 align:middle line:84%
+form what's called
+a cartel, which
+
+00:02:33.270 --> 00:02:37.300 align:middle line:84%
+is a cooperative organization
+of otherwise competing firms.
+
+00:02:37.300 --> 00:02:40.510 align:middle line:84%
+The classic example
+of this is OPEC,
+
+00:02:40.510 --> 00:02:44.070 align:middle line:84%
+the Organization of Petroleum
+Exporting Countries.
+
+00:02:44.070 --> 00:02:47.850 align:middle line:84%
+This organization formed in
+the 1970s of the Middle Eastern
+
+00:02:47.850 --> 00:02:50.460 align:middle line:84%
+countries that were
+responsible for about 2/3
+
+00:02:50.460 --> 00:02:52.320 align:middle line:90%
+of the world's oil.
+
+00:02:52.320 --> 00:02:56.630 align:middle line:84%
+They got together and said,
+let's produce cooperatively.
+
+00:02:56.630 --> 00:02:59.520 align:middle line:84%
+And we'll decide how much to
+produce and what price to set,
+
+00:02:59.520 --> 00:03:01.877 align:middle line:84%
+as if we were a
+collective monopoly.
+
+00:03:01.877 --> 00:03:03.710 align:middle line:84%
+So in other words, the
+idea of cartelization
+
+00:03:03.710 --> 00:03:06.198 align:middle line:84%
+is you effectively turn
+yourself into a shared monopoly
+
+00:03:06.198 --> 00:03:08.240 align:middle line:84%
+with all the benefits
+we've talked about in terms
+
+00:03:08.240 --> 00:03:11.405 align:middle line:90%
+of profits and things.
+
+00:03:11.405 --> 00:03:13.440 align:middle line:90%
+So basically, the idea is--
+
+00:03:13.440 --> 00:03:15.060 align:middle line:90%
+look, what do monopolies do?
+
+00:03:15.060 --> 00:03:16.350 align:middle line:90%
+They get rid of competition.
+
+00:03:16.350 --> 00:03:19.500 align:middle line:84%
+They maximize profits given the
+elasticity of demand they face.
+
+00:03:19.500 --> 00:03:21.140 align:middle line:84%
+When you form a
+cartel, you essentially
+
+00:03:21.140 --> 00:03:22.470 align:middle line:90%
+say, look, let's do that.
+
+00:03:22.470 --> 00:03:23.790 align:middle line:90%
+Let's get rid of competition.
+
+00:03:23.790 --> 00:03:25.830 align:middle line:84%
+Let's just create as
+big a pie as possible.
+
+00:03:25.830 --> 00:03:28.790 align:middle line:84%
+And we'll figure out
+some way to split it.
+
+00:03:28.790 --> 00:03:33.230 align:middle line:84%
+Now, of course, the other
+extreme is a non-cooperative
+
+00:03:33.230 --> 00:03:38.267 align:middle line:84%
+oligopolistic market where firms
+don't get together and compete--
+
+00:03:38.267 --> 00:03:40.100 align:middle line:84%
+where firms-- I'm sorry--
+don't get together
+
+00:03:40.100 --> 00:03:45.140 align:middle line:90%
+and agree on what to do.
+
+00:03:45.140 --> 00:03:48.140 align:middle line:84%
+And in fact, that's
+more realistic.
+
+00:03:48.140 --> 00:03:50.420 align:middle line:84%
+And we'll talk about
+reasons why next lecture.
+
+00:03:50.420 --> 00:03:52.760 align:middle line:84%
+Next lecture, we'll talk
+about how cartels work
+
+00:03:52.760 --> 00:03:55.660 align:middle line:84%
+and why they don't
+typically last.
+
+00:03:55.660 --> 00:03:58.570 align:middle line:84%
+So today, we'll focus on
+the more realistic case
+
+00:03:58.570 --> 00:04:01.300 align:middle line:90%
+of a non-cooperative.
+
+00:04:01.300 --> 00:04:08.890 align:middle line:84%
+oligopoly, which is when
+there's a small number of firms
+
+00:04:08.890 --> 00:04:12.200 align:middle line:84%
+in an industry and they can't
+get together and cooperate,
+
+00:04:12.200 --> 00:04:12.950 align:middle line:90%
+which makes sense.
+
+00:04:12.950 --> 00:04:15.220 align:middle line:84%
+I mean, these are which
+grew up hating each other,
+
+00:04:15.220 --> 00:04:16.803 align:middle line:84%
+makes sense it'd be
+hard to cooperate.
+
+00:04:16.803 --> 00:04:19.029 align:middle line:84%
+And we'll talk about
+next time why that is.
+
+00:04:19.029 --> 00:04:23.600 align:middle line:90%
+So what do we do in that case?
+
+00:04:23.600 --> 00:04:26.722 align:middle line:84%
+Well, in that case,
+things get hard.
+
+00:04:26.722 --> 00:04:28.930 align:middle line:84%
+The reason we start with
+perfect competition monopoly
+
+00:04:28.930 --> 00:04:30.970 align:middle line:84%
+is because they're
+relatively easy.
+
+00:04:30.970 --> 00:04:33.980 align:middle line:84%
+To think about oligopoly,
+it gets super complicated.
+
+00:04:33.980 --> 00:04:38.955 align:middle line:84%
+And we have to turn to a new
+tool, the tool of game theory.
+
+00:04:38.955 --> 00:04:46.420 align:middle line:90%
+
+
+00:04:46.420 --> 00:04:50.020 align:middle line:84%
+Basically, the
+idea of game theory
+
+00:04:50.020 --> 00:04:52.420 align:middle line:84%
+is to think of these
+firms interacting
+
+00:04:52.420 --> 00:04:55.560 align:middle line:90%
+as if they're playing a game.
+
+00:04:55.560 --> 00:04:59.355 align:middle line:84%
+There's n firms in a
+market where n is small.
+
+00:04:59.355 --> 00:05:03.240 align:middle line:84%
+They're playing a game
+against each other.
+
+00:05:03.240 --> 00:05:06.940 align:middle line:84%
+And so there's two key pieces
+of game theory to keep track of.
+
+00:05:06.940 --> 00:05:08.790 align:middle line:90%
+Think about playing a game.
+
+00:05:08.790 --> 00:05:11.350 align:middle line:84%
+What are two things
+you want to figure out?
+
+00:05:11.350 --> 00:05:14.550 align:middle line:84%
+The first thing
+is your strategy.
+
+00:05:14.550 --> 00:05:19.230 align:middle line:84%
+What is the right
+strategy to win this game?
+
+00:05:19.230 --> 00:05:23.310 align:middle line:84%
+The second point you want to
+figure out is equilibrium.
+
+00:05:23.310 --> 00:05:25.290 align:middle line:90%
+When is the game over?
+
+00:05:25.290 --> 00:05:27.090 align:middle line:84%
+When does the game
+settle into an answer
+
+00:05:27.090 --> 00:05:28.770 align:middle line:90%
+that all parties agree on?
+
+00:05:28.770 --> 00:05:31.030 align:middle line:84%
+With monopoly, there's
+a set of rules.
+
+00:05:31.030 --> 00:05:32.890 align:middle line:84%
+Once everybody else
+is bankrupt, you win.
+
+00:05:32.890 --> 00:05:35.980 align:middle line:90%
+That's the equilibrium.
+
+00:05:35.980 --> 00:05:39.810 align:middle line:84%
+So, basically, any game has
+a strategy and an equilibrium
+
+00:05:39.810 --> 00:05:41.130 align:middle line:90%
+rule.
+
+00:05:41.130 --> 00:05:46.380 align:middle line:84%
+It turns out
+defining equilibrium
+
+00:05:46.380 --> 00:05:48.340 align:middle line:84%
+in a game with
+explicit rules is easy.
+
+00:05:48.340 --> 00:05:50.310 align:middle line:84%
+Defining it in a game
+where firms are just
+
+00:05:50.310 --> 00:05:53.060 align:middle line:84%
+competing in a potentially
+bloodthirsty manner
+
+00:05:53.060 --> 00:05:54.360 align:middle line:90%
+is not so easy.
+
+00:05:54.360 --> 00:05:56.510 align:middle line:84%
+And it turns out, there
+is an enormous field
+
+00:05:56.510 --> 00:06:00.050 align:middle line:84%
+in economics all about how do
+you think about equilibrium
+
+00:06:00.050 --> 00:06:01.370 align:middle line:90%
+in game theoretic markets?
+
+00:06:01.370 --> 00:06:03.620 align:middle line:84%
+How do you think about when
+things finally settle down
+
+00:06:03.620 --> 00:06:05.120 align:middle line:90%
+and end up?
+
+00:06:05.120 --> 00:06:08.780 align:middle line:84%
+And the most famous of these
+ideas of how to find equilibrium
+
+00:06:08.780 --> 00:06:11.780 align:middle line:84%
+is what we call the
+Nash equilibrium.
+
+00:06:11.780 --> 00:06:15.080 align:middle line:84%
+Any you guys ever see or
+read A Beautiful Mind?
+
+00:06:15.080 --> 00:06:15.630 align:middle line:90%
+That movie?
+
+00:06:15.630 --> 00:06:16.380 align:middle line:90%
+It's a little bit.
+
+00:06:16.380 --> 00:06:17.420 align:middle line:90%
+Raise your hands.
+
+00:06:17.420 --> 00:06:18.180 align:middle line:90%
+Yeah, OK.
+
+00:06:18.180 --> 00:06:19.222 align:middle line:90%
+So a bunch of you saw it.
+
+00:06:19.222 --> 00:06:22.550 align:middle line:84%
+So it's about John Nash,
+fascinating character.
+
+00:06:22.550 --> 00:06:27.911 align:middle line:84%
+He was a mathematician,
+brilliant mathematician
+
+00:06:27.911 --> 00:06:30.450 align:middle line:84%
+whose fundamental insight--
+and if you see the movie,
+
+00:06:30.450 --> 00:06:33.025 align:middle line:84%
+this is so illustrated well
+in a bar with a group of men
+
+00:06:33.025 --> 00:06:34.650 align:middle line:84%
+are trying to pick
+up a group of women.
+
+00:06:34.650 --> 00:06:36.890 align:middle line:84%
+And he came up with
+this fundamental insight
+
+00:06:36.890 --> 00:06:39.180 align:middle line:90%
+that competition can be bad.
+
+00:06:39.180 --> 00:06:40.768 align:middle line:84%
+Now, if you think
+about economics,
+
+00:06:40.768 --> 00:06:43.310 align:middle line:84%
+we've learned-- everything we
+know about competition is good.
+
+00:06:43.310 --> 00:06:44.310 align:middle line:90%
+Competition is good.
+
+00:06:44.310 --> 00:06:46.080 align:middle line:84%
+It delivers better
+outcomes for consumers.
+
+00:06:46.080 --> 00:06:48.200 align:middle line:90%
+It reduces deadweight loss.
+
+00:06:48.200 --> 00:06:50.000 align:middle line:84%
+But he actually came
+up with a theory
+
+00:06:50.000 --> 00:06:52.790 align:middle line:84%
+that, actually, in
+certain situations,
+
+00:06:52.790 --> 00:06:57.260 align:middle line:84%
+competition can be bad and
+cooperation can be better.
+
+00:06:57.260 --> 00:07:01.250 align:middle line:84%
+And that was his
+fundamental insight.
+
+00:07:01.250 --> 00:07:04.550 align:middle line:84%
+And then he went
+insane, unfortunately,
+
+00:07:04.550 --> 00:07:05.900 align:middle line:90%
+as can sometimes happen.
+
+00:07:05.900 --> 00:07:07.770 align:middle line:90%
+And the movie is all about that.
+
+00:07:07.770 --> 00:07:09.520 align:middle line:84%
+It's a very interesting
+movie, well acted,
+
+00:07:09.520 --> 00:07:12.250 align:middle line:84%
+and interesting story
+about this poor guy who
+
+00:07:12.250 --> 00:07:15.020 align:middle line:84%
+had these brilliant insights and
+then developed mental illness,
+
+00:07:15.020 --> 00:07:17.560 align:middle line:90%
+severe schizophrenia.
+
+00:07:17.560 --> 00:07:23.270 align:middle line:84%
+So what John Nash defined
+is the Nash equilibrium.
+
+00:07:23.270 --> 00:07:26.210 align:middle line:84%
+And the Nash equilibrium
+is defined as follows.
+
+00:07:26.210 --> 00:07:29.440 align:middle line:84%
+Precisely, Nash equilibrium
+is the equilibrium
+
+00:07:29.440 --> 00:07:34.780 align:middle line:84%
+where no player wants
+to change their strategy
+
+00:07:34.780 --> 00:07:39.130 align:middle line:84%
+given all the other
+players' strategies.
+
+00:07:39.130 --> 00:07:42.760 align:middle line:84%
+So in equilibrium,
+where no player
+
+00:07:42.760 --> 00:07:46.780 align:middle line:84%
+wants to change their strategy
+given all the other players
+
+00:07:46.780 --> 00:07:48.160 align:middle line:90%
+strategies.
+
+00:07:48.160 --> 00:07:50.200 align:middle line:90%
+That is a Nash equilibrium.
+
+00:07:50.200 --> 00:07:54.180 align:middle line:84%
+That is formally, if you hold
+all other players' behavior
+
+00:07:54.180 --> 00:07:58.290 align:middle line:90%
+constant, I can't do any better.
+
+00:07:58.290 --> 00:08:00.510 align:middle line:84%
+When I've reached that
+point, I'm in equilibrium.
+
+00:08:00.510 --> 00:08:02.760 align:middle line:84%
+We reached a point where I
+can't do any better holding
+
+00:08:02.760 --> 00:08:05.880 align:middle line:84%
+everybody's strategies constant,
+then I'm in equilibrium.
+
+00:08:05.880 --> 00:08:09.125 align:middle line:84%
+And the best example of
+this is example some of you
+
+00:08:09.125 --> 00:08:10.000 align:middle line:90%
+may have heard about.
+
+00:08:10.000 --> 00:08:12.180 align:middle line:84%
+And you've certainly seen
+in movies, the example
+
+00:08:12.180 --> 00:08:14.470 align:middle line:90%
+of the prisoner's dilemma.
+
+00:08:14.470 --> 00:08:17.340 align:middle line:84%
+The prisoner's dilemma is a
+famous movie device, but almost
+
+00:08:17.340 --> 00:08:19.650 align:middle line:84%
+a [INAUDIBLE]
+example, which is two
+
+00:08:19.650 --> 00:08:22.350 align:middle line:90%
+guys are arrested for a crime.
+
+00:08:22.350 --> 00:08:24.700 align:middle line:84%
+It's not airtight
+that they did it.
+
+00:08:24.700 --> 00:08:27.330 align:middle line:90%
+They think the two guys did it.
+
+00:08:27.330 --> 00:08:32.220 align:middle line:84%
+To really make it airtight,
+they need them to admit it.
+
+00:08:32.220 --> 00:08:34.697 align:middle line:90%
+So let's say in this example--
+
+00:08:34.697 --> 00:08:36.280 align:middle line:84%
+and we'll give you
+examples like this.
+
+00:08:36.280 --> 00:08:37.630 align:middle line:84%
+And you'll need to think
+about them, interpret them.
+
+00:08:37.630 --> 00:08:39.419 align:middle line:84%
+So the example is two
+guys get arrested.
+
+00:08:39.419 --> 00:08:42.240 align:middle line:84%
+Right now, today, there
+is enough evidence
+
+00:08:42.240 --> 00:08:47.153 align:middle line:84%
+to send each of them
+to jail for one year,
+
+00:08:47.153 --> 00:08:48.570 align:middle line:84%
+enough to send
+them just one year.
+
+00:08:48.570 --> 00:08:53.510 align:middle line:84%
+But if one guy squeals and
+says, no, the other guy
+
+00:08:53.510 --> 00:08:55.912 align:middle line:84%
+did it, if he turned
+state's evidence-- we've
+
+00:08:55.912 --> 00:08:57.620 align:middle line:84%
+learned a lot about
+this in the FBF trial
+
+00:08:57.620 --> 00:09:00.210 align:middle line:90%
+and the upcoming Trump's trial.
+
+00:09:00.210 --> 00:09:03.660 align:middle line:84%
+The idea is if one person turned
+state's evidence or squeals,
+
+00:09:03.660 --> 00:09:05.610 align:middle line:90%
+then they get 0.
+
+00:09:05.610 --> 00:09:07.010 align:middle line:90%
+They walk away.
+
+00:09:07.010 --> 00:09:10.640 align:middle line:84%
+And the other guy
+gets five years.
+
+00:09:10.640 --> 00:09:15.120 align:middle line:84%
+OK, now if they both squeal,
+they both get five years.
+
+00:09:15.120 --> 00:09:17.970 align:middle line:84%
+so, basically, the situation
+is if nothing happens,
+
+00:09:17.970 --> 00:09:18.960 align:middle line:90%
+they each get one year.
+
+00:09:18.960 --> 00:09:21.690 align:middle line:84%
+If either tells on
+the other person,
+
+00:09:21.690 --> 00:09:25.890 align:middle line:84%
+then the person they
+told on gets five years.
+
+00:09:25.890 --> 00:09:28.790 align:middle line:84%
+The way we analyze game
+theoretic situations like this
+
+00:09:28.790 --> 00:09:31.920 align:middle line:84%
+is we write down what
+we call a payoff matrix.
+
+00:09:31.920 --> 00:09:33.810 align:middle line:90%
+So write down a payoff matrix.
+
+00:09:33.810 --> 00:09:35.460 align:middle line:84%
+So the payoff matrix
+look as follows.
+
+00:09:35.460 --> 00:09:39.470 align:middle line:84%
+You got prisoner A
+on the y-axis here.
+
+00:09:39.470 --> 00:09:45.660 align:middle line:90%
+And prisoner B on the x-axis.
+
+00:09:45.660 --> 00:09:49.902 align:middle line:90%
+And you've got four situations.
+
+00:09:49.902 --> 00:09:56.140 align:middle line:84%
+In one case, let's say
+prisoner A is silent.
+
+00:09:56.140 --> 00:09:59.440 align:middle line:90%
+He doesn't talk.
+
+00:09:59.440 --> 00:10:02.410 align:middle line:84%
+And prisoner B
+also stays silent.
+
+00:10:02.410 --> 00:10:04.360 align:middle line:90%
+They don't talk.
+
+00:10:04.360 --> 00:10:08.835 align:middle line:84%
+Then in that case, A gets one
+year, and B gets one year.
+
+00:10:08.835 --> 00:10:11.350 align:middle line:90%
+
+
+00:10:11.350 --> 00:10:15.440 align:middle line:84%
+Now let's say that
+prisoner A stays silent,
+
+00:10:15.440 --> 00:10:17.330 align:middle line:90%
+but prisoner B talks.
+
+00:10:17.330 --> 00:10:19.240 align:middle line:90%
+Prisoner B squeals.
+
+00:10:19.240 --> 00:10:23.635 align:middle line:84%
+Then prisoner A now gets five
+years, and prisoner B gets zero.
+
+00:10:23.635 --> 00:10:27.010 align:middle line:90%
+
+
+00:10:27.010 --> 00:10:31.040 align:middle line:84%
+Over here, we have what
+if prisoner A talks?
+
+00:10:31.040 --> 00:10:34.160 align:middle line:84%
+Well, if prisoner A talks and
+prisoner B remains silent,
+
+00:10:34.160 --> 00:10:38.920 align:middle line:84%
+then prisoner A gets zero
+and prisoner B gets five.
+
+00:10:38.920 --> 00:10:41.805 align:middle line:84%
+But if they both talk,
+they both get five.
+
+00:10:41.805 --> 00:10:48.750 align:middle line:90%
+
+
+00:10:48.750 --> 00:10:52.473 align:middle line:84%
+Questions about how I set up
+that matrix, given the words,
+
+00:10:52.473 --> 00:10:54.015 align:middle line:84%
+given the description
+of the problem?
+
+00:10:54.015 --> 00:10:56.190 align:middle line:84%
+You're going to need to be able
+to take these descriptions out
+
+00:10:56.190 --> 00:10:57.190 align:middle line:90%
+of matrices like this.
+
+00:10:57.190 --> 00:10:58.773 align:middle line:84%
+So any questions
+about how I did that?
+
+00:10:58.773 --> 00:11:01.230 align:middle line:90%
+
+
+00:11:01.230 --> 00:11:05.700 align:middle line:84%
+Now what we want to ask is
+what should each player do?
+
+00:11:05.700 --> 00:11:09.580 align:middle line:84%
+And the cheat in Nash
+equilibrium games--
+
+00:11:09.580 --> 00:11:13.080 align:middle line:84%
+the first step is to
+say, look, the easiest
+
+00:11:13.080 --> 00:11:23.040 align:middle line:84%
+case would be if there
+is a dominant strategy,
+
+00:11:23.040 --> 00:11:24.970 align:middle line:90%
+if there's a dominant strategy.
+
+00:11:24.970 --> 00:11:28.110 align:middle line:84%
+Is there one strategy,
+which no matter
+
+00:11:28.110 --> 00:11:32.200 align:middle line:84%
+what the other guy
+does you want to do,
+
+00:11:32.200 --> 00:11:33.880 align:middle line:84%
+then that's the
+Nash equilibrium.
+
+00:11:33.880 --> 00:11:35.807 align:middle line:84%
+That's the outcome that
+you're going to do.
+
+00:11:35.807 --> 00:11:37.390 align:middle line:84%
+If there's a strategy
+that's dominant,
+
+00:11:37.390 --> 00:11:39.098 align:middle line:84%
+that's the strategy
+you're going to play.
+
+00:11:39.098 --> 00:11:42.010 align:middle line:90%
+
+
+00:11:42.010 --> 00:11:46.830 align:middle line:84%
+The best thing to do no matter
+what the other person does.
+
+00:11:46.830 --> 00:11:51.350 align:middle line:84%
+Now, if they could agree to
+cooperate, if the two of them
+
+00:11:51.350 --> 00:11:52.970 align:middle line:84%
+got together in
+a room beforehand
+
+00:11:52.970 --> 00:11:56.090 align:middle line:84%
+and they trusted each other
+and they could cooperate,
+
+00:11:56.090 --> 00:12:01.910 align:middle line:84%
+then clearly what is the
+dominant cooperative strategy?
+
+00:12:01.910 --> 00:12:04.500 align:middle line:90%
+Yeah, they both stay silent.
+
+00:12:04.500 --> 00:12:06.950 align:middle line:90%
+They both get a year.
+
+00:12:06.950 --> 00:12:08.490 align:middle line:84%
+But let's say they
+can't do that.
+
+00:12:08.490 --> 00:12:09.330 align:middle line:84%
+They can't get in
+a room together.
+
+00:12:09.330 --> 00:12:11.060 align:middle line:84%
+They never put them in a
+room together in the movies.
+
+00:12:11.060 --> 00:12:11.910 align:middle line:90%
+They keep them separate.
+
+00:12:11.910 --> 00:12:13.140 align:middle line:90%
+And they're scummy criminals.
+
+00:12:13.140 --> 00:12:15.450 align:middle line:90%
+They don't trust each other.
+
+00:12:15.450 --> 00:12:20.240 align:middle line:84%
+So basically, what happens now
+if your prisoner A and you're
+
+00:12:20.240 --> 00:12:23.030 align:middle line:84%
+not sure what prisoner
+B is going to do?
+
+00:12:23.030 --> 00:12:25.580 align:middle line:84%
+What should you do if
+you think prisoner B is
+
+00:12:25.580 --> 00:12:28.550 align:middle line:90%
+going to stay silent?
+
+00:12:28.550 --> 00:12:34.370 align:middle line:84%
+Yeah, talk because
+your payoff is better.
+
+00:12:34.370 --> 00:12:38.085 align:middle line:84%
+What should you do if you think
+prisoner B is going to talk?
+
+00:12:38.085 --> 00:12:38.585 align:middle line:90%
+Yeah?
+
+00:12:38.585 --> 00:12:39.200 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:12:39.200 --> 00:12:40.260 align:middle line:90%
+JONATHAN GRUBER: Talk.
+
+00:12:40.260 --> 00:12:43.030 align:middle line:84%
+Because your payoff-- if you
+think prisoner B is going
+
+00:12:43.030 --> 00:12:44.685 align:middle line:90%
+to talk, then you should talk.
+
+00:12:44.685 --> 00:12:47.330 align:middle line:90%
+
+
+00:12:47.330 --> 00:12:47.830 align:middle line:90%
+I'm sorry.
+
+00:12:47.830 --> 00:12:50.032 align:middle line:90%
+I wrote I wrote this--
+
+00:12:50.032 --> 00:12:50.930 align:middle line:90%
+did I do this right?
+
+00:12:50.930 --> 00:12:52.120 align:middle line:90%
+Yep, I did this wrong.
+
+00:12:52.120 --> 00:12:53.120 align:middle line:90%
+That's what I did wrong.
+
+00:12:53.120 --> 00:12:53.800 align:middle line:90%
+It's no better.
+
+00:12:53.800 --> 00:12:56.090 align:middle line:84%
+If they both talk, I
+say they both get three.
+
+00:12:56.090 --> 00:12:57.215 align:middle line:90%
+That makes more sense.
+
+00:12:57.215 --> 00:12:58.340 align:middle line:90%
+I set the example up wrong.
+
+00:12:58.340 --> 00:13:01.295 align:middle line:84%
+If they both talk,
+they both get three.
+
+00:13:01.295 --> 00:13:02.420 align:middle line:90%
+Your answer is still right.
+
+00:13:02.420 --> 00:13:03.740 align:middle line:90%
+But this makes it non-binding.
+
+00:13:03.740 --> 00:13:05.180 align:middle line:90%
+That involves an inequality.
+
+00:13:05.180 --> 00:13:06.680 align:middle line:90%
+This is non-binding.
+
+00:13:06.680 --> 00:13:11.350 align:middle line:84%
+So clearly, prisoner
+A is better off
+
+00:13:11.350 --> 00:13:14.890 align:middle line:84%
+talking no matter what
+prisoner B is going to do.
+
+00:13:14.890 --> 00:13:16.510 align:middle line:90%
+What about prisoner B?
+
+00:13:16.510 --> 00:13:19.180 align:middle line:90%
+What's their dominant strategy.
+
+00:13:19.180 --> 00:13:20.230 align:middle line:90%
+Yeah?
+
+00:13:20.230 --> 00:13:21.050 align:middle line:90%
+Same thing.
+
+00:13:21.050 --> 00:13:22.720 align:middle line:90%
+It's a symmetric problem.
+
+00:13:22.720 --> 00:13:24.740 align:middle line:84%
+These problems won't
+always be symmetric,
+
+00:13:24.740 --> 00:13:27.052 align:middle line:84%
+but it's a hell of a lot
+easier when they are.
+
+00:13:27.052 --> 00:13:28.760 align:middle line:84%
+So you only have to
+solve for one person.
+
+00:13:28.760 --> 00:13:30.927 align:middle line:84%
+You can assume the other
+person does the same thing.
+
+00:13:30.927 --> 00:13:33.970 align:middle line:84%
+So prisoner B's dominant
+strategy is to talk.
+
+00:13:33.970 --> 00:13:38.210 align:middle line:84%
+So we have a situation where
+both dominant strategies align.
+
+00:13:38.210 --> 00:13:40.770 align:middle line:84%
+Therefore, we have
+an equilibrium.
+
+00:13:40.770 --> 00:13:42.900 align:middle line:90%
+And that equilibrium is what?
+
+00:13:42.900 --> 00:13:45.450 align:middle line:90%
+It's they both talk.
+
+00:13:45.450 --> 00:13:48.690 align:middle line:90%
+And they both get three years.
+
+00:13:48.690 --> 00:13:50.200 align:middle line:90%
+Here's what's fascinating.
+
+00:13:50.200 --> 00:13:53.970 align:middle line:84%
+They are worse off than if
+they both stayed silent.
+
+00:13:53.970 --> 00:13:57.450 align:middle line:84%
+Competition has yielded
+a worse outcome.
+
+00:13:57.450 --> 00:14:00.120 align:middle line:84%
+We haven't seen that
+before in this class.
+
+00:14:00.120 --> 00:14:03.300 align:middle line:84%
+Competition, in the sense of
+trying to do what's best for you
+
+00:14:03.300 --> 00:14:05.970 align:middle line:84%
+at the expense of the other
+guy, has yielded a worse outcome
+
+00:14:05.970 --> 00:14:08.700 align:middle line:90%
+than cooperation.
+
+00:14:08.700 --> 00:14:11.873 align:middle line:84%
+That's what's incredibly
+innovative about--
+
+00:14:11.873 --> 00:14:13.540 align:middle line:84%
+Nash, even though
+being a mathematician,
+
+00:14:13.540 --> 00:14:16.120 align:middle line:84%
+won the Nobel Prize in
+economics in game theory,
+
+00:14:16.120 --> 00:14:19.530 align:middle line:84%
+went from something which was
+kind of relatively new when I
+
+00:14:19.530 --> 00:14:22.680 align:middle line:84%
+was a grad student in the late
+'80s to now being a quarter
+
+00:14:22.680 --> 00:14:27.240 align:middle line:84%
+of the introductory training
+that graduate students,
+
+00:14:27.240 --> 00:14:29.020 align:middle line:90%
+PhD students in economics get.
+
+00:14:29.020 --> 00:14:32.340 align:middle line:84%
+Game theory has become
+a dominant, so to speak,
+
+00:14:32.340 --> 00:14:34.380 align:middle line:84%
+element of all
+economics training
+
+00:14:34.380 --> 00:14:36.840 align:middle line:84%
+because it provides
+such a valuable tool
+
+00:14:36.840 --> 00:14:38.870 align:middle line:90%
+for thinking about this.
+
+00:14:38.870 --> 00:14:42.020 align:middle line:84%
+So basically, you
+end up with what's
+
+00:14:42.020 --> 00:14:45.680 align:middle line:84%
+called the prisoner's
+dilemma, which
+
+00:14:45.680 --> 00:14:48.530 align:middle line:84%
+is prisoners are each better
+off by ratting on the other.
+
+00:14:48.530 --> 00:14:50.280 align:middle line:84%
+And it ends up they
+both end up worse off.
+
+00:14:50.280 --> 00:14:53.360 align:middle line:84%
+And this also shows
+us how to solve
+
+00:14:53.360 --> 00:14:56.670 align:middle line:84%
+a Nash game, a game
+with a Nash equilibrium,
+
+00:14:56.670 --> 00:14:59.670 align:middle line:84%
+which is you look for each
+player's dominant strategy.
+
+00:14:59.670 --> 00:15:02.960 align:middle line:84%
+And you find the point
+where they align.
+
+00:15:02.960 --> 00:15:05.420 align:middle line:84%
+The point where the two
+dominant strategies align
+
+00:15:05.420 --> 00:15:07.350 align:middle line:84%
+is, by definition,
+a Nash equilibrium.
+
+00:15:07.350 --> 00:15:07.862 align:middle line:90%
+Why?
+
+00:15:07.862 --> 00:15:09.320 align:middle line:84%
+Because they're
+both doing the best
+
+00:15:09.320 --> 00:15:11.000 align:middle line:90%
+they can given the other person.
+
+00:15:11.000 --> 00:15:13.140 align:middle line:84%
+Now, if the two dominant
+strategies don't align,
+
+00:15:13.140 --> 00:15:15.290 align:middle line:90%
+there may not be an equilibrium.
+
+00:15:15.290 --> 00:15:17.540 align:middle line:84%
+You can have situations where
+A's dominant strategy is
+
+00:15:17.540 --> 00:15:19.082 align:middle line:84%
+different than B's
+dominant strategy.
+
+00:15:19.082 --> 00:15:19.800 align:middle line:90%
+They don't align.
+
+00:15:19.800 --> 00:15:21.770 align:middle line:84%
+Then you might not
+get an equilibrium.
+
+00:15:21.770 --> 00:15:23.000 align:middle line:90%
+But in this case, they align.
+
+00:15:23.000 --> 00:15:24.810 align:middle line:84%
+In most cases we'll
+give you, they align.
+
+00:15:24.810 --> 00:15:27.055 align:middle line:84%
+So you get a Nash equilibrium
+where they both align.
+
+00:15:27.055 --> 00:15:29.642 align:middle line:90%
+
+
+00:15:29.642 --> 00:15:31.770 align:middle line:90%
+Now this is all cute and stuff.
+
+00:15:31.770 --> 00:15:35.270 align:middle line:84%
+But like this is a class about
+economics not about crime.
+
+00:15:35.270 --> 00:15:39.650 align:middle line:84%
+But it turns out the same logic
+applies to play economic games.
+
+00:15:39.650 --> 00:15:41.480 align:middle line:90%
+Let's take the market for soda.
+
+00:15:41.480 --> 00:15:45.080 align:middle line:84%
+And imagine there's two big
+players, Pepsi and Coke.
+
+00:15:45.080 --> 00:15:49.730 align:middle line:84%
+And let's imagine there's
+a $16 billion soda market.
+
+00:15:49.730 --> 00:15:53.490 align:middle line:84%
+Let's further imagine that
+absent any advertising,
+
+00:15:53.490 --> 00:15:55.220 align:middle line:90%
+they would split it.
+
+00:15:55.220 --> 00:15:57.830 align:middle line:84%
+That with no advertising,
+Coke and Pepsi
+
+00:15:57.830 --> 00:16:01.700 align:middle line:84%
+would each get 8 billion
+out of the market.
+
+00:16:01.700 --> 00:16:07.550 align:middle line:90%
+But they can advertise.
+
+00:16:07.550 --> 00:16:10.610 align:middle line:90%
+Advertising costs 5 billion.
+
+00:16:10.610 --> 00:16:14.930 align:middle line:84%
+So if they advertise, they
+only take home 3 billion net.
+
+00:16:14.930 --> 00:16:18.950 align:middle line:84%
+However, if they advertise,
+they drive the other guy out
+
+00:16:18.950 --> 00:16:20.780 align:middle line:90%
+of the market.
+
+00:16:20.780 --> 00:16:29.480 align:middle line:84%
+So the choice is don't advertise
+and split the market, advertise,
+
+00:16:29.480 --> 00:16:33.620 align:middle line:84%
+in which case if you
+advertise and you win,
+
+00:16:33.620 --> 00:16:37.004 align:middle line:90%
+the other guy is gone.
+
+00:16:37.004 --> 00:16:39.460 align:middle line:90%
+And you get the whole market.
+
+00:16:39.460 --> 00:16:42.180 align:middle line:84%
+But if you don't advertise
+and you don't win
+
+00:16:42.180 --> 00:16:44.250 align:middle line:84%
+and the other guy
+advertises, you're gone.
+
+00:16:44.250 --> 00:16:46.330 align:middle line:84%
+So what's that payoff
+matrix look like?
+
+00:16:46.330 --> 00:16:48.570 align:middle line:90%
+Well, let's write that down.
+
+00:16:48.570 --> 00:16:53.705 align:middle line:90%
+You've got Coke and Pepsi.
+
+00:16:53.705 --> 00:16:56.580 align:middle line:90%
+
+
+00:16:56.580 --> 00:16:57.760 align:middle line:90%
+Coke and Pepsi.
+
+00:16:57.760 --> 00:17:05.430 align:middle line:84%
+Coke cannot advertise
+or advertise, OK.
+
+00:17:05.430 --> 00:17:08.940 align:middle line:84%
+Pepsi cannot advertise
+or advertise.
+
+00:17:08.940 --> 00:17:12.590 align:middle line:84%
+If Coke and Pepsi both don't
+advertise, they each get 8.
+
+00:17:12.590 --> 00:17:16.740 align:middle line:90%
+
+
+00:17:16.740 --> 00:17:22.290 align:middle line:84%
+If Coke doesn't advertise and
+Pepsi does, Coke ends up with 0.
+
+00:17:22.290 --> 00:17:24.752 align:middle line:90%
+And Pepsi ends up with 11--
+
+00:17:24.752 --> 00:17:26.710 align:middle line:84%
+this is wrong in the
+notes, by the way, Andrew,
+
+00:17:26.710 --> 00:17:28.410 align:middle line:90%
+we should fix this--
+
+00:17:28.410 --> 00:17:34.760 align:middle line:84%
+which is the 16 that
+they got from having
+
+00:17:34.760 --> 00:17:37.490 align:middle line:84%
+the market minus the 5
+they spend in advertising.
+
+00:17:37.490 --> 00:17:39.530 align:middle line:84%
+On the other hand, if
+Coke advertised and Pepsi
+
+00:17:39.530 --> 00:17:44.510 align:middle line:84%
+doesn't, then Coke gets
+11 and Pepsi gets 0.
+
+00:17:44.510 --> 00:17:51.080 align:middle line:84%
+And if they both advertise,
+Coke gets 3 and Pepsi gets 3.
+
+00:17:51.080 --> 00:17:55.220 align:middle line:84%
+So once again, the dominant
+cooperative strategy
+
+00:17:55.220 --> 00:17:58.250 align:middle line:90%
+is they both don't advertise.
+
+00:17:58.250 --> 00:18:01.490 align:middle line:84%
+But the dominant non-cooperative
+strategy in each case
+
+00:18:01.490 --> 00:18:02.610 align:middle line:90%
+is to advertise.
+
+00:18:02.610 --> 00:18:07.700 align:middle line:84%
+Coke is always better off if it
+advertises than if it doesn't.
+
+00:18:07.700 --> 00:18:10.910 align:middle line:84%
+Pepsi is always better off if
+it advertises than it doesn't.
+
+00:18:10.910 --> 00:18:12.740 align:middle line:90%
+So they'll both advertise.
+
+00:18:12.740 --> 00:18:15.650 align:middle line:84%
+And you'll end up with both
+parties being worse off
+
+00:18:15.650 --> 00:18:18.920 align:middle line:84%
+than they just agreed
+not to advertise.
+
+00:18:18.920 --> 00:18:21.000 align:middle line:84%
+This is not an
+irrelevant example.
+
+00:18:21.000 --> 00:18:24.180 align:middle line:84%
+Until about, I don't know-- it's
+got to be about 10 years ago.
+
+00:18:24.180 --> 00:18:28.530 align:middle line:84%
+Hard liquor, whiskey,
+vodka, things like that
+
+00:18:28.530 --> 00:18:31.040 align:middle line:90%
+never advertised on television.
+
+00:18:31.040 --> 00:18:32.790 align:middle line:84%
+Now, as a kid, I
+thought that was a law,
+
+00:18:32.790 --> 00:18:34.610 align:middle line:90%
+but it turns out it wasn't.
+
+00:18:34.610 --> 00:18:35.790 align:middle line:90%
+It wasn't a law.
+
+00:18:35.790 --> 00:18:38.360 align:middle line:84%
+It was a cooperative agreement
+among the manufacturer
+
+00:18:38.360 --> 00:18:40.710 align:middle line:84%
+of hard liquor not to
+advertise on television.
+
+00:18:40.710 --> 00:18:43.020 align:middle line:84%
+They literally had reached
+the cooperative equilibrium.
+
+00:18:43.020 --> 00:18:43.978 align:middle line:90%
+And then it broke down.
+
+00:18:43.978 --> 00:18:45.440 align:middle line:90%
+And now you see the ads on TV.
+
+00:18:45.440 --> 00:18:46.020 align:middle line:90%
+It'd be interesting.
+
+00:18:46.020 --> 00:18:47.340 align:middle line:84%
+I don't know what
+caused the broke down.
+
+00:18:47.340 --> 00:18:48.630 align:middle line:84%
+Actually, Andrew,
+let's make a note.
+
+00:18:48.630 --> 00:18:49.740 align:middle line:90%
+I should do a case study on.
+
+00:18:49.740 --> 00:18:50.490 align:middle line:90%
+Should I add that?
+
+00:18:50.490 --> 00:18:51.630 align:middle line:90%
+That'd be good to add.
+
+00:18:51.630 --> 00:18:54.440 align:middle line:84%
+Be interesting to think
+about what caused that.
+
+00:18:54.440 --> 00:18:57.270 align:middle line:84%
+But they used to
+cooperate, and they don't.
+
+00:18:57.270 --> 00:19:02.180 align:middle line:84%
+So basically, this is an example
+of how the prisoner's dilemma
+
+00:19:02.180 --> 00:19:03.680 align:middle line:90%
+can lead to a worse outcome.
+
+00:19:03.680 --> 00:19:04.750 align:middle line:90%
+Questions about that?
+
+00:19:04.750 --> 00:19:08.090 align:middle line:90%
+
+
+00:19:08.090 --> 00:19:14.400 align:middle line:84%
+This doesn't just apply to
+Coke and Pepsi or prisoners.
+
+00:19:14.400 --> 00:19:16.130 align:middle line:90%
+Think about Andrew here.
+
+00:19:16.130 --> 00:19:18.860 align:middle line:84%
+Let's say Andrew is
+in a new relationship,
+
+00:19:18.860 --> 00:19:22.170 align:middle line:84%
+still trying to feel
+out his partner.
+
+00:19:22.170 --> 00:19:24.860 align:middle line:90%
+And they have a fight.
+
+00:19:24.860 --> 00:19:27.870 align:middle line:84%
+And Andrew's thinking
+two things can happen.
+
+00:19:27.870 --> 00:19:32.360 align:middle line:84%
+I can go apologize, and I can go
+eat crow and say it's my fault.
+
+00:19:32.360 --> 00:19:34.360 align:middle line:84%
+Let's say they're both
+at fault. Andrew can say,
+
+00:19:34.360 --> 00:19:36.027 align:middle line:84%
+I can go eat crow and
+say it's my fault.
+
+00:19:36.027 --> 00:19:37.990 align:middle line:84%
+But then if my partner
+say it's their fault,
+
+00:19:37.990 --> 00:19:39.900 align:middle line:90%
+I'm going to feel like shit.
+
+00:19:39.900 --> 00:19:42.130 align:middle line:84%
+The partner is thinking
+the same thing.
+
+00:19:42.130 --> 00:19:44.670 align:middle line:84%
+They'd both be better off
+if they just apologized
+
+00:19:44.670 --> 00:19:45.940 align:middle line:90%
+because they're both at fault.
+
+00:19:45.940 --> 00:19:47.690 align:middle line:84%
+But they both don't
+apologize because they
+
+00:19:47.690 --> 00:19:51.330 align:middle line:84%
+don't want to look like the
+loser, and they break up.
+
+00:19:51.330 --> 00:19:55.142 align:middle line:84%
+Prisoner's dilemma in action
+in personal relationships.
+
+00:19:55.142 --> 00:19:59.230 align:middle line:84%
+Basically, it's hard to form
+cooperative relationships.
+
+00:19:59.230 --> 00:20:02.300 align:middle line:84%
+And non-cooperative equilibria
+can lead to bad outcomes.
+
+00:20:02.300 --> 00:20:05.190 align:middle line:90%
+
+
+00:20:05.190 --> 00:20:11.730 align:middle line:84%
+Now this is the very, very tip
+of the incredibly exciting field
+
+00:20:11.730 --> 00:20:13.320 align:middle line:90%
+of game theory.
+
+00:20:13.320 --> 00:20:15.340 align:middle line:84%
+Game theory is a wonderful
+and exciting field.
+
+00:20:15.340 --> 00:20:17.458 align:middle line:84%
+We have a great
+course called 1412,
+
+00:20:17.458 --> 00:20:19.500 align:middle line:84%
+which is game theory,
+which takes this little bit
+
+00:20:19.500 --> 00:20:21.780 align:middle line:84%
+as its first lecture and from
+there develops a whole semester
+
+00:20:21.780 --> 00:20:22.480 align:middle line:90%
+of game theory.
+
+00:20:22.480 --> 00:20:24.688 align:middle line:84%
+You might say, well, how
+can you do a whole semester?
+
+00:20:24.688 --> 00:20:26.130 align:middle line:84%
+Well, let me give
+you one example.
+
+00:20:26.130 --> 00:20:27.990 align:middle line:84%
+Let me give you
+one example of how
+
+00:20:27.990 --> 00:20:30.930 align:middle line:84%
+you can solve the
+prisoner's dilemma
+
+00:20:30.930 --> 00:20:33.980 align:middle line:90%
+without explicit cooperation.
+
+00:20:33.980 --> 00:20:35.390 align:middle line:90%
+How do you solve for some of--
+
+00:20:35.390 --> 00:20:37.410 align:middle line:90%
+with explicit cooperation?
+
+00:20:37.410 --> 00:20:46.190 align:middle line:84%
+You can do it through playing a
+repeated game, a repeated game.
+
+00:20:46.190 --> 00:20:47.548 align:middle line:90%
+So imagine the following.
+
+00:20:47.548 --> 00:20:49.590 align:middle line:84%
+Imagine Coke and Pepsi
+play this game every year.
+
+00:20:49.590 --> 00:20:51.000 align:middle line:90%
+These is annual numbers.
+
+00:20:51.000 --> 00:20:53.120 align:middle line:84%
+Play the same
+every year forever.
+
+00:20:53.120 --> 00:20:55.830 align:middle line:84%
+They play this game
+every year forever.
+
+00:20:55.830 --> 00:20:58.562 align:middle line:84%
+Now imagine Coke says
+the following to Pepsi.
+
+00:20:58.562 --> 00:20:59.520 align:middle line:90%
+It's not a cooperation.
+
+00:20:59.520 --> 00:21:00.780 align:middle line:90%
+It's a threat.
+
+00:21:00.780 --> 00:21:04.460 align:middle line:84%
+Coke says to Pepsi,
+I will not advertise
+
+00:21:04.460 --> 00:21:07.310 align:middle line:90%
+as long as you don't advertise.
+
+00:21:07.310 --> 00:21:11.570 align:middle line:84%
+But the minute you advertise,
+I will advertise forever.
+
+00:21:11.570 --> 00:21:13.190 align:middle line:90%
+So Coke says to Pepsi--
+
+00:21:13.190 --> 00:21:14.663 align:middle line:90%
+they start with no advertising.
+
+00:21:14.663 --> 00:21:16.830 align:middle line:84%
+Coke says, I won't advertise
+if you don't advertise.
+
+00:21:16.830 --> 00:21:19.740 align:middle line:84%
+But the minute you advertise,
+I'll advertise forever.
+
+00:21:19.740 --> 00:21:22.100 align:middle line:84%
+Now think about
+Pepsi's decision.
+
+00:21:22.100 --> 00:21:27.780 align:middle line:84%
+If Pepsi advertises in
+period 1, in period 1,
+
+00:21:27.780 --> 00:21:29.440 align:middle line:84%
+they get the whole
+market because Coke
+
+00:21:29.440 --> 00:21:30.690 align:middle line:90%
+is committed to not advertise.
+
+00:21:30.690 --> 00:21:32.140 align:middle line:90%
+They get 11.
+
+00:21:32.140 --> 00:21:34.090 align:middle line:90%
+They get 11.
+
+00:21:34.090 --> 00:21:37.070 align:middle line:84%
+And then Coke says, screw
+you advertising forever.
+
+00:21:37.070 --> 00:21:42.790 align:middle line:84%
+They get 3 plus 3 plus 3
+plus dot, dot, dot, dot, dot.
+
+00:21:42.790 --> 00:21:44.776 align:middle line:90%
+What if Pepsi doesn't advertise?
+
+00:21:44.776 --> 00:21:47.380 align:middle line:90%
+
+
+00:21:47.380 --> 00:21:48.915 align:middle line:90%
+Then they get 8 forever.
+
+00:21:48.915 --> 00:21:51.303 align:middle line:90%
+
+
+00:21:51.303 --> 00:21:52.720 align:middle line:84%
+You don't need to
+be a math genius
+
+00:21:52.720 --> 00:21:55.150 align:middle line:90%
+to see this is a bigger number.
+
+00:21:55.150 --> 00:21:59.140 align:middle line:84%
+So it changes Pepsi's
+dominant strategy.
+
+00:21:59.140 --> 00:22:03.560 align:middle line:84%
+Coke simply issuing that threat
+changes the dominant strategy.
+
+00:22:03.560 --> 00:22:06.020 align:middle line:84%
+No cooperation here,
+simply a threat.
+
+00:22:06.020 --> 00:22:10.600 align:middle line:84%
+And yet it enforces the
+cooperative equilibrium.
+
+00:22:10.600 --> 00:22:16.810 align:middle line:84%
+But that doesn't work
+unless the game is infinite.
+
+00:22:16.810 --> 00:22:21.580 align:middle line:84%
+Imagine that we know 100 years
+from now, the US will ban soda.
+
+00:22:21.580 --> 00:22:23.218 align:middle line:90%
+And Coke and Pepsi know that.
+
+00:22:23.218 --> 00:22:25.010 align:middle line:84%
+They know at some point
+this game will end.
+
+00:22:25.010 --> 00:22:28.260 align:middle line:84%
+So this market is
+going to go away.
+
+00:22:28.260 --> 00:22:32.255 align:middle line:84%
+What is Pepsi's optimal
+strategy in the 99th year?
+
+00:22:32.255 --> 00:22:35.190 align:middle line:90%
+
+
+00:22:35.190 --> 00:22:35.690 align:middle line:90%
+Yeah?
+
+00:22:35.690 --> 00:22:36.565 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:22:36.565 --> 00:22:37.740 align:middle line:90%
+JONATHAN GRUBER: Because?
+
+00:22:37.740 --> 00:22:38.730 align:middle line:90%
+AUDIENCE: It's the last year.
+
+00:22:38.730 --> 00:22:39.400 align:middle line:84%
+JONATHAN GRUBER:
+It's the last year.
+
+00:22:39.400 --> 00:22:40.358 align:middle line:90%
+Coke can't punish them.
+
+00:22:40.358 --> 00:22:41.730 align:middle line:90%
+It's over.
+
+00:22:41.730 --> 00:22:43.420 align:middle line:90%
+But Coke knows that.
+
+00:22:43.420 --> 00:22:47.340 align:middle line:84%
+So what's Coke's optimal
+strategy in the 98th year?
+
+00:22:47.340 --> 00:22:48.205 align:middle line:90%
+Advertise.
+
+00:22:48.205 --> 00:22:50.830 align:middle line:84%
+Because they know Pepsi is going
+to advertise in the 99th year.
+
+00:22:50.830 --> 00:22:52.470 align:middle line:84%
+They might as well get ahead of
+the game and advertise the 98th
+
+00:22:52.470 --> 00:22:53.460 align:middle line:90%
+year.
+
+00:22:53.460 --> 00:22:57.420 align:middle line:84%
+You can work backwards to
+see the game collapses.
+
+00:22:57.420 --> 00:23:00.810 align:middle line:84%
+From year one, no one
+will play because they
+
+00:23:00.810 --> 00:23:03.312 align:middle line:84%
+know working backwards that
+as soon as someone commits not
+
+00:23:03.312 --> 00:23:05.020 align:middle line:84%
+to advertise, they're
+going to advertise,
+
+00:23:05.020 --> 00:23:07.170 align:middle line:84%
+then just going to
+advertise forever.
+
+00:23:07.170 --> 00:23:09.180 align:middle line:84%
+So here's a solution
+that works, but only
+
+00:23:09.180 --> 00:23:10.860 align:middle line:84%
+under particular
+conditions, which
+
+00:23:10.860 --> 00:23:13.380 align:middle line:90%
+is an infinite repeated game.
+
+00:23:13.380 --> 00:23:15.630 align:middle line:90%
+That's pretty cool.
+
+00:23:15.630 --> 00:23:17.937 align:middle line:84%
+And that is, once again,
+the kind of things
+
+00:23:17.937 --> 00:23:20.020 align:middle line:84%
+you can think about with
+the tools of game theory.
+
+00:23:20.020 --> 00:23:22.140 align:middle line:84%
+What 1412 does is show
+you how to mathematically
+
+00:23:22.140 --> 00:23:23.490 align:middle line:90%
+to prove these things.
+
+00:23:23.490 --> 00:23:25.650 align:middle line:90%
+Think about all the cool games.
+
+00:23:25.650 --> 00:23:28.190 align:middle line:84%
+It depends on who has
+what information, who
+
+00:23:28.190 --> 00:23:29.593 align:middle line:90%
+has what bargaining strength.
+
+00:23:29.593 --> 00:23:32.010 align:middle line:84%
+There's all sorts of cool stuff
+that comes into play here.
+
+00:23:32.010 --> 00:23:32.990 align:middle line:90%
+Yeah?
+
+00:23:32.990 --> 00:23:36.470 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+considering you don't know--
+
+00:23:36.470 --> 00:23:37.800 align:middle line:90%
+it's obviously not infinite.
+
+00:23:37.800 --> 00:23:39.675 align:middle line:84%
+But you don't know that
+they're going to stop
+
+00:23:39.675 --> 00:23:40.830 align:middle line:90%
+selling soda in 100 years.
+
+00:23:40.830 --> 00:23:42.902 align:middle line:90%
+There's no set limit.
+
+00:23:42.902 --> 00:23:44.360 align:middle line:84%
+JONATHAN GRUBER:
+I think that's why
+
+00:23:44.360 --> 00:23:47.240 align:middle line:84%
+I should have saved my whiskey
+example for this, which
+
+00:23:47.240 --> 00:23:51.200 align:middle line:84%
+is somehow the whiskey companies
+had decided they were playing
+
+00:23:51.200 --> 00:23:53.970 align:middle line:84%
+this repeated equilibrium,
+this repeated game,
+
+00:23:53.970 --> 00:23:55.762 align:middle line:90%
+and somehow it broke down.
+
+00:23:55.762 --> 00:23:56.970 align:middle line:90%
+Now, I don't know what broke.
+
+00:23:56.970 --> 00:23:59.262 align:middle line:84%
+Did they suddenly think, gee,
+people losing their taste
+
+00:23:59.262 --> 00:24:02.250 align:middle line:84%
+for hard liquor, we better
+get it while it's good?
+
+00:24:02.250 --> 00:24:02.850 align:middle line:90%
+I don't know.
+
+00:24:02.850 --> 00:24:03.840 align:middle line:90%
+That's a good question.
+
+00:24:03.840 --> 00:24:07.190 align:middle line:84%
+But in reality, sometimes it
+works, sometimes it doesn't.
+
+00:24:07.190 --> 00:24:08.810 align:middle line:84%
+And that's what is
+exciting about game
+
+00:24:08.810 --> 00:24:10.503 align:middle line:84%
+theory is to think
+about deriving
+
+00:24:10.503 --> 00:24:12.420 align:middle line:84%
+the conditions under
+which it's likely to work
+
+00:24:12.420 --> 00:24:14.390 align:middle line:90%
+and not likely to work.
+
+00:24:14.390 --> 00:24:15.210 align:middle line:90%
+Good question.
+
+00:24:15.210 --> 00:24:17.150 align:middle line:90%
+Other questions?
+
+00:24:17.150 --> 00:24:26.390 align:middle line:84%
+So that's game
+theory in a nutshell.
+
+00:24:26.390 --> 00:24:28.750 align:middle line:84%
+What we're going
+to do now is move
+
+00:24:28.750 --> 00:24:30.700 align:middle line:84%
+from this vague
+concept of game theory
+
+00:24:30.700 --> 00:24:34.880 align:middle line:84%
+to a particular model, a
+particular game theoretic model.
+
+00:24:34.880 --> 00:24:36.790 align:middle line:84%
+And that's the
+model we'll focus on
+
+00:24:36.790 --> 00:24:40.970 align:middle line:84%
+in this class as the model
+of non-cooperative oligopoly.
+
+00:24:40.970 --> 00:24:43.120 align:middle line:84%
+But I'm going to tell
+you, it's one model
+
+00:24:43.120 --> 00:24:44.690 align:middle line:90%
+of an enormous class of models.
+
+00:24:44.690 --> 00:24:46.690 align:middle line:84%
+It's just a model that's
+particularly convenient
+
+00:24:46.690 --> 00:24:47.240 align:middle line:90%
+to work with.
+
+00:24:47.240 --> 00:24:50.810 align:middle line:84%
+And it gives the intuition
+without the math being too hard.
+
+00:24:50.810 --> 00:24:53.030 align:middle line:84%
+So we're going to move
+to one particular model.
+
+00:24:53.030 --> 00:24:55.030 align:middle line:84%
+But recognize the
+model we're using
+
+00:24:55.030 --> 00:24:56.950 align:middle line:84%
+is one of a class
+of models one could
+
+00:24:56.950 --> 00:25:01.390 align:middle line:84%
+use to model non-cooperative
+oligopolistic equilibria.
+
+00:25:01.390 --> 00:25:03.730 align:middle line:84%
+That may be the most
+complicated three words
+
+00:25:03.730 --> 00:25:06.550 align:middle line:84%
+I'll use together in this class,
+non-cooperative oligopolistic
+
+00:25:06.550 --> 00:25:08.240 align:middle line:90%
+equilibria.
+
+00:25:08.240 --> 00:25:14.800 align:middle line:84%
+So we're going to talk
+about the Cournot model
+
+00:25:14.800 --> 00:25:16.730 align:middle line:90%
+of non-cooperative equilibria.
+
+00:25:16.730 --> 00:25:22.103 align:middle line:84%
+This is basically a
+version of the Nash model.
+
+00:25:22.103 --> 00:25:23.520 align:middle line:84%
+So what we're going
+to do is we're
+
+00:25:23.520 --> 00:25:26.550 align:middle line:84%
+going to take the
+general Nash model,
+
+00:25:26.550 --> 00:25:29.100 align:middle line:84%
+and we're going to
+enrich it, saying
+
+00:25:29.100 --> 00:25:32.010 align:middle line:84%
+beyond having two choices,
+you have a whole schedule
+
+00:25:32.010 --> 00:25:32.813 align:middle line:90%
+of choices.
+
+00:25:32.813 --> 00:25:34.230 align:middle line:84%
+Your choice isn't
+just A versus B.
+
+00:25:34.230 --> 00:25:37.020 align:middle line:84%
+But there's a large set
+of choices you can make,
+
+00:25:37.020 --> 00:25:38.800 align:middle line:84%
+which is true in
+economic context,
+
+00:25:38.800 --> 00:25:40.830 align:middle line:84%
+usually in A versus B.
+There's how much you're
+
+00:25:40.830 --> 00:25:43.710 align:middle line:84%
+going to advertise, et
+cetera, this whole set
+
+00:25:43.710 --> 00:25:45.695 align:middle line:90%
+of choices you can make.
+
+00:25:45.695 --> 00:25:47.070 align:middle line:84%
+But we're still
+going to consider
+
+00:25:47.070 --> 00:25:48.690 align:middle line:84%
+two firms playing
+because it gets
+
+00:25:48.690 --> 00:25:50.082 align:middle line:90%
+really messy beyond two firms.
+
+00:25:50.082 --> 00:25:51.540 align:middle line:84%
+Although ones that
+get 14.12, we'll
+
+00:25:51.540 --> 00:25:53.370 align:middle line:90%
+teach you how to handle that.
+
+00:25:53.370 --> 00:25:57.240 align:middle line:84%
+So let's imagine
+the world of flights
+
+00:25:57.240 --> 00:25:58.823 align:middle line:90%
+from New York to Chicago.
+
+00:25:58.823 --> 00:26:01.390 align:middle line:90%
+
+
+00:26:01.390 --> 00:26:03.960 align:middle line:84%
+And let's imagine due to
+the hub and spoke problem
+
+00:26:03.960 --> 00:26:06.030 align:middle line:84%
+we discussed last
+time, there's only
+
+00:26:06.030 --> 00:26:10.238 align:middle line:84%
+two firms that fly New York to
+Chicago, United and American.
+
+00:26:10.238 --> 00:26:12.030 align:middle line:84%
+Obviously, there's more
+than that, but just
+
+00:26:12.030 --> 00:26:13.403 align:middle line:90%
+to make this example easy.
+
+00:26:13.403 --> 00:26:15.570 align:middle line:84%
+Imagine only two firms that
+fly to-- these two firms
+
+00:26:15.570 --> 00:26:17.320 align:middle line:84%
+do dominate the
+market to Chicago.
+
+00:26:17.320 --> 00:26:20.020 align:middle line:84%
+90% of flights to Chicago are
+one or the other of those.
+
+00:26:20.020 --> 00:26:22.010 align:middle line:84%
+So let's say that
+these two firms are
+
+00:26:22.010 --> 00:26:24.350 align:middle line:90%
+the only firms in the market.
+
+00:26:24.350 --> 00:26:28.160 align:middle line:84%
+And now we want to ask, how
+does each firm-- knowing
+
+00:26:28.160 --> 00:26:31.040 align:middle line:84%
+the other firm is out there,
+How does each firm decide
+
+00:26:31.040 --> 00:26:34.760 align:middle line:84%
+on what price to set and
+how many flights to run?
+
+00:26:34.760 --> 00:26:39.050 align:middle line:84%
+To do that, we are going to
+set up the Cournot model.
+
+00:26:39.050 --> 00:26:40.880 align:middle line:84%
+And the Cournot
+model is going to say
+
+00:26:40.880 --> 00:26:43.040 align:middle line:84%
+we're going to look for
+the Nash equilibrium.
+
+00:26:43.040 --> 00:26:45.950 align:middle line:84%
+Instead of phrasing in a vague
+term like dominant strategy,
+
+00:26:45.950 --> 00:26:48.240 align:middle line:84%
+we'll phrase the Nash
+equilibrium as follows.
+
+00:26:48.240 --> 00:26:50.130 align:middle line:84%
+This is a long sentence,
+so bear with me.
+
+00:26:50.130 --> 00:26:53.360 align:middle line:84%
+The Cournot
+equilibrium is the set
+
+00:26:53.360 --> 00:27:01.070 align:middle line:84%
+of quantities for each firm
+such that holding other firm's
+
+00:27:01.070 --> 00:27:08.840 align:middle line:84%
+quantities constant, no firm
+can obtain a higher profit
+
+00:27:08.840 --> 00:27:10.020 align:middle line:90%
+by deviating.
+
+00:27:10.020 --> 00:27:11.070 align:middle line:90%
+Say it again.
+
+00:27:11.070 --> 00:27:15.860 align:middle line:84%
+The set of quantities for
+each firm such that holding
+
+00:27:15.860 --> 00:27:19.060 align:middle line:84%
+every other firm's
+quantity constant,
+
+00:27:19.060 --> 00:27:22.870 align:middle line:84%
+no firm can raise their
+profits by deviating.
+
+00:27:22.870 --> 00:27:26.180 align:middle line:84%
+So it's a schedule,
+a set of quantities,
+
+00:27:26.180 --> 00:27:31.307 align:middle line:84%
+a schedule of quantities that
+maps out your dominant strategy.
+
+00:27:31.307 --> 00:27:33.140 align:middle line:84%
+It's not like there's
+one dominant strategy.
+
+00:27:33.140 --> 00:27:36.010 align:middle line:84%
+It's a dominant
+schedule of strategies.
+
+00:27:36.010 --> 00:27:38.788 align:middle line:84%
+To see that, let's
+go to figure 13-1.
+
+00:27:38.788 --> 00:27:40.330 align:middle line:84%
+This is an example
+of the kind figure
+
+00:27:40.330 --> 00:27:44.260 align:middle line:84%
+you're going to become familiar
+with over the next few lectures.
+
+00:27:44.260 --> 00:27:49.480 align:middle line:84%
+Figure 13-1 shows the market for
+American Airlines as if it was
+
+00:27:49.480 --> 00:27:51.400 align:middle line:90%
+a monopoly.
+
+00:27:51.400 --> 00:27:53.630 align:middle line:84%
+Imagine American
+Airlines had a monopoly.
+
+00:27:53.630 --> 00:27:56.080 align:middle line:84%
+And imagine we're going
+to write down arbitrarily
+
+00:27:56.080 --> 00:27:58.660 align:middle line:84%
+that the demand curve
+for flights to Chicago
+
+00:27:58.660 --> 00:28:03.602 align:middle line:84%
+is 339 minus Q, where Q is
+the total number of flights.
+
+00:28:03.602 --> 00:28:05.560 align:middle line:84%
+That's the demand curve
+for flights to Chicago,
+
+00:28:05.560 --> 00:28:07.720 align:middle line:90%
+just arbitrarily written down.
+
+00:28:07.720 --> 00:28:10.060 align:middle line:84%
+And let's say further
+that arbitrarily
+
+00:28:10.060 --> 00:28:14.510 align:middle line:90%
+that marginal cost equals $147.
+
+00:28:14.510 --> 00:28:19.050 align:middle line:84%
+So it's 339 minus Q is
+demand marginal cost 147.
+
+00:28:19.050 --> 00:28:21.040 align:middle line:90%
+So what would a monopolist do?
+
+00:28:21.040 --> 00:28:23.290 align:middle line:84%
+Well, good practice for
+you all for tomorrow night.
+
+00:28:23.290 --> 00:28:24.670 align:middle line:90%
+What would a monopolist do?
+
+00:28:24.670 --> 00:28:27.880 align:middle line:84%
+Monopolist would set marginal
+revenue equals marginal cost.
+
+00:28:27.880 --> 00:28:29.530 align:middle line:90%
+Well, what's revenue?
+
+00:28:29.530 --> 00:28:33.900 align:middle line:90%
+Revenue is 339Q minus Q squared.
+
+00:28:33.900 --> 00:28:36.180 align:middle line:90%
+What's marginal revenue?
+
+00:28:36.180 --> 00:28:39.390 align:middle line:90%
+339 minus 2Q.
+
+00:28:39.390 --> 00:28:44.790 align:middle line:84%
+So a monopolist sets marginal
+revenue, 339 minus 2Q,
+
+00:28:44.790 --> 00:28:49.530 align:middle line:84%
+equal to marginal
+cost, which is 147.
+
+00:28:49.530 --> 00:28:57.420 align:middle line:84%
+And you get that the
+optimal monopoly quantity
+
+00:28:57.420 --> 00:29:01.290 align:middle line:90%
+QM is 96 flights.
+
+00:29:01.290 --> 00:29:09.510 align:middle line:90%
+And the optimal price is $243.
+
+00:29:09.510 --> 00:29:12.142 align:middle line:84%
+We get the optimal quantity
+by solving this equation.
+
+00:29:12.142 --> 00:29:14.100 align:middle line:84%
+You get the optimal price
+by plugging that back
+
+00:29:14.100 --> 00:29:16.520 align:middle line:90%
+into the demand equation.
+
+00:29:16.520 --> 00:29:19.650 align:middle line:84%
+So if this is a monopoly, this
+is what they're going to do.
+
+00:29:19.650 --> 00:29:21.987 align:middle line:84%
+Note, of course, that price
+is well above marginal cost
+
+00:29:21.987 --> 00:29:23.070 align:middle line:90%
+because it's the monopoly.
+
+00:29:23.070 --> 00:29:23.778 align:middle line:90%
+There's a markup.
+
+00:29:23.778 --> 00:29:27.110 align:middle line:90%
+
+
+00:29:27.110 --> 00:29:28.320 align:middle line:90%
+So that's what they would do.
+
+00:29:28.320 --> 00:29:32.440 align:middle line:84%
+And we can see that in figure
+13-1 by drawing the monopolist
+
+00:29:32.440 --> 00:29:32.940 align:middle line:90%
+problem.
+
+00:29:32.940 --> 00:29:35.870 align:middle line:84%
+You see the marginal
+cost is at 147.
+
+00:29:35.870 --> 00:29:39.140 align:middle line:84%
+You see the demand
+curve is the blue line.
+
+00:29:39.140 --> 00:29:43.020 align:middle line:84%
+The marginal revenue curve is
+the red downward sloping line,
+
+00:29:43.020 --> 00:29:45.470 align:middle line:84%
+the maroon line,
+the darker red line.
+
+00:29:45.470 --> 00:29:48.830 align:middle line:84%
+We find the point where marginal
+revenue intersects marginal
+
+00:29:48.830 --> 00:29:54.290 align:middle line:84%
+cost, which is at 96
+flights, 96,000, whatever.
+
+00:29:54.290 --> 00:29:55.910 align:middle line:84%
+And then to find the
+price, we read it
+
+00:29:55.910 --> 00:29:58.020 align:middle line:84%
+off the demand curve,
+which is the 96 flights,
+
+00:29:58.020 --> 00:29:59.480 align:middle line:90%
+the price is 243.
+
+00:29:59.480 --> 00:30:02.150 align:middle line:90%
+And that's the monopoly outcome.
+
+00:30:02.150 --> 00:30:06.140 align:middle line:90%
+OK, questions about that?
+
+00:30:06.140 --> 00:30:11.040 align:middle line:84%
+Now imagine-- and
+this is a weird case.
+
+00:30:11.040 --> 00:30:13.490 align:middle line:84%
+But just imagine
+for a minute somehow
+
+00:30:13.490 --> 00:30:18.130 align:middle line:84%
+through industrial espionage
+American knew that United--
+
+00:30:18.130 --> 00:30:19.880 align:middle line:84%
+imagine that United
+is in the market.
+
+00:30:19.880 --> 00:30:21.260 align:middle line:90%
+It's no longer a monopoly.
+
+00:30:21.260 --> 00:30:23.980 align:middle line:84%
+And imagine American knows
+United is going to fly 64
+
+00:30:23.980 --> 00:30:26.065 align:middle line:90%
+flights, 64,000.
+
+00:30:26.065 --> 00:30:27.890 align:middle line:84%
+This is thousands,
+but it doesn't matter.
+
+00:30:27.890 --> 00:30:29.230 align:middle line:90%
+It's dropped the unit.
+
+00:30:29.230 --> 00:30:29.810 align:middle line:90%
+I don't know.
+
+00:30:29.810 --> 00:30:32.890 align:middle line:84%
+Somehow it knows
+they're going to do 64.
+
+00:30:32.890 --> 00:30:36.190 align:middle line:84%
+Well, what should
+American do, given
+
+00:30:36.190 --> 00:30:40.570 align:middle line:84%
+the knowledge that United's
+going to do 64 flights?
+
+00:30:40.570 --> 00:30:42.640 align:middle line:84%
+Well, what it should
+do is it should
+
+00:30:42.640 --> 00:30:45.580 align:middle line:90%
+compute its residual demand.
+
+00:30:45.580 --> 00:30:47.480 align:middle line:90%
+What's its residual demand?
+
+00:30:47.480 --> 00:30:52.060 align:middle line:84%
+It's the demand that's left
+over after United does the 64
+
+00:30:52.060 --> 00:30:53.110 align:middle line:90%
+flights.
+
+00:30:53.110 --> 00:30:55.070 align:middle line:90%
+So what's its residual demand?
+
+00:30:55.070 --> 00:31:01.880 align:middle line:84%
+Well, its residual demand is 339
+minus what it's going to fly--
+
+00:31:01.880 --> 00:31:03.430 align:middle line:84%
+now it's little
+q because there's
+
+00:31:03.430 --> 00:31:05.770 align:middle line:90%
+two firms in the market--
+
+00:31:05.770 --> 00:31:11.080 align:middle line:84%
+minus the 64 flights that
+American is going to provide.
+
+00:31:11.080 --> 00:31:21.940 align:middle line:84%
+So it's residual demand is
+275 minus q sub A. I'm sorry.
+
+00:31:21.940 --> 00:31:25.980 align:middle line:84%
+Yeah, 275 minus Q sub A.
+That's its residual demand.
+
+00:31:25.980 --> 00:31:27.780 align:middle line:84%
+Well, armed with
+that residual demand,
+
+00:31:27.780 --> 00:31:30.220 align:middle line:84%
+we can go back and redo
+the monopoly example.
+
+00:31:30.220 --> 00:31:33.720 align:middle line:90%
+So look at figure 13-2.
+
+00:31:33.720 --> 00:31:38.520 align:middle line:84%
+American is originally at the
+outer blue line, D. The fact
+
+00:31:38.520 --> 00:31:41.310 align:middle line:84%
+that United is flying
+64 flights shifts it
+
+00:31:41.310 --> 00:31:45.930 align:middle line:84%
+to the inner demand curve, the
+residual demand curve D prime.
+
+00:31:45.930 --> 00:31:48.310 align:middle line:84%
+But from there, the
+magic is the same.
+
+00:31:48.310 --> 00:31:52.980 align:middle line:84%
+We compute marginal
+revenue, which is MR prime.
+
+00:31:52.980 --> 00:31:57.345 align:middle line:84%
+We find where marginal
+revenue equals marginal cost.
+
+00:31:57.345 --> 00:31:58.840 align:middle line:90%
+So what's marginal revenue?
+
+00:31:58.840 --> 00:32:03.000 align:middle line:84%
+Marginal revenue is going
+to be 275 minus 2qA.
+
+00:32:03.000 --> 00:32:05.850 align:middle line:90%
+That's marginal revenue.
+
+00:32:05.850 --> 00:32:09.420 align:middle line:84%
+I just multiply that by q
+and then took the derivative.
+
+00:32:09.420 --> 00:32:12.710 align:middle line:90%
+Marginal cost is 147.
+
+00:32:12.710 --> 00:32:18.210 align:middle line:84%
+So the new optimal q
+sub A is instead of 96,
+
+00:32:18.210 --> 00:32:21.110 align:middle line:90%
+they're going to fly 64 flights.
+
+00:32:21.110 --> 00:32:23.900 align:middle line:84%
+So the new optimal
+q sub A. Remember
+
+00:32:23.900 --> 00:32:26.330 align:middle line:84%
+now q sub A is the old big Q
+because there's now two firms
+
+00:32:26.330 --> 00:32:27.360 align:middle line:90%
+not one firm.
+
+00:32:27.360 --> 00:32:31.040 align:middle line:84%
+The new optimal q
+sub A is 64 flights.
+
+00:32:31.040 --> 00:32:36.110 align:middle line:90%
+And the optimal price is 211.
+
+00:32:36.110 --> 00:32:38.480 align:middle line:90%
+The price has come down.
+
+00:32:38.480 --> 00:32:40.430 align:middle line:90%
+Why?
+
+00:32:40.430 --> 00:32:43.702 align:middle line:84%
+Because now part of the
+market's been taken.
+
+00:32:43.702 --> 00:32:45.410 align:middle line:84%
+So if they want to
+sell into this market,
+
+00:32:45.410 --> 00:32:47.690 align:middle line:84%
+they've got to
+have a lower price.
+
+00:32:47.690 --> 00:32:49.370 align:middle line:84%
+So you get the new
+equilibrium, which
+
+00:32:49.370 --> 00:32:53.210 align:middle line:84%
+is where the maroon line, the
+MR prime, hits the red line,
+
+00:32:53.210 --> 00:32:54.980 align:middle line:90%
+the MC.
+
+00:32:54.980 --> 00:32:58.760 align:middle line:84%
+That's at 64 flights
+and a price you read off
+
+00:32:58.760 --> 00:33:01.130 align:middle line:90%
+the demand curve of 211.
+
+00:33:01.130 --> 00:33:03.740 align:middle line:90%
+Questions about that?
+
+00:33:03.740 --> 00:33:04.730 align:middle line:90%
+Yeah?
+
+00:33:04.730 --> 00:33:07.375 align:middle line:84%
+AUDIENCE: Does it matter
+what the price of the airline
+
+00:33:07.375 --> 00:33:08.247 align:middle line:90%
+is setting?
+
+00:33:08.247 --> 00:33:09.080 align:middle line:90%
+JONATHAN GRUBER: No.
+
+00:33:09.080 --> 00:33:11.538 align:middle line:84%
+The question is, does it matter
+what price they're setting?
+
+00:33:11.538 --> 00:33:16.040 align:middle line:84%
+Actually, it doesn't
+because your curve here
+
+00:33:16.040 --> 00:33:19.470 align:middle line:84%
+should depend on how many
+flights they're going to sell.
+
+00:33:19.470 --> 00:33:22.100 align:middle line:90%
+Now, in reality, it would.
+
+00:33:22.100 --> 00:33:24.620 align:middle line:84%
+But in practice, it
+doesn't because we're
+
+00:33:24.620 --> 00:33:27.350 align:middle line:90%
+assuming that we're basically--
+
+00:33:27.350 --> 00:33:29.970 align:middle line:84%
+as long as we know the
+other firm's conditions,
+
+00:33:29.970 --> 00:33:32.640 align:middle line:84%
+in particular, if we know their
+marginal costs and things,
+
+00:33:32.640 --> 00:33:33.230 align:middle line:90%
+we're good.
+
+00:33:33.230 --> 00:33:37.190 align:middle line:84%
+Here, we are going to assume
+that the marginal cost
+
+00:33:37.190 --> 00:33:39.573 align:middle line:84%
+of American equals the
+marginal cost of United.
+
+00:33:39.573 --> 00:33:40.990 align:middle line:84%
+And that makes the
+problem easier.
+
+00:33:40.990 --> 00:33:45.375 align:middle line:90%
+
+
+00:33:45.375 --> 00:33:47.190 align:middle line:84%
+In reality, it'd be
+more complicated.
+
+00:33:47.190 --> 00:33:48.780 align:middle line:84%
+But as long as we assume the
+marginal cost is the same,
+
+00:33:48.780 --> 00:33:49.800 align:middle line:90%
+I don't need to know the price.
+
+00:33:49.800 --> 00:33:50.240 align:middle line:84%
+I already know
+what they're going
+
+00:33:50.240 --> 00:33:52.073 align:middle line:84%
+to set the price at
+because they're like me.
+
+00:33:52.073 --> 00:33:53.490 align:middle line:90%
+It makes the problem symmetric.
+
+00:33:53.490 --> 00:33:54.690 align:middle line:84%
+The marginal costs
+are different.
+
+00:33:54.690 --> 00:33:55.482 align:middle line:90%
+It's not symmetric.
+
+00:33:55.482 --> 00:33:57.170 align:middle line:90%
+It gets more complicated.
+
+00:33:57.170 --> 00:34:00.030 align:middle line:90%
+OK, good question.
+
+00:34:00.030 --> 00:34:06.080 align:middle line:84%
+So basically, in
+general, of course,
+
+00:34:06.080 --> 00:34:09.730 align:middle line:84%
+American doesn't know how many
+flights United is going to fly.
+
+00:34:09.730 --> 00:34:14.580 align:middle line:84%
+So what American does is
+it asks for every quantity
+
+00:34:14.580 --> 00:34:17.080 align:middle line:90%
+that United might fly.
+
+00:34:17.080 --> 00:34:19.110 align:middle line:90%
+How many do I want to fly?
+
+00:34:19.110 --> 00:34:23.580 align:middle line:84%
+It creates what we call
+its best response curve.
+
+00:34:23.580 --> 00:34:29.760 align:middle line:84%
+And that you can see as the
+blue line in figure 13-3.
+
+00:34:29.760 --> 00:34:32.920 align:middle line:84%
+Figure 13-3 is the
+best response curve.
+
+00:34:32.920 --> 00:34:34.810 align:middle line:84%
+We know two points
+on this curve.
+
+00:34:34.810 --> 00:34:37.050 align:middle line:90%
+We know if you--
+
+00:34:37.050 --> 00:34:37.719 align:middle line:90%
+let me back up.
+
+00:34:37.719 --> 00:34:38.860 align:middle line:90%
+What is this graph?
+
+00:34:38.860 --> 00:34:41.199 align:middle line:84%
+This graph has American--
+this isn't price.
+
+00:34:41.199 --> 00:34:42.880 align:middle line:84%
+This isn't a demand
+graph anymore.
+
+00:34:42.880 --> 00:34:47.310 align:middle line:84%
+This has the American
+quantity on the x-axis
+
+00:34:47.310 --> 00:34:49.780 align:middle line:84%
+and the United
+quantity on the y-axis.
+
+00:34:49.780 --> 00:34:51.580 align:middle line:84%
+So we're no longer
+doing a demand curve.
+
+00:34:51.580 --> 00:34:54.150 align:middle line:84%
+This is now a best
+response curve.
+
+00:34:54.150 --> 00:34:56.699 align:middle line:84%
+We know already--
+I've already told you
+
+00:34:56.699 --> 00:34:59.130 align:middle line:90%
+two points on this blue line.
+
+00:34:59.130 --> 00:35:04.090 align:middle line:84%
+I've told you that if United
+flies 0, American flies 96.
+
+00:35:04.090 --> 00:35:07.340 align:middle line:84%
+That's the x-intercept
+of the blue line.
+
+00:35:07.340 --> 00:35:11.940 align:middle line:84%
+I've also told you that
+if United flies 64,
+
+00:35:11.940 --> 00:35:13.700 align:middle line:90%
+American flies 64.
+
+00:35:13.700 --> 00:35:16.130 align:middle line:90%
+That's the 64, 64 point.
+
+00:35:16.130 --> 00:35:19.100 align:middle line:84%
+All this line is technically
+is going through this exercise
+
+00:35:19.100 --> 00:35:22.220 align:middle line:84%
+over and over again for every
+possible quantity United
+
+00:35:22.220 --> 00:35:23.690 align:middle line:90%
+could fly.
+
+00:35:23.690 --> 00:35:26.300 align:middle line:84%
+So this exercise is saying
+for every possible quantity
+
+00:35:26.300 --> 00:35:29.130 align:middle line:84%
+United could fly, what
+is my best response?
+
+00:35:29.130 --> 00:35:32.840 align:middle line:84%
+In other words,
+if United is going
+
+00:35:32.840 --> 00:35:37.135 align:middle line:84%
+to fly 192 passengers in a
+quarter, I should fly none.
+
+00:35:37.135 --> 00:35:39.830 align:middle line:90%
+
+
+00:35:39.830 --> 00:35:43.280 align:middle line:90%
+Now this problem is symmetric.
+
+00:35:43.280 --> 00:35:45.830 align:middle line:84%
+So United's best
+response curve is
+
+00:35:45.830 --> 00:35:48.480 align:middle line:84%
+just the flip of American's
+best response curve.
+
+00:35:48.480 --> 00:35:50.400 align:middle line:84%
+They have the same
+cost structure.
+
+00:35:50.400 --> 00:35:52.520 align:middle line:90%
+Marginal cost is the same.
+
+00:35:52.520 --> 00:35:54.420 align:middle line:84%
+And they face the same
+market conditions.
+
+00:35:54.420 --> 00:35:55.890 align:middle line:84%
+They're in the
+same demand market.
+
+00:35:55.890 --> 00:35:58.400 align:middle line:90%
+So it's a symmetric problem.
+
+00:35:58.400 --> 00:36:02.340 align:middle line:84%
+So United's best response
+curve is the flip.
+
+00:36:02.340 --> 00:36:06.370 align:middle line:84%
+If American flies
+nothing, United
+
+00:36:06.370 --> 00:36:10.690 align:middle line:84%
+should fly 96, which is the
+y-intercept of the red line.
+
+00:36:10.690 --> 00:36:14.120 align:middle line:84%
+If American flies 64,
+United should fly 64.
+
+00:36:14.120 --> 00:36:19.660 align:middle line:84%
+And if America flies 192,
+United should fly nothing.
+
+00:36:19.660 --> 00:36:25.330 align:middle line:84%
+These are the graphical
+illustration of each firm's
+
+00:36:25.330 --> 00:36:28.540 align:middle line:90%
+dominant strategy.
+
+00:36:28.540 --> 00:36:31.370 align:middle line:84%
+Their Cournot
+strategy, remember,
+
+00:36:31.370 --> 00:36:35.838 align:middle line:84%
+is asking, what's the best
+thing I want to do given
+
+00:36:35.838 --> 00:36:37.130 align:middle line:90%
+what the other person is doing?
+
+00:36:37.130 --> 00:36:38.890 align:middle line:84%
+Well, I told you what
+the person is doing.
+
+00:36:38.890 --> 00:36:41.380 align:middle line:84%
+So the dominant
+strategy for American
+
+00:36:41.380 --> 00:36:46.420 align:middle line:84%
+is to plug in every possible
+thing United could do and then
+
+00:36:46.420 --> 00:36:49.360 align:middle line:84%
+ask, what's the best
+thing for me to do?
+
+00:36:49.360 --> 00:36:51.050 align:middle line:90%
+United does the same thing.
+
+00:36:51.050 --> 00:36:53.930 align:middle line:84%
+They plug in every possible
+thing American could do and ask,
+
+00:36:53.930 --> 00:36:55.460 align:middle line:84%
+what's the best
+thing for me to do?
+
+00:36:55.460 --> 00:37:00.370 align:middle line:84%
+If those two curves intersect,
+we have equilibrium.
+
+00:37:00.370 --> 00:37:04.920 align:middle line:84%
+The Cournot equilibrium
+here is at the point 64, 64.
+
+00:37:04.920 --> 00:37:05.690 align:middle line:90%
+Why?
+
+00:37:05.690 --> 00:37:11.410 align:middle line:84%
+Because that is the one point
+where given what United's doing,
+
+00:37:11.410 --> 00:37:14.350 align:middle line:84%
+American doesn't want
+to change its strategy.
+
+00:37:14.350 --> 00:37:15.975 align:middle line:84%
+And given what
+American's doing, United
+
+00:37:15.975 --> 00:37:17.475 align:middle line:84%
+doesn't want to
+change its strategy.
+
+00:37:17.475 --> 00:37:17.980 align:middle line:90%
+Yeah?
+
+00:37:17.980 --> 00:37:19.545 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:37:19.545 --> 00:37:20.753 align:middle line:90%
+JONATHAN GRUBER: What's that?
+
+00:37:20.753 --> 00:37:23.120 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:37:23.120 --> 00:37:25.370 align:middle line:84%
+JONATHAN GRUBER: Once again,
+that's why you take 1412.
+
+00:37:25.370 --> 00:37:26.200 align:middle line:90%
+There's all sorts of fun things.
+
+00:37:26.200 --> 00:37:27.160 align:middle line:84%
+What if there's two
+intersections/ What
+
+00:37:27.160 --> 00:37:28.285 align:middle line:90%
+if there's no intersection?
+
+00:37:28.285 --> 00:37:29.720 align:middle line:90%
+All sorts of fun examples.
+
+00:37:29.720 --> 00:37:30.512 align:middle line:90%
+Take 1412.
+
+00:37:30.512 --> 00:37:31.720 align:middle line:90%
+We'll go through all of them.
+
+00:37:31.720 --> 00:37:33.530 align:middle line:84%
+We only have a couple
+lectures for game theory here.
+
+00:37:33.530 --> 00:37:34.520 align:middle line:90%
+So I can't go through all those.
+
+00:37:34.520 --> 00:37:35.520 align:middle line:90%
+But it gets complicated.
+
+00:37:35.520 --> 00:37:36.760 align:middle line:90%
+Let me just say that.
+
+00:37:36.760 --> 00:37:39.430 align:middle line:84%
+It's called a
+multiple equilibria.
+
+00:37:39.430 --> 00:37:41.663 align:middle line:84%
+Then where you start
+determines where you finish.
+
+00:37:41.663 --> 00:37:43.580 align:middle line:84%
+In this model, Doesn't
+matter where you start.
+
+00:37:43.580 --> 00:37:46.250 align:middle line:84%
+There's one equilibrium
+that's robust.
+
+00:37:46.250 --> 00:37:49.855 align:middle line:84%
+But in a multiple
+equilibria where you start
+
+00:37:49.855 --> 00:37:51.230 align:middle line:84%
+could determine
+where you finish.
+
+00:37:51.230 --> 00:37:54.970 align:middle line:84%
+So in my example with Andrew,
+in a single equilibrium model,
+
+00:37:54.970 --> 00:37:57.580 align:middle line:84%
+it doesn't matter who
+started the fight.
+
+00:37:57.580 --> 00:37:59.080 align:middle line:84%
+But in a multiple
+equilibrium model,
+
+00:37:59.080 --> 00:38:00.663 align:middle line:84%
+you might have very
+different outcomes
+
+00:38:00.663 --> 00:38:03.920 align:middle line:90%
+based on who started the fight
+
+00:38:03.920 --> 00:38:10.140 align:middle line:84%
+So basically, that
+is the intersection.
+
+00:38:10.140 --> 00:38:12.090 align:middle line:90%
+And you can't be--
+
+00:38:12.090 --> 00:38:14.000 align:middle line:90%
+here's the key point.
+
+00:38:14.000 --> 00:38:19.550 align:middle line:84%
+American can't say, look,
+gee, but my profit--
+
+00:38:19.550 --> 00:38:21.570 align:middle line:84%
+I liked it much better
+when I was doing this.
+
+00:38:21.570 --> 00:38:23.260 align:middle line:84%
+Like I had 96 flights
+at a higher price.
+
+00:38:23.260 --> 00:38:26.018 align:middle line:90%
+
+
+00:38:26.018 --> 00:38:27.698 align:middle line:90%
+So I like that much better.
+
+00:38:27.698 --> 00:38:28.740 align:middle line:90%
+Why can't I just do that?
+
+00:38:28.740 --> 00:38:31.665 align:middle line:84%
+Well, they can't
+Because American
+
+00:38:31.665 --> 00:38:34.290 align:middle line:84%
+won't let them or American can't
+because United won't let them.
+
+00:38:34.290 --> 00:38:36.480 align:middle line:84%
+They have to account for
+the other firms response.
+
+00:38:36.480 --> 00:38:38.340 align:middle line:84%
+And that's what's
+cool about oligopoly.
+
+00:38:38.340 --> 00:38:40.700 align:middle line:84%
+That's why the game theory
+because you have to account
+
+00:38:40.700 --> 00:38:43.110 align:middle line:90%
+for the other firms response.
+
+00:38:43.110 --> 00:38:44.340 align:middle line:90%
+That's the graphic.
+
+00:38:44.340 --> 00:38:47.330 align:middle line:90%
+Let's go through the math.
+
+00:38:47.330 --> 00:38:49.630 align:middle line:84%
+Let's do the Cournot
+math to show you
+
+00:38:49.630 --> 00:38:50.880 align:middle line:90%
+how this works mathematically.
+
+00:38:50.880 --> 00:38:51.810 align:middle line:90%
+Yeah?
+
+00:38:51.810 --> 00:38:55.480 align:middle line:84%
+AUDIENCE: [INAUDIBLE] firms
+will always start at equilibrium
+
+00:38:55.480 --> 00:38:56.480 align:middle line:90%
+and stay at equilibrium?
+
+00:38:56.480 --> 00:38:58.020 align:middle line:84%
+JONATHAN GRUBER: Well,
+that's a great question.
+
+00:38:58.020 --> 00:38:59.520 align:middle line:84%
+You're asking about
+market dynamics.
+
+00:38:59.520 --> 00:39:01.700 align:middle line:84%
+We're calling this a
+steady state equilibrium.
+
+00:39:01.700 --> 00:39:03.540 align:middle line:84%
+Think of this as short
+run versus long run.
+
+00:39:03.540 --> 00:39:05.437 align:middle line:90%
+In the short run, probably not.
+
+00:39:05.437 --> 00:39:07.770 align:middle line:84%
+In the short run, you'll buy
+a certain number of planes.
+
+00:39:07.770 --> 00:39:08.460 align:middle line:90%
+They'll buy certain planes.
+
+00:39:08.460 --> 00:39:09.860 align:middle line:90%
+You'll fuck around for a while.
+
+00:39:09.860 --> 00:39:11.870 align:middle line:84%
+And then you'll say,
+ah, this is the point
+
+00:39:11.870 --> 00:39:13.803 align:middle line:84%
+at which, in the long
+run, things are stable.
+
+00:39:13.803 --> 00:39:16.345 align:middle line:84%
+So let's think of this more as
+a long run versus a short run.
+
+00:39:16.345 --> 00:39:19.193 align:middle line:90%
+
+
+00:39:19.193 --> 00:39:19.860 align:middle line:90%
+Other questions?
+
+00:39:19.860 --> 00:39:20.520 align:middle line:90%
+Good question.
+
+00:39:20.520 --> 00:39:21.920 align:middle line:90%
+Other questions?
+
+00:39:21.920 --> 00:39:22.800 align:middle line:90%
+OK.
+
+00:39:22.800 --> 00:39:28.130 align:middle line:84%
+So basically, let's look at the
+math of the Cournot equilibrium.
+
+00:39:28.130 --> 00:39:30.740 align:middle line:84%
+So the first thing we
+do-- we don't do this,
+
+00:39:30.740 --> 00:39:33.080 align:middle line:90%
+whatever the hell that is.
+
+00:39:33.080 --> 00:39:37.190 align:middle line:84%
+The first thing we do is
+we solve for each firm's
+
+00:39:37.190 --> 00:39:39.440 align:middle line:90%
+residual demand curve.
+
+00:39:39.440 --> 00:39:41.520 align:middle line:90%
+It's a symmetric problem.
+
+00:39:41.520 --> 00:39:44.127 align:middle line:90%
+I can solve this for one firm.
+
+00:39:44.127 --> 00:39:45.960 align:middle line:84%
+And I know what I'll
+get for the other firm.
+
+00:39:45.960 --> 00:39:47.490 align:middle line:84%
+I don't have to
+solve for one firm.
+
+00:39:47.490 --> 00:39:51.080 align:middle line:84%
+So what is American's
+residual demand curve?
+
+00:39:51.080 --> 00:39:57.600 align:middle line:84%
+Well, it's 339
+minus qA minus qU.
+
+00:39:57.600 --> 00:40:00.200 align:middle line:84%
+I plugged in 64 before because
+I had some industrial espionage
+
+00:40:00.200 --> 00:40:01.160 align:middle line:90%
+that has told me 64.
+
+00:40:01.160 --> 00:40:03.452 align:middle line:84%
+But in general, I don't know
+what United's going to do.
+
+00:40:03.452 --> 00:40:04.795 align:middle line:90%
+So I just put in this amount qU.
+
+00:40:04.795 --> 00:40:08.740 align:middle line:90%
+
+
+00:40:08.740 --> 00:40:11.390 align:middle line:90%
+Now, what is revenue then?
+
+00:40:11.390 --> 00:40:16.120 align:middle line:84%
+Revenue is 339qA-- this is
+American's calculation of its
+
+00:40:16.120 --> 00:40:17.710 align:middle line:90%
+revenue--
+
+00:40:17.710 --> 00:40:22.675 align:middle line:90%
+minus qA squared minus qU qA.
+
+00:40:22.675 --> 00:40:26.230 align:middle line:90%
+
+
+00:40:26.230 --> 00:40:27.830 align:middle line:90%
+What is marginal revenue?
+
+00:40:27.830 --> 00:40:30.410 align:middle line:84%
+Well, I differentiate
+with respect to qA.
+
+00:40:30.410 --> 00:40:32.060 align:middle line:90%
+This is American's decision.
+
+00:40:32.060 --> 00:40:34.330 align:middle line:90%
+So what is its marginal revenue?
+
+00:40:34.330 --> 00:40:40.870 align:middle line:90%
+It's 339 minus 2qA minus qU.
+
+00:40:40.870 --> 00:40:44.320 align:middle line:84%
+So now I've got a new term in
+my marginal revenue equation
+
+00:40:44.320 --> 00:40:47.170 align:middle line:84%
+I didn't have before in other
+examples, the other firm's
+
+00:40:47.170 --> 00:40:49.110 align:middle line:84%
+quantity inches into
+my marginal revenue.
+
+00:40:49.110 --> 00:40:52.720 align:middle line:90%
+
+
+00:40:52.720 --> 00:40:58.160 align:middle line:84%
+So we set this equal to
+marginal cost, which is $147.
+
+00:40:58.160 --> 00:41:00.590 align:middle line:84%
+Once again, symmetrically,
+I said marginal cost 147
+
+00:41:00.590 --> 00:41:02.420 align:middle line:90%
+for everybody.
+
+00:41:02.420 --> 00:41:03.873 align:middle line:90%
+Set that equal to marginal cost.
+
+00:41:03.873 --> 00:41:07.352 align:middle line:90%
+
+
+00:41:07.352 --> 00:41:09.900 align:middle line:84%
+By the way-- let me
+go back one second.
+
+00:41:09.900 --> 00:41:10.860 align:middle line:90%
+Go back to the figure.
+
+00:41:10.860 --> 00:41:13.560 align:middle line:90%
+Go back to figure 13-1 and 13-2.
+
+00:41:13.560 --> 00:41:15.320 align:middle line:84%
+One thing that's
+implicit I didn't say
+
+00:41:15.320 --> 00:41:17.870 align:middle line:84%
+is the example average cost
+also equals marginal cost
+
+00:41:17.870 --> 00:41:20.960 align:middle line:84%
+for the relevant range
+because marginal cost is flat.
+
+00:41:20.960 --> 00:41:23.520 align:middle line:84%
+So the relevant range
+we're examining here,
+
+00:41:23.520 --> 00:41:25.230 align:middle line:84%
+average cost equals
+marginal cost.
+
+00:41:25.230 --> 00:41:26.480 align:middle line:90%
+Marginal cost can be the same.
+
+00:41:26.480 --> 00:41:28.020 align:middle line:84%
+And average cost could be
+structured to be different.
+
+00:41:28.020 --> 00:41:29.580 align:middle line:84%
+And then it'll get
+complicated again.
+
+00:41:29.580 --> 00:41:31.040 align:middle line:84%
+So really, we're
+assuming is basically
+
+00:41:31.040 --> 00:41:33.415 align:middle line:84%
+cost structure is the same
+across the companies, at least
+
+00:41:33.415 --> 00:41:35.400 align:middle line:90%
+the relevant range.
+
+00:41:35.400 --> 00:41:37.470 align:middle line:84%
+So you set that equal
+to marginal cost.
+
+00:41:37.470 --> 00:41:38.120 align:middle line:90%
+You solve.
+
+00:41:38.120 --> 00:41:40.772 align:middle line:90%
+
+
+00:41:40.772 --> 00:41:47.933 align:middle line:84%
+You solve that, and you get
+the qA equals 96 minus 1/2 qU.
+
+00:41:47.933 --> 00:41:53.681 align:middle line:90%
+
+
+00:41:53.681 --> 00:41:56.190 align:middle line:84%
+So now we don't get a
+deterministic answer.
+
+00:41:56.190 --> 00:42:00.290 align:middle line:84%
+We get that what I should
+fly is 96 minus 1/2 qU.
+
+00:42:00.290 --> 00:42:01.510 align:middle line:90%
+Guess what.
+
+00:42:01.510 --> 00:42:05.230 align:middle line:84%
+That's the blue
+line in figure 13-3.
+
+00:42:05.230 --> 00:42:05.840 align:middle line:90%
+Check it out.
+
+00:42:05.840 --> 00:42:09.280 align:middle line:90%
+It's 96 minus 1/2 qU.
+
+00:42:09.280 --> 00:42:12.170 align:middle line:84%
+Well, it turns out the
+problem is symmetric.
+
+00:42:12.170 --> 00:42:16.840 align:middle line:84%
+So United has the same
+best response function.
+
+00:42:16.840 --> 00:42:19.220 align:middle line:84%
+I can do the same
+math for United.
+
+00:42:19.220 --> 00:42:24.070 align:middle line:84%
+And I get that qU
+equals 96 minus 1/2 qA.
+
+00:42:24.070 --> 00:42:29.038 align:middle line:90%
+
+
+00:42:29.038 --> 00:42:33.110 align:middle line:84%
+qU equals 96 minus 1/2 qA
+because it's symmetric.
+
+00:42:33.110 --> 00:42:34.300 align:middle line:90%
+So guess what.
+
+00:42:34.300 --> 00:42:36.620 align:middle line:84%
+I have two equations
+and two unknowns.
+
+00:42:36.620 --> 00:42:39.370 align:middle line:84%
+I have two best response
+functions intersecting
+
+00:42:39.370 --> 00:42:41.990 align:middle line:84%
+or maybe not, two
+equations, two unknowns.
+
+00:42:41.990 --> 00:42:46.510 align:middle line:84%
+So I can solve this, these two
+equations and two unknowns.
+
+00:42:46.510 --> 00:42:51.710 align:middle line:90%
+And I can get that qA equals 64.
+
+00:42:51.710 --> 00:42:55.503 align:middle line:90%
+And by symmetry, qU equals 64.
+
+00:42:55.503 --> 00:43:01.410 align:middle line:90%
+
+
+00:43:01.410 --> 00:43:03.780 align:middle line:84%
+So that is how I
+just mathematically
+
+00:43:03.780 --> 00:43:05.077 align:middle line:90%
+solved for that intersection.
+
+00:43:05.077 --> 00:43:07.660 align:middle line:84%
+Now, one thing, you might solve
+this and find no intersection.
+
+00:43:07.660 --> 00:43:08.827 align:middle line:90%
+Two equations, two unknowns.
+
+00:43:08.827 --> 00:43:10.860 align:middle line:84%
+You might get no
+rational answer.
+
+00:43:10.860 --> 00:43:13.973 align:middle line:84%
+And that would mean the
+market would just collapse.
+
+00:43:13.973 --> 00:43:15.390 align:middle line:84%
+Or you could get
+multiple answers,
+
+00:43:15.390 --> 00:43:17.280 align:middle line:90%
+and that's more complicated.
+
+00:43:17.280 --> 00:43:21.460 align:middle line:84%
+But generally, you get one
+answer in this class at least.
+
+00:43:21.460 --> 00:43:23.230 align:middle line:90%
+And that would be equilibrium.
+
+00:43:23.230 --> 00:43:23.730 align:middle line:90%
+Yeah?
+
+00:43:23.730 --> 00:43:25.780 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+mathematically,
+
+00:43:25.780 --> 00:43:31.050 align:middle line:84%
+but like conceptually,
+[INAUDIBLE] qU [INAUDIBLE],
+
+00:43:31.050 --> 00:43:32.530 align:middle line:90%
+assuming there's one monopoly?
+
+00:43:32.530 --> 00:43:33.460 align:middle line:90%
+JONATHAN GRUBER: Great question.
+
+00:43:33.460 --> 00:43:34.300 align:middle line:90%
+Does anyone know?
+
+00:43:34.300 --> 00:43:35.470 align:middle line:90%
+Great question.
+
+00:43:35.470 --> 00:43:37.150 align:middle line:90%
+Because what's big Q here?
+
+00:43:37.150 --> 00:43:41.260 align:middle line:90%
+Big Q now in the market is 128.
+
+00:43:41.260 --> 00:43:42.550 align:middle line:90%
+And what's the price?
+
+00:43:42.550 --> 00:43:44.067 align:middle line:90%
+Well, we know the demand curve.
+
+00:43:44.067 --> 00:43:45.400 align:middle line:90%
+The demand curve hasn't changed.
+
+00:43:45.400 --> 00:43:48.280 align:middle line:84%
+The demand curve is 339 minus
+Q. It's one market demand curve.
+
+00:43:48.280 --> 00:43:58.664 align:middle line:84%
+So the new price is
+339 minus 128, so 211.
+
+00:43:58.664 --> 00:44:00.870 align:middle line:90%
+But Q is 128.
+
+00:44:00.870 --> 00:44:02.165 align:middle line:90%
+[INAUDIBLE] is 96.
+
+00:44:02.165 --> 00:44:02.790 align:middle line:90%
+Great question.
+
+00:44:02.790 --> 00:44:03.290 align:middle line:90%
+Why?
+
+00:44:03.290 --> 00:44:06.110 align:middle line:90%
+
+
+00:44:06.110 --> 00:44:07.015 align:middle line:90%
+Yeah?
+
+00:44:07.015 --> 00:44:08.390 align:middle line:84%
+AUDIENCE: Because
+[? I ?] believe
+
+00:44:08.390 --> 00:44:10.760 align:middle line:84%
+the firm that controls
+everything is a price
+
+00:44:10.760 --> 00:44:12.540 align:middle line:90%
+setter versus an oligopoly.
+
+00:44:12.540 --> 00:44:13.740 align:middle line:90%
+They're price takers.
+
+00:44:13.740 --> 00:44:16.010 align:middle line:84%
+JONATHAN GRUBER: Well, they're
+in between price takers
+
+00:44:16.010 --> 00:44:17.420 align:middle line:90%
+and price makers.
+
+00:44:17.420 --> 00:44:20.790 align:middle line:84%
+But effectively, the way we
+model it, they're price takers.
+
+00:44:20.790 --> 00:44:23.630 align:middle line:84%
+But the intuition is
+when I'm a monopolist,
+
+00:44:23.630 --> 00:44:27.290 align:middle line:84%
+I am maximizing
+the profits for me,
+
+00:44:27.290 --> 00:44:29.390 align:middle line:84%
+finding out what maximizes
+my profits, which
+
+00:44:29.390 --> 00:44:31.230 align:middle line:84%
+is the high price
+and a low quantity.
+
+00:44:31.230 --> 00:44:34.542 align:middle line:84%
+Once I'm sharing the market,
+think about the monopoly
+
+00:44:34.542 --> 00:44:35.250 align:middle line:90%
+poisoning effect.
+
+00:44:35.250 --> 00:44:37.417 align:middle line:84%
+This is a great hint for
+what we'll cover next time.
+
+00:44:37.417 --> 00:44:40.140 align:middle line:84%
+Think about what happens to
+monopoly poisoning effect.
+
+00:44:40.140 --> 00:44:43.880 align:middle line:84%
+If I sell more in the market,
+who bears that poisoning effect?
+
+00:44:43.880 --> 00:44:45.530 align:middle line:90%
+Both of us.
+
+00:44:45.530 --> 00:44:49.260 align:middle line:84%
+Because once Q goes up, once
+big Q goes up, the price falls.
+
+00:44:49.260 --> 00:44:51.210 align:middle line:84%
+We both suffer in
+the lower fall.
+
+00:44:51.210 --> 00:44:55.210 align:middle line:84%
+So in some sense, I'm offloading
+half of the poisoning effect.
+
+00:44:55.210 --> 00:44:57.370 align:middle line:84%
+When I'm a monopolist,
+every additional unit
+
+00:44:57.370 --> 00:45:01.880 align:middle line:84%
+I price I want to
+sell lowers my profit.
+
+00:45:01.880 --> 00:45:04.720 align:middle line:84%
+When I'm in this
+larger group, there's
+
+00:45:04.720 --> 00:45:08.180 align:middle line:84%
+a sharing of the
+poisoning effect.
+
+00:45:08.180 --> 00:45:09.950 align:middle line:90%
+So you end up selling more.
+
+00:45:09.950 --> 00:45:12.385 align:middle line:84%
+What we'll show next
+time is why exactly
+
+00:45:12.385 --> 00:45:14.260 align:middle line:84%
+this intuition-- it'll
+be clearer next time--
+
+00:45:14.260 --> 00:45:17.170 align:middle line:84%
+leads to cartels not
+to be functional.
+
+00:45:17.170 --> 00:45:21.100 align:middle line:84%
+And it's why we'll show next
+time the limit of oligopoly
+
+00:45:21.100 --> 00:45:24.080 align:middle line:90%
+is perfect competition.
+
+00:45:24.080 --> 00:45:30.520 align:middle line:84%
+But the bottom line is when
+you have a Cournot equilibrium,
+
+00:45:30.520 --> 00:45:34.853 align:middle line:84%
+you end up with an answer that
+is not perfect competition.
+
+00:45:34.853 --> 00:45:36.520 align:middle line:84%
+Remember, what would
+perfect competition
+
+00:45:36.520 --> 00:45:37.730 align:middle line:90%
+say the quantity would be?
+
+00:45:37.730 --> 00:45:38.770 align:middle line:90%
+Can anyone tell me?
+
+00:45:38.770 --> 00:45:43.360 align:middle line:84%
+What would the quantity be
+under perfect competition?
+
+00:45:43.360 --> 00:45:46.010 align:middle line:84%
+What would big Q be in this
+market with perfect competition?
+
+00:45:46.010 --> 00:45:49.060 align:middle line:90%
+
+
+00:45:49.060 --> 00:45:52.400 align:middle line:84%
+It involves one equation,
+solving one equation.
+
+00:45:52.400 --> 00:45:53.626 align:middle line:90%
+Yeah?
+
+00:45:53.626 --> 00:45:55.025 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:45:55.025 --> 00:45:56.692 align:middle line:84%
+JONATHAN GRUBER: And
+how'd you get that?
+
+00:45:56.692 --> 00:45:59.590 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:45:59.590 --> 00:46:02.053 align:middle line:84%
+JONATHAN GRUBER: No,
+if perfect competition.
+
+00:46:02.053 --> 00:46:03.470 align:middle line:84%
+That's exactly
+this question here.
+
+00:46:03.470 --> 00:46:07.250 align:middle line:84%
+If there's perfect competition,
+what would-- yeah, in, the back.
+
+00:46:07.250 --> 00:46:08.058 align:middle line:90%
+AUDIENCE: 64.
+
+00:46:08.058 --> 00:46:09.350 align:middle line:90%
+JONATHAN GRUBER: Well, it's 64.
+
+00:46:09.350 --> 00:46:10.710 align:middle line:90%
+How'd you get that?
+
+00:46:10.710 --> 00:46:13.180 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:46:13.180 --> 00:46:15.770 align:middle line:84%
+JONATHAN GRUBER: Well, OK,
+that's one way to do it.
+
+00:46:15.770 --> 00:46:17.920 align:middle line:90%
+What's another way to do it?
+
+00:46:17.920 --> 00:46:20.587 align:middle line:84%
+Well, if it's perfect
+competition, what do we know?
+
+00:46:20.587 --> 00:46:22.670 align:middle line:84%
+Come on, guys, got to be
+ready for tomorrow night.
+
+00:46:22.670 --> 00:46:24.253 align:middle line:84%
+What's the profit
+maximizing condition
+
+00:46:24.253 --> 00:46:25.240 align:middle line:90%
+of perfect competition?
+
+00:46:25.240 --> 00:46:26.265 align:middle line:90%
+Price equals what?
+
+00:46:26.265 --> 00:46:26.920 align:middle line:90%
+AUDIENCE: Marginal cost.
+
+00:46:26.920 --> 00:46:27.920 align:middle line:90%
+JONATHAN GRUBER: Marginal cost.
+
+00:46:27.920 --> 00:46:30.110 align:middle line:84%
+So we just say, well, look, you
+want to [INAUDIBLE] competition,
+
+00:46:30.110 --> 00:46:31.130 align:middle line:90%
+price equals marginal cost.
+
+00:46:31.130 --> 00:46:32.030 align:middle line:90%
+So what's the price?
+
+00:46:32.030 --> 00:46:32.905 align:middle line:90%
+What's marginal cost?
+
+00:46:32.905 --> 00:46:33.640 align:middle line:90%
+147.
+
+00:46:33.640 --> 00:46:35.870 align:middle line:90%
+So price equals 147.
+
+00:46:35.870 --> 00:46:43.000 align:middle line:84%
+And then you simply know that
+the quantity is 339 minus 147.
+
+00:46:43.000 --> 00:46:46.300 align:middle line:84%
+The quantity is going
+to be 339 minus 147,
+
+00:46:46.300 --> 00:46:51.272 align:middle line:90%
+which is going to be 192, right?
+
+00:46:51.272 --> 00:46:53.450 align:middle line:90%
+Is that right?
+
+00:46:53.450 --> 00:46:55.042 align:middle line:90%
+No.
+
+00:46:55.042 --> 00:46:56.460 align:middle line:90%
+Oh no, I got this wrong.
+
+00:46:56.460 --> 00:47:01.202 align:middle line:84%
+339 minus 147--
+that's a hard math.
+
+00:47:01.202 --> 00:47:04.820 align:middle line:90%
+340, so 200.
+
+00:47:04.820 --> 00:47:05.840 align:middle line:90%
+200.
+
+00:47:05.840 --> 00:47:07.740 align:middle line:90%
+Yeah, 192, right?
+
+00:47:07.740 --> 00:47:09.680 align:middle line:90%
+Yeah, 192.
+
+00:47:09.680 --> 00:47:12.055 align:middle line:84%
+I'm really insecure
+about my math skills.
+
+00:47:12.055 --> 00:47:13.530 align:middle line:90%
+So 192.
+
+00:47:13.530 --> 00:47:19.170 align:middle line:84%
+192 is much bigger than
+monopoly, which was 96.
+
+00:47:19.170 --> 00:47:24.470 align:middle line:84%
+It's also bigger than what
+we got in the oligopoly case.
+
+00:47:24.470 --> 00:47:26.900 align:middle line:84%
+So what we see is
+oligopoly leads
+
+00:47:26.900 --> 00:47:32.210 align:middle line:84%
+us to be in between monopoly
+and perfect competition.
+
+00:47:32.210 --> 00:47:35.090 align:middle line:84%
+And we'll come back next time
+to review that and show you
+
+00:47:35.090 --> 00:47:36.780 align:middle line:90%
+why that is.
+
+00:47:36.780 --> 00:47:38.220 align:middle line:90%
+OK, let's stop there.
+
+00:47:38.220 --> 00:47:39.780 align:middle line:90%
+Good luck tomorrow night.
+
+00:47:39.780 --> 00:47:41.910 align:middle line:84%
+I'll see you all bright
+and early on Wednesday,
+
+00:47:41.910 --> 00:47:44.650 align:middle line:84%
+and we'll continue
+this discussion.
+
+00:47:44.650 --> 00:47:49.000 align:middle line:90%

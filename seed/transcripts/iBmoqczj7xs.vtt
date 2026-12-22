@@ -1,0 +1,4233 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.960 align:middle line:90%
+
+
+00:00:00.960 --> 00:00:02.400 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.400 --> 00:00:04.320 align:middle line:90%
+[RUSTLING]
+
+00:00:04.320 --> 00:00:06.240 align:middle line:90%
+[CLICKING]
+
+00:00:06.240 --> 00:00:11.797 align:middle line:90%
+
+
+00:00:11.797 --> 00:00:12.380 align:middle line:90%
+PROFESSOR: OK.
+
+00:00:12.380 --> 00:00:15.830 align:middle line:84%
+Today, we're going to do our
+second lecture on monopolies.
+
+00:00:15.830 --> 00:00:18.480 align:middle line:84%
+Remember once again
+to set the picture.
+
+00:00:18.480 --> 00:00:20.600 align:middle line:84%
+If we want to figure
+out how much producers
+
+00:00:20.600 --> 00:00:23.600 align:middle line:84%
+are going to produce, we need to
+know what market structure they
+
+00:00:23.600 --> 00:00:24.540 align:middle line:90%
+sell into.
+
+00:00:24.540 --> 00:00:26.990 align:middle line:84%
+That's the final condition
+we need to pin down
+
+00:00:26.990 --> 00:00:28.620 align:middle line:90%
+how much producers produce.
+
+00:00:28.620 --> 00:00:31.670 align:middle line:84%
+We started with a particular
+market structure, which
+
+00:00:31.670 --> 00:00:34.040 align:middle line:84%
+was perfect
+competition, and showed
+
+00:00:34.040 --> 00:00:37.350 align:middle line:84%
+how, under perfect competition
+with price equals marginal cost,
+
+00:00:37.350 --> 00:00:40.100 align:middle line:84%
+we can pin down how
+much producers produce.
+
+00:00:40.100 --> 00:00:43.170 align:middle line:84%
+We then turned last lecture to
+an alternative market structure,
+
+00:00:43.170 --> 00:00:46.880 align:middle line:84%
+really the other extreme,
+which is monopoly with only one
+
+00:00:46.880 --> 00:00:48.030 align:middle line:90%
+firm in the market.
+
+00:00:48.030 --> 00:00:51.390 align:middle line:84%
+And we showed how that can pin
+down what producers produce.
+
+00:00:51.390 --> 00:00:54.860 align:middle line:84%
+But we also showed
+that monopoly breaks
+
+00:00:54.860 --> 00:00:58.400 align:middle line:84%
+the link between the
+positive equilibrium outcome
+
+00:00:58.400 --> 00:01:00.440 align:middle line:84%
+and the normative
+concept of efficiency,
+
+00:01:00.440 --> 00:01:02.820 align:middle line:84%
+that we have an
+equilibrium outcome that,
+
+00:01:02.820 --> 00:01:05.670 align:middle line:84%
+unlike with perfect
+competition, is inefficient.
+
+00:01:05.670 --> 00:01:08.900 align:middle line:84%
+We create a deadweight
+loss because monopolists
+
+00:01:08.900 --> 00:01:13.460 align:middle line:84%
+don't sell units that they can
+produce more cheaply than people
+
+00:01:13.460 --> 00:01:14.760 align:middle line:90%
+are willing to pay for them.
+
+00:01:14.760 --> 00:01:16.468 align:middle line:84%
+And they don't do that
+because they don't
+
+00:01:16.468 --> 00:01:17.850 align:middle line:90%
+want to poison their sales.
+
+00:01:17.850 --> 00:01:19.970 align:middle line:84%
+They don't have to
+lower the price enough
+
+00:01:19.970 --> 00:01:22.460 align:middle line:90%
+to get additional sales.
+
+00:01:22.460 --> 00:01:24.590 align:middle line:84%
+Now, what we're going
+to talk about today
+
+00:01:24.590 --> 00:01:26.790 align:middle line:84%
+is a couple of topics
+within monopoly.
+
+00:01:26.790 --> 00:01:28.910 align:middle line:84%
+The first topic
+we'll talk about is
+
+00:01:28.910 --> 00:01:30.870 align:middle line:90%
+where do monopolies come from?
+
+00:01:30.870 --> 00:01:34.910 align:middle line:84%
+So how do monopolies arise,
+or the origin of monopoly,
+
+00:01:34.910 --> 00:01:36.660 align:middle line:90%
+if you're a Marvel fan?
+
+00:01:36.660 --> 00:01:39.020 align:middle line:90%
+Well, this is our origin story.
+
+00:01:39.020 --> 00:01:39.600 align:middle line:90%
+OK.
+
+00:01:39.600 --> 00:01:42.000 align:middle line:84%
+No radioactive
+spiders or anything.
+
+00:01:42.000 --> 00:01:48.170 align:middle line:84%
+But rather, we're going to talk
+about markets where monopoly
+
+00:01:48.170 --> 00:01:50.700 align:middle line:90%
+is inevitable and natural.
+
+00:01:50.700 --> 00:01:55.220 align:middle line:84%
+In particular, we'll talk about
+today, natural monopolies.
+
+00:01:55.220 --> 00:01:58.830 align:middle line:84%
+Natural monopolies
+arise whenever
+
+00:01:58.830 --> 00:02:04.000 align:middle line:84%
+there's a market where for
+all relevant quantities,
+
+00:02:04.000 --> 00:02:06.630 align:middle line:90%
+average cost is falling.
+
+00:02:06.630 --> 00:02:11.680 align:middle line:84%
+In other words, fixed cost is so
+large relative to marginal cost.
+
+00:02:11.680 --> 00:02:15.480 align:middle line:84%
+You remember our typical average
+cost curve falls and then rises.
+
+00:02:15.480 --> 00:02:18.240 align:middle line:84%
+We're going to have an example
+where fixed costs are so large,
+
+00:02:18.240 --> 00:02:20.370 align:middle line:90%
+average cost is always falling.
+
+00:02:20.370 --> 00:02:22.500 align:middle line:84%
+So for example, the
+classic example we use
+
+00:02:22.500 --> 00:02:25.670 align:middle line:84%
+is producing rock
+from a rock quarry.
+
+00:02:25.670 --> 00:02:27.670 align:middle line:84%
+You've got to dig up rock
+from this rock quarry.
+
+00:02:27.670 --> 00:02:28.900 align:middle line:90%
+It's one resource.
+
+00:02:28.900 --> 00:02:31.420 align:middle line:84%
+There's one-- for
+historical reasons,
+
+00:02:31.420 --> 00:02:35.050 align:middle line:84%
+there's one geological
+site we can dig up rock.
+
+00:02:35.050 --> 00:02:38.580 align:middle line:84%
+It's a huge fixed cost
+finding it, digging it out.
+
+00:02:38.580 --> 00:02:41.490 align:middle line:84%
+But the truth is, creating
+a second rock quarry
+
+00:02:41.490 --> 00:02:43.830 align:middle line:90%
+would be incredible fixed cost.
+
+00:02:43.830 --> 00:02:45.630 align:middle line:84%
+So the fixed cost
+of doing another one
+
+00:02:45.630 --> 00:02:48.490 align:middle line:84%
+is small relative to the
+ongoing marginal cost.
+
+00:02:48.490 --> 00:02:53.880 align:middle line:84%
+Or more generally, this is
+something where basically, you
+
+00:02:53.880 --> 00:02:57.060 align:middle line:84%
+would see this in
+any of utility,
+
+00:02:57.060 --> 00:03:00.250 align:middle line:90%
+like delivering water to houses.
+
+00:03:00.250 --> 00:03:01.770 align:middle line:84%
+If you deliver
+water to houses, you
+
+00:03:01.770 --> 00:03:03.840 align:middle line:84%
+have this incredibly
+expensive enterprise
+
+00:03:03.840 --> 00:03:06.595 align:middle line:84%
+of laying all the pipes
+to deliver the water,
+
+00:03:06.595 --> 00:03:08.470 align:middle line:84%
+and then the marginal
+cost is pretty trivial.
+
+00:03:08.470 --> 00:03:10.500 align:middle line:90%
+You just pump the water through.
+
+00:03:10.500 --> 00:03:14.190 align:middle line:84%
+So the fixed costs are
+so enormous that they're
+
+00:03:14.190 --> 00:03:17.550 align:middle line:84%
+going to dwarf the marginal
+cost for any relevant quantity.
+
+00:03:17.550 --> 00:03:20.790 align:middle line:84%
+And we'll see what that
+looks like in figure 12-1.
+
+00:03:20.790 --> 00:03:25.020 align:middle line:84%
+Figure 12-1 is a picture where
+the average costs are everywhere
+
+00:03:25.020 --> 00:03:29.320 align:middle line:84%
+above the marginal cost for
+all relevant quantities.
+
+00:03:29.320 --> 00:03:30.987 align:middle line:84%
+Now it's true, you
+could produce enough.
+
+00:03:30.987 --> 00:03:32.820 align:middle line:84%
+There's some quantity
+for which average cost
+
+00:03:32.820 --> 00:03:35.080 align:middle line:84%
+will fall below marginal
+cost and start to rise again.
+
+00:03:35.080 --> 00:03:37.410 align:middle line:84%
+But basically, the
+idea is the range
+
+00:03:37.410 --> 00:03:39.030 align:middle line:84%
+where average cost
+is falling extends
+
+00:03:39.030 --> 00:03:41.238 align:middle line:84%
+to the entire relevant range,
+not just the beginning,
+
+00:03:41.238 --> 00:03:43.350 align:middle line:90%
+as in previous examples.
+
+00:03:43.350 --> 00:03:45.970 align:middle line:90%
+Why does this cause monopoly?
+
+00:03:45.970 --> 00:03:52.110 align:middle line:84%
+It causes monopoly because it
+creates such a barrier to entry
+
+00:03:52.110 --> 00:03:53.710 align:middle line:90%
+that no one else can enter.
+
+00:03:53.710 --> 00:03:56.620 align:middle line:84%
+Imagine you tried, imagine
+you saw this market.
+
+00:03:56.620 --> 00:03:58.500 align:middle line:90%
+You saw this water utility.
+
+00:03:58.500 --> 00:04:01.240 align:middle line:84%
+And you said, look,
+there's profits to be made,
+
+00:04:01.240 --> 00:04:05.520 align:middle line:84%
+average costs above
+marginal cost.
+
+00:04:05.520 --> 00:04:07.752 align:middle line:84%
+It's declining
+above marginal cost.
+
+00:04:07.752 --> 00:04:10.210 align:middle line:84%
+There's profits to be made
+because average cost is falling.
+
+00:04:10.210 --> 00:04:11.520 align:middle line:90%
+I'm going to enter.
+
+00:04:11.520 --> 00:04:12.420 align:middle line:90%
+OK.
+
+00:04:12.420 --> 00:04:15.065 align:middle line:90%
+What would the existing firm do?
+
+00:04:15.065 --> 00:04:18.000 align:middle line:90%
+
+
+00:04:18.000 --> 00:04:20.232 align:middle line:84%
+What could the existing
+firm that's already
+
+00:04:20.232 --> 00:04:21.399 align:middle line:90%
+invested in the water pipes?
+
+00:04:21.399 --> 00:04:23.130 align:middle line:84%
+You say, I'm going to lay a
+whole new set of water pipes,
+
+00:04:23.130 --> 00:04:24.850 align:middle line:90%
+and sell water more cheaply.
+
+00:04:24.850 --> 00:04:26.880 align:middle line:90%
+What would they do?
+
+00:04:26.880 --> 00:04:30.510 align:middle line:90%
+What would the existing firm do?
+
+00:04:30.510 --> 00:04:31.790 align:middle line:90%
+Well, you're an existing firm.
+
+00:04:31.790 --> 00:04:33.040 align:middle line:90%
+You've laid these water pipes.
+
+00:04:33.040 --> 00:04:34.555 align:middle line:84%
+You have this graph
+in front of you.
+
+00:04:34.555 --> 00:04:36.180 align:middle line:84%
+You're setting your
+price at some level
+
+00:04:36.180 --> 00:04:38.080 align:middle line:90%
+well above marginal cost.
+
+00:04:38.080 --> 00:04:40.590 align:middle line:90%
+What do you do?
+
+00:04:40.590 --> 00:04:42.090 align:middle line:90%
+Yeah.
+
+00:04:42.090 --> 00:04:43.390 align:middle line:90%
+Lower your price.
+
+00:04:43.390 --> 00:04:46.480 align:middle line:84%
+If you lower your
+price to marginal cost,
+
+00:04:46.480 --> 00:04:49.590 align:middle line:84%
+no other firm can make
+money because then price is
+
+00:04:49.590 --> 00:04:52.140 align:middle line:84%
+below average cost,
+and you lose money.
+
+00:04:52.140 --> 00:04:54.930 align:middle line:84%
+But for you, you've already
+paid the fixed costs.
+
+00:04:54.930 --> 00:04:58.230 align:middle line:84%
+So for you, you're still making
+money in the marginal unit.
+
+00:04:58.230 --> 00:05:00.210 align:middle line:84%
+So yeah, the existing
+firm just lowers
+
+00:05:00.210 --> 00:05:03.220 align:middle line:84%
+its price towards marginal
+cost, below average cost.
+
+00:05:03.220 --> 00:05:04.773 align:middle line:84%
+Any other firm looks
+and says, look,
+
+00:05:04.773 --> 00:05:06.190 align:middle line:84%
+I can't make back
+my average cost.
+
+00:05:06.190 --> 00:05:07.150 align:middle line:90%
+I'm not going to enter.
+
+00:05:07.150 --> 00:05:09.990 align:middle line:84%
+Once you scare them off, you
+raise your price back up.
+
+00:05:09.990 --> 00:05:12.310 align:middle line:84%
+So in a market like
+this, it is natural,
+
+00:05:12.310 --> 00:05:14.350 align:middle line:84%
+it's indeed proper to
+only have one firm.
+
+00:05:14.350 --> 00:05:17.332 align:middle line:84%
+It makes no sense to have
+a second set of pipes
+
+00:05:17.332 --> 00:05:18.790 align:middle line:84%
+going all the way
+through the town,
+
+00:05:18.790 --> 00:05:20.260 align:middle line:90%
+delivering water to houses.
+
+00:05:20.260 --> 00:05:21.760 align:middle line:90%
+It just makes no sense.
+
+00:05:21.760 --> 00:05:24.900 align:middle line:84%
+So in this case, a
+monopoly is natural.
+
+00:05:24.900 --> 00:05:30.690 align:middle line:84%
+And this is basically an example
+where a fixed cost creates
+
+00:05:30.690 --> 00:05:32.170 align:middle line:90%
+a barrier to entry.
+
+00:05:32.170 --> 00:05:35.198 align:middle line:84%
+The fixed cost is so large
+that you never enter.
+
+00:05:35.198 --> 00:05:37.740 align:middle line:84%
+Remember I talked about how we
+never have perfect competition
+
+00:05:37.740 --> 00:05:39.700 align:middle line:84%
+because there's always some
+slight barrier to entry.
+
+00:05:39.700 --> 00:05:41.200 align:middle line:84%
+Someone could beat
+you up if you try
+
+00:05:41.200 --> 00:05:44.807 align:middle line:84%
+to sell additional little Eiffel
+tower figures or whatever.
+
+00:05:44.807 --> 00:05:47.140 align:middle line:84%
+There's always some fixed,
+always some barrier to entry.
+
+00:05:47.140 --> 00:05:49.410 align:middle line:84%
+Here, the barrier to entry
+is so large [INAUDIBLE]
+
+00:05:49.410 --> 00:05:52.192 align:middle line:84%
+these fixed costs, basically no
+one's ever-- once someone's in,
+
+00:05:52.192 --> 00:05:53.650 align:middle line:84%
+no one else is ever
+going to enter,
+
+00:05:53.650 --> 00:05:55.275 align:middle line:84%
+and therefore, it's
+a natural monopoly.
+
+00:05:55.275 --> 00:05:56.648 align:middle line:90%
+Yeah?
+
+00:05:56.648 --> 00:05:57.803 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:05:57.803 --> 00:05:59.970 align:middle line:84%
+PROFESSOR: Well, if there's
+nobody delivering water,
+
+00:05:59.970 --> 00:06:02.970 align:middle line:84%
+there's money to be made because
+the first firm is a monopoly.
+
+00:06:02.970 --> 00:06:04.740 align:middle line:90%
+We know monopolies make profits.
+
+00:06:04.740 --> 00:06:07.190 align:middle line:84%
+So if there's no one, they
+can come in and lay the pipes
+
+00:06:07.190 --> 00:06:08.370 align:middle line:90%
+and make money.
+
+00:06:08.370 --> 00:06:09.980 align:middle line:84%
+Now, you might say, how do
+they know someone else won't
+
+00:06:09.980 --> 00:06:11.147 align:middle line:90%
+come in and lay them faster?
+
+00:06:11.147 --> 00:06:13.665 align:middle line:84%
+That's an interesting-- that's
+exactly the kind of fun stuff
+
+00:06:13.665 --> 00:06:15.540 align:middle line:84%
+we don't have time to
+get into in this class.
+
+00:06:15.540 --> 00:06:19.310 align:middle line:84%
+But if you take
+game theory, 1412,
+
+00:06:19.310 --> 00:06:21.112 align:middle line:84%
+they'll teach you all
+about how we think
+
+00:06:21.112 --> 00:06:22.320 align:middle line:90%
+about these different things.
+
+00:06:22.320 --> 00:06:23.010 align:middle line:90%
+And I'll get into that.
+
+00:06:23.010 --> 00:06:24.390 align:middle line:84%
+I'm going to do a couple
+lectures on game theory,
+
+00:06:24.390 --> 00:06:25.500 align:middle line:90%
+but not nearly enough.
+
+00:06:25.500 --> 00:06:28.430 align:middle line:84%
+But think of it as one firm
+just happened to go first,
+
+00:06:28.430 --> 00:06:30.170 align:middle line:90%
+and they own it.
+
+00:06:30.170 --> 00:06:31.140 align:middle line:90%
+OK.
+
+00:06:31.140 --> 00:06:33.140 align:middle line:90%
+Other questions?
+
+00:06:33.140 --> 00:06:36.800 align:middle line:84%
+So that's one reason, one
+way monopolies can arise.
+
+00:06:36.800 --> 00:06:38.900 align:middle line:84%
+Another way monopolies
+can arise-- so one way
+
+00:06:38.900 --> 00:06:39.840 align:middle line:90%
+is a natural monopoly.
+
+00:06:39.840 --> 00:06:41.923 align:middle line:84%
+Another way monopolies can
+arise is the government
+
+00:06:41.923 --> 00:06:44.330 align:middle line:90%
+can create monopolies.
+
+00:06:44.330 --> 00:06:47.280 align:middle line:84%
+The government can
+actually create monopolies.
+
+00:06:47.280 --> 00:06:51.390 align:middle line:84%
+One is by actually literally
+delivering the service.
+
+00:06:51.390 --> 00:06:54.110 align:middle line:84%
+So in most countries,
+when they're young,
+
+00:06:54.110 --> 00:06:55.900 align:middle line:84%
+governments do a lot
+of things we think
+
+00:06:55.900 --> 00:06:59.930 align:middle line:84%
+is private now, like
+they run the airlines.
+
+00:06:59.930 --> 00:07:01.370 align:middle line:90%
+They run the steel industry.
+
+00:07:01.370 --> 00:07:02.780 align:middle line:90%
+They run the banks.
+
+00:07:02.780 --> 00:07:05.260 align:middle line:84%
+And even in mature
+economies, governments still
+
+00:07:05.260 --> 00:07:08.320 align:middle line:84%
+do some services like
+run the postal Service.
+
+00:07:08.320 --> 00:07:11.150 align:middle line:84%
+There's activities that
+governments can just do and say,
+
+00:07:11.150 --> 00:07:12.920 align:middle line:84%
+we're going to have
+a monopoly on them.
+
+00:07:12.920 --> 00:07:16.300 align:middle line:84%
+And we are going to
+deliver these services.
+
+00:07:16.300 --> 00:07:18.850 align:middle line:84%
+Now, as economies
+mature, typically those
+
+00:07:18.850 --> 00:07:22.150 align:middle line:84%
+get shifted off to
+the private sector.
+
+00:07:22.150 --> 00:07:25.510 align:middle line:84%
+And we'll come back
+a little bit to that.
+
+00:07:25.510 --> 00:07:28.640 align:middle line:90%
+But basically, that is one way.
+
+00:07:28.640 --> 00:07:30.438 align:middle line:90%
+The more common way that--
+
+00:07:30.438 --> 00:07:32.230 align:middle line:84%
+so one way a government
+can create monopoly
+
+00:07:32.230 --> 00:07:33.713 align:middle line:90%
+is through delivery.
+
+00:07:33.713 --> 00:07:36.130 align:middle line:84%
+But the more common way a
+government can create a monopoly
+
+00:07:36.130 --> 00:07:38.980 align:middle line:84%
+is through property rights,
+in particular patents
+
+00:07:38.980 --> 00:07:39.946 align:middle line:90%
+and copyrights.
+
+00:07:39.946 --> 00:07:43.360 align:middle line:90%
+
+
+00:07:43.360 --> 00:07:45.070 align:middle line:84%
+We talked about
+copyright last time
+
+00:07:45.070 --> 00:07:47.920 align:middle line:84%
+with Huck Finn and
+Fahrenheit 451.
+
+00:07:47.920 --> 00:07:52.720 align:middle line:84%
+But a patent is basically
+an exclusive right
+
+00:07:52.720 --> 00:07:57.130 align:middle line:84%
+to sell a good for some period
+of time-- in the US, 17 years,
+
+00:07:57.130 --> 00:07:58.360 align:middle line:90%
+typically.
+
+00:07:58.360 --> 00:08:00.740 align:middle line:84%
+So the way a patent works
+is you file for a patent.
+
+00:08:00.740 --> 00:08:03.400 align:middle line:84%
+If it's granted, then
+you are essentially
+
+00:08:03.400 --> 00:08:05.530 align:middle line:90%
+a time-limited monopoly.
+
+00:08:05.530 --> 00:08:09.970 align:middle line:84%
+You have the exclusive
+right to sell that good.
+
+00:08:09.970 --> 00:08:13.850 align:middle line:90%
+So how do we feel about patents?
+
+00:08:13.850 --> 00:08:17.620 align:middle line:84%
+Well, in fact, there's
+a good and a bad side.
+
+00:08:17.620 --> 00:08:19.440 align:middle line:90%
+What's the bad side of patents?
+
+00:08:19.440 --> 00:08:22.420 align:middle line:90%
+
+
+00:08:22.420 --> 00:08:24.840 align:middle line:84%
+What's the bad side
+of offering patents?
+
+00:08:24.840 --> 00:08:25.340 align:middle line:90%
+Yeah?
+
+00:08:25.340 --> 00:08:26.230 align:middle line:90%
+AUDIENCE: It's a monopoly.
+
+00:08:26.230 --> 00:08:26.930 align:middle line:90%
+PROFESSOR: It's a monopoly.
+
+00:08:26.930 --> 00:08:27.740 align:middle line:90%
+You create deadweight loss.
+
+00:08:27.740 --> 00:08:28.670 align:middle line:90%
+It's inefficient.
+
+00:08:28.670 --> 00:08:32.380 align:middle line:84%
+What's the good side
+of offering patents?
+
+00:08:32.380 --> 00:08:33.190 align:middle line:90%
+Yeah?
+
+00:08:33.190 --> 00:08:34.520 align:middle line:90%
+Yeah.
+
+00:08:34.520 --> 00:08:36.250 align:middle line:84%
+You basically-- why
+invent something
+
+00:08:36.250 --> 00:08:37.900 align:middle line:84%
+if you can't make
+any money off it?
+
+00:08:37.900 --> 00:08:40.419 align:middle line:84%
+They create incentives
+to innovate and invent
+
+00:08:40.419 --> 00:08:42.669 align:middle line:84%
+because if there's no patents,
+the minute you invented
+
+00:08:42.669 --> 00:08:44.140 align:middle line:84%
+something, someone could
+just steal it and produce it
+
+00:08:44.140 --> 00:08:46.040 align:middle line:84%
+at marginal cost or
+marginal cost plus epsilon.
+
+00:08:46.040 --> 00:08:47.207 align:middle line:90%
+You wouldn't make any money.
+
+00:08:47.207 --> 00:08:48.640 align:middle line:90%
+So why put the work in?
+
+00:08:48.640 --> 00:08:53.530 align:middle line:84%
+So it's a trade-off with
+patents between incentives
+
+00:08:53.530 --> 00:09:01.640 align:middle line:84%
+for innovation and monopoly
+costs to consumers.
+
+00:09:01.640 --> 00:09:05.750 align:middle line:84%
+So basically, the optimal patent
+trades off these concerns.
+
+00:09:05.750 --> 00:09:08.260 align:middle line:84%
+You want a patent that
+gives enough rights
+
+00:09:08.260 --> 00:09:12.700 align:middle line:84%
+to incent innovation
+and not so much rights
+
+00:09:12.700 --> 00:09:14.980 align:middle line:90%
+that you overly hurt consumers.
+
+00:09:14.980 --> 00:09:18.040 align:middle line:84%
+So for example, let's
+take pharmaceuticals.
+
+00:09:18.040 --> 00:09:21.820 align:middle line:84%
+Developing a new drug
+is incredibly expensive.
+
+00:09:21.820 --> 00:09:27.425 align:middle line:84%
+Roughly speaking, about one in
+every 10,000 compounds you try
+
+00:09:27.425 --> 00:09:29.800 align:middle line:84%
+is going to end up working in
+terms of being an effective
+
+00:09:29.800 --> 00:09:30.623 align:middle line:90%
+drug.
+
+00:09:30.623 --> 00:09:32.540 align:middle line:84%
+Once you have a compound
+that you think works,
+
+00:09:32.540 --> 00:09:35.380 align:middle line:84%
+you do animal testing
+in phase-- then
+
+00:09:35.380 --> 00:09:38.170 align:middle line:84%
+you have to do three
+levels of human testing.
+
+00:09:38.170 --> 00:09:40.220 align:middle line:84%
+The best estimates,
+although they're rough,
+
+00:09:40.220 --> 00:09:42.190 align:middle line:84%
+is that developing a
+new drug in the US today
+
+00:09:42.190 --> 00:09:44.980 align:middle line:90%
+costs about $2 billion.
+
+00:09:44.980 --> 00:09:46.738 align:middle line:90%
+About $2 billion.
+
+00:09:46.738 --> 00:09:48.530 align:middle line:84%
+Not if you knew ahead
+it was going to work,
+
+00:09:48.530 --> 00:09:50.520 align:middle line:84%
+but if you take all the
+failures along the way,
+
+00:09:50.520 --> 00:09:52.395 align:middle line:84%
+on average, by the time
+you develop the drug,
+
+00:09:52.395 --> 00:09:53.730 align:middle line:90%
+you spend $2 billion.
+
+00:09:53.730 --> 00:09:55.460 align:middle line:90%
+That's a lot of money.
+
+00:09:55.460 --> 00:10:02.160 align:middle line:84%
+So basically, what we do is
+we give a patent for 17 years,
+
+00:10:02.160 --> 00:10:04.200 align:middle line:84%
+and then when the
+patent expires,
+
+00:10:04.200 --> 00:10:06.200 align:middle line:84%
+other companies are allowed
+to enter and produce
+
+00:10:06.200 --> 00:10:08.690 align:middle line:90%
+what's called generic drugs.
+
+00:10:08.690 --> 00:10:10.950 align:middle line:90%
+So you have a name brand drug.
+
+00:10:10.950 --> 00:10:11.760 align:middle line:90%
+You invent it.
+
+00:10:11.760 --> 00:10:13.310 align:middle line:90%
+You get 17 years.
+
+00:10:13.310 --> 00:10:17.040 align:middle line:84%
+And then after those 17
+years, anybody can enter it.
+
+00:10:17.040 --> 00:10:19.460 align:middle line:84%
+The formulation becomes
+public, and they just
+
+00:10:19.460 --> 00:10:23.960 align:middle line:84%
+produce it at marginal cost,
+and your profits all go away.
+
+00:10:23.960 --> 00:10:26.330 align:middle line:90%
+In theory, that's how it works.
+
+00:10:26.330 --> 00:10:28.920 align:middle line:84%
+And in theory, we'd
+have an easy solution.
+
+00:10:28.920 --> 00:10:31.460 align:middle line:84%
+We'd just say, well, set up
+an optimization problem where
+
+00:10:31.460 --> 00:10:34.100 align:middle line:84%
+you optimize the
+incentives to innovate
+
+00:10:34.100 --> 00:10:36.300 align:middle line:90%
+versus the losses to consumers.
+
+00:10:36.300 --> 00:10:40.220 align:middle line:84%
+Clearly, the optimum will not
+be a patent lasts forever.
+
+00:10:40.220 --> 00:10:42.537 align:middle line:84%
+And clearly, the optimum
+will not be no patent.
+
+00:10:42.537 --> 00:10:45.120 align:middle line:84%
+It'll be somewhere in between--
+who knows the 17 years, right?
+
+00:10:45.120 --> 00:10:48.740 align:middle line:84%
+But you could-- economics
+gives the tools to think about
+
+00:10:48.740 --> 00:10:50.730 align:middle line:90%
+this trade-off now, right?
+
+00:10:50.730 --> 00:10:54.178 align:middle line:84%
+The problem is, in practice,
+it doesn't work that well.
+
+00:10:54.178 --> 00:10:56.220 align:middle line:84%
+There's a lot of problems
+with the patent system.
+
+00:10:56.220 --> 00:11:00.860 align:middle line:84%
+The first is that companies
+have a lot of incentive
+
+00:11:00.860 --> 00:11:05.420 align:middle line:84%
+to think up creative ways to
+effectively extend their patent.
+
+00:11:05.420 --> 00:11:09.950 align:middle line:84%
+So for example, one thing
+drug companies will do
+
+00:11:09.950 --> 00:11:12.740 align:middle line:84%
+is do something
+called pay for delay.
+
+00:11:12.740 --> 00:11:15.570 align:middle line:84%
+Let's say I've got
+some name brand drug,
+
+00:11:15.570 --> 00:11:18.522 align:middle line:84%
+and Pedro is a potential
+generic innovator.
+
+00:11:18.522 --> 00:11:19.980 align:middle line:84%
+He wants to enter
+and make my drug.
+
+00:11:19.980 --> 00:11:21.240 align:middle line:90%
+And I say, Pedro, look.
+
+00:11:21.240 --> 00:11:23.670 align:middle line:84%
+I'm making like a billion
+a year on this drug.
+
+00:11:23.670 --> 00:11:24.780 align:middle line:90%
+You're a generic guy.
+
+00:11:24.780 --> 00:11:25.970 align:middle line:84%
+You're not going to make
+much money because you're
+
+00:11:25.970 --> 00:11:27.262 align:middle line:90%
+coming to a competitive market.
+
+00:11:27.262 --> 00:11:30.200 align:middle line:84%
+I'll pay you $500
+million not to come in.
+
+00:11:30.200 --> 00:11:31.422 align:middle line:90%
+Pedro is like, great!
+
+00:11:31.422 --> 00:11:32.130 align:middle line:90%
+I didn't do shit.
+
+00:11:32.130 --> 00:11:33.540 align:middle line:90%
+I got $500 million.
+
+00:11:33.540 --> 00:11:36.440 align:middle line:84%
+I'm still making $500
+million in profits.
+
+00:11:36.440 --> 00:11:38.940 align:middle line:84%
+So I can effectively
+extend my patent.
+
+00:11:38.940 --> 00:11:41.480 align:middle line:84%
+Or what I can do is I
+can tweak the formulation
+
+00:11:41.480 --> 00:11:43.280 align:middle line:90%
+and apply for a new patent.
+
+00:11:43.280 --> 00:11:48.500 align:middle line:84%
+So for example, insulin is
+incredibly cheap to make.
+
+00:11:48.500 --> 00:11:51.470 align:middle line:84%
+And it was invented-- the
+inventors were academics
+
+00:11:51.470 --> 00:11:53.990 align:middle line:84%
+who gave away the patent
+for $1 because they
+
+00:11:53.990 --> 00:11:56.730 align:middle line:84%
+wanted to be publicly available,
+but it costs a ton of money.
+
+00:11:56.730 --> 00:11:57.290 align:middle line:90%
+Why?
+
+00:11:57.290 --> 00:11:58.550 align:middle line:84%
+Because there's all
+these innovations
+
+00:11:58.550 --> 00:12:01.140 align:middle line:84%
+in delivering insulin that make
+it a little more efficient,
+
+00:12:01.140 --> 00:12:02.040 align:middle line:90%
+a little better.
+
+00:12:02.040 --> 00:12:07.220 align:middle line:84%
+Now they are true innovations,
+but each one extends the patent
+
+00:12:07.220 --> 00:12:09.030 align:middle line:84%
+and makes insulin
+more expensive.
+
+00:12:09.030 --> 00:12:11.300 align:middle line:84%
+And that trade-off
+is not really what
+
+00:12:11.300 --> 00:12:13.250 align:middle line:84%
+were-- that's a different
+way than the system
+
+00:12:13.250 --> 00:12:14.460 align:middle line:90%
+is supposed to work.
+
+00:12:14.460 --> 00:12:16.970 align:middle line:84%
+So that's one reason
+this doesn't work.
+
+00:12:16.970 --> 00:12:20.750 align:middle line:84%
+The other reason is that generic
+markets aren't as competitive
+
+00:12:20.750 --> 00:12:22.110 align:middle line:90%
+as we'd like to think.
+
+00:12:22.110 --> 00:12:24.980 align:middle line:90%
+So EpiPens, which are now--
+
+00:12:24.980 --> 00:12:27.000 align:middle line:90%
+epinephrine is a generic drug--
+
+00:12:27.000 --> 00:12:29.600 align:middle line:90%
+still costs $600.
+
+00:12:29.600 --> 00:12:31.230 align:middle line:90%
+Why do pens cost $600?
+
+00:12:31.230 --> 00:12:33.480 align:middle line:84%
+Because it turns out it's
+expensive to make an EpiPen.
+
+00:12:33.480 --> 00:12:35.272 align:middle line:84%
+The delivery device
+and stuff is expensive,
+
+00:12:35.272 --> 00:12:37.010 align:middle line:90%
+and firms aren't entering.
+
+00:12:37.010 --> 00:12:39.300 align:middle line:84%
+And as we'll talk about
+starting next lecture,
+
+00:12:39.300 --> 00:12:40.800 align:middle line:84%
+unless you have
+perfect competition,
+
+00:12:40.800 --> 00:12:44.180 align:middle line:84%
+there'll be profits, and
+there'll be deadweight loss.
+
+00:12:44.180 --> 00:12:46.640 align:middle line:90%
+OK, that's the second reason.
+
+00:12:46.640 --> 00:12:48.710 align:middle line:84%
+A third reason is
+the biggest challenge
+
+00:12:48.710 --> 00:12:52.190 align:middle line:84%
+yet, which is for the new
+class of drugs being made
+
+00:12:52.190 --> 00:12:58.250 align:middle line:84%
+called biologics, which are
+not stable, large cell drug
+
+00:12:58.250 --> 00:13:00.410 align:middle line:84%
+development, but
+literally, drugs
+
+00:13:00.410 --> 00:13:04.830 align:middle line:84%
+that are developed and injected
+and are essentially formulated,
+
+00:13:04.830 --> 00:13:08.250 align:middle line:84%
+they are biological formulations
+that are live, effectively.
+
+00:13:08.250 --> 00:13:11.450 align:middle line:84%
+It's hard to make an
+effective generic.
+
+00:13:11.450 --> 00:13:13.910 align:middle line:84%
+And so generic
+competition may simply not
+
+00:13:13.910 --> 00:13:16.088 align:middle line:84%
+exist for these
+new biologic drugs,
+
+00:13:16.088 --> 00:13:17.630 align:middle line:84%
+which is the new
+class of drugs which
+
+00:13:17.630 --> 00:13:19.800 align:middle line:90%
+are making incredible steps.
+
+00:13:19.800 --> 00:13:22.280 align:middle line:84%
+And let's be clear, the
+innovation of pharmaceuticals
+
+00:13:22.280 --> 00:13:24.320 align:middle line:90%
+is unbelievable.
+
+00:13:24.320 --> 00:13:24.890 align:middle line:90%
+OK?
+
+00:13:24.890 --> 00:13:28.220 align:middle line:84%
+Just one example-- there's
+a horrible, horrible disease
+
+00:13:28.220 --> 00:13:30.380 align:middle line:90%
+called spinal muscular atrophy.
+
+00:13:30.380 --> 00:13:33.720 align:middle line:84%
+If the baby-- it's a genetic
+disease, purely random.
+
+00:13:33.720 --> 00:13:36.300 align:middle line:84%
+If you're born with it, your
+life is brutal, miserable,
+
+00:13:36.300 --> 00:13:37.290 align:middle line:90%
+and you're dead by 2.
+
+00:13:37.290 --> 00:13:38.520 align:middle line:90%
+I mean, awful.
+
+00:13:38.520 --> 00:13:40.530 align:middle line:84%
+Can't imagine anything
+worse as a parent.
+
+00:13:40.530 --> 00:13:42.030 align:middle line:90%
+They've cured it.
+
+00:13:42.030 --> 00:13:44.010 align:middle line:90%
+They developed a miracle cure.
+
+00:13:44.010 --> 00:13:45.910 align:middle line:84%
+It's a new called
+cell and gene therapy.
+
+00:13:45.910 --> 00:13:48.090 align:middle line:84%
+We literally inject a
+virus in the baby's body
+
+00:13:48.090 --> 00:13:50.800 align:middle line:90%
+containing a new patched gene.
+
+00:13:50.800 --> 00:13:53.130 align:middle line:84%
+It goes through the
+body, and repairs it.
+
+00:13:53.130 --> 00:13:54.343 align:middle line:90%
+It's a miracle.
+
+00:13:54.343 --> 00:13:57.010 align:middle line:84%
+It's the kind of thing you guys
+are doing here at MIT every day.
+
+00:13:57.010 --> 00:13:58.950 align:middle line:84%
+And it's only going
+to get better.
+
+00:13:58.950 --> 00:14:02.280 align:middle line:90%
+This drug costs $2.1 million.
+
+00:14:02.280 --> 00:14:04.133 align:middle line:84%
+Now, on the one hand,
+they say $2.1 million?
+
+00:14:04.133 --> 00:14:05.050 align:middle line:90%
+That's a lot of money.
+
+00:14:05.050 --> 00:14:07.270 align:middle line:84%
+On the other hand, you're
+saving a baby's life.
+
+00:14:07.270 --> 00:14:10.260 align:middle line:84%
+You're adding potentially 80 to
+100 years of life to someone.
+
+00:14:10.260 --> 00:14:12.900 align:middle line:84%
+$2.1 million is actually
+a pretty good deal.
+
+00:14:12.900 --> 00:14:17.440 align:middle line:84%
+On the other hand, if we develop
+drugs for everything like this,
+
+00:14:17.440 --> 00:14:19.050 align:middle line:90%
+we'll bankrupt our country.
+
+00:14:19.050 --> 00:14:21.340 align:middle line:84%
+So these are the kind
+of difficult issues
+
+00:14:21.340 --> 00:14:23.940 align:middle line:84%
+we raise and want to give
+incentives for innovation,
+
+00:14:23.940 --> 00:14:27.090 align:middle line:84%
+but also being ultimately
+affordable in terms
+
+00:14:27.090 --> 00:14:30.450 align:middle line:90%
+of what consumers need to buy.
+
+00:14:30.450 --> 00:14:31.290 align:middle line:90%
+OK?
+
+00:14:31.290 --> 00:14:32.480 align:middle line:90%
+Questions about that?
+
+00:14:32.480 --> 00:14:35.730 align:middle line:90%
+
+
+00:14:35.730 --> 00:14:39.570 align:middle line:84%
+And if this is something
+that interests you,
+
+00:14:39.570 --> 00:14:41.850 align:middle line:84%
+this is a big debate
+in the US right now.
+
+00:14:41.850 --> 00:14:44.310 align:middle line:84%
+It's part of President
+Biden's Inflation Reduction
+
+00:14:44.310 --> 00:14:45.880 align:middle line:90%
+Act, the IRA.
+
+00:14:45.880 --> 00:14:47.350 align:middle line:84%
+The government,
+for the first time,
+
+00:14:47.350 --> 00:14:49.420 align:middle line:84%
+is actually regulating the
+price of pharmaceuticals.
+
+00:14:49.420 --> 00:14:51.462 align:middle line:84%
+It's actually saying to
+some pharmaceuticals that
+
+00:14:51.462 --> 00:14:53.910 align:middle line:84%
+have competitors,
+look, we're going
+
+00:14:53.910 --> 00:14:55.562 align:middle line:84%
+to regulate your
+price because we think
+
+00:14:55.562 --> 00:14:56.770 align:middle line:90%
+you're making too much money.
+
+00:14:56.770 --> 00:14:59.228 align:middle line:84%
+The government has decided the
+patent system isn't working.
+
+00:14:59.228 --> 00:15:00.250 align:middle line:90%
+It's out of balance.
+
+00:15:00.250 --> 00:15:02.110 align:middle line:84%
+And some drug companies
+are making too much money,
+
+00:15:02.110 --> 00:15:03.360 align:middle line:90%
+and they're regulating prices.
+
+00:15:03.360 --> 00:15:06.235 align:middle line:84%
+And that was very controversial
+and a significant step forward
+
+00:15:06.235 --> 00:15:08.110 align:middle line:84%
+in how we think about
+drug pricing in the US.
+
+00:15:08.110 --> 00:15:09.840 align:middle line:84%
+And you can read more about
+that if that's something
+
+00:15:09.840 --> 00:15:10.632 align:middle line:90%
+that interests you.
+
+00:15:10.632 --> 00:15:12.760 align:middle line:84%
+And certainly if you
+want to go into biology,
+
+00:15:12.760 --> 00:15:15.100 align:middle line:84%
+biological engineering
+or any of those fields,
+
+00:15:15.100 --> 00:15:17.250 align:middle line:84%
+this is something
+important to know about.
+
+00:15:17.250 --> 00:15:19.240 align:middle line:84%
+So that's the first
+topic I want to cover.
+
+00:15:19.240 --> 00:15:21.570 align:middle line:90%
+Where do monopolies come from?
+
+00:15:21.570 --> 00:15:26.250 align:middle line:84%
+The second topic I want to
+cover is addressing monopoly
+
+00:15:26.250 --> 00:15:31.050 align:middle line:84%
+because this is where things get
+exciting from my perspective.
+
+00:15:31.050 --> 00:15:32.950 align:middle line:90%
+I'm a big government liberal.
+
+00:15:32.950 --> 00:15:35.020 align:middle line:84%
+OK, I think government
+can do good things.
+
+00:15:35.020 --> 00:15:37.437 align:middle line:84%
+Yet, everything I've taught
+you in this course, government
+
+00:15:37.437 --> 00:15:38.100 align:middle line:90%
+is the bad guy.
+
+00:15:38.100 --> 00:15:39.192 align:middle line:90%
+OK, I don't like that.
+
+00:15:39.192 --> 00:15:40.900 align:middle line:84%
+But that's the way
+basic economics works.
+
+00:15:40.900 --> 00:15:42.817 align:middle line:84%
+And let's be clear, that
+that's the proper way
+
+00:15:42.817 --> 00:15:44.560 align:middle line:84%
+to teach the first
+half of this course.
+
+00:15:44.560 --> 00:15:47.580 align:middle line:84%
+The first fundamental
+theorem of welfare economics
+
+00:15:47.580 --> 00:15:50.580 align:middle line:84%
+says government only
+does bad things.
+
+00:15:50.580 --> 00:15:53.650 align:middle line:84%
+But that's not true in reality,
+and here's the first case
+
+00:15:53.650 --> 00:15:56.200 align:middle line:84%
+we get to see where
+government can potentially,
+
+00:15:56.200 --> 00:15:59.160 align:middle line:84%
+but not obviously,
+make things better.
+
+00:15:59.160 --> 00:16:02.940 align:middle line:84%
+And that is through
+regulating monopolies.
+
+00:16:02.940 --> 00:16:06.390 align:middle line:84%
+So for example, let's
+go to figure 12-2.
+
+00:16:06.390 --> 00:16:09.700 align:middle line:84%
+Figure 12-2 is the same figure
+we ended with last time.
+
+00:16:09.700 --> 00:16:12.930 align:middle line:84%
+You've got a marginal cost
+curve, a demand curve,
+
+00:16:12.930 --> 00:16:15.060 align:middle line:90%
+and a marginal revenue curve.
+
+00:16:15.060 --> 00:16:18.240 align:middle line:84%
+The marginal revenue curve
+intersects marginal cost
+
+00:16:18.240 --> 00:16:20.070 align:middle line:90%
+at six units.
+
+00:16:20.070 --> 00:16:22.210 align:middle line:84%
+Producing six units, you
+respect the demand curve,
+
+00:16:22.210 --> 00:16:24.150 align:middle line:90%
+you charge a price of $18.
+
+00:16:24.150 --> 00:16:25.510 align:middle line:90%
+Six units get produced.
+
+00:16:25.510 --> 00:16:28.500 align:middle line:84%
+We get a deadweight
+loss of C plus E.
+
+00:16:28.500 --> 00:16:32.580 align:middle line:84%
+So as we said, the market
+outcome is not efficient.
+
+00:16:32.580 --> 00:16:35.130 align:middle line:90%
+What can the government do?
+
+00:16:35.130 --> 00:16:40.540 align:middle line:84%
+Well, what if the government
+set a price ceiling, and said,
+
+00:16:40.540 --> 00:16:47.040 align:middle line:84%
+we are not going to let the
+monopolist charge more than $16.
+
+00:16:47.040 --> 00:16:50.340 align:middle line:84%
+We will not let the monopolist
+charge more than $16.
+
+00:16:50.340 --> 00:16:55.870 align:middle line:84%
+Well then, the new marginal
+cost curve for the monopolist,
+
+00:16:55.870 --> 00:16:59.920 align:middle line:84%
+the new supply
+curve or the new--
+
+00:16:59.920 --> 00:17:02.080 align:middle line:84%
+it's essentially the new
+marginal revenue curve--
+
+00:17:02.080 --> 00:17:03.580 align:middle line:84%
+I'm sorry-- the new
+marginal revenue
+
+00:17:03.580 --> 00:17:07.380 align:middle line:84%
+curve becomes the flat
+line all the way to point
+
+00:17:07.380 --> 00:17:09.250 align:middle line:90%
+E. What is that?
+
+00:17:09.250 --> 00:17:11.250 align:middle line:84%
+EC, it should be--
+that intersection
+
+00:17:11.250 --> 00:17:12.490 align:middle line:90%
+of the red and blue lines.
+
+00:17:12.490 --> 00:17:15.690 align:middle line:84%
+The flat line all the point
+that little E0, I guess.
+
+00:17:15.690 --> 00:17:17.220 align:middle line:90%
+It looks like it should be EC.
+
+00:17:17.220 --> 00:17:18.942 align:middle line:84%
+And then it drops
+the dashed line down.
+
+00:17:18.942 --> 00:17:20.859 align:middle line:84%
+You go back to the old
+marginal revenue curve.
+
+00:17:20.859 --> 00:17:23.520 align:middle line:84%
+So you draw the solid
+line from the 16
+
+00:17:23.520 --> 00:17:26.520 align:middle line:84%
+on the y-axis over to
+what looks like E0,
+
+00:17:26.520 --> 00:17:28.650 align:middle line:84%
+follow that dashed line
+down, and then rejoin
+
+00:17:28.650 --> 00:17:30.220 align:middle line:84%
+the original marginal
+revenue curve.
+
+00:17:30.220 --> 00:17:32.520 align:middle line:84%
+That's the new
+marginal revenue curve.
+
+00:17:32.520 --> 00:17:33.720 align:middle line:90%
+Why?
+
+00:17:33.720 --> 00:17:37.050 align:middle line:84%
+Well, think about what
+marginal revenue is.
+
+00:17:37.050 --> 00:17:41.810 align:middle line:84%
+If you produce-- remember,
+in the old world,
+
+00:17:41.810 --> 00:17:48.070 align:middle line:84%
+if you produce a seventh unit,
+OK, your marginal revenue,
+
+00:17:48.070 --> 00:17:51.650 align:middle line:84%
+your profits fall because
+the poisoning effect.
+
+00:17:51.650 --> 00:17:53.390 align:middle line:84%
+But now if you produce
+the seventh unit,
+
+00:17:53.390 --> 00:17:54.770 align:middle line:90%
+you can only charge $16.
+
+00:17:54.770 --> 00:17:56.680 align:middle line:90%
+That's the most you can charge.
+
+00:17:56.680 --> 00:17:59.320 align:middle line:90%
+So you might as well produce it.
+
+00:17:59.320 --> 00:18:01.990 align:middle line:84%
+If you can only
+charge $16, if that's
+
+00:18:01.990 --> 00:18:07.180 align:middle line:84%
+the limit, then at
+that point, your costs
+
+00:18:07.180 --> 00:18:10.750 align:middle line:90%
+are below your marginal revenue.
+
+00:18:10.750 --> 00:18:13.100 align:middle line:84%
+So you produce in other
+words, the marginal revenue.
+
+00:18:13.100 --> 00:18:15.970 align:middle line:84%
+In the old point, when you
+went to the seventh unit,
+
+00:18:15.970 --> 00:18:19.240 align:middle line:84%
+marginal cost was
+above marginal revenue.
+
+00:18:19.240 --> 00:18:21.040 align:middle line:84%
+Now going to the
+seventh unit, it's
+
+00:18:21.040 --> 00:18:24.160 align:middle line:84%
+not because we haven't
+let you raise your price.
+
+00:18:24.160 --> 00:18:26.980 align:middle line:84%
+So the government, by
+regulating and saying
+
+00:18:26.980 --> 00:18:31.030 align:middle line:84%
+the price has to be set at
+$16, is essentially taking away
+
+00:18:31.030 --> 00:18:32.330 align:middle line:90%
+the poisoning effect.
+
+00:18:32.330 --> 00:18:35.467 align:middle line:84%
+The poisoning effect
+arises because if I
+
+00:18:35.467 --> 00:18:37.550 align:middle line:84%
+want to sell one more, you
+have to lower my price.
+
+00:18:37.550 --> 00:18:38.970 align:middle line:84%
+Well, here, your
+price is already low.
+
+00:18:38.970 --> 00:18:40.428 align:middle line:84%
+I haven't let you
+raise your price.
+
+00:18:40.428 --> 00:18:41.873 align:middle line:90%
+I haven't let you set it at $18.
+
+00:18:41.873 --> 00:18:43.790 align:middle line:84%
+Before, you didn't want
+to sell a seventh unit
+
+00:18:43.790 --> 00:18:45.900 align:middle line:84%
+because you had to lower
+your price to $17, right?
+
+00:18:45.900 --> 00:18:48.090 align:middle line:84%
+Well, now your price
+is already $16,
+
+00:18:48.090 --> 00:18:50.720 align:middle line:84%
+so why not sell
+the seventh unit?
+
+00:18:50.720 --> 00:18:55.140 align:middle line:84%
+$16 is still above marginal
+cost, so why not do it?
+
+00:18:55.140 --> 00:18:57.650 align:middle line:84%
+So essentially, the optimal
+solution for the monopolist
+
+00:18:57.650 --> 00:19:01.380 align:middle line:84%
+then is to sell 8, to sell
+the competitive quantity.
+
+00:19:01.380 --> 00:19:04.610 align:middle line:84%
+If you tell the monopolist they
+can't charge more than $16,
+
+00:19:04.610 --> 00:19:08.435 align:middle line:84%
+they will sell the
+competitive quantity.
+
+00:19:08.435 --> 00:19:09.060 align:middle line:90%
+And guess what?
+
+00:19:09.060 --> 00:19:10.820 align:middle line:90%
+Deadweight loss has gone away.
+
+00:19:10.820 --> 00:19:15.020 align:middle line:84%
+We're now selling the
+competitive amount,
+
+00:19:15.020 --> 00:19:16.750 align:middle line:84%
+and deadweight
+loss is going away.
+
+00:19:16.750 --> 00:19:20.540 align:middle line:90%
+
+
+00:19:20.540 --> 00:19:24.890 align:middle line:84%
+So let's think about
+an example of this
+
+00:19:24.890 --> 00:19:27.410 align:middle line:84%
+and how the government
+could make things better.
+
+00:19:27.410 --> 00:19:31.430 align:middle line:84%
+And let's come to a case of
+a natural monopoly, which
+
+00:19:31.430 --> 00:19:35.810 align:middle line:90%
+is broadband delivery.
+
+00:19:35.810 --> 00:19:39.450 align:middle line:84%
+To deliver broadband, it's
+not a fully natural monopoly
+
+00:19:39.450 --> 00:19:41.450 align:middle line:84%
+in that multiple people
+can lay the lines that
+
+00:19:41.450 --> 00:19:43.920 align:middle line:84%
+come to your house, but
+it's a big fixed cost.
+
+00:19:43.920 --> 00:19:46.140 align:middle line:84%
+If you want to set up
+a broadband competitor,
+
+00:19:46.140 --> 00:19:50.060 align:middle line:84%
+you have to go out and lay a
+whole bunch of new fiber cable.
+
+00:19:50.060 --> 00:19:50.970 align:middle line:90%
+That's expensive.
+
+00:19:50.970 --> 00:19:51.720 align:middle line:90%
+It's not infinite.
+
+00:19:51.720 --> 00:19:52.762 align:middle line:90%
+It's not a water utility.
+
+00:19:52.762 --> 00:19:55.980 align:middle line:84%
+It's doable, and it happens,
+but it's pretty expensive.
+
+00:19:55.980 --> 00:19:58.378 align:middle line:84%
+Competition will be
+definitely limited.
+
+00:19:58.378 --> 00:20:00.170 align:middle line:84%
+It may not be a natural
+monopoly, certainly
+
+00:20:00.170 --> 00:20:01.290 align:middle line:90%
+a natural oligopoly.
+
+00:20:01.290 --> 00:20:02.665 align:middle line:84%
+You're not going
+to have hundreds
+
+00:20:02.665 --> 00:20:06.320 align:middle line:84%
+of firms laying these wires
+making prices competitive.
+
+00:20:06.320 --> 00:20:11.940 align:middle line:84%
+So for example, across
+20,000 US zip codes,
+
+00:20:11.940 --> 00:20:21.500 align:middle line:84%
+70% have either zero or one
+option for 25mb per second
+
+00:20:21.500 --> 00:20:23.510 align:middle line:90%
+service.
+
+00:20:23.510 --> 00:20:24.180 align:middle line:90%
+OK.
+
+00:20:24.180 --> 00:20:25.250 align:middle line:90%
+0 or one option.
+
+00:20:25.250 --> 00:20:25.340 align:middle line:90%
+Is that right?
+
+00:20:25.340 --> 00:20:26.465 align:middle line:90%
+Is it megabytes per second?
+
+00:20:26.465 --> 00:20:27.350 align:middle line:90%
+Did I say that right?
+
+00:20:27.350 --> 00:20:28.020 align:middle line:90%
+I think so.
+
+00:20:28.020 --> 00:20:28.700 align:middle line:90%
+I hope so.
+
+00:20:28.700 --> 00:20:31.070 align:middle line:90%
+Mbps, I think I got that right.
+
+00:20:31.070 --> 00:20:33.080 align:middle line:90%
+Zero or one options.
+
+00:20:33.080 --> 00:20:38.300 align:middle line:84%
+Even at the lowest possible
+speed of internet service,
+
+00:20:38.300 --> 00:20:41.860 align:middle line:84%
+only 30% of zip codes
+have more than one option
+
+00:20:41.860 --> 00:20:42.890 align:middle line:90%
+for getting broadband.
+
+00:20:42.890 --> 00:20:46.240 align:middle line:84%
+30% of America has
+only one option
+
+00:20:46.240 --> 00:20:47.450 align:middle line:90%
+for getting their broadband.
+
+00:20:47.450 --> 00:20:48.040 align:middle line:90%
+Why?
+
+00:20:48.040 --> 00:20:50.327 align:middle line:84%
+Because it's a natural
+monopoly in many cases.
+
+00:20:50.327 --> 00:20:51.410 align:middle line:90%
+The costs are really high.
+
+00:20:51.410 --> 00:20:53.200 align:middle line:84%
+If you're in some
+rural town, it's
+
+00:20:53.200 --> 00:20:55.000 align:middle line:84%
+not effective to lay
+a second set of wires
+
+00:20:55.000 --> 00:20:56.860 align:middle line:90%
+going to people's houses.
+
+00:20:56.860 --> 00:21:02.530 align:middle line:84%
+As a result, prices are high,
+and there's monopoly power.
+
+00:21:02.530 --> 00:21:05.500 align:middle line:84%
+Now, you might say, well, John--
+and the broadband company will
+
+00:21:05.500 --> 00:21:06.348 align:middle line:90%
+say, well, John--
+
+00:21:06.348 --> 00:21:07.640 align:middle line:90%
+because they have deep voices--
+
+00:21:07.640 --> 00:21:09.422 align:middle line:84%
+John, how do we
+have monopoly power?
+
+00:21:09.422 --> 00:21:10.880 align:middle line:84%
+Just because there's
+not that many,
+
+00:21:10.880 --> 00:21:12.560 align:middle line:84%
+we still could be
+pricing competitively.
+
+00:21:12.560 --> 00:21:15.620 align:middle line:84%
+Well, economists have
+developed a very clever test
+
+00:21:15.620 --> 00:21:18.280 align:middle line:84%
+whether it's
+monopoly power, which
+
+00:21:18.280 --> 00:21:23.200 align:middle line:84%
+is they ask what happens to
+prices as more firms enter?
+
+00:21:23.200 --> 00:21:26.860 align:middle line:84%
+If a market is competitive,
+what should an additional firm
+
+00:21:26.860 --> 00:21:28.035 align:middle line:90%
+entering do to the price?
+
+00:21:28.035 --> 00:21:30.850 align:middle line:90%
+
+
+00:21:30.850 --> 00:21:31.750 align:middle line:90%
+No.
+
+00:21:31.750 --> 00:21:33.412 align:middle line:84%
+If a market is
+perfectly competitive,
+
+00:21:33.412 --> 00:21:35.620 align:middle line:84%
+what should additional firm
+entering do to the price?
+
+00:21:35.620 --> 00:21:38.135 align:middle line:84%
+If it's perfectly
+competitive, price is already
+
+00:21:38.135 --> 00:21:39.010 align:middle line:90%
+set to marginal cost.
+
+00:21:39.010 --> 00:21:40.860 align:middle line:90%
+It shouldn't do anything.
+
+00:21:40.860 --> 00:21:42.990 align:middle line:84%
+Price is already marginal
+cost, so additional firms
+
+00:21:42.990 --> 00:21:44.710 align:middle line:84%
+shouldn't have a meaningful
+effect on the price.
+
+00:21:44.710 --> 00:21:46.752 align:middle line:84%
+Maybe it'll go down a
+little, but not meaningful.
+
+00:21:46.752 --> 00:21:49.570 align:middle line:84%
+If it's a monopoly market
+and you add a second firm,
+
+00:21:49.570 --> 00:21:53.940 align:middle line:84%
+price will come down a lot, and
+we'll prove that next lecture.
+
+00:21:53.940 --> 00:21:56.040 align:middle line:84%
+So the way to test this
+is to ask what happens
+
+00:21:56.040 --> 00:21:57.730 align:middle line:90%
+as more firms enter markets?
+
+00:21:57.730 --> 00:22:01.860 align:middle line:84%
+Do prices come down a little,
+or do they come down a lot?
+
+00:22:01.860 --> 00:22:05.520 align:middle line:84%
+And the answer is,
+it comes down a lot.
+
+00:22:05.520 --> 00:22:12.360 align:middle line:84%
+So basically, for
+gigabyte internet,
+
+00:22:12.360 --> 00:22:16.560 align:middle line:84%
+moving from one provider to two
+providers of gigabyte internet
+
+00:22:16.560 --> 00:22:20.820 align:middle line:84%
+lowers the monthly price
+by 60 bucks a month.
+
+00:22:20.820 --> 00:22:23.700 align:middle line:84%
+Literally, you pay
+60 bucks less a month
+
+00:22:23.700 --> 00:22:26.512 align:middle line:84%
+for gigabyte internet when
+you go from one provider
+
+00:22:26.512 --> 00:22:27.220 align:middle line:90%
+to two providers.
+
+00:22:27.220 --> 00:22:29.070 align:middle line:84%
+That is not a
+competitive market.
+
+00:22:29.070 --> 00:22:29.830 align:middle line:90%
+OK?
+
+00:22:29.830 --> 00:22:32.610 align:middle line:84%
+So obviously, there
+are huge monopoly rents
+
+00:22:32.610 --> 00:22:35.060 align:middle line:90%
+being made in these markets.
+
+00:22:35.060 --> 00:22:36.668 align:middle line:90%
+So what can we do?
+
+00:22:36.668 --> 00:22:37.710 align:middle line:90%
+Well, the answer is easy.
+
+00:22:37.710 --> 00:22:40.460 align:middle line:90%
+We regulate the price.
+
+00:22:40.460 --> 00:22:44.780 align:middle line:84%
+We say, look, we're going to
+regulate the price at a level.
+
+00:22:44.780 --> 00:22:46.790 align:middle line:84%
+You can't regulate it
+at truly marginal cost
+
+00:22:46.790 --> 00:22:47.790 align:middle line:90%
+because then no one will enter.
+
+00:22:47.790 --> 00:22:49.050 align:middle line:90%
+It's a question I got before.
+
+00:22:49.050 --> 00:22:49.860 align:middle line:90%
+Why would anyone enter?
+
+00:22:49.860 --> 00:22:51.330 align:middle line:84%
+But you say, look,
+marginal cost,
+
+00:22:51.330 --> 00:22:54.650 align:middle line:84%
+this is what we do, for example,
+with electricity and water.
+
+00:22:54.650 --> 00:22:56.130 align:middle line:90%
+Those are public utilities.
+
+00:22:56.130 --> 00:22:57.230 align:middle line:84%
+The way we regulate
+is we say, look,
+
+00:22:57.230 --> 00:22:59.522 align:middle line:84%
+you have an acceptable profit
+rate we'll let you make--
+
+00:22:59.522 --> 00:23:01.730 align:middle line:84%
+10% whatever it is-- and
+we'll regulate the price
+
+00:23:01.730 --> 00:23:03.918 align:middle line:84%
+at the marginal cost
+plus that profit rate.
+
+00:23:03.918 --> 00:23:05.460 align:middle line:84%
+You do the same
+thing with broadband.
+
+00:23:05.460 --> 00:23:07.410 align:middle line:84%
+We already do it with
+electricity and water.
+
+00:23:07.410 --> 00:23:09.620 align:middle line:84%
+We have plenty of electricity
+and water in the US.
+
+00:23:09.620 --> 00:23:11.537 align:middle line:84%
+Why not just do the same
+thing with broadband?
+
+00:23:11.537 --> 00:23:13.850 align:middle line:84%
+Indeed, that's what
+they do in Europe.
+
+00:23:13.850 --> 00:23:16.680 align:middle line:84%
+In Europe, they have quite
+an interesting approach.
+
+00:23:16.680 --> 00:23:18.720 align:middle line:84%
+They have a different--
+they regulate the price,
+
+00:23:18.720 --> 00:23:20.540 align:middle line:84%
+but actually, they
+do a different kind
+
+00:23:20.540 --> 00:23:21.870 align:middle line:90%
+of regulation in Europe.
+
+00:23:21.870 --> 00:23:25.730 align:middle line:84%
+The public owns the
+lines, and the companies
+
+00:23:25.730 --> 00:23:28.640 align:middle line:84%
+compete on sending the
+signal over the lines.
+
+00:23:28.640 --> 00:23:30.180 align:middle line:90%
+It's kind of a clever approach.
+
+00:23:30.180 --> 00:23:32.305 align:middle line:84%
+The fixed cost part is
+laying the lines, right?
+
+00:23:32.305 --> 00:23:33.680 align:middle line:84%
+The marginal cost
+part is sending
+
+00:23:33.680 --> 00:23:35.040 align:middle line:90%
+the signal over the lines.
+
+00:23:35.040 --> 00:23:36.590 align:middle line:84%
+So the government
+owns the lines,
+
+00:23:36.590 --> 00:23:38.775 align:middle line:84%
+and companies compete on
+who sends the signals.
+
+00:23:38.775 --> 00:23:40.650 align:middle line:84%
+And broadband, if you've
+ever been to Europe,
+
+00:23:40.650 --> 00:23:43.670 align:middle line:84%
+is incredibly cheap
+compared to here.
+
+00:23:43.670 --> 00:23:44.180 align:middle line:90%
+OK?
+
+00:23:44.180 --> 00:23:45.180 align:middle line:90%
+That's one way to do it.
+
+00:23:45.180 --> 00:23:46.847 align:middle line:84%
+Or alternatively, if
+we don't like that,
+
+00:23:46.847 --> 00:23:48.440 align:middle line:84%
+we could just
+regulate the price.
+
+00:23:48.440 --> 00:23:50.310 align:middle line:90%
+So why don't we just do that?
+
+00:23:50.310 --> 00:23:53.900 align:middle line:84%
+Why don't we just do what
+figure 12-2 suggests?
+
+00:23:53.900 --> 00:23:56.063 align:middle line:84%
+Well, the answer is
+because it turns out
+
+00:23:56.063 --> 00:23:57.980 align:middle line:84%
+to be hard because we
+don't get these handouts
+
+00:23:57.980 --> 00:23:59.910 align:middle line:90%
+in the real world, OK?
+
+00:23:59.910 --> 00:24:02.420 align:middle line:84%
+In the real world,
+we have to figure out
+
+00:24:02.420 --> 00:24:05.750 align:middle line:84%
+what the competitive price is,
+and that turns out to be hard.
+
+00:24:05.750 --> 00:24:08.270 align:middle line:84%
+It turns out to
+be hard because we
+
+00:24:08.270 --> 00:24:10.460 align:middle line:84%
+need to know what
+demand curves look like
+
+00:24:10.460 --> 00:24:12.830 align:middle line:84%
+and what supply
+curves look like,
+
+00:24:12.830 --> 00:24:15.350 align:middle line:90%
+and both are hard to measure.
+
+00:24:15.350 --> 00:24:18.080 align:middle line:90%
+Let's start with demand curves.
+
+00:24:18.080 --> 00:24:21.030 align:middle line:84%
+You might say, look, it's easy
+to measure a demand curve.
+
+00:24:21.030 --> 00:24:23.095 align:middle line:84%
+You just ask people
+their willingness to pay.
+
+00:24:23.095 --> 00:24:24.470 align:middle line:84%
+You say, literally,
+I go and I do
+
+00:24:24.470 --> 00:24:26.070 align:middle line:84%
+a survey of all the
+customers of broadband,
+
+00:24:26.070 --> 00:24:27.528 align:middle line:84%
+and I say, how much
+are you willing
+
+00:24:27.528 --> 00:24:30.360 align:middle line:84%
+to pay for each of these
+different options for broadband?
+
+00:24:30.360 --> 00:24:31.930 align:middle line:90%
+And then I regulate the price.
+
+00:24:31.930 --> 00:24:33.680 align:middle line:84%
+The problem is, people
+have no [AUDIO OUT]
+
+00:24:33.680 --> 00:24:35.100 align:middle line:90%
+idea what it's worth to them.
+
+00:24:35.100 --> 00:24:36.030 align:middle line:90%
+People don't know.
+
+00:24:36.030 --> 00:24:37.740 align:middle line:84%
+When you ask people what
+stuff's worth to them,
+
+00:24:37.740 --> 00:24:40.050 align:middle line:84%
+and it is something they buy
+all the time, they don't know.
+
+00:24:40.050 --> 00:24:41.730 align:middle line:84%
+If you ask me what an apple
+is worth, and I say, well,
+
+00:24:41.730 --> 00:24:43.460 align:middle line:84%
+I've gone to the store and
+apple, an apple costs about,
+
+00:24:43.460 --> 00:24:45.210 align:middle line:84%
+it's about $0.80
+or $1 for an apple.
+
+00:24:45.210 --> 00:24:47.630 align:middle line:84%
+But for a good apple per
+pound, I can get a sense.
+
+00:24:47.630 --> 00:24:50.330 align:middle line:84%
+If you said, would you pay
+$5 for an apple, I'd say no.
+
+00:24:50.330 --> 00:24:51.990 align:middle line:90%
+But I don't honestly know.
+
+00:24:51.990 --> 00:24:54.630 align:middle line:84%
+I mean, if you said, would you
+pay $1,000 a month for internet?
+
+00:24:54.630 --> 00:24:56.310 align:middle line:84%
+That's too much,
+and 0 sounds cheap.
+
+00:24:56.310 --> 00:25:00.110 align:middle line:84%
+But $60, $100, $150, I have
+a harder time figuring out
+
+00:25:00.110 --> 00:25:01.610 align:middle line:90%
+what's a fair price.
+
+00:25:01.610 --> 00:25:02.250 align:middle line:90%
+OK.
+
+00:25:02.250 --> 00:25:05.403 align:middle line:84%
+This is obviously an even
+bigger problem when you think,
+
+00:25:05.403 --> 00:25:07.820 align:middle line:84%
+not just about regulating
+broadband, but regulating things
+
+00:25:07.820 --> 00:25:11.390 align:middle line:84%
+like the environment,
+regulating things like stopping
+
+00:25:11.390 --> 00:25:14.070 align:middle line:90%
+oil spills or global warming.
+
+00:25:14.070 --> 00:25:17.690 align:middle line:84%
+So for example,
+if you ask people
+
+00:25:17.690 --> 00:25:21.360 align:middle line:84%
+what environmental benefits
+are worth, they have no idea.
+
+00:25:21.360 --> 00:25:23.810 align:middle line:84%
+So for example,
+if you ask people
+
+00:25:23.810 --> 00:25:26.450 align:middle line:84%
+what it's worth to
+save the Grand Canyon,
+
+00:25:26.450 --> 00:25:30.320 align:middle line:84%
+and you first ask, as a
+standalone question, and then
+
+00:25:30.320 --> 00:25:34.080 align:middle line:84%
+separately ask as one of five
+questions, in the second case,
+
+00:25:34.080 --> 00:25:36.795 align:middle line:84%
+people give a value
+that's one-fifth as big.
+
+00:25:36.795 --> 00:25:37.920 align:middle line:90%
+It shouldn't matter, right?
+
+00:25:37.920 --> 00:25:38.670 align:middle line:90%
+It's just a value.
+
+00:25:38.670 --> 00:25:41.300 align:middle line:84%
+But the problem is
+they don't know.
+
+00:25:41.300 --> 00:25:43.788 align:middle line:84%
+If you ask people how much
+they'll pay to save a whale
+
+00:25:43.788 --> 00:25:45.830 align:middle line:84%
+and save a seal, if you
+ask them how much they'll
+
+00:25:45.830 --> 00:25:48.990 align:middle line:84%
+pay to save a whale
+and save a seal,
+
+00:25:48.990 --> 00:25:52.957 align:middle line:84%
+they'll pay $172 to save a
+whale and $85 to save a seal.
+
+00:25:52.957 --> 00:25:53.790 align:middle line:90%
+Sort of makes sense.
+
+00:25:53.790 --> 00:25:55.010 align:middle line:90%
+Whales are bigger.
+
+00:25:55.010 --> 00:25:59.570 align:middle line:84%
+OK, if you ask the
+order reversed and say
+
+00:25:59.570 --> 00:26:02.790 align:middle line:84%
+that how much to save a seal
+and how much to save a whale,
+
+00:26:02.790 --> 00:26:05.600 align:middle line:84%
+people say they're
+about worth the same.
+
+00:26:05.600 --> 00:26:11.600 align:middle line:84%
+If you ask people how much
+they'll pay to save 1,000 birds
+
+00:26:11.600 --> 00:26:13.260 align:middle line:84%
+or a million birds
+or a billion birds,
+
+00:26:13.260 --> 00:26:14.688 align:middle line:90%
+they give the same answer.
+
+00:26:14.688 --> 00:26:16.730 align:middle line:84%
+None of these things are
+consistent with any form
+
+00:26:16.730 --> 00:26:18.930 align:middle line:84%
+of utility that we write
+down in this class.
+
+00:26:18.930 --> 00:26:22.350 align:middle line:84%
+People clearly don't know, so
+it's hard to measure demand.
+
+00:26:22.350 --> 00:26:26.430 align:middle line:84%
+It's easy to measure demand when
+there's a price signal, when
+
+00:26:26.430 --> 00:26:28.680 align:middle line:84%
+you see different prices and
+you see what people want,
+
+00:26:28.680 --> 00:26:29.190 align:middle line:90%
+different prices.
+
+00:26:29.190 --> 00:26:30.580 align:middle line:84%
+But when you're trying
+to create a new market
+
+00:26:30.580 --> 00:26:32.913 align:middle line:84%
+and you have to rely on
+willingness to pay, that's hard.
+
+00:26:32.913 --> 00:26:34.340 align:middle line:90%
+That's the first problem.
+
+00:26:34.340 --> 00:26:36.460 align:middle line:90%
+Demand curves are hard to draw.
+
+00:26:36.460 --> 00:26:40.330 align:middle line:84%
+The second problem is
+supply curves are hard.
+
+00:26:40.330 --> 00:26:42.020 align:middle line:84%
+Now you might say
+here, well, it's easy.
+
+00:26:42.020 --> 00:26:44.240 align:middle line:84%
+You just go to the
+firm, and you say, well,
+
+00:26:44.240 --> 00:26:46.310 align:middle line:90%
+give me your marginal cost.
+
+00:26:46.310 --> 00:26:47.120 align:middle line:90%
+And that's great.
+
+00:26:47.120 --> 00:26:51.775 align:middle line:84%
+And what does the firm say when
+you say, give me all your costs?
+
+00:26:51.775 --> 00:26:52.400 align:middle line:90%
+They say, sure.
+
+00:26:52.400 --> 00:26:53.483 align:middle line:90%
+And what do they give you?
+
+00:26:53.483 --> 00:26:55.828 align:middle line:90%
+
+
+00:26:55.828 --> 00:26:56.870 align:middle line:90%
+If you're running a firm.
+
+00:26:56.870 --> 00:26:57.620 align:middle line:90%
+What would you do?
+
+00:26:57.620 --> 00:27:00.010 align:middle line:90%
+
+
+00:27:00.010 --> 00:27:00.793 align:middle line:90%
+Yeah.
+
+00:27:00.793 --> 00:27:03.460 align:middle line:84%
+You would give them the biggest
+possible marginal cost you could
+
+00:27:03.460 --> 00:27:04.790 align:middle line:90%
+ever justify in the world.
+
+00:27:04.790 --> 00:27:07.970 align:middle line:84%
+Remember my story about the
+CEO who wanted his own plane?
+
+00:27:07.970 --> 00:27:09.590 align:middle line:90%
+That's nothing compared to this.
+
+00:27:09.590 --> 00:27:12.400 align:middle line:84%
+The problem is, you're trying to
+regulate an industry that knows
+
+00:27:12.400 --> 00:27:14.380 align:middle line:90%
+more about itself than you do.
+
+00:27:14.380 --> 00:27:17.620 align:middle line:84%
+So it's hard to know
+what supply is either.
+
+00:27:17.620 --> 00:27:21.730 align:middle line:84%
+So the problem with regulation
+is that you can't just
+
+00:27:21.730 --> 00:27:23.000 align:middle line:90%
+draw these neat diagrams.
+
+00:27:23.000 --> 00:27:26.360 align:middle line:84%
+You have to guess at
+them, which is fine,
+
+00:27:26.360 --> 00:27:31.140 align:middle line:84%
+except if you get it wrong,
+you can make things worse.
+
+00:27:31.140 --> 00:27:34.350 align:middle line:90%
+Take a look at figure 12-3.
+
+00:27:34.350 --> 00:27:37.740 align:middle line:84%
+Imagine the government
+decided that it
+
+00:27:37.740 --> 00:27:39.372 align:middle line:90%
+would set the price at $10.
+
+00:27:39.372 --> 00:27:40.830 align:middle line:84%
+It had some base
+setting the price.
+
+00:27:40.830 --> 00:27:42.788 align:middle line:84%
+It got its own demand
+curves and supply curves.
+
+00:27:42.788 --> 00:27:44.650 align:middle line:84%
+They decided $10 was
+the competitive price,
+
+00:27:44.650 --> 00:27:46.870 align:middle line:84%
+whereas we know the right
+competitive price is $16.
+
+00:27:46.870 --> 00:27:48.940 align:middle line:84%
+What happens if the market
+sets the price at $10?
+
+00:27:48.940 --> 00:27:51.900 align:middle line:84%
+Well, the price of $10, the
+optimal monopoly choice--
+
+00:27:51.900 --> 00:27:53.460 align:middle line:84%
+you should solve
+this for yourself--
+
+00:27:53.460 --> 00:27:57.460 align:middle line:84%
+is to produce five
+units at a price of $10.
+
+00:27:57.460 --> 00:27:59.730 align:middle line:84%
+Well, that creates even
+bigger deadweight loss
+
+00:27:59.730 --> 00:28:01.660 align:middle line:84%
+than if you just let
+the monopoly rip.
+
+00:28:01.660 --> 00:28:06.900 align:middle line:84%
+You've lost an extra,
+that extra shaded area
+
+00:28:06.900 --> 00:28:08.843 align:middle line:84%
+from regulating
+the price at $10.
+
+00:28:08.843 --> 00:28:10.510 align:middle line:84%
+So the government has
+made things worse.
+
+00:28:10.510 --> 00:28:12.718 align:middle line:84%
+It can be even worse if you
+let the price low enough.
+
+00:28:12.718 --> 00:28:14.280 align:middle line:84%
+You could just
+kill the industry.
+
+00:28:14.280 --> 00:28:15.738 align:middle line:84%
+The industry can
+say, I'm not going
+
+00:28:15.738 --> 00:28:17.778 align:middle line:84%
+to form at all because
+the price is too low.
+
+00:28:17.778 --> 00:28:18.570 align:middle line:90%
+How would you know?
+
+00:28:18.570 --> 00:28:20.862 align:middle line:84%
+If the industry didn't exist,
+how would the regulations
+
+00:28:20.862 --> 00:28:22.680 align:middle line:90%
+killed it?
+
+00:28:22.680 --> 00:28:23.560 align:middle line:90%
+OK?
+
+00:28:23.560 --> 00:28:26.318 align:middle line:84%
+So basically
+regulation is tricky.
+
+00:28:26.318 --> 00:28:28.860 align:middle line:84%
+There's a recent research paper
+I learned about where someone
+
+00:28:28.860 --> 00:28:31.500 align:middle line:84%
+looked at what happened
+when the Food and Drug
+
+00:28:31.500 --> 00:28:34.600 align:middle line:84%
+Administration, which
+regulates medical devices,
+
+00:28:34.600 --> 00:28:37.270 align:middle line:84%
+loosened the regulations on
+categories of medical devices.
+
+00:28:37.270 --> 00:28:39.880 align:middle line:84%
+You want the regulated
+devices, right?
+
+00:28:39.880 --> 00:28:41.170 align:middle line:90%
+You're worried about safety.
+
+00:28:41.170 --> 00:28:42.340 align:middle line:90%
+You want some regulation.
+
+00:28:42.340 --> 00:28:44.923 align:middle line:84%
+When you loosen the regulations,
+they found innovation went up
+
+00:28:44.923 --> 00:28:47.460 align:middle line:84%
+1,000%, and there
+was no worse safety.
+
+00:28:47.460 --> 00:28:48.930 align:middle line:84%
+Clearly, they were
+overregulating
+
+00:28:48.930 --> 00:28:51.730 align:middle line:84%
+these medical devices because
+it's hard to get it right.
+
+00:28:51.730 --> 00:29:00.752 align:middle line:84%
+So here, we see exactly
+what the trade-off is
+
+00:29:00.752 --> 00:29:01.960 align:middle line:90%
+with government intervention.
+
+00:29:01.960 --> 00:29:04.950 align:middle line:84%
+And this is the point of
+my entire course, 1441,
+
+00:29:04.950 --> 00:29:09.100 align:middle line:84%
+which is markets typically
+feature market failure.
+
+00:29:09.100 --> 00:29:11.370 align:middle line:84%
+There's honestly, truly,
+almost no market in America
+
+00:29:11.370 --> 00:29:14.130 align:middle line:84%
+doesn't reach a market
+failure of some type.
+
+00:29:14.130 --> 00:29:17.080 align:middle line:84%
+If there's a market
+failure, then in theory,
+
+00:29:17.080 --> 00:29:18.580 align:middle line:84%
+the government can
+make it better.
+
+00:29:18.580 --> 00:29:21.540 align:middle line:84%
+In practice, it's
+not clear it will.
+
+00:29:21.540 --> 00:29:23.670 align:middle line:84%
+So the fact there's
+market failure
+
+00:29:23.670 --> 00:29:28.015 align:middle line:84%
+does not justify you saying that
+a government regulation will
+
+00:29:28.015 --> 00:29:28.640 align:middle line:90%
+make it better.
+
+00:29:28.640 --> 00:29:29.640 align:middle line:90%
+It might make it better.
+
+00:29:29.640 --> 00:29:32.060 align:middle line:84%
+It justifies considering
+the government regulation.
+
+00:29:32.060 --> 00:29:33.518 align:middle line:84%
+But you still don't
+know what makes
+
+00:29:33.518 --> 00:29:37.150 align:middle line:84%
+it better until you do the
+careful empirical analysis.
+
+00:29:37.150 --> 00:29:38.320 align:middle line:90%
+OK?
+
+00:29:38.320 --> 00:29:39.465 align:middle line:90%
+Questions about that?
+
+00:29:39.465 --> 00:29:42.490 align:middle line:90%
+
+
+00:29:42.490 --> 00:29:47.180 align:middle line:84%
+Now let's say you're worried
+about that, and you're worried,
+
+00:29:47.180 --> 00:29:50.660 align:middle line:84%
+you say, look, I'm really
+worried about regulating,
+
+00:29:50.660 --> 00:29:54.173 align:middle line:84%
+but there's this monopoly, and
+its consumers are losing out.
+
+00:29:54.173 --> 00:29:55.340 align:middle line:90%
+And I don't know what to do.
+
+00:29:55.340 --> 00:29:57.670 align:middle line:84%
+Well, there's another
+option governments have,
+
+00:29:57.670 --> 00:30:03.593 align:middle line:84%
+which is governments, rather
+than creating monopoly
+
+00:30:03.593 --> 00:30:05.260 align:middle line:84%
+in the way it does
+up there, governments
+
+00:30:05.260 --> 00:30:09.700 align:middle line:84%
+can reduce monopoly by injecting
+competition into markets.
+
+00:30:09.700 --> 00:30:11.980 align:middle line:84%
+And there's no better
+example of that
+
+00:30:11.980 --> 00:30:14.470 align:middle line:90%
+than the market for education.
+
+00:30:14.470 --> 00:30:18.760 align:middle line:90%
+Take a look at figure 12-4.
+
+00:30:18.760 --> 00:30:20.930 align:middle line:90%
+Figure 12-4 is from my textbook.
+
+00:30:20.930 --> 00:30:25.300 align:middle line:84%
+It shows educational
+spending in blue
+
+00:30:25.300 --> 00:30:27.260 align:middle line:90%
+by each country, per student.
+
+00:30:27.260 --> 00:30:30.350 align:middle line:84%
+So the US is about almost
+$12,000 per student.
+
+00:30:30.350 --> 00:30:34.450 align:middle line:84%
+The Czech Republic is about
+less than $6,000 per student.
+
+00:30:34.450 --> 00:30:37.120 align:middle line:84%
+In orange, it shows that
+country's performance
+
+00:30:37.120 --> 00:30:39.730 align:middle line:90%
+on an International math exam.
+
+00:30:39.730 --> 00:30:42.610 align:middle line:84%
+Czech Republic does
+better than the US.
+
+00:30:42.610 --> 00:30:46.270 align:middle line:84%
+Indeed, the US, despite spending
+by far the most per capita
+
+00:30:46.270 --> 00:30:49.660 align:middle line:84%
+on education, is pretty mediocre
+in international comparisons
+
+00:30:49.660 --> 00:30:51.610 align:middle line:90%
+of education systems.
+
+00:30:51.610 --> 00:30:54.130 align:middle line:84%
+Now, there's lots of
+reasons that could be.
+
+00:30:54.130 --> 00:30:59.570 align:middle line:84%
+But clearly, our schools
+are not getting it done,
+
+00:30:59.570 --> 00:31:04.330 align:middle line:84%
+are not delivering the
+proper return for our dollar.
+
+00:31:04.330 --> 00:31:06.135 align:middle line:84%
+One solution to that
+is to say, well,
+
+00:31:06.135 --> 00:31:07.510 align:middle line:84%
+part of the reason
+they're not is
+
+00:31:07.510 --> 00:31:09.200 align:middle line:90%
+because schools are monopolies.
+
+00:31:09.200 --> 00:31:11.140 align:middle line:84%
+How many of you went
+to public school?
+
+00:31:11.140 --> 00:31:13.280 align:middle line:84%
+How many of you went
+to-- most of you.
+
+00:31:13.280 --> 00:31:13.840 align:middle line:90%
+OK.
+
+00:31:13.840 --> 00:31:16.270 align:middle line:90%
+Public schools are monopolies.
+
+00:31:16.270 --> 00:31:17.630 align:middle line:90%
+I live in Lexington.
+
+00:31:17.630 --> 00:31:19.760 align:middle line:84%
+My kids, if they want to
+go to public high school,
+
+00:31:19.760 --> 00:31:20.540 align:middle line:90%
+go to Lexington High School.
+
+00:31:20.540 --> 00:31:21.760 align:middle line:84%
+It's not like I
+can say, I'd prefer
+
+00:31:21.760 --> 00:31:23.385 align:middle line:84%
+to go to Braintree
+High School instead.
+
+00:31:23.385 --> 00:31:24.440 align:middle line:90%
+I don't have that choice.
+
+00:31:24.440 --> 00:31:25.840 align:middle line:90%
+I have no choice.
+
+00:31:25.840 --> 00:31:27.200 align:middle line:90%
+It's a monopoly.
+
+00:31:27.200 --> 00:31:28.850 align:middle line:90%
+Now, in some cities--
+
+00:31:28.850 --> 00:31:30.700 align:middle line:90%
+it's not quite right--
+
+00:31:30.700 --> 00:31:33.140 align:middle line:84%
+some cities do have a choice
+of say, elementary schools.
+
+00:31:33.140 --> 00:31:34.030 align:middle line:84%
+Some of you may
+have, if you ever
+
+00:31:34.030 --> 00:31:36.250 align:middle line:84%
+grew up in Chicago or
+Cambridge or some cities
+
+00:31:36.250 --> 00:31:38.083 align:middle line:84%
+where you can choose
+your elementary school.
+
+00:31:38.083 --> 00:31:39.440 align:middle line:90%
+But typically, you can't choose.
+
+00:31:39.440 --> 00:31:45.170 align:middle line:84%
+The choice is not a
+feature of public schools.
+
+00:31:45.170 --> 00:31:48.460 align:middle line:84%
+So the idea is,
+since the fear is,
+
+00:31:48.460 --> 00:31:51.010 align:middle line:84%
+since we've created
+these monopolies,
+
+00:31:51.010 --> 00:31:53.710 align:middle line:84%
+have we created inefficient
+schools that are not
+
+00:31:53.710 --> 00:31:56.090 align:middle line:90%
+delivering proper benefits?
+
+00:31:56.090 --> 00:31:59.150 align:middle line:84%
+Because remember, I said
+monopoly, they can make profits.
+
+00:31:59.150 --> 00:32:01.880 align:middle line:84%
+Well, if it's a monopoly,
+where you can't make profits,
+
+00:32:01.880 --> 00:32:03.340 align:middle line:84%
+but there's no competition,
+the other way can come out
+
+00:32:03.340 --> 00:32:05.420 align:middle line:84%
+is just not doing good--
+not being efficient.
+
+00:32:05.420 --> 00:32:07.070 align:middle line:84%
+There's no incentive
+to be efficient.
+
+00:32:07.070 --> 00:32:09.903 align:middle line:84%
+If you have a monopoly, we
+could set your price then
+
+00:32:09.903 --> 00:32:11.570 align:middle line:84%
+there's every incentive
+to be efficient,
+
+00:32:11.570 --> 00:32:13.940 align:middle line:84%
+because every dollar of
+efficiency gains $1 of profits.
+
+00:32:13.940 --> 00:32:17.230 align:middle line:84%
+But imagine you're a monopoly
+that can't set your price.
+
+00:32:17.230 --> 00:32:20.390 align:middle line:84%
+Why work so hard to
+be efficient, right?
+
+00:32:20.390 --> 00:32:22.130 align:middle line:84%
+What's the pressure
+on you to do so?
+
+00:32:22.130 --> 00:32:24.290 align:middle line:84%
+Why not have a
+slightly easier life?
+
+00:32:24.290 --> 00:32:26.510 align:middle line:84%
+And that's the concern that's
+happening with schools.
+
+00:32:26.510 --> 00:32:28.030 align:middle line:84%
+So that's why there's
+a big movement
+
+00:32:28.030 --> 00:32:32.350 align:middle line:84%
+to introduce competition into
+the US public school system.
+
+00:32:32.350 --> 00:32:34.780 align:middle line:84%
+One way to do so as
+I said, some schools
+
+00:32:34.780 --> 00:32:37.210 align:middle line:84%
+have introduced what we
+call public school choice.
+
+00:32:37.210 --> 00:32:39.980 align:middle line:84%
+They've allowed students to
+choose across public schools.
+
+00:32:39.980 --> 00:32:41.600 align:middle line:84%
+And the dollars
+follow the students.
+
+00:32:41.600 --> 00:32:44.600 align:middle line:84%
+So if you're a shitty elementary
+school and folks leave,
+
+00:32:44.600 --> 00:32:45.800 align:middle line:90%
+you get less money.
+
+00:32:45.800 --> 00:32:47.510 align:middle line:90%
+So suddenly it matters.
+
+00:32:47.510 --> 00:32:50.060 align:middle line:84%
+Quality matters for how much
+money you have to function.
+
+00:32:50.060 --> 00:32:54.550 align:middle line:84%
+And that's one approach
+that's been tried.
+
+00:32:54.550 --> 00:32:57.370 align:middle line:84%
+Generally does not seem to show
+it has a huge effect on student
+
+00:32:57.370 --> 00:32:58.750 align:middle line:90%
+performance.
+
+00:32:58.750 --> 00:33:00.550 align:middle line:84%
+The other approach
+that's been tried
+
+00:33:00.550 --> 00:33:04.225 align:middle line:84%
+is to set up alternatives to
+the traditional public school.
+
+00:33:04.225 --> 00:33:06.350 align:middle line:84%
+And the most popular of
+those, the most well known,
+
+00:33:06.350 --> 00:33:08.890 align:middle line:90%
+is charter schools.
+
+00:33:08.890 --> 00:33:11.350 align:middle line:84%
+Did any of you guys
+go to charter school?
+
+00:33:11.350 --> 00:33:12.880 align:middle line:90%
+Yeah?
+
+00:33:12.880 --> 00:33:16.120 align:middle line:84%
+Charter schools are essentially
+non-traditional alternatives
+
+00:33:16.120 --> 00:33:17.902 align:middle line:90%
+that are publicly-funded.
+
+00:33:17.902 --> 00:33:20.110 align:middle line:84%
+So the idea is you've got
+your Lexington High School,
+
+00:33:20.110 --> 00:33:24.105 align:middle line:84%
+and you've got your Achievement
+Academy, charter school.
+
+00:33:24.105 --> 00:33:26.230 align:middle line:84%
+And that charter school--
+often they're for profit,
+
+00:33:26.230 --> 00:33:27.840 align:middle line:90%
+sometimes they're nonprofit--
+
+00:33:27.840 --> 00:33:30.040 align:middle line:84%
+are essentially places
+students can go.
+
+00:33:30.040 --> 00:33:32.400 align:middle line:84%
+They're still funded
+by the public sector,
+
+00:33:32.400 --> 00:33:35.260 align:middle line:84%
+but they are not abiding by the
+same set of rules necessarily.
+
+00:33:35.260 --> 00:33:36.802 align:middle line:84%
+For instance, they
+don't have to hire
+
+00:33:36.802 --> 00:33:38.448 align:middle line:90%
+unionized teachers, et cetera.
+
+00:33:38.448 --> 00:33:40.240 align:middle line:84%
+And they provide a
+competitive alternative.
+
+00:33:40.240 --> 00:33:43.680 align:middle line:84%
+And in fact, charter schools
+have been shown by my colleagues
+
+00:33:43.680 --> 00:33:46.170 align:middle line:84%
+here at MIT who've done the
+leading research in the world
+
+00:33:46.170 --> 00:33:48.660 align:middle line:84%
+to be generally a very
+effective alternative
+
+00:33:48.660 --> 00:33:51.510 align:middle line:84%
+to private-- to public schools,
+that students who go to charter
+
+00:33:51.510 --> 00:33:54.810 align:middle line:84%
+school, when you put in a
+charter school, students
+
+00:33:54.810 --> 00:33:56.400 align:middle line:90%
+do better.
+
+00:33:56.400 --> 00:34:00.600 align:middle line:84%
+The competition is working
+in the context of education
+
+00:34:00.600 --> 00:34:02.940 align:middle line:84%
+by having these
+educational alternatives.
+
+00:34:02.940 --> 00:34:06.000 align:middle line:84%
+So here's a case, and
+in particular, let
+
+00:34:06.000 --> 00:34:08.232 align:middle line:84%
+me say in particular, for
+disadvantaged students,
+
+00:34:08.232 --> 00:34:10.440 align:middle line:84%
+the group that benefits the
+most from charter schools
+
+00:34:10.440 --> 00:34:12.550 align:middle line:84%
+are minorities and
+low-income students.
+
+00:34:12.550 --> 00:34:14.872 align:middle line:84%
+They benefit the most from
+having this alternative.
+
+00:34:14.872 --> 00:34:16.830 align:middle line:84%
+So here's an example of
+another way governments
+
+00:34:16.830 --> 00:34:19.889 align:middle line:84%
+can try to deal
+with market power is
+
+00:34:19.889 --> 00:34:23.630 align:middle line:90%
+by introducing alternatives.
+
+00:34:23.630 --> 00:34:26.510 align:middle line:84%
+So the bottom line
+is governments have--
+
+00:34:26.510 --> 00:34:31.920 align:middle line:84%
+the bottom line is
+monopolies exist, OK?
+
+00:34:31.920 --> 00:34:34.860 align:middle line:84%
+The fact that they exist creates
+deadweight loss in the market.
+
+00:34:34.860 --> 00:34:36.889 align:middle line:84%
+In fact, it's good
+that they exist
+
+00:34:36.889 --> 00:34:38.850 align:middle line:84%
+in many cases like
+pharmaceuticals.
+
+00:34:38.850 --> 00:34:40.520 align:middle line:90%
+We want patents.
+
+00:34:40.520 --> 00:34:44.510 align:middle line:84%
+But at the same time, we want
+to figure out the optimal way
+
+00:34:44.510 --> 00:34:49.940 align:middle line:84%
+to deliver innovation but
+minimize the loss to consumers.
+
+00:34:49.940 --> 00:34:53.960 align:middle line:84%
+Government regulation
+is one way to do that.
+
+00:34:53.960 --> 00:34:58.970 align:middle line:84%
+Another way is by increasing
+competition in the market.
+
+00:34:58.970 --> 00:34:59.630 align:middle line:90%
+OK.
+
+00:34:59.630 --> 00:35:00.745 align:middle line:90%
+Questions about that?
+
+00:35:00.745 --> 00:35:03.590 align:middle line:90%
+
+
+00:35:03.590 --> 00:35:06.570 align:middle line:84%
+OK, let's come to the third
+point I want to talk about,
+
+00:35:06.570 --> 00:35:10.280 align:middle line:84%
+which is an important
+concept that
+
+00:35:10.280 --> 00:35:13.397 align:middle line:84%
+starts to lead us towards a
+more subtle way of thinking
+
+00:35:13.397 --> 00:35:13.980 align:middle line:90%
+about markets.
+
+00:35:13.980 --> 00:35:15.510 align:middle line:84%
+We've thought
+about two extremes.
+
+00:35:15.510 --> 00:35:18.395 align:middle line:84%
+We've thought about perfect
+competition and monopoly.
+
+00:35:18.395 --> 00:35:21.020 align:middle line:84%
+Starting next time, we're going
+to start talking more generally
+
+00:35:21.020 --> 00:35:22.980 align:middle line:84%
+about oligopoly and
+in-between cases.
+
+00:35:22.980 --> 00:35:24.950 align:middle line:84%
+One bridge to that
+is the notion of what
+
+00:35:24.950 --> 00:35:26.443 align:middle line:90%
+we call contestable markets.
+
+00:35:26.443 --> 00:35:33.290 align:middle line:90%
+
+
+00:35:33.290 --> 00:35:37.040 align:middle line:90%
+Contestable markets.
+
+00:35:37.040 --> 00:35:41.240 align:middle line:84%
+A contestable market is one
+where there is a monopoly
+
+00:35:41.240 --> 00:35:44.540 align:middle line:90%
+advantage, but it's not so big.
+
+00:35:44.540 --> 00:35:48.830 align:middle line:84%
+It's like a natural monopoly,
+but with an actual partisan
+
+00:35:48.830 --> 00:35:51.900 align:middle line:84%
+so large where there's
+some fixed costs.
+
+00:35:51.900 --> 00:35:55.340 align:middle line:84%
+They're pretty big,
+but they're not so big
+
+00:35:55.340 --> 00:35:58.640 align:middle line:84%
+that someone couldn't
+enter at some point.
+
+00:35:58.640 --> 00:36:02.360 align:middle line:84%
+The idea here is there
+will be a monopoly,
+
+00:36:02.360 --> 00:36:05.240 align:middle line:84%
+but it won't make
+that much money.
+
+00:36:05.240 --> 00:36:07.530 align:middle line:84%
+The idea is there'll
+be a monopoly,
+
+00:36:07.530 --> 00:36:09.930 align:middle line:84%
+but if it tries to
+set price too high,
+
+00:36:09.930 --> 00:36:13.190 align:middle line:84%
+then it will cover fixed
+costs and firms will enter.
+
+00:36:13.190 --> 00:36:17.330 align:middle line:84%
+So monopolies are in
+a contestable market.
+
+00:36:17.330 --> 00:36:20.250 align:middle line:84%
+Monopolies have
+barriers to entry,
+
+00:36:20.250 --> 00:36:24.590 align:middle line:84%
+but they're not so big that
+they can go nuts and charge
+
+00:36:24.590 --> 00:36:27.110 align:middle line:90%
+full monopoly prices.
+
+00:36:27.110 --> 00:36:33.680 align:middle line:84%
+And the most famous example of
+this was in the era of airlines.
+
+00:36:33.680 --> 00:36:39.080 align:middle line:84%
+When I was a kid, airlines
+were a regulated monopoly.
+
+00:36:39.080 --> 00:36:41.790 align:middle line:84%
+If you wanted to
+fly from A to B,
+
+00:36:41.790 --> 00:36:43.830 align:middle line:84%
+you had to apply
+to the government.
+
+00:36:43.830 --> 00:36:45.710 align:middle line:84%
+They gave you permission
+to fly from A to B,
+
+00:36:45.710 --> 00:36:48.650 align:middle line:84%
+and they regulated the
+price you could charge.
+
+00:36:48.650 --> 00:36:56.660 align:middle line:84%
+And in that world,
+basically, the view
+
+00:36:56.660 --> 00:36:59.690 align:middle line:84%
+was governments didn't
+do a very good job,
+
+00:36:59.690 --> 00:37:01.560 align:middle line:84%
+and airlines made
+a lot of money.
+
+00:37:01.560 --> 00:37:04.270 align:middle line:84%
+The view was governments--
+because remember, the airlines
+
+00:37:04.270 --> 00:37:06.770 align:middle line:84%
+lie about their marginal costs,
+and the view was governments
+
+00:37:06.770 --> 00:37:08.540 align:middle line:84%
+were in their pocket,
+and the government
+
+00:37:08.540 --> 00:37:09.540 align:middle line:90%
+was setting prices too high.
+
+00:37:09.540 --> 00:37:11.165 align:middle line:84%
+And airlines are
+making a lot of money.
+
+00:37:11.165 --> 00:37:13.260 align:middle line:84%
+And economists
+said, you know what?
+
+00:37:13.260 --> 00:37:15.480 align:middle line:84%
+You don't have to
+regulate this industry.
+
+00:37:15.480 --> 00:37:17.430 align:middle line:84%
+Yeah, it's a natural
+monopoly, but it's also
+
+00:37:17.430 --> 00:37:19.110 align:middle line:90%
+very contestable market.
+
+00:37:19.110 --> 00:37:22.410 align:middle line:84%
+The fixed cost barriers
+aren't that huge
+
+00:37:22.410 --> 00:37:24.588 align:middle line:84%
+because there's lots
+of planes for sale.
+
+00:37:24.588 --> 00:37:26.130 align:middle line:84%
+Planes that are a
+couple of years old
+
+00:37:26.130 --> 00:37:29.800 align:middle line:84%
+still work really well, and
+other airlines can buy them.
+
+00:37:29.800 --> 00:37:32.830 align:middle line:84%
+This is actually not that
+hard an industry to enter.
+
+00:37:32.830 --> 00:37:33.640 align:middle line:90%
+I mean, it's hard.
+
+00:37:33.640 --> 00:37:38.160 align:middle line:84%
+I can't enter it, but it takes
+tens of millions, not billions
+
+00:37:38.160 --> 00:37:39.930 align:middle line:90%
+to get into this industry.
+
+00:37:39.930 --> 00:37:43.410 align:middle line:84%
+So actually, if we
+get rid of regulation,
+
+00:37:43.410 --> 00:37:46.760 align:middle line:84%
+we can actually do better
+than if we keep regulation.
+
+00:37:46.760 --> 00:37:48.510 align:middle line:84%
+You're in a case where
+essentially, you're
+
+00:37:48.510 --> 00:37:52.770 align:middle line:84%
+setting the price so high that
+if you just let competition
+
+00:37:52.770 --> 00:37:53.920 align:middle line:90%
+work, it will do better.
+
+00:37:53.920 --> 00:37:56.820 align:middle line:84%
+And economists
+actually won the day.
+
+00:37:56.820 --> 00:37:59.250 align:middle line:84%
+Economists convinced
+the government
+
+00:37:59.250 --> 00:38:02.640 align:middle line:84%
+to deregulate the
+airline industry.
+
+00:38:02.640 --> 00:38:04.230 align:middle line:90%
+So what happened?
+
+00:38:04.230 --> 00:38:09.670 align:middle line:84%
+Three things-- first,
+prices fell enormously.
+
+00:38:09.670 --> 00:38:11.230 align:middle line:90%
+Economists were right.
+
+00:38:11.230 --> 00:38:13.620 align:middle line:90%
+Prices fell by about a third.
+
+00:38:13.620 --> 00:38:17.910 align:middle line:84%
+The unregulated prices were
+about 2/3 of what the regulated
+
+00:38:17.910 --> 00:38:21.150 align:middle line:84%
+prices were because
+economists were right.
+
+00:38:21.150 --> 00:38:22.900 align:middle line:84%
+The government had set
+the price too high.
+
+00:38:22.900 --> 00:38:26.860 align:middle line:84%
+An example is that when I
+was at MIT in the 1980s,
+
+00:38:26.860 --> 00:38:30.600 align:middle line:84%
+I would fly home to Newark
+on People's Express.
+
+00:38:30.600 --> 00:38:33.250 align:middle line:84%
+People's Express, which sounds
+like a Communist organization,
+
+00:38:33.250 --> 00:38:34.950 align:middle line:84%
+was this new airline
+that was introduced
+
+00:38:34.950 --> 00:38:36.200 align:middle line:90%
+in the new deregulated market.
+
+00:38:36.200 --> 00:38:39.550 align:middle line:84%
+In 1984, the market had only
+been deregulated about a decade.
+
+00:38:39.550 --> 00:38:42.480 align:middle line:84%
+So this new airline, and
+I would fly from Boston
+
+00:38:42.480 --> 00:38:44.440 align:middle line:90%
+to Newark for $19.99--
+
+00:38:44.440 --> 00:38:46.980 align:middle line:90%
+$19.99.
+
+00:38:46.980 --> 00:38:47.850 align:middle line:90%
+OK?
+
+00:38:47.850 --> 00:38:49.750 align:middle line:84%
+I mean, now it's a
+few hundred dollars.
+
+00:38:49.750 --> 00:38:53.130 align:middle line:84%
+And it was before that airline,
+also a couple hundred bucks.
+
+00:38:53.130 --> 00:38:55.310 align:middle line:84%
+Literally didn't
+even reserve a spot.
+
+00:38:55.310 --> 00:38:57.060 align:middle line:84%
+You just literally
+showed up and lined up.
+
+00:38:57.060 --> 00:38:58.950 align:middle line:84%
+When the plane was
+full, they took off.
+
+00:38:58.950 --> 00:38:59.795 align:middle line:90%
+I don't know.
+
+00:38:59.795 --> 00:39:02.170 align:middle line:84%
+They came through with a cart,
+and you paid on the plane.
+
+00:39:02.170 --> 00:39:04.240 align:middle line:84%
+I don't know, if you didn't have
+money, did they throw you off?
+
+00:39:04.240 --> 00:39:05.050 align:middle line:90%
+I don't know.
+
+00:39:05.050 --> 00:39:09.970 align:middle line:84%
+But literally, it
+was so cheap to fly.
+
+00:39:09.970 --> 00:39:14.190 align:middle line:84%
+Prices came way down from
+what they used to be.
+
+00:39:14.190 --> 00:39:19.560 align:middle line:84%
+The second is the number
+of routes that were flown
+
+00:39:19.560 --> 00:39:24.150 align:middle line:84%
+went way up because it turns
+out there were lots of routes
+
+00:39:24.150 --> 00:39:25.330 align:middle line:90%
+that were profitable to fly.
+
+00:39:25.330 --> 00:39:27.375 align:middle line:84%
+The government
+wouldn't let happen.
+
+00:39:27.375 --> 00:39:28.750 align:middle line:84%
+It turned out
+airlines say, well,
+
+00:39:28.750 --> 00:39:30.190 align:middle line:84%
+look, if you let me
+charge what I want,
+
+00:39:30.190 --> 00:39:32.400 align:middle line:84%
+I can figure out a way to
+make this route profitable.
+
+00:39:32.400 --> 00:39:34.710 align:middle line:84%
+So there's a huge
+increase in access,
+
+00:39:34.710 --> 00:39:40.800 align:middle line:84%
+huge increase in where planes
+went at a much lower price.
+
+00:39:40.800 --> 00:39:47.550 align:middle line:84%
+Third effect-- service
+quality tanked.
+
+00:39:47.550 --> 00:39:49.420 align:middle line:90%
+Flying used to be fun.
+
+00:39:49.420 --> 00:39:52.030 align:middle line:84%
+When I was a kid,
+everything was free.
+
+00:39:52.030 --> 00:39:55.990 align:middle line:84%
+You got in the plane, free food,
+free booze, real silverware,
+
+00:39:55.990 --> 00:40:00.310 align:middle line:84%
+huge legroom, no charge
+for anything, free bags.
+
+00:40:00.310 --> 00:40:02.880 align:middle line:84%
+Any of you watch
+Mad Men and watch
+
+00:40:02.880 --> 00:40:04.990 align:middle line:84%
+Don Draper fly, that's
+what it was like.
+
+00:40:04.990 --> 00:40:07.615 align:middle line:84%
+He's not even necessarily flying
+business class in those shows.
+
+00:40:07.615 --> 00:40:08.370 align:middle line:90%
+It was awesome.
+
+00:40:08.370 --> 00:40:09.610 align:middle line:90%
+Flying today sucks.
+
+00:40:09.610 --> 00:40:12.340 align:middle line:90%
+We all know that.
+
+00:40:12.340 --> 00:40:15.150 align:middle line:90%
+So why did that happen?
+
+00:40:15.150 --> 00:40:17.405 align:middle line:84%
+Why did quality
+deteriorate so much?
+
+00:40:17.405 --> 00:40:21.120 align:middle line:90%
+
+
+00:40:21.120 --> 00:40:23.880 align:middle line:84%
+When we deregulate airlines,
+why did quality fall so much?
+
+00:40:23.880 --> 00:40:24.380 align:middle line:90%
+Yeah?
+
+00:40:24.380 --> 00:40:25.830 align:middle line:84%
+AUDIENCE: That's really
+funny because we're
+
+00:40:25.830 --> 00:40:28.360 align:middle line:84%
+doing a project in another
+class about People's Express.
+
+00:40:28.360 --> 00:40:29.460 align:middle line:90%
+PROFESSOR: OK.
+
+00:40:29.460 --> 00:40:30.990 align:middle line:84%
+AUDIENCE: Long story
+short, in order
+
+00:40:30.990 --> 00:40:32.887 align:middle line:84%
+to have such good
+customer service,
+
+00:40:32.887 --> 00:40:34.720 align:middle line:84%
+you have to burn through
+a lot of employees.
+
+00:40:34.720 --> 00:40:36.970 align:middle line:84%
+And so your attrition rate
+is going to be really high.
+
+00:40:36.970 --> 00:40:38.820 align:middle line:84%
+And as a result, as
+soon as you start
+
+00:40:38.820 --> 00:40:43.920 align:middle line:84%
+getting market share
+for People's Express,
+
+00:40:43.920 --> 00:40:45.878 align:middle line:84%
+legacy airline carriers
+cut the prices.
+
+00:40:45.878 --> 00:40:48.420 align:middle line:84%
+PROFESSOR: Yeah, I mean, that's
+a little more detailed answer
+
+00:40:48.420 --> 00:40:49.300 align:middle line:90%
+than I wanted.
+
+00:40:49.300 --> 00:40:51.690 align:middle line:84%
+But basically,
+the bottom line is
+
+00:40:51.690 --> 00:40:56.760 align:middle line:84%
+when you are regulated
+on price, but you
+
+00:40:56.760 --> 00:41:00.810 align:middle line:84%
+have different planes flying the
+same route, how do they compete?
+
+00:41:00.810 --> 00:41:01.980 align:middle line:90%
+On quality, right?
+
+00:41:01.980 --> 00:41:04.660 align:middle line:84%
+In the markets we've
+discussed so far,
+
+00:41:04.660 --> 00:41:06.730 align:middle line:84%
+the only way firms can
+compete is on price.
+
+00:41:06.730 --> 00:41:09.610 align:middle line:84%
+But firms can compete, in
+reality, on multiple dimensions.
+
+00:41:09.610 --> 00:41:12.640 align:middle line:84%
+So in the old days, if United
+and America were both flying
+
+00:41:12.640 --> 00:41:16.298 align:middle line:84%
+to Chicago and they had
+to charge the same price,
+
+00:41:16.298 --> 00:41:17.590 align:middle line:90%
+how did they get your business?
+
+00:41:17.590 --> 00:41:19.840 align:middle line:90%
+By being a nicer experience.
+
+00:41:19.840 --> 00:41:21.825 align:middle line:84%
+Now suddenly, if they
+can compete on price,
+
+00:41:21.825 --> 00:41:24.200 align:middle line:84%
+they say, we're not going to
+be nicer experience anymore.
+
+00:41:24.200 --> 00:41:24.992 align:middle line:90%
+It's too expensive.
+
+00:41:24.992 --> 00:41:27.400 align:middle line:84%
+We're just going to
+charge a lower price.
+
+00:41:27.400 --> 00:41:30.610 align:middle line:84%
+Now you might say,
+well, gee, that sucks.
+
+00:41:30.610 --> 00:41:32.420 align:middle line:90%
+That's a terrible thing.
+
+00:41:32.420 --> 00:41:33.730 align:middle line:90%
+It's horrible airline quality.
+
+00:41:33.730 --> 00:41:35.630 align:middle line:84%
+Why would I tell
+you you're wrong?
+
+00:41:35.630 --> 00:41:38.450 align:middle line:84%
+Why would I tell you it's good
+that airline quality fell.
+
+00:41:38.450 --> 00:41:41.560 align:middle line:84%
+Why can't I say for sure we're
+better in a world with lower
+
+00:41:41.560 --> 00:41:45.098 align:middle line:84%
+prices and lower quality than we
+are in a world with higher price
+
+00:41:45.098 --> 00:41:45.890 align:middle line:90%
+and higher quality?
+
+00:41:45.890 --> 00:41:46.750 align:middle line:90%
+Yeah?
+
+00:41:46.750 --> 00:41:48.500 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+the deadweight loss.
+
+00:41:48.500 --> 00:41:51.130 align:middle line:84%
+PROFESSOR: Well,
+I don't know that
+
+00:41:51.130 --> 00:41:52.760 align:middle line:84%
+only because I drew
+a graph in prices.
+
+00:41:52.760 --> 00:41:54.970 align:middle line:84%
+I didn't draw a
+graph in quality.
+
+00:41:54.970 --> 00:41:57.880 align:middle line:84%
+I don't know that we got rid of
+the deadweight loss, for sure.
+
+00:41:57.880 --> 00:41:59.480 align:middle line:90%
+But I do know something else.
+
+00:41:59.480 --> 00:42:01.270 align:middle line:90%
+What do I know?
+
+00:42:01.270 --> 00:42:02.900 align:middle line:90%
+What fact is true?
+
+00:42:02.900 --> 00:42:03.520 align:middle line:90%
+Yeah?
+
+00:42:03.520 --> 00:42:04.532 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:42:04.532 --> 00:42:05.490 align:middle line:90%
+PROFESSOR: What's that?
+
+00:42:05.490 --> 00:42:07.240 align:middle line:90%
+AUDIENCE: It's more accessible.
+
+00:42:07.240 --> 00:42:08.110 align:middle line:84%
+PROFESSOR: Well,
+it's more accessible.
+
+00:42:08.110 --> 00:42:10.240 align:middle line:84%
+We're flying more routes,
+but they're shitty.
+
+00:42:10.240 --> 00:42:10.910 align:middle line:90%
+How do.
+
+00:42:10.910 --> 00:42:14.540 align:middle line:84%
+I know people wouldn't
+rather do something else?
+
+00:42:14.540 --> 00:42:15.490 align:middle line:90%
+Yeah?
+
+00:42:15.490 --> 00:42:17.840 align:middle line:84%
+AUDIENCE: You can still pay
+for a better experience.
+
+00:42:17.840 --> 00:42:20.293 align:middle line:84%
+So the fact that people are
+buying a cheaper ticket.
+
+00:42:20.293 --> 00:42:20.960 align:middle line:90%
+PROFESSOR: Yeah.
+
+00:42:20.960 --> 00:42:23.990 align:middle line:84%
+Because we haven't ruled out
+high quality, high prices.
+
+00:42:23.990 --> 00:42:25.600 align:middle line:90%
+Just no one wants it.
+
+00:42:25.600 --> 00:42:26.210 align:middle line:90%
+OK?
+
+00:42:26.210 --> 00:42:28.868 align:middle line:84%
+So people who bitch about
+oh, flying is terrible.
+
+00:42:28.868 --> 00:42:31.160 align:middle line:84%
+They don't bitch about the
+fact that it's really cheap.
+
+00:42:31.160 --> 00:42:33.350 align:middle line:84%
+And if you don't like
+that, fly business class.
+
+00:42:33.350 --> 00:42:34.720 align:middle line:84%
+Or if you don't like
+that, get together
+
+00:42:34.720 --> 00:42:36.928 align:middle line:84%
+and form an airline that
+gives the old, high quality,
+
+00:42:36.928 --> 00:42:37.580 align:middle line:90%
+high prices.
+
+00:42:37.580 --> 00:42:39.860 align:middle line:84%
+JetBlue sort of
+tried to do this.
+
+00:42:39.860 --> 00:42:41.680 align:middle line:84%
+JetBlue was kind of
+a better experience.
+
+00:42:41.680 --> 00:42:44.030 align:middle line:84%
+Now, they've deteriorated back
+towards what other airlines are.
+
+00:42:44.030 --> 00:42:46.613 align:middle line:84%
+When JetBlue started, you got
+all these free snacks and stuff,
+
+00:42:46.613 --> 00:42:48.560 align:middle line:90%
+which no one was doing.
+
+00:42:48.560 --> 00:42:50.780 align:middle line:84%
+They were trying to
+do that a little bit.
+
+00:42:50.780 --> 00:42:53.810 align:middle line:84%
+But the bottom line is, if
+you want to tell me, gee,
+
+00:42:53.810 --> 00:42:55.700 align:middle line:84%
+the old world was
+better, I tell you, fine.
+
+00:42:55.700 --> 00:42:56.540 align:middle line:90%
+Go back to the old world.
+
+00:42:56.540 --> 00:42:57.957 align:middle line:84%
+If it was better,
+it should exist.
+
+00:42:57.957 --> 00:42:58.883 align:middle line:90%
+It doesn't.
+
+00:42:58.883 --> 00:43:00.550 align:middle line:84%
+Because while people
+don't want-- people
+
+00:43:00.550 --> 00:43:02.860 align:middle line:84%
+may bitch about flying
+now, they aren't
+
+00:43:02.860 --> 00:43:04.100 align:middle line:90%
+bitching about the prices.
+
+00:43:04.100 --> 00:43:05.650 align:middle line:90%
+And we're happier.
+
+00:43:05.650 --> 00:43:07.570 align:middle line:84%
+And this is the key
+concept, once again,
+
+00:43:07.570 --> 00:43:09.110 align:middle line:90%
+of revealed preference.
+
+00:43:09.110 --> 00:43:13.060 align:middle line:84%
+This is how economists
+test welfare conclusions.
+
+00:43:13.060 --> 00:43:15.070 align:middle line:90%
+We use revealed preference.
+
+00:43:15.070 --> 00:43:18.880 align:middle line:84%
+We've revealed that we'd rather
+have low quality at low prices
+
+00:43:18.880 --> 00:43:20.750 align:middle line:84%
+because it's rewarded
+in the market.
+
+00:43:20.750 --> 00:43:23.840 align:middle line:84%
+New, low-cost airlines that
+suck enter all the time,
+
+00:43:23.840 --> 00:43:26.830 align:middle line:90%
+but high-end airlines don't.
+
+00:43:26.830 --> 00:43:28.513 align:middle line:84%
+So we want low
+quality at low prices.
+
+00:43:28.513 --> 00:43:30.680 align:middle line:84%
+And we'd all rather have
+high quality at low prices,
+
+00:43:30.680 --> 00:43:32.260 align:middle line:90%
+but that's not an option.
+
+00:43:32.260 --> 00:43:33.790 align:middle line:90%
+OK?
+
+00:43:33.790 --> 00:43:35.360 align:middle line:84%
+That's the third
+thing that happened.
+
+00:43:35.360 --> 00:43:37.490 align:middle line:84%
+The fourth thing that happened--
+actually, five things happened.
+
+00:43:37.490 --> 00:43:39.130 align:middle line:84%
+The fourth thing
+that happened is
+
+00:43:39.130 --> 00:43:42.760 align:middle line:84%
+that safety, the other thing
+you'd be concerned about
+
+00:43:42.760 --> 00:43:45.670 align:middle line:84%
+is, well, gee, now there's
+no incentive to be safe.
+
+00:43:45.670 --> 00:43:49.900 align:middle line:84%
+But in fact, it turns
+out safety didn't change.
+
+00:43:49.900 --> 00:43:51.760 align:middle line:84%
+It turns out there's
+still enough incentive
+
+00:43:51.760 --> 00:43:54.400 align:middle line:84%
+to be safe, that it wasn't
+like, the regulation
+
+00:43:54.400 --> 00:43:56.390 align:middle line:84%
+was actually making
+flying any safer.
+
+00:43:56.390 --> 00:43:57.787 align:middle line:90%
+Flying is unbelievably safe.
+
+00:43:57.787 --> 00:43:58.370 align:middle line:90%
+It always was.
+
+00:43:58.370 --> 00:44:00.340 align:middle line:90%
+It always is.
+
+00:44:00.340 --> 00:44:02.600 align:middle line:90%
+So this is all great news.
+
+00:44:02.600 --> 00:44:04.360 align:middle line:90%
+Economists for the win.
+
+00:44:04.360 --> 00:44:08.650 align:middle line:84%
+Except, economists
+got one thing wrong.
+
+00:44:08.650 --> 00:44:12.280 align:middle line:84%
+We got one thing wrong,
+which we missed the fact
+
+00:44:12.280 --> 00:44:15.640 align:middle line:84%
+that while there's not huge
+barriers to entry in terms
+
+00:44:15.640 --> 00:44:18.700 align:middle line:84%
+of airplanes, there is
+huge barriers to entry
+
+00:44:18.700 --> 00:44:20.530 align:middle line:90%
+in terms of what?
+
+00:44:20.530 --> 00:44:22.100 align:middle line:90%
+What's the barrier to entry?
+
+00:44:22.100 --> 00:44:23.230 align:middle line:90%
+Yeah?
+
+00:44:23.230 --> 00:44:25.120 align:middle line:90%
+Airport slots.
+
+00:44:25.120 --> 00:44:26.950 align:middle line:90%
+Those are fixed.
+
+00:44:26.950 --> 00:44:30.520 align:middle line:84%
+And that it's incredibly
+hard to expand an airport.
+
+00:44:30.520 --> 00:44:33.170 align:middle line:84%
+Logan Airport, until
+about 12 years ago,
+
+00:44:33.170 --> 00:44:34.910 align:middle line:90%
+had one runway at night--
+
+00:44:34.910 --> 00:44:36.920 align:middle line:90%
+one runway in Boston at night.
+
+00:44:36.920 --> 00:44:38.990 align:middle line:84%
+Think about that, for
+the city of Boston.
+
+00:44:38.990 --> 00:44:40.130 align:middle line:90%
+We expanded it to two.
+
+00:44:40.130 --> 00:44:44.030 align:middle line:84%
+It took 25 years to happen,
+to expand to two runways.
+
+00:44:44.030 --> 00:44:48.290 align:middle line:84%
+It is very hard to
+add new airport slots.
+
+00:44:48.290 --> 00:44:52.400 align:middle line:84%
+As a result, there is
+a truly fixed barrier,
+
+00:44:52.400 --> 00:44:54.020 align:middle line:90%
+which is airline slots.
+
+00:44:54.020 --> 00:44:57.260 align:middle line:84%
+And as a result, competition did
+not go up as much as we thought.
+
+00:44:57.260 --> 00:45:00.340 align:middle line:84%
+Take Minnesota, where
+I had to fly for years
+
+00:45:00.340 --> 00:45:02.860 align:middle line:90%
+to visit my wife's family.
+
+00:45:02.860 --> 00:45:05.710 align:middle line:84%
+Minnesota was served
+almost as a monopoly
+
+00:45:05.710 --> 00:45:07.500 align:middle line:84%
+by what was called
+Northwest Airlines.
+
+00:45:07.500 --> 00:45:09.360 align:middle line:90%
+They're now part of Delta.
+
+00:45:09.360 --> 00:45:14.340 align:middle line:84%
+Now, why didn't the city of
+Minneapolis and Northwest
+
+00:45:14.340 --> 00:45:16.090 align:middle line:84%
+control all the
+slots at the airport?
+
+00:45:16.090 --> 00:45:18.620 align:middle line:84%
+Why did the city of Minneapolis
+say, hey, Northwest, we're
+
+00:45:18.620 --> 00:45:20.203 align:middle line:84%
+going to take away
+a few of your slots
+
+00:45:20.203 --> 00:45:22.140 align:middle line:84%
+and allow another
+airline to come in
+
+00:45:22.140 --> 00:45:23.950 align:middle line:90%
+and create some competition?
+
+00:45:23.950 --> 00:45:24.450 align:middle line:90%
+Why?
+
+00:45:24.450 --> 00:45:26.860 align:middle line:84%
+Because Northwest Airlines was
+headquartered in Minneapolis,
+
+00:45:26.860 --> 00:45:28.527 align:middle line:84%
+and they said, if you
+that, we'll leave,
+
+00:45:28.527 --> 00:45:30.510 align:middle line:84%
+and we'll take all
+our jobs with us.
+
+00:45:30.510 --> 00:45:34.830 align:middle line:84%
+And so essentially, the city
+of the city of Minneapolis
+
+00:45:34.830 --> 00:45:37.350 align:middle line:90%
+barely let any competition in.
+
+00:45:37.350 --> 00:45:42.160 align:middle line:84%
+As a result of this ability
+to monopolize slots,
+
+00:45:42.160 --> 00:45:44.130 align:middle line:84%
+airlines set up
+what we call the hub
+
+00:45:44.130 --> 00:45:50.127 align:middle line:84%
+and spoke system, which is, if
+you want to fly from A to B,
+
+00:45:50.127 --> 00:45:52.710 align:middle line:84%
+you got to, on the way, stop at
+C, which is their headquarters
+
+00:45:52.710 --> 00:45:54.600 align:middle line:90%
+airport.
+
+00:45:54.600 --> 00:45:57.630 align:middle line:84%
+So airlines funneled all
+their traffic through airports
+
+00:45:57.630 --> 00:46:00.150 align:middle line:90%
+where they're monopolies.
+
+00:46:00.150 --> 00:46:03.250 align:middle line:84%
+And as a result, while there's
+much more competition--
+
+00:46:03.250 --> 00:46:05.160 align:middle line:90%
+prices did come down a third--
+
+00:46:05.160 --> 00:46:07.760 align:middle line:84%
+there's much less
+than we thought
+
+00:46:07.760 --> 00:46:11.930 align:middle line:84%
+there would be because we
+missed the fact that the airport
+
+00:46:11.930 --> 00:46:16.400 align:middle line:84%
+slots are truly fixed
+and aren't expanding.
+
+00:46:16.400 --> 00:46:20.370 align:middle line:84%
+So this is a great lesson
+in the power of economics.
+
+00:46:20.370 --> 00:46:23.960 align:middle line:84%
+But even creative economists, a
+lot of us can't see the future.
+
+00:46:23.960 --> 00:46:26.450 align:middle line:84%
+Industry is incredibly
+creative at maximizing
+
+00:46:26.450 --> 00:46:28.910 align:middle line:84%
+its profits, and that
+they will come up
+
+00:46:28.910 --> 00:46:32.270 align:middle line:84%
+with things to get around almost
+any well-meaning government
+
+00:46:32.270 --> 00:46:32.970 align:middle line:90%
+intervention.
+
+00:46:32.970 --> 00:46:33.800 align:middle line:84%
+Doesn't mean government
+interventions
+
+00:46:33.800 --> 00:46:34.980 align:middle line:90%
+aren't a good thing to do.
+
+00:46:34.980 --> 00:46:36.360 align:middle line:84%
+It doesn't mean
+we can't do more,
+
+00:46:36.360 --> 00:46:38.640 align:middle line:84%
+but it does mean we
+have to consider,
+
+00:46:38.640 --> 00:46:41.300 align:middle line:84%
+we think about projecting
+the effects of government
+
+00:46:41.300 --> 00:46:44.300 align:middle line:84%
+interventions, how
+industry will respond
+
+00:46:44.300 --> 00:46:45.542 align:middle line:90%
+what we call the dynamics.
+
+00:46:45.542 --> 00:46:48.000 align:middle line:84%
+We can't just say this is the
+way the industry works today,
+
+00:46:48.000 --> 00:46:49.410 align:middle line:90%
+so it'll always work that way.
+
+00:46:49.410 --> 00:46:51.930 align:middle line:84%
+We have to consider, well,
+what are the other angles?
+
+00:46:51.930 --> 00:46:53.010 align:middle line:84%
+How is the industry
+going to respond?
+
+00:46:53.010 --> 00:46:54.635 align:middle line:84%
+And that's, once
+again, a big challenge
+
+00:46:54.635 --> 00:46:57.200 align:middle line:84%
+for government policymakers
+is envisioning the world
+
+00:46:57.200 --> 00:47:00.330 align:middle line:84%
+as it might be under your
+regulatory environment,
+
+00:47:00.330 --> 00:47:02.410 align:middle line:90%
+not as it is today.
+
+00:47:02.410 --> 00:47:06.000 align:middle line:90%

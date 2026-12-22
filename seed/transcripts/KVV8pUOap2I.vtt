@@ -1,0 +1,3809 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.430 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.430 --> 00:00:04.374 align:middle line:90%
+[RUSTLING]
+
+00:00:04.374 --> 00:00:06.318 align:middle line:90%
+[CLICKING]
+
+00:00:06.318 --> 00:00:10.103 align:middle line:90%
+
+
+00:00:10.103 --> 00:00:12.270 align:middle line:84%
+PROFESSOR: Today we're going
+to turn to a new topic.
+
+00:00:12.270 --> 00:00:14.790 align:middle line:84%
+Remember, we're in the topics
+part of the course now.
+
+00:00:14.790 --> 00:00:17.270 align:middle line:84%
+We talked about factor
+markets and things
+
+00:00:17.270 --> 00:00:20.330 align:middle line:84%
+like investing decisions and
+interest rates and things
+
+00:00:20.330 --> 00:00:21.150 align:middle line:90%
+like that.
+
+00:00:21.150 --> 00:00:23.780 align:middle line:84%
+Now we're going to come to a
+new part of the course, which
+
+00:00:23.780 --> 00:00:25.710 align:middle line:84%
+is to talk about
+international trade.
+
+00:00:25.710 --> 00:00:28.760 align:middle line:84%
+International trade is
+one of the central issues
+
+00:00:28.760 --> 00:00:30.210 align:middle line:90%
+in all of economics.
+
+00:00:30.210 --> 00:00:32.080 align:middle line:84%
+As with every topic we
+cover in this course,
+
+00:00:32.080 --> 00:00:33.330 align:middle line:90%
+we won't do it enough justice.
+
+00:00:33.330 --> 00:00:34.740 align:middle line:90%
+We'll just do two lectures.
+
+00:00:34.740 --> 00:00:36.550 align:middle line:84%
+But if you find
+it interesting, we
+
+00:00:36.550 --> 00:00:39.050 align:middle line:84%
+have an entire course
+called 1454, which is
+
+00:00:39.050 --> 00:00:40.590 align:middle line:90%
+all about international trade.
+
+00:00:40.590 --> 00:00:42.350 align:middle line:84%
+So just give you
+a taste of how we
+
+00:00:42.350 --> 00:00:45.470 align:middle line:84%
+can apply the tools of
+basic microeconomics
+
+00:00:45.470 --> 00:00:48.420 align:middle line:84%
+to important questions,
+one of which is trade.
+
+00:00:48.420 --> 00:00:50.040 align:middle line:84%
+Now, here's a
+question for you all.
+
+00:00:50.040 --> 00:00:53.660 align:middle line:84%
+How many of you have
+ever given or received
+
+00:00:53.660 --> 00:00:57.320 align:middle line:90%
+roses on Valentine's day?
+
+00:00:57.320 --> 00:01:01.130 align:middle line:84%
+The unromantic MIT crowd--
+it never fails to amaze me.
+
+00:01:01.130 --> 00:01:08.080 align:middle line:84%
+OK, well, turns out, Valentine's
+Day is uniquely badly positioned
+
+00:01:08.080 --> 00:01:11.630 align:middle line:84%
+for the US because
+it's in February,
+
+00:01:11.630 --> 00:01:14.140 align:middle line:84%
+and that's a hard
+time to grow roses.
+
+00:01:14.140 --> 00:01:17.560 align:middle line:84%
+So for years, what we did,
+if you wanted to give roses
+
+00:01:17.560 --> 00:01:22.780 align:middle line:84%
+in February, you had to
+buy them from hothouses
+
+00:01:22.780 --> 00:01:25.180 align:middle line:84%
+that were specially set up
+to grow roses so you had
+
+00:01:25.180 --> 00:01:26.470 align:middle line:90%
+them available in the winter.
+
+00:01:26.470 --> 00:01:29.440 align:middle line:84%
+To deal with this inefficiency
+of a flower-based holiday
+
+00:01:29.440 --> 00:01:32.560 align:middle line:84%
+being in February,
+we had to have
+
+00:01:32.560 --> 00:01:34.940 align:middle line:90%
+special production of roses.
+
+00:01:34.940 --> 00:01:38.170 align:middle line:84%
+Well, that changed
+because it turns out
+
+00:01:38.170 --> 00:01:40.600 align:middle line:84%
+that the perfect place in
+the world to grow roses
+
+00:01:40.600 --> 00:01:43.835 align:middle line:84%
+is right around Colombia and
+Ecuador in South America.
+
+00:01:43.835 --> 00:01:44.960 align:middle line:90%
+They're perfectly tempered.
+
+00:01:44.960 --> 00:01:45.918 align:middle line:90%
+They're on the equator.
+
+00:01:45.918 --> 00:01:49.090 align:middle line:84%
+You can always grow roses
+there very cost-effectively.
+
+00:01:49.090 --> 00:01:53.300 align:middle line:84%
+Indeed, when I visited Colombia
+and was driving around,
+
+00:01:53.300 --> 00:01:55.430 align:middle line:84%
+there are these
+enormous rose farms.
+
+00:01:55.430 --> 00:01:56.690 align:middle line:90%
+I got to stop at one.
+
+00:01:56.690 --> 00:01:59.460 align:middle line:84%
+They have 15--
+literally, this rose
+
+00:01:59.460 --> 00:02:02.490 align:middle line:84%
+farm we stopped at
+shipped out thousands
+
+00:02:02.490 --> 00:02:05.560 align:middle line:84%
+of roses every single day
+to all over the world.
+
+00:02:05.560 --> 00:02:08.110 align:middle line:84%
+They even had different sections
+for different countries.
+
+00:02:08.110 --> 00:02:10.060 align:middle line:84%
+So in Russia, they like
+long-stemmed roses.
+
+00:02:10.060 --> 00:02:12.190 align:middle line:84%
+They had a Russian section
+with long-stemmed roses.
+
+00:02:12.190 --> 00:02:14.398 align:middle line:84%
+They had a US section with
+the kind of roses we like.
+
+00:02:14.398 --> 00:02:15.750 align:middle line:90%
+It was an incredible production.
+
+00:02:15.750 --> 00:02:19.830 align:middle line:84%
+And it's easy because
+it's warm there all year.
+
+00:02:19.830 --> 00:02:24.240 align:middle line:84%
+So the question is, is
+that a good thing or not?
+
+00:02:24.240 --> 00:02:26.118 align:middle line:84%
+On the one hand,
+we get cheap roses,
+
+00:02:26.118 --> 00:02:27.910 align:middle line:84%
+and if you all were a
+little more romantic,
+
+00:02:27.910 --> 00:02:28.997 align:middle line:90%
+you might value that.
+
+00:02:28.997 --> 00:02:31.330 align:middle line:84%
+You might value having cheaper
+roses that you could buy.
+
+00:02:31.330 --> 00:02:32.830 align:middle line:84%
+Or maybe you would
+be more romantic.
+
+00:02:32.830 --> 00:02:35.190 align:middle line:84%
+Maybe you're just romantic
+but fiscally prudent.
+
+00:02:35.190 --> 00:02:38.100 align:middle line:84%
+With cheaper roses, maybe
+you can give more roses
+
+00:02:38.100 --> 00:02:39.280 align:middle line:90%
+to your loved ones.
+
+00:02:39.280 --> 00:02:43.050 align:middle line:84%
+On the other hand, all the guys
+who had jobs producing roses
+
+00:02:43.050 --> 00:02:44.440 align:middle line:90%
+have lost their jobs.
+
+00:02:44.440 --> 00:02:46.530 align:middle line:84%
+There were presumably
+hundreds if not thousands
+
+00:02:46.530 --> 00:02:49.210 align:middle line:84%
+of people involved in growing
+these roses in the US.
+
+00:02:49.210 --> 00:02:52.230 align:middle line:84%
+They're now out of work because
+we get them from Colombia.
+
+00:02:52.230 --> 00:02:56.830 align:middle line:84%
+This debate over the fact that
+consumers get goods cheaper,
+
+00:02:56.830 --> 00:02:59.090 align:middle line:84%
+but producers lose
+their jobs is the heart
+
+00:02:59.090 --> 00:03:03.120 align:middle line:84%
+of the debate over
+international trade.
+
+00:03:03.120 --> 00:03:04.820 align:middle line:84%
+This is a particularly
+important topic
+
+00:03:04.820 --> 00:03:07.430 align:middle line:84%
+right now because,
+traditionally,
+
+00:03:07.430 --> 00:03:08.935 align:middle line:84%
+the divide over
+international trade,
+
+00:03:08.935 --> 00:03:11.060 align:middle line:84%
+as I mentioned when I talked
+about voluntary export
+
+00:03:11.060 --> 00:03:14.550 align:middle line:84%
+restraints, was strictly
+broke down along party lines,
+
+00:03:14.550 --> 00:03:17.210 align:middle line:84%
+with Republicans
+favoring free trade
+
+00:03:17.210 --> 00:03:19.530 align:middle line:84%
+and Democrats
+opposing free trade.
+
+00:03:19.530 --> 00:03:22.650 align:middle line:84%
+That's reversed over the
+last several decades.
+
+00:03:22.650 --> 00:03:26.090 align:middle line:84%
+The largest free trade
+initiative of the last 50 years
+
+00:03:26.090 --> 00:03:29.520 align:middle line:84%
+was Bill Clinton's
+NAFTA, a Democrat's bill,
+
+00:03:29.520 --> 00:03:32.000 align:middle line:84%
+the North American Free Trade
+Agreement, which opened up
+
+00:03:32.000 --> 00:03:35.360 align:middle line:84%
+trade between the US, Mexico,
+and Canada in a very free basis.
+
+00:03:35.360 --> 00:03:37.040 align:middle line:84%
+And the biggest
+opponent of free trade
+
+00:03:37.040 --> 00:03:38.810 align:middle line:84%
+in the Oval Office
+in the last 50 years
+
+00:03:38.810 --> 00:03:45.140 align:middle line:84%
+was Donald Trump, who used tools
+of trade to go after China,
+
+00:03:45.140 --> 00:03:48.020 align:middle line:84%
+declare economic war of
+China, in particular.
+
+00:03:48.020 --> 00:03:50.450 align:middle line:84%
+Donald Trump imposed
+a tariff, which
+
+00:03:50.450 --> 00:03:54.920 align:middle line:84%
+is a tax on imported
+goods from China.
+
+00:03:54.920 --> 00:03:56.550 align:middle line:84%
+So, in fact, parties
+have reversed.
+
+00:03:56.550 --> 00:03:57.650 align:middle line:84%
+Now, it turns out
+basically now we're
+
+00:03:57.650 --> 00:03:59.340 align:middle line:84%
+in a situation where
+everybody's against free trade.
+
+00:03:59.340 --> 00:04:01.340 align:middle line:84%
+Indeed, President
+Biden has kept in a lot
+
+00:04:01.340 --> 00:04:05.430 align:middle line:84%
+of the Trump anti-trade
+practices that were in place.
+
+00:04:05.430 --> 00:04:09.275 align:middle line:84%
+Free trade is very
+unpopular right now.
+
+00:04:09.275 --> 00:04:11.480 align:middle line:84%
+Now, the extent
+to which countries
+
+00:04:11.480 --> 00:04:13.280 align:middle line:84%
+participate in
+international trade
+
+00:04:13.280 --> 00:04:15.570 align:middle line:90%
+is described by two quantities.
+
+00:04:15.570 --> 00:04:17.899 align:middle line:90%
+There's exports.
+
+00:04:17.899 --> 00:04:22.010 align:middle line:84%
+Those are goods
+produced domestically
+
+00:04:22.010 --> 00:04:24.500 align:middle line:90%
+but consumed abroad.
+
+00:04:24.500 --> 00:04:30.980 align:middle line:84%
+And there's imports, which
+are goods produced abroad
+
+00:04:30.980 --> 00:04:34.220 align:middle line:90%
+and consumed domestically.
+
+00:04:34.220 --> 00:04:36.830 align:middle line:84%
+So exports are
+goods that a country
+
+00:04:36.830 --> 00:04:38.460 align:middle line:90%
+sells to the rest of the world.
+
+00:04:38.460 --> 00:04:41.690 align:middle line:84%
+Imports are goods a country
+buys from the rest of the world.
+
+00:04:41.690 --> 00:04:46.970 align:middle line:84%
+Currently in the US, we
+have about $2 trillion
+
+00:04:46.970 --> 00:04:48.990 align:middle line:90%
+worth of exports.
+
+00:04:48.990 --> 00:04:51.740 align:middle line:84%
+We currently export about
+$2 trillion worth of goods,
+
+00:04:51.740 --> 00:04:54.740 align:middle line:84%
+and we import about
+$3.2 trillion.
+
+00:04:54.740 --> 00:04:57.760 align:middle line:90%
+So exports are $2 trillion.
+
+00:04:57.760 --> 00:05:00.940 align:middle line:90%
+Imports are $3.2 trillion.
+
+00:05:00.940 --> 00:05:06.890 align:middle line:84%
+The difference,
+imports minus exports,
+
+00:05:06.890 --> 00:05:09.730 align:middle line:90%
+we call the trade deficit.
+
+00:05:09.730 --> 00:05:14.980 align:middle line:84%
+So we have a $1.2
+trillion trade deficit.
+
+00:05:14.980 --> 00:05:21.400 align:middle line:84%
+That means we import about $1.2
+trillion more worth of goods
+
+00:05:21.400 --> 00:05:23.140 align:middle line:90%
+than we export.
+
+00:05:23.140 --> 00:05:25.990 align:middle line:84%
+This was a large focus
+of the Trump presidency
+
+00:05:25.990 --> 00:05:29.140 align:middle line:90%
+and of many politicians.
+
+00:05:29.140 --> 00:05:31.790 align:middle line:84%
+It was viewed as a
+sign of US weakness
+
+00:05:31.790 --> 00:05:34.930 align:middle line:84%
+that we have this giant trade
+deficit with other countries,
+
+00:05:34.930 --> 00:05:37.660 align:middle line:84%
+that we're exporting quite
+more than they we're importing.
+
+00:05:37.660 --> 00:05:41.650 align:middle line:84%
+But in fact, that intuition
+is completely wrong.
+
+00:05:41.650 --> 00:05:44.715 align:middle line:84%
+And to see why, let's start
+with a simple example.
+
+00:05:44.715 --> 00:05:47.515 align:middle line:90%
+
+
+00:05:47.515 --> 00:05:51.760 align:middle line:84%
+Suppose you and your best
+friend both love Pokémon.
+
+00:05:51.760 --> 00:05:53.890 align:middle line:84%
+And you love all
+the Pokémon equally.
+
+00:05:53.890 --> 00:05:55.600 align:middle line:90%
+You want to collect them all.
+
+00:05:55.600 --> 00:05:57.255 align:middle line:90%
+You got to catch them all.
+
+00:05:57.255 --> 00:05:58.630 align:middle line:84%
+You love all the
+Pokémon equally.
+
+00:05:58.630 --> 00:06:00.210 align:middle line:84%
+You love Pokémon, your
+friend loves Pokémon,
+
+00:06:00.210 --> 00:06:01.793 align:middle line:84%
+and you value them
+all pretty equally.
+
+00:06:01.793 --> 00:06:04.920 align:middle line:84%
+So let's say that you
+have two Pikachus,
+
+00:06:04.920 --> 00:06:06.545 align:middle line:84%
+and your friend has
+two Jigglypuffs.
+
+00:06:06.545 --> 00:06:07.920 align:middle line:84%
+And let's say you
+and your friend
+
+00:06:07.920 --> 00:06:09.420 align:middle line:84%
+think Pikachus and
+Jigglypuffs are pretty
+
+00:06:09.420 --> 00:06:10.503 align:middle line:90%
+much worth the same thing.
+
+00:06:10.503 --> 00:06:13.210 align:middle line:84%
+I'm not a Pokémon aficionado
+enough to know if that's true.
+
+00:06:13.210 --> 00:06:15.780 align:middle line:84%
+But let's say they're
+roughly worth the same thing.
+
+00:06:15.780 --> 00:06:17.682 align:middle line:84%
+So let's say you
+go to your friend
+
+00:06:17.682 --> 00:06:19.140 align:middle line:84%
+and say, look, I
+have two Pikachus.
+
+00:06:19.140 --> 00:06:20.620 align:middle line:90%
+You have two Jigglypuffs.
+
+00:06:20.620 --> 00:06:23.172 align:middle line:84%
+I'm going to trade you one
+Pikachu for one Jigglypuff.
+
+00:06:23.172 --> 00:06:24.880 align:middle line:84%
+And your friend says,
+yeah, that's great.
+
+00:06:24.880 --> 00:06:27.070 align:middle line:90%
+I'd love that deal.
+
+00:06:27.070 --> 00:06:28.680 align:middle line:90%
+I don't have any Pikachus.
+
+00:06:28.680 --> 00:06:30.870 align:middle line:84%
+So you make the
+trade, and you go
+
+00:06:30.870 --> 00:06:33.120 align:middle line:84%
+from two Pikachus
+and no Jigglypuffs
+
+00:06:33.120 --> 00:06:35.170 align:middle line:84%
+to one Pikachu and
+one Jigglypuff.
+
+00:06:35.170 --> 00:06:38.040 align:middle line:84%
+And your friend goes from two
+Jigglypuffs and no Pikachus
+
+00:06:38.040 --> 00:06:41.550 align:middle line:84%
+to one Jigglypuff
+and one Pikachu.
+
+00:06:41.550 --> 00:06:48.030 align:middle line:84%
+Now, what you've just done is
+created a Pikachu trade deficit.
+
+00:06:48.030 --> 00:06:49.180 align:middle line:90%
+Think about it.
+
+00:06:49.180 --> 00:06:53.220 align:middle line:90%
+You used to have two Pikachus.
+
+00:06:53.220 --> 00:06:54.433 align:middle line:90%
+I'm sorry.
+
+00:06:54.433 --> 00:06:56.600 align:middle line:84%
+You've just created-- I'm
+sorry-- a Jigglypuff trade
+
+00:06:56.600 --> 00:06:57.450 align:middle line:90%
+deficit.
+
+00:06:57.450 --> 00:07:01.190 align:middle line:84%
+You've just imported
+one Jigglypuff,
+
+00:07:01.190 --> 00:07:04.130 align:middle line:84%
+and you've exported
+zero Jigglypuffs,
+
+00:07:04.130 --> 00:07:08.300 align:middle line:84%
+so you've created a
+Jigglypuff trade deficit.
+
+00:07:08.300 --> 00:07:11.710 align:middle line:84%
+You could see presidents ranting
+about the Jigglypuff trade
+
+00:07:11.710 --> 00:07:12.210 align:middle line:90%
+deficit.
+
+00:07:12.210 --> 00:07:14.060 align:middle line:84%
+America will always be
+a second-class nation
+
+00:07:14.060 --> 00:07:16.310 align:middle line:84%
+as long as we have a
+Jigglypuff trade deficit.
+
+00:07:16.310 --> 00:07:18.840 align:middle line:84%
+You might say, well, that's
+silly, and you'd be right.
+
+00:07:18.840 --> 00:07:19.680 align:middle line:90%
+That is silly.
+
+00:07:19.680 --> 00:07:23.840 align:middle line:84%
+But it's no sillier than
+worrying about the general trade
+
+00:07:23.840 --> 00:07:25.010 align:middle line:90%
+deficit.
+
+00:07:25.010 --> 00:07:31.640 align:middle line:84%
+Indeed, let's just
+imagine we replaced
+
+00:07:31.640 --> 00:07:37.760 align:middle line:84%
+you with the United States,
+your friend with Colombia,
+
+00:07:37.760 --> 00:07:43.280 align:middle line:84%
+Pikachus with dollars, and
+Jigglypuffs with roses.
+
+00:07:43.280 --> 00:07:45.320 align:middle line:84%
+Then we just made
+the same trade.
+
+00:07:45.320 --> 00:07:49.670 align:middle line:84%
+We just sent them
+dollars to buy roses.
+
+00:07:49.670 --> 00:07:52.580 align:middle line:84%
+It made us better off
+because we wanted the roses.
+
+00:07:52.580 --> 00:07:55.720 align:middle line:84%
+It made Colombia better off
+because they want our dollars.
+
+00:07:55.720 --> 00:07:56.960 align:middle line:90%
+So who lost?
+
+00:07:56.960 --> 00:07:58.703 align:middle line:90%
+No one lost.
+
+00:07:58.703 --> 00:08:01.120 align:middle line:84%
+It was just a trade that made
+both sides better off, which
+
+00:08:01.120 --> 00:08:04.060 align:middle line:90%
+is what trading does.
+
+00:08:04.060 --> 00:08:07.000 align:middle line:84%
+We've created a
+deficit with Colombia,
+
+00:08:07.000 --> 00:08:09.880 align:middle line:84%
+but only because the deficit
+is measured in dollars, not
+
+00:08:09.880 --> 00:08:12.160 align:middle line:90%
+in welfare.
+
+00:08:12.160 --> 00:08:17.215 align:middle line:84%
+Yes, we have a trade deficit,
+but we also now have a surplus.
+
+00:08:17.215 --> 00:08:19.720 align:middle line:84%
+And just like we don't care
+about Jigglypuff deficits
+
+00:08:19.720 --> 00:08:22.090 align:middle line:84%
+versus Pikachu surpluses,
+we don't really
+
+00:08:22.090 --> 00:08:27.820 align:middle line:84%
+care about dollar deficits
+versus goods surpluses.
+
+00:08:27.820 --> 00:08:29.420 align:middle line:90%
+We're happy to make this trade.
+
+00:08:29.420 --> 00:08:34.419 align:middle line:84%
+And indeed, blocking this trade
+would lower social welfare
+
+00:08:34.419 --> 00:08:39.070 align:middle line:84%
+for the same reasons that
+blocking any trade where
+
+00:08:39.070 --> 00:08:42.490 align:middle line:84%
+the marginal benefits exceed
+the marginal cost lowers
+
+00:08:42.490 --> 00:08:44.260 align:middle line:90%
+social welfare.
+
+00:08:44.260 --> 00:08:46.220 align:middle line:84%
+That's the
+fundamental intuition,
+
+00:08:46.220 --> 00:08:49.080 align:middle line:84%
+one of the first fundamental
+law of welfare economics,
+
+00:08:49.080 --> 00:08:51.570 align:middle line:84%
+which is that basically
+any time there's
+
+00:08:51.570 --> 00:08:54.150 align:middle line:84%
+a trade where the
+marginal benefits exceed
+
+00:08:54.150 --> 00:08:57.010 align:middle line:84%
+the marginal costs, you should
+allow that trade to be made.
+
+00:08:57.010 --> 00:08:58.950 align:middle line:84%
+And if you don't,
+welfare is lower.
+
+00:08:58.950 --> 00:09:03.580 align:middle line:84%
+And that, in a nutshell, is why
+economists support free trade.
+
+00:09:03.580 --> 00:09:04.300 align:middle line:90%
+That's it.
+
+00:09:04.300 --> 00:09:06.630 align:middle line:84%
+And we'll go through the
+math and stuff like that
+
+00:09:06.630 --> 00:09:07.750 align:middle line:90%
+through this lecture.
+
+00:09:07.750 --> 00:09:11.160 align:middle line:84%
+But that's really the intuition
+is that economists support
+
+00:09:11.160 --> 00:09:15.180 align:middle line:84%
+free trade because if there's
+a trade that both parties want
+
+00:09:15.180 --> 00:09:19.870 align:middle line:84%
+to make, we should
+let it happen.
+
+00:09:19.870 --> 00:09:24.420 align:middle line:84%
+Now, of course, this is much
+more complicated in reality.
+
+00:09:24.420 --> 00:09:27.720 align:middle line:84%
+One complication arises
+because of the issue
+
+00:09:27.720 --> 00:09:30.810 align:middle line:84%
+we've just been discussing in
+the last few lectures, which
+
+00:09:30.810 --> 00:09:32.520 align:middle line:90%
+is market failures.
+
+00:09:32.520 --> 00:09:34.480 align:middle line:84%
+Trades only make both
+parties better off
+
+00:09:34.480 --> 00:09:36.313 align:middle line:84%
+if you're in a perfectly
+competitive market.
+
+00:09:36.313 --> 00:09:40.410 align:middle line:84%
+If not, they might not make
+both parties better off.
+
+00:09:40.410 --> 00:09:43.830 align:middle line:84%
+Another issue is that we
+might care differently
+
+00:09:43.830 --> 00:09:45.430 align:middle line:90%
+about winners and losers.
+
+00:09:45.430 --> 00:09:47.520 align:middle line:84%
+Remember, I've
+discussed in this class
+
+00:09:47.520 --> 00:09:50.670 align:middle line:84%
+how the classic definition
+of social welfare
+
+00:09:50.670 --> 00:09:53.590 align:middle line:84%
+simply adds up
+producer-consumer surplus.
+
+00:09:53.590 --> 00:09:55.750 align:middle line:84%
+We said that has some
+nasty implications.
+
+00:09:55.750 --> 00:09:59.070 align:middle line:84%
+For example, we're totally
+indifferent between a perfectly
+
+00:09:59.070 --> 00:10:01.830 align:middle line:84%
+competitive outcome and a
+perfectly price-discriminating
+
+00:10:01.830 --> 00:10:03.160 align:middle line:90%
+monopolist outcome.
+
+00:10:03.160 --> 00:10:05.160 align:middle line:84%
+We're perfectly indifferent
+between consumers
+
+00:10:05.160 --> 00:10:07.660 align:middle line:84%
+getting some surplus and
+consumers getting no surplus.
+
+00:10:07.660 --> 00:10:10.260 align:middle line:90%
+That doesn't feel right.
+
+00:10:10.260 --> 00:10:13.200 align:middle line:84%
+Likewise, we might not be
+indifferent between people
+
+00:10:13.200 --> 00:10:17.190 align:middle line:84%
+getting cheaper roses and
+other people losing their jobs.
+
+00:10:17.190 --> 00:10:21.720 align:middle line:84%
+And as a result, the standard
+model might not work in reality.
+
+00:10:21.720 --> 00:10:27.540 align:middle line:84%
+But it's important to understand
+the standard model first.
+
+00:10:27.540 --> 00:10:31.510 align:middle line:84%
+It's important to understand
+why economists favor free trade.
+
+00:10:31.510 --> 00:10:35.820 align:middle line:84%
+And then we can talk about, in
+the real world, why there might
+
+00:10:35.820 --> 00:10:39.441 align:middle line:90%
+be rationales for opposing it.
+
+00:10:39.441 --> 00:10:41.700 align:middle line:84%
+So that's the setup for
+what we want to talk about,
+
+00:10:41.700 --> 00:10:43.980 align:middle line:90%
+international trade.
+
+00:10:43.980 --> 00:10:46.260 align:middle line:84%
+I'm then going to-- to
+understand international trade,
+
+00:10:46.260 --> 00:10:50.480 align:middle line:84%
+I'm going to introduce a new
+tool into our toolkit, which
+
+00:10:50.480 --> 00:10:54.570 align:middle line:84%
+is the Production
+Possibilities Frontier,
+
+00:10:54.570 --> 00:11:00.410 align:middle line:84%
+the PPF, the Production
+Possibilities Frontier.
+
+00:11:00.410 --> 00:11:04.490 align:middle line:84%
+The production
+possibilities frontier
+
+00:11:04.490 --> 00:11:07.490 align:middle line:84%
+is going to introduce
+a new concept.
+
+00:11:07.490 --> 00:11:10.430 align:middle line:84%
+We've talked about
+economies of scale.
+
+00:11:10.430 --> 00:11:13.640 align:middle line:84%
+Economies of scale is the
+idea, if you get twice as big,
+
+00:11:13.640 --> 00:11:16.010 align:middle line:90%
+you produce twice as much.
+
+00:11:16.010 --> 00:11:20.000 align:middle line:84%
+Now we're talking about a new
+concept, economies of scope.
+
+00:11:20.000 --> 00:11:23.520 align:middle line:84%
+Economies of scope are
+relevant when you, the firm,
+
+00:11:23.520 --> 00:11:26.270 align:middle line:84%
+produces multiple
+different goods.
+
+00:11:26.270 --> 00:11:30.890 align:middle line:84%
+An economy of scope arises
+when producing one good
+
+00:11:30.890 --> 00:11:34.790 align:middle line:84%
+makes you more productive
+at producing the other good.
+
+00:11:34.790 --> 00:11:39.410 align:middle line:84%
+A diseconomy of scope arises
+when producing one good
+
+00:11:39.410 --> 00:11:42.740 align:middle line:84%
+makes you worse at
+producing the other good.
+
+00:11:42.740 --> 00:11:45.190 align:middle line:84%
+And we illustrate
+this, economies
+
+00:11:45.190 --> 00:11:46.780 align:middle line:84%
+of scope or
+diseconomies of scope,
+
+00:11:46.780 --> 00:11:48.830 align:middle line:84%
+through a production
+possibility frontier.
+
+00:11:48.830 --> 00:11:55.840 align:middle line:84%
+As an example, let's go to
+figure 18-1, figure 18-1a.
+
+00:11:55.840 --> 00:11:58.400 align:middle line:84%
+OK, here we have an
+economy of scope.
+
+00:11:58.400 --> 00:12:00.470 align:middle line:84%
+So let's think of
+a simple example.
+
+00:12:00.470 --> 00:12:03.230 align:middle line:84%
+As always, it's
+easier with two goods.
+
+00:12:03.230 --> 00:12:05.620 align:middle line:84%
+Let's think of
+yourself as the firm.
+
+00:12:05.620 --> 00:12:08.560 align:middle line:84%
+You're the firm, and
+you produce two things.
+
+00:12:08.560 --> 00:12:11.950 align:middle line:84%
+You produce exams
+and problem sets.
+
+00:12:11.950 --> 00:12:14.360 align:middle line:90%
+That's what you do.
+
+00:12:14.360 --> 00:12:15.735 align:middle line:90%
+That's life at MIT, right?
+
+00:12:15.735 --> 00:12:16.610 align:middle line:90%
+You're a firm at MIT.
+
+00:12:16.610 --> 00:12:18.068 align:middle line:84%
+You produce exams
+and problem sets.
+
+00:12:18.068 --> 00:12:19.890 align:middle line:90%
+That's your life for four years.
+
+00:12:19.890 --> 00:12:24.382 align:middle line:84%
+Now, imagine that you have
+a certain amount of inputs.
+
+00:12:24.382 --> 00:12:26.090 align:middle line:84%
+Now, obviously, you
+can vary your inputs,
+
+00:12:26.090 --> 00:12:27.840 align:middle line:84%
+and that could lead
+to economies of scale.
+
+00:12:27.840 --> 00:12:30.340 align:middle line:84%
+Twice as much time studying
+could double your score,
+
+00:12:30.340 --> 00:12:32.150 align:middle line:84%
+or it could less than
+double your score.
+
+00:12:32.150 --> 00:12:34.040 align:middle line:90%
+That's economies of scale.
+
+00:12:34.040 --> 00:12:36.290 align:middle line:84%
+But now I'm saying, let's
+hold the time constant.
+
+00:12:36.290 --> 00:12:38.873 align:middle line:84%
+Let's say a certain amount of
+time you want to spend studying.
+
+00:12:38.873 --> 00:12:41.420 align:middle line:84%
+Now the question isn't how
+much time you spend studying,
+
+00:12:41.420 --> 00:12:43.310 align:middle line:84%
+which is the economies
+of scale question,
+
+00:12:43.310 --> 00:12:48.286 align:middle line:84%
+but how you devote your time,
+which is the economy of scope.
+
+00:12:48.286 --> 00:12:52.110 align:middle line:84%
+And let's say, for example, that
+the course has 10 problem sets
+
+00:12:52.110 --> 00:12:58.400 align:middle line:84%
+worth 20 points each or
+one exam worth 200 points.
+
+00:12:58.400 --> 00:13:00.400 align:middle line:84%
+That's the way the grading
+of this course works.
+
+00:13:00.400 --> 00:13:03.030 align:middle line:84%
+And your goal is to get
+the best-possible grade.
+
+00:13:03.030 --> 00:13:05.070 align:middle line:84%
+Well, you can
+decide how to devote
+
+00:13:05.070 --> 00:13:08.400 align:middle line:84%
+your time between
+working on problem sets
+
+00:13:08.400 --> 00:13:11.130 align:middle line:90%
+and studying for the exam.
+
+00:13:11.130 --> 00:13:12.780 align:middle line:84%
+Imagine it's multiple
+exams with 200,
+
+00:13:12.780 --> 00:13:14.620 align:middle line:84%
+to make it a little
+more continuous.
+
+00:13:14.620 --> 00:13:16.960 align:middle line:84%
+There's multiple exams
+worth 200 points total.
+
+00:13:16.960 --> 00:13:18.990 align:middle line:84%
+So you can decide how
+to devote your time
+
+00:13:18.990 --> 00:13:22.380 align:middle line:84%
+throughout the semester
+by working on problem sets
+
+00:13:22.380 --> 00:13:24.960 align:middle line:90%
+or studying for the exam.
+
+00:13:24.960 --> 00:13:28.197 align:middle line:84%
+So let's say, for
+example, you decide
+
+00:13:28.197 --> 00:13:30.030 align:middle line:84%
+you're going to spend
+all your time studying
+
+00:13:30.030 --> 00:13:32.320 align:middle line:84%
+for the exam and none
+working on problem sets.
+
+00:13:32.320 --> 00:13:37.030 align:middle line:84%
+Then you're at the
+x-intercept in the linear PPF.
+
+00:13:37.030 --> 00:13:40.150 align:middle line:84%
+You get a perfect score on the
+exam, but 0 on problem sets.
+
+00:13:40.150 --> 00:13:43.503 align:middle line:84%
+Likewise, if you decide to spend
+all your time on problem sets,
+
+00:13:43.503 --> 00:13:45.420 align:middle line:84%
+you might get a perfect
+score on problem sets,
+
+00:13:45.420 --> 00:13:46.628 align:middle line:90%
+but you'll get 0 on the exam.
+
+00:13:46.628 --> 00:13:49.850 align:middle line:90%
+
+
+00:13:49.850 --> 00:13:52.440 align:middle line:84%
+We've drawn the first
+graph as if it's linear.
+
+00:13:52.440 --> 00:13:55.260 align:middle line:84%
+Literally, it's an
+equal trade-off.
+
+00:13:55.260 --> 00:13:58.760 align:middle line:84%
+Every point you give up on an
+exam, you get in a problem set.
+
+00:13:58.760 --> 00:14:01.040 align:middle line:84%
+But in fact, there's
+strong reasons
+
+00:14:01.040 --> 00:14:05.240 align:middle line:84%
+to believe that there would be
+economies of scope between doing
+
+00:14:05.240 --> 00:14:06.963 align:middle line:84%
+problem sets and
+how you do the exam
+
+00:14:06.963 --> 00:14:09.380 align:middle line:84%
+or between studying for an
+exam and doing the problem sets
+
+00:14:09.380 --> 00:14:10.800 align:middle line:90%
+because it's the same work.
+
+00:14:10.800 --> 00:14:12.990 align:middle line:84%
+The more time you
+spend on problem sets,
+
+00:14:12.990 --> 00:14:14.900 align:middle line:84%
+the better you
+might do in exams.
+
+00:14:14.900 --> 00:14:16.770 align:middle line:84%
+The more time you spend
+studying for exams,
+
+00:14:16.770 --> 00:14:18.450 align:middle line:84%
+the better you might
+do on problem sets.
+
+00:14:18.450 --> 00:14:21.020 align:middle line:84%
+That would lead to
+an economy of scope
+
+00:14:21.020 --> 00:14:25.690 align:middle line:90%
+and an outward-bending PPF.
+
+00:14:25.690 --> 00:14:26.900 align:middle line:90%
+That leads you to scope.
+
+00:14:26.900 --> 00:14:32.240 align:middle line:84%
+And basically, you'd have a
+convex production possibilities
+
+00:14:32.240 --> 00:14:33.350 align:middle line:90%
+frontier.
+
+00:14:33.350 --> 00:14:36.020 align:middle line:84%
+The convex production
+possibilities frontier
+
+00:14:36.020 --> 00:14:43.240 align:middle line:84%
+arises when it's more efficient
+to produce goods jointly than it
+
+00:14:43.240 --> 00:14:45.340 align:middle line:90%
+is to produce them separately.
+
+00:14:45.340 --> 00:14:48.040 align:middle line:84%
+So if it's ever more efficient
+to produce goods jointly
+
+00:14:48.040 --> 00:14:52.275 align:middle line:84%
+than separately, then that will
+give you the convex production
+
+00:14:52.275 --> 00:14:53.150 align:middle line:90%
+possibility frontier.
+
+00:14:53.150 --> 00:14:55.583 align:middle line:84%
+We call that an
+economy of scope.
+
+00:14:55.583 --> 00:14:57.250 align:middle line:84%
+It's more efficient
+to do stuff together
+
+00:14:57.250 --> 00:14:58.780 align:middle line:90%
+than do them separately.
+
+00:14:58.780 --> 00:14:59.655 align:middle line:90%
+Questions about that?
+
+00:14:59.655 --> 00:15:02.440 align:middle line:90%
+
+
+00:15:02.440 --> 00:15:04.695 align:middle line:84%
+Now, you can also get
+diseconomies of scope.
+
+00:15:04.695 --> 00:15:07.396 align:middle line:90%
+
+
+00:15:07.396 --> 00:15:09.950 align:middle line:84%
+That would be illustrated
+in figure 10-1b.
+
+00:15:09.950 --> 00:15:14.830 align:middle line:84%
+That would be a concave
+production possibility frontier,
+
+00:15:14.830 --> 00:15:17.570 align:middle line:84%
+where literally you're better
+off doing one or the other,
+
+00:15:17.570 --> 00:15:20.560 align:middle line:84%
+but the combination of
+the two makes you worse.
+
+00:15:20.560 --> 00:15:22.400 align:middle line:84%
+Now, it's hard to see
+that in our example.
+
+00:15:22.400 --> 00:15:25.690 align:middle line:84%
+Let me give you a real-world
+example of this, which
+
+00:15:25.690 --> 00:15:27.163 align:middle line:84%
+is when I was an
+MIT undergraduate,
+
+00:15:27.163 --> 00:15:28.580 align:middle line:84%
+I was a pretty
+good tennis player.
+
+00:15:28.580 --> 00:15:31.730 align:middle line:84%
+I was on the MIT
+tennis team, JV.
+
+00:15:31.730 --> 00:15:34.532 align:middle line:84%
+I wasn't great, but I
+was on the tennis team.
+
+00:15:34.532 --> 00:15:36.392 align:middle line:84%
+but I'd never tried
+squash before.
+
+00:15:36.392 --> 00:15:37.850 align:middle line:84%
+And people said,
+you're at college.
+
+00:15:37.850 --> 00:15:39.870 align:middle line:90%
+You're an elitist East Coaster.
+
+00:15:39.870 --> 00:15:41.640 align:middle line:90%
+You've got to play squash.
+
+00:15:41.640 --> 00:15:43.650 align:middle line:84%
+So I decided, fine,
+I'll go try squash.
+
+00:15:43.650 --> 00:15:47.430 align:middle line:84%
+Well, it turns out, tennis is
+all about not using your wrist,
+
+00:15:47.430 --> 00:15:50.065 align:middle line:84%
+and squash is about
+using your wrist.
+
+00:15:50.065 --> 00:15:51.690 align:middle line:84%
+Tennis, you're about
+trading that ball.
+
+00:15:51.690 --> 00:15:53.210 align:middle line:84%
+Flat squash, you're about
+slicing it and hitting
+
+00:15:53.210 --> 00:15:54.270 align:middle line:90%
+it using your wrist.
+
+00:15:54.270 --> 00:15:56.280 align:middle line:84%
+And it turned out, the
+more I played squash,
+
+00:15:56.280 --> 00:15:58.070 align:middle line:84%
+the more it screwed
+up my tennis game.
+
+00:15:58.070 --> 00:15:59.653 align:middle line:84%
+And the more I played
+tennis, the more
+
+00:15:59.653 --> 00:16:01.020 align:middle line:90%
+it screwed up my squash game.
+
+00:16:01.020 --> 00:16:03.420 align:middle line:90%
+That was a diseconomy of scope.
+
+00:16:03.420 --> 00:16:05.750 align:middle line:84%
+If I can use such
+an elitist example
+
+00:16:05.750 --> 00:16:09.810 align:middle line:84%
+of a diseconomy of
+scope, where doing one
+
+00:16:09.810 --> 00:16:13.300 align:middle line:90%
+made me worse at the other one.
+
+00:16:13.300 --> 00:16:14.760 align:middle line:90%
+So both things can be true.
+
+00:16:14.760 --> 00:16:17.690 align:middle line:84%
+You can have both economies
+of scope and diseconomies
+
+00:16:17.690 --> 00:16:22.430 align:middle line:84%
+of scope in your production
+possibility frontier.
+
+00:16:22.430 --> 00:16:23.485 align:middle line:90%
+Questions about that?
+
+00:16:23.485 --> 00:16:26.270 align:middle line:90%
+
+
+00:16:26.270 --> 00:16:29.690 align:middle line:84%
+OK, with that in
+mind, now we want
+
+00:16:29.690 --> 00:16:34.010 align:middle line:84%
+to turn to our classic
+model of trade.
+
+00:16:34.010 --> 00:16:35.630 align:middle line:90%
+We're going to talk about--
+
+00:16:35.630 --> 00:16:37.260 align:middle line:90%
+this is really one topic.
+
+00:16:37.260 --> 00:16:37.760 align:middle line:90%
+Sorry.
+
+00:16:37.760 --> 00:16:39.052 align:middle line:90%
+I wrote this with a thin chalk.
+
+00:16:39.052 --> 00:16:42.780 align:middle line:84%
+It's hard to see-- comparative
+advantage and models of trade.
+
+00:16:42.780 --> 00:16:51.540 align:middle line:84%
+So we're going to turn to the
+topic of comparative advantage
+
+00:16:51.540 --> 00:16:52.505 align:middle line:90%
+and trade.
+
+00:16:52.505 --> 00:16:57.300 align:middle line:90%
+
+
+00:16:57.300 --> 00:17:01.560 align:middle line:84%
+Now, the way we think
+about international trade
+
+00:17:01.560 --> 00:17:04.480 align:middle line:84%
+in a convenient way is we use
+what's called two-by-two models.
+
+00:17:04.480 --> 00:17:06.640 align:middle line:84%
+This is the workhorse
+of international trade.
+
+00:17:06.640 --> 00:17:11.190 align:middle line:84%
+If you take 1454, this is
+where you'll start, 1454.
+
+00:17:11.190 --> 00:17:16.140 align:middle line:84%
+two-by-two trade models--
+two countries with two goods.
+
+00:17:16.140 --> 00:17:18.130 align:middle line:84%
+There's no money
+in these models.
+
+00:17:18.130 --> 00:17:20.099 align:middle line:90%
+It's two countries, two goods.
+
+00:17:20.099 --> 00:17:23.040 align:middle line:84%
+So let's, for example, imagine
+our two countries are the US
+
+00:17:23.040 --> 00:17:30.690 align:middle line:84%
+and Colombia, and our two
+goods are roses and computers.
+
+00:17:30.690 --> 00:17:33.100 align:middle line:84%
+So imagine a world with
+just two goods in them,
+
+00:17:33.100 --> 00:17:36.630 align:middle line:84%
+roses and computers,
+and just two countries
+
+00:17:36.630 --> 00:17:40.920 align:middle line:84%
+that produce those goods,
+the US and Colombia.
+
+00:17:40.920 --> 00:17:46.860 align:middle line:84%
+The idea is, Colombia, it is
+relatively easy to grow roses
+
+00:17:46.860 --> 00:17:50.280 align:middle line:84%
+because the weather
+conditions are such.
+
+00:17:50.280 --> 00:17:52.860 align:middle line:84%
+But in the US, it's relatively
+easy to make computers
+
+00:17:52.860 --> 00:17:56.520 align:middle line:84%
+because we have highly
+skilled workers.
+
+00:17:56.520 --> 00:17:58.150 align:middle line:84%
+So that's the
+setup of the model.
+
+00:17:58.150 --> 00:18:00.150 align:middle line:84%
+So we're going to put
+particular examples on it.
+
+00:18:00.150 --> 00:18:01.420 align:middle line:90%
+Here's a particular example.
+
+00:18:01.420 --> 00:18:03.220 align:middle line:84%
+This is the way a
+two-by-two model looks.
+
+00:18:03.220 --> 00:18:05.170 align:middle line:84%
+So for example, let's
+say we have two goods.
+
+00:18:05.170 --> 00:18:08.650 align:middle line:90%
+We have roses and computers.
+
+00:18:08.650 --> 00:18:12.460 align:middle line:84%
+Let's say we're talking about a
+dozen roses versus a computer.
+
+00:18:12.460 --> 00:18:16.410 align:middle line:84%
+So this is a dozen
+roses versus a computer.
+
+00:18:16.410 --> 00:18:22.695 align:middle line:84%
+And then we have
+Columbia and the US.
+
+00:18:22.695 --> 00:18:25.810 align:middle line:90%
+
+
+00:18:25.810 --> 00:18:31.230 align:middle line:84%
+And let's say that the only
+input to producing these goods
+
+00:18:31.230 --> 00:18:31.870 align:middle line:90%
+is labor.
+
+00:18:31.870 --> 00:18:33.880 align:middle line:90%
+Obviously, untrue.
+
+00:18:33.880 --> 00:18:35.297 align:middle line:84%
+Certainly with
+computers, there's
+
+00:18:35.297 --> 00:18:36.380 align:middle line:90%
+a lot of capital involved.
+
+00:18:36.380 --> 00:18:38.838 align:middle line:84%
+But once again, we're going to
+start with this easy model--
+
+00:18:38.838 --> 00:18:41.320 align:middle line:84%
+two goods, two
+countries, one input.
+
+00:18:41.320 --> 00:18:43.010 align:middle line:84%
+Obviously, all those
+numbers can expand.
+
+00:18:43.010 --> 00:18:45.052 align:middle line:84%
+You can have two goods,
+two countries, six inputs
+
+00:18:45.052 --> 00:18:47.390 align:middle line:84%
+or six countries, eight
+goods, four inputs.
+
+00:18:47.390 --> 00:18:48.590 align:middle line:90%
+Anything can go on.
+
+00:18:48.590 --> 00:18:51.110 align:middle line:84%
+But life can be easiest
+if you have two countries,
+
+00:18:51.110 --> 00:18:52.670 align:middle line:90%
+two goods, one input.
+
+00:18:52.670 --> 00:18:54.550 align:middle line:90%
+The input is labor.
+
+00:18:54.550 --> 00:18:57.380 align:middle line:90%
+And that input produces--
+
+00:18:57.380 --> 00:19:01.240 align:middle line:84%
+we're going to have a constant
+returns to scale model,
+
+00:19:01.240 --> 00:19:04.390 align:middle line:84%
+where basically we're
+going to simply say
+
+00:19:04.390 --> 00:19:08.800 align:middle line:84%
+that to produce one carton
+of roses in Colombia
+
+00:19:08.800 --> 00:19:12.790 align:middle line:90%
+takes one worker.
+
+00:19:12.790 --> 00:19:17.140 align:middle line:90%
+It takes one worker.
+
+00:19:17.140 --> 00:19:17.780 align:middle line:90%
+I'm sorry.
+
+00:19:17.780 --> 00:19:19.010 align:middle line:90%
+It takes one hour of labor.
+
+00:19:19.010 --> 00:19:21.040 align:middle line:90%
+These are hours of labor.
+
+00:19:21.040 --> 00:19:23.265 align:middle line:84%
+So to produce one carton
+of rose in Colombia,
+
+00:19:23.265 --> 00:19:25.480 align:middle line:90%
+it takes one hour of labor.
+
+00:19:25.480 --> 00:19:29.800 align:middle line:84%
+To produce one computer, it
+takes eight hours of labor.
+
+00:19:29.800 --> 00:19:32.210 align:middle line:84%
+In the US, to produce
+one carton of roses
+
+00:19:32.210 --> 00:19:36.480 align:middle line:84%
+takes two hours of labor,
+and to produce one computer
+
+00:19:36.480 --> 00:19:37.670 align:middle line:90%
+takes three hours of labor.
+
+00:19:37.670 --> 00:19:41.370 align:middle line:90%
+
+
+00:19:41.370 --> 00:19:49.530 align:middle line:84%
+Now, based on these numbers,
+we can draw the PPFs for the US
+
+00:19:49.530 --> 00:19:50.320 align:middle line:90%
+and for Colombia.
+
+00:19:50.320 --> 00:19:51.070 align:middle line:90%
+And they're going to be linear.
+
+00:19:51.070 --> 00:19:52.450 align:middle line:84%
+I haven't put any
+economies of scope in here.
+
+00:19:52.450 --> 00:19:53.575 align:middle line:90%
+I've just made them linear.
+
+00:19:53.575 --> 00:19:59.700 align:middle line:84%
+So if you look at figure 18-2,
+here are the PPFs for Colombia
+
+00:19:59.700 --> 00:20:02.280 align:middle line:90%
+and the US.
+
+00:20:02.280 --> 00:20:06.488 align:middle line:84%
+In a given day, if we think
+of a budget of 24 hours--
+
+00:20:06.488 --> 00:20:09.030 align:middle line:84%
+so imagine we're going to do
+the PPFs for a given-- remember,
+
+00:20:09.030 --> 00:20:11.410 align:middle line:84%
+PPFs are about for a
+given set of inputs.
+
+00:20:11.410 --> 00:20:14.110 align:middle line:84%
+Here's, this input is going
+to be 24 hours of labor.
+
+00:20:14.110 --> 00:20:17.260 align:middle line:84%
+Before, it was a certain amount
+of time you had studying.
+
+00:20:17.260 --> 00:20:19.440 align:middle line:90%
+Now it's 24 hours of labor.
+
+00:20:19.440 --> 00:20:21.947 align:middle line:84%
+For a given set of inputs,
+which is 24 hours of labor,
+
+00:20:21.947 --> 00:20:22.780 align:middle line:90%
+what can we produce?
+
+00:20:22.780 --> 00:20:25.540 align:middle line:84%
+Well, in Colombia,
+with 24 hours of labor,
+
+00:20:25.540 --> 00:20:30.060 align:middle line:84%
+we could produce 24 cartons
+of roses or three computers
+
+00:20:30.060 --> 00:20:33.170 align:middle line:90%
+or some combination of the two.
+
+00:20:33.170 --> 00:20:34.940 align:middle line:84%
+In the US, we could
+have 12 cartons
+
+00:20:34.940 --> 00:20:39.200 align:middle line:84%
+of roses or eight computers or
+some combination in between.
+
+00:20:39.200 --> 00:20:42.620 align:middle line:84%
+The line connecting
+those is the PPF.
+
+00:20:42.620 --> 00:20:44.930 align:middle line:84%
+The PPF shows you
+the combinations
+
+00:20:44.930 --> 00:20:47.580 align:middle line:84%
+you can have for a
+given level of inputs.
+
+00:20:47.580 --> 00:20:50.507 align:middle line:84%
+And in our example, it's
+linear, just to make life easy.
+
+00:20:50.507 --> 00:20:52.340 align:middle line:84%
+You could obviously
+make it more complicated
+
+00:20:52.340 --> 00:20:54.060 align:middle line:84%
+with economies of scope
+or diseconomies of scope,
+
+00:20:54.060 --> 00:20:55.710 align:middle line:90%
+but it's easiest if it's linear.
+
+00:20:55.710 --> 00:20:58.880 align:middle line:84%
+So you've got these simple
+linear production processes--
+
+00:20:58.880 --> 00:21:03.530 align:middle line:84%
+one input, constant
+marginal cost.
+
+00:21:03.530 --> 00:21:06.290 align:middle line:84%
+It's just literally
+constant marginal product--
+
+00:21:06.290 --> 00:21:10.110 align:middle line:84%
+I'm sorry-- constant
+marginal product of labor.
+
+00:21:10.110 --> 00:21:13.580 align:middle line:84%
+Literally, every time you
+want to produce another
+
+00:21:13.580 --> 00:21:17.150 align:middle line:84%
+rose, it takes one unit of labor
+in Colombia, two in the US.
+
+00:21:17.150 --> 00:21:19.470 align:middle line:84%
+So lots of assumptions
+floating around here.
+
+00:21:19.470 --> 00:21:21.480 align:middle line:84%
+Constant marginal
+product of labor--
+
+00:21:21.480 --> 00:21:24.290 align:middle line:84%
+one input, two
+countries, two goods.
+
+00:21:24.290 --> 00:21:25.888 align:middle line:90%
+OK, questions about that?
+
+00:21:25.888 --> 00:21:26.430 align:middle line:90%
+Let me pause.
+
+00:21:26.430 --> 00:21:27.930 align:middle line:84%
+This is a hard but
+important model.
+
+00:21:27.930 --> 00:21:31.910 align:middle line:84%
+Let me see if there's questions
+about how this is set up.
+
+00:21:31.910 --> 00:21:34.040 align:middle line:90%
+OK.
+
+00:21:34.040 --> 00:21:43.190 align:middle line:84%
+Now, we want to ask, who has
+the advantage in producing
+
+00:21:43.190 --> 00:21:44.870 align:middle line:90%
+these goods?
+
+00:21:44.870 --> 00:21:48.200 align:middle line:84%
+And the way we want to
+ask it is through the lens
+
+00:21:48.200 --> 00:21:53.690 align:middle line:90%
+of comparative advantage.
+
+00:21:53.690 --> 00:21:57.780 align:middle line:84%
+That is, we don't want to
+ask, who's better at it?
+
+00:21:57.780 --> 00:22:02.240 align:middle line:84%
+We want to ask, who's
+relatively better at it?
+
+00:22:02.240 --> 00:22:06.990 align:middle line:84%
+So for example, who has the
+comparative advantage in roses?
+
+00:22:06.990 --> 00:22:10.800 align:middle line:84%
+Well, Colombia-- to
+answer this question,
+
+00:22:10.800 --> 00:22:13.040 align:middle line:90%
+we go back to opportunity cost.
+
+00:22:13.040 --> 00:22:15.380 align:middle line:84%
+And the reason we think of
+things in relative terms
+
+00:22:15.380 --> 00:22:17.297 align:middle line:84%
+is because then we can
+express the opportunity
+
+00:22:17.297 --> 00:22:18.360 align:middle line:90%
+cost mathematically.
+
+00:22:18.360 --> 00:22:21.410 align:middle line:84%
+What is the opportunity
+cost of producing
+
+00:22:21.410 --> 00:22:23.840 align:middle line:90%
+a box of roses in Colombia?
+
+00:22:23.840 --> 00:22:26.880 align:middle line:84%
+What do you have to give up to
+get a box of roses in Colombia?
+
+00:22:26.880 --> 00:22:28.370 align:middle line:90%
+What do you give up?
+
+00:22:28.370 --> 00:22:29.000 align:middle line:90%
+Yeah?
+
+00:22:29.000 --> 00:22:29.360 align:middle line:90%
+AUDIENCE: One hour.
+
+00:22:29.360 --> 00:22:29.800 align:middle line:90%
+PROFESSOR: What?
+
+00:22:29.800 --> 00:22:30.520 align:middle line:90%
+AUDIENCE: One hour.
+
+00:22:30.520 --> 00:22:31.100 align:middle line:90%
+PROFESSOR: One hour.
+
+00:22:31.100 --> 00:22:32.225 align:middle line:90%
+But what does that give up?
+
+00:22:32.225 --> 00:22:33.710 align:middle line:90%
+But it's all-- the hour--
+
+00:22:33.710 --> 00:22:34.210 align:middle line:90%
+yeah?
+
+00:22:34.210 --> 00:22:35.590 align:middle line:90%
+AUDIENCE: 1/8 of a computer.
+
+00:22:35.590 --> 00:22:39.530 align:middle line:84%
+PROFESSOR: In Colombia, you
+give up 1/8 of a computer.
+
+00:22:39.530 --> 00:22:40.940 align:middle line:90%
+That's exactly right.
+
+00:22:40.940 --> 00:22:42.370 align:middle line:90%
+So it's time.
+
+00:22:42.370 --> 00:22:44.870 align:middle line:84%
+OK, I love the celebration that
+we've got the answers right.
+
+00:22:44.870 --> 00:22:45.560 align:middle line:90%
+That's good.
+
+00:22:45.560 --> 00:22:46.460 align:middle line:90%
+You celebrate that.
+
+00:22:46.460 --> 00:22:47.502 align:middle line:90%
+You're doing a great job.
+
+00:22:47.502 --> 00:22:51.010 align:middle line:84%
+OK, so in Colombia, the
+opportunity cost of a box
+
+00:22:51.010 --> 00:22:56.150 align:middle line:84%
+of roses, which takes an
+hour, is 1/8 of a computer,
+
+00:22:56.150 --> 00:22:58.060 align:middle line:90%
+which also takes an hour.
+
+00:22:58.060 --> 00:22:59.450 align:middle line:90%
+In the US--
+
+00:22:59.450 --> 00:23:02.770 align:middle line:84%
+[INAUDIBLE] an hour--
+what's the opportunity
+
+00:23:02.770 --> 00:23:04.605 align:middle line:90%
+cost of a box of roses?
+
+00:23:04.605 --> 00:23:08.500 align:middle line:90%
+
+
+00:23:08.500 --> 00:23:11.720 align:middle line:90%
+2/3 of a computer.
+
+00:23:11.720 --> 00:23:18.720 align:middle line:84%
+So the opportunity cost of a
+box of roses in Colombia is 1/8
+
+00:23:18.720 --> 00:23:21.730 align:middle line:90%
+eighth of a computer.
+
+00:23:21.730 --> 00:23:24.640 align:middle line:84%
+The opportunity cost box
+of roses in the US is 2/3
+
+00:23:24.640 --> 00:23:26.350 align:middle line:90%
+of a computer.
+
+00:23:26.350 --> 00:23:30.600 align:middle line:84%
+So what we say is, since
+Colombia has a lower opportunity
+
+00:23:30.600 --> 00:23:35.970 align:middle line:84%
+cost, they have a comparative
+advantage in roses.
+
+00:23:35.970 --> 00:23:38.590 align:middle line:84%
+Colombia has a comparative
+advantage in rose production.
+
+00:23:38.590 --> 00:23:39.150 align:middle line:90%
+Why?
+
+00:23:39.150 --> 00:23:43.440 align:middle line:84%
+Because the opportunity
+cost is relatively lower.
+
+00:23:43.440 --> 00:23:46.150 align:middle line:84%
+Flipping that-- OK,
+so let me stop there.
+
+00:23:46.150 --> 00:23:49.980 align:middle line:84%
+So Colombia has a comparative
+advantage in roses.
+
+00:23:49.980 --> 00:23:52.180 align:middle line:84%
+Now, let me be
+clear for a second.
+
+00:23:52.180 --> 00:23:54.630 align:middle line:84%
+I want to distinguish
+comparative advantage
+
+00:23:54.630 --> 00:23:58.333 align:middle line:84%
+from just the term advantage or
+what we call absolute advantage.
+
+00:23:58.333 --> 00:23:59.500 align:middle line:90%
+I want to distinguish those.
+
+00:23:59.500 --> 00:24:01.042 align:middle line:84%
+And the best way to
+distinguish those
+
+00:24:01.042 --> 00:24:04.740 align:middle line:84%
+is, of course, to think about
+LeBron James mowing his lawn.
+
+00:24:04.740 --> 00:24:07.260 align:middle line:84%
+Let's think about LeBron
+James mowing his lawn.
+
+00:24:07.260 --> 00:24:09.150 align:middle line:84%
+Now, LeBron James
+does two things,
+
+00:24:09.150 --> 00:24:12.450 align:middle line:84%
+play basketball
+and mow his lawn.
+
+00:24:12.450 --> 00:24:14.675 align:middle line:84%
+And let's assert
+LeBron James is better
+
+00:24:14.675 --> 00:24:16.800 align:middle line:84%
+than anyone in the world
+at both playing basketball
+
+00:24:16.800 --> 00:24:17.860 align:middle line:90%
+and mowing his lawn.
+
+00:24:17.860 --> 00:24:18.880 align:middle line:90%
+LeBron James is being awesome.
+
+00:24:18.880 --> 00:24:20.213 align:middle line:90%
+I mean, the guy is built, right?
+
+00:24:20.213 --> 00:24:22.095 align:middle line:90%
+He can just crank on that lawn.
+
+00:24:22.095 --> 00:24:24.690 align:middle line:84%
+So let's assert LeBron
+James is the best person
+
+00:24:24.690 --> 00:24:26.890 align:middle line:84%
+at both mowing his lawn
+and playing basketball.
+
+00:24:26.890 --> 00:24:30.860 align:middle line:84%
+He has an absolute advantage
+in both activities,
+
+00:24:30.860 --> 00:24:35.070 align:middle line:84%
+but he has a comparative
+advantage in playing basketball.
+
+00:24:35.070 --> 00:24:37.200 align:middle line:84%
+In other words,
+he's way better--
+
+00:24:37.200 --> 00:24:39.502 align:middle line:84%
+let's take LeBron
+James versus me.
+
+00:24:39.502 --> 00:24:41.960 align:middle line:84%
+Now there's two goods, playing
+basketball and mowing lawns,
+
+00:24:41.960 --> 00:24:45.560 align:middle line:84%
+and two countries,
+LeBron James and Gruber.
+
+00:24:45.560 --> 00:24:48.680 align:middle line:84%
+LeBron James has a massive
+comparative advantage
+
+00:24:48.680 --> 00:24:50.040 align:middle line:90%
+in playing basketball.
+
+00:24:50.040 --> 00:24:51.510 align:middle line:90%
+I suck at basketball.
+
+00:24:51.510 --> 00:24:54.890 align:middle line:84%
+He has a billion to 1
+comparative advantage
+
+00:24:54.890 --> 00:24:55.980 align:middle line:90%
+of playing basketball.
+
+00:24:55.980 --> 00:24:57.952 align:middle line:90%
+Mowing lawns, he's maybe 5 to 1.
+
+00:24:57.952 --> 00:24:59.910 align:middle line:84%
+He's certainly better
+than me at mowing a lawn.
+
+00:24:59.910 --> 00:25:01.140 align:middle line:90%
+But is he more than five times?
+
+00:25:01.140 --> 00:25:02.848 align:middle line:84%
+Could he do it five
+times faster than me?
+
+00:25:02.848 --> 00:25:04.580 align:middle line:90%
+Probably not.
+
+00:25:04.580 --> 00:25:07.820 align:middle line:84%
+So LeBron James has an
+absolute advantage over me
+
+00:25:07.820 --> 00:25:09.810 align:middle line:90%
+in basketball and lawn mowing.
+
+00:25:09.810 --> 00:25:12.750 align:middle line:84%
+But his comparative
+advantage is basketball.
+
+00:25:12.750 --> 00:25:15.540 align:middle line:84%
+LeBron James should--
+and this will be
+
+00:25:15.540 --> 00:25:16.790 align:middle line:90%
+the hint of where we're going.
+
+00:25:16.790 --> 00:25:18.623 align:middle line:84%
+LeBron James should
+specialize in basketball
+
+00:25:18.623 --> 00:25:21.170 align:middle line:90%
+and let me mow the lawn.
+
+00:25:21.170 --> 00:25:24.950 align:middle line:84%
+Now, in fact, I shouldn't
+mow the lawn either
+
+00:25:24.950 --> 00:25:29.780 align:middle line:84%
+because let's take me versus
+a landscape contractor,
+
+00:25:29.780 --> 00:25:32.830 align:middle line:84%
+and let's do economics
+of lawn mowing.
+
+00:25:32.830 --> 00:25:36.340 align:middle line:84%
+I am certainly better
+than the average landscape
+
+00:25:36.340 --> 00:25:38.470 align:middle line:90%
+contractor at economics.
+
+00:25:38.470 --> 00:25:41.240 align:middle line:84%
+I'm probably worse
+at lawn mowing.
+
+00:25:41.240 --> 00:25:43.910 align:middle line:84%
+So I should then hire
+the landscape contractor.
+
+00:25:43.910 --> 00:25:46.130 align:middle line:84%
+It's all about
+comparative advantage.
+
+00:25:46.130 --> 00:25:50.290 align:middle line:84%
+It's, what are you
+relatively better at?
+
+00:25:50.290 --> 00:25:53.020 align:middle line:84%
+Now let's go back
+to another example.
+
+00:25:53.020 --> 00:25:57.048 align:middle line:84%
+Who has the comparative
+advantage in computers, and why?
+
+00:25:57.048 --> 00:25:58.840 align:middle line:84%
+Which country has the
+comparative advantage
+
+00:25:58.840 --> 00:25:59.895 align:middle line:90%
+in computers, and why?
+
+00:25:59.895 --> 00:26:03.070 align:middle line:90%
+
+
+00:26:03.070 --> 00:26:05.590 align:middle line:84%
+Which of these two countries
+has the comparative advantage
+
+00:26:05.590 --> 00:26:06.980 align:middle line:90%
+in computers, and why?
+
+00:26:06.980 --> 00:26:07.873 align:middle line:90%
+Yeah?
+
+00:26:07.873 --> 00:26:09.790 align:middle line:84%
+AUDIENCE: The US [INAUDIBLE]
+opportunity cost.
+
+00:26:09.790 --> 00:26:10.370 align:middle line:90%
+PROFESSOR: Right.
+
+00:26:10.370 --> 00:26:12.662 align:middle line:84%
+So what's the opportunity
+cost of a computer in the US?
+
+00:26:12.662 --> 00:26:15.520 align:middle line:90%
+
+
+00:26:15.520 --> 00:26:16.527 align:middle line:90%
+Yeah, go ahead.
+
+00:26:16.527 --> 00:26:17.110 align:middle line:90%
+AUDIENCE: 3/2.
+
+00:26:17.110 --> 00:26:18.710 align:middle line:90%
+PROFESSOR: 3/2.
+
+00:26:18.710 --> 00:26:20.380 align:middle line:90%
+This is roses.
+
+00:26:20.380 --> 00:26:23.008 align:middle line:84%
+For computers, the US
+opportunity cost is 3/2.
+
+00:26:23.008 --> 00:26:24.675 align:middle line:84%
+What's the opportunity
+cost in Colombia?
+
+00:26:24.675 --> 00:26:28.336 align:middle line:90%
+
+
+00:26:28.336 --> 00:26:29.019 align:middle line:90%
+AUDIENCE: 8
+
+00:26:29.019 --> 00:26:29.561 align:middle line:90%
+PROFESSOR: 8.
+
+00:26:29.561 --> 00:26:31.866 align:middle line:90%
+
+
+00:26:31.866 --> 00:26:35.952 align:middle line:84%
+So the US has the comparative
+advantage in computers.
+
+00:26:35.952 --> 00:26:36.910 align:middle line:90%
+Give him the fist bump.
+
+00:26:36.910 --> 00:26:37.410 align:middle line:90%
+Go ahead.
+
+00:26:37.410 --> 00:26:40.080 align:middle line:84%
+The lower opportunity
+cost in computers-- the US
+
+00:26:40.080 --> 00:26:43.240 align:middle line:84%
+has a comparative
+advantage in computers.
+
+00:26:43.240 --> 00:26:47.250 align:middle line:84%
+So in this model, Columbia
+has the comparative advantage
+
+00:26:47.250 --> 00:26:48.340 align:middle line:90%
+in roses.
+
+00:26:48.340 --> 00:26:52.036 align:middle line:84%
+The US has the comparative
+advantage in computers.
+
+00:26:52.036 --> 00:26:55.750 align:middle line:90%
+
+
+00:26:55.750 --> 00:26:59.410 align:middle line:84%
+Now let's add one more
+wrinkle to this example.
+
+00:26:59.410 --> 00:27:01.500 align:middle line:84%
+I've already made
+it simple enough.
+
+00:27:01.500 --> 00:27:08.920 align:middle line:84%
+I've said, look, constant
+marginal product of labor,
+
+00:27:08.920 --> 00:27:09.970 align:middle line:90%
+one input.
+
+00:27:09.970 --> 00:27:11.110 align:middle line:90%
+Now let's go further.
+
+00:27:11.110 --> 00:27:17.250 align:middle line:84%
+Let's imagine these goods are in
+perfectly competitive markets.
+
+00:27:17.250 --> 00:27:21.060 align:middle line:84%
+Let's imagine the goods are
+bought in perfectly competitive
+
+00:27:21.060 --> 00:27:22.560 align:middle line:90%
+markets.
+
+00:27:22.560 --> 00:27:26.228 align:middle line:84%
+And let's start with a simple
+example of what we'll call--
+
+00:27:26.228 --> 00:27:27.853 align:middle line:84%
+it's a weird word,
+but I don't know why
+
+00:27:27.853 --> 00:27:29.020 align:middle line:90%
+we say-- we call it autarky.
+
+00:27:29.020 --> 00:27:33.570 align:middle line:90%
+
+
+00:27:33.570 --> 00:27:38.620 align:middle line:84%
+A-U-T-A-R-K-Y, autarky--
+it simply means no trade.
+
+00:27:38.620 --> 00:27:41.860 align:middle line:84%
+I don't know why we
+use that fancy word.
+
+00:27:41.860 --> 00:27:44.730 align:middle line:84%
+But basically, this is the
+secret to why economists
+
+00:27:44.730 --> 00:27:46.920 align:middle line:84%
+are successful and
+wealthy is that we make up
+
+00:27:46.920 --> 00:27:49.020 align:middle line:84%
+fancy words for
+really easy concepts,
+
+00:27:49.020 --> 00:27:50.560 align:middle line:90%
+and it makes us sound smart.
+
+00:27:50.560 --> 00:27:53.820 align:middle line:84%
+So we call it autarky, but it
+just means there's no trade.
+
+00:27:53.820 --> 00:27:56.370 align:middle line:84%
+In a world of
+autarky, each country
+
+00:27:56.370 --> 00:28:00.990 align:middle line:84%
+has to produce its own
+computers and roses.
+
+00:28:00.990 --> 00:28:06.180 align:middle line:84%
+Now let's ask, in a
+competitive market,
+
+00:28:06.180 --> 00:28:10.210 align:middle line:84%
+let's say there's a competitive
+market for goods and for labor,
+
+00:28:10.210 --> 00:28:11.860 align:middle line:90%
+and the wage rate is w.
+
+00:28:11.860 --> 00:28:14.655 align:middle line:84%
+The wage rate in this
+competitive market is w.
+
+00:28:14.655 --> 00:28:18.630 align:middle line:90%
+
+
+00:28:18.630 --> 00:28:25.280 align:middle line:90%
+Now, you can then tell me--
+
+00:28:25.280 --> 00:28:29.090 align:middle line:84%
+and let's say w is the
+same in both countries.
+
+00:28:29.090 --> 00:28:30.690 align:middle line:90%
+There's a wage rate w.
+
+00:28:30.690 --> 00:28:37.495 align:middle line:84%
+You can tell me what price
+roses will sell at in the US.
+
+00:28:37.495 --> 00:28:40.310 align:middle line:90%
+
+
+00:28:40.310 --> 00:28:43.100 align:middle line:84%
+At what price will roses
+sell in a perfectly
+
+00:28:43.100 --> 00:28:45.860 align:middle line:84%
+competitive rose market with
+a perfectly competitive labor
+
+00:28:45.860 --> 00:28:47.120 align:middle line:90%
+market and a wage w?
+
+00:28:47.120 --> 00:28:50.360 align:middle line:84%
+What will be the price
+for roses in the US?
+
+00:28:50.360 --> 00:28:53.868 align:middle line:84%
+Well, what is price equal
+in perfect competition?
+
+00:28:53.868 --> 00:28:55.410 align:middle line:84%
+Someone raise their
+hand and tell me.
+
+00:28:55.410 --> 00:28:56.420 align:middle line:90%
+Yeah?
+
+00:28:56.420 --> 00:28:57.018 align:middle line:90%
+Marginal cost.
+
+00:28:57.018 --> 00:28:58.060 align:middle line:90%
+What's the marginal cost?
+
+00:28:58.060 --> 00:28:58.820 align:middle line:90%
+AUDIENCE: 2w.
+
+00:28:58.820 --> 00:28:59.630 align:middle line:90%
+PROFESSOR: 2w.
+
+00:28:59.630 --> 00:29:06.530 align:middle line:84%
+So we know that roses, the price
+of roses in the US will simply
+
+00:29:06.530 --> 00:29:07.470 align:middle line:90%
+be 2w.
+
+00:29:07.470 --> 00:29:08.460 align:middle line:90%
+We're done.
+
+00:29:08.460 --> 00:29:13.110 align:middle line:84%
+All I had to give you is this,
+and you can tell me the price.
+
+00:29:13.110 --> 00:29:17.790 align:middle line:84%
+We know the price for
+computers in the US will be 3w.
+
+00:29:17.790 --> 00:29:23.380 align:middle line:84%
+We know the price of roses
+in Colombia will be 1w.
+
+00:29:23.380 --> 00:29:24.680 align:middle line:90%
+And we know the price--
+
+00:29:24.680 --> 00:29:25.370 align:middle line:90%
+that's roses.
+
+00:29:25.370 --> 00:29:25.910 align:middle line:90%
+I'm sorry.
+
+00:29:25.910 --> 00:29:27.050 align:middle line:90%
+Yeah, roses in Colombia.
+
+00:29:27.050 --> 00:29:31.190 align:middle line:84%
+The price of computers
+in Colombia will be 8w.
+
+00:29:31.190 --> 00:29:34.120 align:middle line:84%
+We know all the prices
+simply because we
+
+00:29:34.120 --> 00:29:41.500 align:middle line:84%
+know, under perfect
+competition, how prices
+
+00:29:41.500 --> 00:29:42.670 align:middle line:90%
+relate to marginal costs.
+
+00:29:42.670 --> 00:29:45.790 align:middle line:90%
+
+
+00:29:45.790 --> 00:29:54.310 align:middle line:84%
+So basically, in the US, if you
+cannot trade, then in the US,
+
+00:29:54.310 --> 00:29:58.390 align:middle line:84%
+computers will cost 1 and
+1/2 times as much as roses.
+
+00:29:58.390 --> 00:30:01.013 align:middle line:84%
+The price of a computer is 1 and
+1/2 times the price of roses.
+
+00:30:01.013 --> 00:30:03.430 align:middle line:84%
+In Colombia, a computer will
+cost eight times as much as a
+
+00:30:03.430 --> 00:30:04.240 align:middle line:90%
+rose.
+
+00:30:04.240 --> 00:30:06.310 align:middle line:84%
+So if you can't
+trade, we know what
+
+00:30:06.310 --> 00:30:09.813 align:middle line:84%
+the market is going to look
+like in each of these countries.
+
+00:30:09.813 --> 00:30:11.980 align:middle line:84%
+We know what the market's
+going to look like in each
+
+00:30:11.980 --> 00:30:12.800 align:middle line:90%
+of these countries.
+
+00:30:12.800 --> 00:30:23.220 align:middle line:84%
+So now let's imagine that
+we actually allow trade.
+
+00:30:23.220 --> 00:30:27.280 align:middle line:84%
+Well, if you allow trade,
+here's the miraculous piece.
+
+00:30:27.280 --> 00:30:32.700 align:middle line:84%
+By allowing trade, you
+create economies of scope.
+
+00:30:32.700 --> 00:30:36.550 align:middle line:84%
+Allowing trade creates
+economies of scope.
+
+00:30:36.550 --> 00:30:40.290 align:middle line:90%
+To see why, go to figure 18-3.
+
+00:30:40.290 --> 00:30:42.990 align:middle line:84%
+Imagine that both
+countries own--
+
+00:30:42.990 --> 00:30:45.480 align:middle line:90%
+oh, let's go to figure 183.
+
+00:30:45.480 --> 00:30:49.600 align:middle line:84%
+And if both countries
+only produce roses--
+
+00:30:49.600 --> 00:30:53.080 align:middle line:84%
+they set their workers to work
+24 hours a day producing roses,
+
+00:30:53.080 --> 00:30:55.547 align:middle line:90%
+then we end up with 36 roses.
+
+00:30:55.547 --> 00:30:56.380 align:middle line:90%
+How do we know that?
+
+00:30:56.380 --> 00:30:58.090 align:middle line:90%
+Well, look at figure 18-2.
+
+00:30:58.090 --> 00:30:59.770 align:middle line:84%
+If both countries
+only produce roses,
+
+00:30:59.770 --> 00:31:04.180 align:middle line:84%
+we get 36 roses, 24 in
+Columbia, 12 in the US.
+
+00:31:04.180 --> 00:31:05.920 align:middle line:84%
+If both countries only
+produce computers,
+
+00:31:05.920 --> 00:31:13.290 align:middle line:84%
+we get 11 computers, eight
+in the US, three in Colombia.
+
+00:31:13.290 --> 00:31:20.600 align:middle line:84%
+Now, but what happens if
+the countries specialize?
+
+00:31:20.600 --> 00:31:25.760 align:middle line:84%
+What if the US only
+produced computers,
+
+00:31:25.760 --> 00:31:29.750 align:middle line:84%
+and Columbia only
+produced roses?
+
+00:31:29.750 --> 00:31:32.000 align:middle line:84%
+Well, how many
+computers would we get?
+
+00:31:32.000 --> 00:31:34.760 align:middle line:90%
+We'd get eight computers.
+
+00:31:34.760 --> 00:31:36.780 align:middle line:90%
+How many roses would we get?
+
+00:31:36.780 --> 00:31:39.710 align:middle line:90%
+We'd get 24 cartons of roses.
+
+00:31:39.710 --> 00:31:46.070 align:middle line:84%
+If you graph that, you
+get a outward-bending PPF.
+
+00:31:46.070 --> 00:31:52.550 align:middle line:84%
+You've just created economies
+of scope, not through any magic,
+
+00:31:52.550 --> 00:31:57.920 align:middle line:84%
+but simply through
+comparative advantage yielding
+
+00:31:57.920 --> 00:31:59.750 align:middle line:90%
+specialization.
+
+00:31:59.750 --> 00:32:03.290 align:middle line:84%
+And that's the key
+insight of trade theory,
+
+00:32:03.290 --> 00:32:06.510 align:middle line:84%
+that comparative advantage
+yields specialization.
+
+00:32:06.510 --> 00:32:08.700 align:middle line:84%
+LeBron should just
+play basketball.
+
+00:32:08.700 --> 00:32:11.550 align:middle line:90%
+I should just do economics.
+
+00:32:11.550 --> 00:32:13.730 align:middle line:84%
+My landscape contractor
+should just mow my lawn.
+
+00:32:13.730 --> 00:32:17.480 align:middle line:84%
+LeBron shouldn't mess
+with mowing his lawn.
+
+00:32:17.480 --> 00:32:20.200 align:middle line:84%
+I shouldn't mess
+with mowing my lawn.
+
+00:32:20.200 --> 00:32:22.840 align:middle line:84%
+And the bottom line is, if
+you have comparative advantage
+
+00:32:22.840 --> 00:32:24.790 align:middle line:84%
+in a certain
+activity, you should
+
+00:32:24.790 --> 00:32:27.190 align:middle line:90%
+specialize in that activity.
+
+00:32:27.190 --> 00:32:33.760 align:middle line:84%
+By doing so, you create
+economies of scope, which
+
+00:32:33.760 --> 00:32:36.270 align:middle line:90%
+we also call gains from trade.
+
+00:32:36.270 --> 00:32:43.730 align:middle line:90%
+
+
+00:32:43.730 --> 00:32:47.156 align:middle line:84%
+You create gains from trade by
+allowing folks to specialize.
+
+00:32:47.156 --> 00:32:50.395 align:middle line:90%
+
+
+00:32:50.395 --> 00:32:56.680 align:middle line:84%
+So to see that
+further, let's imagine
+
+00:32:56.680 --> 00:33:02.260 align:middle line:84%
+that the relative trading
+price of computers is 4.
+
+00:33:02.260 --> 00:33:04.820 align:middle line:84%
+Now, you know what the relative
+prices are with autarky.
+
+00:33:04.820 --> 00:33:07.340 align:middle line:84%
+Once we open up the trade,
+it's going to depend on demand.
+
+00:33:07.340 --> 00:33:09.190 align:middle line:84%
+You can't tell me in
+a world with trading
+
+00:33:09.190 --> 00:33:10.310 align:middle line:90%
+what price is going to be.
+
+00:33:10.310 --> 00:33:13.951 align:middle line:84%
+I'm going to have to
+introduce the demand curve.
+
+00:33:13.951 --> 00:33:17.900 align:middle line:84%
+In autarky, it doesn't
+matter what demand is.
+
+00:33:17.900 --> 00:33:19.462 align:middle line:84%
+Perfect competition
+dictates this.
+
+00:33:19.462 --> 00:33:20.920 align:middle line:84%
+With trading, it
+matters because it
+
+00:33:20.920 --> 00:33:23.120 align:middle line:84%
+depends how much people want
+computers relative to roses,
+
+00:33:23.120 --> 00:33:24.380 align:middle line:90%
+and we don't know that yet.
+
+00:33:24.380 --> 00:33:25.908 align:middle line:90%
+So I'm going to make life easy.
+
+00:33:25.908 --> 00:33:27.200 align:middle line:90%
+I'm going to come back to this.
+
+00:33:27.200 --> 00:33:30.040 align:middle line:84%
+I'm going to start
+by just assuming
+
+00:33:30.040 --> 00:33:33.110 align:middle line:84%
+that the price of computers--
+there's free trade.
+
+00:33:33.110 --> 00:33:36.820 align:middle line:84%
+And on the world market,
+the price of computers
+
+00:33:36.820 --> 00:33:39.755 align:middle line:84%
+equals 4 times the
+price of roses.
+
+00:33:39.755 --> 00:33:42.130 align:middle line:84%
+I'm just going to assume that
+in the world market, that's
+
+00:33:42.130 --> 00:33:43.100 align:middle line:90%
+what happens.
+
+00:33:43.100 --> 00:33:44.757 align:middle line:84%
+I'll come back to
+how you get there.
+
+00:33:44.757 --> 00:33:47.090 align:middle line:84%
+But for now, it's easy to
+just start with assuming that.
+
+00:33:47.090 --> 00:33:48.507 align:middle line:84%
+So you open up to
+trade, and let's
+
+00:33:48.507 --> 00:33:53.410 align:middle line:84%
+assume the price for computers
+is 4 times the price of roses.
+
+00:33:53.410 --> 00:33:57.850 align:middle line:84%
+Well, what you can see
+is that by specializing,
+
+00:33:57.850 --> 00:34:00.500 align:middle line:84%
+we open up new
+consumption opportunities.
+
+00:34:00.500 --> 00:34:03.520 align:middle line:90%
+Go to figure 18-4.
+
+00:34:03.520 --> 00:34:09.889 align:middle line:84%
+The red line in figure 18-4
+was the autarky possibilities.
+
+00:34:09.889 --> 00:34:11.560 align:middle line:90%
+We saw that already.
+
+00:34:11.560 --> 00:34:18.449 align:middle line:84%
+The blue line is, with
+world trade at a price of 4,
+
+00:34:18.449 --> 00:34:20.770 align:middle line:90%
+the trade possibilities.
+
+00:34:20.770 --> 00:34:24.550 align:middle line:84%
+The blue line is everywhere
+outside the red line.
+
+00:34:24.550 --> 00:34:30.100 align:middle line:84%
+Each country can do better with
+trade, or they can do no worse.
+
+00:34:30.100 --> 00:34:34.659 align:middle line:84%
+So if Colombia only wants roses,
+they're no worse off with trade.
+
+00:34:34.659 --> 00:34:38.020 align:middle line:84%
+But if they want any
+computers, they're better off.
+
+00:34:38.020 --> 00:34:38.850 align:middle line:90%
+Why?
+
+00:34:38.850 --> 00:34:42.690 align:middle line:84%
+Because they can produce
+roses cheaply and trade them
+
+00:34:42.690 --> 00:34:44.670 align:middle line:90%
+for computers.
+
+00:34:44.670 --> 00:34:46.750 align:middle line:84%
+The US, if it only
+wants computers,
+
+00:34:46.750 --> 00:34:48.219 align:middle line:90%
+is no better off with trade.
+
+00:34:48.219 --> 00:34:51.389 align:middle line:84%
+But if it wants any
+roses, it's better off
+
+00:34:51.389 --> 00:34:55.170 align:middle line:84%
+because it can produce computers
+efficiently and then sell them
+
+00:34:55.170 --> 00:34:57.600 align:middle line:90%
+cheaply for roses.
+
+00:34:57.600 --> 00:35:03.180 align:middle line:84%
+So by allowing each
+country to specialize,
+
+00:35:03.180 --> 00:35:08.580 align:middle line:84%
+we can allow for expanded
+production possibilities.
+
+00:35:08.580 --> 00:35:10.690 align:middle line:84%
+By allowing each
+country to specialize,
+
+00:35:10.690 --> 00:35:16.820 align:middle line:84%
+we can allow for expanded
+production possibilities.
+
+00:35:16.820 --> 00:35:22.010 align:middle line:84%
+So basically, what this
+means is, as long as,
+
+00:35:22.010 --> 00:35:27.860 align:middle line:84%
+with a price ratio of
+4, as long as countries
+
+00:35:27.860 --> 00:35:30.030 align:middle line:84%
+want some of what the
+other country has,
+
+00:35:30.030 --> 00:35:33.960 align:middle line:84%
+you are better off with free
+trade than with autarky.
+
+00:35:33.960 --> 00:35:35.353 align:middle line:90%
+And that's the proof.
+
+00:35:35.353 --> 00:35:37.520 align:middle line:84%
+You're better off with free
+trade than with autarky.
+
+00:35:37.520 --> 00:35:41.630 align:middle line:84%
+And simply the magic
+that's happening here
+
+00:35:41.630 --> 00:35:44.742 align:middle line:84%
+is simply by allowing
+countries to specialize,
+
+00:35:44.742 --> 00:35:46.700 align:middle line:84%
+you get them to use their
+comparative advantage
+
+00:35:46.700 --> 00:35:47.900 align:middle line:90%
+to produce more.
+
+00:35:47.900 --> 00:35:50.930 align:middle line:84%
+With autarky, the
+US was inefficiently
+
+00:35:50.930 --> 00:35:52.730 align:middle line:90%
+forced to produce roses.
+
+00:35:52.730 --> 00:35:55.430 align:middle line:84%
+It's much more efficient to
+produce computers and trade them
+
+00:35:55.430 --> 00:35:56.600 align:middle line:90%
+for roses.
+
+00:35:56.600 --> 00:35:59.870 align:middle line:84%
+So by allowing that trade,
+we allowed more consumption
+
+00:35:59.870 --> 00:36:06.140 align:middle line:84%
+possibilities in both
+the US and in Colombia.
+
+00:36:06.140 --> 00:36:09.770 align:middle line:90%
+Questions about that?
+
+00:36:09.770 --> 00:36:14.710 align:middle line:84%
+Now, in this example,
+I made up the price.
+
+00:36:14.710 --> 00:36:17.030 align:middle line:90%
+So let's think more generally.
+
+00:36:17.030 --> 00:36:17.560 align:middle line:90%
+Yeah?
+
+00:36:17.560 --> 00:36:18.320 align:middle line:90%
+I'm sorry.
+
+00:36:18.320 --> 00:36:20.860 align:middle line:84%
+AUDIENCE: So how does the
+comparative advantages relate
+
+00:36:20.860 --> 00:36:23.470 align:middle line:90%
+to what [INAUDIBLE] trade?
+
+00:36:23.470 --> 00:36:24.610 align:middle line:90%
+[INAUDIBLE]
+
+00:36:24.610 --> 00:36:25.900 align:middle line:90%
+
+
+00:36:25.900 --> 00:36:27.320 align:middle line:90%
+PROFESSOR: Great question.
+
+00:36:27.320 --> 00:36:31.167 align:middle line:84%
+So what I've missed from this
+model is the whole demand side.
+
+00:36:31.167 --> 00:36:32.625 align:middle line:84%
+What they decide
+to keep themselves
+
+00:36:32.625 --> 00:36:33.430 align:middle line:84%
+and what they decide
+to trade is going
+
+00:36:33.430 --> 00:36:35.770 align:middle line:84%
+to depend on the relative
+demand for computers and roads
+
+00:36:35.770 --> 00:36:37.090 align:middle line:90%
+across the countries.
+
+00:36:37.090 --> 00:36:40.040 align:middle line:84%
+That's going to yield this
+price, which I just made up.
+
+00:36:40.040 --> 00:36:42.040 align:middle line:84%
+So basically, what they're
+going to decide to do
+
+00:36:42.040 --> 00:36:44.860 align:middle line:84%
+is going to depend on how much
+each country wants computers
+
+00:36:44.860 --> 00:36:47.185 align:middle line:90%
+and roses.
+
+00:36:47.185 --> 00:36:50.240 align:middle line:84%
+So to see that, let's
+go to figure 18-5,
+
+00:36:50.240 --> 00:36:52.932 align:middle line:90%
+which is a little confusing.
+
+00:36:52.932 --> 00:36:56.630 align:middle line:84%
+But basically,
+what this says is--
+
+00:36:56.630 --> 00:37:03.100 align:middle line:84%
+let's start at point
+B. Let's imagine
+
+00:37:03.100 --> 00:37:10.290 align:middle line:84%
+we're at point B. At point
+B, the price ratio is 4.
+
+00:37:10.290 --> 00:37:13.330 align:middle line:84%
+Four cartons of rose
+yield one computer.
+
+00:37:13.330 --> 00:37:18.210 align:middle line:84%
+But let's say that
+at point B, there's
+
+00:37:18.210 --> 00:37:22.080 align:middle line:84%
+an overall increase in
+world demand for computers.
+
+00:37:22.080 --> 00:37:24.930 align:middle line:84%
+Folks want more computers
+than point B. So point
+
+00:37:24.930 --> 00:37:27.130 align:middle line:90%
+B yields eight computers a day.
+
+00:37:27.130 --> 00:37:31.630 align:middle line:84%
+And let's say the world in
+general wants more than that.
+
+00:37:31.630 --> 00:37:37.710 align:middle line:84%
+So in that case, you would
+move down from point B
+
+00:37:37.710 --> 00:37:41.760 align:middle line:84%
+along that segment
+towards C. Colombia
+
+00:37:41.760 --> 00:37:45.090 align:middle line:84%
+would then say, look, I'm going
+to start producing computers.
+
+00:37:45.090 --> 00:37:47.020 align:middle line:90%
+It's relatively inefficient.
+
+00:37:47.020 --> 00:37:48.580 align:middle line:84%
+But if the world
+really wants them,
+
+00:37:48.580 --> 00:37:50.050 align:middle line:90%
+that's what I'm going to do.
+
+00:37:50.050 --> 00:37:53.310 align:middle line:84%
+I'm still going to
+trade, but I'm not
+
+00:37:53.310 --> 00:37:55.470 align:middle line:90%
+going to purely specialize.
+
+00:37:55.470 --> 00:38:00.420 align:middle line:84%
+So pure specialization
+is a special case.
+
+00:38:00.420 --> 00:38:04.600 align:middle line:84%
+In general, countries,
+they'll only purely
+
+00:38:04.600 --> 00:38:06.100 align:middle line:84%
+specialize under
+certain conditions.
+
+00:38:06.100 --> 00:38:08.840 align:middle line:84%
+Generally, countries will
+produce some of both.
+
+00:38:08.840 --> 00:38:10.817 align:middle line:84%
+But they'll still
+relatively specialize
+
+00:38:10.817 --> 00:38:12.900 align:middle line:84%
+in the thing they have a
+comparative advantage in.
+
+00:38:12.900 --> 00:38:13.920 align:middle line:90%
+Let me say that again.
+
+00:38:13.920 --> 00:38:17.510 align:middle line:84%
+Pure specialization only
+emerges as a particular case.
+
+00:38:17.510 --> 00:38:22.250 align:middle line:84%
+In general, countries
+will shift--
+
+00:38:22.250 --> 00:38:24.980 align:middle line:84%
+once you open it up to
+international trade,
+
+00:38:24.980 --> 00:38:28.340 align:middle line:84%
+countries will shift towards
+producing the goods they have
+
+00:38:28.340 --> 00:38:29.830 align:middle line:90%
+a comparative advantage in.
+
+00:38:29.830 --> 00:38:31.080 align:middle line:90%
+They might not go all the way.
+
+00:38:31.080 --> 00:38:33.780 align:middle line:84%
+It won't be as extreme as my
+pure specialization example.
+
+00:38:33.780 --> 00:38:36.050 align:middle line:90%
+But the direction is clear.
+
+00:38:36.050 --> 00:38:40.140 align:middle line:84%
+Now, at some point,
+that will end.
+
+00:38:40.140 --> 00:38:46.010 align:middle line:84%
+Imagine that we get to a point
+where the price of computers
+
+00:38:46.010 --> 00:38:48.770 align:middle line:90%
+relative to roses is 10.
+
+00:38:48.770 --> 00:38:51.810 align:middle line:84%
+Imagine demand for computers
+is such, relative to roses,
+
+00:38:51.810 --> 00:38:56.000 align:middle line:84%
+the price of computers
+relative to roses is 10.
+
+00:38:56.000 --> 00:39:02.850 align:middle line:84%
+Well, basically, that would say,
+a Colombian producer says, look,
+
+00:39:02.850 --> 00:39:04.610 align:middle line:90%
+I have a choice.
+
+00:39:04.610 --> 00:39:14.300 align:middle line:84%
+I can give up one box of
+roses and get 10 computer--
+
+00:39:14.300 --> 00:39:14.820 align:middle line:90%
+I'm sorry.
+
+00:39:14.820 --> 00:39:17.600 align:middle line:84%
+Basically, if I
+produce one computer,
+
+00:39:17.600 --> 00:39:20.408 align:middle line:90%
+it will yield 10 box of roses.
+
+00:39:20.408 --> 00:39:22.950 align:middle line:84%
+If the world price gets to 10,
+it'll yield 10 boxes of roses.
+
+00:39:22.950 --> 00:39:25.020 align:middle line:84%
+At that point, Colombia
+will say, forget it,
+
+00:39:25.020 --> 00:39:28.560 align:middle line:84%
+I'm just going to
+produce computers, too.
+
+00:39:28.560 --> 00:39:30.320 align:middle line:84%
+So you can imagine a
+world where everyone
+
+00:39:30.320 --> 00:39:31.680 align:middle line:90%
+specializes in computers.
+
+00:39:31.680 --> 00:39:33.690 align:middle line:84%
+Likewise, the price of
+computers is low enough,
+
+00:39:33.690 --> 00:39:35.570 align:middle line:84%
+everyone can
+specialize in roses.
+
+00:39:35.570 --> 00:39:37.580 align:middle line:84%
+So where you end
+up on this graph
+
+00:39:37.580 --> 00:39:39.890 align:middle line:90%
+depends on the relative demands.
+
+00:39:39.890 --> 00:39:41.313 align:middle line:90%
+That is much more complicated.
+
+00:39:41.313 --> 00:39:42.480 align:middle line:90%
+I'm not going to model that.
+
+00:39:42.480 --> 00:39:43.770 align:middle line:84%
+I go back and forth whether
+I should model that,
+
+00:39:43.770 --> 00:39:44.730 align:middle line:90%
+but I'll take another half hour.
+
+00:39:44.730 --> 00:39:45.660 align:middle line:90%
+It's not worth it.
+
+00:39:45.660 --> 00:39:48.395 align:middle line:84%
+I think we can get the
+intuition without the model.
+
+00:39:48.395 --> 00:39:54.090 align:middle line:84%
+The basic intuition is, A,
+for prices in a broad range,
+
+00:39:54.090 --> 00:39:58.830 align:middle line:84%
+from a price of 3/2 to a price
+of 8, prices in that range,
+
+00:39:58.830 --> 00:40:01.080 align:middle line:90%
+there'll be some specialization.
+
+00:40:01.080 --> 00:40:03.120 align:middle line:84%
+As long as you are
+somewhere on that PPF,
+
+00:40:03.120 --> 00:40:04.490 align:middle line:90%
+there'll be some specialization.
+
+00:40:04.490 --> 00:40:06.570 align:middle line:84%
+If prices get too
+low or too high,
+
+00:40:06.570 --> 00:40:08.210 align:middle line:84%
+you won't have
+specialization anymore.
+
+00:40:08.210 --> 00:40:10.458 align:middle line:84%
+But in general, you
+get specialization.
+
+00:40:10.458 --> 00:40:12.250 align:middle line:84%
+How much specialization
+you're going to get
+
+00:40:12.250 --> 00:40:14.020 align:middle line:84%
+is going to depend on the
+relative demand for the two
+
+00:40:14.020 --> 00:40:14.750 align:middle line:90%
+goods.
+
+00:40:14.750 --> 00:40:16.700 align:middle line:84%
+If the world mostly
+wants computers,
+
+00:40:16.700 --> 00:40:18.950 align:middle line:84%
+then the US will produce
+more computers than Columbia.
+
+00:40:18.950 --> 00:40:20.620 align:middle line:84%
+Columbia will
+still produce some.
+
+00:40:20.620 --> 00:40:23.690 align:middle line:84%
+If the world mostly wants
+roses, then Columbia
+
+00:40:23.690 --> 00:40:25.190 align:middle line:84%
+will produce more
+roses than the US,
+
+00:40:25.190 --> 00:40:28.150 align:middle line:84%
+but the US will
+still produce some.
+
+00:40:28.150 --> 00:40:31.360 align:middle line:90%
+Questions about that?
+
+00:40:31.360 --> 00:40:35.590 align:middle line:84%
+So the bottom line is,
+comparative advantage yields
+
+00:40:35.590 --> 00:40:36.950 align:middle line:90%
+specialization.
+
+00:40:36.950 --> 00:40:38.810 align:middle line:90%
+And that yields gains to trade.
+
+00:40:38.810 --> 00:40:40.460 align:middle line:90%
+So that's the thought linkage.
+
+00:40:40.460 --> 00:40:46.300 align:middle line:84%
+Comparative advantage means
+that folks want to specialize,
+
+00:40:46.300 --> 00:40:49.720 align:middle line:90%
+which yields gains from trade.
+
+00:40:49.720 --> 00:40:55.990 align:middle line:84%
+If there was no trade, LeBron
+would have to mow his lawn.
+
+00:40:55.990 --> 00:40:57.110 align:middle line:90%
+Think about that.
+
+00:40:57.110 --> 00:40:58.473 align:middle line:90%
+If there was no trade, LeBron--
+
+00:40:58.473 --> 00:40:59.890 align:middle line:84%
+LeBron still cares
+about his lawn.
+
+00:40:59.890 --> 00:41:01.960 align:middle line:84%
+He'll still have
+to mow his lawn.
+
+00:41:01.960 --> 00:41:03.980 align:middle line:84%
+That would be giving
+up basketball.
+
+00:41:03.980 --> 00:41:06.790 align:middle line:84%
+We all value it many, many
+times his mowing his lawn.
+
+00:41:06.790 --> 00:41:08.370 align:middle line:90%
+That's inefficient.
+
+00:41:08.370 --> 00:41:11.430 align:middle line:84%
+We are losing-- we
+are happy to trade
+
+00:41:11.430 --> 00:41:14.520 align:middle line:84%
+me mowing LeBron's lawn for
+getting to watch LeBron play
+
+00:41:14.520 --> 00:41:15.190 align:middle line:90%
+basketball.
+
+00:41:15.190 --> 00:41:18.340 align:middle line:84%
+We're all happy to make that
+trade, probably even me.
+
+00:41:18.340 --> 00:41:19.312 align:middle line:90%
+I like basketball.
+
+00:41:19.312 --> 00:41:20.770 align:middle line:84%
+We're all happy to
+make that trade.
+
+00:41:20.770 --> 00:41:25.440 align:middle line:84%
+So by not allowing that trade,
+we make society worse off.
+
+00:41:25.440 --> 00:41:27.360 align:middle line:84%
+That's why free
+trade makes society
+
+00:41:27.360 --> 00:41:29.650 align:middle line:84%
+better off because
+without free trade,
+
+00:41:29.650 --> 00:41:33.450 align:middle line:84%
+people can't take advantage
+of what they're best at.
+
+00:41:33.450 --> 00:41:36.360 align:middle line:84%
+And that's why we
+like free trade.
+
+00:41:36.360 --> 00:41:39.810 align:middle line:90%
+OK, questions about that?
+
+00:41:39.810 --> 00:41:44.430 align:middle line:84%
+Now, that raises the really
+interesting question of,
+
+00:41:44.430 --> 00:41:48.840 align:middle line:84%
+where does comparative
+advantage come from?
+
+00:41:48.840 --> 00:41:51.250 align:middle line:84%
+If comparative advantage
+is so important,
+
+00:41:51.250 --> 00:41:54.030 align:middle line:90%
+where does it come from?
+
+00:41:54.030 --> 00:41:56.610 align:middle line:84%
+It really can come
+from two places.
+
+00:41:56.610 --> 00:41:58.723 align:middle line:84%
+As the LeBron
+example illustrates,
+
+00:41:58.723 --> 00:42:00.390 align:middle line:84%
+the first place of
+comparative advantage
+
+00:42:00.390 --> 00:42:02.126 align:middle line:84%
+is what we call
+factor endowments.
+
+00:42:02.126 --> 00:42:07.070 align:middle line:90%
+
+
+00:42:07.070 --> 00:42:09.480 align:middle line:90%
+Basically, who's born with what?
+
+00:42:09.480 --> 00:42:11.990 align:middle line:84%
+LeBron was born with
+an innate ability
+
+00:42:11.990 --> 00:42:14.295 align:middle line:84%
+to be better at
+basketball than I am.
+
+00:42:14.295 --> 00:42:15.920 align:middle line:84%
+I'm not saying if
+LeBron never tried,
+
+00:42:15.920 --> 00:42:17.670 align:middle line:84%
+and I spent my whole life, I
+couldn't be better than him.
+
+00:42:17.670 --> 00:42:19.490 align:middle line:84%
+But he has an enormous
+advantage physically
+
+00:42:19.490 --> 00:42:23.810 align:middle line:84%
+over me in playing basketball,
+his factor endowment.
+
+00:42:23.810 --> 00:42:28.700 align:middle line:84%
+Likewise, Canada was endowed
+with massive amounts of forest
+
+00:42:28.700 --> 00:42:35.480 align:middle line:84%
+land, so they have a comparative
+advantage in producing timber.
+
+00:42:35.480 --> 00:42:40.100 align:middle line:84%
+China is endowed with
+1.5 billion people,
+
+00:42:40.100 --> 00:42:42.770 align:middle line:84%
+so they have a factor
+endowment comparative advantage
+
+00:42:42.770 --> 00:42:46.550 align:middle line:84%
+in producing
+labor-intensive goods.
+
+00:42:46.550 --> 00:42:50.480 align:middle line:84%
+Basically, certain
+times, countries
+
+00:42:50.480 --> 00:42:52.640 align:middle line:84%
+have factor endowments
+that give them
+
+00:42:52.640 --> 00:42:55.880 align:middle line:84%
+an advantage, like timber
+in Canada or labor in China.
+
+00:42:55.880 --> 00:42:59.060 align:middle line:84%
+But comparative
+advantage can also
+
+00:42:59.060 --> 00:43:01.176 align:middle line:90%
+be created through technology.
+
+00:43:01.176 --> 00:43:06.760 align:middle line:90%
+
+
+00:43:06.760 --> 00:43:12.170 align:middle line:84%
+There's no reason the
+US is better than--
+
+00:43:12.170 --> 00:43:13.090 align:middle line:90%
+I don't know--
+
+00:43:13.090 --> 00:43:15.890 align:middle line:84%
+Indonesia at
+producing computers.
+
+00:43:15.890 --> 00:43:18.100 align:middle line:84%
+The US isn't that much
+bigger than Indonesia.
+
+00:43:18.100 --> 00:43:24.070 align:middle line:84%
+But we've pushed along the
+technological frontier,
+
+00:43:24.070 --> 00:43:26.890 align:middle line:84%
+largely through investing
+in human capital,
+
+00:43:26.890 --> 00:43:29.380 align:middle line:84%
+to give ourselves a
+technological comparative
+
+00:43:29.380 --> 00:43:30.290 align:middle line:90%
+advantage.
+
+00:43:30.290 --> 00:43:32.110 align:middle line:84%
+Comparative advantage
+versus Indonesia
+
+00:43:32.110 --> 00:43:33.770 align:middle line:84%
+does not come from
+anything innate.
+
+00:43:33.770 --> 00:43:34.885 align:middle line:84%
+It's nothing about
+the land of the US
+
+00:43:34.885 --> 00:43:36.718 align:middle line:84%
+that makes us better
+at producing computers.
+
+00:43:36.718 --> 00:43:37.730 align:middle line:90%
+You don't grow anything.
+
+00:43:37.730 --> 00:43:39.580 align:middle line:84%
+We're better because
+we've moved further
+
+00:43:39.580 --> 00:43:43.250 align:middle line:84%
+along the
+technological frontier.
+
+00:43:43.250 --> 00:43:47.110 align:middle line:84%
+So comparative advantage can be
+innate, or it can be produced.
+
+00:43:47.110 --> 00:43:51.130 align:middle line:84%
+And that is why a huge debate
+around international trade
+
+00:43:51.130 --> 00:43:55.090 align:middle line:84%
+is basically, how do we get
+ahead of other countries?
+
+00:43:55.090 --> 00:44:04.800 align:middle line:84%
+If you think about President
+Biden's CHIPS and Science Act,
+
+00:44:04.800 --> 00:44:08.910 align:middle line:84%
+a lot of what that act
+did-- it put $52 billion
+
+00:44:08.910 --> 00:44:13.147 align:middle line:84%
+into subsidizing the production
+of semiconductors in the US.
+
+00:44:13.147 --> 00:44:15.480 align:middle line:84%
+Many of you may not know about
+the semiconductor market.
+
+00:44:15.480 --> 00:44:17.605 align:middle line:84%
+China's semiconductor
+market-- while semiconductors
+
+00:44:17.605 --> 00:44:19.800 align:middle line:84%
+were invented here in
+the US, and we still
+
+00:44:19.800 --> 00:44:22.660 align:middle line:84%
+lead technologically in the
+innovation in semiconductors,
+
+00:44:22.660 --> 00:44:24.460 align:middle line:90%
+we don't produce semiconductors.
+
+00:44:24.460 --> 00:44:27.970 align:middle line:84%
+Indeed, a somewhat scary fact,
+if you follow geopolitics,
+
+00:44:27.970 --> 00:44:31.230 align:middle line:84%
+is 75% of all semiconductors
+in the world are produced
+
+00:44:31.230 --> 00:44:34.170 align:middle line:90%
+within 100 miles of China.
+
+00:44:34.170 --> 00:44:37.560 align:middle line:84%
+Now, if you think that you're
+worried about a war with China,
+
+00:44:37.560 --> 00:44:40.140 align:middle line:84%
+then that's kind of
+a worrisome fact.
+
+00:44:40.140 --> 00:44:43.395 align:middle line:84%
+Moreover, there's the
+view that, gee, we
+
+00:44:43.395 --> 00:44:45.270 align:middle line:84%
+don't have a comparative
+advantage in trading
+
+00:44:45.270 --> 00:44:47.350 align:middle line:84%
+semiconductors because
+China produces them all.
+
+00:44:47.350 --> 00:44:49.080 align:middle line:84%
+What if we produce
+semi-- what if we
+
+00:44:49.080 --> 00:44:51.540 align:middle line:84%
+invested in the technology
+of manufacturing?
+
+00:44:51.540 --> 00:44:54.040 align:middle line:84%
+Rather than investing in
+the technology of invention,
+
+00:44:54.040 --> 00:44:56.410 align:middle line:84%
+what if you invest in the
+technology of manufacturing?
+
+00:44:56.410 --> 00:44:58.330 align:middle line:84%
+If we got better at
+manufacturing than China,
+
+00:44:58.330 --> 00:44:59.670 align:middle line:84%
+then we would have a
+comparative advantage
+
+00:44:59.670 --> 00:45:01.510 align:middle line:84%
+in producing semiconductors,
+which not only would
+
+00:45:01.510 --> 00:45:02.885 align:middle line:84%
+help our national
+security, would
+
+00:45:02.885 --> 00:45:04.490 align:middle line:90%
+be a vital economic victory.
+
+00:45:04.490 --> 00:45:07.210 align:middle line:84%
+And that's the idea of
+the CHIPS and Science Act
+
+00:45:07.210 --> 00:45:09.970 align:middle line:84%
+is, let's put money
+into investing
+
+00:45:09.970 --> 00:45:12.807 align:middle line:84%
+in cutting-edge manufacturing,
+not just for economic security,
+
+00:45:12.807 --> 00:45:14.890 align:middle line:84%
+but eventually give us a
+technological comparative
+
+00:45:14.890 --> 00:45:17.497 align:middle line:90%
+advantage.
+
+00:45:17.497 --> 00:45:19.580 align:middle line:84%
+So that's another source
+of comparative advantage.
+
+00:45:19.580 --> 00:45:20.570 align:middle line:90%
+But there's a third source.
+
+00:45:20.570 --> 00:45:21.612 align:middle line:90%
+I should have said three.
+
+00:45:21.612 --> 00:45:26.810 align:middle line:84%
+There's a third source,
+which is not so happy.
+
+00:45:26.810 --> 00:45:29.890 align:middle line:90%
+And we might call it--
+
+00:45:29.890 --> 00:45:31.430 align:middle line:84%
+I don't know of a
+good label for it.
+
+00:45:31.430 --> 00:45:36.820 align:middle line:84%
+But we'll just call
+it destructive routes,
+
+00:45:36.820 --> 00:45:40.240 align:middle line:84%
+destructive routes to
+competitive advantage.
+
+00:45:40.240 --> 00:45:43.090 align:middle line:90%
+Let me give a simple example.
+
+00:45:43.090 --> 00:45:48.340 align:middle line:84%
+One reason that China has a
+comparative advantage not only
+
+00:45:48.340 --> 00:45:51.520 align:middle line:84%
+in things like producing
+textiles, but producing things
+
+00:45:51.520 --> 00:45:54.280 align:middle line:84%
+like batteries, is because
+they have really weak
+
+00:45:54.280 --> 00:45:56.950 align:middle line:90%
+environmental regulations.
+
+00:45:56.950 --> 00:46:00.300 align:middle line:84%
+So in the US, if you want
+to set up a battery factory,
+
+00:46:00.300 --> 00:46:03.410 align:middle line:84%
+you have to pass
+a battery of tests
+
+00:46:03.410 --> 00:46:06.572 align:middle line:84%
+to show that you're not
+doing environmental damage,
+
+00:46:06.572 --> 00:46:08.280 align:middle line:84%
+you're not harming
+the people around you.
+
+00:46:08.280 --> 00:46:10.100 align:middle line:90%
+In China, you don't.
+
+00:46:10.100 --> 00:46:13.550 align:middle line:84%
+So in China, one of the leading
+battery manufacturing plants
+
+00:46:13.550 --> 00:46:17.690 align:middle line:84%
+was leaking the materials that
+are made to use batteries,
+
+00:46:17.690 --> 00:46:21.980 align:middle line:84%
+and many hundreds of
+people died or got sick
+
+00:46:21.980 --> 00:46:23.787 align:middle line:90%
+in the nearby villages.
+
+00:46:23.787 --> 00:46:25.370 align:middle line:84%
+Now, China had a
+comparative advantage
+
+00:46:25.370 --> 00:46:26.530 align:middle line:84%
+at producing batteries,
+so they could do it
+
+00:46:26.530 --> 00:46:27.510 align:middle line:90%
+more cheaply than we could.
+
+00:46:27.510 --> 00:46:28.950 align:middle line:84%
+So we're buying
+Chinese batteries.
+
+00:46:28.950 --> 00:46:31.010 align:middle line:90%
+But at what cost?
+
+00:46:31.010 --> 00:46:32.930 align:middle line:84%
+At the cost of making
+our environment worse
+
+00:46:32.930 --> 00:46:35.240 align:middle line:90%
+and harming people around them.
+
+00:46:35.240 --> 00:46:36.600 align:middle line:90%
+You can go further.
+
+00:46:36.600 --> 00:46:38.390 align:middle line:84%
+We often heard the
+term sweatshops
+
+00:46:38.390 --> 00:46:40.970 align:middle line:84%
+is a term you hear, the idea of
+people who are getting poorly
+
+00:46:40.970 --> 00:46:42.433 align:middle line:90%
+paid to do hard jobs.
+
+00:46:42.433 --> 00:46:43.850 align:middle line:84%
+Many people would
+argue that China
+
+00:46:43.850 --> 00:46:48.090 align:middle line:84%
+has a comparative advantage in
+producing things like textiles
+
+00:46:48.090 --> 00:46:50.630 align:middle line:84%
+because their workers are
+working in terrible conditions
+
+00:46:50.630 --> 00:46:52.227 align:middle line:90%
+and leading horrible lives.
+
+00:46:52.227 --> 00:46:53.810 align:middle line:84%
+Now, we'll come back
+to that next time
+
+00:46:53.810 --> 00:46:56.400 align:middle line:84%
+and ask if that's really
+a valid criticism.
+
+00:46:56.400 --> 00:46:58.930 align:middle line:84%
+But other people might call
+that a destructive route.
+
+00:46:58.930 --> 00:47:00.790 align:middle line:90%
+Or think about child labor.
+
+00:47:00.790 --> 00:47:04.220 align:middle line:84%
+In the US, child labor
+is banned, rightly.
+
+00:47:04.220 --> 00:47:05.810 align:middle line:90%
+In other countries, it's not.
+
+00:47:05.810 --> 00:47:08.770 align:middle line:84%
+So if other countries
+use child labor
+
+00:47:08.770 --> 00:47:11.600 align:middle line:84%
+as a way to get a
+comparative advantage,
+
+00:47:11.600 --> 00:47:13.420 align:middle line:90%
+we might not like that so much.
+
+00:47:13.420 --> 00:47:15.410 align:middle line:90%
+So that's where we start to--
+
+00:47:15.410 --> 00:47:16.910 align:middle line:84%
+next time, we'll
+get into this more.
+
+00:47:16.910 --> 00:47:19.990 align:middle line:84%
+That's where we start to
+see, gee, maybe free trade
+
+00:47:19.990 --> 00:47:21.770 align:middle line:90%
+isn't all it's cracked up to be.
+
+00:47:21.770 --> 00:47:24.640 align:middle line:84%
+If the way you get comparative
+advantage can be destructive,
+
+00:47:24.640 --> 00:47:27.310 align:middle line:84%
+then maybe we're a little
+worried about free trade.
+
+00:47:27.310 --> 00:47:31.720 align:middle line:84%
+We add on top of that
+the fact that free trade
+
+00:47:31.720 --> 00:47:34.150 align:middle line:84%
+means that we get cheaper
+roses, but people in the US
+
+00:47:34.150 --> 00:47:36.027 align:middle line:84%
+lose their jobs, and
+we care about jobs.
+
+00:47:36.027 --> 00:47:38.110 align:middle line:84%
+That's another reason it
+might be a little worried
+
+00:47:38.110 --> 00:47:38.943 align:middle line:90%
+about free trade.
+
+00:47:38.943 --> 00:47:40.360 align:middle line:84%
+So next time, we're
+going to start
+
+00:47:40.360 --> 00:47:42.580 align:middle line:84%
+to ask, how do we
+think about the welfare
+
+00:47:42.580 --> 00:47:43.930 align:middle line:90%
+economics of free trade?
+
+00:47:43.930 --> 00:47:45.620 align:middle line:84%
+And are there
+arguments against it?
+
+00:47:45.620 --> 00:47:47.947 align:middle line:84%
+And what should
+governments do if they
+
+00:47:47.947 --> 00:47:49.780 align:middle line:84%
+don't feel free trade
+is working to the best
+
+00:47:49.780 --> 00:47:51.520 align:middle line:90%
+advantage of the world?
+
+00:47:51.520 --> 00:47:53.670 align:middle line:90%
+We'll go there next time.
+
+00:47:53.670 --> 00:47:57.000 align:middle line:90%

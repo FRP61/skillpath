@@ -1,0 +1,4069 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.445 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.445 --> 00:00:04.401 align:middle line:90%
+[RUSTLING]
+
+00:00:04.401 --> 00:00:06.846 align:middle line:90%
+[CLICKING]
+
+00:00:06.846 --> 00:00:11.060 align:middle line:90%
+
+
+00:00:11.060 --> 00:00:12.440 align:middle line:90%
+JONATHAN GRUBER: All right.
+
+00:00:12.440 --> 00:00:15.350 align:middle line:90%
+OK, let's get started.
+
+00:00:15.350 --> 00:00:20.570 align:middle line:84%
+So today we're going to continue
+our discussion of factor
+
+00:00:20.570 --> 00:00:21.083 align:middle line:90%
+markets.
+
+00:00:21.083 --> 00:00:23.000 align:middle line:84%
+But really, what we're
+going to focus on today
+
+00:00:23.000 --> 00:00:27.350 align:middle line:84%
+is essentially taking the
+insights for capital markets
+
+00:00:27.350 --> 00:00:32.030 align:middle line:84%
+and thinking about how
+individuals and firms make
+
+00:00:32.030 --> 00:00:33.630 align:middle line:90%
+decisions over time.
+
+00:00:33.630 --> 00:00:36.650 align:middle line:84%
+Last time we talked about the
+interest rate and its role
+
+00:00:36.650 --> 00:00:39.150 align:middle line:84%
+in equilibrating
+capital markets.
+
+00:00:39.150 --> 00:00:41.750 align:middle line:84%
+We talked about the
+demand for capital
+
+00:00:41.750 --> 00:00:44.143 align:middle line:84%
+being driven by the marginal
+revenue product of capital.
+
+00:00:44.143 --> 00:00:45.560 align:middle line:84%
+But then the more
+interesting side
+
+00:00:45.560 --> 00:00:48.560 align:middle line:84%
+was the supply of capital being
+driven by individual decisions
+
+00:00:48.560 --> 00:00:50.180 align:middle line:90%
+on how much to save.
+
+00:00:50.180 --> 00:00:52.220 align:middle line:84%
+That savings went
+into either the bank
+
+00:00:52.220 --> 00:00:54.150 align:middle line:84%
+or into corporate
+bonds or stocks.
+
+00:00:54.150 --> 00:00:57.500 align:middle line:84%
+And that's the money that firms
+borrow to make investments.
+
+00:00:57.500 --> 00:00:59.220 align:middle line:84%
+I wanted-- this
+lecture is basically
+
+00:00:59.220 --> 00:01:01.900 align:middle line:84%
+going to dive into that and
+think about in the real world,
+
+00:01:01.900 --> 00:01:04.440 align:middle line:84%
+how do we think about these
+savings and investment
+
+00:01:04.440 --> 00:01:06.720 align:middle line:84%
+decisions-- decisions that
+will be so important to you
+
+00:01:06.720 --> 00:01:09.060 align:middle line:84%
+as individuals and
+maybe someday to you
+
+00:01:09.060 --> 00:01:11.260 align:middle line:84%
+as business owners
+or executives?
+
+00:01:11.260 --> 00:01:14.160 align:middle line:84%
+And I want to start by
+discussing the key concept
+
+00:01:14.160 --> 00:01:16.240 align:middle line:90%
+of present value.
+
+00:01:16.240 --> 00:01:18.090 align:middle line:84%
+One of the most
+important concepts
+
+00:01:18.090 --> 00:01:23.700 align:middle line:84%
+in both economics and finance
+is the concept of present value.
+
+00:01:23.700 --> 00:01:26.980 align:middle line:84%
+The basic idea of present
+value is quite simple,
+
+00:01:26.980 --> 00:01:29.490 align:middle line:84%
+which is that a
+dollar in the future
+
+00:01:29.490 --> 00:01:33.480 align:middle line:90%
+is worth less than a dollar now.
+
+00:01:33.480 --> 00:01:35.183 align:middle line:84%
+And the reason a
+dollar in the future
+
+00:01:35.183 --> 00:01:36.600 align:middle line:84%
+is worth less than
+a dollar now is
+
+00:01:36.600 --> 00:01:38.670 align:middle line:84%
+because you had
+that dollar now, you
+
+00:01:38.670 --> 00:01:41.400 align:middle line:90%
+could save it and make interest.
+
+00:01:41.400 --> 00:01:44.220 align:middle line:84%
+So delaying getting
+money till the future
+
+00:01:44.220 --> 00:01:46.230 align:middle line:90%
+has an opportunity cost.
+
+00:01:46.230 --> 00:01:50.130 align:middle line:84%
+You've missed the opportunity
+to earn interest on that money
+
+00:01:50.130 --> 00:01:51.930 align:middle line:90%
+today.
+
+00:01:51.930 --> 00:01:54.840 align:middle line:84%
+So essentially, the
+idea is you can't just
+
+00:01:54.840 --> 00:01:56.920 align:middle line:84%
+add up money that comes
+in different periods.
+
+00:01:56.920 --> 00:01:58.695 align:middle line:84%
+You can't say, if
+I have a dollar
+
+00:01:58.695 --> 00:02:00.070 align:middle line:84%
+today and a dollar
+in five years,
+
+00:02:00.070 --> 00:02:01.900 align:middle line:90%
+a dollar in 10 years, that's $3.
+
+00:02:01.900 --> 00:02:03.160 align:middle line:90%
+You can't make that statement.
+
+00:02:03.160 --> 00:02:04.383 align:middle line:90%
+Those are not the same thing.
+
+00:02:04.383 --> 00:02:06.300 align:middle line:84%
+That'd be like saying,
+I have a pound of gold,
+
+00:02:06.300 --> 00:02:08.530 align:middle line:84%
+and a pound of apples,
+and a pound of butter.
+
+00:02:08.530 --> 00:02:10.229 align:middle line:90%
+So I have 3 pounds.
+
+00:02:10.229 --> 00:02:11.248 align:middle line:90%
+You wouldn't say that.
+
+00:02:11.248 --> 00:02:13.540 align:middle line:84%
+You'd say, well, those are
+worth very different things.
+
+00:02:13.540 --> 00:02:16.110 align:middle line:84%
+I can't just add
+them up and put them
+
+00:02:16.110 --> 00:02:18.210 align:middle line:90%
+in one unit, which is pounds.
+
+00:02:18.210 --> 00:02:21.450 align:middle line:84%
+Likewise, you can't just add
+up dollars today and dollars
+
+00:02:21.450 --> 00:02:23.430 align:middle line:84%
+in the future and
+put them on group
+
+00:02:23.430 --> 00:02:25.080 align:middle line:90%
+and just say they're dollars.
+
+00:02:25.080 --> 00:02:29.520 align:middle line:84%
+You need to actually think
+about how to put these
+
+00:02:29.520 --> 00:02:31.810 align:middle line:90%
+into common values.
+
+00:02:31.810 --> 00:02:36.300 align:middle line:84%
+So with apples and gold and
+butter, we might use dollars.
+
+00:02:36.300 --> 00:02:38.490 align:middle line:84%
+With money in different
+periods, we're
+
+00:02:38.490 --> 00:02:41.052 align:middle line:84%
+going to use the concept
+of present value.
+
+00:02:41.052 --> 00:02:42.510 align:middle line:84%
+Essentially, what
+we're going to do
+
+00:02:42.510 --> 00:02:45.720 align:middle line:84%
+is we're going say take
+all future dollar flows
+
+00:02:45.720 --> 00:02:49.210 align:middle line:84%
+and translate them
+into today's terms.
+
+00:02:49.210 --> 00:02:52.260 align:middle line:84%
+The present value of a
+dollar at any point in time
+
+00:02:52.260 --> 00:02:57.721 align:middle line:84%
+is what it's worth in the
+present, what it's worth today.
+
+00:02:57.721 --> 00:03:05.650 align:middle line:84%
+So suppose, for example, that
+the interest rate is 10%,
+
+00:03:05.650 --> 00:03:07.530 align:middle line:90%
+and you start--
+
+00:03:07.530 --> 00:03:12.310 align:middle line:84%
+and that you want to
+have $100 next year.
+
+00:03:12.310 --> 00:03:15.520 align:middle line:84%
+You would like to
+have $100 next year.
+
+00:03:15.520 --> 00:03:17.180 align:middle line:84%
+Well, so in other
+words, you know
+
+00:03:17.180 --> 00:03:21.615 align:middle line:84%
+that if you put some
+amount y into the bank,
+
+00:03:21.615 --> 00:03:23.240 align:middle line:84%
+at the end of the
+year what do we have?
+
+00:03:23.240 --> 00:03:26.663 align:middle line:84%
+We have y times 1 plus
+I. That's how much you'll
+
+00:03:26.663 --> 00:03:27.830 align:middle line:90%
+have at the end of the year.
+
+00:03:27.830 --> 00:03:29.705 align:middle line:84%
+You'll get your money
+back plus the interest.
+
+00:03:29.705 --> 00:03:32.830 align:middle line:90%
+And you want that to equal 100.
+
+00:03:32.830 --> 00:03:34.460 align:middle line:84%
+That's the equation
+you want to solve.
+
+00:03:34.460 --> 00:03:36.560 align:middle line:84%
+If you want to have $100
+at the end of next year,
+
+00:03:36.560 --> 00:03:44.345 align:middle line:90%
+that means that y equals 90.9.
+
+00:03:44.345 --> 00:03:45.520 align:middle line:90%
+Ah, that's messy.
+
+00:03:45.520 --> 00:03:48.235 align:middle line:90%
+90.9 is y.
+
+00:03:48.235 --> 00:03:50.110 align:middle line:84%
+That's the amount you
+have to put in the bank
+
+00:03:50.110 --> 00:03:55.630 align:middle line:84%
+today to have $100
+dollars in one year.
+
+00:03:55.630 --> 00:03:59.420 align:middle line:84%
+Inverting that, that
+means that more generally,
+
+00:03:59.420 --> 00:04:05.500 align:middle line:84%
+the present value of
+any amount of money
+
+00:04:05.500 --> 00:04:11.140 align:middle line:84%
+is its future value over
+1 plus the interest rate
+
+00:04:11.140 --> 00:04:15.850 align:middle line:84%
+to the t, where t is how
+many periods in the future
+
+00:04:15.850 --> 00:04:17.829 align:middle line:90%
+you get the money.
+
+00:04:17.829 --> 00:04:20.500 align:middle line:84%
+So if you get the money in
+one year, the present value
+
+00:04:20.500 --> 00:04:24.920 align:middle line:84%
+of a dollar, a dollar
+in one year is 1 over 1
+
+00:04:24.920 --> 00:04:27.010 align:middle line:90%
+plus the interest rate.
+
+00:04:27.010 --> 00:04:28.600 align:middle line:84%
+A dollar in two
+years is 1 over 1
+
+00:04:28.600 --> 00:04:31.760 align:middle line:84%
+plus the interest rate
+squared and so on.
+
+00:04:31.760 --> 00:04:35.110 align:middle line:84%
+Essentially, this
+is a set of weights
+
+00:04:35.110 --> 00:04:40.390 align:middle line:84%
+that allows you to value dollars
+in all periods in today's terms
+
+00:04:40.390 --> 00:04:43.540 align:middle line:84%
+by putting them
+in present value.
+
+00:04:43.540 --> 00:04:48.350 align:middle line:84%
+So suppose, for example, you
+come to me and say, look, John,
+
+00:04:48.350 --> 00:04:49.910 align:middle line:90%
+I want to borrow $30.
+
+00:04:49.910 --> 00:04:54.130 align:middle line:84%
+I'm going to pay you back $10
+each of the next three years.
+
+00:04:54.130 --> 00:04:56.670 align:middle line:84%
+And let's say the
+interest rate is 10%
+
+00:04:56.670 --> 00:04:59.897 align:middle line:84%
+I would say to you, well,
+that's a bad deal for me.
+
+00:04:59.897 --> 00:05:01.980 align:middle line:84%
+Because what's the value
+of the stream of payments
+
+00:05:01.980 --> 00:05:02.980 align:middle line:90%
+you're going to give me?
+
+00:05:02.980 --> 00:05:04.320 align:middle line:90%
+You're going to give me $10.
+
+00:05:04.320 --> 00:05:09.040 align:middle line:84%
+You're going to give
+me $10 next year.
+
+00:05:09.040 --> 00:05:10.870 align:middle line:84%
+You're going to give
+me $10 next year.
+
+00:05:10.870 --> 00:05:14.153 align:middle line:84%
+So that's worth
+$10 over 1.1 to me.
+
+00:05:14.153 --> 00:05:16.320 align:middle line:84%
+Because if I had it today,
+I could have already-- it
+
+00:05:16.320 --> 00:05:18.000 align:middle line:90%
+would have been $11 next year.
+
+00:05:18.000 --> 00:05:20.730 align:middle line:84%
+You give me $10 in two
+years, well, that's
+
+00:05:20.730 --> 00:05:23.320 align:middle line:90%
+worth 10 over 1.1 squared.
+
+00:05:23.320 --> 00:05:25.750 align:middle line:84%
+And you're giving me
+$10 in three years.
+
+00:05:25.750 --> 00:05:30.270 align:middle line:84%
+Well, that's worth
+10 over 1.1 cubed.
+
+00:05:30.270 --> 00:05:34.020 align:middle line:84%
+So, in other words, the $10 you
+give me for the next three years
+
+00:05:34.020 --> 00:05:37.287 align:middle line:90%
+is only worth $24.87.
+
+00:05:37.287 --> 00:05:39.120 align:middle line:84%
+I can't just add it up
+and say, well, you're
+
+00:05:39.120 --> 00:05:41.260 align:middle line:84%
+going to give me $30, so
+I'll give you $30 today.
+
+00:05:41.260 --> 00:05:42.300 align:middle line:90%
+It's not the same thing.
+
+00:05:42.300 --> 00:05:44.010 align:middle line:84%
+Because you give it
+to me today, it's
+
+00:05:44.010 --> 00:05:46.350 align:middle line:84%
+worth more than if you give
+it to me in the future.
+
+00:05:46.350 --> 00:05:48.260 align:middle line:84%
+Likewise, you give it
+to me in the future,
+
+00:05:48.260 --> 00:05:50.260 align:middle line:84%
+it's worth less than if
+you give it to me today.
+
+00:05:50.260 --> 00:05:53.820 align:middle line:84%
+And the reason is simply
+that I can translate a given
+
+00:05:53.820 --> 00:05:56.490 align:middle line:84%
+amount of dollars today into
+more dollars in the future
+
+00:05:56.490 --> 00:05:57.990 align:middle line:90%
+through savings.
+
+00:05:57.990 --> 00:06:00.480 align:middle line:84%
+Since I can do that, since
+I can translate that,
+
+00:06:00.480 --> 00:06:03.430 align:middle line:84%
+money is worth
+less in the future.
+
+00:06:03.430 --> 00:06:06.840 align:middle line:84%
+So more generally, if we write
+a formula for the present value
+
+00:06:06.840 --> 00:06:11.200 align:middle line:84%
+of any stream of payments,
+any stream of payments,
+
+00:06:11.200 --> 00:06:14.247 align:middle line:84%
+OK, it's going to be how
+much you're going to pay.
+
+00:06:14.247 --> 00:06:16.330 align:middle line:84%
+Let's imagine if I had a
+fixed stream of payments.
+
+00:06:16.330 --> 00:06:17.410 align:middle line:90%
+Let's call that f.
+
+00:06:17.410 --> 00:06:19.577 align:middle line:84%
+Let's call f the amount
+you're going to pay me back.
+
+00:06:19.577 --> 00:06:27.550 align:middle line:84%
+It was $10 in our example
+times f times 1 over 1
+
+00:06:27.550 --> 00:06:34.650 align:middle line:84%
+plus i to the first plus 1 over
+1 plus i to the second plus
+
+00:06:34.650 --> 00:06:41.363 align:middle line:84%
+dot, dot, dot, dot, dot, all the
+way to 1 over 1 plus i to the t,
+
+00:06:41.363 --> 00:06:43.655 align:middle line:84%
+where t is the last period
+you're going to pay me back.
+
+00:06:43.655 --> 00:06:45.995 align:middle line:90%
+
+
+00:06:45.995 --> 00:06:47.620 align:middle line:84%
+So you're paying me
+back over 10 years.
+
+00:06:47.620 --> 00:06:49.260 align:middle line:84%
+There's 10 terms
+in this equation--
+
+00:06:49.260 --> 00:06:52.770 align:middle line:84%
+1 over 1.1, 1 over 1.1 squared,
+all the way to 1 over 1.1
+
+00:06:52.770 --> 00:06:55.095 align:middle line:90%
+to the 10th.
+
+00:06:55.095 --> 00:06:58.500 align:middle line:84%
+That is the equation
+for the present value
+
+00:06:58.500 --> 00:07:00.720 align:middle line:90%
+of a stream of payments.
+
+00:07:00.720 --> 00:07:03.210 align:middle line:84%
+That's a very messy
+equation to evaluate
+
+00:07:03.210 --> 00:07:05.200 align:middle line:84%
+once the number of
+periods gets large.
+
+00:07:05.200 --> 00:07:08.730 align:middle line:84%
+And that's why we typically
+use a shortcut, which
+
+00:07:08.730 --> 00:07:12.840 align:middle line:84%
+is we consider the case of
+a perpetuity, a payment--
+
+00:07:12.840 --> 00:07:16.290 align:middle line:84%
+a fixed payment
+you'll get forever.
+
+00:07:16.290 --> 00:07:21.180 align:middle line:84%
+If you do an infinite sum of
+that equation, some of you
+
+00:07:21.180 --> 00:07:26.190 align:middle line:84%
+will know that that will yield
+you, that the present value of f
+
+00:07:26.190 --> 00:07:31.560 align:middle line:90%
+forever is simply f over i.
+
+00:07:31.560 --> 00:07:33.850 align:middle line:84%
+That's the infinite
+sum of that equation.
+
+00:07:33.850 --> 00:07:39.180 align:middle line:84%
+So there was $10 forever, and a
+10% interest rate is worth $100.
+
+00:07:39.180 --> 00:07:41.610 align:middle line:84%
+It's the value of the payment
+over the interest rate
+
+00:07:41.610 --> 00:07:42.370 align:middle line:90%
+I'm earning.
+
+00:07:42.370 --> 00:07:43.900 align:middle line:90%
+And that's a convenient formula.
+
+00:07:43.900 --> 00:07:45.650 align:middle line:84%
+Now, stuff never
+goes on forever.
+
+00:07:45.650 --> 00:07:48.760 align:middle line:84%
+But if you think
+about t getting large,
+
+00:07:48.760 --> 00:07:52.570 align:middle line:84%
+then you could converge to using
+that formula as a shortcut.
+
+00:07:52.570 --> 00:07:54.430 align:middle line:84%
+So we'll typically
+give you examples
+
+00:07:54.430 --> 00:07:56.230 align:middle line:84%
+in this class with
+small numbers of periods
+
+00:07:56.230 --> 00:07:58.300 align:middle line:84%
+or incredibly large
+numbers of periods
+
+00:07:58.300 --> 00:08:00.370 align:middle line:84%
+to allow you to use that
+shortcut because having
+
+00:08:00.370 --> 00:08:03.970 align:middle line:84%
+you evaluate this for 12 terms
+is just a pain in the ass.
+
+00:08:03.970 --> 00:08:07.660 align:middle line:84%
+So that's a shortcut we can
+use as the number of periods
+
+00:08:07.660 --> 00:08:10.780 align:middle line:90%
+gets large.
+
+00:08:10.780 --> 00:08:13.752 align:middle line:90%
+Questions about that?
+
+00:08:13.752 --> 00:08:16.210 align:middle line:84%
+Now, you might also want to
+know about the-- you might want
+
+00:08:16.210 --> 00:08:17.752 align:middle line:84%
+to invert it and
+say-- you might want
+
+00:08:17.752 --> 00:08:21.410 align:middle line:84%
+to know about the future value
+of a given stream of payments.
+
+00:08:21.410 --> 00:08:22.840 align:middle line:84%
+You might say,
+look, what happens
+
+00:08:22.840 --> 00:08:25.880 align:middle line:90%
+if I save $10 every year?
+
+00:08:25.880 --> 00:08:28.030 align:middle line:84%
+What am I going to
+have in the future?
+
+00:08:28.030 --> 00:08:32.390 align:middle line:84%
+So, for example, if
+I save $10 this year,
+
+00:08:32.390 --> 00:08:34.340 align:middle line:90%
+next year I'll have $11.
+
+00:08:34.340 --> 00:08:38.620 align:middle line:84%
+I'm always assuming the
+rate is 10% for now.
+
+00:08:38.620 --> 00:08:40.880 align:middle line:90%
+But then let's say I save that--
+
+00:08:40.880 --> 00:08:42.080 align:middle line:90%
+I leave that in the bank.
+
+00:08:42.080 --> 00:08:43.520 align:middle line:90%
+Well, I have the next year.
+
+00:08:43.520 --> 00:08:48.820 align:middle line:84%
+Well, the next year
+I'll have 12.10.
+
+00:08:48.820 --> 00:08:52.660 align:middle line:84%
+Why will the
+increment from 0 to 1
+
+00:08:52.660 --> 00:08:55.510 align:middle line:84%
+be small and the
+increment from 1 to 2?
+
+00:08:55.510 --> 00:08:56.750 align:middle line:90%
+Why will it be smaller?
+
+00:08:56.750 --> 00:08:58.850 align:middle line:84%
+Because I've not
+only saved the $10,
+
+00:08:58.850 --> 00:09:00.290 align:middle line:90%
+I've saved the extra dollar.
+
+00:09:00.290 --> 00:09:03.190 align:middle line:84%
+And that extra dollar
+itself earns interest.
+
+00:09:03.190 --> 00:09:05.780 align:middle line:84%
+And, indeed, at
+the end of t years,
+
+00:09:05.780 --> 00:09:10.690 align:middle line:84%
+you will have that the future
+value of a stream of savings
+
+00:09:10.690 --> 00:09:18.520 align:middle line:84%
+is y times 1 plus i to the
+t if you save for t years.
+
+00:09:18.520 --> 00:09:23.200 align:middle line:84%
+And this illustrates the
+beauty of compounding.
+
+00:09:23.200 --> 00:09:25.630 align:middle line:84%
+The beauty of
+compounding is that when
+
+00:09:25.630 --> 00:09:27.340 align:middle line:84%
+you put money in
+a savings account
+
+00:09:27.340 --> 00:09:29.860 align:middle line:84%
+and let it sit,
+you not only earn
+
+00:09:29.860 --> 00:09:31.550 align:middle line:84%
+interest on what you
+initially put in,
+
+00:09:31.550 --> 00:09:34.630 align:middle line:84%
+you earn interest
+on the interest.
+
+00:09:34.630 --> 00:09:36.698 align:middle line:84%
+And over time, that
+actually becomes
+
+00:09:36.698 --> 00:09:37.990 align:middle line:90%
+a larger part of what you save.
+
+00:09:37.990 --> 00:09:39.650 align:middle line:84%
+Over time, the big issue
+is not what you put in.
+
+00:09:39.650 --> 00:09:40.800 align:middle line:84%
+The issue is all the
+interest you're earning
+
+00:09:40.800 --> 00:09:42.842 align:middle line:84%
+and the interest you're
+earning on that interest.
+
+00:09:42.842 --> 00:09:44.825 align:middle line:90%
+
+
+00:09:44.825 --> 00:09:47.310 align:middle line:84%
+So basically, let's-- to
+sort of work that out,
+
+00:09:47.310 --> 00:09:48.600 align:middle line:90%
+let's consider an example.
+
+00:09:48.600 --> 00:09:51.000 align:middle line:84%
+Let's consider you making a
+retirement savings decision.
+
+00:09:51.000 --> 00:09:52.417 align:middle line:90%
+You might think retirement?
+
+00:09:52.417 --> 00:09:54.000 align:middle line:84%
+Jeez, I'm not even
+out of college yet.
+
+00:09:54.000 --> 00:09:55.230 align:middle line:90%
+Like, take it easy, old man.
+
+00:09:55.230 --> 00:09:56.850 align:middle line:84%
+I'll worry about
+that in the future.
+
+00:09:56.850 --> 00:09:57.680 align:middle line:84%
+Well, actually, I'm
+going to tell you
+
+00:09:57.680 --> 00:09:58.700 align:middle line:84%
+why you shouldn't worry
+about it in the future, why
+
+00:09:58.700 --> 00:10:00.000 align:middle line:90%
+you should worry about it now.
+
+00:10:00.000 --> 00:10:02.390 align:middle line:84%
+I'm going to illustrate
+that with a simple example.
+
+00:10:02.390 --> 00:10:08.970 align:middle line:84%
+Imagine you plan to work
+from age 22 to age 70.
+
+00:10:08.970 --> 00:10:11.940 align:middle line:84%
+Imagine-- that's not a crazy
+guess for your working life.
+
+00:10:11.940 --> 00:10:14.920 align:middle line:90%
+You work from 22 to 70.
+
+00:10:14.920 --> 00:10:16.740 align:middle line:84%
+And let's say that the
+interest rate is 7--
+
+00:10:16.740 --> 00:10:21.680 align:middle line:84%
+so you're going
+to work 22 to 70.
+
+00:10:21.680 --> 00:10:23.583 align:middle line:84%
+And let's say the
+interest rate is 7%.
+
+00:10:23.583 --> 00:10:26.570 align:middle line:90%
+
+
+00:10:26.570 --> 00:10:28.370 align:middle line:90%
+That's our assumptions.
+
+00:10:28.370 --> 00:10:31.970 align:middle line:84%
+And I'm going to give you two
+choices for retirement savings
+
+00:10:31.970 --> 00:10:33.140 align:middle line:90%
+plan.
+
+00:10:33.140 --> 00:10:34.800 align:middle line:84%
+I'm going to give
+you two options.
+
+00:10:34.800 --> 00:10:39.660 align:middle line:84%
+Option one for your retirement
+savings plan is you're going
+
+00:10:39.660 --> 00:10:43.440 align:middle line:90%
+to save $3,000 every year for--
+
+00:10:43.440 --> 00:10:46.890 align:middle line:84%
+right away, you're going to
+start saving $3,000 every year
+
+00:10:46.890 --> 00:10:50.110 align:middle line:84%
+for 15 years, and then you're
+never going to save again.
+
+00:10:50.110 --> 00:10:54.250 align:middle line:84%
+So from age, 22 to 37,
+you're going to save $15.
+
+00:10:54.250 --> 00:10:57.960 align:middle line:84%
+You save $3,000 a year
+and then never save again.
+
+00:10:57.960 --> 00:11:06.000 align:middle line:84%
+So it's $3,000 a
+year for 15 years--
+
+00:11:06.000 --> 00:11:08.310 align:middle line:90%
+for 15 years.
+
+00:11:08.310 --> 00:11:10.260 align:middle line:90%
+Well, what will you have?
+
+00:11:10.260 --> 00:11:16.360 align:middle line:84%
+Well, after the first 15 years
+of doing this, by our formula,
+
+00:11:16.360 --> 00:11:21.240 align:middle line:90%
+you will have 75,387.
+
+00:11:21.240 --> 00:11:23.140 align:middle line:90%
+You won't have $45,000.
+
+00:11:23.140 --> 00:11:25.687 align:middle line:84%
+You might be tempted to
+multiply 3,000 by 15.
+
+00:11:25.687 --> 00:11:27.520 align:middle line:84%
+Say, we'll have 15
+years, we'll have 45,000.
+
+00:11:27.520 --> 00:11:30.030 align:middle line:84%
+That's wrong because
+you missed compounding.
+
+00:11:30.030 --> 00:11:33.030 align:middle line:84%
+You miss the fact that all the
+savings is also getting interest
+
+00:11:33.030 --> 00:11:34.152 align:middle line:90%
+on it.
+
+00:11:34.152 --> 00:11:36.360 align:middle line:84%
+So the thing is, you already
+have much more than just
+
+00:11:36.360 --> 00:11:37.360 align:middle line:90%
+multiplying those two.
+
+00:11:37.360 --> 00:11:38.410 align:middle line:90%
+But that's not all.
+
+00:11:38.410 --> 00:11:41.340 align:middle line:84%
+You then let that sit
+there until you retire.
+
+00:11:41.340 --> 00:11:48.640 align:middle line:84%
+So you let this money sit
+there for the next 33 years.
+
+00:11:48.640 --> 00:11:59.130 align:middle line:84%
+After 33 years, this turns into
+75,387 times 1.07 to the 33.
+
+00:11:59.130 --> 00:12:07.710 align:middle line:84%
+So by the time you
+retire, you have $703,000.
+
+00:12:07.710 --> 00:12:12.190 align:middle line:84%
+By saving $3,000 a year for 15
+years, by the time you retire,
+
+00:12:12.190 --> 00:12:14.380 align:middle line:90%
+you have over $700,000.
+
+00:12:14.380 --> 00:12:17.010 align:middle line:84%
+Let's do an alternative
+savings plan.
+
+00:12:17.010 --> 00:12:18.668 align:middle line:84%
+What most people
+do, which is, hell,
+
+00:12:18.668 --> 00:12:20.710 align:middle line:84%
+I'm not going to save for
+retirement when I'm 22.
+
+00:12:20.710 --> 00:12:21.910 align:middle line:90%
+That's nuts.
+
+00:12:21.910 --> 00:12:24.510 align:middle line:84%
+Let's say what you do instead
+is you don't save anything
+
+00:12:24.510 --> 00:12:26.250 align:middle line:90%
+until you're 37.
+
+00:12:26.250 --> 00:12:28.750 align:middle line:84%
+You don't save anything
+for the first 15 years,
+
+00:12:28.750 --> 00:12:30.460 align:middle line:90%
+and then you start to save.
+
+00:12:30.460 --> 00:12:34.110 align:middle line:84%
+Then you start to
+save $3,000 a year.
+
+00:12:34.110 --> 00:12:42.610 align:middle line:84%
+So 0 for 15, and
+then 3,000 for 33.
+
+00:12:42.610 --> 00:12:46.280 align:middle line:84%
+If you follow that savings
+plan, by the time you retire,
+
+00:12:46.280 --> 00:12:53.890 align:middle line:90%
+you are going to have $356,800.
+
+00:12:53.890 --> 00:12:56.320 align:middle line:84%
+You're going to
+have half of what
+
+00:12:56.320 --> 00:12:59.830 align:middle line:90%
+you had with the first plan.
+
+00:12:59.830 --> 00:13:00.790 align:middle line:90%
+Why?
+
+00:13:00.790 --> 00:13:02.830 align:middle line:90%
+Because of compounding.
+
+00:13:02.830 --> 00:13:05.260 align:middle line:84%
+The way compounding
+works, the more
+
+00:13:05.260 --> 00:13:08.140 align:middle line:84%
+you can get in the bank
+earlier, the more money
+
+00:13:08.140 --> 00:13:11.600 align:middle line:84%
+you'll end up with because you
+earn interest on your interest.
+
+00:13:11.600 --> 00:13:15.610 align:middle line:84%
+How many of you have been to the
+science museum here in Boston?
+
+00:13:15.610 --> 00:13:16.610 align:middle line:90%
+OK, a few of you.
+
+00:13:16.610 --> 00:13:18.170 align:middle line:84%
+Well, you probably haven't
+been to the little kid part,
+
+00:13:18.170 --> 00:13:18.650 align:middle line:90%
+but I have.
+
+00:13:18.650 --> 00:13:20.525 align:middle line:84%
+And the little kid part
+in the science museum
+
+00:13:20.525 --> 00:13:22.220 align:middle line:90%
+has these cool three ramps.
+
+00:13:22.220 --> 00:13:25.690 align:middle line:84%
+And one ramp is
+flat and then steep.
+
+00:13:25.690 --> 00:13:28.640 align:middle line:90%
+One ramp is steep and then flat.
+
+00:13:28.640 --> 00:13:30.070 align:middle line:90%
+And one ramp is in between.
+
+00:13:30.070 --> 00:13:31.570 align:middle line:84%
+And you have kids
+put the marbles on
+
+00:13:31.570 --> 00:13:32.667 align:middle line:90%
+and see which goes faster.
+
+00:13:32.667 --> 00:13:34.250 align:middle line:84%
+And, of course, the
+one that goes fast
+
+00:13:34.250 --> 00:13:35.610 align:middle line:84%
+is the one that's
+steep and then flat
+
+00:13:35.610 --> 00:13:37.100 align:middle line:84%
+because you take advantage
+of the acceleration
+
+00:13:37.100 --> 00:13:38.720 align:middle line:84%
+over the flat part,
+relative to one
+
+00:13:38.720 --> 00:13:40.460 align:middle line:90%
+that goes flat and then steep.
+
+00:13:40.460 --> 00:13:43.590 align:middle line:90%
+That's just compounding.
+
+00:13:43.590 --> 00:13:47.270 align:middle line:84%
+Compounding is simply like
+getting the velocity up early.
+
+00:13:47.270 --> 00:13:49.610 align:middle line:84%
+You're going to
+get there faster.
+
+00:13:49.610 --> 00:13:54.050 align:middle line:84%
+So this is an important lesson
+not just for mathematics,
+
+00:13:54.050 --> 00:13:56.245 align:middle line:84%
+but for you for thinking
+about your decisions.
+
+00:13:56.245 --> 00:13:58.670 align:middle line:84%
+You, when you get
+a job, most of you
+
+00:13:58.670 --> 00:14:01.610 align:middle line:84%
+are going to get a job in a good
+firm that is going to offer you
+
+00:14:01.610 --> 00:14:04.220 align:middle line:90%
+an option of retirement plan.
+
+00:14:04.220 --> 00:14:06.780 align:middle line:84%
+You are going to think,
+why should I bother?
+
+00:14:06.780 --> 00:14:08.520 align:middle line:90%
+I'm superhuman.
+
+00:14:08.520 --> 00:14:10.160 align:middle line:90%
+I'm never going to retire.
+
+00:14:10.160 --> 00:14:11.670 align:middle line:90%
+The answer is you're wrong.
+
+00:14:11.670 --> 00:14:13.250 align:middle line:90%
+You are going to retire.
+
+00:14:13.250 --> 00:14:16.310 align:middle line:84%
+And every dollar you put in
+now will be worth so much
+
+00:14:16.310 --> 00:14:18.830 align:middle line:84%
+when you retire that
+it's actually worth
+
+00:14:18.830 --> 00:14:19.940 align:middle line:90%
+deferring consumption now.
+
+00:14:19.940 --> 00:14:23.030 align:middle line:84%
+Remember, capital is
+deferred consumption.
+
+00:14:23.030 --> 00:14:25.280 align:middle line:84%
+So the decision you'll face
+when you join your firm
+
+00:14:25.280 --> 00:14:28.550 align:middle line:84%
+is, should I defer
+today's consumption
+
+00:14:28.550 --> 00:14:30.830 align:middle line:90%
+to have money for the future?
+
+00:14:30.830 --> 00:14:36.050 align:middle line:84%
+And the answer is you should
+defer money today to have
+
+00:14:36.050 --> 00:14:37.200 align:middle line:90%
+consumption for the future.
+
+00:14:37.200 --> 00:14:41.360 align:middle line:84%
+Moreover, it's even better than
+that because most of you will
+
+00:14:41.360 --> 00:14:47.630 align:middle line:84%
+work for firms which offer a
+retirement plan called a 401(k),
+
+00:14:47.630 --> 00:14:49.860 align:middle line:90%
+which is tax preferred.
+
+00:14:49.860 --> 00:14:55.020 align:middle line:84%
+What that means is if you
+take the money home today,
+
+00:14:55.020 --> 00:14:57.110 align:middle line:90%
+you pay tax on it.
+
+00:14:57.110 --> 00:15:00.170 align:middle line:84%
+If you put it in your 401(k),
+you don't pay tax on it until
+
+00:15:00.170 --> 00:15:01.940 align:middle line:90%
+you retire.
+
+00:15:01.940 --> 00:15:04.440 align:middle line:84%
+Now, why do you care if you're
+going to pay tax anyway?
+
+00:15:04.440 --> 00:15:06.770 align:middle line:84%
+Why do you care if you pay
+tax today versus paying tax
+
+00:15:06.770 --> 00:15:07.860 align:middle line:90%
+when you retire?
+
+00:15:07.860 --> 00:15:11.060 align:middle line:84%
+Well, the answer is just
+like a dollar in the future
+
+00:15:11.060 --> 00:15:12.690 align:middle line:84%
+is worth less than
+a dollar today,
+
+00:15:12.690 --> 00:15:14.450 align:middle line:84%
+paying taxes in the
+future is effectively
+
+00:15:14.450 --> 00:15:17.720 align:middle line:84%
+cheaper than paying taxes today
+because you're paying taxes
+
+00:15:17.720 --> 00:15:20.750 align:middle line:84%
+with future dollars that are
+worth less than today's dollars.
+
+00:15:20.750 --> 00:15:23.420 align:middle line:90%
+So by deferring your taxes--
+
+00:15:23.420 --> 00:15:26.270 align:middle line:84%
+just like I don't want to defer
+my getting repayment from you,
+
+00:15:26.270 --> 00:15:29.220 align:middle line:84%
+by deferring your
+taxes, you save money.
+
+00:15:29.220 --> 00:15:32.160 align:middle line:84%
+It's even better than that
+because most employers
+
+00:15:32.160 --> 00:15:36.057 align:middle line:84%
+will match what you save
+in your retirement plan.
+
+00:15:36.057 --> 00:15:38.140 align:middle line:84%
+So when you go to a firm,
+and you start a new job,
+
+00:15:38.140 --> 00:15:41.040 align:middle line:84%
+many employers will say, well,
+the first $3,000 we'll match you
+
+00:15:41.040 --> 00:15:42.660 align:middle line:90%
+dollar for dollar.
+
+00:15:42.660 --> 00:15:45.010 align:middle line:84%
+This is an
+unbelievably good deal.
+
+00:15:45.010 --> 00:15:47.850 align:middle line:84%
+You're going to get the
+compounding for the next 50-plus
+
+00:15:47.850 --> 00:15:49.110 align:middle line:90%
+years.
+
+00:15:49.110 --> 00:15:51.420 align:middle line:84%
+You're going to get a tax
+break, and your employer
+
+00:15:51.420 --> 00:15:53.520 align:middle line:90%
+is going to help you out.
+
+00:15:53.520 --> 00:15:57.450 align:middle line:84%
+So you should absolutely
+save as much as you possibly
+
+00:15:57.450 --> 00:16:02.250 align:middle line:84%
+can as early as you possibly
+can for retirement because
+
+00:16:02.250 --> 00:16:04.890 align:middle line:90%
+of the beauty of compounding.
+
+00:16:04.890 --> 00:16:06.730 align:middle line:84%
+Let's think of a
+real-world example.
+
+00:16:06.730 --> 00:16:09.960 align:middle line:84%
+How many of you have
+heard of Bobby Bonilla?
+
+00:16:09.960 --> 00:16:11.340 align:middle line:84%
+Anybody hear about
+Bobby Bonilla?
+
+00:16:11.340 --> 00:16:12.465 align:middle line:90%
+I got a got a couple head--
+
+00:16:12.465 --> 00:16:14.610 align:middle line:84%
+I got a few head
+nods-- three, four.
+
+00:16:14.610 --> 00:16:18.670 align:middle line:84%
+Bobby Bonilla was a
+good, but not great--
+
+00:16:18.670 --> 00:16:22.020 align:middle line:84%
+well, at peak, great,
+but mostly good--
+
+00:16:22.020 --> 00:16:24.450 align:middle line:90%
+baseball player.
+
+00:16:24.450 --> 00:16:27.130 align:middle line:84%
+He played for the Mets
+at the end of his career.
+
+00:16:27.130 --> 00:16:29.125 align:middle line:84%
+But by the end of
+his career his talent
+
+00:16:29.125 --> 00:16:31.000 align:middle line:84%
+wasn't worth the salary
+they were paying him.
+
+00:16:31.000 --> 00:16:32.770 align:middle line:84%
+He fell off a cliff
+pretty quickly,
+
+00:16:32.770 --> 00:16:35.190 align:middle line:84%
+and wasn't worth the money
+they were paying him.
+
+00:16:35.190 --> 00:16:37.390 align:middle line:90%
+So they offered to buy him out.
+
+00:16:37.390 --> 00:16:40.200 align:middle line:84%
+They said in 1999,
+we'll give you
+
+00:16:40.200 --> 00:16:43.583 align:middle line:84%
+6 million bucks to just bag
+your contract and leave.
+
+00:16:43.583 --> 00:16:45.250 align:middle line:84%
+You won't have to
+play baseball anymore.
+
+00:16:45.250 --> 00:16:48.420 align:middle line:84%
+You can retire-- pay you
+$6 million out the door.
+
+00:16:48.420 --> 00:16:49.870 align:middle line:90%
+He said.
+
+00:16:49.870 --> 00:16:51.283 align:middle line:90%
+that's a great idea.
+
+00:16:51.283 --> 00:16:53.950 align:middle line:84%
+I'm happy to do it, but I don't
+really need the money right now.
+
+00:16:53.950 --> 00:16:55.900 align:middle line:90%
+How about if we change the deal?
+
+00:16:55.900 --> 00:16:58.380 align:middle line:84%
+How about if we said
+we defer the money
+
+00:16:58.380 --> 00:17:01.920 align:middle line:84%
+from 1999 at an
+8% interest rate.
+
+00:17:01.920 --> 00:17:06.910 align:middle line:84%
+And instead, I'll collect it
+over the 2011 to 2035 period?
+
+00:17:06.910 --> 00:17:10.079 align:middle line:84%
+So deferred for 20 years
+at an interest rate,
+
+00:17:10.079 --> 00:17:12.369 align:middle line:84%
+and then collect it
+over a time period.
+
+00:17:12.369 --> 00:17:15.660 align:middle line:84%
+The way that worked out
+for him is that by the time
+
+00:17:15.660 --> 00:17:19.559 align:middle line:84%
+his money started being paid
+out in 2011, his $6 million
+
+00:17:19.559 --> 00:17:21.839 align:middle line:90%
+was worth $30 million.
+
+00:17:21.839 --> 00:17:25.700 align:middle line:84%
+So he basically gets $1 million
+a year till he's 72 years old.
+
+00:17:25.700 --> 00:17:27.890 align:middle line:84%
+Indeed, there's
+Bobby Bonilla Day,
+
+00:17:27.890 --> 00:17:32.590 align:middle line:84%
+which is the day the Mets
+pay Bobby Bonilla $1 million.
+
+00:17:32.590 --> 00:17:35.900 align:middle line:84%
+So basically, this is a guy
+who understood compounding,
+
+00:17:35.900 --> 00:17:37.430 align:middle line:84%
+understood the
+value of deferring,
+
+00:17:37.430 --> 00:17:39.013 align:middle line:84%
+and now he gets a
+million bucks a year
+
+00:17:39.013 --> 00:17:41.860 align:middle line:84%
+until he's 72 instead of
+just getting $6 million
+
+00:17:41.860 --> 00:17:45.920 align:middle line:84%
+at once back when he was young
+and didn't need it as much.
+
+00:17:45.920 --> 00:17:48.250 align:middle line:84%
+So this is the
+value of deferring
+
+00:17:48.250 --> 00:17:53.440 align:middle line:84%
+the value of compounding, which
+says save early and save often.
+
+00:17:53.440 --> 00:17:54.800 align:middle line:90%
+Questions about that?
+
+00:17:54.800 --> 00:17:55.540 align:middle line:90%
+Yeah?
+
+00:17:55.540 --> 00:17:59.507 align:middle line:84%
+AUDIENCE: How did they calculate
+the 75,000, the [INAUDIBLE].
+
+00:17:59.507 --> 00:18:00.590 align:middle line:90%
+JONATHAN GRUBER: This one?
+
+00:18:00.590 --> 00:18:02.130 align:middle line:90%
+Oh, I simply use this formula.
+
+00:18:02.130 --> 00:18:06.640 align:middle line:90%
+
+
+00:18:06.640 --> 00:18:09.980 align:middle line:84%
+I mean, simply-- someone did-
+I did it in a spreadsheet,
+
+00:18:09.980 --> 00:18:10.940 align:middle line:90%
+but-- yeah?
+
+00:18:10.940 --> 00:18:16.160 align:middle line:84%
+AUDIENCE: [INAUDIBLE] over
+a long period of time.
+
+00:18:16.160 --> 00:18:18.470 align:middle line:84%
+But what exactly
+constitutes as a long time?
+
+00:18:18.470 --> 00:18:20.428 align:middle line:84%
+JONATHAN GRUBER: Well,
+that's a great question.
+
+00:18:20.428 --> 00:18:22.070 align:middle line:84%
+Basically, it's
+approximately infinity.
+
+00:18:22.070 --> 00:18:24.810 align:middle line:84%
+We will let you
+know in a problem
+
+00:18:24.810 --> 00:18:26.740 align:middle line:84%
+whether you can use
+that shortcut or not.
+
+00:18:26.740 --> 00:18:28.650 align:middle line:84%
+But roughly speaking, we're not
+going give you a problem if you
+
+00:18:28.650 --> 00:18:30.070 align:middle line:84%
+[? count this ?]
+over 10 periods.
+
+00:18:30.070 --> 00:18:31.320 align:middle line:84%
+We'll leave you a short
+number of periods,
+
+00:18:31.320 --> 00:18:32.770 align:middle line:84%
+or we'll give you a
+huge number of periods,
+
+00:18:32.770 --> 00:18:34.180 align:middle line:90%
+which is effectively infinite.
+
+00:18:34.180 --> 00:18:37.290 align:middle line:90%
+But we'll let you know.
+
+00:18:37.290 --> 00:18:38.970 align:middle line:90%
+OK?
+
+00:18:38.970 --> 00:18:42.070 align:middle line:84%
+Technically, in the
+real world, not an exam,
+
+00:18:42.070 --> 00:18:44.620 align:middle line:84%
+you have to do it this way
+until you get to infinity.
+
+00:18:44.620 --> 00:18:46.480 align:middle line:90%
+This is just an approximation.
+
+00:18:46.480 --> 00:18:48.853 align:middle line:84%
+But, in practice, it's a
+pretty good approximation
+
+00:18:48.853 --> 00:18:50.020 align:middle line:90%
+once you get out 30 periods.
+
+00:18:50.020 --> 00:18:51.353 align:middle line:90%
+It depends on the interest rate.
+
+00:18:51.353 --> 00:18:53.488 align:middle line:84%
+The higher the interest
+rate is, the fewer periods
+
+00:18:53.488 --> 00:18:55.780 align:middle line:84%
+you need to go Out For that
+to be a good approximation.
+
+00:18:55.780 --> 00:18:57.447 align:middle line:84%
+The lower the interest
+rate is, the more
+
+00:18:57.447 --> 00:19:00.680 align:middle line:84%
+periods you have to go out for
+that to be a good approximation.
+
+00:19:00.680 --> 00:19:01.180 align:middle line:90%
+OK.
+
+00:19:01.180 --> 00:19:03.030 align:middle line:90%
+Other questions?
+
+00:19:03.030 --> 00:19:04.030 align:middle line:90%
+All right.
+
+00:19:04.030 --> 00:19:07.260 align:middle line:90%
+So now-- yeah?
+
+00:19:07.260 --> 00:19:09.660 align:middle line:84%
+AUDIENCE: When you say that
+paying tax now are cheaper--
+
+00:19:09.660 --> 00:19:12.520 align:middle line:84%
+having paying tax-- [INAUDIBLE]
+cheaper than paying tax now.
+
+00:19:12.520 --> 00:19:16.920 align:middle line:84%
+But isn't [INAUDIBLE] of the
+present value also [INAUDIBLE]
+
+00:19:16.920 --> 00:19:21.083 align:middle line:84%
+30% of future value
+when you get the return?
+
+00:19:21.083 --> 00:19:23.250 align:middle line:84%
+JONATHAN GRUBER: You're
+talking about the tax piece?
+
+00:19:23.250 --> 00:19:25.120 align:middle line:90%
+AUDIENCE: Yeah.
+
+00:19:25.120 --> 00:19:27.120 align:middle line:84%
+JONATHAN GRUBER: But the
+point is with the tax--
+
+00:19:27.120 --> 00:19:29.540 align:middle line:84%
+the point is-- think
+of it this way.
+
+00:19:29.540 --> 00:19:31.470 align:middle line:90%
+If I pay taxes today--
+
+00:19:31.470 --> 00:19:34.520 align:middle line:84%
+let's say, I pay a
+dollar of taxes today
+
+00:19:34.520 --> 00:19:39.320 align:middle line:84%
+versus a dollar of
+taxes in the future.
+
+00:19:39.320 --> 00:19:42.560 align:middle line:84%
+The dollar of taxes today
+that I pay to the government,
+
+00:19:42.560 --> 00:19:44.840 align:middle line:90%
+they get to earn interest on.
+
+00:19:44.840 --> 00:19:47.820 align:middle line:84%
+Whereas, if I hold it, I
+get to earn interest on it.
+
+00:19:47.820 --> 00:19:50.310 align:middle line:84%
+So as long as the tax
+rate is less than 100%,
+
+00:19:50.310 --> 00:19:51.600 align:middle line:90%
+I get to make the--
+
+00:19:51.600 --> 00:19:53.010 align:middle line:84%
+if the government holds the
+money, they make the money.
+
+00:19:53.010 --> 00:19:54.230 align:middle line:84%
+If I hold the money,
+I make the money.
+
+00:19:54.230 --> 00:19:55.650 align:middle line:90%
+Better for me to make the money.
+
+00:19:55.650 --> 00:19:56.840 align:middle line:90%
+Does that make sense?
+
+00:19:56.840 --> 00:19:58.670 align:middle line:90%
+Good question.
+
+00:19:58.670 --> 00:20:02.021 align:middle line:90%
+Other questions?
+
+00:20:02.021 --> 00:20:06.000 align:middle line:84%
+Now, some of you may be thinking
+this is all well and good,
+
+00:20:06.000 --> 00:20:08.040 align:middle line:84%
+but shit's going to
+cost more in the future.
+
+00:20:08.040 --> 00:20:10.550 align:middle line:84%
+Bobby Bonilla making a
+million bucks in 2030
+
+00:20:10.550 --> 00:20:12.020 align:middle line:84%
+is buying much more
+expensive stuff
+
+00:20:12.020 --> 00:20:15.810 align:middle line:84%
+than Bobby Bonilla
+was buying in 1999.
+
+00:20:15.810 --> 00:20:16.650 align:middle line:90%
+What about that?
+
+00:20:16.650 --> 00:20:19.230 align:middle line:84%
+What about the
+role of inflation?
+
+00:20:19.230 --> 00:20:21.250 align:middle line:90%
+So let's talk about inflation.
+
+00:20:21.250 --> 00:20:24.540 align:middle line:90%
+
+
+00:20:24.540 --> 00:20:26.190 align:middle line:84%
+In other words,
+in my discussions
+
+00:20:26.190 --> 00:20:29.138 align:middle line:84%
+so far, I assumed
+prices didn't change.
+
+00:20:29.138 --> 00:20:30.430 align:middle line:90%
+But, in fact, prices do change.
+
+00:20:30.430 --> 00:20:31.980 align:middle line:90%
+They go up.
+
+00:20:31.980 --> 00:20:36.060 align:middle line:84%
+We typically measure that by
+something called the consumer
+
+00:20:36.060 --> 00:20:38.040 align:middle line:90%
+price index.
+
+00:20:38.040 --> 00:20:42.120 align:middle line:84%
+The consumer price
+index is essentially
+
+00:20:42.120 --> 00:20:48.340 align:middle line:84%
+a measure of what a fixed
+basket of goods costs over time.
+
+00:20:48.340 --> 00:20:50.160 align:middle line:84%
+So essentially, define
+a basket of goods
+
+00:20:50.160 --> 00:20:51.700 align:middle line:90%
+that a typical person would buy.
+
+00:20:51.700 --> 00:20:54.030 align:middle line:84%
+And they go and measure every
+quarter-- they literally
+
+00:20:54.030 --> 00:20:55.780 align:middle line:84%
+go to stores and say,
+what does this cost?
+
+00:20:55.780 --> 00:20:58.373 align:middle line:84%
+So a fixed basket of goods
+includes one men's shirt.
+
+00:20:58.373 --> 00:21:00.790 align:middle line:84%
+OK, let's go see what the
+average price of men's shirt is.
+
+00:21:00.790 --> 00:21:02.110 align:middle line:90%
+It includes one women's shirt.
+
+00:21:02.110 --> 00:21:04.485 align:middle line:84%
+Let's see what the average
+price of the women's shirt is.
+
+00:21:04.485 --> 00:21:07.200 align:middle line:90%
+It includes 67% of a new--
+
+00:21:07.200 --> 00:21:09.100 align:middle line:90%
+or 12% of a new computer.
+
+00:21:09.100 --> 00:21:11.560 align:middle line:84%
+Let's see what a new
+computer costs, et cetera.
+
+00:21:11.560 --> 00:21:14.970 align:middle line:84%
+So they basically have a set
+of weights that are determined
+
+00:21:14.970 --> 00:21:16.600 align:middle line:90%
+by a consumption bundle.
+
+00:21:16.600 --> 00:21:18.070 align:middle line:84%
+Say, for that set
+of good weights,
+
+00:21:18.070 --> 00:21:21.060 align:middle line:84%
+what does it cost to buy the
+same set of things over time?
+
+00:21:21.060 --> 00:21:24.090 align:middle line:84%
+And that gives you
+a new index value.
+
+00:21:24.090 --> 00:21:26.790 align:middle line:84%
+And that they normalize
+it to 1 at the year 1982
+
+00:21:26.790 --> 00:21:28.210 align:middle line:90%
+for some arbitrary reason.
+
+00:21:28.210 --> 00:21:30.510 align:middle line:84%
+So basically, the CPI
+says, what does stuff
+
+00:21:30.510 --> 00:21:33.190 align:middle line:84%
+cost relative to
+what it cost in 1982?
+
+00:21:33.190 --> 00:21:36.990 align:middle line:84%
+And you can see
+that in figure 17-1.
+
+00:21:36.990 --> 00:21:39.700 align:middle line:84%
+Figure 17-1 is a
+graph of the CPI.
+
+00:21:39.700 --> 00:21:46.770 align:middle line:84%
+What you can see is basically
+it's identically 100 in 1982,
+
+00:21:46.770 --> 00:21:49.510 align:middle line:84%
+and it's rising
+before and after 1982.
+
+00:21:49.510 --> 00:21:55.050 align:middle line:84%
+You can see that the rise is
+relatively rapid in the 1970s
+
+00:21:55.050 --> 00:21:57.130 align:middle line:90%
+in percentage terms.
+
+00:21:57.130 --> 00:22:00.070 align:middle line:84%
+That was a lot of inflation
+in the 1970s into the 1980s,
+
+00:22:00.070 --> 00:22:01.390 align:middle line:90%
+and then it flattened out.
+
+00:22:01.390 --> 00:22:03.130 align:middle line:90%
+Inflation has been slower since.
+
+00:22:03.130 --> 00:22:07.560 align:middle line:84%
+So this is how we
+measure inflation.
+
+00:22:07.560 --> 00:22:10.980 align:middle line:84%
+The fact there's inflation
+means that everything
+
+00:22:10.980 --> 00:22:14.460 align:middle line:84%
+I've taught you is wrong in
+one critical respect, which
+
+00:22:14.460 --> 00:22:18.380 align:middle line:84%
+is everything I've taught you
+is about i, The Interest rate.
+
+00:22:18.380 --> 00:22:21.610 align:middle line:84%
+But that's not what
+you should care about.
+
+00:22:21.610 --> 00:22:24.160 align:middle line:84%
+You don't care about what
+the interest rate is, what
+
+00:22:24.160 --> 00:22:25.432 align:middle line:90%
+the nominal interest rate is.
+
+00:22:25.432 --> 00:22:27.890 align:middle line:84%
+You don't care about how much
+money you have in the future.
+
+00:22:27.890 --> 00:22:30.390 align:middle line:84%
+You care about how much goods
+you can consume in the future.
+
+00:22:30.390 --> 00:22:32.110 align:middle line:84%
+Money is just a
+means of exchange.
+
+00:22:32.110 --> 00:22:34.428 align:middle line:84%
+If I tell you in 20
+years you'll have $100,
+
+00:22:34.428 --> 00:22:36.970 align:middle line:84%
+you don't know what's that worth
+without knowing what stuff's
+
+00:22:36.970 --> 00:22:38.770 align:middle line:90%
+going to cost in 20 years.
+
+00:22:38.770 --> 00:22:43.230 align:middle line:84%
+What you really care about
+is your purchasing power.
+
+00:22:43.230 --> 00:22:45.440 align:middle line:84%
+What you really care about
+is your purchasing power.
+
+00:22:45.440 --> 00:22:47.920 align:middle line:84%
+So, for example,
+suppose today I'm
+
+00:22:47.920 --> 00:22:50.920 align:middle line:84%
+going to save $100 at
+a 10% interest rate--
+
+00:22:50.920 --> 00:22:53.150 align:middle line:90%
+$100 at a 10% interest rate.
+
+00:22:53.150 --> 00:22:56.180 align:middle line:84%
+What I care about is not how
+much money I have next year,
+
+00:22:56.180 --> 00:22:58.450 align:middle line:84%
+but how many goods
+I can buy next year.
+
+00:22:58.450 --> 00:23:00.640 align:middle line:84%
+So, let's say, I'm
+like Marshawn Lynch,
+
+00:23:00.640 --> 00:23:02.720 align:middle line:84%
+and all I care
+about is Skittles.
+
+00:23:02.720 --> 00:23:04.830 align:middle line:90%
+That's all I care about.
+
+00:23:04.830 --> 00:23:08.145 align:middle line:84%
+And let's suppose that
+Skittles today are $1 a bag.
+
+00:23:08.145 --> 00:23:11.080 align:middle line:90%
+
+
+00:23:11.080 --> 00:23:13.775 align:middle line:84%
+So my $100 today could
+about 100 bags of Skittles.
+
+00:23:13.775 --> 00:23:16.690 align:middle line:90%
+
+
+00:23:16.690 --> 00:23:18.500 align:middle line:90%
+So I could buy 100 bags today.
+
+00:23:18.500 --> 00:23:22.260 align:middle line:90%
+
+
+00:23:22.260 --> 00:23:26.290 align:middle line:84%
+Now let's say the price of
+Skittles does not change,
+
+00:23:26.290 --> 00:23:28.830 align:middle line:90%
+but I earn 10% interest.
+
+00:23:28.830 --> 00:23:34.140 align:middle line:84%
+Then next year I
+can buy 110 bags--
+
+00:23:34.140 --> 00:23:36.060 align:middle line:90%
+next year.
+
+00:23:36.060 --> 00:23:38.230 align:middle line:84%
+The price of
+Skittles is still $1.
+
+00:23:38.230 --> 00:23:40.420 align:middle line:90%
+I save my $100 at 10%.
+
+00:23:40.420 --> 00:23:41.500 align:middle line:90%
+I have $110.
+
+00:23:41.500 --> 00:23:43.530 align:middle line:90%
+I'm going to buy 110 bags.
+
+00:23:43.530 --> 00:23:48.970 align:middle line:84%
+But, let's say, the price of
+Skittles has also gone up by 10%
+
+00:23:48.970 --> 00:23:52.800 align:middle line:84%
+How many bags can
+I buy next year?
+
+00:23:52.800 --> 00:23:53.490 align:middle line:90%
+Someone tell me.
+
+00:23:53.490 --> 00:23:55.230 align:middle line:84%
+If the price of Skittles has
+gone up from $1.00 to $1.10?
+
+00:23:55.230 --> 00:23:56.160 align:middle line:90%
+Yeah.
+
+00:23:56.160 --> 00:23:57.670 align:middle line:90%
+Back to 100.
+
+00:23:57.670 --> 00:23:59.820 align:middle line:90%
+Back to 100 bags.
+
+00:23:59.820 --> 00:24:02.310 align:middle line:84%
+So basically, what I
+can buy is a function
+
+00:24:02.310 --> 00:24:06.180 align:middle line:90%
+of the interest rate in prices.
+
+00:24:06.180 --> 00:24:09.460 align:middle line:84%
+So what I care about is not
+the nominal interest rate,
+
+00:24:09.460 --> 00:24:12.150 align:middle line:84%
+but what we call the
+real interest rate,
+
+00:24:12.150 --> 00:24:14.060 align:middle line:84%
+which is the nominal
+interest rate
+
+00:24:14.060 --> 00:24:18.020 align:middle line:84%
+minus inflation,
+which for some reason
+
+00:24:18.020 --> 00:24:20.192 align:middle line:84%
+we denote by pi, even
+though pi is also profits.
+
+00:24:20.192 --> 00:24:21.150 align:middle line:90%
+I don't why we do that.
+
+00:24:21.150 --> 00:24:24.360 align:middle line:90%
+We're a difficult profession.
+
+00:24:24.360 --> 00:24:28.610 align:middle line:84%
+So the real interest rate
+is the nominal interest rate
+
+00:24:28.610 --> 00:24:30.560 align:middle line:90%
+minus inflation.
+
+00:24:30.560 --> 00:24:32.610 align:middle line:90%
+And that's what I care about.
+
+00:24:32.610 --> 00:24:36.630 align:middle line:84%
+That's what I can buy is not
+the nominal interest rate,
+
+00:24:36.630 --> 00:24:40.760 align:middle line:84%
+but the real interest rate
+determines what I can buy.
+
+00:24:40.760 --> 00:24:44.210 align:middle line:84%
+Now, this is a big topic of
+discussion in macroeconomics.
+
+00:24:44.210 --> 00:24:46.700 align:middle line:84%
+In particular, a really
+fascinating point about this
+
+00:24:46.700 --> 00:24:49.190 align:middle line:84%
+is that really this should
+be the expected inflation
+
+00:24:49.190 --> 00:24:50.570 align:middle line:84%
+rate because I don't
+know what the inflation
+
+00:24:50.570 --> 00:24:51.403 align:middle line:90%
+rate is going to be.
+
+00:24:51.403 --> 00:24:54.470 align:middle line:84%
+When I put my money in
+the bank today, I know i,
+
+00:24:54.470 --> 00:24:57.300 align:middle line:84%
+but I don't know what
+inflation is going to be.
+
+00:24:57.300 --> 00:24:58.530 align:middle line:90%
+I know what it's been.
+
+00:24:58.530 --> 00:24:59.310 align:middle line:84%
+But I don't know
+it's going to be.
+
+00:24:59.310 --> 00:25:01.200 align:middle line:84%
+So if I say what's
+$100 worth in 20 years,
+
+00:25:01.200 --> 00:25:04.370 align:middle line:84%
+you have to give me your
+expectation of inflation.
+
+00:25:04.370 --> 00:25:06.360 align:middle line:84%
+So it's actually
+pretty complicated,
+
+00:25:06.360 --> 00:25:09.390 align:middle line:84%
+and it goes back to things we've
+talked about-- how people make
+
+00:25:09.390 --> 00:25:12.270 align:middle line:84%
+decisions-- and things we will
+talk about-- how people think
+
+00:25:12.270 --> 00:25:14.820 align:middle line:84%
+about these things, like
+how do you form expectations
+
+00:25:14.820 --> 00:25:15.940 align:middle line:90%
+of inflation rate?
+
+00:25:15.940 --> 00:25:21.780 align:middle line:84%
+It turns out there is a near
+perfect predictor of people's
+
+00:25:21.780 --> 00:25:24.000 align:middle line:84%
+inflation rate
+expectations, which is
+
+00:25:24.000 --> 00:25:25.377 align:middle line:90%
+what's happening to gas prices.
+
+00:25:25.377 --> 00:25:27.460 align:middle line:84%
+Most people look at what's
+happened to gas prices,
+
+00:25:27.460 --> 00:25:31.410 align:middle line:84%
+and based on that, they decide
+what inflation is going to be.
+
+00:25:31.410 --> 00:25:33.873 align:middle line:84%
+But the bottom
+line is, in theory,
+
+00:25:33.873 --> 00:25:35.790 align:middle line:84%
+it's a very sophisticated--
+there are people--
+
+00:25:35.790 --> 00:25:37.950 align:middle line:84%
+there are actually
+hundreds of thousands
+
+00:25:37.950 --> 00:25:40.770 align:middle line:84%
+of people whose
+entire job, mostly
+
+00:25:40.770 --> 00:25:42.630 align:middle line:84%
+work in financial
+sectors, but some
+
+00:25:42.630 --> 00:25:44.340 align:middle line:84%
+working for the
+Federal Reserve, whose
+
+00:25:44.340 --> 00:25:47.220 align:middle line:84%
+entire job is to form
+good expectations of this.
+
+00:25:47.220 --> 00:25:49.112 align:middle line:84%
+That's their whole
+life, is to figure out
+
+00:25:49.112 --> 00:25:51.570 align:middle line:84%
+how can I-- what's inflation
+going to be, and how does that
+
+00:25:51.570 --> 00:25:53.260 align:middle line:84%
+affect decisions
+we're going to make?
+
+00:25:53.260 --> 00:25:56.340 align:middle line:84%
+And it turns out to be a
+very hard and complicated
+
+00:25:56.340 --> 00:25:58.980 align:middle line:90%
+calculation.
+
+00:25:58.980 --> 00:26:03.948 align:middle line:84%
+So that determines to
+be very, very important
+
+00:26:03.948 --> 00:26:06.490 align:middle line:84%
+in thinking about what the real
+interest rate is going to be.
+
+00:26:06.490 --> 00:26:07.140 align:middle line:90%
+OK?
+
+00:26:07.140 --> 00:26:09.090 align:middle line:90%
+Questions about that?
+
+00:26:09.090 --> 00:26:12.910 align:middle line:84%
+Now, I'm going to go back,
+and sometimes I'll use r.
+
+00:26:12.910 --> 00:26:15.000 align:middle line:90%
+Sometimes I'll use i.
+
+00:26:15.000 --> 00:26:18.780 align:middle line:84%
+The bottom line is what matters
+for real decision making is r.
+
+00:26:18.780 --> 00:26:21.280 align:middle line:84%
+Sometimes we use i because
+it's more convenient.
+
+00:26:21.280 --> 00:26:24.990 align:middle line:84%
+But if ever I use i, it means
+I'm assuming inflation is zero.
+
+00:26:24.990 --> 00:26:26.400 align:middle line:84%
+So whenever I use
+i, I'm assuming
+
+00:26:26.400 --> 00:26:28.680 align:middle line:84%
+inflation is zero I really
+should use r everywhere.
+
+00:26:28.680 --> 00:26:30.400 align:middle line:84%
+Sometimes we slip
+back and forth.
+
+00:26:30.400 --> 00:26:31.990 align:middle line:84%
+But basically, we
+really should use r.
+
+00:26:31.990 --> 00:26:36.150 align:middle line:84%
+That's a relevant
+decision-making tool.
+
+00:26:36.150 --> 00:26:37.230 align:middle line:90%
+OK?
+
+00:26:37.230 --> 00:26:38.110 align:middle line:90%
+Questions?
+
+00:26:38.110 --> 00:26:39.180 align:middle line:90%
+Yeah?
+
+00:26:39.180 --> 00:26:41.430 align:middle line:84%
+AUDIENCE: So you mentioned
+that the CPI is normalized,
+
+00:26:41.430 --> 00:26:43.170 align:middle line:90%
+like 1982.
+
+00:26:43.170 --> 00:26:45.638 align:middle line:84%
+If there were goods that
+were invented between 1982--
+
+00:26:45.638 --> 00:26:46.680 align:middle line:90%
+JONATHAN GRUBER: Awesome.
+
+00:26:46.680 --> 00:26:47.560 align:middle line:90%
+Great question.
+
+00:26:47.560 --> 00:26:50.100 align:middle line:84%
+And a whole field of
+research is, what do you
+
+00:26:50.100 --> 00:26:52.440 align:middle line:90%
+do about innovation?
+
+00:26:52.440 --> 00:26:53.350 align:middle line:90%
+What do you do?
+
+00:26:53.350 --> 00:26:55.600 align:middle line:90%
+So here's a perfect example.
+
+00:26:55.600 --> 00:26:59.910 align:middle line:84%
+Imagine that there's
+a good that in 19--
+
+00:26:59.910 --> 00:27:01.480 align:middle line:90%
+here's a great example.
+
+00:27:01.480 --> 00:27:07.000 align:middle line:84%
+Let's take the laptop, which in
+1990 was incredibly expensive
+
+00:27:07.000 --> 00:27:11.030 align:middle line:90%
+and is now much, much cheaper.
+
+00:27:11.030 --> 00:27:15.610 align:middle line:84%
+So basically you would
+say, well, basically,
+
+00:27:15.610 --> 00:27:18.830 align:middle line:90%
+we have-- life is cheaper now.
+
+00:27:18.830 --> 00:27:21.170 align:middle line:84%
+But, in fact, laptops
+do a ton more.
+
+00:27:21.170 --> 00:27:22.730 align:middle line:90%
+How do we account for that?
+
+00:27:22.730 --> 00:27:25.390 align:middle line:84%
+How do we-- we really want to
+think about the price per unit
+
+00:27:25.390 --> 00:27:26.390 align:middle line:90%
+of power.
+
+00:27:26.390 --> 00:27:29.770 align:middle line:84%
+Not the price of a laptop, but
+the price per unit of doing
+
+00:27:29.770 --> 00:27:31.430 align:middle line:90%
+stuff.
+
+00:27:31.430 --> 00:27:33.410 align:middle line:90%
+That's gone down a ton more.
+
+00:27:33.410 --> 00:27:36.010 align:middle line:84%
+The average laptop today
+is maybe half the price
+
+00:27:36.010 --> 00:27:38.740 align:middle line:84%
+of average laptop in 1990,
+but the average value
+
+00:27:38.740 --> 00:27:40.960 align:middle line:84%
+of a laptop today is 100
+times the average value
+
+00:27:40.960 --> 00:27:42.080 align:middle line:90%
+of a laptop in 1990.
+
+00:27:42.080 --> 00:27:43.790 align:middle line:84%
+We can do so many
+more things with it.
+
+00:27:43.790 --> 00:27:46.300 align:middle line:84%
+The computing power
+is so much larger.
+
+00:27:46.300 --> 00:27:48.920 align:middle line:84%
+That's not reflected
+in the typical CPI.
+
+00:27:48.920 --> 00:27:51.970 align:middle line:84%
+So many people think we need to
+adjust the CPI for essentially
+
+00:27:51.970 --> 00:27:53.745 align:middle line:84%
+what's happening to
+productivity-- what's
+
+00:27:53.745 --> 00:27:55.370 align:middle line:84%
+happening not just
+to the goods we buy,
+
+00:27:55.370 --> 00:27:56.690 align:middle line:90%
+but what we can do with them.
+
+00:27:56.690 --> 00:28:00.040 align:middle line:84%
+And that's a very difficult
+and interesting field.
+
+00:28:00.040 --> 00:28:04.220 align:middle line:84%
+The clear conclusion is
+the CPI is too large.
+
+00:28:04.220 --> 00:28:06.320 align:middle line:84%
+The growth rate of prices
+you hear every year
+
+00:28:06.320 --> 00:28:07.970 align:middle line:84%
+is too large because
+we're missing
+
+00:28:07.970 --> 00:28:11.060 align:middle line:84%
+the underlying innovations
+that for the same price
+
+00:28:11.060 --> 00:28:12.950 align:middle line:90%
+you're getting a better good.
+
+00:28:12.950 --> 00:28:14.250 align:middle line:90%
+You're missing that.
+
+00:28:14.250 --> 00:28:17.190 align:middle line:84%
+And so, as a result, when we
+say, gee, inflation went up 3%,
+
+00:28:17.190 --> 00:28:19.607 align:middle line:84%
+you think, wow, it's 3% more
+expensive to live in America.
+
+00:28:19.607 --> 00:28:20.550 align:middle line:90%
+That's not quite true.
+
+00:28:20.550 --> 00:28:22.795 align:middle line:84%
+It's 3% to live in a-- more
+expensive to live in America
+
+00:28:22.795 --> 00:28:23.753 align:middle line:90%
+and buy the same stuff.
+
+00:28:23.753 --> 00:28:25.670 align:middle line:84%
+But you're getting
+better stuff, and that
+
+00:28:25.670 --> 00:28:27.620 align:middle line:90%
+should be accounted for.
+
+00:28:27.620 --> 00:28:28.530 align:middle line:90%
+It's a good question.
+
+00:28:28.530 --> 00:28:31.130 align:middle line:90%
+Other questions?
+
+00:28:31.130 --> 00:28:31.828 align:middle line:90%
+Yeah?
+
+00:28:31.828 --> 00:28:34.370 align:middle line:84%
+AUDIENCE: So I guess I have a
+question with [? macro. ?] I've
+
+00:28:34.370 --> 00:28:37.070 align:middle line:84%
+been told sometimes that
+inflation is sometimes
+
+00:28:37.070 --> 00:28:38.712 align:middle line:84%
+just a result of
+a healthy economy,
+
+00:28:38.712 --> 00:28:40.170 align:middle line:84%
+and that if the
+economy is growing,
+
+00:28:40.170 --> 00:28:42.630 align:middle line:84%
+there's going to be inflation,
+that people [INAUDIBLE] better.
+
+00:28:42.630 --> 00:28:43.547 align:middle line:90%
+JONATHAN GRUBER: Yeah.
+
+00:28:43.547 --> 00:28:46.400 align:middle line:84%
+So now this is why you all
+should take 1402, especially
+
+00:28:46.400 --> 00:28:46.900 align:middle line:90%
+now.
+
+00:28:46.900 --> 00:28:48.320 align:middle line:84%
+Right now in the
+last year, you've
+
+00:28:48.320 --> 00:28:51.680 align:middle line:84%
+heard a lot about interest
+rates and inflation and things
+
+00:28:51.680 --> 00:28:52.407 align:middle line:90%
+like that.
+
+00:28:52.407 --> 00:28:54.740 align:middle line:84%
+So basically, I'm going to
+give you a two-minute primer,
+
+00:28:54.740 --> 00:28:56.580 align:middle line:84%
+and we'll leave
+the rest to 1402.
+
+00:28:56.580 --> 00:28:59.720 align:middle line:84%
+So two-minute primer is
+go back to last lecture.
+
+00:28:59.720 --> 00:29:03.200 align:middle line:84%
+Think about the
+market for capital.
+
+00:29:03.200 --> 00:29:05.798 align:middle line:84%
+You've got the supply of
+capital on the x-axis,
+
+00:29:05.798 --> 00:29:07.340 align:middle line:84%
+the price of capital,
+which is really
+
+00:29:07.340 --> 00:29:10.740 align:middle line:84%
+we now know the real
+interest rate on the y-axis.
+
+00:29:10.740 --> 00:29:14.390 align:middle line:84%
+You've got the supply of capital
+and the demand for capital
+
+00:29:14.390 --> 00:29:17.450 align:middle line:84%
+and some equilibrium
+interest rate r star,
+
+00:29:17.450 --> 00:29:21.440 align:middle line:84%
+and some equilibrium
+capital on that k star.
+
+00:29:21.440 --> 00:29:24.160 align:middle line:84%
+now, Where does the demand
+for capital come from?
+
+00:29:24.160 --> 00:29:25.410 align:middle line:90%
+Well, let's start with supply.
+
+00:29:25.410 --> 00:29:27.440 align:middle line:84%
+Where does supply of
+capital come from?
+
+00:29:27.440 --> 00:29:29.720 align:middle line:90%
+Comes from people's savings.
+
+00:29:29.720 --> 00:29:33.590 align:middle line:84%
+So as the interest rate
+goes up, people save more.
+
+00:29:33.590 --> 00:29:35.060 align:middle line:90%
+What do they do less of?
+
+00:29:35.060 --> 00:29:36.950 align:middle line:90%
+They consume less.
+
+00:29:36.950 --> 00:29:39.470 align:middle line:84%
+So by raising the
+interest rate, you
+
+00:29:39.470 --> 00:29:41.840 align:middle line:84%
+lower the amount of
+demand for spending,
+
+00:29:41.840 --> 00:29:44.540 align:middle line:90%
+or you cool off the economy.
+
+00:29:44.540 --> 00:29:50.450 align:middle line:84%
+Likewise, what do firms do
+as the interest rate goes up?
+
+00:29:50.450 --> 00:29:53.570 align:middle line:84%
+Well, as the interest
+rate goes up,
+
+00:29:53.570 --> 00:29:56.340 align:middle line:84%
+they spend less money
+building machines.
+
+00:29:56.340 --> 00:29:58.290 align:middle line:84%
+There's less demand
+for investment.
+
+00:29:58.290 --> 00:30:00.580 align:middle line:90%
+So you cool off the economy.
+
+00:30:00.580 --> 00:30:03.480 align:middle line:84%
+So the idea is by rising
+interest rate cools off
+
+00:30:03.480 --> 00:30:07.710 align:middle line:84%
+the economy by lowering both the
+demand and supply of capital.
+
+00:30:07.710 --> 00:30:10.800 align:middle line:84%
+And that that's
+basically essentially
+
+00:30:10.800 --> 00:30:13.723 align:middle line:84%
+why the Fed uses interest
+rate as a tool to fight that.
+
+00:30:13.723 --> 00:30:16.140 align:middle line:84%
+That is something you'll learn
+a lot more and a lot richer
+
+00:30:16.140 --> 00:30:16.750 align:middle line:90%
+in 1402.
+
+00:30:16.750 --> 00:30:17.790 align:middle line:84%
+But that's the basic
+deal for those of you
+
+00:30:17.790 --> 00:30:19.707 align:middle line:84%
+who want to understand
+the news at that level.
+
+00:30:19.707 --> 00:30:23.708 align:middle line:90%
+
+
+00:30:23.708 --> 00:30:25.500 align:middle line:84%
+And obviously, the
+tricky thing is how much
+
+00:30:25.500 --> 00:30:26.792 align:middle line:90%
+do you raise the interest rate?
+
+00:30:26.792 --> 00:30:28.287 align:middle line:84%
+And that depends
+on this, which is
+
+00:30:28.287 --> 00:30:30.495 align:middle line:84%
+why there are hundreds of
+people, thousands of people
+
+00:30:30.495 --> 00:30:31.980 align:middle line:84%
+probably, employed at Feds
+around the country trying
+
+00:30:31.980 --> 00:30:34.272 align:middle line:84%
+to figure out what this is
+because that determines what
+
+00:30:34.272 --> 00:30:37.260 align:middle line:84%
+they should do to
+set the right r star.
+
+00:30:37.260 --> 00:30:41.520 align:middle line:84%
+Now, let's go back to
+micro, and let's talk
+
+00:30:41.520 --> 00:30:44.320 align:middle line:90%
+about choices over time.
+
+00:30:44.320 --> 00:30:48.330 align:middle line:84%
+Let's talk about how you make,
+how individuals and firms,
+
+00:30:48.330 --> 00:30:51.485 align:middle line:90%
+make choices over time.
+
+00:30:51.485 --> 00:30:53.120 align:middle line:84%
+We'll have three--
+choices over time.
+
+00:30:53.120 --> 00:31:00.060 align:middle line:90%
+
+
+00:31:00.060 --> 00:31:01.060 align:middle line:90%
+OK.
+
+00:31:01.060 --> 00:31:06.270 align:middle line:84%
+So we're now equipped to
+ask the question, what
+
+00:31:06.270 --> 00:31:08.910 align:middle line:84%
+do you do when
+you face decisions
+
+00:31:08.910 --> 00:31:12.180 align:middle line:84%
+that have different payouts
+at different periods of time?
+
+00:31:12.180 --> 00:31:15.450 align:middle line:84%
+And the answer is, you just
+pick the payout with the highest
+
+00:31:15.450 --> 00:31:16.890 align:middle line:90%
+present value.
+
+00:31:16.890 --> 00:31:21.150 align:middle line:84%
+It doesn't matter when the money
+comes, as long as you put it
+
+00:31:21.150 --> 00:31:22.570 align:middle line:90%
+in the same terms.
+
+00:31:22.570 --> 00:31:24.840 align:middle line:84%
+So, for example, consider
+a professional athlete
+
+00:31:24.840 --> 00:31:27.130 align:middle line:84%
+who's comparing two
+possible contracts.
+
+00:31:27.130 --> 00:31:30.170 align:middle line:90%
+Contract A is $1 million today.
+
+00:31:30.170 --> 00:31:34.080 align:middle line:90%
+
+
+00:31:34.080 --> 00:31:46.430 align:middle line:84%
+Contract B is $500,000 today
+and $1.5 million in 10 years.
+
+00:31:46.430 --> 00:31:49.560 align:middle line:90%
+
+
+00:31:49.560 --> 00:31:51.852 align:middle line:84%
+Well, despite the Bobby
+Bonilla fun example,
+
+00:31:51.852 --> 00:31:53.310 align:middle line:84%
+it's not obvious
+which of these you
+
+00:31:53.310 --> 00:31:56.610 align:middle line:84%
+should choose because they're
+paid at different times.
+
+00:31:56.610 --> 00:31:57.110 align:middle line:90%
+You add up.
+
+00:31:57.110 --> 00:31:58.070 align:middle line:84%
+You say, well,
+this is $2 million.
+
+00:31:58.070 --> 00:31:58.640 align:middle line:90%
+This is $1 million.
+
+00:31:58.640 --> 00:32:00.682 align:middle line:84%
+You should clearly choose
+B, but that's not right
+
+00:32:00.682 --> 00:32:03.220 align:middle line:84%
+because this is worth less
+because it's in the future.
+
+00:32:03.220 --> 00:32:05.260 align:middle line:84%
+What you want to do is
+compare the present value
+
+00:32:05.260 --> 00:32:07.240 align:middle line:90%
+of these two contracts.
+
+00:32:07.240 --> 00:32:10.000 align:middle line:84%
+Well, you know the present value
+of this contract is $1 million
+
+00:32:10.000 --> 00:32:11.530 align:middle line:90%
+that you had today.
+
+00:32:11.530 --> 00:32:13.280 align:middle line:84%
+What's the present
+value of this contract?
+
+00:32:13.280 --> 00:32:18.130 align:middle line:84%
+Well, the present value
+is going to be $500,000--
+
+00:32:18.130 --> 00:32:22.100 align:middle line:90%
+$500 k-- plus $1.5 million.
+
+00:32:22.100 --> 00:32:25.540 align:middle line:84%
+But you get it in 10 years,
+so you have to discount it.
+
+00:32:25.540 --> 00:32:30.880 align:middle line:84%
+You put it over 1
+plus r to the 10th.
+
+00:32:30.880 --> 00:32:35.110 align:middle line:84%
+That's the value
+that you'll have.
+
+00:32:35.110 --> 00:32:41.080 align:middle line:84%
+So, for example, if the interest
+rate was 7%, if r equals 7%,
+
+00:32:41.080 --> 00:32:46.950 align:middle line:84%
+then the value of this
+equation is $1.3 million.
+
+00:32:46.950 --> 00:32:49.960 align:middle line:90%
+
+
+00:32:49.960 --> 00:32:52.540 align:middle line:84%
+So at a 7% interest
+rate, you should
+
+00:32:52.540 --> 00:32:59.370 align:middle line:84%
+choose option B. At
+a 14% interest rate,
+
+00:32:59.370 --> 00:33:02.040 align:middle line:90%
+then it's worth $0.9 million.
+
+00:33:02.040 --> 00:33:05.850 align:middle line:84%
+So the 14%, you should choose
+option A. What's going on?
+
+00:33:05.850 --> 00:33:08.550 align:middle line:84%
+Why does option B
+become less attractive
+
+00:33:08.550 --> 00:33:09.988 align:middle line:90%
+as the interest rate goes up?
+
+00:33:09.988 --> 00:33:11.530 align:middle line:84%
+Somebody explain
+the intuition to me.
+
+00:33:11.530 --> 00:33:12.730 align:middle line:90%
+You see the math there.
+
+00:33:12.730 --> 00:33:15.015 align:middle line:90%
+Why does option B become-- yeah?
+
+00:33:15.015 --> 00:33:16.848 align:middle line:84%
+AUDIENCE: It's money
+now [INAUDIBLE].
+
+00:33:16.848 --> 00:33:17.890 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:33:17.890 --> 00:33:20.290 align:middle line:84%
+At a 14% interest rate,
+if I had this money now,
+
+00:33:20.290 --> 00:33:22.750 align:middle line:84%
+I'd get a ton of money
+10 years from now.
+
+00:33:22.750 --> 00:33:24.670 align:middle line:84%
+Here, I'm waiting 10
+years to get the money.
+
+00:33:24.670 --> 00:33:27.640 align:middle line:84%
+Money is worth a lot less in the
+future at a 14% interest rate.
+
+00:33:27.640 --> 00:33:29.260 align:middle line:90%
+It's all about opportunity cost.
+
+00:33:29.260 --> 00:33:31.158 align:middle line:84%
+The higher the interest
+rate, the higher
+
+00:33:31.158 --> 00:33:32.700 align:middle line:84%
+the opportunity cost
+of getting money
+
+00:33:32.700 --> 00:33:34.565 align:middle line:84%
+in the future relative
+to getting it today.
+
+00:33:34.565 --> 00:33:37.878 align:middle line:90%
+
+
+00:33:37.878 --> 00:33:44.430 align:middle line:84%
+So the key is basically you want
+money up front when there is a--
+
+00:33:44.430 --> 00:33:48.980 align:middle line:84%
+you want money up front when
+you have a higher interest rate.
+
+00:33:48.980 --> 00:33:51.605 align:middle line:84%
+You're happy to defer money when
+there's a lower interest rate.
+
+00:33:51.605 --> 00:33:54.028 align:middle line:90%
+
+
+00:33:54.028 --> 00:33:56.070 align:middle line:84%
+So, for example, let's
+come back to sports again.
+
+00:33:56.070 --> 00:33:57.420 align:middle line:90%
+Let's talk about Max Scherzer.
+
+00:33:57.420 --> 00:33:59.753 align:middle line:84%
+Max Scherzer is a pitcher
+with the Washington Nationals.
+
+00:33:59.753 --> 00:34:05.570 align:middle line:84%
+In 2015, he signed a seven-year,
+$210-million contract--
+
+00:34:05.570 --> 00:34:09.929 align:middle line:84%
+the 10th biggest contract
+in history at the time.
+
+00:34:09.929 --> 00:34:13.310 align:middle line:84%
+But it turned out the way
+the contract was signed,
+
+00:34:13.310 --> 00:34:15.080 align:middle line:84%
+it was a seven-year
+contract, but it
+
+00:34:15.080 --> 00:34:17.340 align:middle line:90%
+was paid out over 14 years.
+
+00:34:17.340 --> 00:34:19.440 align:middle line:84%
+He only had to play
+for seven years,
+
+00:34:19.440 --> 00:34:23.030 align:middle line:84%
+but they would pay him-- instead
+of paying him $30 million
+
+00:34:23.030 --> 00:34:26.790 align:middle line:84%
+a year, they're paying him
+$15 million for 14 years,
+
+00:34:26.790 --> 00:34:28.940 align:middle line:84%
+even though he only
+had to play for seven.
+
+00:34:28.940 --> 00:34:31.250 align:middle line:84%
+So the present value
+of that contract
+
+00:34:31.250 --> 00:34:37.280 align:middle line:84%
+was not $210, but more
+like $166 million.
+
+00:34:37.280 --> 00:34:38.969 align:middle line:90%
+Now, why did they do that?
+
+00:34:38.969 --> 00:34:41.900 align:middle line:84%
+Well, for Max Scherzer's
+ego because if you look
+
+00:34:41.900 --> 00:34:43.800 align:middle line:90%
+at the number $210 million--
+
+00:34:43.800 --> 00:34:47.179 align:middle line:84%
+that was the second highest
+contract ever for a pitcher.
+
+00:34:47.179 --> 00:34:49.440 align:middle line:84%
+If you look at the present
+value of $166 million,
+
+00:34:49.440 --> 00:34:51.880 align:middle line:84%
+it was like the fifth highest
+contract ever for a pitcher.
+
+00:34:51.880 --> 00:34:53.440 align:middle line:84%
+So Max Scherzer
+couldn't go bragging
+
+00:34:53.440 --> 00:34:57.270 align:middle line:84%
+he got the second highest
+contract ever for a pitcher
+
+00:34:57.270 --> 00:34:59.850 align:middle line:84%
+if they just give
+him $166 million.
+
+00:34:59.850 --> 00:35:01.930 align:middle line:84%
+So that's how it
+can be confused.
+
+00:35:01.930 --> 00:35:05.070 align:middle line:84%
+Or more generally, let's
+think about the lottery.
+
+00:35:05.070 --> 00:35:08.158 align:middle line:84%
+You see the Mega
+Millions is $1 billion.
+
+00:35:08.158 --> 00:35:09.700 align:middle line:84%
+You think, this is
+great. $1 billion,
+
+00:35:09.700 --> 00:35:11.760 align:middle line:84%
+but you're not
+getting $1 billion.
+
+00:35:11.760 --> 00:35:14.880 align:middle line:84%
+What you're getting is
+something like $33 million
+
+00:35:14.880 --> 00:35:17.580 align:middle line:90%
+over the next 30 years.
+
+00:35:17.580 --> 00:35:21.030 align:middle line:84%
+So the present value of Mega
+Millions is less than half
+
+00:35:21.030 --> 00:35:22.600 align:middle line:90%
+of what's advertised.
+
+00:35:22.600 --> 00:35:24.190 align:middle line:84%
+They don't hand you
+$1 billion today.
+
+00:35:24.190 --> 00:35:25.380 align:middle line:84%
+They say, we're going
+to give you $33 million
+
+00:35:25.380 --> 00:35:26.380 align:middle line:90%
+over the next 30 years--
+
+00:35:26.380 --> 00:35:28.048 align:middle line:90%
+30 year-- the next 30 years.
+
+00:35:28.048 --> 00:35:28.840 align:middle line:90%
+It's still not bad.
+
+00:35:28.840 --> 00:35:30.010 align:middle line:90%
+I mean, I'd take it.
+
+00:35:30.010 --> 00:35:35.650 align:middle line:84%
+But a lot less than you think
+because it's paid out over time.
+
+00:35:35.650 --> 00:35:38.430 align:middle line:84%
+So this determines
+the numbers you hear.
+
+00:35:38.430 --> 00:35:41.580 align:middle line:84%
+When you hear a number from
+now on, whenever your number
+
+00:35:41.580 --> 00:35:43.552 align:middle line:84%
+people make the
+mistake of adding up
+
+00:35:43.552 --> 00:35:44.760 align:middle line:90%
+numbers in the future period.
+
+00:35:44.760 --> 00:35:47.250 align:middle line:84%
+But today, you've got to
+recognize that's wrong,
+
+00:35:47.250 --> 00:35:49.950 align:middle line:84%
+and you should be using
+the present value, which
+
+00:35:49.950 --> 00:35:54.990 align:middle line:84%
+was everything in today's terms,
+rather than falsely adding up
+
+00:35:54.990 --> 00:35:57.570 align:middle line:84%
+future dollars with
+today's dollars.
+
+00:35:57.570 --> 00:35:59.680 align:middle line:90%
+This doesn't just affect you.
+
+00:35:59.680 --> 00:36:03.066 align:middle line:84%
+This affects firms'
+investment decisions--
+
+00:36:03.066 --> 00:36:06.570 align:middle line:90%
+
+
+00:36:06.570 --> 00:36:08.416 align:middle line:90%
+firms' investment decisions.
+
+00:36:08.416 --> 00:36:12.370 align:middle line:90%
+
+
+00:36:12.370 --> 00:36:17.520 align:middle line:84%
+So, for example, firms have a
+particularly interesting choice.
+
+00:36:17.520 --> 00:36:22.800 align:middle line:84%
+Because firms have decisions
+where they put aside money today
+
+00:36:22.800 --> 00:36:24.310 align:middle line:90%
+to get money in the future.
+
+00:36:24.310 --> 00:36:25.660 align:middle line:90%
+That's what investment is.
+
+00:36:25.660 --> 00:36:29.700 align:middle line:84%
+So what firms consider when they
+make an investment decision is
+
+00:36:29.700 --> 00:36:32.940 align:middle line:84%
+they consider what's
+the Net Present Value
+
+00:36:32.940 --> 00:36:35.340 align:middle line:90%
+of that investment-- the NPV.
+
+00:36:35.340 --> 00:36:37.500 align:middle line:90%
+What's the net present value?
+
+00:36:37.500 --> 00:36:41.580 align:middle line:84%
+So, for example, consider a firm
+that a stream of payments where
+
+00:36:41.580 --> 00:36:45.090 align:middle line:84%
+you're going to get revenues
+in each period of R sub t
+
+00:36:45.090 --> 00:36:46.763 align:middle line:90%
+and cost of C sub t.
+
+00:36:46.763 --> 00:36:48.180 align:middle line:84%
+So you have a
+project where you're
+
+00:36:48.180 --> 00:36:51.430 align:middle line:84%
+going to get revenues of R
+sub t and cost of C sub t
+
+00:36:51.430 --> 00:36:53.500 align:middle line:90%
+in every period.
+
+00:36:53.500 --> 00:36:56.620 align:middle line:84%
+The net present value of
+that stream of payments
+
+00:36:56.620 --> 00:37:06.880 align:middle line:84%
+is equal to R0 minus C0, plus
+R1 minus C1 over 1 plus R,
+
+00:37:06.880 --> 00:37:15.340 align:middle line:84%
+plus R2 minus C2 over 1
+plus R squared and so on.
+
+00:37:15.340 --> 00:37:18.790 align:middle line:90%
+That's the net present value.
+
+00:37:18.790 --> 00:37:23.440 align:middle line:84%
+This matters because
+cash flow is typically
+
+00:37:23.440 --> 00:37:27.160 align:middle line:84%
+negative in the early
+years of an investment.
+
+00:37:27.160 --> 00:37:30.068 align:middle line:84%
+Typical investment means
+R0 is less than C0.
+
+00:37:30.068 --> 00:37:31.610 align:middle line:84%
+You're going to buy
+this big machine,
+
+00:37:31.610 --> 00:37:33.790 align:middle line:84%
+you don't make that
+much money right away.
+
+00:37:33.790 --> 00:37:36.010 align:middle line:84%
+But eventually,
+you make the money.
+
+00:37:36.010 --> 00:37:39.940 align:middle line:84%
+If you simply add it
+up and don't discount,
+
+00:37:39.940 --> 00:37:41.762 align:middle line:84%
+investment will
+always look great.
+
+00:37:41.762 --> 00:37:43.720 align:middle line:84%
+But if you recognize that
+investing a lot today
+
+00:37:43.720 --> 00:37:45.990 align:middle line:84%
+might yield money in 20
+years when it's worth less,
+
+00:37:45.990 --> 00:37:49.140 align:middle line:90%
+it might not look as good.
+
+00:37:49.140 --> 00:37:52.760 align:middle line:84%
+So basically, imagine,
+for example, you
+
+00:37:52.760 --> 00:37:54.980 align:middle line:84%
+have a big upfront
+investment of $100
+
+00:37:54.980 --> 00:37:59.670 align:middle line:90%
+in year one with no revenues.
+
+00:37:59.670 --> 00:38:01.890 align:middle line:84%
+So you have something where
+in year one you get 100--
+
+00:38:01.890 --> 00:38:04.020 align:middle line:90%
+it's $100 cost and no revenues.
+
+00:38:04.020 --> 00:38:08.480 align:middle line:84%
+In year two, it's $200
+in revenues and no cost.
+
+00:38:08.480 --> 00:38:10.770 align:middle line:90%
+Well, you might think, gee--
+
+00:38:10.770 --> 00:38:13.350 align:middle line:84%
+I'm sorry-- year two you get
+$150 of revenue and no cost.
+
+00:38:13.350 --> 00:38:17.090 align:middle line:90%
+So year one, C0 is 100.
+
+00:38:17.090 --> 00:38:19.410 align:middle line:90%
+C1 equals 0.
+
+00:38:19.410 --> 00:38:21.780 align:middle line:90%
+R0 equals 0.
+
+00:38:21.780 --> 00:38:23.990 align:middle line:90%
+R1 equals 150.
+
+00:38:23.990 --> 00:38:27.390 align:middle line:84%
+Well, if you add these up you'll
+say, gee, this is a great deal.
+
+00:38:27.390 --> 00:38:28.130 align:middle line:90%
+It costs $100.
+
+00:38:28.130 --> 00:38:30.050 align:middle line:90%
+I make $150.
+
+00:38:30.050 --> 00:38:31.140 align:middle line:90%
+That's a great deal.
+
+00:38:31.140 --> 00:38:35.670 align:middle line:84%
+But you know now that's not the
+right way to think about it.
+
+00:38:35.670 --> 00:38:40.100 align:middle line:84%
+If the interest rate is
+10%, then this formula--
+
+00:38:40.100 --> 00:38:43.430 align:middle line:84%
+at a 10% interest
+rate, this formula
+
+00:38:43.430 --> 00:38:54.380 align:middle line:84%
+will say the NPV of this
+investment is $36.36.
+
+00:38:54.380 --> 00:38:56.870 align:middle line:90%
+That'll be the straight 10%.
+
+00:38:56.870 --> 00:38:59.160 align:middle line:84%
+But as the interest
+rate goes up,
+
+00:38:59.160 --> 00:39:01.760 align:middle line:84%
+eventually that
+will go negative.
+
+00:39:01.760 --> 00:39:03.440 align:middle line:90%
+Why?
+
+00:39:03.440 --> 00:39:06.290 align:middle line:84%
+Because there's an
+opportunity cost
+
+00:39:06.290 --> 00:39:09.350 align:middle line:84%
+of investing in the
+machine today, which is you
+
+00:39:09.350 --> 00:39:11.300 align:middle line:84%
+could have put the
+money in the bank.
+
+00:39:11.300 --> 00:39:15.140 align:middle line:84%
+Firms, just like
+people, have a decision
+
+00:39:15.140 --> 00:39:17.460 align:middle line:84%
+to make about whether to
+invest today in the future.
+
+00:39:17.460 --> 00:39:19.860 align:middle line:84%
+As described a minute ago,
+talk about the macro stuff,
+
+00:39:19.860 --> 00:39:22.670 align:middle line:84%
+the higher the interest rate,
+the less attractive investment
+
+00:39:22.670 --> 00:39:23.310 align:middle line:90%
+today is.
+
+00:39:23.310 --> 00:39:23.870 align:middle line:90%
+Why?
+
+00:39:23.870 --> 00:39:26.480 align:middle line:84%
+Because they could put
+it in the bank instead.
+
+00:39:26.480 --> 00:39:28.115 align:middle line:84%
+Firms always have
+the option, just
+
+00:39:28.115 --> 00:39:29.990 align:middle line:84%
+like we do, of putting
+the money in the bank.
+
+00:39:29.990 --> 00:39:32.968 align:middle line:90%
+The interest rate is 20%.
+
+00:39:32.968 --> 00:39:35.510 align:middle line:84%
+In the bank, that would mean a
+pretty fucking good investment
+
+00:39:35.510 --> 00:39:40.140 align:middle line:84%
+opportunity to give up 20% in
+the bank to go build a machine--
+
+00:39:40.140 --> 00:39:41.018 align:middle line:90%
+to buy a machine.
+
+00:39:41.018 --> 00:39:42.810 align:middle line:84%
+Because I'm giving up
+a huge rate of return
+
+00:39:42.810 --> 00:39:44.940 align:middle line:84%
+on the money
+sitting in the bank.
+
+00:39:44.940 --> 00:39:48.470 align:middle line:84%
+So essentially, what drives
+firms' investment decisions is,
+
+00:39:48.470 --> 00:39:54.630 align:middle line:90%
+is the NPV greater than zero?
+
+00:39:54.630 --> 00:39:59.580 align:middle line:84%
+Firms invest if the NPV
+is greater than zero.
+
+00:39:59.580 --> 00:40:00.280 align:middle line:90%
+That's it.
+
+00:40:00.280 --> 00:40:02.010 align:middle line:90%
+Simple rule.
+
+00:40:02.010 --> 00:40:05.345 align:middle line:84%
+And all they need to know is
+what the revenues and costs
+
+00:40:05.345 --> 00:40:07.720 align:middle line:84%
+will be, but also, what the
+interest rate is going to be.
+
+00:40:07.720 --> 00:40:09.970 align:middle line:84%
+Now, obviously, you need to
+know future interest rate.
+
+00:40:09.970 --> 00:40:14.200 align:middle line:84%
+So they need to know their
+expectations of interest rates.
+
+00:40:14.200 --> 00:40:16.875 align:middle line:84%
+But, in principle, in a
+world of perfect information,
+
+00:40:16.875 --> 00:40:19.000 align:middle line:84%
+all they need to know is
+what the revenues will be,
+
+00:40:19.000 --> 00:40:21.083 align:middle line:84%
+the costs will be, and the
+interest rates will be.
+
+00:40:21.083 --> 00:40:23.220 align:middle line:84%
+And they can ask,
+then, is my money
+
+00:40:23.220 --> 00:40:27.300 align:middle line:84%
+better off sitting in the bank
+or being invested in this good--
+
+00:40:27.300 --> 00:40:29.010 align:middle line:90%
+in this machine?
+
+00:40:29.010 --> 00:40:30.298 align:middle line:90%
+But that's the key point.
+
+00:40:30.298 --> 00:40:32.590 align:middle line:84%
+Once you come back to the
+macro [INAUDIBLE] minute ago,
+
+00:40:32.590 --> 00:40:36.390 align:middle line:84%
+the higher our interest
+rates, the less investment
+
+00:40:36.390 --> 00:40:38.410 align:middle line:84%
+because the more NPV
+is going to be driven
+
+00:40:38.410 --> 00:40:43.030 align:middle line:84%
+below zero by the
+upfront cost being today,
+
+00:40:43.030 --> 00:40:46.840 align:middle line:84%
+and the revenues you
+earn being in the future.
+
+00:40:46.840 --> 00:40:47.350 align:middle line:90%
+OK?
+
+00:40:47.350 --> 00:40:48.315 align:middle line:90%
+Questions about that?
+
+00:40:48.315 --> 00:40:50.950 align:middle line:90%
+
+
+00:40:50.950 --> 00:40:54.560 align:middle line:84%
+So the bottom line is both
+consumers and firms face this.
+
+00:40:54.560 --> 00:40:56.900 align:middle line:84%
+Indeed, consumers make
+investment decisions.
+
+00:40:56.900 --> 00:40:59.530 align:middle line:90%
+Let me give a simple example.
+
+00:40:59.530 --> 00:41:01.510 align:middle line:84%
+About 20 years ago,
+I had to decide
+
+00:41:01.510 --> 00:41:03.380 align:middle line:90%
+whether to insulate my house.
+
+00:41:03.380 --> 00:41:05.440 align:middle line:90%
+It's a very old house.
+
+00:41:05.440 --> 00:41:10.540 align:middle line:84%
+At that point, I had heating
+bills of $2,000 a year.
+
+00:41:10.540 --> 00:41:15.280 align:middle line:84%
+I had $2,000 a year
+heating bills on my house.
+
+00:41:15.280 --> 00:41:20.230 align:middle line:84%
+And I decide-- and the
+company that gives--
+
+00:41:20.230 --> 00:41:25.460 align:middle line:84%
+that provides insulation said
+that in insulating my house,
+
+00:41:25.460 --> 00:41:30.430 align:middle line:84%
+I could lower this
+by 25% forever.
+
+00:41:30.430 --> 00:41:33.490 align:middle line:84%
+I could lower my insulation
+cost by-- heating cost by 25%
+
+00:41:33.490 --> 00:41:35.920 align:middle line:90%
+forever if I insulated.
+
+00:41:35.920 --> 00:41:42.670 align:middle line:84%
+But the cost of doing
+so would be $4,000.
+
+00:41:42.670 --> 00:41:44.120 align:middle line:90%
+So I just did the NPV.
+
+00:41:44.120 --> 00:41:45.770 align:middle line:90%
+I said, look, should I do it?
+
+00:41:45.770 --> 00:41:47.120 align:middle line:90%
+What's the NPV?
+
+00:41:47.120 --> 00:41:49.930 align:middle line:90%
+It's minus $4,000.
+
+00:41:49.930 --> 00:41:51.770 align:middle line:90%
+That's my initial investment.
+
+00:41:51.770 --> 00:41:54.650 align:middle line:84%
+Plus, I save $500
+the first year--
+
+00:41:54.650 --> 00:42:03.490 align:middle line:84%
+25% of $2,000-- plus $500, plus
+$500 over the interest rate
+
+00:42:03.490 --> 00:42:07.510 align:middle line:84%
+because I'm going to
+save $500 forever.
+
+00:42:07.510 --> 00:42:09.320 align:middle line:90%
+That's the calculation.
+
+00:42:09.320 --> 00:42:12.490 align:middle line:84%
+Negative in the first
+year, and then I'm
+
+00:42:12.490 --> 00:42:15.850 align:middle line:84%
+going to get $500
+forever from doing this.
+
+00:42:15.850 --> 00:42:17.158 align:middle line:90%
+So what's the answer?
+
+00:42:17.158 --> 00:42:18.700 align:middle line:84%
+The answer is as
+long as the interest
+
+00:42:18.700 --> 00:42:24.910 align:middle line:84%
+rate was less than 12.5%,
+it made sense to do this.
+
+00:42:24.910 --> 00:42:26.500 align:middle line:84%
+You can show that
+math to yourself.
+
+00:42:26.500 --> 00:42:29.270 align:middle line:84%
+As long as the rate
+was less than 12.5%,
+
+00:42:29.270 --> 00:42:31.630 align:middle line:84%
+it made sense to
+make this investment.
+
+00:42:31.630 --> 00:42:34.550 align:middle line:84%
+But if it's above
+12.5%, it no longer
+
+00:42:34.550 --> 00:42:37.890 align:middle line:84%
+made sense to make
+this investment.
+
+00:42:37.890 --> 00:42:41.600 align:middle line:90%
+So the bottom line is that--
+
+00:42:41.600 --> 00:42:45.710 align:middle line:84%
+the bottom line is that it all
+depends on what else I could do
+
+00:42:45.710 --> 00:42:47.892 align:middle line:90%
+with that $4,000.
+
+00:42:47.892 --> 00:42:49.850 align:middle line:84%
+That's going to determine
+whether I should make
+
+00:42:49.850 --> 00:42:52.820 align:middle line:84%
+this investment or not and what
+my expectation of the interest
+
+00:42:52.820 --> 00:42:53.430 align:middle line:90%
+rates are.
+
+00:42:53.430 --> 00:42:56.310 align:middle line:84%
+So we all face these
+decisions all the time.
+
+00:42:56.310 --> 00:42:59.960 align:middle line:84%
+Anytime we face a decision
+with a short-run cost
+
+00:42:59.960 --> 00:43:01.850 align:middle line:84%
+and a long-run
+benefit, we should
+
+00:43:01.850 --> 00:43:04.220 align:middle line:90%
+be doing the NPV calculation.
+
+00:43:04.220 --> 00:43:06.710 align:middle line:84%
+The flip side is anytime
+we face a decision
+
+00:43:06.710 --> 00:43:10.110 align:middle line:84%
+with a short-run benefit and a
+long-term cost, we also do this.
+
+00:43:10.110 --> 00:43:13.040 align:middle line:84%
+So when you decide
+whether to smoke--
+
+00:43:13.040 --> 00:43:15.810 align:middle line:84%
+we'll talk about this in a
+few lectures in more detail--
+
+00:43:15.810 --> 00:43:18.420 align:middle line:84%
+you should think about
+the short-term benefit,
+
+00:43:18.420 --> 00:43:21.380 align:middle line:84%
+which is you feel better,
+maybe, if you're a smoker.
+
+00:43:21.380 --> 00:43:23.340 align:middle line:84%
+And the long-term cost
+is you die sooner.
+
+00:43:23.340 --> 00:43:25.350 align:middle line:84%
+But you die sooner
+off in the future.
+
+00:43:25.350 --> 00:43:27.210 align:middle line:84%
+So you got to decide
+what's that worth?
+
+00:43:27.210 --> 00:43:28.880 align:middle line:90%
+You have to discount it.
+
+00:43:28.880 --> 00:43:31.070 align:middle line:84%
+This is true-- so
+every example says
+
+00:43:31.070 --> 00:43:34.740 align:middle line:84%
+you have to weight the present
+and the future differently
+
+00:43:34.740 --> 00:43:39.060 align:middle line:84%
+to add them up and think about
+decisions you make today.
+
+00:43:39.060 --> 00:43:40.540 align:middle line:90%
+Questions about that?
+
+00:43:40.540 --> 00:43:41.310 align:middle line:90%
+Yeah?
+
+00:43:41.310 --> 00:43:43.579 align:middle line:84%
+AUDIENCE: When you
+use i rather than r,
+
+00:43:43.579 --> 00:43:44.940 align:middle line:90%
+what does that accomplish?
+
+00:43:44.940 --> 00:43:47.340 align:middle line:84%
+JONATHAN GRUBER: It
+should always be r.
+
+00:43:47.340 --> 00:43:48.727 align:middle line:90%
+Did I use-- where do I use i?
+
+00:43:48.727 --> 00:43:50.310 align:middle line:84%
+AUDIENCE: On the
+last one [INAUDIBLE].
+
+00:43:50.310 --> 00:43:50.860 align:middle line:90%
+JONATHAN GRUBER: Oh, yeah.
+
+00:43:50.860 --> 00:43:51.402 align:middle line:90%
+You're right.
+
+00:43:51.402 --> 00:43:52.140 align:middle line:90%
+It should be r.
+
+00:43:52.140 --> 00:43:54.580 align:middle line:90%
+Sorry.
+
+00:43:54.580 --> 00:43:55.080 align:middle line:90%
+OK?
+
+00:43:55.080 --> 00:43:57.167 align:middle line:90%
+
+
+00:43:57.167 --> 00:43:59.500 align:middle line:84%
+For those of you who are going
+to check my math at home,
+
+00:43:59.500 --> 00:44:02.220 align:middle line:84%
+actually, the 12.5% comes
+from example we don't get--
+
+00:44:02.220 --> 00:44:04.060 align:middle line:84%
+where we don't get
+benefits the first year.
+
+00:44:04.060 --> 00:44:05.832 align:middle line:90%
+So the example gave me 12.5%.
+
+00:44:05.832 --> 00:44:06.790 align:middle line:90%
+It makes the math easy.
+
+00:44:06.790 --> 00:44:08.165 align:middle line:84%
+I assume the
+installation doesn't
+
+00:44:08.165 --> 00:44:10.020 align:middle line:90%
+start working until year two.
+
+00:44:10.020 --> 00:44:13.270 align:middle line:84%
+Just so you-- in case you're
+going to check my math,
+
+00:44:13.270 --> 00:44:15.090 align:middle line:90%
+but the intuition is the same.
+
+00:44:15.090 --> 00:44:18.580 align:middle line:84%
+Now, let's go to
+one last example.
+
+00:44:18.580 --> 00:44:20.733 align:middle line:84%
+You guys-- it's like,
+jeez, I'm thinking
+
+00:44:20.733 --> 00:44:23.400 align:middle line:84%
+about professional athletes and
+retirement, insulating my house.
+
+00:44:23.400 --> 00:44:25.720 align:middle line:84%
+Like, this is so
+irrelevant to me.
+
+00:44:25.720 --> 00:44:29.040 align:middle line:84%
+Let's come to example that
+is totally relevant to you,
+
+00:44:29.040 --> 00:44:32.050 align:middle line:84%
+or at least was to you
+four or five years ago.
+
+00:44:32.050 --> 00:44:34.140 align:middle line:90%
+Should you go to college?
+
+00:44:34.140 --> 00:44:37.170 align:middle line:84%
+It's a pretty relevant decision
+to a lot of people in America.
+
+00:44:37.170 --> 00:44:40.200 align:middle line:84%
+Well, this is a decision,
+an investment decision,
+
+00:44:40.200 --> 00:44:41.350 align:middle line:90%
+over what we call--
+
+00:44:41.350 --> 00:44:43.530 align:middle line:84%
+we've talked so far about
+machines and investing
+
+00:44:43.530 --> 00:44:44.233 align:middle line:90%
+in capital.
+
+00:44:44.233 --> 00:44:45.900 align:middle line:84%
+This is what we call
+investment decision
+
+00:44:45.900 --> 00:44:49.308 align:middle line:90%
+in terms of human capital.
+
+00:44:49.308 --> 00:44:52.290 align:middle line:84%
+All the time, we make
+decisions about how much
+
+00:44:52.290 --> 00:44:54.900 align:middle line:90%
+to invest in ourselves.
+
+00:44:54.900 --> 00:44:56.970 align:middle line:84%
+Every time we decide
+to go to college
+
+00:44:56.970 --> 00:45:00.990 align:middle line:84%
+or decide to get any other
+training or learn a new thing,
+
+00:45:00.990 --> 00:45:03.340 align:middle line:84%
+we are investing in
+our human capital.
+
+00:45:03.340 --> 00:45:05.495 align:middle line:84%
+We are building
+our productivity.
+
+00:45:05.495 --> 00:45:06.870 align:middle line:84%
+If the new thing's
+sports, you're
+
+00:45:06.870 --> 00:45:09.480 align:middle line:84%
+not building your productivity,
+as my wife constantly tells me.
+
+00:45:09.480 --> 00:45:10.740 align:middle line:84%
+But if the new
+thing is something
+
+00:45:10.740 --> 00:45:12.040 align:middle line:84%
+that's actually
+productive for your job,
+
+00:45:12.040 --> 00:45:13.498 align:middle line:84%
+you are building
+your productivity.
+
+00:45:13.498 --> 00:45:16.830 align:middle line:84%
+You're investing in
+your human capital.
+
+00:45:16.830 --> 00:45:21.390 align:middle line:90%
+So, for example, let's imagine--
+
+00:45:21.390 --> 00:45:23.290 align:middle line:90%
+let's go to figure 72.
+
+00:45:23.290 --> 00:45:24.510 align:middle line:90%
+We're going to do an example.
+
+00:45:24.510 --> 00:45:28.820 align:middle line:90%
+Imagine that when you graduate--
+
+00:45:28.820 --> 00:45:30.820 align:middle line:84%
+your decision when you
+graduate from high school
+
+00:45:30.820 --> 00:45:32.500 align:middle line:90%
+is to go to college or not.
+
+00:45:32.500 --> 00:45:37.870 align:middle line:84%
+If you don't go to college,
+you work from age 18 to age 70.
+
+00:45:37.870 --> 00:45:43.108 align:middle line:84%
+If you do go to college, you
+work from age 22 to age 70.
+
+00:45:43.108 --> 00:45:49.000 align:middle line:84%
+Now, if you go to
+college, there's
+
+00:45:49.000 --> 00:45:52.420 align:middle line:84%
+two costs that you get if
+you don't go to college,
+
+00:45:52.420 --> 00:45:54.380 align:middle line:84%
+that you add relative
+to not going to college.
+
+00:45:54.380 --> 00:45:57.010 align:middle line:84%
+First of all, you got
+to pay for college.
+
+00:45:57.010 --> 00:45:59.890 align:middle line:84%
+So during the four
+years that you're
+
+00:45:59.890 --> 00:46:03.440 align:middle line:84%
+in college, that green
+area, you're paying tuition.
+
+00:46:03.440 --> 00:46:06.130 align:middle line:90%
+That's why it's negative.
+
+00:46:06.130 --> 00:46:08.000 align:middle line:90%
+But there's a second piece.
+
+00:46:08.000 --> 00:46:12.040 align:middle line:84%
+What's the other
+opportunity cost of college?
+
+00:46:12.040 --> 00:46:12.730 align:middle line:90%
+Yeah?
+
+00:46:12.730 --> 00:46:14.110 align:middle line:84%
+AUDIENCE: The wages
+that you're not making.
+
+00:46:14.110 --> 00:46:15.693 align:middle line:84%
+JONATHAN GRUBER: You
+could be working.
+
+00:46:15.693 --> 00:46:17.390 align:middle line:84%
+That's a real cost,
+just like tuition.
+
+00:46:17.390 --> 00:46:19.240 align:middle line:84%
+You all are-- you all could
+be out there earning money
+
+00:46:19.240 --> 00:46:19.850 align:middle line:90%
+right now.
+
+00:46:19.850 --> 00:46:20.840 align:middle line:90%
+So you're sitting here.
+
+00:46:20.840 --> 00:46:22.480 align:middle line:84%
+The opportunity
+cost of this lecture
+
+00:46:22.480 --> 00:46:25.690 align:middle line:84%
+is the money you all be
+out making-- real money.
+
+00:46:25.690 --> 00:46:27.320 align:middle line:90%
+There's an opportunity cost.
+
+00:46:27.320 --> 00:46:30.260 align:middle line:84%
+You are, for those four years,
+not only paying tuition.
+
+00:46:30.260 --> 00:46:32.360 align:middle line:84%
+You're foregoing the
+opportunity cost.
+
+00:46:32.360 --> 00:46:37.000 align:middle line:84%
+That is a huge benefit
+to not going to college.
+
+00:46:37.000 --> 00:46:40.100 align:middle line:84%
+However, if you graduate,
+once you graduate college--
+
+00:46:40.100 --> 00:46:40.600 align:middle line:90%
+not if.
+
+00:46:40.600 --> 00:46:44.590 align:middle line:84%
+Once you graduate
+college, you earn more.
+
+00:46:44.590 --> 00:46:48.970 align:middle line:84%
+So you get more money
+for the rest of your life
+
+00:46:48.970 --> 00:46:51.430 align:middle line:90%
+by being a college graduate.
+
+00:46:51.430 --> 00:46:57.143 align:middle line:84%
+That is shown after year four
+in the yellow part of the graph.
+
+00:46:57.143 --> 00:46:59.810 align:middle line:84%
+Andrew, I think we can draw this
+a little more neatly next time.
+
+00:46:59.810 --> 00:47:02.020 align:middle line:84%
+It kind of looks like
+a preschooler drew it.
+
+00:47:02.020 --> 00:47:03.820 align:middle line:90%
+It looks-- or me.
+
+00:47:03.820 --> 00:47:07.270 align:middle line:84%
+So we can draw this a little
+more neatly next time.
+
+00:47:07.270 --> 00:47:10.360 align:middle line:84%
+Basically, the idea
+is beyond year four,
+
+00:47:10.360 --> 00:47:13.690 align:middle line:90%
+there's some net benefit.
+
+00:47:13.690 --> 00:47:19.060 align:middle line:84%
+The net benefit is
+how much you get
+
+00:47:19.060 --> 00:47:21.520 align:middle line:84%
+from earning more
+because you got a college
+
+00:47:21.520 --> 00:47:23.710 align:middle line:90%
+degree relative to earning--
+
+00:47:23.710 --> 00:47:27.050 align:middle line:84%
+relative to just having
+a high school degree.
+
+00:47:27.050 --> 00:47:29.550 align:middle line:90%
+And that is the yellow area.
+
+00:47:29.550 --> 00:47:32.100 align:middle line:84%
+So if you decide whether
+to go to college,
+
+00:47:32.100 --> 00:47:35.540 align:middle line:84%
+you basically need
+to think about,
+
+00:47:35.540 --> 00:47:37.067 align:middle line:90%
+what is the cost and benefits?
+
+00:47:37.067 --> 00:47:39.150 align:middle line:84%
+Well, that's going to
+depend on the interest rate.
+
+00:47:39.150 --> 00:47:43.010 align:middle line:84%
+So, for example, if the
+interest rate is zero, then
+
+00:47:43.010 --> 00:47:45.810 align:middle line:84%
+the NPV of college, as shown
+in the table at the bottom,
+
+00:47:45.810 --> 00:47:48.935 align:middle line:84%
+the NPV of college
+is way above the NPV
+
+00:47:48.935 --> 00:47:51.560 align:middle line:84%
+of just dropping-- and going to
+high school-- should definitely
+
+00:47:51.560 --> 00:47:52.650 align:middle line:90%
+go to college.
+
+00:47:52.650 --> 00:47:59.580 align:middle line:84%
+But once the interest rate
+gets above 3.5, then--
+
+00:47:59.580 --> 00:48:00.080 align:middle line:90%
+I'm sorry.
+
+00:48:00.080 --> 00:48:02.208 align:middle line:90%
+If the interest rate is--
+
+00:48:02.208 --> 00:48:02.750 align:middle line:90%
+I don't know.
+
+00:48:02.750 --> 00:48:05.690 align:middle line:90%
+That 3.5 is weird.
+
+00:48:05.690 --> 00:48:06.990 align:middle line:90%
+Yeah, ignore that 3.5.
+
+00:48:06.990 --> 00:48:07.860 align:middle line:84%
+I don't know what
+that's doing there.
+
+00:48:07.860 --> 00:48:08.310 align:middle line:90%
+That's weird.
+
+00:48:08.310 --> 00:48:10.380 align:middle line:84%
+That's just-- I think that
+should be maybe 1 or something.
+
+00:48:10.380 --> 00:48:12.000 align:middle line:84%
+I don't know what's going on
+there, but we'll fix that.
+
+00:48:12.000 --> 00:48:13.280 align:middle line:90%
+Ignore the 3.5.
+
+00:48:13.280 --> 00:48:15.357 align:middle line:84%
+At 2%, you should
+still go to college.
+
+00:48:15.357 --> 00:48:16.940 align:middle line:84%
+At 4%, you should
+still go to college.
+
+00:48:16.940 --> 00:48:18.523 align:middle line:84%
+At 6%, you should
+still go to college.
+
+00:48:18.523 --> 00:48:21.860 align:middle line:84%
+But once you get to
+8%, it breaks even.
+
+00:48:21.860 --> 00:48:23.990 align:middle line:84%
+At an interest rate of
+8%, you are literally
+
+00:48:23.990 --> 00:48:27.328 align:middle line:84%
+financially indifferent
+between going to college
+
+00:48:27.328 --> 00:48:28.370 align:middle line:90%
+and not going to college.
+
+00:48:28.370 --> 00:48:30.120 align:middle line:90%
+And what's above 8%?
+
+00:48:30.120 --> 00:48:32.250 align:middle line:84%
+You lose money by
+going to college.
+
+00:48:32.250 --> 00:48:33.180 align:middle line:90%
+It's phenomenal.
+
+00:48:33.180 --> 00:48:36.720 align:middle line:84%
+College graduates earn a ton
+more than high school graduates.
+
+00:48:36.720 --> 00:48:39.080 align:middle line:84%
+And yet, with the
+power of compounding,
+
+00:48:39.080 --> 00:48:41.240 align:middle line:84%
+you actually lose money
+by going to college
+
+00:48:41.240 --> 00:48:44.930 align:middle line:84%
+once interest rates are above
+8% It's pretty phenomenal.
+
+00:48:44.930 --> 00:48:48.110 align:middle line:84%
+That is why one of the
+major interventions the US
+
+00:48:48.110 --> 00:48:50.360 align:middle line:84%
+government does to try to
+increase college attendance
+
+00:48:50.360 --> 00:48:53.660 align:middle line:84%
+is student loans at a low--
+at a subsidized interest rate.
+
+00:48:53.660 --> 00:48:55.160 align:middle line:84%
+One of the reasons--
+one of the ways
+
+00:48:55.160 --> 00:48:57.020 align:middle line:84%
+we try to encourage
+people to go to college
+
+00:48:57.020 --> 00:49:00.320 align:middle line:84%
+is by giving them subsidized
+loans at a lower rate
+
+00:49:00.320 --> 00:49:02.720 align:middle line:90%
+to make this a better deal.
+
+00:49:02.720 --> 00:49:05.060 align:middle line:84%
+And that's why that can
+be a very powerful tool
+
+00:49:05.060 --> 00:49:07.580 align:middle line:90%
+to get people to go to college.
+
+00:49:07.580 --> 00:49:10.070 align:middle line:90%
+Questions about that?
+
+00:49:10.070 --> 00:49:10.860 align:middle line:90%
+All right.
+
+00:49:10.860 --> 00:49:14.990 align:middle line:84%
+We'll stop there, and
+we'll come back next time
+
+00:49:14.990 --> 00:49:17.500 align:middle line:90%
+and talk about uncertainty.
+
+00:49:17.500 --> 00:49:21.000 align:middle line:90%
