@@ -21,6 +21,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/goals/{goal_id}/placement": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Create Or Get Placement
+         * @description A short test of the first skills of a goal, made once. Answers are not sent.
+         */
+        post: operations["create_or_get_placement_goals__goal_id__placement_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/goals/{goal_id}/roadmap": {
         parameters: {
             query?: never;
@@ -98,6 +118,27 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/me/passport": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Make Passport
+         * @description Make the public link of the student's proven skills, or change the name shown on it.
+         */
+        post: operations["make_passport_me_passport_post"];
+        /** Revoke Passport */
+        delete: operations["revoke_passport_me_passport_delete"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/me/progress": {
         parameters: {
             query?: never;
@@ -132,6 +173,46 @@ export interface paths {
         get: operations["get_today_me_today_get"];
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/passports/{token}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * View Passport
+         * @description Public: anyone with the link can read it.
+         */
+        get: operations["view_passport_passports__token__get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/placements/{placement_id}/submit": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Submit Placement
+         * @description Skills with both answers right are marked done without a quiz. No XP.
+         */
+        post: operations["submit_placement_placements__placement_id__submit_post"];
         delete?: never;
         options?: never;
         head?: never;
@@ -647,6 +728,69 @@ export interface components {
             /** Name */
             name: string;
         };
+        /** PassportLink */
+        PassportLink: {
+            /** Name */
+            name: string | null;
+            /** Token */
+            token: string;
+        };
+        /** PassportRequest */
+        PassportRequest: {
+            /** Name */
+            name?: string | null;
+        };
+        /** PassportView */
+        PassportView: {
+            /** Goals */
+            goals: components["schemas"]["ProvenGoal"][];
+            /** Level */
+            level: number;
+            /** Name */
+            name: string | null;
+            /** Xp */
+            xp: number;
+        };
+        /** PlacementAnswers */
+        PlacementAnswers: {
+            /** Answers */
+            answers: number[];
+        };
+        /** PlacementQuestionView */
+        PlacementQuestionView: {
+            /** Options */
+            options: string[];
+            /** Prompt */
+            prompt: string;
+            /**
+             * Skill Id
+             * Format: uuid
+             */
+            skill_id: string;
+            /** Skill Name */
+            skill_name: string;
+        };
+        /** PlacementResult */
+        PlacementResult: {
+            /** Skipped Skill Ids */
+            skipped_skill_ids: string[];
+            /** Unlocked Skill Ids */
+            unlocked_skill_ids: string[];
+        };
+        /** PlacementView */
+        PlacementView: {
+            /**
+             * Placement Id
+             * Format: uuid
+             */
+            placement_id: string;
+            /** Questions */
+            questions: components["schemas"]["PlacementQuestionView"][];
+            /** Skipped Skill Ids */
+            skipped_skill_ids: string[];
+            /** Submitted */
+            submitted: boolean;
+        };
         /** ProgressResponse */
         ProgressResponse: {
             /** Level */
@@ -659,6 +803,26 @@ export interface components {
             xp_for_next_level: number;
             /** Xp Into Level */
             xp_into_level: number;
+        };
+        /** ProvenGoal */
+        ProvenGoal: {
+            /** Goal */
+            goal: string;
+            /** Skills */
+            skills: components["schemas"]["ProvenSkill"][];
+        };
+        /** ProvenSkill */
+        ProvenSkill: {
+            /** Name */
+            name: string;
+            /** Passed On */
+            passed_on: string | null;
+            /** Practice Passed */
+            practice_passed: boolean;
+            /** Quiz Correct */
+            quiz_correct: number | null;
+            /** Quiz Total */
+            quiz_total: number | null;
         };
         /** QuestionView */
         QuestionView: {
@@ -974,6 +1138,97 @@ export interface operations {
             };
         };
     };
+    create_or_get_placement_goals__goal_id__placement_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                goal_id: string;
+            };
+            cookie?: {
+                sid?: string | null;
+            };
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlacementView"];
+                };
+            };
+            /** @description session_required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description goal_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description nothing_to_place */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+            /** @description rate_limited */
+            429: {
+                headers: {
+                    /** @description Seconds to wait */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description ai_invalid_output */
+            502: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description ai_unavailable */
+            503: {
+                headers: {
+                    /** @description Seconds to wait */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+        };
+    };
     get_roadmap_goals__goal_id__roadmap_get: {
         parameters: {
             query?: never;
@@ -1169,6 +1424,88 @@ export interface operations {
             };
         };
     };
+    make_passport_me_passport_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: {
+                sid?: string | null;
+            };
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PassportRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PassportLink"];
+                };
+            };
+            /** @description session_required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    revoke_passport_me_passport_delete: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: {
+                sid?: string | null;
+            };
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description session_required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
     get_progress_me_progress_get: {
         parameters: {
             query?: {
@@ -1253,6 +1590,119 @@ export interface operations {
             };
             /** @description session_required */
             401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    view_passport_passports__token__get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PassportView"];
+                };
+            };
+            /** @description passport_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    submit_placement_placements__placement_id__submit_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                placement_id: string;
+            };
+            cookie?: {
+                sid?: string | null;
+            };
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlacementAnswers"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlacementResult"];
+                };
+            };
+            /** @description invalid_answer */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description session_required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description placement_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description already_submitted */
+            409: {
                 headers: {
                     [name: string]: unknown;
                 };

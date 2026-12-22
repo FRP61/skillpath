@@ -27,3 +27,17 @@ Role A (backend). Screens are role B. Each rule is one test.
     explanation, at most 300 characters), due in one day. The answer says `review_card_added: true`.
 11. A right answer, a repeated answer, or the same question missed again adds nothing.
 12. Such cards do not stop the skill's AI deck from being made later; the deck then shows both.
+
+## 4. Skill passport
+
+13. `POST /me/passport` (optional `name`, at most 60 characters) makes a secret link token once; calling it again keeps the token and updates the name.
+14. `GET /passports/{token}` needs no session and shows the name, level, XP and, per goal, only skills with evidence: a passed quiz (date and score) or passed practice. No answers, no submission text, no ids. Unknown token: 404.
+15. `DELETE /me/passport` revokes the link; `DELETE /me` removes it too.
+
+## 5. Skip what you already know
+
+16. `POST /goals/{goal_id}/placement` makes, once per goal, 2 questions for each of the first 6 skills not done yet; correct answers are not sent. Own goal only (404); 409 `nothing_to_place` when every skill is done. It is an AI request with its own hourly cap.
+17. A model reply without exactly 2 questions per skill is invalid output (retried by the gateway, then 502).
+18. `POST /placements/{id}/submit` takes one choice per question (400 `invalid_answer` otherwise), works once (409 `already_submitted`), only for the owner (404).
+19. A skill is skipped when both its answers are right and it is open (its requirements are done, counting skills skipped just before). It becomes done and unlocks the next ones. No XP.
+20. Skipped skills are not "passed": they are not in the passport, and `app.report` counts them separately.

@@ -18,4 +18,4 @@ EXPOSE 8000
 # platform's proxy headers (its addresses are not known in advance), so nothing in the app may
 # trust the client IP. Migrations run before the server
 # starts; with more than one instance, run them as a separate step instead.
-CMD ["sh", "-c", "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'"]
+CMD ["sh", "-c", "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*' --no-access-log"]

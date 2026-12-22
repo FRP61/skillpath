@@ -179,3 +179,22 @@ class ExplainOutput(BaseModel):
     got_right: Annotated[list[Short], Field(max_length=5)]
     gaps: Annotated[list[ExplainGap], Field(max_length=5)]
     next_step: Short
+
+
+class PlacementQuestion(BaseModel):
+    skill: int  # number of the skill in the list the model was given, from 1
+    prompt: Short
+    options: Annotated[list[Option], Field(min_length=3, max_length=4)]
+    correct_index: int
+
+    @model_validator(mode="after")
+    def check_answer(self) -> "PlacementQuestion":
+        if not 0 <= self.correct_index < len(self.options):
+            raise ValueError("correct_index does not point at an option")
+        if len({o.casefold() for o in self.options}) != len(self.options):
+            raise ValueError("options must be different")
+        return self
+
+
+class PlacementOutput(BaseModel):
+    questions: Annotated[list[PlacementQuestion], Field(max_length=12)]

@@ -42,7 +42,10 @@
 | Объясни своими словами | `POST /skills/{id}/explain` с `{explanation}` (40-2000) → `verdict` (`solid`/`partly`/`off`), `got_right`, `gaps` (`point`, `start_seconds`), `next_step` | блок на странице урока; минуты через готовый `TimeChip` |
 | Ошибка → карточка | в ответе квиза `review_card_added` | короткая строка «Added to your review cards» |
 
-Паспорт навыков и «пропусти то, что знаешь»: бэкенд ещё не написан, описание добавлю сюда, когда будет.
+| Паспорт навыков | `POST /me/passport` `{name?}` → `token`; `DELETE /me/passport`; публично `GET /passports/{token}` → `name`, `level`, `xp`, `goals[].skills[]` (`passed_on`, `quiz_correct`, `quiz_total`, `practice_passed`) | кнопка «Share my skills» и новая страница `/p/:token` без входа |
+| Пропусти то, что знаешь | `POST /goals/{id}/placement` → `placement_id`, `questions` (`skill_name`, `prompt`, `options`), `submitted`; `POST /placements/{id}/submit` `{answers}` → `skipped_skill_ids` | кнопка на карте «I already know some of this», 12 вопросов, потом обновить карту |
+
+Ошибки новых запросов: 409 `nothing_to_place`, `already_submitted`; 404 `passport_not_found`.
 
 ## 4. Мелкие исправления из аудита (`docs/CODE_AUDIT_2026-12-22.md`)
 
@@ -63,4 +66,4 @@
 
 ## Что режем, если не успеваем
 
-Сначала выбор языка, потом «Сегодня», потом повторение карточек. Практика и «объясни своими словами» важнее: их видно в демо.
+Сначала выбор языка, потом «Сегодня», потом «пропусти то, что знаешь» и повторение карточек. Практика и «объясни своими словами» важнее: их видно в демо.

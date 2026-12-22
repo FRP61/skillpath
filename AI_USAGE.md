@@ -49,3 +49,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Fixed the P0 findings of the code audit (provider errors, per-task AI caps, requests in flight, tutor in Ukrainian, delete-my-data button and legal links, CI checks); Claude Opus 5.6 reviewed each part. |
 | 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Rewrote the README with screenshots from a local run, added the next steps for both team members and the rule to keep the README current. |
 | 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Backend for three features (map from a job posting, explain it back, missed questions as review cards), tests and plan. |
+| 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Backend for the skill passport and the "skip what you know" test, tests and a check with real models. |
