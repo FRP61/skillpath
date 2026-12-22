@@ -28,4 +28,5 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-21 | Claude Sonnet 5.5, Claude Opus 5.5 (review) | Added the third-party `unslop` design skill (CC BY 4.0, markdown only) under `.claude/skills/`; its scripts were left out. |
 | 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 (review) | Week 2 Task 14: wrote tests first, built tutor chat, citation jumps, playback fallback and request error handling. |
 | 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Builder | Task 14 review fixes: IME handling, citation parsing and labels, tutor errors, stale video cleanup and regression tests. |
-| 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Builder | Week 2 Task 15: built quiz and progress UI, shared video jumps, fixed session and retry races, added regression tests. |
+| 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 (review) | Week 2 Task 15: built quiz and progress UI, shared video jumps, fixed session and retry races, added regression tests. |
+| 2026-12-22 | Claude Sonnet 5.6 | Swapped the model roles in `AGENTS.md`: Claude Opus 5.6 builds, GPT-6.3 Astra reviews and fixes. |

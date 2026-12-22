@@ -42,10 +42,10 @@ Repo: `https://github.com/FRP61/skillpath` (public). Team: Artur = `skinnymaskbo
 
 | Role | Model | Does | Does not |
 |---|---|---|---|
-| **Builder** | GPT-6.3 Astra (Codex) | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
-| **Reviewer and fixer** | Claude Opus 5.5 | Reviews the Builder's diff, runs the checks, **makes the fixes itself**, keeps the code simple enough for a student to explain | Does not start new features or rewrite working code for taste |
+| **Builder** | Claude Opus 5.6 (T3 Code, model `claude-opus-5-6`) | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
+| **Reviewer and fixer** | GPT-6.3 Astra (Codex) | Reviews the Builder's diff, runs the checks, **makes the fixes itself**, keeps the code simple enough for a student to explain | Does not start new features or rewrite working code for taste |
 
-If you are GPT-6.3 Astra, you are the Builder. If you are Claude Opus 5.5, you are the Reviewer and fixer.
+If you are Claude Opus 5.6, you are the Builder. If you are GPT-6.3 Astra, you are the Reviewer and fixer.
 The user may override this per thread by saying so.
 
 **Flow for every task from the plans:**
