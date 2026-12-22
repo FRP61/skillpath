@@ -1,3 +1,6 @@
+/** An empty result, not a failure, so the page shows it as plain text. */
+export const NO_VIDEOS = "No videos for this skill yet";
+
 export function errorMessage(
   response: Response,
   detail: unknown,
@@ -35,7 +38,7 @@ export function errorMessage(
         case "video_not_available":
           return "This video is unavailable. Choose another video.";
         case "no_videos_available":
-          return "No videos for this skill yet";
+          return NO_VIDEOS;
         case "retry_not_allowed":
           return "You can't retry this activity yet.";
       }

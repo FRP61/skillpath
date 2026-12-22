@@ -195,7 +195,8 @@ it("removes the previous player and tutor after saving even if reload fails", as
   );
   await screen.findByText(/connection/);
   expect(screen.queryByRole("textbox")).toBeNull();
-  expect(destroy).toHaveBeenCalledOnce();
+  // The effect cleanup runs after the commit that already shows the error.
+  await waitFor(() => expect(destroy).toHaveBeenCalledOnce());
   expect(screen.queryByText(video.title)).toBeNull();
   fireEvent.click(screen.getByText("Try again"));
   await screen.findByRole("textbox");
@@ -205,7 +206,7 @@ it("removes the previous player and tutor after saving even if reload fails", as
 it("handles missing lessons", async () => {
   api.GET.mockResolvedValue(fail("skill_not_found", 404));
   open();
-  await screen.findByText(/Skill not found/);
+  await screen.findByRole("heading", { level: 1, name: "Skill not found" });
   expect(screen.queryByText("Try again")).toBeNull();
   expect(api.POST).not.toHaveBeenCalled();
 });
@@ -221,6 +222,8 @@ it.each(["empty", "no_videos_available", "skill_locked"])(
       code === "skill_locked" ? /locked/i : "No videos for this skill yet",
     );
     expect(screen.queryByText("Try again")).toBeNull();
+    // No videos is an empty state, not a failure.
+    expect(!!screen.queryByRole("alert")).toBe(code === "skill_locked");
   },
 );
 it("rejects malformed video ids before embedding or linking", async () => {
@@ -234,4 +237,23 @@ it("rejects malformed video ids before embedding or linking", async () => {
   expect(screen.queryByText("Watch on YouTube")).toBeNull();
   expect(Player).not.toHaveBeenCalled();
   expect(screen.getByText("Choose another video")).toBeTruthy();
+});
+it.each([
+  [id, "Back to skill map", "/goals/map-id"],
+  [id.replace("e", "f"), "Back to start", "/start"],
+])("links %s back with %s", async (skill, name, href) => {
+  api.GET.mockResolvedValue(ok(lesson));
+  open(skill);
+  await screen.findByRole("heading", { level: 1, name: "Vectors" });
+  expect(screen.getByRole("link", { name }).getAttribute("href")).toBe(href);
+});
+it("moves focus to the video list when it opens", async () => {
+  api.GET.mockResolvedValue(ok(lesson));
+  api.POST.mockResolvedValue(ok({ videos: [video] }));
+  open();
+  fireEvent.click(await screen.findByText("Choose another video"));
+  const heading = await screen.findByRole("heading", {
+    name: "Choose a video",
+  });
+  expect(document.activeElement).toBe(heading);
 });

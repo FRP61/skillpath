@@ -1,7 +1,7 @@
 import { fileURLToPath } from "node:url";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
-import type { UserConfig } from "vite";
+import type { ViteUserConfig } from "vitest/config";
 
 export default {
   plugins: [react(), tailwindcss()],
@@ -18,4 +18,8 @@ export default {
       },
     },
   },
-} satisfies UserConfig;
+  test: {
+    setupFiles: ["./src/test-setup.ts"],
+    testTimeout: 15_000,
+  },
+} satisfies ViteUserConfig;

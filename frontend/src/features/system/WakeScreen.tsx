@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Spinner } from "@/components/ui/message";
 import { waitForServer } from "@/lib/health";
 
 export function WakeScreen() {
@@ -25,38 +27,39 @@ export function WakeScreen() {
   }, [attempt]);
 
   if (phase === "hidden") return null;
+  // In the page flow, above the content: a floating box would cover buttons on a phone.
   return (
-    <aside className="pointer-events-none fixed inset-x-4 bottom-6 z-50 mx-auto max-w-md rounded-panel border-2 border-brand bg-white p-5 text-ink shadow-panel">
-      <div role="status" aria-live="polite">
-        {phase === "waiting" ? (
-          <div className="flex items-center gap-4">
-            <span
-              aria-hidden
-              className="size-8 shrink-0 rounded-full border-4 border-lilac border-t-brand motion-safe:animate-spin"
-            />
-            <div>
-              <p className="font-bold">The server is waking up</p>
-              <p>This usually takes up to a minute.</p>
+    <aside className="border-b border-line bg-surface">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-3 px-6 py-3">
+        <div aria-live="polite" role="status" className="min-w-0">
+          {phase === "waiting" ? (
+            <div className="flex items-center gap-3">
+              <Spinner />
+              <p>
+                The server is waking up.{" "}
+                <span className="text-muted">
+                  This usually takes up to a minute.
+                </span>
+              </p>
             </div>
-          </div>
-        ) : (
-          <p className="font-bold">
-            We couldn’t reach the server. Check your connection and try again.
-          </p>
+          ) : (
+            <p>
+              We couldn’t reach the server. Check your connection and try again.
+            </p>
+          )}
+        </div>
+        {phase === "timeout" && (
+          <Button
+            variant="secondary"
+            onClick={() => {
+              setPhase("hidden");
+              setAttempt((value) => value + 1);
+            }}
+          >
+            Try again
+          </Button>
         )}
       </div>
-      {phase === "timeout" && (
-        <button
-          type="button"
-          className="pointer-events-auto mt-3 rounded-action bg-brand px-5 py-3 font-bold text-white focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-ink"
-          onClick={() => {
-            setPhase("hidden");
-            setAttempt((value) => value + 1);
-          }}
-        >
-          Try again
-        </button>
-      )}
     </aside>
   );
 }

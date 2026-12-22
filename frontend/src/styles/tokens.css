@@ -1,12 +1,15 @@
-@theme {
-  --color-ink: #191638;
-  --color-brand: #5934df;
-  --color-brand-deep: #351998;
-  --color-lilac: #ebe6ff;
-  --color-xp: #ffda51;
-  --color-streak: #ff9666;
-  --radius-panel: 1.75rem;
-  --radius-action: 1.15rem;
-  --shadow-panel: 0 5px 0 #dedbf1;
-  --shadow-action: 0 5px 0 var(--color-brand-deep);
+/* static: SVG styles and React Flow read these variables outside utility classes. */
+@theme static {
+  --color-page: #0f0f0f;
+  --color-surface: #19191b;
+  --color-line: #2a2a2d;
+  --color-field: #707070;
+  --color-text: #f5f5f5;
+  --color-muted: #a8a8a8;
+  --color-accent: #cdf78c;
+  --color-on-accent: #10140a;
+  --color-danger: #ff9b90;
+  --radius-panel: 1rem;
+  --radius-action: 0.75rem;
+  --font-sans: "Onest Variable", ui-sans-serif, system-ui, sans-serif;
 }

@@ -31,6 +31,7 @@
   - [x] Quiz and XP backend (E8): quiz generation, answers, XP, skill completion and unlocking, retry, progress (level and streak)
   - [ ] First trial deploy (hello deploy with the cookie through the `/api` proxy)
   - [ ] Content: source whitelist and playlists (team decision), YouTube API key, Groq key
+- [x] Dark redesign from the owner's mockups (`docs/plans/2026-12-22-dark-redesign.md`), 4 slices
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission on Jan 16 (Jan 17 is a reserve)
 
@@ -188,3 +189,28 @@
 
 - **2026-12-21, Week 2 frontend Task 15.** Added on-demand quizzes, saved answers, video jumps, retries and a level, XP and streak header.
   Session creation replaces pending guest progress reads. Passing or resuming a passed quiz refreshes the map and lesson once the lesson is idle.
+
+- **2026-12-22, Dark redesign, slice 1 (reviewed).** Dark tokens, Onest, capsule buttons, inputs, radios, guest entry at `/`, goal question at `/start`, top bar with logo. Map and lesson only got the new colors; their layout is slices 2 and 3.
+  `/start` shows no progress, so opening it sends no API request except the existing server wake-up check (`/ready`). React Flow 13 follows the system color scheme, so the map forces dark mode.
+  The falcon frames are positioned in percent of the picture: if the art is replaced with a different crop, adjust the percentages in `Home.tsx` and `Start.tsx`.
+  The passed-quiz test waits for map invalidation. The separate resume test passed the suite and four isolated runs. Its earlier failure remains unexplained.
+  Review: long stats wrap on narrow screens. A suggested change to make deep links wait for a manual retry was not kept: the week 1 plan recovers a missing session silently.
+
+- **2026-12-22, Dark redesign, slice 2 (built, not reviewed).** The skill map lies directly on the page: status circles with names, curved edges, shorter columns centered, no panel, grid or zoom buttons. Below it is the selected skill; a locked one says what to finish first.
+  The map never zooms: columns stretch to the free width, a longer map is panned sideways by mouse drag, by Tab or by picking a cut-off skill. Below 640px `SkillRoute` shows a plain vertical list and React Flow is not loaded.
+  Locked skills can now be selected (before, their buttons were disabled), otherwise the hint could not be shown. React Flow 13 has no `colorMode` prop, the right one is `forceColorMode`.
+  Checked in Chrome with a mock API: a branching map of 10, chains of 8 and 11, widths 320 to 1440.
+  Known: if a skill also requires an earlier skill directly, that edge can cross other nodes. The small "React Flow" credit stays, because the library asks to remove it only with a subscription.
+- **2026-12-22, Slice 2 reviewed.** Fixed duplicate IDs, keyboard focus and repeated taps. Long edges now bypass nodes above the map, sharing one lane. Verified Chrome at 375, 800 and 1024 px and all frontend checks (168 tests).
+- **2026-12-22, Dark redesign, slice 3 (built, not reviewed).** Lesson page: back arrow to the skill's map (or `/start` when the map is not loaded, for example on a deep link), video on the left and sticky from 1024px, tutor and quiz on the right, one column below that.
+  `TimeChip` is the only timecode button, used by the tutor and the quiz. A jump scrolls the player into view with `block: "nearest"`, so nothing moves while it is already visible. If the player cannot play, the page stays at the chip and shows the timed YouTube link.
+  Answered questions keep all options and mark them with an icon and text. A finished quiz, passed or failed, links back to the map. The XP sum covers only answers given on this visit, because the API does not return the XP of a restored quiz.
+  Found in Chrome, not by tests: the 200px minimum player height widened the page on phones through the aspect ratio; fixed with `max-w-full`.
+  Checked with a mock API at 320, 375, 768, 1024 and 1440px.
+- **2026-12-22, Slice 3 reviewed.** Kept the map destination after cache eviction and the tutor live region available before the first reply. All 179 tests passed five times. Checked the build at 375px in Chrome with mocked API and player and reduced motion enabled.
+- **2026-12-22, Dark redesign, slice 4 (reviewed).** One look for all states in `components/ui/message.tsx`: `Loading` (ring and text), `ErrorMessage` (icon and text), `NotFound` (title and explanation). A skill the server does not know now shows the same page as a malformed link. "No videos" and "No skills" are plain text, not red errors.
+  The wake-up notice moved from a floating box to a strip above the page, because the box could cover the main button on a phone. When it appears after three seconds, the page moves down by its height (about 70px on a phone).
+  Added tab titles (goal or skill name), `favicon.svg`, 44px touch areas for the logo and the source links, new primitives in `/dev/ui`, README credits.
+  `demo-path.test.tsx` walks the demo path with an in-memory server: entry, goal, map, lesson, tutor jump, quiz, map with the next skill open. It fails on any request the server does not know.
+  Checked the build in headless Chrome with a mock API and reduced motion at 320, 375, 768 and 1280px: no sideways scroll, no running animations, visible focus on every Tab stop. The only target under 44px is the small React Flow credit on the desktop map.
+  Review fixed a stale tab title on malformed lesson links. The demo test now checks the quiz return link and the full POST sequence. README reflects the guest flow and backend behavior on origin/main.

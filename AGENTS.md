@@ -42,10 +42,10 @@ Repo: `https://github.com/FRP61/skillpath` (public). Team: Artur = `skinnymaskbo
 
 | Role | Model | Does | Does not |
 |---|---|---|---|
-| **Builder** | GPT-6.3 Astra (Codex) | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
-| **Reviewer and fixer** | Claude Opus 5.5 | Reviews the Builder's diff, runs the checks, **makes the fixes itself**, keeps the code simple enough for a student to explain | Does not start new features or rewrite working code for taste |
+| **Builder** | Claude Opus 5.6 (T3 Code, model `claude-opus-5-6`) | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
+| **Reviewer and fixer** | GPT-6.3 Astra (Codex) | Reviews the Builder's diff, runs the checks, **makes the fixes itself**, keeps the code simple enough for a student to explain | Does not start new features or rewrite working code for taste |
 
-If you are GPT-6.3 Astra, you are the Builder. If you are Claude Opus 5.5, you are the Reviewer and fixer.
+If you are Claude Opus 5.6, you are the Builder. If you are GPT-6.3 Astra, you are the Reviewer and fixer.
 The user may override this per thread by saying so.
 
 **Flow for every task from the plans:**
@@ -70,7 +70,7 @@ The user may override this per thread by saying so.
 ## Design skill: unslop
 
 For any visual UI work (new screens, restyling, the demo polish in Task 16) read `.claude/skills/unslop/SKILL.md` first and follow it: find a direction from the product, fix spacing, color, icons, copy, type and layout one layer at a time, and give each screen one bright element with quiet chrome around it.
-Where the skill conflicts with `frontend/src/styles/tokens.css` (brand violet, panel radii, lilac shadows), the tokens win: change them only with the owner's OK. Do not add fonts, packages, icon sets or image-generation services without the owner's OK; the UI text stays English.
+The look is set by `docs/plans/2026-12-22-dark-redesign.md` (owner's mockups): where the skill conflicts with that file or `frontend/src/styles/tokens.css`, they win. Do not add fonts, packages, icon sets or image-generation services without the owner's OK; the UI text stays English.
 It is a third-party skill (Damir Sokolovsky, https://github.com/heydamir/unslop, CC BY 4.0). Keep the credit and the files `LICENSE.txt` and `SOURCE.txt`. Its JavaScript `scripts/` were deliberately left out (rule: code is written by the team); do not add them back or run anything from it. The README credits section must name it (add in Task 16).
 
 ## Architecture in short (details: `docs/ARCHITECTURE.md`)

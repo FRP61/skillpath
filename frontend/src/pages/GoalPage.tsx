@@ -1,8 +1,16 @@
-import { lazy, Suspense, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { ArrowLeft } from "lucide-react";
 import { Link, useParams } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "@/api/client";
+import { Button, buttonStyles } from "@/components/ui/button";
+import { ErrorMessage, Loading, NotFound } from "@/components/ui/message";
+import { SkillDetails } from "@/features/roadmap/SkillDetails";
+import { SkillRoute } from "@/features/roadmap/SkillRoute";
+import { initialSkill } from "@/features/roadmap/requirements";
 import { withSessionRetry } from "@/features/session/useSession";
+import { useMediaQuery } from "@/lib/useMediaQuery";
+import { usePageTitle } from "@/lib/usePageTitle";
 const SkillMap = lazy(() => import("@/features/roadmap/SkillMap"));
 async function loadRoadmap(id: string) {
   const { data, response } = await withSessionRetry(() =>
@@ -37,7 +45,10 @@ function errorMessage(error: unknown) {
 export function GoalPage() {
   const { id = "" } = useParams();
   const valid = uuid.test(id);
-  const [selected, setSelected] = useState<string>();
+  const [picked, setPicked] = useState<{ id: string; pointer: boolean }>();
+  const pick = (id: string, pointer: boolean) => setPicked({ id, pointer });
+  const narrow = useMediaQuery("(width < 40rem)");
+  const details = useRef<HTMLDivElement>(null);
   const { data, error, isPending, refetch } = useQuery({
     queryKey: ["roadmap", id],
     queryFn: () => loadRoadmap(id),
@@ -46,57 +57,98 @@ export function GoalPage() {
     refetchOnWindowFocus: false,
     retry: false,
   });
-  const skill = data?.skills.find((s) => s.id === selected);
+  usePageTitle(data?.goal);
+  // Match the layout: only the first occurrence of each id is visible.
+  const skills = (data?.skills ?? []).filter(
+    (skill, i, all) => all.findIndex((s) => s.id === skill.id) === i,
+  );
+  const selected =
+    skills.find((s) => s.id === picked?.id) ?? initialSkill(skills);
+  const completed = skills.filter((s) => s.status === "done").length;
   const missing =
     !valid || (error instanceof Response && [404, 422].includes(error.status));
+  // The panel can be below the screen, so a pick would seem to do nothing.
+  useEffect(() => {
+    if (picked?.pointer)
+      details.current?.scrollIntoView?.({ block: "nearest" });
+  }, [picked]);
   return (
-    <main className="mx-auto max-w-6xl space-y-6 p-6 text-ink">
-      <Link
-        to="/"
-        className="font-bold text-brand underline focus-visible:outline-2"
-      >
-        Back home
-      </Link>
-      {data ? (
-        <>
-          <h1 className="text-3xl font-bold wrap-anywhere">{data.goal}</h1>
-          {data.skills.length ? (
-            <Suspense fallback={<p role="status">Loading your skill map…</p>}>
-              <SkillMap key={id} skills={data.skills} onSelect={setSelected} />
-            </Suspense>
-          ) : (
-            <p>No skills yet for this goal.</p>
-          )}
-          <div aria-live="polite">
-            {skill && (
-              <section className="rounded-panel bg-lilac p-6 wrap-anywhere">
-                <h2 className="text-xl font-bold">{skill.name}</h2>
-                <p>{skill.description}</p>
-                {skill.status !== "locked" && (
-                  <Link
-                    className="mt-4 inline-block rounded-action bg-brand px-5 py-3 font-bold text-white"
-                    to={`/skills/${skill.id}`}
-                  >
-                    Open lesson
-                  </Link>
-                )}
-              </section>
+    <main className="mx-auto max-w-6xl px-6 pt-8 pb-12">
+      <div className="flex flex-wrap items-start gap-x-4 gap-y-2">
+        <Link
+          to="/start"
+          aria-label="Back to start"
+          className="-ml-3 inline-flex min-h-11 min-w-11 items-center justify-center gap-3 rounded-full px-2.5 transition-colors hover:bg-surface"
+        >
+          <ArrowLeft aria-hidden="true" size={24} strokeWidth={1.75} />
+          {!data && <span>Back to start</span>}
+        </Link>
+        {data && (
+          <>
+            <h1 className="min-w-0 flex-1 text-3xl leading-11 tracking-tight wrap-anywhere sm:text-4xl sm:leading-11">
+              {data.goal}
+            </h1>
+            {skills.length > 0 && (
+              <p className="w-full text-muted tabular-nums sm:w-auto sm:leading-11">
+                {completed} of {skills.length} skills completed
+              </p>
             )}
+          </>
+        )}
+      </div>
+      {data ? (
+        selected ? (
+          <>
+            <div className="mt-8 mb-6">
+              {narrow ? (
+                <SkillRoute
+                  skills={skills}
+                  selectedId={selected.id}
+                  onSelect={pick}
+                />
+              ) : (
+                <Suspense fallback={<Loading>Loading your skill map…</Loading>}>
+                  <SkillMap
+                    key={id}
+                    skills={skills}
+                    selectedId={selected.id}
+                    onSelect={pick}
+                  />
+                </Suspense>
+              )}
+            </div>
+            <div
+              ref={details}
+              aria-live="polite"
+              className="scroll-mb-6 border-t border-line pt-8"
+            >
+              <SkillDetails skill={selected} skills={skills} />
+            </div>
+          </>
+        ) : (
+          <div className="mt-8">
+            <p className="text-muted">No skills yet for this goal.</p>
+            <Link to="/start" className={buttonStyles({ className: "mt-6" })}>
+              Set another goal
+            </Link>
           </div>
-        </>
+        )
       ) : missing ? (
-        <h1 role="alert">Goal not found</h1>
-      ) : isPending ? (
-        <p role="status">Loading your skill map…</p>
+        <NotFound title="Goal not found">
+          Check the link. A goal opens only in the browser that created it.
+        </NotFound>
       ) : (
-        <div role="alert">
-          <p>{errorMessage(error)}</p>
-          <button
-            className="mt-4 rounded-action bg-brand px-5 py-3 font-bold text-white focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-ink"
-            onClick={() => void refetch()}
-          >
-            Try again
-          </button>
+        <div className="mt-8">
+          {isPending ? (
+            <Loading>Loading your skill map…</Loading>
+          ) : (
+            <>
+              <ErrorMessage>{errorMessage(error)}</ErrorMessage>
+              <Button className="mt-6" onClick={() => void refetch()}>
+                Try again
+              </Button>
+            </>
+          )}
         </div>
       )}
     </main>

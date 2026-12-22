@@ -9,7 +9,7 @@ import {
 } from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
 import { MemoryRouter, Route, Routes } from "react-router";
-import { Home } from "@/pages/Home";
+import { Start } from "@/pages/Start";
 import { GoalForm } from "./GoalForm";
 const post = vi.hoisted(() => vi.fn());
 vi.mock("@/api/client", () => ({ api: { POST: post } }));
@@ -82,9 +82,9 @@ it.each([
 it("allows retry after a network error and navigates on success", async () => {
   post.mockRejectedValueOnce(new TypeError()).mockResolvedValue(success);
   render(
-    <MemoryRouter>
+    <MemoryRouter initialEntries={["/start"]}>
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/start" element={<Start />} />
         <Route path="/goals/123" element={<p>Destination</p>} />
       </Routes>
     </MemoryRouter>,

@@ -1,0 +1,279 @@
+// @vitest-environment jsdom
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from "@testing-library/react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter } from "react-router";
+import { afterEach, expect, it, vi } from "vitest";
+import type { components } from "@/api/schema";
+
+type Schema = components["schemas"];
+type Skill = Schema["RoadmapSkillDTO"];
+
+const goalId = "e3481d32-ef94-48de-9339-91303a84dd7d";
+const vectorsId = "0b0f7a52-3c51-4a39-8b51-5a1a6d1f0c01";
+const filtersId = "0b0f7a52-3c51-4a39-8b51-5a1a6d1f0c02";
+const videoId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a03";
+const goal = "Computer Vision Engineer";
+const quote = "A vector is an ordered list of numbers.";
+
+/** A small backend in memory: passing the quiz finishes Vectors and opens Filters. */
+function createServer() {
+  const calls: string[] = [];
+  const bodies: Record<string, unknown> = {};
+  const unexpected: string[] = [];
+  let session = false;
+  let passed = false;
+
+  const skill = (
+    id: string,
+    name: string,
+    status: Skill["status"],
+    requires: string[] = [],
+  ): Skill => ({ id, name, status, requires, description: "About " + name });
+
+  const routes: Record<string, () => unknown> = {
+    "POST /goals": () => ({ goal_id: goalId }) satisfies Schema["GoalCreated"],
+    "GET /me/progress": () =>
+      ({
+        level: 1,
+        xp: passed ? 60 : 0,
+        xp_into_level: passed ? 60 : 0,
+        xp_for_next_level: passed ? 40 : 100,
+        streak_days: passed ? 1 : 0,
+      }) satisfies Schema["ProgressResponse"],
+    [`GET /goals/${goalId}/roadmap`]: () =>
+      ({
+        goal,
+        goal_id: goalId,
+        skills: [
+          skill(vectorsId, "Vectors", passed ? "done" : "open"),
+          skill(filtersId, "Filters", passed ? "open" : "locked", [vectorsId]),
+        ],
+      }) satisfies Schema["RoadmapResponse"],
+    [`GET /skills/${vectorsId}/lesson`]: () =>
+      ({
+        chosen_by: "ai",
+        skill_id: vectorsId,
+        skill_name: "Vectors",
+        skill_description: "About Vectors",
+        skill_status: passed ? "done" : "open",
+        video: {
+          id: videoId,
+          youtube_id: "abcdefghijk",
+          title: "Vectors in one lecture",
+          source_name: "MIT OpenCourseWare",
+          source_url: "https://ocw.mit.edu/",
+          licence: "CC BY-NC-SA 4.0",
+          reason: "",
+          duration_seconds: 3600,
+          has_transcript: true,
+        },
+      }) satisfies Schema["LessonResponse"],
+    [`POST /skills/${vectorsId}/tutor`]: () =>
+      ({
+        answer: "It is a list of numbers [1].",
+        from_source: true,
+        citations: [{ number: 1, start_seconds: 88, end_seconds: 95, quote }],
+      }) satisfies Schema["TutorResponse"],
+    [`POST /skills/${vectorsId}/quiz`]: () =>
+      ({
+        quiz_id: "quiz-1",
+        skill_id: vectorsId,
+        video_id: videoId,
+        questions: [
+          {
+            index: 0,
+            type: "choice",
+            prompt: "What is a vector?",
+            options: ["A list of numbers", "A picture"],
+            answered: false,
+          },
+        ],
+      }) satisfies Schema["QuizResponse"],
+    "POST /quizzes/quiz-1/answer": () => {
+      passed = true;
+      return {
+        already_answered: false,
+        correct: true,
+        correct_index: 0,
+        explanation: "The lecture defines it this way.",
+        passed: true,
+        quiz_complete: true,
+        start_seconds: 88,
+        unlocked_skill_ids: [filtersId],
+        xp_earned: 60,
+      } satisfies Schema["AnswerResponse"];
+    },
+  };
+
+  async function fetch(input: Request | string) {
+    if (input === "/api/ready") return Response.json({ status: "ok" });
+    const request = input as Request;
+    const path = new URL(request.url).pathname.replace(/^\/api/, "");
+    const call = request.method + " " + path;
+    calls.push(call);
+    if (call === "POST /session") {
+      session = true;
+      return new Response(null, { status: 204 });
+    }
+    const route = routes[call];
+    if (!route) {
+      // The app would only show an error text, so the test checks this list.
+      unexpected.push(call);
+      return Response.json({ detail: "unexpected" }, { status: 500 });
+    }
+    if (!session)
+      return Response.json({ detail: "session_required" }, { status: 401 });
+    if (request.method === "POST")
+      bodies[call] = await request.json().catch(() => undefined);
+    return Response.json(route());
+  }
+  return { fetch, calls, bodies, unexpected };
+}
+
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+  vi.unstubAllEnvs();
+  history.replaceState(null, "", "/");
+});
+
+it("walks the demo path from the entry screen to a passed quiz and back to the map", async () => {
+  const server = createServer();
+  const seekTo = vi.fn();
+  vi.stubEnv("VITE_API_URL", "");
+  vi.stubGlobal("fetch", server.fetch);
+  // Node's Request does not accept the relative URLs a browser does.
+  vi.stubGlobal(
+    "Request",
+    class extends Request {
+      constructor(input: string, init?: RequestInit) {
+        super(new URL(input, location.origin), init);
+      }
+    },
+  );
+  vi.stubGlobal(
+    "ResizeObserver",
+    class {
+      observe() {}
+      unobserve() {}
+      disconnect() {}
+    },
+  );
+  const playerReady = vi.fn();
+  vi.stubGlobal("YT", {
+    Player: class {
+      seekTo = seekTo;
+      destroy() {}
+      constructor(_: unknown, options: { events: { onReady(): void } }) {
+        // YouTube calls back later, once the constructor has returned.
+        queueMicrotask(() => {
+          options.events.onReady();
+          playerReady();
+        });
+      }
+    },
+  });
+  // The API client keeps the fetch it sees on import, so import after the stubs.
+  // The lazy map is loaded here too: a slow first import is not what we test.
+  const { App } = await import("./App");
+  await import("@/features/roadmap/SkillMap");
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
+    </QueryClientProvider>,
+  );
+
+  // Entry: no API call before the first goal.
+  expect(document.title).toBe("SkillPath");
+  fireEvent.click(screen.getByRole("link", { name: "Continue as guest" }));
+  expect(location.pathname).toBe("/start");
+  expect(server.calls).toEqual([]);
+
+  // Goal: the session is created on the way.
+  fireEvent.change(screen.getByLabelText("Your learning goal"), {
+    target: { value: goal },
+  });
+  fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
+
+  // Map.
+  await screen.findByRole("heading", { level: 1, name: goal });
+  expect(location.pathname).toBe("/goals/" + goalId);
+  expect(server.calls.slice(0, 3)).toEqual([
+    "POST /goals",
+    "POST /session",
+    "POST /goals",
+  ]);
+  expect(server.bodies["POST /goals"]).toEqual({
+    text: goal,
+    level: "beginner",
+  });
+  screen.getByText("0 of 2 skills completed");
+  await screen.findByRole("button", { name: "Vectors, open", pressed: true });
+  screen.getByRole("button", { name: "Filters, locked" });
+  fireEvent.click(screen.getByRole("link", { name: "Open lesson" }));
+
+  // Lesson.
+  await screen.findByRole("heading", { level: 1, name: "Vectors" });
+  expect(location.pathname).toBe("/skills/" + vectorsId);
+  expect(document.title).toBe("Vectors · SkillPath");
+  screen.getByText("CC BY-NC-SA 4.0");
+  await waitFor(() => expect(playerReady).toHaveBeenCalled());
+
+  // Tutor: the timecode plays the cited second.
+  fireEvent.change(screen.getByLabelText("Your question"), {
+    target: { value: "What is a vector?" },
+  });
+  fireEvent.click(screen.getByRole("button", { name: "Ask" }));
+  fireEvent.click(
+    await screen.findByRole("button", { name: "Jump to 01:28: " + quote }),
+  );
+  expect(seekTo).toHaveBeenCalledExactlyOnceWith(88, true);
+  expect(server.bodies[`POST /skills/${vectorsId}/tutor`]).toMatchObject({
+    question: "What is a vector?",
+  });
+
+  // Quiz.
+  fireEvent.click(screen.getByRole("button", { name: "Start quiz" }));
+  fireEvent.click(
+    await screen.findByRole("button", { name: "A list of numbers" }),
+  );
+  const result = await screen.findByRole("heading", {
+    name: "Passed · 1 of 1 correct",
+  });
+  screen.getByText("You earned 60 XP");
+  expect(server.bodies["POST /quizzes/quiz-1/answer"]).toEqual({
+    question_index: 0,
+    choice_index: 0,
+  });
+
+  // Back to the map: the skill is done and the next one is open.
+  fireEvent.click(
+    within(result.closest("section")!).getByRole("link", {
+      name: "Back to skill map",
+    }),
+  );
+  await screen.findByText("1 of 2 skills completed");
+  expect(location.pathname).toBe("/goals/" + goalId);
+  await screen.findByRole("button", { name: "Vectors, completed" });
+  await screen.findByRole("button", { name: "Filters, open", pressed: true });
+  await screen.findByText("60 XP");
+  expect(document.title).toBe(goal + " · SkillPath");
+  expect(server.unexpected).toEqual([]);
+  expect(server.calls.filter((call) => call.startsWith("POST "))).toEqual([
+    "POST /goals",
+    "POST /session",
+    "POST /goals",
+    `POST /skills/${vectorsId}/tutor`,
+    `POST /skills/${vectorsId}/quiz`,
+    "POST /quizzes/quiz-1/answer",
+  ]);
+}, 60_000);

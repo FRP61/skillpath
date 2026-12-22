@@ -12,7 +12,7 @@ import { App } from "./App";
 vi.mock("@/features/progress/ProgressHeader", () => ({
   ProgressHeader: () => null,
 }));
-function start(path = "/") {
+function start(path = "/start") {
   vi.useFakeTimers();
   const probe = vi
     .fn<typeof fetch>()
@@ -35,7 +35,7 @@ afterEach(() => {
   vi.useRealTimers();
   vi.unstubAllGlobals();
 });
-it("renders home immediately without flashing on fast recovery", async () => {
+it("renders the goal form immediately without flashing on fast recovery", async () => {
   const probe = start();
   expect(screen.getByRole("textbox")).toBeTruthy();
   probe.mockResolvedValue(new Response());
@@ -48,7 +48,14 @@ it("shows a polite status after three seconds until ready", async () => {
   await advance(2999);
   expect(screen.queryByRole("status")).toBeNull();
   await advance(1);
-  expect(screen.getByRole("status").getAttribute("aria-live")).toBe("polite");
+  const status = screen.getByRole("status");
+  expect(status.getAttribute("aria-live")).toBe("polite");
+  // In the page flow above the content, so it cannot cover the buttons.
+  expect(status.closest("aside")!.className).not.toMatch(/fixed|absolute/);
+  expect(
+    status.compareDocumentPosition(screen.getByRole("main")) &
+      Node.DOCUMENT_POSITION_FOLLOWING,
+  ).toBeTruthy();
   probe.mockResolvedValue(new Response());
   await advance(1000);
   expect(screen.queryByRole("status")).toBeNull();

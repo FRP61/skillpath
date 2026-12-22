@@ -1,7 +1,11 @@
 import { useRef, useState, type FormEvent } from "react";
 import { api } from "@/api/client";
 import type { components } from "@/api/schema";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { ErrorMessage, Loading } from "@/components/ui/message";
+import { Radio } from "@/components/ui/radio";
 import { useSession, withSessionRetry } from "@/features/session/useSession";
 
 function errorMessage(response: Response) {
@@ -60,14 +64,13 @@ export function GoalForm({ onCreated }: { onCreated(goalId: string): void }) {
   }
 
   return (
-    <form onSubmit={submit} className="grid gap-6">
-      <div className="grid gap-2">
-        <label htmlFor="goal" className="font-bold">
+    <form onSubmit={submit} className="grid gap-8">
+      <div className="grid gap-3">
+        <label htmlFor="goal" className="text-muted">
           Your learning goal
         </label>
-        <input
+        <Input
           id="goal"
-          className="rounded-action border-2 border-brand p-4 min-w-0 focus-visible:outline-4 focus-visible:outline-offset-2"
           placeholder="Become a computer vision engineer"
           value={text}
           disabled={pending}
@@ -78,16 +81,18 @@ export function GoalForm({ onCreated }: { onCreated(goalId: string): void }) {
           aria-invalid={!!error && invalid}
           aria-describedby="goal-help"
         />
-        <span id="goal-help" className="text-sm">
+        <span id="goal-help" className="text-sm text-muted">
           3 to 200 characters
         </span>
       </div>
-      <fieldset disabled={pending} className="grid gap-3">
-        <legend className="mb-3 font-bold">Your experience</legend>
+      <fieldset disabled={pending} className="flex flex-wrap gap-x-10 gap-y-1">
+        <legend className="mb-2 text-muted">Your experience</legend>
         {(["beginner", "some"] as const).map((value) => (
-          <label key={value} className="flex items-center gap-3 cursor-pointer">
-            <input
-              type="radio"
+          <label
+            key={value}
+            className="flex min-h-11 cursor-pointer items-center gap-3"
+          >
+            <Radio
               name="level"
               value={value}
               checked={level === value}
@@ -95,21 +100,24 @@ export function GoalForm({ onCreated }: { onCreated(goalId: string): void }) {
                 setLevel(value);
                 setError("");
               }}
-              className="size-5 accent-brand focus-visible:outline-4 focus-visible:outline-offset-2"
             />
             {value === "beginner" ? "Beginner" : "Some experience"}
           </label>
         ))}
       </fieldset>
-      {error && (
-        <p role="alert" className="font-semibold text-red-800">
-          {error}
-        </p>
-      )}
-      <Button type="submit" disabled={!ready || pending}>
+      {error && <ErrorMessage>{error}</ErrorMessage>}
+      <Button
+        type="submit"
+        size="large"
+        className="w-full sm:w-fit"
+        disabled={!ready || pending}
+      >
         {pending ? "Building your map…" : "Create my skill map"}
+        {!pending && (
+          <ArrowRight aria-hidden="true" size={24} strokeWidth={1.75} />
+        )}
       </Button>
-      {pending && <p role="status">This may take 20 seconds or longer.</p>}
+      {pending && <Loading>This may take 20 seconds or longer.</Loading>}
     </form>
   );
 }

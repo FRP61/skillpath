@@ -1,4 +1,5 @@
 import { useState, type RefObject } from "react";
+import { buttonStyles } from "@/components/ui/button";
 import type { PlayerHandle } from "@/features/lesson/YouTubePlayer";
 import { youtubeId } from "@/lib/youtube";
 export function timestamp(seconds: number) {
@@ -25,7 +26,7 @@ export function useVideoJump(
       {fallback !== undefined &&
         (youtubeId.test(videoId) ? (
           <a
-            className="font-semibold text-brand underline"
+            className={buttonStyles({ variant: "secondary" })}
             target="_blank"
             rel="noopener noreferrer"
             href={

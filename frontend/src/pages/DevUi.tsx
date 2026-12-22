@@ -1,37 +1,53 @@
 import { useState } from "react";
-import {
-  Check,
-  Flame,
-  Layers,
-  RotateCcw,
-  ScanEye,
-  Sparkles,
-  Zap,
-} from "lucide-react";
+import { Check, Flame, RotateCcw, ScanEye, Sparkles, Zap } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { Brackets } from "@/components/ui/brackets";
+import { ErrorMessage, Loading } from "@/components/ui/message";
+import { Input } from "@/components/ui/input";
+import { Logo } from "@/components/ui/logo";
+import { Radio } from "@/components/ui/radio";
 import { Progress } from "@/components/ui/progress";
+import { TimeChip } from "@/features/lesson/TimeChip";
+import { timestamp } from "@/features/lesson/useVideoJump";
+import { SkillButton } from "@/features/roadmap/SkillButton";
+import type { RoadmapSkill } from "@/lib/roadmap-layout";
+import { usePageTitle } from "@/lib/usePageTitle";
+
+const skills: RoadmapSkill[] = (
+  [
+    ["Vectors", "done"],
+    ["Image filters", "open"],
+    ["Edge detection", "locked"],
+  ] as const
+).map(([name, status]) => ({
+  id: name,
+  name,
+  status,
+  description: "",
+  requires: [],
+}));
 
 export function DevUi() {
   const [xp, setXp] = useState(60);
+  const [skillId, setSkillId] = useState("Image filters");
+  const [jumped, setJumped] = useState<number>();
   const done = xp === 100;
+  usePageTitle("Components");
   return (
-    <main className="min-h-screen bg-[#f7f6ff] px-5 py-12 text-ink sm:py-20">
+    <main className="min-h-screen px-5 py-12 sm:py-20">
       <div className="mx-auto max-w-5xl">
         <header className="mb-12">
-          <div className="flex items-center gap-2 text-xl font-black text-brand">
-            <Layers aria-hidden="true" strokeWidth={3} />
-            SkillPath
-          </div>
-          <h1 className="mt-4 text-4xl font-black tracking-tight sm:text-6xl">
+          <Logo />
+          <h1 className="mt-4 text-4xl tracking-tight sm:text-6xl">
             Component playground
           </h1>
           <p className="mt-4 text-lg">
             Complete a lesson to see how progress and rewards change.
           </p>
         </header>
-        <div className="grid gap-x-10 gap-y-10 md:grid-cols-2 [&_h2]:mb-4 [&_h2]:text-2xl [&_h2]:font-extrabold">
+        <div className="grid gap-x-10 gap-y-10 md:grid-cols-2 [&_h2]:mb-4 [&_h2]:text-2xl [&_h2]:font-medium">
           <section>
             <h2>Buttons</h2>
             <Card className="flex min-h-40 flex-wrap items-center gap-4">
@@ -50,14 +66,31 @@ export function DevUi() {
             </Card>
           </section>
           <section>
+            <h2>Fields</h2>
+            <Card className="grid min-h-40 gap-4">
+              <Input aria-label="Goal" placeholder="Learn photography" />
+              <div className="flex flex-wrap gap-x-8 gap-y-2">
+                {["Beginner", "Some experience"].map((label, i) => (
+                  <label
+                    key={label}
+                    className="flex min-h-11 items-center gap-3"
+                  >
+                    <Radio name="experience" defaultChecked={i === 0} />
+                    {label}
+                  </label>
+                ))}
+              </div>
+            </Card>
+          </section>
+          <section>
             <h2>Cards</h2>
-            <Card className="flex min-h-40 items-center gap-5 border-brand-deep bg-brand text-white shadow-action">
-              <div className="grid size-16 shrink-0 -rotate-6 place-items-center rounded-action bg-xp text-ink sm:size-20">
+            <Card className="flex min-h-40 items-center gap-5">
+              <div className="grid size-16 shrink-0 place-items-center rounded-action bg-accent text-on-accent sm:size-20">
                 <ScanEye aria-hidden="true" size={44} />
               </div>
               <div>
-                <p className="font-semibold">Computer vision</p>
-                <h3 className="text-2xl font-black">Edge detection</h3>
+                <p className="text-muted">Computer vision</p>
+                <h3 className="text-2xl font-medium">Edge detection</h3>
                 <p className="mt-1">5 min &middot; +20 XP</p>
               </div>
             </Card>
@@ -65,7 +98,7 @@ export function DevUi() {
           <section>
             <h2>Progress</h2>
             <Card className="flex min-h-36 flex-col justify-center gap-4">
-              <div className="flex justify-between text-lg font-bold">
+              <div className="flex justify-between text-lg">
                 <span>Daily goal</span>
                 <span>{xp} / 100 XP</span>
               </div>
@@ -90,6 +123,47 @@ export function DevUi() {
                 <Sparkles size={18} aria-hidden="true" />
                 {done ? "Goal reached" : "Level 3"}
               </Badge>
+            </Card>
+          </section>
+          <section>
+            <h2>Timecode chip</h2>
+            <Card className="flex min-h-36 flex-wrap items-center gap-4">
+              <TimeChip seconds={88} onJump={setJumped} />
+              <TimeChip seconds={5313} onJump={setJumped} />
+              <p className="text-muted" aria-live="polite">
+                {jumped === undefined
+                  ? "Pick a moment of the video"
+                  : "The video plays from " + timestamp(jumped)}
+              </p>
+            </Card>
+          </section>
+          <section>
+            <h2>Map nodes</h2>
+            {/* On the page color, as on the map. */}
+            <div className="grid min-h-36 grid-cols-3 gap-2">
+              {skills.map((skill) => (
+                <SkillButton
+                  key={skill.id}
+                  skill={skill}
+                  selected={skill.id === skillId}
+                  onSelect={setSkillId}
+                  className="flex-col gap-4 pt-3.5 text-center"
+                />
+              ))}
+            </div>
+          </section>
+          <section>
+            <h2>Brackets</h2>
+            <div className="relative grid min-h-36 place-items-center text-muted">
+              Marks what matters on a picture
+              <Brackets className="inset-0" />
+            </div>
+          </section>
+          <section>
+            <h2>States</h2>
+            <Card className="flex min-h-36 flex-col justify-center gap-4">
+              <Loading>Loading lesson…</Loading>
+              <ErrorMessage>Check your connection and try again.</ErrorMessage>
             </Card>
           </section>
         </div>
