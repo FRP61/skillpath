@@ -4,7 +4,8 @@ A game-like learning app for students: pick a goal, get a skill map, and learn i
 
 Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division.
 
-> **Status (Dec 22, 2026)** — Students can go from a learning goal to a video lesson and quiz, then return to the updated skill map.
+> **Status (Dec 22, 2026)** — Students can go from a learning goal to a video lesson, a tutor and a quiz, then return to the updated skill map.
+> Flashcards and AI-reviewed practice tasks are built on the backend; their screens are not built yet. See [Progress and what is left](#progress-and-what-is-left).
 > Planning documents were prepared before the event. All code is written during the official build window,
 > Dec 19, 2026 to Jan 18, 2027 (see the git history).
 
@@ -23,7 +24,7 @@ and usually no mentor to ask.
 5. **Practice right away** on a task for that skill and get an AI review of your answer.
 6. **Remember it** with flashcards and spaced repetition.
 
-## Planned stack
+## Stack
 
 - **Frontend:** React, Vite, TypeScript, Tailwind CSS, shadcn/ui, React Flow
 - **Backend:** Python, FastAPI, Pydantic v2, SQLAlchemy 2, PostgreSQL
@@ -70,7 +71,34 @@ No code, videos or data from it are used here. AI tools are used for planning an
 - **Tutor.** Ask a question about the lesson. When the answer cites a transcript excerpt, click its timestamp to jump to that moment. Answers without a source have no timestamps.
 - **Quiz and progress.** Answer questions and read the explanations. Correct answers and passing a skill earn XP. Passing marks the skill complete and opens any skills whose prerequisites are now met. The streak counts consecutive days with XP.
 
-**Still planned** — practice tasks with AI feedback and spaced-repetition flashcards.
+**Built on the backend, no screen yet** — spaced-repetition flashcards (`POST /skills/{id}/cards`, `GET /review/today`, `POST /review/{card_id}`)
+and a practice task with an AI review per criterion (`POST /skills/{id}/homework`, `POST /homework/{id}/submit`).
+
+## Progress and what is left
+
+Day 4 of 30 (build window: Dec 19, 2026 to Jan 18, 2027). Feature freeze Jan 13, video Jan 14-15, submit Jan 16.
+
+### Done
+
+| Area | Who | What |
+|---|---|---|
+| Frontend | @skinnymaskboieshkere | Typed API client generated from `contract/openapi.json`, dark design system, guest entry, goal form with session recovery and a waking-up screen, skill map, lesson page with the video player and tutor chat that jumps to cited timestamps, quiz with XP, level and streak |
+| Backend core | @SatohyNo | Anonymous signed-cookie session, one AI gateway (Gemini and Groq with fallback, validated output, shared cache, hourly and daily budget), goals and roadmap API, OpenAPI contract |
+| Content and learning | @SatohyNo | Whitelist of 5 open courses (CS50, MIT OpenCourseWare; 140 videos, 17 official subtitle files), video suggestion where the AI only ranks the list, tutor with keyword retrieval where the server turns excerpt numbers into real timestamps, quiz with XP rules, skill unlocking, locked-skill checks |
+| Reliability | @SatohyNo | Request ids, `/health` and `/ready`, demo mode that runs from the cache without any AI (`python -m app.warm`), secret scan test, runbook, Docker and Render deployment of the API |
+| Extras (backend only) | @SatohyNo | Flashcards with intervals of 1, 3, 7, 14 and 30 days, practice task with a per-criterion AI review, `practice_done` on the map, anonymous usage report (`python -m app.report`) |
+| Quality | both | About 400 backend tests (run with a local Postgres), Ruff, frontend type check, lint and tests, GitHub Actions, AI use logged in [AI_USAGE.md](AI_USAGE.md) |
+
+### Left
+
+1. **Merge and deploy.** The backend branches wait in a chain of open pull requests; merge them into `main`, then point Render at `main`.
+   Deploy the frontend to Vercel ([docs/DEPLOY_FRONTEND.md](docs/DEPLOY_FRONTEND.md)) and put its address into `CORS_ORIGINS` on Render. Check the session cookie in Chrome, Firefox and Safari.
+2. **Screens for the two extras** (frontend, optional): review round for flashcards, practice task page with the review. Run `npm run gen:api` first.
+3. **Pilot with 5-10 real students** ([docs/SURVEY.md](docs/SURVEY.md)): one quote and one real number for the video and the Devpost text. Nobody outside the team has used it yet.
+4. **Content:** more computer-vision sources on the whitelist, subtitles for more videos.
+5. **Demo:** fill the AI cache once with `python -m app.warm`, record the 2-3 minute video (it must start with the division statement), finish the Devpost text from [docs/DEVPOST.md](docs/DEVPOST.md), add both teammates to the Devpost project.
+6. **Cut first if time runs out:** knowledge graph, flashcards and practice screens.
+
 
 ## How to run
 
