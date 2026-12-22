@@ -14,10 +14,15 @@ Devpost description (criterion Impact and theme fit). Start in week 2 (from 29 D
 ## Consent text (show it before the student starts)
 
 > SkillPath is a student project for the Cosmo Hacks 2026 hackathon. You will try it for about 15 minutes.
-> We do not ask for your name or email. The app stores what you type as your learning goal, and counts how many questions you
-> answer. AI models (Google Gemini and Groq) process your goal and your tutor questions to write the skill map and the answers.
-> At the end we ask 4 short questions. With your OK we may quote one sentence **without your name** in the project video and
-> description. You can stop at any time. Do you agree?
+> We do not ask for your name or email. The app stores a random id in a cookie, the learning goal you type, your
+> quiz answers, XP, progress, flashcard reviews and practice answers. We do not store your tutor questions, only how many you asked.
+> AI models (Google Gemini and Groq) process your goal, questions and practice answers to write the skill map,
+> answers, quizzes and reviews. On the free Gemini plan Google may use that text to improve its products and people
+> may read it, so **please do not type any personal or secret information**. Videos play through YouTube, which
+> follows its own privacy policy. You can erase everything linked to your id at any time with "Delete my data"
+> in the app, and we delete all student data by 28 February 2027. Full text: the Privacy and Terms links in the app.
+> At the end we ask 4 short questions. With your OK we may quote one sentence **without your name** in the project video
+> and description. You can stop at any time. Do you agree?
 
 If a student is under 18, do not run the pilot with them (the hackathon division is College+).
 

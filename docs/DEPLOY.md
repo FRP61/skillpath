@@ -1,6 +1,8 @@
 # Deploying the API
 
 Target: API on Render (free web service, Docker), database on Neon, frontend on Vercel or Netlify with `/api/*` proxied to the API
+
+Regions: Render Frankfurt, Neon `eu-west-2` (London). The privacy notice names these two; change it if a region changes.
 (so the session cookie is first-party). Nothing here runs by itself: a person starts each step.
 
 **Status: deployed once to Render on 20 Dec 2026 and checked from outside** (see the log in `PROGRESS.md`): the image builds on Linux with Python 3.12, the Blueprint works without a card, `/health` and `/ready` answer, the cookie is `Secure`, a goal is created with a real model, a foreign origin is blocked by CORS. Not checked: the frontend proxy, Safari and Firefox, a cold start timed on the real service.
