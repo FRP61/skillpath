@@ -9,6 +9,7 @@ from app.routers import (
     goals,
     health,
     homework,
+    level_test,
     me,
     passport,
     placement,
@@ -34,6 +35,7 @@ def create_app() -> FastAPI:
 
     register_error_handlers(app)
     app.include_router(session.router)
+    app.include_router(level_test.router)
     app.include_router(goals.router)
     app.include_router(skills.router)
     app.include_router(quizzes.router)

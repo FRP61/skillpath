@@ -4,6 +4,7 @@ from app.models.ai_call import AiCall
 from app.models.cards import CardReview, Flashcard
 from app.models.goal import Goal
 from app.models.homework import Homework, HomeworkSubmission
+from app.models.level_test import LevelTest
 from app.models.passport import Passport
 from app.models.placement import Placement
 from app.models.quiz import Quiz, QuizAnswer
@@ -21,6 +22,7 @@ __all__ = [
     "Goal",
     "Homework",
     "HomeworkSubmission",
+    "LevelTest",
     "Passport",
     "Placement",
     "Quiz",

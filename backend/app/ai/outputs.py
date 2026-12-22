@@ -198,3 +198,29 @@ class PlacementQuestion(BaseModel):
 
 class PlacementOutput(BaseModel):
     questions: Annotated[list[PlacementQuestion], Field(max_length=12)]
+
+
+class LevelQuestion(BaseModel):
+    """The right answer comes as text, not as a number: models get the number wrong and like
+    one position. The server mixes the options."""
+
+    prompt: Short
+    correct: Option
+    wrong: Annotated[list[Option], Field(min_length=2, max_length=3)]
+
+    @model_validator(mode="after")
+    def check_options(self) -> "LevelQuestion":
+        options = [self.correct, *self.wrong]
+        if len({o.casefold() for o in options}) != len(options):
+            raise ValueError("options must be different")
+        return self
+
+
+class LevelTestOutput(BaseModel):
+    questions: Annotated[list[LevelQuestion], Field(min_length=8, max_length=8)]
+
+    @model_validator(mode="after")
+    def check_unique_prompts(self) -> "LevelTestOutput":
+        if len({q.prompt.casefold() for q in self.questions}) != len(self.questions):
+            raise ValueError("duplicate question prompts")
+        return self

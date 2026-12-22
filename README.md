@@ -62,6 +62,7 @@ These work through the API and are tested; the app has no buttons for them yet.
 | **Explain it back** | Describe a skill in your own words: what you got right, what is missing, and the minute of the lecture that covers it |
 | **Mistake to review card** | The first wrong quiz answer becomes a card that returns the next day |
 | **Skill passport** | A secret link you can share that shows only skills proven by a quiz or practice; revocable at any time |
+| **Level test before the map** | Eight questions on your goal measure the starting level instead of asking for it; it can be retaken with new questions |
 | **Skip what you know** | Two questions per skill; get both right and it is marked done, without XP |
 | **Practice with AI review** | A small task for the skill, reviewed against each acceptance criterion |
 | **Flashcards** | Spaced repetition after 1, 3, 7, 14 and 30 days |

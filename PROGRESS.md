@@ -276,3 +276,9 @@
 
 - **2026-12-22, More fields and subtitles (branch `feat/subtitles`).** The whitelist grew from 5 to 17 courses (441 videos): economics, biology, psychology, statistics, algorithms, databases from MIT, Yale, Stanford and CS50. 264 new official subtitle files from MIT OCW and CS50 (281 videos with subtitles now; checked that each ends where its video ends). Yale and Stanford have no timed subtitles, so no minute there. Fixed a bug found on the way: the AI was only ever offered the same first 40 videos; it now gets the 40 closest to the skill.
   Problems: MIT 14.01 keeps captions on separate pages in `.webvtt`, matched by lecture number and checked by duration. The repo grew by about 24 MB of subtitles.
+
+- **2026-12-22, Level test before the map (branch `feat/level-test`).** `POST /level-tests` and `POST /level-tests/{id}/submit` (migration 0013): 8 questions on the goal, 5 or more right is `some`; an unanswered test is returned again; a retake rejects questions repeated word for word. The map is still made by `POST /goals` with the level the student confirms, so nothing existing changes. Screen: role B (`docs/FOR_ARTUR.md`).
+  How it works: the model writes the right answer and the wrong ones as text; the server mixes them, stores the key and never sends it. The first test of a goal has a shared cache key, a retake adds the earlier questions to it.
+  Problems found with the real model, not by tests: the right option sat mostly in one place, one answer number pointed at a wrong option, and a retake repeated all 8 questions. All three are fixed by the output shape and a validator.
+  Also (PR #22): beginners were offered CS50P lecture 8, because a course that repeats its name in every title crowded lecture 0 out of the candidates.
+  Not verified: the screen (not built), the demo warm-up does not take the test.

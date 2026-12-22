@@ -45,6 +45,10 @@ class GoalsRepo:
             select(Goal).where(Goal.id == goal_id, Goal.user_id == user_id)
         )
 
+    async def list_newest_first(self, user_id: UUID) -> list[Goal]:
+        query = select(Goal).where(Goal.user_id == user_id).order_by(Goal.created_at.desc())
+        return list(await self.session.scalars(query))
+
     async def get_skill(self, skill_id: UUID, user_id: UUID) -> Skill | None:
         query = (
             select(Skill)
