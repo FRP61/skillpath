@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState, type RefObject } from "react";
 import { useQueryClient } from "@tanstack/react-query";
-import { Link } from "react-router";
-import { Feedback, type Question } from "./Feedback";
+import { Circle } from "lucide-react";
+import { Feedback, optionStyles, type Question } from "./Feedback";
+import { QuizResult } from "./QuizResult";
 import { api } from "@/api/client";
 import type { components } from "@/api/schema";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/components/ui/utils";
+import type { BackLink } from "@/features/lesson/LessonHeader";
 import { errorMessage } from "@/features/lesson/errorMessage";
 import type { PlayerHandle } from "@/features/lesson/YouTubePlayer";
 import { refreshProgress } from "@/features/progress/refreshProgress";
@@ -15,7 +18,7 @@ type Props = {
   skillId: string;
   video: Schema["VideoDTO"];
   player: RefObject<PlayerHandle | null>;
-  mapUrl: string;
+  back: BackLink;
   disabled: boolean;
   done: boolean;
   onPassed: () => void;
@@ -28,7 +31,7 @@ export function Quiz({
   skillId,
   video,
   player,
-  mapUrl,
+  back,
   disabled,
   done,
   onPassed,
@@ -149,26 +152,27 @@ export function Quiz({
     void client.invalidateQueries({ queryKey: ["roadmap"] });
     onPassed();
   }, [quiz, current, passed, done, disabled, client, onPassed]);
-  const unlocked = final?.unlocked_skill_ids.length ?? 0;
   return (
-    <section className="space-y-4 border-t border-line pt-6">
-      <h2 className="text-2xl font-bold">Quiz</h2>
+    <section className="space-y-6 border-t border-line pt-8">
+      <h2 className="text-2xl tracking-tight">Quiz</h2>
       {!quiz ? (
         <Button disabled={busy || disabled} onClick={() => void run("start")}>
           Start quiz
         </Button>
       ) : (
         <>
-          {quiz.video_id !== video.id && <p>From a previous video</p>}
+          {quiz.video_id !== video.id && (
+            <p className="text-sm text-muted">From a previous video</p>
+          )}
           {questions
             .filter((q) => q.answered || q === current)
             .map((q) => (
               <fieldset
                 key={q.index}
                 disabled={!q.answered && (busy || disabled)}
-                className="min-w-0 space-y-3"
+                className="min-w-0 space-y-3 not-first-of-type:mt-10"
               >
-                <legend className="mb-3 font-semibold">
+                <legend className="mb-4 text-lg font-medium">
                   {q.index + 1}. <span dir="auto">{q.prompt}</span>
                 </legend>
                 {q.answered ? (
@@ -182,12 +186,22 @@ export function Quiz({
                   q.options.map((option, i) => (
                     <button
                       key={i}
-                      className="block w-full rounded-action border border-field px-4 py-3 text-left not-disabled:hover:bg-surface disabled:opacity-60"
+                      type="button"
+                      className={cn(
+                        optionStyles,
+                        "cursor-pointer transition-colors not-disabled:hover:bg-surface disabled:cursor-default disabled:text-muted",
+                      )}
                       dir="auto"
                       onClick={() =>
                         void run({ question_index: q.index, choice_index: i })
                       }
                     >
+                      <Circle
+                        aria-hidden="true"
+                        size={24}
+                        strokeWidth={1.75}
+                        className="shrink-0 text-field"
+                      />
                       {option}
                     </button>
                   ))
@@ -195,33 +209,15 @@ export function Quiz({
               </fieldset>
             ))}
           {!current && (
-            <div className="space-y-3" role="status">
-              <h3 className="text-xl font-bold">
-                {passed ? "Passed" : "Failed"} · {score} of {questions.length}{" "}
-                correct
-              </h3>
-              {!passed && (
-                <Button
-                  disabled={busy || disabled}
-                  onClick={() => void run("retry")}
-                >
-                  Try again
-                </Button>
-              )}
-              {unlocked > 0 && (
-                <>
-                  <p>
-                    {unlocked} {unlocked === 1 ? "skill" : "skills"} unlocked
-                  </p>
-                  <Link
-                    className="font-semibold text-accent underline"
-                    to={mapUrl}
-                  >
-                    {mapUrl === "/start" ? "Back home" : "Back to skill map"}
-                  </Link>
-                </>
-              )}
-            </div>
+            <QuizResult
+              questions={questions}
+              passed={passed}
+              score={score}
+              unlocked={final?.unlocked_skill_ids.length ?? 0}
+              back={back}
+              disabled={busy || disabled}
+              onRetry={() => void run("retry")}
+            />
           )}
         </>
       )}

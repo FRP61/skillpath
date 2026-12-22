@@ -1,12 +1,15 @@
 import { Quiz } from "@/features/quiz/Quiz";
+import { LockKeyhole } from "lucide-react";
 import { useQueryClient } from "@tanstack/react-query";
 import { youtubeId } from "@/lib/youtube";
 import { useEffect, useRef, useState } from "react";
-import { Link, useParams } from "react-router";
+import { useParams } from "react-router";
 import { api } from "@/api/client";
 import type { components } from "@/api/schema";
 import { Button } from "@/components/ui/button";
 import { withSessionRetry } from "@/features/session/useSession";
+import { LessonHeader, backLink } from "@/features/lesson/LessonHeader";
+import { VideoChoices } from "@/features/lesson/VideoChoices";
 import { VideoCredit } from "@/features/lesson/VideoCredit";
 import {
   YouTubePlayer,
@@ -20,14 +23,16 @@ type Action = "load" | "suggest" | { video_id: string };
 export function LessonPage() {
   const { skillId = "" } = useParams();
   return (
-    <main className="mx-auto max-w-4xl space-y-6 p-6 wrap-anywhere">
-      <Link to="/start" className="font-bold text-accent underline">
-        Back home
-      </Link>
+    <main className="mx-auto max-w-6xl px-6 pt-8 pb-12 wrap-anywhere">
       {uuid.test(skillId) ? (
         <Lesson key={skillId} id={skillId} />
       ) : (
-        <h1 role="alert">Skill not found</h1>
+        <>
+          <LessonHeader back={backLink()} />
+          <h1 role="alert" className="mt-8 text-3xl tracking-tight">
+            Skill not found
+          </h1>
+        </>
       )}
     </main>
   );
@@ -150,101 +155,112 @@ function Lesson({ id }: { id: string }) {
     };
   }, [id]);
 
-  const map = client
-    .getQueriesData<components["schemas"]["RoadmapResponse"]>({
-      queryKey: ["roadmap"],
-    })
-    .find(([, data]) => data?.skills.some((skill) => skill.id === id));
+  // The inactive roadmap can expire while the student watches the video.
+  const [back] = useState(() => {
+    const map = client
+      .getQueriesData<components["schemas"]["RoadmapResponse"]>({
+        queryKey: ["roadmap"],
+      })
+      .find(([, data]) => data?.skills.some((skill) => skill.id === id));
+    return backLink(map && String(map[0][1]));
+  });
   if (lesson?.skill_status === "locked") {
     return (
-      <section>
-        <h1>Finish the earlier skills first</h1>
-        {map && (
-          <Link className="font-bold underline" to={"/goals/" + map[0][1]}>
-            Back to skill map
-          </Link>
-        )}
-      </section>
+      <>
+        <LessonHeader back={back} />
+        <h1 className="mt-8 text-3xl tracking-tight">
+          Finish the earlier skills first
+        </h1>
+        <p className="mt-3 flex items-center gap-3 text-muted">
+          <LockKeyhole
+            aria-hidden="true"
+            size={20}
+            strokeWidth={1.75}
+            className="shrink-0"
+          />
+          <span className="min-w-0">{lesson.skill_name}</span>
+        </p>
+      </>
     );
   }
+  const blocked = busy || retry === "load";
   return (
     <>
+      <LessonHeader back={back}>
+        {lesson && <>{lesson.skill_name}</>}
+      </LessonHeader>
       {lesson && (
-        <section className="space-y-4">
-          <h1 className="text-3xl font-bold">{lesson.skill_name}</h1>
-          <p>{lesson.skill_description}</p>
-          {youtubeId.test(lesson.video.youtube_id) && (
-            <YouTubePlayer
-              key={lesson.video.id}
-              ref={player}
-              videoId={lesson.video.youtube_id}
-            />
+        <p className="mt-2 max-w-3xl text-muted">{lesson.skill_description}</p>
+      )}
+      <div className="mt-8 grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
+        {/* A column taller than the window scrolls inside itself. The negative
+            margin and padding keep focus rings from being cut off. */}
+        <div className="-m-2 min-w-0 space-y-6 p-2 lg:sticky lg:top-6 lg:max-h-[calc(100dvh-3rem)] lg:self-start lg:overflow-y-auto lg:[scrollbar-color:var(--color-field)_transparent] lg:[scrollbar-width:thin]">
+          {lesson && (
+            <section className="space-y-4">
+              {youtubeId.test(lesson.video.youtube_id) && (
+                <YouTubePlayer
+                  key={lesson.video.id}
+                  ref={player}
+                  videoId={lesson.video.youtube_id}
+                />
+              )}
+              <h2 className="text-xl font-medium">{lesson.video.title}</h2>
+              <VideoCredit video={lesson.video} />
+              {!choosing && !retry && !error && (
+                <Button
+                  variant="secondary"
+                  disabled={busy}
+                  onClick={() =>
+                    videos.length ? setChoosing(true) : void run("suggest")
+                  }
+                >
+                  Choose another video
+                </Button>
+              )}
+            </section>
           )}
-          <h2 className="text-xl font-bold">{lesson.video.title}</h2>
-          <VideoCredit video={lesson.video} />
-          {!choosing && !retry && !error && (
+          {busy && <p role="status">Loading lesson…</p>}
+          {error && <p role="alert">{error}</p>}
+          {retry && (
             <Button
-              variant="secondary"
+              variant={lesson ? "secondary" : "primary"}
               disabled={busy}
-              onClick={() =>
-                videos.length ? setChoosing(true) : void run("suggest")
-              }
+              onClick={() => void run(retry)}
             >
-              Choose another video
+              Try again
             </Button>
           )}
-        </section>
-      )}
-      {busy && <p role="status">Loading lesson…</p>}
-      {error && <p role="alert">{error}</p>}
-      {retry && (
-        <Button disabled={busy} onClick={() => void run(retry)}>
-          Try again
-        </Button>
-      )}
-      {choosing && !!videos.length && (
-        <section className="space-y-4">
-          <h2 className="text-2xl font-bold">Choose a video</h2>
-          {videos.map((video) => (
-            <article
-              key={video.id}
-              className="space-y-3 rounded-panel bg-surface p-6"
-            >
-              <h3 className="text-xl font-bold">{video.title}</h3>
-              <VideoCredit video={video} />
-              <p>{video.reason}</p>
-              <Button
-                disabled={busy || !youtubeId.test(video.youtube_id)}
-                aria-label={"Choose " + video.title}
-                onClick={() => void run({ video_id: video.id })}
-              >
-                Choose video
-              </Button>
-            </article>
-          ))}
-        </section>
-      )}
-      {lesson && (
-        <>
-          <Tutor
-            key={lesson.video.id}
-            skillId={id}
-            videoId={lesson.video.youtube_id}
-            player={player}
-            disabled={busy || retry === "load"}
-          />
-          <Quiz
-            done={lesson.skill_status === "done"}
-            key={"quiz-" + lesson.video.id}
-            skillId={id}
-            video={lesson.video}
-            player={player}
-            disabled={busy || retry === "load"}
-            mapUrl={map ? "/goals/" + map[0][1] : "/start"}
-            onPassed={() => void run("load")}
-          />
-        </>
-      )}
+          {choosing && !!videos.length && (
+            <VideoChoices
+              videos={videos}
+              disabled={busy}
+              onChoose={(video_id) => void run({ video_id })}
+            />
+          )}
+        </div>
+        {lesson && (
+          <div className="min-w-0 space-y-10 border-t border-line pt-8 lg:border-t-0 lg:pt-0">
+            <Tutor
+              key={lesson.video.id}
+              skillId={id}
+              videoId={lesson.video.youtube_id}
+              player={player}
+              disabled={blocked}
+            />
+            <Quiz
+              done={lesson.skill_status === "done"}
+              key={"quiz-" + lesson.video.id}
+              skillId={id}
+              video={lesson.video}
+              player={player}
+              disabled={blocked}
+              back={back}
+              onPassed={() => void run("load")}
+            />
+          </div>
+        )}
+      </div>
     </>
   );
 }

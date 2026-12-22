@@ -220,3 +220,34 @@ it("clears history and aborts stale answers on video changes and navigation", as
   expect(post.mock.calls[2]![0].signal.aborted).toBe(true);
   await act(async () => finish(Response.json(answer)));
 });
+it("shows the player on a jump, but stays at the link while it cannot play", async () => {
+  const scroll = vi.fn();
+  Element.prototype.scrollIntoView = scroll;
+  try {
+    post.mockResolvedValueOnce(Response.json(answer));
+    const { container } = await open();
+    ask();
+    const [chip] = await screen.findAllByRole("button", { name: /12:34/ });
+    fireEvent.click(chip!);
+    screen.getByRole("link", { name: /12:34/ });
+    expect(scroll).not.toHaveBeenCalled();
+    act(() => ready());
+    fireEvent.click(chip!);
+    expect(scroll).toHaveBeenCalledExactlyOnceWith({ block: "nearest" });
+    expect(scroll.mock.contexts[0]).toBe(
+      container.querySelector('[data-slot="player"]'),
+    );
+  } finally {
+    Reflect.deleteProperty(Element.prototype, "scrollIntoView");
+  }
+});
+it("keeps the tutor live region available before the first answer", async () => {
+  post.mockResolvedValueOnce(Response.json(answer));
+  await open();
+  const region = screen
+    .getByText("Ask the tutor")
+    .parentElement!.querySelector('[aria-live="polite"]')!;
+  expect(region.classList.contains("empty:hidden")).toBe(false);
+  ask();
+  expect(region.contains(await screen.findByRole("article"))).toBe(true);
+});

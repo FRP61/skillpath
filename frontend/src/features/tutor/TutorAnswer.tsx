@@ -1,5 +1,6 @@
 import { type RefObject } from "react";
 import type { components } from "@/api/schema";
+import { TimeChip } from "@/features/lesson/TimeChip";
 import type { PlayerHandle } from "@/features/lesson/YouTubePlayer";
 import { timestamp, useVideoJump } from "@/features/lesson/useVideoJump";
 import { parseMarkers } from "./markers";
@@ -17,50 +18,43 @@ export function TutorAnswer({
   const { answer, citations, from_source } = response;
   return (
     <>
-      {!from_source && (
-        <p className="text-sm font-semibold">Not from the video</p>
-      )}
-      <p dir="auto" className="whitespace-pre-wrap">
+      {!from_source && <p className="text-sm text-muted">Not from the video</p>}
+      <p dir="auto" className="leading-8 whitespace-pre-wrap">
         {from_source
           ? parseMarkers(answer, citations).map((part, i) =>
               typeof part === "string" ? (
                 part
               ) : (
-                <button
+                <TimeChip
                   key={i}
-                  className="px-1 font-semibold text-accent underline"
-                  aria-label={
+                  seconds={part.start_seconds}
+                  label={
                     "[" +
                     part.number +
                     "] Jump to " +
                     timestamp(part.start_seconds)
                   }
-                  onClick={() => jump(part.start_seconds)}
-                >
-                  [{part.number}]
-                </button>
+                  onJump={jump}
+                />
               ),
             )
           : answer}
       </p>
-      {from_source && (
-        <ul className="divide-y divide-line">
+      {from_source && citations.length > 0 && (
+        <ul className="space-y-4">
           {citations.map((c) => (
-            <li key={c.number}>
-              <button
-                className="flex w-full items-baseline gap-3 py-3 text-left text-sm hover:bg-surface"
-                aria-label={
-                  "Jump to " + timestamp(c.start_seconds) + ": " + c.quote
-                }
-                onClick={() => jump(c.start_seconds)}
+            <li key={c.number} className="flex items-start gap-3">
+              <TimeChip
+                seconds={c.start_seconds}
+                label={"Jump to " + timestamp(c.start_seconds) + ": " + c.quote}
+                onJump={jump}
+              />
+              <span
+                dir="auto"
+                className="line-clamp-2 min-w-0 flex-1 text-sm leading-7 text-muted"
               >
-                <span className="shrink-0 font-semibold text-accent tabular-nums">
-                  [{c.number}] {timestamp(c.start_seconds)}
-                </span>
-                <span dir="auto" className="line-clamp-2">
-                  {c.quote}
-                </span>
-              </button>
+                {c.quote}
+              </span>
             </li>
           ))}
         </ul>

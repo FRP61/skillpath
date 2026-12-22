@@ -37,3 +37,5 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-22 | Claude Opus 5.6 (T3 Code), Builder | Dark redesign slice 2: skill map page (circle nodes, curved edges, sideways panning, phone route, selected skill panel) and its tests. |
 | 2026-12-22 | GPT-6.3 Astra (Codex), Reviewer and fixer | Reviewed slice 2, fixed duplicate skill handling, long edges and selection scrolling, added regression tests and checked Chrome and the frontend build. |
 | 2026-12-22 | Claude Sonnet 5.6, GPT-6.3 Astra (review) | Made two flaky frontend tests stable on a slow machine (longer waits, one race). |
+| 2026-12-22 | Claude Opus 5.6 (T3 Code), Builder | Dark redesign slice 3: lesson page in two columns, shared timecode chip that brings the player into view, video list, quiz answers and result, and their tests. |
+| 2026-12-22 | GPT-6.3 Astra (Codex), Reviewer and fixer | Reviewed slice 3, preserved the map link and tutor live region, tested restored XP and checked the mobile build in Chrome with mocks. |

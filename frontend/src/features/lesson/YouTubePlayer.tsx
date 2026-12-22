@@ -23,7 +23,10 @@ export function YouTubePlayer({
     ref,
     () => ({
       seekTo(seconds) {
-        return ready.current?.seekTo(seconds) ?? false;
+        const played = ready.current?.seekTo(seconds) ?? false;
+        // Does nothing while the player is already in view (the sticky column).
+        if (played) host.current?.scrollIntoView?.({ block: "nearest" });
+        return played;
       },
     }),
     [],
@@ -86,7 +89,10 @@ export function YouTubePlayer({
       <div
         hidden={failed}
         ref={host}
-        className="aspect-video overflow-hidden rounded-panel bg-surface [&_iframe]:size-full"
+        data-slot="player"
+        // YouTube asks for at least 200 x 200 px. Without max-w-full that height
+        // would widen the box through its aspect ratio on a phone.
+        className="aspect-video min-h-50 max-w-full scroll-my-4 overflow-hidden rounded-panel bg-surface [&_iframe]:size-full"
       />
       {failed && (
         <p role="alert">

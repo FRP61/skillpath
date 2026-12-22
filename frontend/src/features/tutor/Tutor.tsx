@@ -81,15 +81,12 @@ export function Tutor({
   }
 
   return (
-    <section className="space-y-4 border-t border-line pt-6">
-      <h2 className="text-xl font-bold">Ask the tutor</h2>
-      <div aria-live="polite" className="space-y-6">
+    <section className="space-y-6">
+      <h2 className="text-2xl tracking-tight">Ask the tutor</h2>
+      <div aria-live="polite" className="space-y-8 empty:sr-only">
         {history.map(({ question, response }, i) => (
-          <article key={i} className="space-y-3">
-            <p
-              dir="auto"
-              className="w-fit rounded-action bg-surface px-4 py-3 whitespace-pre-wrap"
-            >
+          <article key={i} className="space-y-4 border-b border-line pb-8">
+            <p dir="auto" className="text-lg font-medium whitespace-pre-wrap">
               {question}
             </p>
             <TutorAnswer
@@ -107,14 +104,14 @@ export function Tutor({
           void ask();
         }}
       >
-        <label className="block font-semibold" htmlFor="question">
+        <label className="block text-muted" htmlFor="question">
           Your question
         </label>
         <textarea
           id="question"
           aria-describedby="question-help"
-          className="block w-full rounded-action border border-field bg-surface p-4"
-          rows={3}
+          className="block w-full rounded-3xl border border-field bg-surface px-6 py-4"
+          rows={2}
           value={draft}
           readOnly={busy}
           onChange={(event) => {
@@ -135,10 +132,14 @@ export function Tutor({
         />
         {error && <p role="alert">{error.message}</p>}
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <span id="question-help" className="text-sm tabular-nums">
+          <span id="question-help" className="text-sm text-muted tabular-nums">
             {length} characters (3–500) · Shift+Enter for a new line
           </span>
-          <Button type="submit" disabled={!valid || busy || disabled}>
+          <Button
+            type="submit"
+            variant="secondary"
+            disabled={!valid || busy || disabled}
+          >
             {busy ? "Asking…" : error?.retry ? "Try again" : "Ask"}
           </Button>
         </div>

@@ -202,3 +202,9 @@
   Checked in Chrome with a mock API: a branching map of 10, chains of 8 and 11, widths 320 to 1440.
   Known: if a skill also requires an earlier skill directly, that edge can cross other nodes. The small "React Flow" credit stays, because the library asks to remove it only with a subscription.
 - **2026-12-22, Slice 2 reviewed.** Fixed duplicate IDs, keyboard focus and repeated taps. Long edges now bypass nodes above the map, sharing one lane. Verified Chrome at 375, 800 and 1024 px and all frontend checks (168 tests).
+- **2026-12-22, Dark redesign, slice 3 (built, not reviewed).** Lesson page: back arrow to the skill's map (or `/start` when the map is not loaded, for example on a deep link), video on the left and sticky from 1024px, tutor and quiz on the right, one column below that.
+  `TimeChip` is the only timecode button, used by the tutor and the quiz. A jump scrolls the player into view with `block: "nearest"`, so nothing moves while it is already visible. If the player cannot play, the page stays at the chip and shows the timed YouTube link.
+  Answered questions keep all options and mark them with an icon and text. A finished quiz, passed or failed, links back to the map. The XP sum covers only answers given on this visit, because the API does not return the XP of a restored quiz.
+  Found in Chrome, not by tests: the 200px minimum player height widened the page on phones through the aspect ratio; fixed with `max-w-full`.
+  Checked with a mock API at 320, 375, 768, 1024 and 1440px.
+- **2026-12-22, Slice 3 reviewed.** Kept the map destination after cache eviction and the tutor live region available before the first reply. All 179 tests passed five times. Checked the build at 375px in Chrome with mocked API and player and reduced motion enabled.

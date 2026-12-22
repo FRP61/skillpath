@@ -1,5 +1,9 @@
 import { youtubeId } from "@/lib/youtube";
 import type { components } from "@/api/schema";
+
+const link =
+  "underline decoration-field underline-offset-4 transition-colors hover:decoration-text";
+
 export function VideoCredit({
   video,
 }: {
@@ -12,10 +16,10 @@ export function VideoCredit({
     /* Keep the credit as plain text. */
   }
   return (
-    <p className="flex flex-wrap gap-x-3 text-sm">
+    <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
       {source?.protocol === "https:" ? (
         <a
-          className="font-bold underline"
+          className={link}
           href={source.href}
           target="_blank"
           rel="noopener noreferrer"
@@ -28,7 +32,7 @@ export function VideoCredit({
       <span>{video.licence}</span>
       {youtubeId.test(video.youtube_id) ? (
         <a
-          className="font-bold text-accent underline"
+          className={link}
           href={
             "https://www.youtube.com/watch?v=" +
             encodeURIComponent(video.youtube_id)

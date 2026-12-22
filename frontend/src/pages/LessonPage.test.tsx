@@ -236,3 +236,22 @@ it("rejects malformed video ids before embedding or linking", async () => {
   expect(Player).not.toHaveBeenCalled();
   expect(screen.getByText("Choose another video")).toBeTruthy();
 });
+it.each([
+  [id, "Back to skill map", "/goals/map-id"],
+  [id.replace("e", "f"), "Back to start", "/start"],
+])("links %s back with %s", async (skill, name, href) => {
+  api.GET.mockResolvedValue(ok(lesson));
+  open(skill);
+  await screen.findByRole("heading", { level: 1, name: "Vectors" });
+  expect(screen.getByRole("link", { name }).getAttribute("href")).toBe(href);
+});
+it("moves focus to the video list when it opens", async () => {
+  api.GET.mockResolvedValue(ok(lesson));
+  api.POST.mockResolvedValue(ok({ videos: [video] }));
+  open();
+  fireEvent.click(await screen.findByText("Choose another video"));
+  const heading = await screen.findByRole("heading", {
+    name: "Choose a video",
+  });
+  expect(document.activeElement).toBe(heading);
+});

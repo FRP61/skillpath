@@ -305,6 +305,7 @@ it("scores a restored quiz at the exact pass threshold", async () => {
   await open();
   fireEvent.click(await screen.findByText("Start quiz"));
   await screen.findByText(/Passed.*3 of 5/);
+  expect(screen.queryByText(/You earned/)).toBeNull();
   expect(screen.queryByText("Try again")).toBeNull();
 });
 
@@ -370,6 +371,8 @@ it("focuses the saved answer without scrolling or awarding duplicate XP", async 
   fireEvent.click(choice);
   const result = await screen.findByText("Correct");
   screen.getByText("+0 XP");
+  expect(screen.queryByText(/You earned/)).toBeNull();
+  expect(result.closest('[aria-live="polite"]')).toBe(document.activeElement);
   expect(screen.getAllByText("Already answered")).toHaveLength(2);
   expect(document.activeElement).toBe(result.closest('[tabindex="-1"]'));
   expect(focus).toHaveBeenCalledWith({ preventScroll: true });
@@ -431,4 +434,56 @@ it("queues the pass refresh until a busy lesson is idle", async () => {
   await act(async () => finish(Response.json({ videos: [] })));
   await waitFor(() => expect(lessonRead).toHaveBeenCalledTimes(2));
   screen.getByText(/Passed/);
+});
+it("uses the shared timecode chip and marks answers with text", async () => {
+  await open();
+  fireEvent.click(screen.getByText("Start quiz"));
+  const chip = await screen.findByRole("button", { name: "Jump to 00:12" });
+  expect(chip.getAttribute("data-slot")).toBe("time-chip");
+  const rows = screen.getAllByRole("listitem").map((row) => row.textContent);
+  expect(rows).toEqual(["OneYour answer, incorrect", "TwoCorrect answer"]);
+  fireEvent.click(screen.getByText("True"));
+  await screen.findByText("Your answer, correct");
+});
+it("links back to the map after a failed quiz and shows the earned XP", async () => {
+  await open();
+  fireEvent.click(screen.getByText("Start quiz"));
+  const choice = await screen.findByText("True");
+  expect(screen.queryByText("Back to skill map")).toBeNull();
+  fireEvent.click(choice);
+  const link = await screen.findByText("Back to skill map");
+  expect(link.getAttribute("href")).toBe("/goals/map");
+  // The first question was answered on an earlier visit, its XP is not known.
+  screen.getByText("You earned 10 XP on this visit");
+  screen.getByText("Try again");
+});
+it("adds up the XP of a quiz answered in one go", async () => {
+  start.mockResolvedValueOnce(
+    Response.json({ ...quiz, questions: [{ ...second, index: 0 }, second] }),
+  );
+  submit
+    .mockResolvedValueOnce(Response.json({ ...answer, quiz_complete: false }))
+    .mockResolvedValueOnce(
+      Response.json({ ...answer, passed: true, xp_earned: 60 }),
+    );
+  await open();
+  fireEvent.click(screen.getByText("Start quiz"));
+  fireEvent.click(await screen.findByRole("button", { name: "True" }));
+  await screen.findByText("+10 XP");
+  fireEvent.click(screen.getByRole("button", { name: "True" }));
+  await screen.findByText("You earned 70 XP");
+});
+it("keeps the map destination after the inactive roadmap expires", async () => {
+  const client = await open();
+  submit.mockResolvedValueOnce(Response.json({ ...answer, passed: true }));
+  client.removeQueries({ queryKey: ["roadmap"] });
+  fireEvent.click(screen.getByText("Start quiz"));
+  fireEvent.click(await screen.findByText("True"));
+  await screen.findByText(/Passed/);
+  await waitFor(() => expect(lessonRead).toHaveBeenCalledTimes(2));
+  const links = screen.getAllByRole("link", { name: "Back to skill map" });
+  expect(links.map((link) => link.getAttribute("href"))).toEqual([
+    "/goals/map",
+    "/goals/map",
+  ]);
 });
