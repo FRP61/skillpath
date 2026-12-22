@@ -129,6 +129,7 @@ Backend and frontend commands work now. The frontend was tested with Node.js 22.
 | `cd backend && uv run alembic upgrade head` | apply database migrations |
 | `cd backend && uv run python -m app.seed` | load the whitelist, sync playlists (needs `YOUTUBE_API_KEY`), attach subtitles |
 | `cd backend && uv run python -m app.warm` | walk the demo path (`seed/demo.json`): fills the AI cache with AI on, proves the demo works from the cache with `AI_MODELS=` (see `docs/DEMO.md`) |
+| `cd backend && uv run python -m app.report` | anonymous usage counts for Devpost (students, goals, skills passed, quiz answers, tutor questions, XP, returning students) |
 | `cd backend && uv run python scripts/export_openapi.py` | regenerate `contract/openapi.json` |
 | `cd frontend && npm run gen:api` | regenerate the typed API client |
 | `cd frontend && npm run dev` | run the frontend |
