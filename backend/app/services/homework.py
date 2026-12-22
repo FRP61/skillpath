@@ -17,8 +17,7 @@ from app.repositories.goals import GoalsRepo
 from app.repositories.homework import HomeworkRepo
 from app.repositories.xp import XpRepo
 from app.schemas.homework import CriterionResult, HomeworkView, ReviewResponse
-from app.services.errors import SkillLockedError
-from app.services.tutor import RateLimitedError
+from app.services.errors import RateLimitedError, SkillLockedError
 
 XP_HOMEWORK = 30
 SUBMISSIONS_PER_HOUR = 10
