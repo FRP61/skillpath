@@ -21,27 +21,27 @@ def _stem(word: str) -> str:
     return word[:-1] if len(word) > 3 and word.endswith("s") and not word.endswith("ss") else word
 
 
-def _words(text: str) -> list[str]:
+def words(text: str) -> list[str]:
     return [_stem(w) for w in WORD.findall(text.lower()) if w not in STOPWORDS]
 
 
 def retrieve(segments: list[SegmentIn], question: str, k: int) -> list[SegmentIn]:
     """The k chunks that best match the question, in time order. Unrelated questions give []."""
-    query = set(_words(question))
+    query = set(words(question))
     if not segments or not query or k <= 0:
         return []
 
-    counts = [Counter(_words(s.text)) for s in segments]
+    counts = [Counter(words(s.text)) for s in segments]
     document_frequency = Counter(word for c in counts for word in c)
     total = len(segments)
 
     scored = []
-    for segment, words in zip(segments, counts, strict=True):
+    for segment, counted in zip(segments, counts, strict=True):
         # Rarer words weigh more; repeating a word in one chunk helps with diminishing returns.
         score = sum(
-            math.log(1 + total / document_frequency[w]) * words[w] / (words[w] + 1)
+            math.log(1 + total / document_frequency[w]) * counted[w] / (counted[w] + 1)
             for w in query
-            if w in words
+            if w in counted
         )
         if score > 0:
             scored.append((score, segment))

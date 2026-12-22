@@ -11,6 +11,7 @@ from app.repositories.goals import GoalsRepo
 from app.repositories.sources import Candidate, SkillVideosRepo, VideosRepo
 from app.schemas.videos import ChosenVideo, SuggestionsResponse, VideoDTO
 from app.services.errors import SkillLockedError
+from app.tutor.retrieval import words
 
 MAX_CANDIDATES = 40
 MAX_SUGGESTIONS = 3
@@ -59,6 +60,28 @@ def video_dto(candidate: Candidate, reason: str) -> VideoDTO:
     )
 
 
+# Words that fit almost any lecture title or skill description, so they say nothing.
+GENERIC_WORDS = frozenset(words("introduction basics fundamentals lecture course learn using"))
+
+
+def closest_candidates(
+    candidates: list[Candidate], name: str, description: str, limit: int
+) -> list[Candidate]:
+    """The `limit` videos whose title or course shares the most words with the skill. The AI ranks
+    only these, so a lecture about the skill must be among them. The skill's name counts for more
+    than its description. Equal scores keep their order.
+    shortcut: word overlap on titles; use the transcripts too when titles stop being enough."""
+    named = set(words(name)) - GENERIC_WORDS
+    described = set(words(description)) - GENERIC_WORDS - named
+
+    def score(candidate: Candidate) -> int:
+        title = set(words(candidate.video.title))
+        course = set(words(candidate.source.name))
+        return 4 * len(named & title) + 2 * len(named & course) + len(described & title)
+
+    return sorted(candidates, key=score, reverse=True)[:limit]  # sorted() is stable
+
+
 async def suggest_videos(
     user: User, skill_id: UUID, db: AsyncSession, gateway: AIGateway
 ) -> SuggestionsResponse | None:
@@ -67,7 +90,9 @@ async def suggest_videos(
     if skill is None:
         return None
     await _require_unlocked(db, user, skill.id)
-    candidates = await VideosRepo(db).list_candidates(MAX_CANDIDATES)
+    candidates = closest_candidates(
+        await VideosRepo(db).list_candidates(), skill.name, skill.description, MAX_CANDIDATES
+    )
     if not candidates:
         raise NoVideosAvailableError
 
