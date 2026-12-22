@@ -195,3 +195,10 @@
   The falcon frames are positioned in percent of the picture: if the art is replaced with a different crop, adjust the percentages in `Home.tsx` and `Start.tsx`.
   The passed-quiz test waits for map invalidation. The separate resume test passed the suite and four isolated runs. Its earlier failure remains unexplained.
   Review: long stats wrap on narrow screens. A suggested change to make deep links wait for a manual retry was not kept: the week 1 plan recovers a missing session silently.
+
+- **2026-12-22, Dark redesign, slice 2 (built, not reviewed).** The skill map lies directly on the page: status circles with names, curved edges, shorter columns centered, no panel, grid or zoom buttons. Below it is the selected skill; a locked one says what to finish first.
+  The map never zooms: columns stretch to the free width, a longer map is panned sideways by mouse drag, by Tab or by picking a cut-off skill. Below 640px `SkillRoute` shows a plain vertical list and React Flow is not loaded.
+  Locked skills can now be selected (before, their buttons were disabled), otherwise the hint could not be shown. React Flow 13 has no `colorMode` prop, the right one is `forceColorMode`.
+  Checked in Chrome with a mock API: a branching map of 10, chains of 8 and 11, widths 320 to 1440.
+  Known: if a skill also requires an earlier skill directly, that edge can cross other nodes. The small "React Flow" credit stays, because the library asks to remove it only with a subscription.
+- **2026-12-22, Slice 2 reviewed.** Fixed duplicate IDs, keyboard focus and repeated taps. Long edges now bypass nodes above the map, sharing one lane. Verified Chrome at 375, 800 and 1024 px and all frontend checks (168 tests).

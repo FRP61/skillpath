@@ -11,9 +11,11 @@ const corners = [
 /** Decorative detection frame. Position and size come from className. */
 export function Brackets({
   className,
+  cornerClassName,
   children,
 }: {
   className?: string;
+  cornerClassName?: string;
   children?: ReactNode;
 }) {
   return (
@@ -24,7 +26,11 @@ export function Brackets({
       {corners.map((corner) => (
         <span
           key={corner}
-          className={cn("absolute size-5 border-accent sm:size-8", corner)}
+          className={cn(
+            "absolute size-5 border-accent sm:size-8",
+            corner,
+            cornerClassName,
+          )}
         />
       ))}
       {children}

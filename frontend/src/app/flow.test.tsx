@@ -76,7 +76,11 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
   expect(calls).toEqual([]);
   fireEvent.change(screen.getByRole("textbox"), { target: { value: goal } });
   fireEvent.click(screen.getByRole("button"));
-  await screen.findByText("Vectors", {}, { timeout: 3000 });
+  await screen.findByRole(
+    "button",
+    { name: "Vectors, open" },
+    { timeout: 3000 },
+  );
   expect(location.pathname).toBe("/goals/" + id);
   await screen.findByText("Level 1");
   expect(calls.filter((call) => call === "GET /api/me/progress")).toHaveLength(
@@ -89,14 +93,14 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
     "GET /api/goals/" + id + "/roadmap",
   ]);
   expect(bodies).toEqual(Array(2).fill({ text: goal, level: "beginner" }));
-  for (const skill of skills)
-    expect(screen.getByText(skill.name).closest("button")?.disabled).toBe(
-      skill.status === "locked",
+  for (const skill of skills) {
+    fireEvent.click(
+      screen.getByRole("button", { name: new RegExp("^" + skill.name) }),
     );
-  for (const skill of skills.slice(0, 2)) {
-    fireEvent.click(screen.getByText(skill.name));
-    expect(
-      screen.getByRole("link", { name: "Open lesson" }).getAttribute("href"),
-    ).toBe("/skills/" + skill.id);
+    screen.getByRole("heading", { level: 2, name: skill.name });
+    const lesson = screen.queryByRole("link", { name: "Open lesson" });
+    expect(lesson?.getAttribute("href")).toBe(
+      skill.status === "locked" ? undefined : "/skills/" + skill.id,
+    );
   }
 });
