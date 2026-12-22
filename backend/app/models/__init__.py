@@ -1,6 +1,7 @@
 # Importing the models registers them on Base.metadata (used by Alembic).
 from app.models.ai_cache import AICacheEntry
 from app.models.ai_call import AiCall
+from app.models.cards import CardReview, Flashcard
 from app.models.goal import Goal
 from app.models.quiz import Quiz, QuizAnswer
 from app.models.skill import Skill, SkillEdge, SkillVideo, UserSkill
@@ -12,6 +13,8 @@ from app.models.xp import XpEvent
 __all__ = [
     "AICacheEntry",
     "AiCall",
+    "CardReview",
+    "Flashcard",
     "Goal",
     "Quiz",
     "QuizAnswer",

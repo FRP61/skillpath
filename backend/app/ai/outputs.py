@@ -120,3 +120,19 @@ class QuizOutput(BaseModel):
         if len(set(prompts)) != len(prompts):
             raise ValueError("duplicate question prompts")
         return self
+
+
+class Card(BaseModel):
+    front: Short
+    back: Short
+
+
+class CardsOutput(BaseModel):
+    cards: Annotated[list[Card], Field(min_length=8, max_length=12)]
+
+    @model_validator(mode="after")
+    def check_unique_fronts(self) -> "CardsOutput":
+        fronts = [c.front.casefold() for c in self.cards]
+        if len(set(fronts)) != len(fronts):
+            raise ValueError("duplicate card fronts")
+        return self

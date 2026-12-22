@@ -28,7 +28,7 @@ EXCERPTS = 8
 MIN_MATCHES = 3  # fewer matching excerpts than this: use ones spread over the whole video
 
 
-def _pick_excerpts(segments: list[SegmentIn], query: str) -> list[SegmentIn]:
+def pick_excerpts(segments: list[SegmentIn], query: str) -> list[SegmentIn]:
     """The excerpts about the skill; if none match, evenly spaced ones from the whole video."""
     found = retrieve(segments, query, EXCERPTS)
     if len(found) >= MIN_MATCHES or not segments:
@@ -95,7 +95,7 @@ async def get_or_create_quiz(
         SegmentIn(s.start_seconds, s.end_seconds, s.text)
         for s in await VideosRepo(db).get_transcript(video.video.id)
     ]
-    excerpts = _pick_excerpts(segments, f"{skill.name} {skill.description}")
+    excerpts = pick_excerpts(segments, f"{skill.name} {skill.description}")
     fingerprint = hashlib.sha256(
         "\n".join(f"{e.start_seconds}|{e.text}" for e in excerpts).encode()
     ).hexdigest()
