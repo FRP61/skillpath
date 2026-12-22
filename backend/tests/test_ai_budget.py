@@ -32,9 +32,9 @@ async def clean_calls(engine, monkeypatch):
         await connection.execute(text("delete from ai_calls"))
 
 
-async def ask(gateway, key: str):
+async def ask(gateway, key: str, task: str = "demo"):
     return await gateway.generate(
-        task="demo",
+        task=task,
         prompt_version="v1",
         messages=[{"role": "user", "content": key}],
         response_model=Out,
@@ -181,3 +181,25 @@ async def test_a_failure_to_check_the_budget_is_a_clean_ai_unavailable_not_a_500
 def test_the_connection_pool_leaves_room_for_requests_that_wait_for_an_ai_call():
     pool = db.make_engine("postgresql+asyncpg://nobody:nothing@127.0.0.1:1/none").pool
     assert pool.size() + pool._max_overflow >= 30
+
+
+async def test_one_task_can_have_its_own_hourly_cap_that_leaves_room_for_the_others(session):
+    completion = Counting(*[f'{{"answer": "{i}"}}' for i in range(5)])
+    gw = AIGateway(completion, AICache(session), AiBudget(100, 1000, {"roadmap": 2}))
+
+    await ask(gw, "a", task="roadmap")
+    await ask(gw, "b", task="roadmap")
+    with pytest.raises(AIUnavailableError) as error:
+        await ask(gw, "c", task="roadmap")
+    assert (await ask(gw, "d", task="tutor")).answer == "2"  # other tasks still have room
+
+    assert completion.calls == 3
+    assert 3000 < error.value.retry_after_seconds <= 3600  # the first call leaves in about an hour
+
+
+async def test_a_cached_answer_of_a_capped_task_is_still_served(session):
+    completion = Counting('{"answer": "1"}')
+    gw = AIGateway(completion, AICache(session), AiBudget(100, 1000, {"roadmap": 1}))
+    await ask(gw, "a", task="roadmap")
+
+    assert (await ask(gw, "a", task="roadmap")).answer == "1"

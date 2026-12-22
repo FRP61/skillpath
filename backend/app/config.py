@@ -26,6 +26,8 @@ class Settings(BaseSettings):
     # Caps on the calls the app makes to AI providers, for everyone together.
     ai_hourly_budget: Annotated[int, Field(ge=1)] = 150
     ai_daily_budget: Annotated[int, Field(ge=1)] = 1000
+    # Each of roadmap, video_rank and quiz may use this many of the hourly calls (see AiBudget).
+    ai_task_hourly_budget: Annotated[int, Field(ge=1)] = 40
 
     @field_validator("cors_origins", mode="before")
     @classmethod

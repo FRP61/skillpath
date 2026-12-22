@@ -73,7 +73,7 @@ class AIGateway:
     async def _complete(self, task: str, messages: list[dict]) -> str:
         """One real provider call, counted against the budget."""
         if self.budget:
-            await self.budget.check(self.cache.session)
+            await self.budget.check(self.cache.session, task)
         output = await self.completion(messages)
         if self.budget:
             try:
@@ -215,5 +215,10 @@ def get_gateway(db: DbSession) -> AIGateway:
     # Without AI there is no provider call to count: only the cache is served.
     budget = None
     if ai_is_configured(settings):
-        budget = AiBudget(settings.ai_hourly_budget, settings.ai_daily_budget)
+        budget = AiBudget(
+            settings.ai_hourly_budget,
+            settings.ai_daily_budget,
+            # Each new goal brings new skills, so these three always miss the cache.
+            dict.fromkeys(("roadmap", "video_rank", "quiz"), settings.ai_task_hourly_budget),
+        )
     return AIGateway(_configured_completion, AICache(db), budget)

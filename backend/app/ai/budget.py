@@ -27,9 +27,14 @@ class AiBudget:
     shortcut: a soft cap, parallel requests can overshoot it by a few calls.
     """
 
-    def __init__(self, limit: int, daily_limit: int = 1000) -> None:
+    def __init__(
+        self, limit: int, daily_limit: int = 1000, task_limits: dict[str, int] | None = None
+    ) -> None:
         self.limit = limit  # per hour
         self.daily_limit = daily_limit
+        # Hourly caps for single tasks. A new goal always misses the cache, so without its own cap
+        # a script making goals could spend the whole hour and leave the tutor and quiz dry.
+        self.task_limits = task_limits or {}
 
     async def _count(self, session: AsyncSession) -> tuple[int, int]:
         """Calls in the last hour and in the last day."""
@@ -54,7 +59,21 @@ class AiBudget:
         wait = (await session.execute(query)).scalar()
         return max(1, min(math.ceil(wait or 60), int(window.total_seconds())))
 
-    async def check(self, session: AsyncSession) -> None:
+    async def _task_wait(self, session: AsyncSession, task: str) -> int | None:
+        """Seconds to wait when the task's own hourly cap is spent, else None."""
+        limit = self.task_limits.get(task)
+        if limit is None:
+            return None
+        in_window = (AiCall.task == task) & (AiCall.created_at > func.now() - HOUR)
+        count = await session.scalar(select(func.count()).where(in_window))
+        if count < limit:
+            return None
+        leaves = func.extract("epoch", AiCall.created_at + HOUR - func.now())
+        query = select(leaves).where(in_window).order_by(AiCall.created_at.asc())
+        wait = (await session.execute(query.offset(count - limit).limit(1))).scalar()
+        return max(1, min(math.ceil(wait or 60), int(HOUR.total_seconds())))
+
+    async def check(self, session: AsyncSession, task: str | None = None) -> None:
         """Raise AIUnavailableError when a budget is spent (or cannot be read)."""
         from app.ai.gateway import AIUnavailableError  # imported late: gateway imports this module
 
@@ -68,6 +87,8 @@ class AiBudget:
                 raise AIUnavailableError(
                     await self._wait_seconds(session, HOUR, hourly - self.limit)
                 )
+            if task is not None and (wait := await self._task_wait(session, task)):
+                raise AIUnavailableError(wait)
         except AIUnavailableError:
             raise
         except Exception:  # the budget cannot be read: refuse politely rather than fail with a 500
