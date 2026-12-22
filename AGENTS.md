@@ -42,10 +42,10 @@ Repo: `https://github.com/FRP61/skillpath` (public). Team: Artur = `skinnymaskbo
 
 | Role | Model | Does | Does not |
 |---|---|---|---|
-| **Builder** | GPT-6.3 Astra (Codex) | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
-| **Reviewer and fixer** | Claude Opus 5.5 | Reviews the Builder's diff, runs the checks, **makes the fixes itself**, keeps the code simple enough for a student to explain | Does not start new features or rewrite working code for taste |
+| **Builder** | Claude Opus 5.6 (T3 Code, model `claude-opus-5-6`) | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
+| **Reviewer and fixer** | GPT-6.3 Astra (Codex) | Reviews the Builder's diff, runs the checks, **makes the fixes itself**, keeps the code simple enough for a student to explain | Does not start new features or rewrite working code for taste |
 
-If you are GPT-6.3 Astra, you are the Builder. If you are Claude Opus 5.5, you are the Reviewer and fixer.
+If you are Claude Opus 5.6, you are the Builder. If you are GPT-6.3 Astra, you are the Reviewer and fixer.
 The user may override this per thread by saying so.
 
 **Flow for every task from the plans:**
@@ -66,6 +66,12 @@ The user may override this per thread by saying so.
 - Talk to the user in **Russian**. Code, identifiers, commits, comments, **all UI text and content: English**.
 - Short comments only for non-obvious logic. No refactoring "while you are there": change only what the task needs.
 - Components stay small (about 250 lines or less). Python: type hints everywhere, `ruff` clean.
+
+## Design skill: unslop
+
+For any visual UI work (new screens, restyling, the demo polish in Task 16) read `.claude/skills/unslop/SKILL.md` first and follow it: find a direction from the product, fix spacing, color, icons, copy, type and layout one layer at a time, and give each screen one bright element with quiet chrome around it.
+The look is set by `docs/plans/2026-12-22-dark-redesign.md` (owner's mockups): where the skill conflicts with that file or `frontend/src/styles/tokens.css`, they win. Do not add fonts, packages, icon sets or image-generation services without the owner's OK; the UI text stays English.
+It is a third-party skill (Damir Sokolovsky, https://github.com/heydamir/unslop, CC BY 4.0). Keep the credit and the files `LICENSE.txt` and `SOURCE.txt`. Its JavaScript `scripts/` were deliberately left out (rule: code is written by the team); do not add them back or run anything from it. The README credits section must name it (add in Task 16).
 
 ## Architecture in short (details: `docs/ARCHITECTURE.md`)
 
@@ -112,7 +118,7 @@ The user may override this per thread by saying so.
 
 ## Commands
 
-Backend commands work now; frontend commands appear when the frontend lands (Week 1, task 8).
+Backend and frontend commands work now. The frontend was tested with Node.js 22.22.3; its dev server at `http://localhost:5173` forwards `/api/*` to `http://127.0.0.1:8000` without the prefix. Run `cd frontend && npm ci` once before the first start; `npm run build` makes the production bundle.
 
 | Command | What it does |
 |---|---|
@@ -124,12 +130,12 @@ Backend commands work now; frontend commands appear when the frontend lands (Wee
 | `cd backend && uv run python -m app.seed` | load the whitelist, sync playlists (needs `YOUTUBE_API_KEY`), attach subtitles |
 | `cd backend && uv run python -m app.warm` | walk the demo path (`seed/demo.json`): fills the AI cache with AI on, proves the demo works from the cache with `AI_MODELS=` (see `docs/DEMO.md`) |
 | `cd backend && uv run python scripts/export_openapi.py` | regenerate `contract/openapi.json` |
-| `cd frontend && npm run gen:api` | regenerate the typed API client (frontend, not built yet) |
-| `cd frontend && npm run dev` | run the frontend (not built yet) |
-| `cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test` | frontend checks (not built yet) |
+| `cd frontend && npm run gen:api` | regenerate the typed API client |
+| `cd frontend && npm run dev` | run the frontend |
+| `cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test` | frontend checks |
 
 ## Status
 
-Backend of Week 1 (tasks 2-7) is built: health, database, anonymous session, AI gateway, goals and roadmap API, OpenAPI contract.
-Not built yet: the frontend (tasks 8-12), CI and `.env.example` (task 1), real provider keys (`AI_MODELS`).
+Week 1 is built except the last frontend part. Backend (tasks 2-7): health, database, anonymous session, AI gateway, goals and roadmap API, OpenAPI contract. Frontend (tasks 8-10): skeleton with typed client, design tokens, goal form with session recovery.
+Not built yet: the skill map and cold-start waiting screen (tasks 11-12), a second AI provider key.
 Progress log: `PROGRESS.md`.

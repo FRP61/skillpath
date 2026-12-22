@@ -1,0 +1,15 @@
+/* static: SVG styles and React Flow read these variables outside utility classes. */
+@theme static {
+  --color-page: #0f0f0f;
+  --color-surface: #19191b;
+  --color-line: #2a2a2d;
+  --color-field: #707070;
+  --color-text: #f5f5f5;
+  --color-muted: #a8a8a8;
+  --color-accent: #cdf78c;
+  --color-on-accent: #10140a;
+  --color-danger: #ff9b90;
+  --radius-panel: 1rem;
+  --radius-action: 0.75rem;
+  --font-sans: "Onest Variable", ui-sans-serif, system-ui, sans-serif;
+}

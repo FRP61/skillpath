@@ -1,0 +1,4 @@
+Source: https://github.com/heydamir/unslop at commit 7b01aa9 (18 Dec 2026), by Damir Sokolovsky.
+Licence: CC BY 4.0 (see LICENSE.txt). SKILL.md, agents/ and references/ are copied unchanged; only this file and LICENSE.txt were added.
+Not included on purpose: the upstream scripts/ folder (JavaScript for screenshots and videos, needs Playwright and Chrome) and examples/,
+because the hackathon rules ask for code written by the team. References in SKILL.md to those scripts and to examples/ are therefore dangling: ignore them.

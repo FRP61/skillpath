@@ -4,7 +4,7 @@ A game-like learning app for students: pick a goal, get a skill map, and learn i
 
 Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division.
 
-> **Status (Dec 19, 2026): the backend of week 1 is built, the frontend is next.**
+> **Status (Dec 22, 2026)** — Students can go from a learning goal to a video lesson and quiz, then return to the updated skill map.
 > Planning documents were prepared before the event. All code is written during the official build window,
 > Dec 19, 2026 to Jan 18, 2027 (see the git history).
 
@@ -55,9 +55,24 @@ and usually no mentor to ask.
 The idea grew out of a personal study app one of us built earlier ([study-hub](https://github.com/skinnymaskboieshkere/study-hub)).
 No code, videos or data from it are used here. AI tools are used for planning and development; see [AI_USAGE.md](AI_USAGE.md).
 
-## How to run
+## Credits
 
-**What works now:** the backend API (anonymous session, AI gateway, goal to skill map). The frontend is not built yet.
+- **Design skill:** [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Our coding assistants follow it for UI work; the copy in `.claude/skills/unslop/` leaves out its scripts.
+- **Font:** [Onest](https://github.com/simpals/onest) by The Onest Project Authors, [SIL Open Font License 1.1](https://openfontlicense.org/).
+- **Falcon pictures** (`frontend/public/art/`) were generated with an AI image generator.
+
+## What works now
+
+- **Guest access.** Continue without signing up. The first goal starts a session tied to a browser cookie.
+- **Skill map.** Enter a goal and choose a starting level. AI generates a map showing which skills are open, locked or complete.
+- **Lessons.** Open a skill to watch an embedded YouTube video from a whitelisted course. The lesson shows the source and licence and lets you choose another available video.
+- **Tutor.** Ask a question about the lesson. When the answer cites a transcript excerpt, click its timestamp to jump to that moment. Answers without a source have no timestamps.
+- **Quiz and progress.** Answer questions and read the explanations. Correct answers and passing a skill earn XP. Passing marks the skill complete and opens any skills whose prerequisites are now met. The streak counts consecutive days with XP.
+
+**Still planned** — practice tasks with AI feedback and spaced-repetition flashcards.
+
+## How to run
 
 Neon shows a URL like `postgresql://...?sslmode=require`. Write it as `postgresql+asyncpg://...?ssl=require`
 (add `+asyncpg`, and `ssl` instead of `sslmode`), otherwise the app cannot connect.
