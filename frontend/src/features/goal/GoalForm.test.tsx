@@ -57,6 +57,7 @@ it("test_goal_form_disables_button_while_request_is_pending", async () => {
 });
 it.each([
   [503, "37 seconds"],
+  [429, "37 seconds"],
   [502, "try again"],
   [422, "Check your goal"],
 ] as const)(

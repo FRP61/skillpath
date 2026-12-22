@@ -7,7 +7,14 @@ function skill(
   status: RoadmapSkill["status"],
   ...requires: string[]
 ): RoadmapSkill {
-  return { id, name: id.toUpperCase(), description: "", status, requires };
+  return {
+    id,
+    name: id.toUpperCase(),
+    description: "",
+    status,
+    requires,
+    practice_done: false,
+  };
 }
 
 it("starts on the first open skill, then the first one, then nothing", () => {
