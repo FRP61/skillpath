@@ -47,6 +47,17 @@
 
 Ошибки новых запросов: 409 `nothing_to_place`, `already_submitted`; 404 `passport_not_found`.
 
+### Тест на уровень перед картой (важно: это самое начало пути)
+
+Экран между вводом цели и картой. Правила: `docs/plans/2026-12-22-level-test.md`.
+
+1. Студент вводит цель → `POST /level-tests` `{text}` → `test_id`, 8 `questions` (`prompt`, `options`). Ждать несколько секунд.
+2. Ответы → `POST /level-tests/{test_id}/submit` `{answers: [8 номеров]}` → `correct`, `total`, `level` (`beginner`/`some`), `current_level`.
+3. Показать счёт и уровень, дать поправить вручную, потом обычный `POST /goals` `{text, level}`.
+4. Кнопка «Skip the test»: сразу прежний выбор уровня. Тест не обязателен, XP не даёт.
+5. «Retake level test» на карте: тот же `POST /level-tests` с текстом цели даст новые вопросы. Если `level` отличается от `current_level`, предложить новую карту (`POST /goals`); старая и XP остаются.
+6. Ошибки: 409 `already_submitted`, 400 `invalid_answer`, 404 `level_test_not_found`, 502 `ai_invalid_output`, 429 и 503 с `Retry-After`. При 502, 503 и 429 студент должен мочь пройти дальше без теста.
+
 ## 4. Мелкие исправления из аудита (`docs/CODE_AUDIT_2026-12-22.md`)
 
 - Нет маршрута 404: неизвестный адрес показывает пустую страницу.

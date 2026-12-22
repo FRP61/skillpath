@@ -52,3 +52,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Backend for the skill passport and the "skip what you know" test, tests and a check with real models. |
 | 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Added twelve open courses and their official subtitles, fixed how video candidates are chosen. |
 | 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Fixed why a beginner was offered CS50P lecture 8 instead of lecture 0 (course name counted twice); test, check with a real model; Claude Opus 5.6 reviewed. |
+| 2026-12-22 | Claude Sonnet 5.6 (Claude Code), Builder | Backend for the level test before the skill map (8 AI questions, level from the score, retake), tests, plan and a check with real models. |

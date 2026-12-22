@@ -11,8 +11,11 @@ class ErrorResponse(BaseModel):
     detail: str
 
 
+GoalText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=3, max_length=200)]
+
+
 class GoalCreate(BaseModel):
-    text: Annotated[str, StringConstraints(strip_whitespace=True, min_length=3, max_length=200)]
+    text: GoalText
     level: Level
     # A job or internship posting: the map then follows the skills it asks for.
     job_posting: (
