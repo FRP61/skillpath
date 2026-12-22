@@ -26,6 +26,7 @@ class RoadmapSkillDTO(BaseModel):
     description: str
     status: SkillStatus
     requires: list[UUID]
+    practice_done: bool  # a reviewed practice task of this skill was passed
 
 
 class RoadmapResponse(BaseModel):

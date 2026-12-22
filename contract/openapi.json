@@ -212,6 +212,29 @@
         "title": "Citation",
         "type": "object"
       },
+      "CriterionResult": {
+        "properties": {
+          "comment": {
+            "title": "Comment",
+            "type": "string"
+          },
+          "criterion": {
+            "title": "Criterion",
+            "type": "string"
+          },
+          "met": {
+            "title": "Met",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "criterion",
+          "met",
+          "comment"
+        ],
+        "title": "CriterionResult",
+        "type": "object"
+      },
       "DeckResponse": {
         "properties": {
           "cards": {
@@ -310,6 +333,72 @@
           "status"
         ],
         "title": "HealthResponse",
+        "type": "object"
+      },
+      "HomeworkView": {
+        "properties": {
+          "attempts": {
+            "title": "Attempts",
+            "type": "integer"
+          },
+          "criteria": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Criteria",
+            "type": "array"
+          },
+          "hint": {
+            "title": "Hint",
+            "type": "string"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "minutes": {
+            "title": "Minutes",
+            "type": "integer"
+          },
+          "practice_done": {
+            "title": "Practice Done",
+            "type": "boolean"
+          },
+          "skill_id": {
+            "format": "uuid",
+            "title": "Skill Id",
+            "type": "string"
+          },
+          "steps": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Steps",
+            "type": "array"
+          },
+          "task": {
+            "title": "Task",
+            "type": "string"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "skill_id",
+          "title",
+          "task",
+          "steps",
+          "criteria",
+          "minutes",
+          "hint",
+          "practice_done",
+          "attempts"
+        ],
+        "title": "HomeworkView",
         "type": "object"
       },
       "LessonResponse": {
@@ -610,6 +699,42 @@
         "title": "ReviewRequest",
         "type": "object"
       },
+      "ReviewResponse": {
+        "properties": {
+          "criteria": {
+            "items": {
+              "$ref": "#/components/schemas/CriterionResult"
+            },
+            "title": "Criteria",
+            "type": "array"
+          },
+          "next_step": {
+            "title": "Next Step",
+            "type": "string"
+          },
+          "passed": {
+            "title": "Passed",
+            "type": "boolean"
+          },
+          "summary": {
+            "title": "Summary",
+            "type": "string"
+          },
+          "xp_earned": {
+            "title": "Xp Earned",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "passed",
+          "criteria",
+          "summary",
+          "next_step",
+          "xp_earned"
+        ],
+        "title": "ReviewResponse",
+        "type": "object"
+      },
       "ReviewResult": {
         "properties": {
           "box": {
@@ -673,6 +798,10 @@
             "title": "Name",
             "type": "string"
           },
+          "practice_done": {
+            "title": "Practice Done",
+            "type": "boolean"
+          },
           "requires": {
             "items": {
               "format": "uuid",
@@ -696,7 +825,8 @@
           "name",
           "description",
           "status",
-          "requires"
+          "requires",
+          "practice_done"
         ],
         "title": "RoadmapSkillDTO",
         "type": "object"
@@ -713,6 +843,30 @@
           "user_id"
         ],
         "title": "SessionResponse",
+        "type": "object"
+      },
+      "SubmitRequest": {
+        "properties": {
+          "content": {
+            "maxLength": 4000,
+            "minLength": 20,
+            "title": "Content",
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "text",
+              "code"
+            ],
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "content"
+        ],
+        "title": "SubmitRequest",
         "type": "object"
       },
       "SuggestionsResponse": {
@@ -1058,6 +1212,131 @@
           }
         },
         "summary": "Health"
+      }
+    },
+    "/homework/{homework_id}/submit": {
+      "post": {
+        "description": "The AI reviews the answer against each criterion. The first pass pays XP once.",
+        "operationId": "submit_homework_homework__homework_id__submit_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "homework_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Homework Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "cookie",
+            "name": "sid",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubmitRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReviewResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "session_required"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "homework_not_found"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "rate_limited"
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "ai_invalid_output"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "ai_unavailable",
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait",
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        },
+        "summary": "Submit Homework"
       }
     },
     "/me/progress": {
@@ -1626,6 +1905,121 @@
           }
         },
         "summary": "Create Or Get Deck"
+      }
+    },
+    "/skills/{skill_id}/homework": {
+      "post": {
+        "description": "Creates the practice task of a skill on the first call and returns the same one after.",
+        "operationId": "create_or_get_homework_skills__skill_id__homework_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "skill_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Skill Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "cookie",
+            "name": "sid",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HomeworkView"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "session_required"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "skill_not_found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "skill_locked"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "ai_invalid_output"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "ai_unavailable",
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait",
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        },
+        "summary": "Create Or Get Homework"
       }
     },
     "/skills/{skill_id}/lesson": {

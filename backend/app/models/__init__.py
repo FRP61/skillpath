@@ -3,6 +3,7 @@ from app.models.ai_cache import AICacheEntry
 from app.models.ai_call import AiCall
 from app.models.cards import CardReview, Flashcard
 from app.models.goal import Goal
+from app.models.homework import Homework, HomeworkSubmission
 from app.models.quiz import Quiz, QuizAnswer
 from app.models.skill import Skill, SkillEdge, SkillVideo, UserSkill
 from app.models.tutor import TutorMessage
@@ -16,6 +17,8 @@ __all__ = [
     "CardReview",
     "Flashcard",
     "Goal",
+    "Homework",
+    "HomeworkSubmission",
     "Quiz",
     "QuizAnswer",
     "Skill",

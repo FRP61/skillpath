@@ -136,3 +136,34 @@ class CardsOutput(BaseModel):
         if len(set(fronts)) != len(fronts):
             raise ValueError("duplicate card fronts")
         return self
+
+
+class HomeworkOutput(BaseModel):
+    title: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)]
+    task: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1500)]
+    steps: Annotated[list[Short], Field(min_length=2, max_length=6)]
+    criteria: Annotated[
+        list[
+            Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)]
+        ],
+        Field(min_length=2, max_length=5),
+    ]
+    minutes: Annotated[int, Field(ge=5, le=120)]
+    hint: Short
+
+    @model_validator(mode="after")
+    def check_unique_criteria(self) -> "HomeworkOutput":
+        if len({c.casefold() for c in self.criteria}) != len(self.criteria):
+            raise ValueError("duplicate criteria")
+        return self
+
+
+class Verdict(BaseModel):
+    met: bool
+    comment: Annotated[str, StringConstraints(strip_whitespace=True, max_length=300)]
+
+
+class ReviewOutput(BaseModel):
+    criteria: Annotated[list[Verdict], Field(min_length=1, max_length=5)]  # one per criterion
+    summary: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=400)]
+    next_step: Short

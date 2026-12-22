@@ -6,6 +6,7 @@ from sqlalchemy import func, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models.goal import Goal
+from app.models.homework import Homework, HomeworkSubmission
 from app.models.skill import Skill, SkillEdge, UserSkill
 
 
@@ -24,6 +25,7 @@ class SkillRow:
     position: int
     requires: list[UUID]
     status: str
+    practice_done: bool = False
 
 
 class GoalsRepo:
@@ -99,9 +101,26 @@ class GoalsRepo:
         requires: dict[UUID, list[UUID]] = {skill.id: [] for skill, _ in found}
         for skill_id, required_id in edges:
             requires[skill_id].append(required_id)
+        practiced = set(
+            await self.session.scalars(
+                select(Homework.skill_id)
+                .join(HomeworkSubmission, HomeworkSubmission.homework_id == Homework.id)
+                .where(
+                    Homework.skill_id.in_([skill.id for skill, _ in found]),
+                    HomeworkSubmission.user_id == user_id,
+                    HomeworkSubmission.passed,
+                )
+            )
+        )
         return [
             SkillRow(
-                skill.id, skill.name, skill.description, skill.position, requires[skill.id], status
+                skill.id,
+                skill.name,
+                skill.description,
+                skill.position,
+                requires[skill.id],
+                status,
+                skill.id in practiced,
             )
             for skill, status in found
         ]

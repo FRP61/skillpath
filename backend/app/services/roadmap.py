@@ -59,6 +59,7 @@ async def get_roadmap(user: User, goal_id: UUID, db: AsyncSession) -> RoadmapRes
                 description=r.description,
                 status=r.status,
                 requires=r.requires,
+                practice_done=r.practice_done,
             )
             for r in rows
         ],
