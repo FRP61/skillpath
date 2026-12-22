@@ -1,0 +1,3534 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.409 align:middle line:84%
+[SQUEAKING]
+[RUSTLING] [CLICKING]
+
+00:00:06.409 --> 00:00:10.902 align:middle line:90%
+
+
+00:00:10.902 --> 00:00:12.360 align:middle line:84%
+JONATHAN GRUBER:
+Let's get started.
+
+00:00:12.360 --> 00:00:16.930 align:middle line:90%
+This is 1401, microeconomics.
+
+00:00:16.930 --> 00:00:20.510 align:middle line:90%
+And I'm Professor John Gruber.
+
+00:00:20.510 --> 00:00:23.160 align:middle line:84%
+Now a couple notes
+about the course.
+
+00:00:23.160 --> 00:00:26.570 align:middle line:84%
+There's a distinct policy
+angle to this course.
+
+00:00:26.570 --> 00:00:29.870 align:middle line:84%
+I think personally what
+makes economics most exciting
+
+00:00:29.870 --> 00:00:33.740 align:middle line:84%
+is you can use it to think
+intelligently about the problems
+
+00:00:33.740 --> 00:00:36.650 align:middle line:84%
+that policymakers face
+every day as they try
+
+00:00:36.650 --> 00:00:38.810 align:middle line:84%
+to decide how to
+make the economy work
+
+00:00:38.810 --> 00:00:40.850 align:middle line:90%
+the best for its citizens.
+
+00:00:40.850 --> 00:00:43.618 align:middle line:84%
+In fact, I teach a whole
+course about this called 1441.
+
+00:00:43.618 --> 00:00:46.160 align:middle line:84%
+But I'm going to bring some of
+those insights into this class
+
+00:00:46.160 --> 00:00:48.560 align:middle line:84%
+and use policy-based
+examples and things like that
+
+00:00:48.560 --> 00:00:53.840 align:middle line:84%
+to try to motivate and organize
+our thinking about economics.
+
+00:00:53.840 --> 00:00:57.510 align:middle line:84%
+Lastly, three points
+about my teaching style.
+
+00:00:57.510 --> 00:01:00.220 align:middle line:84%
+First of all, I don't write
+everything on the board.
+
+00:01:00.220 --> 00:01:02.570 align:middle line:84%
+For the freshmen here, we're
+not in high school anymore.
+
+00:01:02.570 --> 00:01:04.970 align:middle line:84%
+You need to pay attention
+and listen to what I say,
+
+00:01:04.970 --> 00:01:06.670 align:middle line:90%
+not just what I write.
+
+00:01:06.670 --> 00:01:10.840 align:middle line:84%
+So it's important
+to remember that.
+
+00:01:10.840 --> 00:01:14.140 align:middle line:84%
+The second point is, as you
+can tell, I talk really fast
+
+00:01:14.140 --> 00:01:16.310 align:middle line:84%
+and my handwriting
+is really bad.
+
+00:01:16.310 --> 00:01:16.870 align:middle line:90%
+OK?
+
+00:01:16.870 --> 00:01:20.170 align:middle line:84%
+So please, please
+don't be afraid to ask
+
+00:01:20.170 --> 00:01:22.370 align:middle line:84%
+what the hell I
+just said or wrote.
+
+00:01:22.370 --> 00:01:23.600 align:middle line:90%
+OK?
+
+00:01:23.600 --> 00:01:26.560 align:middle line:84%
+If you don't know,
+chances are at least 40%
+
+00:01:26.560 --> 00:01:28.088 align:middle line:84%
+of the class
+doesn't know either.
+
+00:01:28.088 --> 00:01:30.130 align:middle line:84%
+We'll learn later this
+semester about the concept
+
+00:01:30.130 --> 00:01:31.220 align:middle line:90%
+of public good.
+
+00:01:31.220 --> 00:01:32.660 align:middle line:84%
+A public good is
+something you do
+
+00:01:32.660 --> 00:01:35.180 align:middle line:84%
+which has a personal cost
+and a social benefit.
+
+00:01:35.180 --> 00:01:38.080 align:middle line:84%
+I understand raising
+your hand in a class
+
+00:01:38.080 --> 00:01:39.740 align:middle line:84%
+as large as this
+can be intimidating.
+
+00:01:39.740 --> 00:01:41.260 align:middle line:84%
+But remember, in doing
+so, you're not just
+
+00:01:41.260 --> 00:01:43.593 align:middle line:84%
+helping yourself, you're
+helping your fellow classmates.
+
+00:01:43.593 --> 00:01:45.645 align:middle line:84%
+So please don't lean
+and whisper loudly,
+
+00:01:45.645 --> 00:01:48.020 align:middle line:84%
+what the hell did he just say,
+to the person next to you.
+
+00:01:48.020 --> 00:01:49.250 align:middle line:90%
+Raise your hand and ask me.
+
+00:01:49.250 --> 00:01:50.750 align:middle line:84%
+Because if you
+didn't understand,
+
+00:01:50.750 --> 00:01:52.520 align:middle line:84%
+many other people
+didn't as well.
+
+00:01:52.520 --> 00:01:55.547 align:middle line:84%
+More generally, it's hard to get
+class participation in a class
+
+00:01:55.547 --> 00:01:57.880 align:middle line:84%
+this large, but I really
+encourage people to participate
+
+00:01:57.880 --> 00:01:59.600 align:middle line:90%
+as much as possible.
+
+00:01:59.600 --> 00:02:01.310 align:middle line:84%
+I've never had a
+year in this class
+
+00:02:01.310 --> 00:02:03.060 align:middle line:84%
+where there's been too
+much participation.
+
+00:02:03.060 --> 00:02:05.940 align:middle line:84%
+I've had, every single year,
+too little participation.
+
+00:02:05.940 --> 00:02:10.035 align:middle line:84%
+So please follow up with
+questions, things like that.
+
+00:02:10.035 --> 00:02:12.410 align:middle line:84%
+And then finally, the third
+point about my teaching style
+
+00:02:12.410 --> 00:02:15.440 align:middle line:84%
+is I have a bad tendency to
+use the term 'guys' in a gender
+
+00:02:15.440 --> 00:02:16.590 align:middle line:90%
+neutral sense.
+
+00:02:16.590 --> 00:02:18.800 align:middle line:84%
+So when I say guys,
+I don't mean men.
+
+00:02:18.800 --> 00:02:21.960 align:middle line:84%
+I mean economic agents,
+people, everyone.
+
+00:02:21.960 --> 00:02:24.140 align:middle line:84%
+And I'm sorry guys
+has a gendered word.
+
+00:02:24.140 --> 00:02:25.680 align:middle line:90%
+Often, I don't mean it that way.
+
+00:02:25.680 --> 00:02:28.320 align:middle line:84%
+It's just kind of an economist
+talk for economic agents,
+
+00:02:28.320 --> 00:02:29.600 align:middle line:90%
+we call them guys.
+
+00:02:29.600 --> 00:02:32.607 align:middle line:84%
+What we're going to do
+today is talk about what
+
+00:02:32.607 --> 00:02:35.190 align:middle line:84%
+is microeconomics, what are you
+going to learn in this course?
+
+00:02:35.190 --> 00:02:37.080 align:middle line:90%
+What is the basic field about?
+
+00:02:37.080 --> 00:02:41.000 align:middle line:84%
+And then we'll dive in
+next time into actually
+
+00:02:41.000 --> 00:02:43.190 align:middle line:84%
+starting to learn
+about the models that
+
+00:02:43.190 --> 00:02:47.420 align:middle line:90%
+make up basic microeconomics.
+
+00:02:47.420 --> 00:02:51.540 align:middle line:84%
+Microeconomics is
+fundamentally, in a sense,
+
+00:02:51.540 --> 00:02:55.430 align:middle line:84%
+the study of how
+individuals and firms make
+
+00:02:55.430 --> 00:03:00.010 align:middle line:84%
+themselves as well off as
+possible in a world of scarcity.
+
+00:03:00.010 --> 00:03:01.810 align:middle line:84%
+It's how individuals
+and firms make
+
+00:03:01.810 --> 00:03:05.620 align:middle line:84%
+themselves as well off as
+possible in a world of scarcity.
+
+00:03:05.620 --> 00:03:07.660 align:middle line:90%
+Scarcity is key.
+
+00:03:07.660 --> 00:03:13.600 align:middle line:84%
+The core of microeconomics
+is constrained optimization.
+
+00:03:13.600 --> 00:03:19.090 align:middle line:84%
+Basically, individuals or firms
+assessing the trade-offs they
+
+00:03:19.090 --> 00:03:22.550 align:middle line:84%
+face every day in the
+decisions they make,
+
+00:03:22.550 --> 00:03:25.960 align:middle line:84%
+and then trying to decide
+the best decision given
+
+00:03:25.960 --> 00:03:28.180 align:middle line:90%
+those trade-offs.
+
+00:03:28.180 --> 00:03:31.550 align:middle line:84%
+So that is, microeconomics
+is really about trade-offs.
+
+00:03:31.550 --> 00:03:34.015 align:middle line:84%
+Microeconomics is really
+about you can't have it all.
+
+00:03:34.015 --> 00:03:36.140 align:middle line:84%
+So what are you going to
+do with what you can have?
+
+00:03:36.140 --> 00:03:39.490 align:middle line:84%
+How are you best going to
+use your limited resources?
+
+00:03:39.490 --> 00:03:44.740 align:middle line:84%
+And the key concept behind
+all this, probably the--
+
+00:03:44.740 --> 00:03:46.250 align:middle line:84%
+I'm going to say
+about 100 times,
+
+00:03:46.250 --> 00:03:48.020 align:middle line:84%
+this is one of the most
+important concepts in economics.
+
+00:03:48.020 --> 00:03:49.150 align:middle line:84%
+I'm sorry about that,
+but this is really
+
+00:03:49.150 --> 00:03:51.150 align:middle line:84%
+one of the most important
+concepts in economics,
+
+00:03:51.150 --> 00:03:52.950 align:middle line:84%
+is the concept of
+opportunity cost.
+
+00:03:52.950 --> 00:03:57.870 align:middle line:90%
+
+
+00:03:57.870 --> 00:04:00.600 align:middle line:90%
+Opportunity cost.
+
+00:04:00.600 --> 00:04:01.410 align:middle line:90%
+OK?
+
+00:04:01.410 --> 00:04:04.470 align:middle line:84%
+An opportunity
+cost is the notion
+
+00:04:04.470 --> 00:04:10.200 align:middle line:84%
+that every action
+or inaction has
+
+00:04:10.200 --> 00:04:13.170 align:middle line:84%
+costs in terms of what you
+could have done instead in terms
+
+00:04:13.170 --> 00:04:16.140 align:middle line:90%
+of the next best opportunity.
+
+00:04:16.140 --> 00:04:20.070 align:middle line:84%
+If you buy a shirt, you are
+forgoing spending that money
+
+00:04:20.070 --> 00:04:21.445 align:middle line:90%
+on buying something else.
+
+00:04:21.445 --> 00:04:23.320 align:middle line:84%
+So if you're deciding
+to do shirts and pants,
+
+00:04:23.320 --> 00:04:24.737 align:middle line:84%
+you buy the shirt,
+you're forgoing
+
+00:04:24.737 --> 00:04:26.340 align:middle line:90%
+buying the pair of pants.
+
+00:04:26.340 --> 00:04:29.718 align:middle line:84%
+If you study, if you
+spend all night studying,
+
+00:04:29.718 --> 00:04:31.260 align:middle line:84%
+you're forgoing the
+opportunity to go
+
+00:04:31.260 --> 00:04:32.730 align:middle line:90%
+see a band you like in concert.
+
+00:04:32.730 --> 00:04:34.470 align:middle line:90%
+And vice versa.
+
+00:04:34.470 --> 00:04:37.827 align:middle line:84%
+Every action you
+take is a trade-off.
+
+00:04:37.827 --> 00:04:39.660 align:middle line:84%
+Every decision you make
+involves a trade-off
+
+00:04:39.660 --> 00:04:41.530 align:middle line:84%
+because there's always
+an opportunity cost.
+
+00:04:41.530 --> 00:04:43.330 align:middle line:84%
+There's always something
+you could have done instead.
+
+00:04:43.330 --> 00:04:43.920 align:middle line:90%
+Yeah.
+
+00:04:43.920 --> 00:04:46.480 align:middle line:84%
+AUDIENCE: Is it just trade-off
+for opportunity cost?
+
+00:04:46.480 --> 00:04:47.918 align:middle line:90%
+JONATHAN GRUBER: Great question.
+
+00:04:47.918 --> 00:04:49.960 align:middle line:84%
+Actually, let me come back
+to that in one minute.
+
+00:04:49.960 --> 00:04:51.870 align:middle line:90%
+I want to come back to that.
+
+00:04:51.870 --> 00:04:54.060 align:middle line:90%
+Or five minutes.
+
+00:04:54.060 --> 00:04:54.840 align:middle line:90%
+OK.
+
+00:04:54.840 --> 00:04:59.450 align:middle line:84%
+So this is why economics is
+called the dismal science.
+
+00:04:59.450 --> 00:05:01.450 align:middle line:84%
+We're called the dismal
+science because the role
+
+00:05:01.450 --> 00:05:03.650 align:middle line:84%
+of the economists is
+to basically say, well,
+
+00:05:03.650 --> 00:05:05.480 align:middle line:84%
+you think that's
+free, but it's not.
+
+00:05:05.480 --> 00:05:08.210 align:middle line:84%
+You think you can just relax and
+watch TV, but by watching TV,
+
+00:05:08.210 --> 00:05:09.850 align:middle line:84%
+you're giving up the opportunity
+to study, the opportunity
+
+00:05:09.850 --> 00:05:11.110 align:middle line:84%
+to go out to see a
+concert or the opportunity
+
+00:05:11.110 --> 00:05:12.490 align:middle line:90%
+to do something else.
+
+00:05:12.490 --> 00:05:13.160 align:middle line:90%
+OK?
+
+00:05:13.160 --> 00:05:14.540 align:middle line:84%
+So that's why I call
+it the dismal science.
+
+00:05:14.540 --> 00:05:16.790 align:middle line:84%
+Now, some people may call
+it dismal, I call it fun.
+
+00:05:16.790 --> 00:05:18.970 align:middle line:84%
+And maybe that's because I
+was an MIT undergraduate.
+
+00:05:18.970 --> 00:05:20.780 align:middle line:84%
+And what is an
+engineering school
+
+00:05:20.780 --> 00:05:22.490 align:middle line:84%
+but the land of
+constrained optimization?
+
+00:05:22.490 --> 00:05:24.115 align:middle line:84%
+That's what engineering
+and science is.
+
+00:05:24.115 --> 00:05:25.640 align:middle line:84%
+It's all about what
+engineering is.
+
+00:05:25.640 --> 00:05:27.050 align:middle line:90%
+It's constrained optimization.
+
+00:05:27.050 --> 00:05:29.140 align:middle line:84%
+What better example could there
+be than the two double oh seven
+
+00:05:29.140 --> 00:05:30.730 align:middle line:84%
+contests, where you're
+given a set of materials
+
+00:05:30.730 --> 00:05:31.938 align:middle line:90%
+and asked to build something?
+
+00:05:31.938 --> 00:05:34.100 align:middle line:84%
+That's a constrained
+optimization exercise.
+
+00:05:34.100 --> 00:05:38.170 align:middle line:84%
+Indeed, economics was invented,
+modern economics was invented
+
+00:05:38.170 --> 00:05:42.320 align:middle line:84%
+at MIT by the economist Paul
+Samuelson, who essentially said,
+
+00:05:42.320 --> 00:05:44.530 align:middle line:84%
+the mathematics that
+science and engineers
+
+00:05:44.530 --> 00:05:49.000 align:middle line:84%
+use can be applied to analyze
+really the essay-like approach
+
+00:05:49.000 --> 00:05:51.490 align:middle line:84%
+that people have taken
+to economics before him.
+
+00:05:51.490 --> 00:05:55.300 align:middle line:84%
+So he basically brought the
+tools of science to economics
+
+00:05:55.300 --> 00:05:57.940 align:middle line:84%
+and basically developed
+the course I'll teach today
+
+00:05:57.940 --> 00:05:59.940 align:middle line:84%
+and the course that's
+taught all over the world,
+
+00:05:59.940 --> 00:06:01.570 align:middle line:90%
+was developed right here at MIT.
+
+00:06:01.570 --> 00:06:04.830 align:middle line:84%
+Modern economics was born here
+because we introduced the tools
+
+00:06:04.830 --> 00:06:07.500 align:middle line:90%
+of constraint optimization.
+
+00:06:07.500 --> 00:06:10.262 align:middle line:84%
+Now, over here,
+I'm usually going
+
+00:06:10.262 --> 00:06:12.220 align:middle line:84%
+to try to do an outline
+of what we're covering.
+
+00:06:12.220 --> 00:06:15.010 align:middle line:84%
+So we've talked about course
+details, what is micro.
+
+00:06:15.010 --> 00:06:18.880 align:middle line:84%
+Now let's talk about how we
+do that, what economics does,
+
+00:06:18.880 --> 00:06:19.878 align:middle line:90%
+which is we use models.
+
+00:06:19.878 --> 00:06:21.920 align:middle line:84%
+And I'll talk about a
+model of supply and demand.
+
+00:06:21.920 --> 00:06:25.200 align:middle line:90%
+
+
+00:06:25.200 --> 00:06:29.550 align:middle line:84%
+How do we actually teach you
+all about these trade-offs?
+
+00:06:29.550 --> 00:06:30.520 align:middle line:90%
+OK.
+
+00:06:30.520 --> 00:06:33.960 align:middle line:84%
+The way we do it is by
+building simplified models.
+
+00:06:33.960 --> 00:06:35.740 align:middle line:90%
+What is a model?
+
+00:06:35.740 --> 00:06:37.980 align:middle line:84%
+A model is technically
+the description
+
+00:06:37.980 --> 00:06:43.470 align:middle line:84%
+of any relationship between two
+or more variables, is a model.
+
+00:06:43.470 --> 00:06:46.470 align:middle line:84%
+Now, but unlike explaining
+relationship between energy
+
+00:06:46.470 --> 00:06:49.410 align:middle line:84%
+and mass, we do not
+have scientific laws
+
+00:06:49.410 --> 00:06:51.160 align:middle line:90%
+and constants in our universe.
+
+00:06:51.160 --> 00:06:51.840 align:middle line:90%
+OK?
+
+00:06:51.840 --> 00:06:55.520 align:middle line:84%
+Economics is, as much as we hate
+to say it, not a real science.
+
+00:06:55.520 --> 00:06:57.020 align:middle line:90%
+It is a social science.
+
+00:06:57.020 --> 00:07:00.435 align:middle line:84%
+Which means that basically we
+don't have rigid laws that we
+
+00:07:00.435 --> 00:07:01.810 align:middle line:84%
+can write down,
+say they're all--
+
+00:07:01.810 --> 00:07:03.290 align:middle line:90%
+they're everywhere applicable.
+
+00:07:03.290 --> 00:07:08.620 align:middle line:84%
+We have to use models to
+basically try to explain
+
+00:07:08.620 --> 00:07:10.040 align:middle line:90%
+the world as much as we can.
+
+00:07:10.040 --> 00:07:12.070 align:middle line:84%
+And so in doing so,
+we have to make a set
+
+00:07:12.070 --> 00:07:14.800 align:middle line:90%
+of simplifying assumptions.
+
+00:07:14.800 --> 00:07:18.970 align:middle line:84%
+A set of simplifying assumptions
+to try to essentially trade-off
+
+00:07:18.970 --> 00:07:20.530 align:middle line:90%
+two goals.
+
+00:07:20.530 --> 00:07:23.600 align:middle line:84%
+One goal is to explain
+as much as we can.
+
+00:07:23.600 --> 00:07:26.140 align:middle line:84%
+The other goal is to
+have parsimonious models
+
+00:07:26.140 --> 00:07:28.300 align:middle line:90%
+that I can teach you.
+
+00:07:28.300 --> 00:07:31.037 align:middle line:84%
+The more complicated the model
+gets, the harder it is to teach,
+
+00:07:31.037 --> 00:07:32.120 align:middle line:90%
+the harder it is to solve.
+
+00:07:32.120 --> 00:07:33.190 align:middle line:84%
+This comes to the
+earlier question
+
+00:07:33.190 --> 00:07:34.850 align:middle line:84%
+about are you really just
+trading off two goods.
+
+00:07:34.850 --> 00:07:37.225 align:middle line:84%
+Well, of course, you're never
+just trading off two goods.
+
+00:07:37.225 --> 00:07:39.380 align:middle line:84%
+But we're going to write
+our models like you are.
+
+00:07:39.380 --> 00:07:41.110 align:middle line:84%
+And it's going to turn
+out that gives you
+
+00:07:41.110 --> 00:07:43.450 align:middle line:84%
+all the intuition you need for
+a model with this three or four
+
+00:07:43.450 --> 00:07:43.970 align:middle line:90%
+goods.
+
+00:07:43.970 --> 00:07:45.247 align:middle line:90%
+It's just a lot easier math.
+
+00:07:45.247 --> 00:07:47.830 align:middle line:84%
+So it turns out everything you
+learn in the model of two goods
+
+00:07:47.830 --> 00:07:50.470 align:middle line:84%
+tells you everything you need to
+know for a model with n goods,
+
+00:07:50.470 --> 00:07:51.980 align:middle line:90%
+just with easier math.
+
+00:07:51.980 --> 00:07:56.550 align:middle line:84%
+So that's the kind of
+simplifying assumption.
+
+00:07:56.550 --> 00:07:59.340 align:middle line:84%
+That's a fairly non-offensive
+simplifying assumption,
+
+00:07:59.340 --> 00:08:01.090 align:middle line:84%
+because it doesn't
+really change anything.
+
+00:08:01.090 --> 00:08:02.757 align:middle line:84%
+We'll make other
+simplifying assumptions
+
+00:08:02.757 --> 00:08:06.070 align:middle line:84%
+which are noxious and offensive,
+and we'll talk about those.
+
+00:08:06.070 --> 00:08:08.578 align:middle line:84%
+And if you are offended
+by them and bothered,
+
+00:08:08.578 --> 00:08:10.870 align:middle line:84%
+and want to see what happens
+without those assumptions,
+
+00:08:10.870 --> 00:08:13.255 align:middle line:84%
+then that's exactly why you
+should be an economics major.
+
+00:08:13.255 --> 00:08:15.880 align:middle line:84%
+Because that's what we go on and
+do in the rest of the classes.
+
+00:08:15.880 --> 00:08:18.670 align:middle line:84%
+Say, OK, now let's move on
+from these simplified models,
+
+00:08:18.670 --> 00:08:21.720 align:middle line:84%
+add some richness and see
+what it does to the world.
+
+00:08:21.720 --> 00:08:23.001 align:middle line:90%
+OK.
+
+00:08:23.001 --> 00:08:27.430 align:middle line:84%
+The statistician George Box once
+wrote that all models are wrong,
+
+00:08:27.430 --> 00:08:29.070 align:middle line:90%
+but some are useful.
+
+00:08:29.070 --> 00:08:29.730 align:middle line:90%
+OK?
+
+00:08:29.730 --> 00:08:33.390 align:middle line:84%
+and that's exactly what we're
+going to try to work with today.
+
+00:08:33.390 --> 00:08:33.970 align:middle line:90%
+OK?
+
+00:08:33.970 --> 00:08:35.669 align:middle line:84%
+When I teach you
+economics, I'm going
+
+00:08:35.669 --> 00:08:39.520 align:middle line:84%
+to try to teach it to
+you on three levels.
+
+00:08:39.520 --> 00:08:42.480 align:middle line:84%
+The first is what
+MIT is, mathematical.
+
+00:08:42.480 --> 00:08:46.380 align:middle line:84%
+The second is graphical,
+and the third is intuitive.
+
+00:08:46.380 --> 00:08:48.520 align:middle line:84%
+Really, if you want to
+succeed in this class,
+
+00:08:48.520 --> 00:08:50.340 align:middle line:84%
+you need to
+understand all three.
+
+00:08:50.340 --> 00:08:53.080 align:middle line:84%
+Now, not every model
+will I use all three,
+
+00:08:53.080 --> 00:08:56.000 align:middle line:84%
+but you want to understand
+all three of those concepts
+
+00:08:56.000 --> 00:08:59.060 align:middle line:84%
+to really understand the
+material we're learning here.
+
+00:08:59.060 --> 00:09:02.730 align:middle line:84%
+And we'll start with the
+model of supply and demand.
+
+00:09:02.730 --> 00:09:06.970 align:middle line:84%
+The very first economic model
+developed by Adam Smith in 1776
+
+00:09:06.970 --> 00:09:08.970 align:middle line:84%
+and the book that was the
+founding of economics,
+
+00:09:08.970 --> 00:09:10.760 align:middle line:90%
+the Wealth of Nations.
+
+00:09:10.760 --> 00:09:14.600 align:middle line:90%
+Adam Smith asked the question--
+
+00:09:14.600 --> 00:09:15.900 align:middle line:90%
+think about two goods.
+
+00:09:15.900 --> 00:09:19.160 align:middle line:84%
+Think about water and
+think about diamonds.
+
+00:09:19.160 --> 00:09:22.110 align:middle line:84%
+Nothing is more essential
+for life than water.
+
+00:09:22.110 --> 00:09:24.500 align:middle line:90%
+We cannot function without it.
+
+00:09:24.500 --> 00:09:26.390 align:middle line:84%
+Nothing is probably
+less essential for life
+
+00:09:26.390 --> 00:09:27.620 align:middle line:84%
+than diamonds,
+especially back then
+
+00:09:27.620 --> 00:09:29.370 align:middle line:84%
+when diamonds didn't
+have industrial uses.
+
+00:09:29.370 --> 00:09:31.670 align:middle line:90%
+They were just baubles.
+
+00:09:31.670 --> 00:09:33.673 align:middle line:90%
+Water is clearly just essential.
+
+00:09:33.673 --> 00:09:34.340 align:middle line:90%
+Diamonds aren't.
+
+00:09:34.340 --> 00:09:37.220 align:middle line:84%
+Yet the price of
+diamonds is very high
+
+00:09:37.220 --> 00:09:38.930 align:middle line:90%
+and water is essentially free.
+
+00:09:38.930 --> 00:09:41.060 align:middle line:90%
+He asked, how could this be?
+
+00:09:41.060 --> 00:09:44.300 align:middle line:84%
+And the answer is because
+what I've just described
+
+00:09:44.300 --> 00:09:47.630 align:middle line:84%
+is only one half of the
+model of where we get
+
+00:09:47.630 --> 00:09:49.580 align:middle line:90%
+the price of water or diamonds.
+
+00:09:49.580 --> 00:09:53.010 align:middle line:90%
+I've described the demand.
+
+00:09:53.010 --> 00:09:56.165 align:middle line:84%
+I've described the demand
+for water and diamonds.
+
+00:09:56.165 --> 00:09:58.290 align:middle line:84%
+I've said the demand for
+water is much, much larger
+
+00:09:58.290 --> 00:10:00.180 align:middle line:90%
+than the demand for diamonds.
+
+00:10:00.180 --> 00:10:04.020 align:middle line:84%
+What I haven't talked
+about is the supply,
+
+00:10:04.020 --> 00:10:07.417 align:middle line:84%
+which is the supply of
+water is even more relative
+
+00:10:07.417 --> 00:10:08.500 align:middle line:90%
+to the supply of diamonds.
+
+00:10:08.500 --> 00:10:09.333 align:middle line:90%
+Water is everywhere.
+
+00:10:09.333 --> 00:10:11.130 align:middle line:90%
+Diamonds are rare to find.
+
+00:10:11.130 --> 00:10:16.350 align:middle line:84%
+And what Adam Smith said is that
+while the demand for diamonds
+
+00:10:16.350 --> 00:10:18.670 align:middle line:84%
+may not be as high as
+the demand for water,
+
+00:10:18.670 --> 00:10:21.300 align:middle line:84%
+the supply of diamonds
+is much, much smaller
+
+00:10:21.300 --> 00:10:22.690 align:middle line:90%
+than the supply of water.
+
+00:10:22.690 --> 00:10:24.810 align:middle line:84%
+And that is why you can
+end up with a good that's
+
+00:10:24.810 --> 00:10:29.730 align:middle line:84%
+inherently less valuable to
+life having a higher price.
+
+00:10:29.730 --> 00:10:33.630 align:middle line:84%
+And Smith's point is you can't
+just think of supply and demand
+
+00:10:33.630 --> 00:10:34.900 align:middle line:90%
+in isolation.
+
+00:10:34.900 --> 00:10:39.720 align:middle line:84%
+You need to think
+of them together.
+
+00:10:39.720 --> 00:10:41.975 align:middle line:84%
+Oh, Pedro, could you grab
+me a copy of the handout?
+
+00:10:41.975 --> 00:10:42.600 align:middle line:90%
+AUDIENCE: Yeah.
+
+00:10:42.600 --> 00:10:44.220 align:middle line:90%
+JONATHAN GRUBER: Thanks.
+
+00:10:44.220 --> 00:10:48.180 align:middle line:90%
+OK, so that's the intuition.
+
+00:10:48.180 --> 00:10:50.260 align:middle line:84%
+That's the intuition of
+supply and demand model.
+
+00:10:50.260 --> 00:10:52.940 align:middle line:84%
+Now let's talk about the
+graphics and the math.
+
+00:10:52.940 --> 00:10:56.060 align:middle line:84%
+So now let's talk about an
+example of a supply demand
+
+00:10:56.060 --> 00:10:56.700 align:middle line:90%
+model.
+
+00:10:56.700 --> 00:10:59.450 align:middle line:84%
+And let's focus on
+the market for roses.
+
+00:10:59.450 --> 00:11:00.587 align:middle line:90%
+What is a market?
+
+00:11:00.587 --> 00:11:01.920 align:middle line:90%
+A market is what it sounds like.
+
+00:11:01.920 --> 00:11:04.668 align:middle line:84%
+It's buyers and sellers
+coming together.
+
+00:11:04.668 --> 00:11:05.460 align:middle line:90%
+Are there any more?
+
+00:11:05.460 --> 00:11:07.070 align:middle line:90%
+Any extra handouts around?
+
+00:11:07.070 --> 00:11:08.720 align:middle line:90%
+Does everyone have one?
+
+00:11:08.720 --> 00:11:10.550 align:middle line:90%
+Does everyone have a handout?
+
+00:11:10.550 --> 00:11:11.370 align:middle line:90%
+OK, good.
+
+00:11:11.370 --> 00:11:12.120 align:middle line:90%
+That's fine then.
+
+00:11:12.120 --> 00:11:12.620 align:middle line:90%
+OK.
+
+00:11:12.620 --> 00:11:14.780 align:middle line:84%
+Let's talk about
+the markets for--
+
+00:11:14.780 --> 00:11:16.800 align:middle line:84%
+let's talk about the
+market for roses.
+
+00:11:16.800 --> 00:11:17.690 align:middle line:90%
+OK?
+
+00:11:17.690 --> 00:11:19.910 align:middle line:90%
+First of all, what is a market?
+
+00:11:19.910 --> 00:11:24.530 align:middle line:84%
+A market is-- think
+of a market to start.
+
+00:11:24.530 --> 00:11:26.450 align:middle line:84%
+AUDIENCE: Like
+another page, right?
+
+00:11:26.450 --> 00:11:28.640 align:middle line:84%
+JONATHAN GRUBER: The
+handout has graphs on it.
+
+00:11:28.640 --> 00:11:30.002 align:middle line:90%
+Does anyone have the handout?
+
+00:11:30.002 --> 00:11:30.960 align:middle line:90%
+AUDIENCE: I don't know.
+
+00:11:30.960 --> 00:11:33.308 align:middle line:90%
+
+
+00:11:33.308 --> 00:11:34.975 align:middle line:84%
+JONATHAN GRUBER: How
+many did you print?
+
+00:11:34.975 --> 00:11:38.480 align:middle line:90%
+
+
+00:11:38.480 --> 00:11:39.090 align:middle line:90%
+What's that?
+
+00:11:39.090 --> 00:11:40.965 align:middle line:84%
+Is there any-- is there
+an extra pile sitting
+
+00:11:40.965 --> 00:11:43.820 align:middle line:90%
+around there of handouts?
+
+00:11:43.820 --> 00:11:44.880 align:middle line:90%
+We got some extras there.
+
+00:11:44.880 --> 00:11:45.797 align:middle line:90%
+OK, pass those around.
+
+00:11:45.797 --> 00:11:47.840 align:middle line:90%
+Make sure you pass those around.
+
+00:11:47.840 --> 00:11:48.348 align:middle line:90%
+And
+
+00:11:48.348 --> 00:11:50.390 align:middle line:84%
+AUDIENCE: OK, next time
+I'll put them over there.
+
+00:11:50.390 --> 00:11:52.730 align:middle line:84%
+JONATHAN GRUBER: Yeah, next
+time they'll be in the back.
+
+00:11:52.730 --> 00:11:55.190 align:middle line:84%
+So please, raise your hand
+if you don't have a handout.
+
+00:11:55.190 --> 00:11:57.100 align:middle line:84%
+And let's try to
+pass those around.
+
+00:11:57.100 --> 00:11:57.790 align:middle line:90%
+OK.
+
+00:11:57.790 --> 00:12:00.190 align:middle line:90%
+Pedro, can you grab one for me?
+
+00:12:00.190 --> 00:12:03.260 align:middle line:84%
+So basically let's think
+about the market for roses.
+
+00:12:03.260 --> 00:12:04.700 align:middle line:90%
+What is a market?
+
+00:12:04.700 --> 00:12:07.900 align:middle line:84%
+A market is a place where
+buyers and sellers come together
+
+00:12:07.900 --> 00:12:10.420 align:middle line:90%
+to make transactions.
+
+00:12:10.420 --> 00:12:14.150 align:middle line:84%
+Think of it like the old timey
+markets of ancient England,
+
+00:12:14.150 --> 00:12:16.420 align:middle line:84%
+where literally the
+only way to transact
+
+00:12:16.420 --> 00:12:19.600 align:middle line:84%
+was physically being
+in the same place
+
+00:12:19.600 --> 00:12:21.040 align:middle line:84%
+where the buyers
+and sellers would
+
+00:12:21.040 --> 00:12:23.170 align:middle line:84%
+come to market once a week, and
+the people who bring their cows
+
+00:12:23.170 --> 00:12:25.837 align:middle line:84%
+and people who wanted milk would
+come in, or meat, would come in
+
+00:12:25.837 --> 00:12:27.312 align:middle line:90%
+and they would transact.
+
+00:12:27.312 --> 00:12:28.520 align:middle line:90%
+Think of the market that way.
+
+00:12:28.520 --> 00:12:30.770 align:middle line:84%
+Now, of course, that's not
+how the modern market works.
+
+00:12:30.770 --> 00:12:32.500 align:middle line:84%
+But that's the way we want
+you to intuitively think
+
+00:12:32.500 --> 00:12:34.917 align:middle line:84%
+of a market, is literally a
+place where buyers and sellers
+
+00:12:34.917 --> 00:12:36.370 align:middle line:90%
+are interacting.
+
+00:12:36.370 --> 00:12:38.540 align:middle line:84%
+And it turns out that
+intuition will work,
+
+00:12:38.540 --> 00:12:40.640 align:middle line:90%
+even given the modern economy.
+
+00:12:40.640 --> 00:12:43.540 align:middle line:90%
+
+
+00:12:43.540 --> 00:12:45.370 align:middle line:90%
+Who else doesn't have handouts?
+
+00:12:45.370 --> 00:12:47.710 align:middle line:90%
+Everyone got the graphs?
+
+00:12:47.710 --> 00:12:48.430 align:middle line:90%
+OK.
+
+00:12:48.430 --> 00:12:49.010 align:middle line:90%
+All right.
+
+00:12:49.010 --> 00:12:52.730 align:middle line:84%
+So now let's talk about
+the market for roses.
+
+00:12:52.730 --> 00:12:56.570 align:middle line:84%
+In figure 1.1, we have
+the market for roses.
+
+00:12:56.570 --> 00:12:59.730 align:middle line:84%
+On the x-axis, the
+horizontal axis,
+
+00:12:59.730 --> 00:13:01.362 align:middle line:90%
+we have the quantity of roses.
+
+00:13:01.362 --> 00:13:04.070 align:middle line:84%
+I'm going to, by the way, try to
+have handouts for all the graphs
+
+00:13:04.070 --> 00:13:05.580 align:middle line:84%
+because my handwriting
+is so brutal.
+
+00:13:05.580 --> 00:13:08.372 align:middle line:84%
+So you shouldn't have to see--
+hopefully, if all goes well
+
+00:13:08.372 --> 00:13:09.830 align:middle line:84%
+this semester, you
+should never see
+
+00:13:09.830 --> 00:13:11.990 align:middle line:90%
+me draw a graph on the board.
+
+00:13:11.990 --> 00:13:15.000 align:middle line:84%
+So on the x-axis, we have
+the quantity of roses.
+
+00:13:15.000 --> 00:13:18.080 align:middle line:84%
+On the y-axis, we have
+the price of roses.
+
+00:13:18.080 --> 00:13:23.120 align:middle line:84%
+The demand curve
+represents the relationship
+
+00:13:23.120 --> 00:13:27.590 align:middle line:84%
+between price and quantity from
+the consumer's perspective.
+
+00:13:27.590 --> 00:13:30.030 align:middle line:84%
+So the demand
+curve, in this case,
+
+00:13:30.030 --> 00:13:42.230 align:middle line:84%
+is represented by the equation
+q equals 1,800 minus 400p.
+
+00:13:42.230 --> 00:13:44.540 align:middle line:84%
+Now you're immediately saying,
+well, where's the 1,800,
+
+00:13:44.540 --> 00:13:45.450 align:middle line:90%
+400 come from?
+
+00:13:45.450 --> 00:13:46.890 align:middle line:90%
+It doesn't matter right now.
+
+00:13:46.890 --> 00:13:49.390 align:middle line:84%
+That's what I'm going to teach
+you in the next few lectures.
+
+00:13:49.390 --> 00:13:52.310 align:middle line:84%
+Right now that's an equation
+that represents a line.
+
+00:13:52.310 --> 00:13:55.100 align:middle line:84%
+And the critical
+aspect of that equation
+
+00:13:55.100 --> 00:14:00.560 align:middle line:84%
+is that there's a negative
+relationship between price
+
+00:14:00.560 --> 00:14:01.880 align:middle line:90%
+and quantity.
+
+00:14:01.880 --> 00:14:07.130 align:middle line:84%
+As price goes up,
+consumers want fewer roses.
+
+00:14:07.130 --> 00:14:08.520 align:middle line:90%
+Why is that?
+
+00:14:08.520 --> 00:14:10.940 align:middle line:84%
+Well, it's just because
+of opportunity cost.
+
+00:14:10.940 --> 00:14:13.820 align:middle line:84%
+The more expensive is
+a rose, the more you
+
+00:14:13.820 --> 00:14:15.770 align:middle line:90%
+have to give up to buy it.
+
+00:14:15.770 --> 00:14:20.840 align:middle line:84%
+So it's opportunity cost is
+higher, so you want it less.
+
+00:14:20.840 --> 00:14:24.570 align:middle line:84%
+So the higher is the price,
+the fewer roses you want.
+
+00:14:24.570 --> 00:14:28.130 align:middle line:84%
+So we get a downward
+sloping demand curve.
+
+00:14:28.130 --> 00:14:30.470 align:middle line:90%
+The blue line.
+
+00:14:30.470 --> 00:14:33.950 align:middle line:84%
+Now the supply curve represents
+the same relationship
+
+00:14:33.950 --> 00:14:38.360 align:middle line:84%
+between price and quantity but
+from the supplier's perspective.
+
+00:14:38.360 --> 00:14:40.730 align:middle line:84%
+A supply curve in this case
+that we've drawn here has
+
+00:14:40.730 --> 00:14:44.510 align:middle line:90%
+the equation q equals 200p.
+
+00:14:44.510 --> 00:14:48.030 align:middle line:90%
+
+
+00:14:48.030 --> 00:14:49.530 align:middle line:90%
+200p.
+
+00:14:49.530 --> 00:14:52.710 align:middle line:84%
+You'll see here there is
+a positive relationship
+
+00:14:52.710 --> 00:14:54.730 align:middle line:90%
+between price and quantity.
+
+00:14:54.730 --> 00:14:57.400 align:middle line:84%
+That is, the supply
+curve is upward sloping.
+
+00:14:57.400 --> 00:15:01.720 align:middle line:84%
+As price goes up, farms
+will produce more roses.
+
+00:15:01.720 --> 00:15:02.460 align:middle line:90%
+Why?
+
+00:15:02.460 --> 00:15:05.100 align:middle line:90%
+Once again, opportunity cost.
+
+00:15:05.100 --> 00:15:08.130 align:middle line:84%
+With a low price,
+producing a rose
+
+00:15:08.130 --> 00:15:11.790 align:middle line:84%
+means you can't use that farm
+to produce something else.
+
+00:15:11.790 --> 00:15:13.332 align:middle line:84%
+If the price of
+roses is low, you're
+
+00:15:13.332 --> 00:15:15.040 align:middle line:84%
+going to use the farm
+for something else.
+
+00:15:15.040 --> 00:15:17.670 align:middle line:84%
+The price of roses is
+high, you will then
+
+00:15:17.670 --> 00:15:20.640 align:middle line:84%
+use that farm to produce roses,
+because that is a better choice
+
+00:15:20.640 --> 00:15:22.672 align:middle line:90%
+than the next best alternative.
+
+00:15:22.672 --> 00:15:24.630 align:middle line:84%
+So once again, this
+concept of opportunity cost
+
+00:15:24.630 --> 00:15:27.010 align:middle line:84%
+has already helped explain
+the basic model of economics.
+
+00:15:27.010 --> 00:15:28.350 align:middle line:84%
+The single most important
+model of economics
+
+00:15:28.350 --> 00:15:29.625 align:middle line:90%
+is represented in this graph.
+
+00:15:29.625 --> 00:15:31.500 align:middle line:84%
+And you can understand
+it just by the concept
+
+00:15:31.500 --> 00:15:32.920 align:middle line:90%
+of opportunity cost.
+
+00:15:32.920 --> 00:15:35.293 align:middle line:84%
+That is why we are such a
+powerful social science.
+
+00:15:35.293 --> 00:15:36.960 align:middle line:84%
+That's why all the
+other social sciences
+
+00:15:36.960 --> 00:15:38.650 align:middle line:90%
+are fucking jealous of us.
+
+00:15:38.650 --> 00:15:39.610 align:middle line:90%
+OK?
+
+00:15:39.610 --> 00:15:44.440 align:middle line:84%
+Because we can use simple tools
+to explain much of the world.
+
+00:15:44.440 --> 00:15:47.170 align:middle line:90%
+And here's a perfect example.
+
+00:15:47.170 --> 00:15:50.680 align:middle line:84%
+Now we call the
+point where those two
+
+00:15:50.680 --> 00:15:53.560 align:middle line:90%
+curves meet the equilibrium.
+
+00:15:53.560 --> 00:15:57.730 align:middle line:84%
+The point where supply and
+demand are in agreement
+
+00:15:57.730 --> 00:15:59.180 align:middle line:90%
+is the equilibrium.
+
+00:15:59.180 --> 00:16:01.810 align:middle line:84%
+That is the point
+at which suppliers
+
+00:16:01.810 --> 00:16:06.250 align:middle line:84%
+are willing to sell roses
+at the same price consumers
+
+00:16:06.250 --> 00:16:07.520 align:middle line:90%
+are willing to pay for them.
+
+00:16:07.520 --> 00:16:12.190 align:middle line:84%
+So with 600 roses, 600 boxes
+of roses or whatever it is,
+
+00:16:12.190 --> 00:16:15.650 align:middle line:90%
+the equilibrium price is $3.
+
+00:16:15.650 --> 00:16:16.400 align:middle line:90%
+Well, it's a rose.
+
+00:16:16.400 --> 00:16:18.440 align:middle line:84%
+So with 600 rose, the
+equilibrium price is $3.
+
+00:16:18.440 --> 00:16:22.100 align:middle line:84%
+That is, both parties
+are happy in equilibrium.
+
+00:16:22.100 --> 00:16:25.450 align:middle line:84%
+The key point about
+equilibrium, as the name
+
+00:16:25.450 --> 00:16:29.060 align:middle line:84%
+implies, as the term
+equilibrium implies,
+
+00:16:29.060 --> 00:16:31.270 align:middle line:84%
+it's the point
+where the system has
+
+00:16:31.270 --> 00:16:34.700 align:middle line:84%
+come to rest, where both parties
+are happy with the outcome.
+
+00:16:34.700 --> 00:16:37.300 align:middle line:84%
+Both parties are happy because
+it's on the demand and supply
+
+00:16:37.300 --> 00:16:38.080 align:middle line:90%
+curve.
+
+00:16:38.080 --> 00:16:40.480 align:middle line:84%
+Since it's on the
+demand curve, consumers
+
+00:16:40.480 --> 00:16:45.490 align:middle line:84%
+are willing to pay
+$3 for 600 roses.
+
+00:16:45.490 --> 00:16:49.740 align:middle line:84%
+They wouldn't pay $4 for 600
+roses, but they'd pay $3.
+
+00:16:49.740 --> 00:16:51.780 align:middle line:84%
+Since it's on the
+supply curve, suppliers
+
+00:16:51.780 --> 00:16:54.310 align:middle line:84%
+are willing to accept
+$3 for 600 roses.
+
+00:16:54.310 --> 00:16:56.500 align:middle line:84%
+They wouldn't accept
+$2 for 600 roses,
+
+00:16:56.500 --> 00:16:59.160 align:middle line:84%
+but they'll accept $3
+because it's on the curve.
+
+00:16:59.160 --> 00:17:03.070 align:middle line:84%
+So basically, it's just two
+equations and two unknowns.
+
+00:17:03.070 --> 00:17:06.210 align:middle line:84%
+You set these two things equal
+to each other and you solve,
+
+00:17:06.210 --> 00:17:09.450 align:middle line:90%
+and you get q star equals--
+
+00:17:09.450 --> 00:17:13.780 align:middle line:90%
+q star equals 600.
+
+00:17:13.780 --> 00:17:18.400 align:middle line:84%
+And p star equals 3, just by
+two equations and two unknowns.
+
+00:17:18.400 --> 00:17:20.319 align:middle line:84%
+Once again, why we
+only have two goods.
+
+00:17:20.319 --> 00:17:22.270 align:middle line:84%
+I could have done this
+in three dimensions.
+
+00:17:22.270 --> 00:17:23.470 align:middle line:84%
+The graph would
+have been uglier.
+
+00:17:23.470 --> 00:17:26.137 align:middle line:84%
+The math would have been harder,
+but nothing would have changed.
+
+00:17:26.137 --> 00:17:27.628 align:middle line:90%
+Yeah.
+
+00:17:27.628 --> 00:17:29.970 align:middle line:84%
+AUDIENCE: If the variable
+is dependent, then
+
+00:17:29.970 --> 00:17:32.485 align:middle line:84%
+how come on the graph
+is on the y-axis?
+
+00:17:32.485 --> 00:17:34.360 align:middle line:84%
+JONATHAN GRUBER: Oh,
+that's a great question.
+
+00:17:34.360 --> 00:17:38.350 align:middle line:84%
+Basically, they are--
+it's a good question.
+
+00:17:38.350 --> 00:17:41.670 align:middle line:84%
+We write down the function
+of basically invertible
+
+00:17:41.670 --> 00:17:43.903 align:middle line:84%
+and we use them both
+ways, is the bottom line.
+
+00:17:43.903 --> 00:17:46.070 align:middle line:84%
+It doesn't-- we're really
+writing down equilibration
+
+00:17:46.070 --> 00:17:47.040 align:middle line:90%
+between q and p.
+
+00:17:47.040 --> 00:17:48.780 align:middle line:84%
+It doesn't really
+matter what x and y is.
+
+00:17:48.780 --> 00:17:50.697 align:middle line:84%
+We're really just writing
+down an equilibrium.
+
+00:17:50.697 --> 00:17:53.290 align:middle line:84%
+It's just the convention
+is to put q on the x-axis,
+
+00:17:53.290 --> 00:17:55.790 align:middle line:84%
+even though the convention--
+even though the convention will
+
+00:17:55.790 --> 00:17:58.020 align:middle line:84%
+sometimes write demand curves
+with p on the left hand side.
+
+00:17:58.020 --> 00:17:59.893 align:middle line:84%
+The graphing convention
+will never change.
+
+00:17:59.893 --> 00:18:01.560 align:middle line:84%
+But how I write the
+curves might change.
+
+00:18:01.560 --> 00:18:03.227 align:middle line:84%
+How we write the
+equations might change.
+
+00:18:03.227 --> 00:18:04.450 align:middle line:90%
+Yeah.
+
+00:18:04.450 --> 00:18:06.200 align:middle line:84%
+AUDIENCE: How did you
+use opportunity cost
+
+00:18:06.200 --> 00:18:09.077 align:middle line:84%
+to justify why demand
+is downsloping?
+
+00:18:09.077 --> 00:18:10.410 align:middle line:90%
+JONATHAN GRUBER: Great question.
+
+00:18:10.410 --> 00:18:11.190 align:middle line:90%
+OK, let's go through it.
+
+00:18:11.190 --> 00:18:11.930 align:middle line:84%
+That's exactly the
+kind of question
+
+00:18:11.930 --> 00:18:13.170 align:middle line:90%
+I want to hear this semester.
+
+00:18:13.170 --> 00:18:14.875 align:middle line:84%
+The reason demand
+is-- does someone
+
+00:18:14.875 --> 00:18:16.000 align:middle line:90%
+want to take a crack at it?
+
+00:18:16.000 --> 00:18:18.590 align:middle line:90%
+
+
+00:18:18.590 --> 00:18:19.590 align:middle line:90%
+Anyone want to explain?
+
+00:18:19.590 --> 00:18:20.840 align:middle line:90%
+Yeah.
+
+00:18:20.840 --> 00:18:22.220 align:middle line:90%
+And speak up.
+
+00:18:22.220 --> 00:18:25.800 align:middle line:84%
+AUDIENCE: If the price is higher
+in order to get that rose,
+
+00:18:25.800 --> 00:18:29.210 align:middle line:84%
+you had to give up more
+because the price represents
+
+00:18:29.210 --> 00:18:30.020 align:middle line:90%
+your opportunity.
+
+00:18:30.020 --> 00:18:30.978 align:middle line:90%
+JONATHAN GRUBER: Right.
+
+00:18:30.978 --> 00:18:34.880 align:middle line:84%
+The opportunity cost of any good
+in the free market is its price.
+
+00:18:34.880 --> 00:18:38.970 align:middle line:84%
+So as the price goes up, the
+opportunity cost goes up.
+
+00:18:38.970 --> 00:18:39.470 align:middle line:90%
+Why?
+
+00:18:39.470 --> 00:18:42.030 align:middle line:84%
+Because there's more other
+stuff you could have bought.
+
+00:18:42.030 --> 00:18:44.600 align:middle line:84%
+So if it's $3 a rose,
+you could have bought
+
+00:18:44.600 --> 00:18:47.170 align:middle line:90%
+a slice of pizza and a Coke.
+
+00:18:47.170 --> 00:18:50.310 align:middle line:90%
+But if it's $4 a rose, you get--
+
+00:18:50.310 --> 00:18:52.890 align:middle line:84%
+$4 a rose, you don't enough
+money left to buy both the Coke
+
+00:18:52.890 --> 00:18:55.572 align:middle line:90%
+and the slice of pizza.
+
+00:18:55.572 --> 00:18:57.360 align:middle line:84%
+But that's a great
+question because that's
+
+00:18:57.360 --> 00:18:59.520 align:middle line:84%
+exactly where we're
+going to go next,
+
+00:18:59.520 --> 00:19:02.250 align:middle line:84%
+is the next three lectures
+are going to tell you
+
+00:19:02.250 --> 00:19:04.360 align:middle line:90%
+where this equation comes from.
+
+00:19:04.360 --> 00:19:08.070 align:middle line:84%
+We're going to start with the
+basic principles of people's
+
+00:19:08.070 --> 00:19:09.250 align:middle line:90%
+preferences.
+
+00:19:09.250 --> 00:19:11.380 align:middle line:90%
+Really almost philosophical.
+
+00:19:11.380 --> 00:19:14.490 align:middle line:84%
+And we're going to
+derive this curve.
+
+00:19:14.490 --> 00:19:16.560 align:middle line:84%
+Then after that, the
+next five lectures
+
+00:19:16.560 --> 00:19:18.150 align:middle line:90%
+will be deriving this curve.
+
+00:19:18.150 --> 00:19:20.070 align:middle line:84%
+We'll start with
+the basic principles
+
+00:19:20.070 --> 00:19:23.710 align:middle line:84%
+of how firms make decisions and
+will derive the supply curve.
+
+00:19:23.710 --> 00:19:25.170 align:middle line:90%
+Yeah.
+
+00:19:25.170 --> 00:19:27.570 align:middle line:84%
+AUDIENCE: So when you
+say $3, is that for one
+
+00:19:27.570 --> 00:19:29.980 align:middle line:84%
+rose or is that for a
+certain quantity of roses?
+
+00:19:29.980 --> 00:19:30.940 align:middle line:90%
+Is it for one rose?
+
+00:19:30.940 --> 00:19:32.040 align:middle line:84%
+JONATHAN GRUBER: Well,
+it depends on what
+
+00:19:32.040 --> 00:19:32.950 align:middle line:90%
+I've written on the axis.
+
+00:19:32.950 --> 00:19:33.492 align:middle line:90%
+You're right.
+
+00:19:33.492 --> 00:19:34.270 align:middle line:90%
+This is confusing.
+
+00:19:34.270 --> 00:19:35.020 align:middle line:90%
+Pedro, you should make a note.
+
+00:19:35.020 --> 00:19:36.400 align:middle line:84%
+We should probably make
+this clearer next time.
+
+00:19:36.400 --> 00:19:38.010 align:middle line:84%
+We should have called
+this number of rows.
+
+00:19:38.010 --> 00:19:39.580 align:middle line:84%
+Shouldn't have been
+called quantity of roses.
+
+00:19:39.580 --> 00:19:40.455 align:middle line:90%
+That's a great point.
+
+00:19:40.455 --> 00:19:42.850 align:middle line:84%
+We should call this number
+of roses or boxes of roses.
+
+00:19:42.850 --> 00:19:45.290 align:middle line:84%
+But it's per quantity that's
+specified in the model.
+
+00:19:45.290 --> 00:19:47.493 align:middle line:90%
+Great question.
+
+00:19:47.493 --> 00:19:49.910 align:middle line:84%
+The thing is with MIT, you
+cannot get away with sloppiness
+
+00:19:49.910 --> 00:19:50.160 align:middle line:90%
+here.
+
+00:19:50.160 --> 00:19:50.850 align:middle line:90%
+I love it.
+
+00:19:50.850 --> 00:19:53.017 align:middle line:84%
+Harvard, what the hell, you
+write whatever you want.
+
+00:19:53.017 --> 00:19:54.280 align:middle line:90%
+Yeah.
+
+00:19:54.280 --> 00:19:56.280 align:middle line:84%
+AUDIENCE: I find the
+vectors are usually linear.
+
+00:19:56.280 --> 00:19:57.720 align:middle line:90%
+Or are they often nonlinear?
+
+00:19:57.720 --> 00:19:59.053 align:middle line:90%
+JONATHAN GRUBER: Great question.
+
+00:19:59.053 --> 00:20:00.960 align:middle line:84%
+Indeed, this is
+another cheat we'll do,
+
+00:20:00.960 --> 00:20:03.620 align:middle line:84%
+which will often write down
+nonlinear representations
+
+00:20:03.620 --> 00:20:05.900 align:middle line:90%
+but draw them linearly.
+
+00:20:05.900 --> 00:20:07.672 align:middle line:90%
+This is a linear representation.
+
+00:20:07.672 --> 00:20:09.380 align:middle line:84%
+But sometimes we'll
+have nonlinear curves
+
+00:20:09.380 --> 00:20:10.230 align:middle line:90%
+and draw them linearly.
+
+00:20:10.230 --> 00:20:12.300 align:middle line:84%
+When we do think of it
+is a local approximation.
+
+00:20:12.300 --> 00:20:14.330 align:middle line:84%
+Think of the linear piece
+as the local approximation
+
+00:20:14.330 --> 00:20:15.288 align:middle line:90%
+to the larger function.
+
+00:20:15.288 --> 00:20:18.090 align:middle line:90%
+
+
+00:20:18.090 --> 00:20:18.590 align:middle line:90%
+OK.
+
+00:20:18.590 --> 00:20:19.380 align:middle line:90%
+Great questions.
+
+00:20:19.380 --> 00:20:19.950 align:middle line:90%
+I love it.
+
+00:20:19.950 --> 00:20:21.135 align:middle line:90%
+OK.
+
+00:20:21.135 --> 00:20:25.760 align:middle line:84%
+Now this raises-- this model
+raises a very important
+
+00:20:25.760 --> 00:20:28.350 align:middle line:84%
+distinction that we're going
+to focus on this semester.
+
+00:20:28.350 --> 00:20:30.360 align:middle line:84%
+And it's going to trip you up,
+I guarantee, a number of times.
+
+00:20:30.360 --> 00:20:32.943 align:middle line:84%
+So I want you to be very careful
+in thinking about this, which
+
+00:20:32.943 --> 00:20:38.780 align:middle line:84%
+is the distinction between
+positive economics and normative
+
+00:20:38.780 --> 00:20:39.646 align:middle line:90%
+economics.
+
+00:20:39.646 --> 00:20:42.360 align:middle line:90%
+
+
+00:20:42.360 --> 00:20:47.640 align:middle line:84%
+Positive economics is the
+study of the way things are,
+
+00:20:47.640 --> 00:20:50.970 align:middle line:84%
+while normative
+economics is the study
+
+00:20:50.970 --> 00:20:53.950 align:middle line:90%
+of the way things should be.
+
+00:20:53.950 --> 00:20:56.080 align:middle line:84%
+Positive economics,
+study the way things are.
+
+00:20:56.080 --> 00:21:00.100 align:middle line:84%
+Normative economics is the study
+of the way things should be.
+
+00:21:00.100 --> 00:21:02.020 align:middle line:84%
+Now to consider--
+to understand this,
+
+00:21:02.020 --> 00:21:03.900 align:middle line:84%
+let's consider a great
+example of economics
+
+00:21:03.900 --> 00:21:06.870 align:middle line:90%
+at work, which is eBay.
+
+00:21:06.870 --> 00:21:10.990 align:middle line:90%
+When eBay came along--
+
+00:21:10.990 --> 00:21:13.630 align:middle line:84%
+I know it is older than all of
+you, but it's younger than me.
+
+00:21:13.630 --> 00:21:16.320 align:middle line:84%
+When eBay came along,
+economists were very excited
+
+00:21:16.320 --> 00:21:19.020 align:middle line:84%
+because economists
+love auctions.
+
+00:21:19.020 --> 00:21:22.470 align:middle line:84%
+Auctions are, if you will,
+the standard market that used
+
+00:21:22.470 --> 00:21:25.390 align:middle line:84%
+to exist in 15th
+century England.
+
+00:21:25.390 --> 00:21:28.740 align:middle line:84%
+It's literally people
+bidding against each other
+
+00:21:28.740 --> 00:21:32.570 align:middle line:84%
+in a way that reveals who
+wants the good the most.
+
+00:21:32.570 --> 00:21:34.320 align:middle line:84%
+And what's wonderful
+about that, and we'll
+
+00:21:34.320 --> 00:21:35.560 align:middle line:84%
+come back to this
+throughout the semester,
+
+00:21:35.560 --> 00:21:37.210 align:middle line:90%
+is it has two great features.
+
+00:21:37.210 --> 00:21:39.475 align:middle line:84%
+One is it makes sure the
+right amount gets produced,
+
+00:21:39.475 --> 00:21:41.100 align:middle line:84%
+and two is it makes
+sure the people who
+
+00:21:41.100 --> 00:21:42.750 align:middle line:90%
+want it the most get it.
+
+00:21:42.750 --> 00:21:45.390 align:middle line:84%
+One beautiful feature
+of free markets
+
+00:21:45.390 --> 00:21:48.640 align:middle line:84%
+is that they don't just get you
+to the right aggregate quantity,
+
+00:21:48.640 --> 00:21:50.285 align:middle line:84%
+they also get the
+goods in the hands
+
+00:21:50.285 --> 00:21:52.410 align:middle line:84%
+of people who are willing
+to pay the most for them.
+
+00:21:52.410 --> 00:21:54.900 align:middle line:90%
+And that's what eBay did.
+
+00:21:54.900 --> 00:21:57.280 align:middle line:84%
+Now one auction eBay
+got a lot of example--
+
+00:21:57.280 --> 00:21:58.750 align:middle line:84%
+got a lot of
+attention, I'm sorry.
+
+00:21:58.750 --> 00:22:02.640 align:middle line:84%
+Got a lot of attention, which is
+that somebody put their kidney
+
+00:22:02.640 --> 00:22:04.210 align:middle line:90%
+for auction on eBay.
+
+00:22:04.210 --> 00:22:05.320 align:middle line:90%
+They auction their kidney.
+
+00:22:05.320 --> 00:22:07.653 align:middle line:84%
+They said, I'll give you my
+kidney for-- let the bidding
+
+00:22:07.653 --> 00:22:08.680 align:middle line:90%
+start at $25,000.
+
+00:22:08.680 --> 00:22:11.280 align:middle line:84%
+The bidding got up to $5
+million before eBay shut it
+
+00:22:11.280 --> 00:22:15.900 align:middle line:84%
+down and said no auctioning
+human body parts on eBay.
+
+00:22:15.900 --> 00:22:20.160 align:middle line:84%
+Now, I don't why they stopped at
+5 million earlier, but whatever.
+
+00:22:20.160 --> 00:22:22.260 align:middle line:84%
+With this example,
+we can ask both
+
+00:22:22.260 --> 00:22:24.370 align:middle line:84%
+a positive and a
+normative question.
+
+00:22:24.370 --> 00:22:29.130 align:middle line:84%
+The positive question is, why
+did the price get so high?
+
+00:22:29.130 --> 00:22:33.900 align:middle line:84%
+And here, we only need appeal
+to supply demand model.
+
+00:22:33.900 --> 00:22:36.220 align:middle line:84%
+The demand for a kidney is
+going to be pretty high.
+
+00:22:36.220 --> 00:22:37.830 align:middle line:84%
+If you need a kidney
+to live, you're
+
+00:22:37.830 --> 00:22:41.650 align:middle line:84%
+going to pay approximately
+everything you have to get it.
+
+00:22:41.650 --> 00:22:44.390 align:middle line:84%
+The supply of kidneys on the
+free market is pretty low.
+
+00:22:44.390 --> 00:22:46.970 align:middle line:84%
+Like, that was the
+only one I know of.
+
+00:22:46.970 --> 00:22:49.840 align:middle line:84%
+So it's a classic case of with
+a very high demand and a very
+
+00:22:49.840 --> 00:22:52.525 align:middle line:84%
+low supply, you're going
+to get a very high price.
+
+00:22:52.525 --> 00:22:54.400 align:middle line:84%
+And so it's not surprising
+the price went up,
+
+00:22:54.400 --> 00:22:56.025 align:middle line:84%
+and probably would
+have gone up further
+
+00:22:56.025 --> 00:22:58.060 align:middle line:90%
+if eBay hadn't shut it down.
+
+00:22:58.060 --> 00:23:01.480 align:middle line:84%
+But now we come to the
+normative question, which
+
+00:23:01.480 --> 00:23:05.840 align:middle line:84%
+is more interesting
+and harder, which is,
+
+00:23:05.840 --> 00:23:09.203 align:middle line:84%
+should we be allowed to sell
+our bodily organs on eBay?
+
+00:23:09.203 --> 00:23:11.620 align:middle line:84%
+You might think that this is
+a question here in philosophy
+
+00:23:11.620 --> 00:23:15.620 align:middle line:84%
+class, but fundamentally,
+this is an economics question.
+
+00:23:15.620 --> 00:23:18.460 align:middle line:84%
+Many folks die in
+America because we do not
+
+00:23:18.460 --> 00:23:21.710 align:middle line:84%
+have enough organs to help
+those with organ failure.
+
+00:23:21.710 --> 00:23:23.750 align:middle line:84%
+We have a limited
+supply of organs.
+
+00:23:23.750 --> 00:23:27.107 align:middle line:84%
+I hope you all are organ
+donors on your driver licenses.
+
+00:23:27.107 --> 00:23:28.190 align:middle line:90%
+Doesn't cost you anything.
+
+00:23:28.190 --> 00:23:28.990 align:middle line:90%
+You're gone anyway.
+
+00:23:28.990 --> 00:23:31.780 align:middle line:90%
+And it can save a life.
+
+00:23:31.780 --> 00:23:34.340 align:middle line:90%
+But many people don't do that.
+
+00:23:34.340 --> 00:23:36.130 align:middle line:84%
+And even if they
+did, we're just--
+
+00:23:36.130 --> 00:23:39.380 align:middle line:84%
+we have a higher demand
+for organs than we can fit.
+
+00:23:39.380 --> 00:23:44.210 align:middle line:84%
+Now, if someone who
+wants an organ is
+
+00:23:44.210 --> 00:23:48.290 align:middle line:84%
+wealthy and willing to
+pay a lot of money for it,
+
+00:23:48.290 --> 00:23:52.560 align:middle line:84%
+and there's someone else who
+says, look, I got two kidneys.
+
+00:23:52.560 --> 00:23:54.540 align:middle line:84%
+You can function
+just fine with one.
+
+00:23:54.540 --> 00:23:57.060 align:middle line:84%
+The odds you have kidney
+failure is really low.
+
+00:23:57.060 --> 00:23:59.960 align:middle line:84%
+Someone says, look, I
+am in desperate straits.
+
+00:23:59.960 --> 00:24:01.320 align:middle line:90%
+I can't feed my family.
+
+00:24:01.320 --> 00:24:03.560 align:middle line:90%
+I can't house my family.
+
+00:24:03.560 --> 00:24:07.200 align:middle line:84%
+I can sell one kidney,
+still function fine,
+
+00:24:07.200 --> 00:24:09.090 align:middle line:90%
+and change my life forever.
+
+00:24:09.090 --> 00:24:11.160 align:middle line:84%
+Educate my children,
+build a house,
+
+00:24:11.160 --> 00:24:12.660 align:middle line:90%
+do the things I need to do.
+
+00:24:12.660 --> 00:24:14.820 align:middle line:84%
+Why shouldn't we
+let that happen?
+
+00:24:14.820 --> 00:24:18.660 align:middle line:84%
+So standard economics
+would say, great,
+
+00:24:18.660 --> 00:24:20.900 align:middle line:84%
+let them auction
+their body parts.
+
+00:24:20.900 --> 00:24:26.810 align:middle line:84%
+But in fact, there's reasons
+why we don't think many--
+
+00:24:26.810 --> 00:24:29.610 align:middle line:84%
+there's many reasons why that
+may not be a good outcome.
+
+00:24:29.610 --> 00:24:30.540 align:middle line:90%
+What are those?
+
+00:24:30.540 --> 00:24:32.120 align:middle line:84%
+What are reasons
+we might not want
+
+00:24:32.120 --> 00:24:34.850 align:middle line:90%
+to just say, sure, let it rip?
+
+00:24:34.850 --> 00:24:36.140 align:middle line:90%
+What are some reasons?
+
+00:24:36.140 --> 00:24:37.650 align:middle line:90%
+Yeah, go ahead.
+
+00:24:37.650 --> 00:24:39.950 align:middle line:84%
+AUDIENCE: Are you sure
+maybe like a black market
+
+00:24:39.950 --> 00:24:42.482 align:middle line:90%
+is really cool?
+
+00:24:42.482 --> 00:24:44.440 align:middle line:84%
+JONATHAN GRUBER: Yeah,
+so there's fundamentally
+
+00:24:44.440 --> 00:24:46.190 align:middle line:90%
+two kinds of reasons.
+
+00:24:46.190 --> 00:24:49.273 align:middle line:84%
+The first kind is what
+we'll call market failures.
+
+00:24:49.273 --> 00:24:55.240 align:middle line:90%
+
+
+00:24:55.240 --> 00:24:57.010 align:middle line:84%
+Market failures are
+something we're not
+
+00:24:57.010 --> 00:25:00.110 align:middle line:84%
+going to cover for about
+the first 11 lectures.
+
+00:25:00.110 --> 00:25:05.380 align:middle line:84%
+For the first 11 lectures, the
+free market is going to be king.
+
+00:25:05.380 --> 00:25:06.740 align:middle line:90%
+Let me be very clear with you.
+
+00:25:06.740 --> 00:25:09.610 align:middle line:84%
+Economics is fundamentally
+a right-wing science.
+
+00:25:09.610 --> 00:25:11.360 align:middle line:84%
+As will become clear
+through the semester,
+
+00:25:11.360 --> 00:25:12.620 align:middle line:90%
+I'm kind of a left-wing guy.
+
+00:25:12.620 --> 00:25:15.010 align:middle line:84%
+But economics is pretty
+much a right-wing science.
+
+00:25:15.010 --> 00:25:20.420 align:middle line:84%
+In basic economics says,
+the market knows best.
+
+00:25:20.420 --> 00:25:22.780 align:middle line:84%
+And there's only two
+reasons why you should ever
+
+00:25:22.780 --> 00:25:24.550 align:middle line:90%
+interfere with the market.
+
+00:25:24.550 --> 00:25:26.390 align:middle line:84%
+And the first is
+because for some reason,
+
+00:25:26.390 --> 00:25:28.010 align:middle line:84%
+the market's not
+working properly.
+
+00:25:28.010 --> 00:25:31.150 align:middle line:84%
+This is an example
+where it would be fine
+
+00:25:31.150 --> 00:25:35.500 align:middle line:84%
+if everyone knowledgeably
+went into this transaction.
+
+00:25:35.500 --> 00:25:37.840 align:middle line:84%
+But what if it turns out
+this can cause people
+
+00:25:37.840 --> 00:25:41.400 align:middle line:84%
+to force their children
+to give up their kidney
+
+00:25:41.400 --> 00:25:43.600 align:middle line:90%
+or do things against their will?
+
+00:25:43.600 --> 00:25:45.930 align:middle line:90%
+Other criminal activities.
+
+00:25:45.930 --> 00:25:49.410 align:middle line:84%
+What if people don't really
+understand how dangerous it
+
+00:25:49.410 --> 00:25:50.850 align:middle line:90%
+is to give up your kidney?
+
+00:25:50.850 --> 00:25:52.525 align:middle line:84%
+There's 50,000
+Americans every year--
+
+00:25:52.525 --> 00:25:54.900 align:middle line:84%
+there's now currently about
+100,000 Americans living with
+
+00:25:54.900 --> 00:25:57.840 align:middle line:84%
+hepatitis C, which
+causes kidney failure.
+
+00:25:57.840 --> 00:26:00.820 align:middle line:84%
+Hepatitis C can live dormant
+for years before you have it.
+
+00:26:00.820 --> 00:26:03.220 align:middle line:84%
+What if you give up your
+kidney, you find hepatitis C?
+
+00:26:03.220 --> 00:26:04.620 align:middle line:90%
+Then you're dead.
+
+00:26:04.620 --> 00:26:06.745 align:middle line:84%
+So there's lots of reasons
+why I think, well, maybe
+
+00:26:06.745 --> 00:26:08.120 align:middle line:84%
+this market doesn't
+work quite as
+
+00:26:08.120 --> 00:26:09.490 align:middle line:90%
+well as economists say it does.
+
+00:26:09.490 --> 00:26:10.657 align:middle line:90%
+People might be misinformed.
+
+00:26:10.657 --> 00:26:14.740 align:middle line:84%
+People might be-- people
+might be forced to do it.
+
+00:26:14.740 --> 00:26:17.820 align:middle line:84%
+What's interesting is the
+black market is not necessarily
+
+00:26:17.820 --> 00:26:19.200 align:middle line:90%
+one of those reasons.
+
+00:26:19.200 --> 00:26:20.730 align:middle line:90%
+And here's why.
+
+00:26:20.730 --> 00:26:24.160 align:middle line:84%
+Because the black market
+economists say is a market.
+
+00:26:24.160 --> 00:26:27.850 align:middle line:84%
+Let's say eBay doesn't allow
+you to sell your kidneys,
+
+00:26:27.850 --> 00:26:30.130 align:middle line:84%
+so you have to go sell
+it on the black market.
+
+00:26:30.130 --> 00:26:32.520 align:middle line:84%
+Well, if there's no other
+market failures, that's OK.
+
+00:26:32.520 --> 00:26:34.020 align:middle line:84%
+For the same reason
+economists think
+
+00:26:34.020 --> 00:26:35.680 align:middle line:84%
+it would be OK to
+sell your body parts,
+
+00:26:35.680 --> 00:26:36.600 align:middle line:84%
+there's no reason why
+you sell your body
+
+00:26:36.600 --> 00:26:38.475 align:middle line:84%
+parts on a formal market
+and informal market.
+
+00:26:38.475 --> 00:26:40.240 align:middle line:84%
+The only reason
+why it would be bad
+
+00:26:40.240 --> 00:26:42.400 align:middle line:84%
+would be if that
+informal market comes
+
+00:26:42.400 --> 00:26:44.860 align:middle line:84%
+with other unsavory
+features, like forcing people
+
+00:26:44.860 --> 00:26:46.820 align:middle line:84%
+to sell their body parts
+or not being informed.
+
+00:26:46.820 --> 00:26:48.490 align:middle line:90%
+That's what would be bad.
+
+00:26:48.490 --> 00:26:49.250 align:middle line:90%
+OK?
+
+00:26:49.250 --> 00:26:50.710 align:middle line:84%
+What other reasons
+might we care?
+
+00:26:50.710 --> 00:26:53.320 align:middle line:84%
+Might we be worried about
+people selling their kidneys?
+
+00:26:53.320 --> 00:26:55.913 align:middle line:90%
+Yeah, white t-shirt in the back.
+
+00:26:55.913 --> 00:26:58.330 align:middle line:84%
+AUDIENCE: It would mean that
+only really rich people would
+
+00:26:58.330 --> 00:26:59.500 align:middle line:90%
+be able to get them.
+
+00:26:59.500 --> 00:27:01.042 align:middle line:84%
+JONATHAN GRUBER:
+Great answers, guys.
+
+00:27:01.042 --> 00:27:03.460 align:middle line:84%
+The second reason we care
+is what we call equity,
+
+00:27:03.460 --> 00:27:07.030 align:middle line:84%
+or fairness, which is we might
+not think it's fair that rich
+
+00:27:07.030 --> 00:27:09.220 align:middle line:84%
+people get to live and
+get to live longer and buy
+
+00:27:09.220 --> 00:27:11.930 align:middle line:84%
+their organs, and
+poor people don't.
+
+00:27:11.930 --> 00:27:16.180 align:middle line:84%
+We might think this
+is an unfair outcome.
+
+00:27:16.180 --> 00:27:20.080 align:middle line:84%
+Now, this is what's fascinating
+about America, which
+
+00:27:20.080 --> 00:27:22.060 align:middle line:84%
+is even though we
+pride ourselves
+
+00:27:22.060 --> 00:27:23.840 align:middle line:84%
+on being the land of
+the market economy,
+
+00:27:23.840 --> 00:27:27.860 align:middle line:84%
+we also care a lot about
+fairness as a nation.
+
+00:27:27.860 --> 00:27:29.860 align:middle line:84%
+And this is viewed by
+many as being blatantly
+
+00:27:29.860 --> 00:27:32.170 align:middle line:84%
+unfair that the richer you
+are, the more you can just
+
+00:27:32.170 --> 00:27:34.870 align:middle line:90%
+buy body parts off poor people.
+
+00:27:34.870 --> 00:27:37.490 align:middle line:84%
+Now here's what's a little
+bit sad about this class,
+
+00:27:37.490 --> 00:27:40.520 align:middle line:84%
+and sad about the limitation of
+only having the number of weeks
+
+00:27:40.520 --> 00:27:42.970 align:middle line:84%
+we have, which is I'm not
+going to talk nearly as much
+
+00:27:42.970 --> 00:27:44.770 align:middle line:90%
+about equity as I'd like to.
+
+00:27:44.770 --> 00:27:47.750 align:middle line:84%
+Ninety percent of this course
+is going to be about efficiency.
+
+00:27:47.750 --> 00:27:49.760 align:middle line:84%
+It's going to be about,
+does the market work?
+
+00:27:49.760 --> 00:27:53.360 align:middle line:84%
+Does the market deliver the
+right quantity of goods?
+
+00:27:53.360 --> 00:27:54.970 align:middle line:84%
+It's not about equity,
+which is, well,
+
+00:27:54.970 --> 00:27:56.887 align:middle line:84%
+does that right quantity
+end up going-- end up
+
+00:27:56.887 --> 00:27:59.560 align:middle line:84%
+causing huge
+inequality in society?
+
+00:27:59.560 --> 00:28:03.260 align:middle line:84%
+So that is kind of another
+reason why we might care.
+
+00:28:03.260 --> 00:28:05.330 align:middle line:84%
+And we will discuss equity
+later in the semester,
+
+00:28:05.330 --> 00:28:07.630 align:middle line:84%
+but unfortunately
+not until much later.
+
+00:28:07.630 --> 00:28:08.210 align:middle line:90%
+All right.
+
+00:28:08.210 --> 00:28:12.040 align:middle line:84%
+Other questions or
+thoughts about that?
+
+00:28:12.040 --> 00:28:13.000 align:middle line:90%
+OK.
+
+00:28:13.000 --> 00:28:16.630 align:middle line:84%
+Let me finally talk about
+one last thing, which
+
+00:28:16.630 --> 00:28:18.970 align:middle line:84%
+seems like you got to talk
+about in the first lecture
+
+00:28:18.970 --> 00:28:23.170 align:middle line:84%
+of an economics class, which
+is, what about the underlying
+
+00:28:23.170 --> 00:28:24.350 align:middle line:90%
+structure of the economy?
+
+00:28:24.350 --> 00:28:26.290 align:middle line:84%
+How do we think about
+different models
+
+00:28:26.290 --> 00:28:27.770 align:middle line:90%
+of how economies function?
+
+00:28:27.770 --> 00:28:34.510 align:middle line:84%
+And the fundamental conflict
+is between a capitalist model
+
+00:28:34.510 --> 00:28:36.145 align:middle line:90%
+and a command model.
+
+00:28:36.145 --> 00:28:39.650 align:middle line:90%
+
+
+00:28:39.650 --> 00:28:43.160 align:middle line:84%
+The capitalist model in its
+purest form, what's called
+
+00:28:43.160 --> 00:28:47.400 align:middle line:84%
+the laissez-faire,
+or let it be, model
+
+00:28:47.400 --> 00:28:50.990 align:middle line:84%
+is one where individuals
+decide what to produce
+
+00:28:50.990 --> 00:28:53.910 align:middle line:84%
+and consume with
+no interference.
+
+00:28:53.910 --> 00:28:57.020 align:middle line:90%
+It's a purely free market.
+
+00:28:57.020 --> 00:29:01.610 align:middle line:84%
+It's the market that existed
+500 years ago before we had--
+
+00:29:01.610 --> 00:29:03.300 align:middle line:84%
+but the truth is
+it never existed.
+
+00:29:03.300 --> 00:29:04.260 align:middle line:90%
+There's no such thing.
+
+00:29:04.260 --> 00:29:06.807 align:middle line:84%
+We will do a lot of teaching
+by extremes in this course.
+
+00:29:06.807 --> 00:29:07.890 align:middle line:90%
+We'll talk about extremes.
+
+00:29:07.890 --> 00:29:10.100 align:middle line:84%
+It's a great learning
+device, but there's never
+
+00:29:10.100 --> 00:29:12.540 align:middle line:84%
+been such thing as a purely
+capitalistic economy.
+
+00:29:12.540 --> 00:29:17.600 align:middle line:84%
+Most economies, like the US, are
+market-driven, but government
+
+00:29:17.600 --> 00:29:19.290 align:middle line:90%
+and socially constrained.
+
+00:29:19.290 --> 00:29:20.310 align:middle line:90%
+What does that mean?
+
+00:29:20.310 --> 00:29:24.630 align:middle line:84%
+That means yes, we let GM
+decide how many cars to produce,
+
+00:29:24.630 --> 00:29:27.800 align:middle line:84%
+but we have standards on what
+emissions those cars can have
+
+00:29:27.800 --> 00:29:29.610 align:middle line:90%
+and how safe they have to be.
+
+00:29:29.610 --> 00:29:31.520 align:middle line:84%
+In a purely
+capitalist economy, GM
+
+00:29:31.520 --> 00:29:33.870 align:middle line:84%
+could produce the most
+dangerous cars they wanted.
+
+00:29:33.870 --> 00:29:34.700 align:middle line:90%
+No one would care.
+
+00:29:34.700 --> 00:29:37.180 align:middle line:84%
+And they could be smog
+laden and no one would care.
+
+00:29:37.180 --> 00:29:39.100 align:middle line:84%
+Obviously, we don't
+have that in America.
+
+00:29:39.100 --> 00:29:40.180 align:middle line:90%
+We have regulations.
+
+00:29:40.180 --> 00:29:41.800 align:middle line:90%
+We have taxes on gas.
+
+00:29:41.800 --> 00:29:43.860 align:middle line:84%
+We have rules on
+what you can learn
+
+00:29:43.860 --> 00:29:45.570 align:middle line:84%
+and where you can
+learn it, et cetera.
+
+00:29:45.570 --> 00:29:50.170 align:middle line:84%
+So we have what we call a
+constrained capitalist economy,
+
+00:29:50.170 --> 00:29:52.410 align:middle line:84%
+where fundamentally the
+decisions on what to produce
+
+00:29:52.410 --> 00:29:54.202 align:middle line:84%
+and what to consume
+are made by individuals
+
+00:29:54.202 --> 00:29:57.060 align:middle line:84%
+within a set of rules
+set up by the government
+
+00:29:57.060 --> 00:30:00.630 align:middle line:84%
+and some also set
+up by social norms.
+
+00:30:00.630 --> 00:30:01.510 align:middle line:90%
+OK?
+
+00:30:01.510 --> 00:30:05.890 align:middle line:84%
+Now the opposite extreme is
+what we call a command economy.
+
+00:30:05.890 --> 00:30:07.920 align:middle line:84%
+And we actually had
+almost the closest model
+
+00:30:07.920 --> 00:30:09.630 align:middle line:84%
+that could exist
+to this, which was
+
+00:30:09.630 --> 00:30:11.610 align:middle line:90%
+the Soviet Union of my youth.
+
+00:30:11.610 --> 00:30:13.080 align:middle line:84%
+The Soviet Union
+of my youth, it's
+
+00:30:13.080 --> 00:30:14.410 align:middle line:84%
+typically associated
+with communism,
+
+00:30:14.410 --> 00:30:15.330 align:middle line:90%
+although it doesn't have to be.
+
+00:30:15.330 --> 00:30:17.800 align:middle line:84%
+Command economies don't have to
+be associated with communism.
+
+00:30:17.800 --> 00:30:19.717 align:middle line:84%
+Germany and World War
+II was a command economy
+
+00:30:19.717 --> 00:30:21.345 align:middle line:90%
+in the service of fascism.
+
+00:30:21.345 --> 00:30:23.220 align:middle line:84%
+But it's typically
+associated with communism,
+
+00:30:23.220 --> 00:30:24.670 align:middle line:84%
+is what we call a
+command economy.
+
+00:30:24.670 --> 00:30:29.280 align:middle line:84%
+In that extreme, the government
+makes all production allocation
+
+00:30:29.280 --> 00:30:30.280 align:middle line:90%
+decisions.
+
+00:30:30.280 --> 00:30:32.440 align:middle line:84%
+People don't decide
+what they get.
+
+00:30:32.440 --> 00:30:34.340 align:middle line:84%
+The government
+decides what they get.
+
+00:30:34.340 --> 00:30:35.640 align:middle line:90%
+So it's the other extreme.
+
+00:30:35.640 --> 00:30:37.670 align:middle line:90%
+There's no free transactions.
+
+00:30:37.670 --> 00:30:40.520 align:middle line:84%
+It's the government making
+all the rules, not just about
+
+00:30:40.520 --> 00:30:44.030 align:middle line:84%
+how much should be produced,
+but who gets what's produced.
+
+00:30:44.030 --> 00:30:46.010 align:middle line:84%
+So in the free
+market, the market
+
+00:30:46.010 --> 00:30:48.600 align:middle line:84%
+substitutes that of government--
+you guys have bowled.
+
+00:30:48.600 --> 00:30:50.150 align:middle line:84%
+There's the bumpers you can put
+up when you were a little kid
+
+00:30:50.150 --> 00:30:52.440 align:middle line:84%
+and you bowl and they keep
+the ball on that bowling lane.
+
+00:30:52.440 --> 00:30:54.530 align:middle line:84%
+So think of the government
+in a capitalist economy
+
+00:30:54.530 --> 00:30:59.340 align:middle line:84%
+is those guides on the side that
+help keep the ball on the lane.
+
+00:30:59.340 --> 00:31:01.160 align:middle line:84%
+But you get to throw
+the ball and decide
+
+00:31:01.160 --> 00:31:02.850 align:middle line:84%
+where you're going to-- which
+pin you're going to go for.
+
+00:31:02.850 --> 00:31:04.580 align:middle line:84%
+And in command economy,
+they literally--
+
+00:31:04.580 --> 00:31:07.710 align:middle line:84%
+they tell you go to the end of
+the lane and knock down pin 7.
+
+00:31:07.710 --> 00:31:08.930 align:middle line:90%
+OK?
+
+00:31:08.930 --> 00:31:11.720 align:middle line:90%
+It's a very different model.
+
+00:31:11.720 --> 00:31:17.360 align:middle line:84%
+Now in theory, the argument
+for the command model
+
+00:31:17.360 --> 00:31:20.540 align:middle line:84%
+is that it can ensure
+that the right goods get
+
+00:31:20.540 --> 00:31:24.090 align:middle line:84%
+produced and distributed
+as fairly as possible.
+
+00:31:24.090 --> 00:31:25.350 align:middle line:90%
+The theory is quite simple.
+
+00:31:25.350 --> 00:31:26.790 align:middle line:90%
+It goes back to Karl Marx.
+
+00:31:26.790 --> 00:31:29.000 align:middle line:84%
+The theory makes a
+lot of sense, which
+
+00:31:29.000 --> 00:31:31.730 align:middle line:84%
+is, look, the government's
+job is to make sure society
+
+00:31:31.730 --> 00:31:33.510 align:middle line:90%
+is as well off as possible.
+
+00:31:33.510 --> 00:31:35.630 align:middle line:84%
+It does that by making
+sure the right things
+
+00:31:35.630 --> 00:31:38.822 align:middle line:84%
+get produced and get
+to the right people.
+
+00:31:38.822 --> 00:31:40.530 align:middle line:84%
+And we can't trust
+the market to do that.
+
+00:31:40.530 --> 00:31:42.440 align:middle line:90%
+Only the government can do that.
+
+00:31:42.440 --> 00:31:43.140 align:middle line:90%
+OK?
+
+00:31:43.140 --> 00:31:45.090 align:middle line:84%
+This is a great
+argument in theory.
+
+00:31:45.090 --> 00:31:46.980 align:middle line:90%
+In practice, it doesn't work.
+
+00:31:46.980 --> 00:31:50.000 align:middle line:84%
+And it doesn't work
+for two reasons.
+
+00:31:50.000 --> 00:31:52.520 align:middle line:84%
+First of all, it's
+just too damn hard
+
+00:31:52.520 --> 00:31:55.348 align:middle line:90%
+to make all those decisions.
+
+00:31:55.348 --> 00:31:57.890 align:middle line:84%
+Any government, no matter how
+large and how benevolent cannot
+
+00:31:57.890 --> 00:32:01.012 align:middle line:84%
+make the enormous, massive
+quantity of billions
+
+00:32:01.012 --> 00:32:02.970 align:middle line:84%
+and billions of decisions
+that need to be made.
+
+00:32:02.970 --> 00:32:04.430 align:middle line:84%
+Think about every
+good we consume
+
+00:32:04.430 --> 00:32:07.590 align:middle line:84%
+in America, a government
+deciding how much of it to make,
+
+00:32:07.590 --> 00:32:09.260 align:middle line:90%
+and literally who gets it.
+
+00:32:09.260 --> 00:32:10.400 align:middle line:90%
+It's overwhelming.
+
+00:32:10.400 --> 00:32:11.400 align:middle line:90%
+Governments can't do it.
+
+00:32:11.400 --> 00:32:12.750 align:middle line:84%
+So that led to things
+like in East Germany.
+
+00:32:12.750 --> 00:32:14.125 align:middle line:84%
+I was in East
+Germany a year ago,
+
+00:32:14.125 --> 00:32:16.170 align:middle line:84%
+and I went to the
+Museum of East Germany.
+
+00:32:16.170 --> 00:32:21.170 align:middle line:84%
+And they talk about how back in
+communist days in East Germany,
+
+00:32:21.170 --> 00:32:23.420 align:middle line:84%
+no one had cars, but
+they had so much bread,
+
+00:32:23.420 --> 00:32:25.620 align:middle line:84%
+they would feed bread
+to their pigs for food.
+
+00:32:25.620 --> 00:32:28.220 align:middle line:84%
+Because the government screwed
+up and decided to make--
+
+00:32:28.220 --> 00:32:31.820 align:middle line:84%
+commanded too much
+bread and too few cars.
+
+00:32:31.820 --> 00:32:32.545 align:middle line:90%
+That's natural.
+
+00:32:32.545 --> 00:32:33.420 align:middle line:90%
+It's going to happen.
+
+00:32:33.420 --> 00:32:35.700 align:middle line:90%
+It's just too hard.
+
+00:32:35.700 --> 00:32:38.840 align:middle line:84%
+The second problem
+is that human nature
+
+00:32:38.840 --> 00:32:41.630 align:middle line:84%
+being what it is, a
+command economy inevitably
+
+00:32:41.630 --> 00:32:43.520 align:middle line:90%
+leads to massive corruption.
+
+00:32:43.520 --> 00:32:45.227 align:middle line:84%
+Because when a
+handful of people are
+
+00:32:45.227 --> 00:32:47.060 align:middle line:84%
+in charge of deciding
+everything, of course,
+
+00:32:47.060 --> 00:32:50.168 align:middle line:84%
+they're going to make
+their lives the best first.
+
+00:32:50.168 --> 00:32:51.710 align:middle line:84%
+I'm not saying
+there's not corruption
+
+00:32:51.710 --> 00:32:53.360 align:middle line:84%
+in capitalist
+economies, but it's
+
+00:32:53.360 --> 00:32:55.675 align:middle line:90%
+inherent in a command economy.
+
+00:32:55.675 --> 00:32:57.800 align:middle line:84%
+It's inherent because you're
+giving a set of people
+
+00:32:57.800 --> 00:32:59.492 align:middle line:84%
+the power to decide
+who gets what.
+
+00:32:59.492 --> 00:33:00.950 align:middle line:84%
+And it's inevitably
+in human nature
+
+00:33:00.950 --> 00:33:03.950 align:middle line:84%
+to still decide to give
+themselves the most in first.
+
+00:33:03.950 --> 00:33:07.740 align:middle line:84%
+So that is why, really, why
+the Soviet Union collapsed.
+
+00:33:07.740 --> 00:33:11.748 align:middle line:84%
+Because the command economy
+simply couldn't get it done.
+
+00:33:11.748 --> 00:33:13.790 align:middle line:84%
+And let's be clear, it
+did not appear inevitable.
+
+00:33:13.790 --> 00:33:18.342 align:middle line:84%
+In the 1950s, there was
+huge envy in the US of what
+
+00:33:18.342 --> 00:33:19.800 align:middle line:84%
+the Soviet Union
+was accomplishing.
+
+00:33:19.800 --> 00:33:21.650 align:middle line:84%
+They came out of
+a devastating war
+
+00:33:21.650 --> 00:33:23.300 align:middle line:84%
+and built a
+manufacturing base that
+
+00:33:23.300 --> 00:33:24.883 align:middle line:84%
+was the envy of the
+entire world, even
+
+00:33:24.883 --> 00:33:26.820 align:middle line:90%
+in the US, almost overnight.
+
+00:33:26.820 --> 00:33:28.290 align:middle line:90%
+It was incredible.
+
+00:33:28.290 --> 00:33:30.962 align:middle line:84%
+And a lot of people questioned
+whether that might after all,
+
+00:33:30.962 --> 00:33:31.920 align:middle line:90%
+not be the right model.
+
+00:33:31.920 --> 00:33:33.712 align:middle line:84%
+It's just it turns out
+over about 30 years,
+
+00:33:33.712 --> 00:33:36.530 align:middle line:84%
+it fell apart because it
+just wasn't sustainable.
+
+00:33:36.530 --> 00:33:41.040 align:middle line:84%
+Now the alternative, of
+course, is the US economy.
+
+00:33:41.040 --> 00:33:43.430 align:middle line:84%
+The capital economy, which
+operates by what the famous--
+
+00:33:43.430 --> 00:33:47.120 align:middle line:84%
+the father of economics, Adam
+Smith, calls the invisible hand.
+
+00:33:47.120 --> 00:33:48.895 align:middle line:84%
+The notion the
+invisible hand is you
+
+00:33:48.895 --> 00:33:51.020 align:middle line:84%
+don't need a government to
+make all these decisions
+
+00:33:51.020 --> 00:33:52.650 align:middle line:84%
+because the market
+makes it for you.
+
+00:33:52.650 --> 00:33:55.120 align:middle line:84%
+The invisible hand
+of the market decides
+
+00:33:55.120 --> 00:33:57.120 align:middle line:84%
+how much you get produced
+and who should get it.
+
+00:33:57.120 --> 00:33:59.328 align:middle line:84%
+Not through any one person
+making decisions, but just
+
+00:33:59.328 --> 00:34:01.160 align:middle line:84%
+through people coming
+together in a market
+
+00:34:01.160 --> 00:34:02.820 align:middle line:84%
+and working together to
+make those decisions.
+
+00:34:02.820 --> 00:34:04.903 align:middle line:84%
+And that's what we'll teach
+you this semester, how
+
+00:34:04.903 --> 00:34:07.730 align:middle line:84%
+the market works, and how
+that invisible hand can
+
+00:34:07.730 --> 00:34:09.304 align:middle line:84%
+lead through the
+magic of the market
+
+00:34:09.304 --> 00:34:11.179 align:middle line:84%
+to the right goods being
+produced and getting
+
+00:34:11.179 --> 00:34:13.800 align:middle line:84%
+in the hands of
+the right people.
+
+00:34:13.800 --> 00:34:15.300 align:middle line:90%
+So that's a huge advantage.
+
+00:34:15.300 --> 00:34:16.139 align:middle line:90%
+And it's worked.
+
+00:34:16.139 --> 00:34:17.931 align:middle line:84%
+America is the richest
+nation in the world.
+
+00:34:17.931 --> 00:34:23.360 align:middle line:84%
+We've grown rapidly
+for centuries now.
+
+00:34:23.360 --> 00:34:25.380 align:middle line:90%
+And we're very successful.
+
+00:34:25.380 --> 00:34:30.080 align:middle line:84%
+On the other hand, it leads
+to tremendous inequality,
+
+00:34:30.080 --> 00:34:32.449 align:middle line:84%
+because the way-- the right
+person to have the good
+
+00:34:32.449 --> 00:34:34.520 align:middle line:84%
+is the person who can
+pay the most for it.
+
+00:34:34.520 --> 00:34:35.133 align:middle line:90%
+Right?
+
+00:34:35.133 --> 00:34:36.800 align:middle line:84%
+In the command economy,
+the right person
+
+00:34:36.800 --> 00:34:41.659 align:middle line:84%
+has the good, corruption aside,
+is who needs it the most.
+
+00:34:41.659 --> 00:34:42.960 align:middle line:90%
+We take our kidney example.
+
+00:34:42.960 --> 00:34:44.030 align:middle line:84%
+The command economy
+would say, well,
+
+00:34:44.030 --> 00:34:46.050 align:middle line:84%
+let's find the person closest to
+death and give them the kidney.
+
+00:34:46.050 --> 00:34:47.360 align:middle line:84%
+The capitalist economy
+say, let's find
+
+00:34:47.360 --> 00:34:49.818 align:middle line:84%
+the person willing to pay the
+most to give them the kidney.
+
+00:34:49.818 --> 00:34:50.989 align:middle line:90%
+Well, that's unfair.
+
+00:34:50.989 --> 00:34:54.600 align:middle line:84%
+And that is an inevitable
+outcome of a capitalist economy.
+
+00:34:54.600 --> 00:34:58.820 align:middle line:84%
+America is the most unequal
+major nation in the world.
+
+00:34:58.820 --> 00:35:01.610 align:middle line:84%
+Our inequality dwarfs what
+we see in other countries
+
+00:35:01.610 --> 00:35:02.610 align:middle line:90%
+around the world.
+
+00:35:02.610 --> 00:35:08.460 align:middle line:84%
+The top 1% of Americans control
+25% of all the income in the US,
+
+00:35:08.460 --> 00:35:11.750 align:middle line:84%
+which is at least 5% higher
+than any other major nation
+
+00:35:11.750 --> 00:35:13.440 align:middle line:90%
+in the world.
+
+00:35:13.440 --> 00:35:17.105 align:middle line:84%
+So we have large inequality
+because basically it's
+
+00:35:17.105 --> 00:35:19.730 align:middle line:84%
+inevitable in a market that will
+happen because people who want
+
+00:35:19.730 --> 00:35:22.810 align:middle line:90%
+to pay the most get the stuff.
+
+00:35:22.810 --> 00:35:25.670 align:middle line:90%
+So that gives you the trade-off.
+
+00:35:25.670 --> 00:35:30.430 align:middle line:84%
+The consensus, I would say
+among virtually every economist
+
+00:35:30.430 --> 00:35:34.570 align:middle line:84%
+is that a command economy
+is not the way to go.
+
+00:35:34.570 --> 00:35:38.020 align:middle line:84%
+The debate is within
+the capitalist model,
+
+00:35:38.020 --> 00:35:41.050 align:middle line:84%
+how far the government
+should intervene.
+
+00:35:41.050 --> 00:35:43.160 align:middle line:84%
+If you look at
+countries like Europe,
+
+00:35:43.160 --> 00:35:45.080 align:middle line:84%
+they have a much more
+interventionist economy.
+
+00:35:45.080 --> 00:35:45.910 align:middle line:84%
+You'll often hear
+Europe countries
+
+00:35:45.910 --> 00:35:47.150 align:middle line:90%
+being called socialist.
+
+00:35:47.150 --> 00:35:48.440 align:middle line:90%
+They're not socialist.
+
+00:35:48.440 --> 00:35:52.400 align:middle line:84%
+Socialist means the government
+controls the industry.
+
+00:35:52.400 --> 00:35:54.050 align:middle line:84%
+Socialist would
+be they're still--
+
+00:35:54.050 --> 00:35:55.580 align:middle line:84%
+consumers will
+decide what to buy
+
+00:35:55.580 --> 00:35:57.580 align:middle line:84%
+but the government
+produces everything.
+
+00:35:57.580 --> 00:35:59.060 align:middle line:90%
+The government runs the banks.
+
+00:35:59.060 --> 00:35:59.960 align:middle line:84%
+The government
+runs the airplanes.
+
+00:35:59.960 --> 00:36:01.270 align:middle line:84%
+The government decides
+how much steel to produce.
+
+00:36:01.270 --> 00:36:01.937 align:middle line:90%
+The government--
+
+00:36:01.937 --> 00:36:03.730 align:middle line:84%
+So in some sense, the
+socialist is halfway
+
+00:36:03.730 --> 00:36:05.780 align:middle line:84%
+between capitalist
+and command economy,
+
+00:36:05.780 --> 00:36:07.600 align:middle line:84%
+where the government
+does the production
+
+00:36:07.600 --> 00:36:10.660 align:middle line:84%
+but market forces
+decide the allocation.
+
+00:36:10.660 --> 00:36:14.332 align:middle line:84%
+That's not true in any other
+major country in the world.
+
+00:36:14.332 --> 00:36:17.740 align:middle line:84%
+These countries are all
+different levels of constrained
+
+00:36:17.740 --> 00:36:18.800 align:middle line:90%
+capitalist economies.
+
+00:36:18.800 --> 00:36:22.320 align:middle line:84%
+They're all different width
+of those bowling alleys.
+
+00:36:22.320 --> 00:36:23.960 align:middle line:84%
+In Europe and many
+European nations,
+
+00:36:23.960 --> 00:36:26.168 align:middle line:84%
+they have much more constrained
+capitalist economies.
+
+00:36:26.168 --> 00:36:28.520 align:middle line:84%
+Much higher taxes, much more
+government intervention.
+
+00:36:28.520 --> 00:36:30.480 align:middle line:90%
+Also, much more equal.
+
+00:36:30.480 --> 00:36:32.430 align:middle line:84%
+And we'll be talking
+about this semester
+
+00:36:32.430 --> 00:36:34.180 align:middle line:84%
+and what I focus on
+much more in my course
+
+00:36:34.180 --> 00:36:39.330 align:middle line:84%
+1441 is how do we think about
+those trade-offs between a freer
+
+00:36:39.330 --> 00:36:41.520 align:middle line:84%
+economy, which is
+larger but leads
+
+00:36:41.520 --> 00:36:44.370 align:middle line:84%
+to more inequality in the
+US, and a less free economy
+
+00:36:44.370 --> 00:36:47.048 align:middle line:90%
+with less inequality.
+
+00:36:47.048 --> 00:36:48.840 align:middle line:84%
+So to guide you to
+where we're going to go,
+
+00:36:48.840 --> 00:36:51.150 align:middle line:84%
+I'm really big on making sure
+you have a big picture of where
+
+00:36:51.150 --> 00:36:52.030 align:middle line:90%
+we are in this class.
+
+00:36:52.030 --> 00:36:53.822 align:middle line:84%
+And once again, if
+you're confused not just
+
+00:36:53.822 --> 00:36:56.650 align:middle line:84%
+about the little picture but
+the big picture, let's talk.
+
+00:36:56.650 --> 00:36:58.480 align:middle line:84%
+I do urge people
+to come talk to me.
+
+00:36:58.480 --> 00:37:01.063 align:middle line:84%
+I generally my rule is if it's
+like a question about a problem
+
+00:37:01.063 --> 00:37:02.310 align:middle line:90%
+set, go see the TAs.
+
+00:37:02.310 --> 00:37:04.560 align:middle line:84%
+If it's a question about, I
+don't understand a concept
+
+00:37:04.560 --> 00:37:06.727 align:middle line:84%
+or I want to talk about
+economics in general or life
+
+00:37:06.727 --> 00:37:09.810 align:middle line:84%
+in general, or music or
+whatever, then come see me.
+
+00:37:09.810 --> 00:37:12.347 align:middle line:84%
+And I really do urge you
+folks to come see me.
+
+00:37:12.347 --> 00:37:14.680 align:middle line:84%
+Now that I'm chairman, I have
+to be around all the time.
+
+00:37:14.680 --> 00:37:15.888 align:middle line:90%
+So I'm around plenty of time.
+
+00:37:15.888 --> 00:37:17.910 align:middle line:84%
+Please just make an
+appointment and come see me.
+
+00:37:17.910 --> 00:37:19.493 align:middle line:84%
+So where are we going
+to go from here?
+
+00:37:19.493 --> 00:37:22.077 align:middle line:84%
+What we're going to do, like I
+said, is the next few lectures,
+
+00:37:22.077 --> 00:37:24.720 align:middle line:84%
+we're going to map out
+what makes a demand curve.
+
+00:37:24.720 --> 00:37:27.370 align:middle line:84%
+Then we're going to map out
+what makes the supply curve.
+
+00:37:27.370 --> 00:37:29.660 align:middle line:84%
+Then we're going to put them
+together and talk about--
+
+00:37:29.660 --> 00:37:32.640 align:middle line:84%
+basically, in some sense,
+come back to where we started.
+
+00:37:32.640 --> 00:37:35.450 align:middle line:84%
+But now with an understanding
+of what demand and supply mean
+
+00:37:35.450 --> 00:37:37.500 align:middle line:84%
+and why the equilibrium
+makes sense.
+
+00:37:37.500 --> 00:37:38.472 align:middle line:90%
+We'll then talk about--
+
+00:37:38.472 --> 00:37:40.430 align:middle line:84%
+we'll then turn to
+normative economics and talk
+
+00:37:40.430 --> 00:37:44.210 align:middle line:84%
+about why the market equilibrium
+is really the best outcome.
+
+00:37:44.210 --> 00:37:47.030 align:middle line:84%
+We're then going to
+start to talk about where
+
+00:37:47.030 --> 00:37:49.910 align:middle line:84%
+the standard-- so we'll spend
+about the first, I would say,
+
+00:37:49.910 --> 00:37:53.490 align:middle line:84%
+half of the class on the
+standard economic model.
+
+00:37:53.490 --> 00:37:55.370 align:middle line:84%
+The second half
+of the class will
+
+00:37:55.370 --> 00:37:57.900 align:middle line:84%
+be focused on where the
+standard model breaks down.
+
+00:37:57.900 --> 00:38:01.020 align:middle line:84%
+What happens when there's
+monopolies, like Google,
+
+00:38:01.020 --> 00:38:03.090 align:middle line:84%
+effectively a monopoly
+on search engines.
+
+00:38:03.090 --> 00:38:06.750 align:middle line:84%
+What happens when we want to
+trade with other countries?
+
+00:38:06.750 --> 00:38:09.200 align:middle line:84%
+What happens when we have
+to decide how much to save
+
+00:38:09.200 --> 00:38:10.500 align:middle line:90%
+and how hard to work?
+
+00:38:10.500 --> 00:38:13.520 align:middle line:84%
+What happens when we have
+to decide where to invest
+
+00:38:13.520 --> 00:38:15.470 align:middle line:84%
+and what to do about
+global warming?
+
+00:38:15.470 --> 00:38:16.850 align:middle line:84%
+These are all the
+questions we'll
+
+00:38:16.850 --> 00:38:18.740 align:middle line:84%
+tackle in the second
+half of the class.
+
+00:38:18.740 --> 00:38:19.447 align:middle line:90%
+OK.
+
+00:38:19.447 --> 00:38:21.530 align:middle line:84%
+So let me stop there and
+I hope I'll be seeing you
+
+00:38:21.530 --> 00:38:23.040 align:middle line:90%
+all every Monday and Wednesday.
+
+00:38:23.040 --> 00:38:24.760 align:middle line:90%
+Thank you.
+
+00:38:24.760 --> 00:38:29.000 align:middle line:90%

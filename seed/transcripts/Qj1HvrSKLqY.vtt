@@ -1,0 +1,4109 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.996 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.996 --> 00:00:03.493 align:middle line:90%
+[RUSTLING]
+
+00:00:03.493 --> 00:00:04.990 align:middle line:90%
+[CLICKING]
+
+00:00:04.990 --> 00:00:10.280 align:middle line:90%
+
+
+00:00:10.280 --> 00:00:13.880 align:middle line:84%
+JONATHAN GRUBER: OK, so we are
+going to dive in today and talk
+
+00:00:13.880 --> 00:00:17.040 align:middle line:84%
+about where demand
+curves come from.
+
+00:00:17.040 --> 00:00:19.430 align:middle line:84%
+The motivation for the
+last couple of lectures
+
+00:00:19.430 --> 00:00:22.920 align:middle line:84%
+was that we showed you a demand
+curve and a supply curve,
+
+00:00:22.920 --> 00:00:25.730 align:middle line:84%
+and I promised I'd tell you
+what the basis for those demand
+
+00:00:25.730 --> 00:00:26.880 align:middle line:90%
+supply curves are.
+
+00:00:26.880 --> 00:00:29.642 align:middle line:84%
+The last two lectures we
+started building that basis.
+
+00:00:29.642 --> 00:00:31.850 align:middle line:84%
+And today we'll show you
+where demand curves actually
+
+00:00:31.850 --> 00:00:32.400 align:middle line:90%
+come from.
+
+00:00:32.400 --> 00:00:33.870 align:middle line:90%
+So let's actually derive--
+
+00:00:33.870 --> 00:00:36.710 align:middle line:84%
+let's start by actually
+deriving a demand curve.
+
+00:00:36.710 --> 00:00:37.790 align:middle line:90%
+OK.
+
+00:00:37.790 --> 00:00:45.230 align:middle line:90%
+So deriving a demand curve.
+
+00:00:45.230 --> 00:00:46.260 align:middle line:90%
+OK.
+
+00:00:46.260 --> 00:00:51.590 align:middle line:84%
+So basically, demand curve, as
+we said in the first lecture,
+
+00:00:51.590 --> 00:00:55.400 align:middle line:84%
+is the relationship between
+from the price charged
+
+00:00:55.400 --> 00:01:00.230 align:middle line:84%
+for a good and the consumer's
+desired quantity of the good.
+
+00:01:00.230 --> 00:01:02.110 align:middle line:84%
+So what we'll do is
+return to the example
+
+00:01:02.110 --> 00:01:04.879 align:middle line:84%
+before and show you
+where that comes from.
+
+00:01:04.879 --> 00:01:06.350 align:middle line:90%
+So remember the example before.
+
+00:01:06.350 --> 00:01:08.470 align:middle line:84%
+Remember, the utility
+function, which
+
+00:01:08.470 --> 00:01:13.720 align:middle line:84%
+was the square root of s
+times c, slices times cookies.
+
+00:01:13.720 --> 00:01:15.910 align:middle line:84%
+We had a budget
+constraint, which
+
+00:01:15.910 --> 00:01:19.120 align:middle line:84%
+was y is equal to the
+price of slices times
+
+00:01:19.120 --> 00:01:21.490 align:middle line:84%
+the number of slices,
+plus the price of cookies
+
+00:01:21.490 --> 00:01:23.060 align:middle line:90%
+times the number of cookies.
+
+00:01:23.060 --> 00:01:27.850 align:middle line:84%
+And we assumed to start that
+y was 24, the price of slices
+
+00:01:27.850 --> 00:01:31.995 align:middle line:84%
+was 4, and the price
+of cookies was 2.
+
+00:01:31.995 --> 00:01:34.828 align:middle line:90%
+
+
+00:01:34.828 --> 00:01:37.100 align:middle line:84%
+So how do we derive
+a demand curve?
+
+00:01:37.100 --> 00:01:44.380 align:middle line:84%
+Step 1 is we solve for
+optimal consumption.
+
+00:01:44.380 --> 00:01:49.630 align:middle line:90%
+Solve for s star c star.
+
+00:01:49.630 --> 00:01:52.160 align:middle line:84%
+Solve for the optimal
+consumption pair.
+
+00:01:52.160 --> 00:01:53.300 align:middle line:90%
+How do we do that?
+
+00:01:53.300 --> 00:01:57.100 align:middle line:84%
+Well, as we said last time,
+constrained optimization
+
+00:01:57.100 --> 00:02:00.470 align:middle line:84%
+or the point where you can--
+the highest indifference curve
+
+00:02:00.470 --> 00:02:03.020 align:middle line:84%
+you can reach given your
+budget constraint leads
+
+00:02:03.020 --> 00:02:09.740 align:middle line:90%
+you to set MRS equal to MRT.
+
+00:02:09.740 --> 00:02:11.370 align:middle line:90%
+That's the tangency condition.
+
+00:02:11.370 --> 00:02:13.770 align:middle line:84%
+That's the point where you're
+as well off as possible.
+
+00:02:13.770 --> 00:02:15.690 align:middle line:84%
+Remember, it's marginal
+thinking in economics.
+
+00:02:15.690 --> 00:02:16.860 align:middle line:90%
+It's the next unit.
+
+00:02:16.860 --> 00:02:19.490 align:middle line:84%
+You want to consume
+pizza and cookies
+
+00:02:19.490 --> 00:02:23.420 align:middle line:84%
+until the next unit makes
+you as happy as the price
+
+00:02:23.420 --> 00:02:24.540 align:middle line:90%
+the market charges.
+
+00:02:24.540 --> 00:02:25.740 align:middle line:90%
+How happy does it make you?
+
+00:02:25.740 --> 00:02:27.740 align:middle line:84%
+Well, that's your marginal
+rate of substitution.
+
+00:02:27.740 --> 00:02:29.420 align:middle line:90%
+That's minus s over c.
+
+00:02:29.420 --> 00:02:31.260 align:middle line:90%
+What does the market charge?
+
+00:02:31.260 --> 00:02:36.860 align:middle line:84%
+Well, that's minus the price
+ratio, which is minus 1/2.
+
+00:02:36.860 --> 00:02:38.006 align:middle line:90%
+OK?
+
+00:02:38.006 --> 00:02:42.080 align:middle line:84%
+So basically, we
+derived that last time.
+
+00:02:42.080 --> 00:02:44.220 align:middle line:84%
+Yes, we derived
+that two times ago.
+
+00:02:44.220 --> 00:02:47.630 align:middle line:84%
+That is the constrained
+optimization.
+
+00:02:47.630 --> 00:02:51.848 align:middle line:90%
+Now we then-- so last time.
+
+00:02:51.848 --> 00:02:53.390 align:middle line:84%
+But we go to the
+next step now, which
+
+00:02:53.390 --> 00:02:55.730 align:middle line:84%
+is we say, well, what does
+that imply for optimal slices
+
+00:02:55.730 --> 00:02:56.940 align:middle line:90%
+and cookies?
+
+00:02:56.940 --> 00:02:59.660 align:middle line:84%
+Well, we just plugged that
+into the budget constraint.
+
+00:02:59.660 --> 00:03:03.920 align:middle line:84%
+We have this equation, which is
+one equation in two unknowns.
+
+00:03:03.920 --> 00:03:10.330 align:middle line:84%
+We also have this equation,
+which is that 24 equals 4s plus
+
+00:03:10.330 --> 00:03:11.950 align:middle line:90%
+2c.
+
+00:03:11.950 --> 00:03:14.700 align:middle line:84%
+So now we have two
+equations and two unknowns.
+
+00:03:14.700 --> 00:03:15.200 align:middle line:90%
+OK.
+
+00:03:15.200 --> 00:03:16.690 align:middle line:90%
+We know how to do that.
+
+00:03:16.690 --> 00:03:17.660 align:middle line:90%
+OK.
+
+00:03:17.660 --> 00:03:23.980 align:middle line:84%
+And we solve that, we get
+that c star equals 6, and s
+
+00:03:23.980 --> 00:03:26.090 align:middle line:90%
+star equals 3.
+
+00:03:26.090 --> 00:03:28.880 align:middle line:84%
+We just solve those two
+equations and two unknowns.
+
+00:03:28.880 --> 00:03:33.850 align:middle line:84%
+And then we get c star
+is 6 and s star is 3.
+
+00:03:33.850 --> 00:03:35.140 align:middle line:90%
+OK?
+
+00:03:35.140 --> 00:03:41.350 align:middle line:84%
+So that is illustrated in
+the top panel of figure 1.
+
+00:03:41.350 --> 00:03:43.990 align:middle line:84%
+In the future, let's not
+make it so compressed.
+
+00:03:43.990 --> 00:03:45.880 align:middle line:84%
+I'm OK with killing
+a few more trees
+
+00:03:45.880 --> 00:03:49.310 align:middle line:84%
+to make sure our fine students
+don't have to hurt their vision.
+
+00:03:49.310 --> 00:03:53.530 align:middle line:84%
+So basically that is, if
+you look at in figure 4.1
+
+00:03:53.530 --> 00:03:56.270 align:middle line:84%
+at the very top, you
+look at budget constraint
+
+00:03:56.270 --> 00:04:01.670 align:middle line:84%
+one, that is our original
+budget constraint we just had.
+
+00:04:01.670 --> 00:04:03.650 align:middle line:84%
+And the tangency,
+the optimum point
+
+00:04:03.650 --> 00:04:07.190 align:middle line:84%
+is at point A. You want
+six cookies and three
+
+00:04:07.190 --> 00:04:09.030 align:middle line:90%
+slices of pizza.
+
+00:04:09.030 --> 00:04:10.613 align:middle line:84%
+This is reviewing
+what we did before.
+
+00:04:10.613 --> 00:04:11.780 align:middle line:90%
+Questions about that though?
+
+00:04:11.780 --> 00:04:13.363 align:middle line:84%
+Because this is some
+math you're going
+
+00:04:13.363 --> 00:04:16.339 align:middle line:84%
+to do over and over and over
+again until you're sick of it.
+
+00:04:16.339 --> 00:04:18.470 align:middle line:90%
+Questions about that?
+
+00:04:18.470 --> 00:04:19.230 align:middle line:90%
+OK.
+
+00:04:19.230 --> 00:04:24.080 align:middle line:84%
+So now let's ask, what happens
+if the price of cookies changes?
+
+00:04:24.080 --> 00:04:29.940 align:middle line:84%
+What happens if the price
+of cookies rises to 3?
+
+00:04:29.940 --> 00:04:36.800 align:middle line:84%
+So let's say that the price
+of cookies goes from 2 to 3.
+
+00:04:36.800 --> 00:04:41.870 align:middle line:84%
+Well, the new slope of the
+budget constraint is now instead
+
+00:04:41.870 --> 00:04:43.980 align:middle line:90%
+of minus 1/2, it's minus 1/3.
+
+00:04:43.980 --> 00:04:47.180 align:middle line:84%
+So your optimization problem
+is set minus s over c equal
+
+00:04:47.180 --> 00:04:51.350 align:middle line:90%
+to minus 1/3, not minus 1/2.
+
+00:04:51.350 --> 00:04:59.680 align:middle line:84%
+Your budget constraint is
+now 24 equals 4s plus 3c.
+
+00:04:59.680 --> 00:05:02.890 align:middle line:84%
+Once you have two
+equations and two unknowns,
+
+00:05:02.890 --> 00:05:04.310 align:middle line:90%
+you've solved that.
+
+00:05:04.310 --> 00:05:09.750 align:middle line:84%
+And you get that c star
+equals 4, s star equals 3.
+
+00:05:09.750 --> 00:05:13.870 align:middle line:90%
+
+
+00:05:13.870 --> 00:05:15.490 align:middle line:90%
+Yeah, question.
+
+00:05:15.490 --> 00:05:16.910 align:middle line:84%
+Speak up so everyone
+can hear you.
+
+00:05:16.910 --> 00:05:18.490 align:middle line:90%
+AUDIENCE: Isn't it negative?
+
+00:05:18.490 --> 00:05:21.370 align:middle line:84%
+JONATHAN GRUBER: Oh,
+negative s over c.
+
+00:05:21.370 --> 00:05:22.910 align:middle line:84%
+I'm sorry, what
+is your question?
+
+00:05:22.910 --> 00:05:25.780 align:middle line:84%
+AUDIENCE: Isn't it
+negative 3 over 4?
+
+00:05:25.780 --> 00:05:29.140 align:middle line:90%
+JONATHAN GRUBER: Is it negative?
+
+00:05:29.140 --> 00:05:30.610 align:middle line:90%
+Did I do that wrong?
+
+00:05:30.610 --> 00:05:31.580 align:middle line:90%
+Yes, you're right.
+
+00:05:31.580 --> 00:05:32.120 align:middle line:90%
+My bad.
+
+00:05:32.120 --> 00:05:33.080 align:middle line:90%
+Negative 3 over 4.
+
+00:05:33.080 --> 00:05:35.470 align:middle line:84%
+I should never do that
+when I look at my notes.
+
+00:05:35.470 --> 00:05:36.230 align:middle line:90%
+Good catch.
+
+00:05:36.230 --> 00:05:37.520 align:middle line:90%
+Negative 3 over 4.
+
+00:05:37.520 --> 00:05:38.480 align:middle line:90%
+OK?
+
+00:05:38.480 --> 00:05:42.250 align:middle line:84%
+So you solve that and
+you end up getting
+
+00:05:42.250 --> 00:05:43.810 align:middle line:84%
+the optimum number
+of cookies is 4,
+
+00:05:43.810 --> 00:05:45.620 align:middle line:84%
+optimum price of
+slice of pizza is 3.
+
+00:05:45.620 --> 00:05:49.990 align:middle line:84%
+That is point B on
+the top diagram.
+
+00:05:49.990 --> 00:05:51.320 align:middle line:90%
+How did we get there?
+
+00:05:51.320 --> 00:05:53.300 align:middle line:84%
+Well, mathematically,
+I showed you.
+
+00:05:53.300 --> 00:05:55.320 align:middle line:84%
+Subject to one
+mathematical mistake.
+
+00:05:55.320 --> 00:05:56.720 align:middle line:90%
+I showed you how to get there.
+
+00:05:56.720 --> 00:05:58.350 align:middle line:84%
+Graphically, how
+do we get there?
+
+00:05:58.350 --> 00:06:03.260 align:middle line:84%
+Well, we draw the new
+budget constraint, BC2.
+
+00:06:03.260 --> 00:06:07.070 align:middle line:84%
+And we find the tangency
+between the indifference curve
+
+00:06:07.070 --> 00:06:08.790 align:middle line:90%
+and that new budget constraint.
+
+00:06:08.790 --> 00:06:14.370 align:middle line:84%
+BC2 offers a smaller opportunity
+set, as we discussed last time.
+
+00:06:14.370 --> 00:06:16.560 align:middle line:84%
+So you'll end up
+with fewer goods.
+
+00:06:16.560 --> 00:06:18.560 align:middle line:84%
+You have a smaller
+opportunity set, and you do.
+
+00:06:18.560 --> 00:06:23.930 align:middle line:84%
+You end up with the same amount
+of pizza but with fewer cookies.
+
+00:06:23.930 --> 00:06:28.620 align:middle line:84%
+Likewise, what if the price
+of cookies fell to 4/3?
+
+00:06:28.620 --> 00:06:31.865 align:middle line:84%
+What if the price of
+cookies went from 2 to 4/3?
+
+00:06:31.865 --> 00:06:34.820 align:middle line:90%
+
+
+00:06:34.820 --> 00:06:38.130 align:middle line:84%
+Well, once again,
+you can do the math,
+
+00:06:38.130 --> 00:06:40.850 align:middle line:84%
+and you'll find
+that basically when
+
+00:06:40.850 --> 00:06:44.330 align:middle line:84%
+you do that, you're going to
+want three slices and nine
+
+00:06:44.330 --> 00:06:45.770 align:middle line:90%
+cookies.
+
+00:06:45.770 --> 00:06:47.930 align:middle line:84%
+And graphically, you
+can see that that's
+
+00:06:47.930 --> 00:06:51.970 align:middle line:84%
+a outward shift in the
+budget constraint to BC3.
+
+00:06:51.970 --> 00:06:54.110 align:middle line:84%
+That's the rightmost
+budget constraint.
+
+00:06:54.110 --> 00:06:56.260 align:middle line:84%
+Your indifference curve is
+tangent with that budget
+
+00:06:56.260 --> 00:07:01.390 align:middle line:84%
+constraint at nine cookies
+and three slices of pizza.
+
+00:07:01.390 --> 00:07:02.810 align:middle line:90%
+So what's happening here?
+
+00:07:02.810 --> 00:07:05.410 align:middle line:84%
+We are shifting the
+price of cookies
+
+00:07:05.410 --> 00:07:07.750 align:middle line:84%
+and showing you,
+based on tools you've
+
+00:07:07.750 --> 00:07:10.510 align:middle line:84%
+learned, how that impacts
+how many cookies you want
+
+00:07:10.510 --> 00:07:11.900 align:middle line:90%
+and how many slices you want.
+
+00:07:11.900 --> 00:07:14.060 align:middle line:84%
+In other words, we're
+drawing the demand curve.
+
+00:07:14.060 --> 00:07:17.690 align:middle line:84%
+Look at the translation from the
+top figure to the bottom figure.
+
+00:07:17.690 --> 00:07:20.170 align:middle line:84%
+The bottom figure
+has on it cookies
+
+00:07:20.170 --> 00:07:23.840 align:middle line:84%
+on the x-axis and the price
+of cookies on the y-axis.
+
+00:07:23.840 --> 00:07:25.310 align:middle line:90%
+Well, that's a demand curve.
+
+00:07:25.310 --> 00:07:26.800 align:middle line:90%
+We've just drawn it.
+
+00:07:26.800 --> 00:07:29.110 align:middle line:84%
+I've just shown you for
+three different price
+
+00:07:29.110 --> 00:07:32.050 align:middle line:84%
+of cookies, how many
+different cookies you want.
+
+00:07:32.050 --> 00:07:35.260 align:middle line:84%
+So we have now derived
+the demand curve.
+
+00:07:35.260 --> 00:07:41.050 align:middle line:84%
+We derive the demand curve
+by optimizing your utility
+
+00:07:41.050 --> 00:07:43.990 align:middle line:84%
+at different prices
+and finding which
+
+00:07:43.990 --> 00:07:46.310 align:middle line:84%
+quantity you want at each
+of those different prices.
+
+00:07:46.310 --> 00:07:47.540 align:middle line:90%
+And that's the demand curve.
+
+00:07:47.540 --> 00:07:49.940 align:middle line:84%
+It's the quantity you
+want at each price.
+
+00:07:49.940 --> 00:07:53.270 align:middle line:84%
+So that's where the
+demand curve comes from.
+
+00:07:53.270 --> 00:07:54.050 align:middle line:90%
+OK.
+
+00:07:54.050 --> 00:07:55.093 align:middle line:90%
+Yeah?
+
+00:07:55.093 --> 00:07:56.510 align:middle line:84%
+AUDIENCE: Something
+that I noticed
+
+00:07:56.510 --> 00:07:59.190 align:middle line:84%
+is that when we vary
+the price of cookies,
+
+00:07:59.190 --> 00:08:01.530 align:middle line:84%
+the number of slices of pizza
+that we want is the same.
+
+00:08:01.530 --> 00:08:02.340 align:middle line:90%
+JONATHAN GRUBER: Great point.
+
+00:08:02.340 --> 00:08:03.120 align:middle line:90%
+Someone noticed.
+
+00:08:03.120 --> 00:08:05.580 align:middle line:84%
+And that as we varied
+the price of cookies,
+
+00:08:05.580 --> 00:08:07.710 align:middle line:84%
+the number of slices of
+pizza did not change.
+
+00:08:07.710 --> 00:08:10.770 align:middle line:90%
+That is not a general law.
+
+00:08:10.770 --> 00:08:13.880 align:middle line:84%
+That is a specific feature
+of this utility function.
+
+00:08:13.880 --> 00:08:19.310 align:middle line:84%
+In general, when you change one
+price, both goods will change.
+
+00:08:19.310 --> 00:08:22.287 align:middle line:84%
+What's nice-- one reason we use
+this convenient utility function
+
+00:08:22.287 --> 00:08:24.120 align:middle line:84%
+is it has some nice
+mathematical properties,
+
+00:08:24.120 --> 00:08:26.570 align:middle line:84%
+and one is it makes life easy
+by having the slice of pizza
+
+00:08:26.570 --> 00:08:28.170 align:middle line:90%
+stay the same.
+
+00:08:28.170 --> 00:08:33.000 align:middle line:84%
+So essentially what we're saying
+here is that we have four pizza,
+
+00:08:33.000 --> 00:08:35.809 align:middle line:84%
+we have what we call a flat
+price consumption curve.
+
+00:08:35.809 --> 00:08:36.600 align:middle line:90%
+OK?
+
+00:08:36.600 --> 00:08:39.000 align:middle line:84%
+Which is based on-- a
+cross-price consumption curve,
+
+00:08:39.000 --> 00:08:40.789 align:middle line:84%
+which is basically
+when the price of one
+
+00:08:40.789 --> 00:08:43.440 align:middle line:84%
+good changes, the demand for
+the other good doesn't change.
+
+00:08:43.440 --> 00:08:44.960 align:middle line:84%
+And that's just a feature
+of this particular utility
+
+00:08:44.960 --> 00:08:45.300 align:middle line:90%
+function.
+
+00:08:45.300 --> 00:08:46.175 align:middle line:90%
+But it's not general.
+
+00:08:46.175 --> 00:08:50.370 align:middle line:90%
+
+
+00:08:50.370 --> 00:08:53.350 align:middle line:84%
+Now in fact, you
+can-- yeah, go ahead.
+
+00:08:53.350 --> 00:08:54.850 align:middle line:84%
+AUDIENCE: I find
+a negative answer
+
+00:08:54.850 --> 00:08:57.318 align:middle line:84%
+that's usually the marginal
+utility of the cookies.
+
+00:08:57.318 --> 00:08:58.360 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:08:58.360 --> 00:09:01.570 align:middle line:84%
+So I skipped a step, which is
+defining the MRS. I defined
+
+00:09:01.570 --> 00:09:03.472 align:middle line:90%
+that last time, or two times.
+
+00:09:03.472 --> 00:09:04.180 align:middle line:90%
+I don't remember.
+
+00:09:04.180 --> 00:09:05.260 align:middle line:90%
+Two times ago, I think.
+
+00:09:05.260 --> 00:09:08.830 align:middle line:84%
+The MRS is, remember,
+the negative
+
+00:09:08.830 --> 00:09:11.830 align:middle line:84%
+of the ratio of the
+marginal utility of cookies
+
+00:09:11.830 --> 00:09:13.790 align:middle line:84%
+to the marginal
+utility of pizza.
+
+00:09:13.790 --> 00:09:14.920 align:middle line:90%
+And that's minus.
+
+00:09:14.920 --> 00:09:19.850 align:middle line:84%
+So the way we got this,
+we did two lectures ago,
+
+00:09:19.850 --> 00:09:24.820 align:middle line:84%
+we basically took the derivative
+of the utility function
+
+00:09:24.820 --> 00:09:28.000 align:middle line:84%
+first with respect to cookies
+then with respect to pizza.
+
+00:09:28.000 --> 00:09:30.058 align:middle line:84%
+We got the two different
+marginal utilities.
+
+00:09:30.058 --> 00:09:32.350 align:middle line:84%
+And then we took the ratio
+that gives the marginal rate
+
+00:09:32.350 --> 00:09:33.370 align:middle line:90%
+of substitution.
+
+00:09:33.370 --> 00:09:33.980 align:middle line:90%
+All right?
+
+00:09:33.980 --> 00:09:34.580 align:middle line:90%
+Good question.
+
+00:09:34.580 --> 00:09:36.310 align:middle line:84%
+Good to clarify
+where that came from.
+
+00:09:36.310 --> 00:09:40.030 align:middle line:84%
+So this is building on the
+work we did two lectures ago.
+
+00:09:40.030 --> 00:09:43.690 align:middle line:90%
+Other questions?
+
+00:09:43.690 --> 00:09:44.390 align:middle line:90%
+OK.
+
+00:09:44.390 --> 00:09:46.880 align:middle line:84%
+So that is where demand
+curves come from.
+
+00:09:46.880 --> 00:09:49.230 align:middle line:84%
+Fun exercise at home,
+do the same exercise,
+
+00:09:49.230 --> 00:09:50.610 align:middle line:90%
+changing the price of pizza.
+
+00:09:50.610 --> 00:09:52.080 align:middle line:90%
+Do the reverse exercise.
+
+00:09:52.080 --> 00:09:54.000 align:middle line:84%
+You will find as
+well there's a flat--
+
+00:09:54.000 --> 00:09:56.060 align:middle line:84%
+there's no effect to
+the number of cookies.
+
+00:09:56.060 --> 00:09:58.620 align:middle line:84%
+But you will find an effect on
+the number of slice of pizza.
+
+00:09:58.620 --> 00:10:01.250 align:middle line:84%
+And you can show
+how that will vary.
+
+00:10:01.250 --> 00:10:03.675 align:middle line:90%
+OK.
+
+00:10:03.675 --> 00:10:05.730 align:middle line:84%
+Now that we know what
+demand curves are,
+
+00:10:05.730 --> 00:10:08.520 align:middle line:84%
+I want to talk about
+what do they look like.
+
+00:10:08.520 --> 00:10:12.230 align:middle line:84%
+Let's talk about the
+shape of demand curves.
+
+00:10:12.230 --> 00:10:14.720 align:middle line:90%
+What drives what they look like?
+
+00:10:14.720 --> 00:10:15.300 align:middle line:90%
+OK.
+
+00:10:15.300 --> 00:10:16.970 align:middle line:84%
+And what drives
+what demand curves
+
+00:10:16.970 --> 00:10:22.920 align:middle line:84%
+look like is going to be what we
+call the elasticity of demand.
+
+00:10:22.920 --> 00:10:27.110 align:middle line:84%
+The elasticity of
+demand, epsilon,
+
+00:10:27.110 --> 00:10:30.290 align:middle line:84%
+is going to be the
+percentage change
+
+00:10:30.290 --> 00:10:36.350 align:middle line:84%
+in quantity, delta q over q,
+per percentage change in price,
+
+00:10:36.350 --> 00:10:40.490 align:middle line:90%
+or in a continuous time, dq dp.
+
+00:10:40.490 --> 00:10:43.400 align:middle line:84%
+And basically, we're
+going to generally work
+
+00:10:43.400 --> 00:10:47.562 align:middle line:84%
+in discrete space, but the
+math you can do continuously.
+
+00:10:47.562 --> 00:10:50.020 align:middle line:84%
+I write it both ways because
+you're going to-- the examples
+
+00:10:50.020 --> 00:10:52.068 align:middle line:84%
+we'll use will do
+in discrete space.
+
+00:10:52.068 --> 00:10:53.360 align:middle line:90%
+It's a little easier to see it.
+
+00:10:53.360 --> 00:10:54.730 align:middle line:84%
+But basically,
+it's the derivative
+
+00:10:54.730 --> 00:10:56.438 align:middle line:84%
+of the quantum with
+respect to the price.
+
+00:10:56.438 --> 00:10:59.510 align:middle line:84%
+It's the percentage change in
+quantity with respect to price.
+
+00:10:59.510 --> 00:11:04.945 align:middle line:84%
+So approximately
+equals the derivative.
+
+00:11:04.945 --> 00:11:08.150 align:middle line:84%
+So basically, that is
+the elasticity of demand.
+
+00:11:08.150 --> 00:11:12.130 align:middle line:84%
+This tells you how
+responsive people's demand is
+
+00:11:12.130 --> 00:11:14.530 align:middle line:90%
+to the price they have to pay.
+
+00:11:14.530 --> 00:11:16.240 align:middle line:84%
+Once again, I find
+it very useful
+
+00:11:16.240 --> 00:11:19.060 align:middle line:84%
+to fix ideas in this class to
+think about extreme cases that
+
+00:11:19.060 --> 00:11:20.890 align:middle line:84%
+never existed in
+reality, but can help
+
+00:11:20.890 --> 00:11:22.400 align:middle line:90%
+you understand the intuition.
+
+00:11:22.400 --> 00:11:24.610 align:middle line:90%
+So let's look at figure 4.2.
+
+00:11:24.610 --> 00:11:29.000 align:middle line:84%
+Figure 4.2 would be a case of
+perfectly inelastic demand.
+
+00:11:29.000 --> 00:11:33.580 align:middle line:90%
+That would be eta equals 0.
+
+00:11:33.580 --> 00:11:36.740 align:middle line:84%
+That we call perfectly
+inelastic demand.
+
+00:11:36.740 --> 00:11:39.760 align:middle line:90%
+That's a vertical demand curve.
+
+00:11:39.760 --> 00:11:46.170 align:middle line:84%
+In this case, demand does
+not respond to prices.
+
+00:11:46.170 --> 00:11:48.440 align:middle line:84%
+Can anyone think
+of a good that even
+
+00:11:48.440 --> 00:11:51.020 align:middle line:84%
+could come close to a perfectly
+inelastic demand or feature,
+
+00:11:51.020 --> 00:11:52.020 align:middle line:90%
+even features of a good.
+
+00:11:52.020 --> 00:11:52.580 align:middle line:90%
+Yeah.
+
+00:11:52.580 --> 00:11:53.180 align:middle line:90%
+AUDIENCE: Like gas.
+
+00:11:53.180 --> 00:11:54.305 align:middle line:90%
+JONATHAN GRUBER: Like what?
+
+00:11:54.305 --> 00:11:54.980 align:middle line:90%
+AUDIENCE: Gas.
+
+00:11:54.980 --> 00:11:55.940 align:middle line:90%
+JONATHAN GRUBER: Gas?
+
+00:11:55.940 --> 00:11:58.280 align:middle line:84%
+Gas would be-- well,
+it's-- you're right.
+
+00:11:58.280 --> 00:12:00.980 align:middle line:84%
+In the sense-- it's a
+very interesting example.
+
+00:12:00.980 --> 00:12:03.810 align:middle line:84%
+In the sense, it's inelastic
+because you got to get to work.
+
+00:12:03.810 --> 00:12:06.330 align:middle line:84%
+On the other hand, there's
+a bus, there's your bike.
+
+00:12:06.330 --> 00:12:08.370 align:middle line:84%
+You could walk, you
+could buy a new car.
+
+00:12:08.370 --> 00:12:10.200 align:middle line:90%
+So it's not perfectly inelastic.
+
+00:12:10.200 --> 00:12:11.420 align:middle line:90%
+But it's somewhat.
+
+00:12:11.420 --> 00:12:12.060 align:middle line:90%
+What else?
+
+00:12:12.060 --> 00:12:12.560 align:middle line:90%
+Yeah.
+
+00:12:12.560 --> 00:12:13.580 align:middle line:90%
+AUDIENCE: Water.
+
+00:12:13.580 --> 00:12:15.330 align:middle line:84%
+JONATHAN GRUBER: Water
+would be something.
+
+00:12:15.330 --> 00:12:18.490 align:middle line:84%
+But once again, not perfectly
+because you can drink Coke,
+
+00:12:18.490 --> 00:12:20.490 align:middle line:84%
+you can drink juice, you
+can drink other things.
+
+00:12:20.490 --> 00:12:21.620 align:middle line:90%
+You're on the right track.
+
+00:12:21.620 --> 00:12:22.120 align:middle line:90%
+Yeah.
+
+00:12:22.120 --> 00:12:22.870 align:middle line:90%
+AUDIENCE: Insulin.
+
+00:12:22.870 --> 00:12:25.380 align:middle line:84%
+JONATHAN GRUBER: Insulin is
+the classic example we use.
+
+00:12:25.380 --> 00:12:26.840 align:middle line:90%
+There's no substitute.
+
+00:12:26.840 --> 00:12:29.270 align:middle line:84%
+When you're having
+diabetic-- when
+
+00:12:29.270 --> 00:12:31.580 align:middle line:84%
+you're diabetic
+trauma for insulin,
+
+00:12:31.580 --> 00:12:35.360 align:middle line:84%
+you will not say, it's $1
+more, I'm just going to die.
+
+00:12:35.360 --> 00:12:37.680 align:middle line:90%
+OK?
+
+00:12:37.680 --> 00:12:38.850 align:middle line:90%
+We think it's fairly--
+
+00:12:38.850 --> 00:12:40.680 align:middle line:84%
+it's not perfectly--
+nothing's perfectly inelastic.
+
+00:12:40.680 --> 00:12:42.347 align:middle line:84%
+At some point if
+insulin was $1 million,
+
+00:12:42.347 --> 00:12:44.680 align:middle line:84%
+you might just not buy it
+because you can't afford it.
+
+00:12:44.680 --> 00:12:48.220 align:middle line:84%
+But it's certainly
+locally inelastic.
+
+00:12:48.220 --> 00:12:49.700 align:middle line:90%
+That'd be an example of--
+
+00:12:49.700 --> 00:12:51.580 align:middle line:84%
+But once again, these
+are great examples
+
+00:12:51.580 --> 00:12:53.410 align:middle line:84%
+of things which-- the
+examples given are
+
+00:12:53.410 --> 00:12:57.650 align:middle line:84%
+goods which should be somewhat
+inelastic but not perfectly.
+
+00:12:57.650 --> 00:13:00.580 align:middle line:84%
+Likewise, in figure
+4.3, we consider
+
+00:13:00.580 --> 00:13:03.520 align:middle line:84%
+a good with perfectly elastic
+demand, which is epsilon
+
+00:13:03.520 --> 00:13:05.620 align:middle line:90%
+equals negative infinity.
+
+00:13:05.620 --> 00:13:07.820 align:middle line:90%
+Perfectly elastic demand.
+
+00:13:07.820 --> 00:13:12.250 align:middle line:84%
+That is, any infinitesimal
+change in price
+
+00:13:12.250 --> 00:13:15.190 align:middle line:84%
+causes an infinite
+change in quantity.
+
+00:13:15.190 --> 00:13:17.300 align:middle line:84%
+Once again, doesn't
+exist in reality.
+
+00:13:17.300 --> 00:13:20.350 align:middle line:84%
+But what types of goods
+would have very, very, very
+
+00:13:20.350 --> 00:13:22.390 align:middle line:90%
+elastic demand?
+
+00:13:22.390 --> 00:13:23.170 align:middle line:90%
+Yeah.
+
+00:13:23.170 --> 00:13:24.310 align:middle line:90%
+AUDIENCE: Luxury goods.
+
+00:13:24.310 --> 00:13:26.643 align:middle line:84%
+JONATHAN GRUBER: Luxury goods
+would have elastic demand.
+
+00:13:26.643 --> 00:13:29.840 align:middle line:84%
+Because basically, you
+don't really need them.
+
+00:13:29.840 --> 00:13:32.560 align:middle line:90%
+What else?
+
+00:13:32.560 --> 00:13:33.272 align:middle line:90%
+Yeah.
+
+00:13:33.272 --> 00:13:34.480 align:middle line:90%
+AUDIENCE: [INAUDIBLE] brands.
+
+00:13:34.480 --> 00:13:35.397 align:middle line:90%
+JONATHAN GRUBER: Yeah.
+
+00:13:35.397 --> 00:13:37.100 align:middle line:84%
+So McDonald's
+versus Burger King.
+
+00:13:37.100 --> 00:13:39.637 align:middle line:84%
+Now, we may have
+our preferences,
+
+00:13:39.637 --> 00:13:42.220 align:middle line:84%
+but the bottom line is that if
+McDonald's charge twice as much
+
+00:13:42.220 --> 00:13:43.803 align:middle line:84%
+as Burger King for
+a burger, everybody
+
+00:13:43.803 --> 00:13:45.716 align:middle line:90%
+would just go to Burger King.
+
+00:13:45.716 --> 00:13:50.960 align:middle line:84%
+Basically there's a point
+at which there's so--
+
+00:13:50.960 --> 00:13:53.270 align:middle line:90%
+and essentially, what is--
+
+00:13:53.270 --> 00:13:54.300 align:middle line:90%
+oh, question?
+
+00:13:54.300 --> 00:13:55.300 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:13:55.300 --> 00:13:57.300 align:middle line:84%
+JONATHAN GRUBER: Oh, no,
+we're getting examples.
+
+00:13:57.300 --> 00:14:03.930 align:middle line:84%
+But here's the key feature
+that differentiates elasticity.
+
+00:14:03.930 --> 00:14:06.680 align:middle line:90%
+It's substitutability.
+
+00:14:06.680 --> 00:14:10.670 align:middle line:84%
+Goods with no substitutes
+are not elastic.
+
+00:14:10.670 --> 00:14:12.977 align:middle line:84%
+Goods with lots of
+substitutes are very elastic.
+
+00:14:12.977 --> 00:14:15.560 align:middle line:84%
+That's why I immediately respond
+to gas by talking about all--
+
+00:14:15.560 --> 00:14:18.230 align:middle line:84%
+that's so embedded in my brain,
+that when someone brought up
+
+00:14:18.230 --> 00:14:19.200 align:middle line:90%
+gas, what did I go to?
+
+00:14:19.200 --> 00:14:20.960 align:middle line:90%
+I went to all the substitutes.
+
+00:14:20.960 --> 00:14:24.830 align:middle line:84%
+Because more substitutes
+there are, the more elastic
+
+00:14:24.830 --> 00:14:26.190 align:middle line:90%
+the good is.
+
+00:14:26.190 --> 00:14:31.080 align:middle line:84%
+So basically, that's essentially
+how to think about elasticity.
+
+00:14:31.080 --> 00:14:33.360 align:middle line:90%
+Think about substitutability.
+
+00:14:33.360 --> 00:14:36.030 align:middle line:84%
+The degree of substitutability
+is the degree of elasticity.
+
+00:14:36.030 --> 00:14:37.958 align:middle line:84%
+And obviously,
+everything in the world
+
+00:14:37.958 --> 00:14:39.750 align:middle line:84%
+is going to lie between
+these two extremes.
+
+00:14:39.750 --> 00:14:41.208 align:middle line:84%
+There's nothing in
+the world that's
+
+00:14:41.208 --> 00:14:43.398 align:middle line:84%
+ever purely inelastic
+and purely elastic.
+
+00:14:43.398 --> 00:14:45.440 align:middle line:84%
+But things are to lie
+between these two extremes,
+
+00:14:45.440 --> 00:14:47.260 align:middle line:84%
+and where they lie
+will be a function
+
+00:14:47.260 --> 00:14:50.530 align:middle line:90%
+of how substitutable they are.
+
+00:14:50.530 --> 00:14:53.050 align:middle line:90%
+Questions about that?
+
+00:14:53.050 --> 00:15:00.220 align:middle line:84%
+Now, let me make a point that we
+are going to in this class once
+
+00:15:00.220 --> 00:15:05.050 align:middle line:84%
+again be cheating a little bit
+about linear versus nonlinear
+
+00:15:05.050 --> 00:15:06.200 align:middle line:90%
+demand curves.
+
+00:15:06.200 --> 00:15:08.680 align:middle line:84%
+A constant elasticity
+demand curve
+
+00:15:08.680 --> 00:15:10.705 align:middle line:90%
+would have to be nonlinear.
+
+00:15:10.705 --> 00:15:12.080 align:middle line:84%
+If you don't see
+that right away,
+
+00:15:12.080 --> 00:15:13.480 align:middle line:84%
+it's something you should
+go home and think about.
+
+00:15:13.480 --> 00:15:14.830 align:middle line:90%
+A constant elasticity--
+
+00:15:14.830 --> 00:15:16.898 align:middle line:84%
+But we're going to
+talk about curves.
+
+00:15:16.898 --> 00:15:18.940 align:middle line:84%
+We're going to talk about
+one elasticity and draw
+
+00:15:18.940 --> 00:15:19.940 align:middle line:90%
+linear curves.
+
+00:15:19.940 --> 00:15:21.315 align:middle line:84%
+So once again,
+just think of them
+
+00:15:21.315 --> 00:15:22.580 align:middle line:90%
+as very local approximations.
+
+00:15:22.580 --> 00:15:24.520 align:middle line:90%
+So it's approximately right.
+
+00:15:24.520 --> 00:15:27.070 align:middle line:84%
+So don't get too thrown
+off by the nonlinear/linear
+
+00:15:27.070 --> 00:15:28.300 align:middle line:90%
+part of this stuff.
+
+00:15:28.300 --> 00:15:31.240 align:middle line:84%
+And if one thing if
+it's unclear, ask.
+
+00:15:31.240 --> 00:15:33.340 align:middle line:90%
+Yeah.
+
+00:15:33.340 --> 00:15:36.800 align:middle line:84%
+AUDIENCE: For elastic equation
+for continuous states,
+
+00:15:36.800 --> 00:15:38.660 align:middle line:90%
+would that be ap or qp?
+
+00:15:38.660 --> 00:15:41.312 align:middle line:90%
+
+
+00:15:41.312 --> 00:15:42.145 align:middle line:90%
+JONATHAN GRUBER: No.
+
+00:15:42.145 --> 00:15:47.720 align:middle line:84%
+It's the elasticity, it's how
+much incremental change in price
+
+00:15:47.720 --> 00:15:48.475 align:middle line:90%
+changes quantity.
+
+00:15:48.475 --> 00:15:54.194 align:middle line:90%
+
+
+00:15:54.194 --> 00:15:58.668 align:middle line:84%
+So now let's talk about another
+topic, which is we've talked--
+
+00:15:58.668 --> 00:16:00.960 align:middle line:84%
+remember we talked about what
+moves budget constraints.
+
+00:16:00.960 --> 00:16:03.330 align:middle line:84%
+We talked about prices
+changing, income changing.
+
+00:16:03.330 --> 00:16:06.800 align:middle line:84%
+So let's talk about
+what happens to demand
+
+00:16:06.800 --> 00:16:10.010 align:middle line:90%
+curves when income changes.
+
+00:16:10.010 --> 00:16:11.560 align:middle line:90%
+Income and demand curves.
+
+00:16:11.560 --> 00:16:15.320 align:middle line:90%
+
+
+00:16:15.320 --> 00:16:19.430 align:middle line:90%
+So now let's go to figure 4.4.
+
+00:16:19.430 --> 00:16:24.890 align:middle line:84%
+Once again, we start at point A.
+That is our original setup with
+
+00:16:24.890 --> 00:16:28.550 align:middle line:84%
+the budget constraint
+24 equals 4s plus 2c,
+
+00:16:28.550 --> 00:16:30.720 align:middle line:84%
+and the utility function
+equals square root of c.
+
+00:16:30.720 --> 00:16:34.640 align:middle line:84%
+And that gets the
+solution at point A.
+
+00:16:34.640 --> 00:16:42.050 align:middle line:84%
+Now, imagine that your
+income rises from $24 to $32.
+
+00:16:42.050 --> 00:16:43.220 align:middle line:90%
+Nothing else has changed.
+
+00:16:43.220 --> 00:16:45.200 align:middle line:84%
+Your preference is the
+same, price is the same.
+
+00:16:45.200 --> 00:16:49.510 align:middle line:84%
+But your income has
+risen from $24 to $32.
+
+00:16:49.510 --> 00:16:52.960 align:middle line:84%
+Well, in that case,
+the optimization
+
+00:16:52.960 --> 00:17:01.340 align:middle line:84%
+is now you're still setting
+minus s over c to a price ratio.
+
+00:17:01.340 --> 00:17:04.630 align:middle line:84%
+You're still setting minus s
+over c to the price ratio minus
+
+00:17:04.630 --> 00:17:05.980 align:middle line:90%
+1/2.
+
+00:17:05.980 --> 00:17:08.397 align:middle line:84%
+That hasn't changed because
+the price ratio hasn't changed
+
+00:17:08.397 --> 00:17:09.938 align:middle line:84%
+and your preferences
+haven't changed.
+
+00:17:09.938 --> 00:17:11.690 align:middle line:84%
+What's changed is
+the second equation,
+
+00:17:11.690 --> 00:17:18.609 align:middle line:84%
+which you've already illustrated
+is now 32 equals 4s plus 2c.
+
+00:17:18.609 --> 00:17:21.680 align:middle line:84%
+So the tangency
+condition hasn't changed.
+
+00:17:21.680 --> 00:17:24.440 align:middle line:84%
+What's changed and really goes
+up is the budget constraint.
+
+00:17:24.440 --> 00:17:25.760 align:middle line:90%
+And we solve for that.
+
+00:17:25.760 --> 00:17:30.040 align:middle line:84%
+You'll now see you get
+that c star equals 8, and s
+
+00:17:30.040 --> 00:17:32.710 align:middle line:90%
+star equals 4.
+
+00:17:32.710 --> 00:17:34.553 align:middle line:84%
+So you change your
+consumption but not
+
+00:17:34.553 --> 00:17:35.720 align:middle line:90%
+because prices have changed.
+
+00:17:35.720 --> 00:17:36.303 align:middle line:90%
+You're richer.
+
+00:17:36.303 --> 00:17:37.220 align:middle line:90%
+You want more.
+
+00:17:37.220 --> 00:17:42.800 align:middle line:84%
+That is exactly what
+we see at point B.
+
+00:17:42.800 --> 00:17:45.540 align:middle line:84%
+Point B shows-- remember,
+when your income goes up,
+
+00:17:45.540 --> 00:17:49.200 align:middle line:84%
+there's a parallel shift outward
+in the budget constraint.
+
+00:17:49.200 --> 00:17:53.180 align:middle line:84%
+Income goes up, parallel shift
+out in the budget constraint.
+
+00:17:53.180 --> 00:17:55.483 align:middle line:84%
+You still want to
+find the tangency.
+
+00:17:55.483 --> 00:17:57.650 align:middle line:84%
+That tangency is still going
+to solve this condition
+
+00:17:57.650 --> 00:17:59.880 align:middle line:84%
+because prices and
+preferences haven't changed.
+
+00:17:59.880 --> 00:18:02.060 align:middle line:84%
+It's just going to
+be a higher quantity.
+
+00:18:02.060 --> 00:18:06.440 align:middle line:84%
+And that's what happens
+at point B. Same tangency
+
+00:18:06.440 --> 00:18:07.620 align:middle line:90%
+at a higher quantity.
+
+00:18:07.620 --> 00:18:10.520 align:middle line:84%
+Likewise, at point C,
+we show what happens
+
+00:18:10.520 --> 00:18:13.550 align:middle line:90%
+if your income falls to $16.
+
+00:18:13.550 --> 00:18:17.750 align:middle line:84%
+Then you want less
+pizza and fewer--
+
+00:18:17.750 --> 00:18:19.490 align:middle line:90%
+less pizza and fewer cookies.
+
+00:18:19.490 --> 00:18:22.280 align:middle line:90%
+Four cookies and two slices.
+
+00:18:22.280 --> 00:18:23.730 align:middle line:90%
+What does that lead us to?
+
+00:18:23.730 --> 00:18:29.180 align:middle line:84%
+That leads us to a relationship
+now between your income
+
+00:18:29.180 --> 00:18:31.020 align:middle line:90%
+and the quantity demanded.
+
+00:18:31.020 --> 00:18:33.185 align:middle line:84%
+And that relationship is
+shown in the second panel
+
+00:18:33.185 --> 00:18:34.470 align:middle line:90%
+of figure 4.4.
+
+00:18:34.470 --> 00:18:36.450 align:middle line:90%
+We call this the Engel curve.
+
+00:18:36.450 --> 00:18:40.990 align:middle line:90%
+
+
+00:18:40.990 --> 00:18:43.570 align:middle line:84%
+The Engel curve,
+which is the name
+
+00:18:43.570 --> 00:18:48.080 align:middle line:84%
+for the relationship between
+income and quantity demanded.
+
+00:18:48.080 --> 00:18:50.800 align:middle line:84%
+And you can draw an Engel curve
+for s and Engel curve for c.
+
+00:18:50.800 --> 00:18:53.570 align:middle line:84%
+Here we're drawing
+the Engel curve for c.
+
+00:18:53.570 --> 00:18:57.130 align:middle line:84%
+And the Engel curve, the
+slope of the Engel curve
+
+00:18:57.130 --> 00:19:00.340 align:middle line:84%
+is what we call the income
+elasticity of demand,
+
+00:19:00.340 --> 00:19:08.680 align:middle line:84%
+or gamma, which is delta q
+over q, over delta y over y,
+
+00:19:08.680 --> 00:19:13.330 align:middle line:90%
+or approximately dq dy.
+
+00:19:13.330 --> 00:19:14.530 align:middle line:90%
+OK.
+
+00:19:14.530 --> 00:19:19.090 align:middle line:84%
+So basically, this
+is instead of how
+
+00:19:19.090 --> 00:19:21.890 align:middle line:84%
+does demand change with price,
+which is the demand curve,
+
+00:19:21.890 --> 00:19:23.937 align:middle line:84%
+this is, how does demand
+change with income.
+
+00:19:23.937 --> 00:19:25.270 align:middle line:90%
+Or what we call the Engel curve.
+
+00:19:25.270 --> 00:19:29.997 align:middle line:90%
+
+
+00:19:29.997 --> 00:19:32.080 align:middle line:84%
+And we're going to come
+in a few minutes about why
+
+00:19:32.080 --> 00:19:32.830 align:middle line:90%
+this is important.
+
+00:19:32.830 --> 00:19:37.770 align:middle line:84%
+But let's talk about
+the properties of gamma.
+
+00:19:37.770 --> 00:19:40.950 align:middle line:84%
+Gamma is much more
+interesting than epsilon.
+
+00:19:40.950 --> 00:19:45.690 align:middle line:84%
+Epsilon, some negative
+number, 0 to minus infinity.
+
+00:19:45.690 --> 00:19:47.640 align:middle line:84%
+Gamma can have a
+much larger range.
+
+00:19:47.640 --> 00:19:52.120 align:middle line:84%
+In fact, gamma is
+usually greater than 0.
+
+00:19:52.120 --> 00:19:53.820 align:middle line:84%
+In fact, when gamma
+is greater than 0.
+
+00:19:53.820 --> 00:19:57.930 align:middle line:90%
+We call them normal goods.
+
+00:19:57.930 --> 00:20:03.570 align:middle line:84%
+Normal goods are goods where
+gamma is greater than 0.
+
+00:20:03.570 --> 00:20:07.090 align:middle line:84%
+But gamma does not have
+to be greater than 0.
+
+00:20:07.090 --> 00:20:09.730 align:middle line:84%
+Well, epsilon has to be
+less than or equal to 0.
+
+00:20:09.730 --> 00:20:10.900 align:middle line:90%
+Gamma does not.
+
+00:20:10.900 --> 00:20:13.440 align:middle line:84%
+Gamma could actually
+be less than 0.
+
+00:20:13.440 --> 00:20:15.270 align:middle line:84%
+Does anyone know how
+that could happen?
+
+00:20:15.270 --> 00:20:17.190 align:middle line:84%
+How could it happen
+that you get richer
+
+00:20:17.190 --> 00:20:19.260 align:middle line:90%
+and want less of something?
+
+00:20:19.260 --> 00:20:20.350 align:middle line:90%
+What's an example?
+
+00:20:20.350 --> 00:20:21.630 align:middle line:90%
+Yeah.
+
+00:20:21.630 --> 00:20:23.860 align:middle line:84%
+It's what's called
+an inferior good.
+
+00:20:23.860 --> 00:20:25.540 align:middle line:90%
+OK, but give an example.
+
+00:20:25.540 --> 00:20:30.350 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:20:30.350 --> 00:20:31.890 align:middle line:90%
+JONATHAN GRUBER: Right.
+
+00:20:31.890 --> 00:20:32.690 align:middle line:90%
+Right.
+
+00:20:32.690 --> 00:20:33.190 align:middle line:90%
+Exactly.
+
+00:20:33.190 --> 00:20:35.680 align:middle line:84%
+So as you get richer, you
+want to get rid of things
+
+00:20:35.680 --> 00:20:37.310 align:middle line:84%
+that you're only eating
+because they were cheap.
+
+00:20:37.310 --> 00:20:38.300 align:middle line:90%
+What's an example of that?
+
+00:20:38.300 --> 00:20:38.625 align:middle line:90%
+Yeah.
+
+00:20:38.625 --> 00:20:38.950 align:middle line:90%
+AUDIENCE: Ramen.
+
+00:20:38.950 --> 00:20:40.610 align:middle line:84%
+JONATHAN GRUBER: Ramen
+is the example of that.
+
+00:20:40.610 --> 00:20:42.320 align:middle line:84%
+Ramen is the ultimate
+inferior good.
+
+00:20:42.320 --> 00:20:43.485 align:middle line:90%
+No one wants to eat ramen.
+
+00:20:43.485 --> 00:20:45.110 align:middle line:84%
+I realize this fancy
+ramen restaurants,
+
+00:20:45.110 --> 00:20:46.730 align:middle line:90%
+but nobody should go there.
+
+00:20:46.730 --> 00:20:47.298 align:middle line:90%
+OK?
+
+00:20:47.298 --> 00:20:49.090 align:middle line:84%
+People want to eat
+ramen-- people eat ramen
+
+00:20:49.090 --> 00:20:50.500 align:middle line:90%
+because it's cheap.
+
+00:20:50.500 --> 00:20:52.150 align:middle line:84%
+No, in all seriousness,
+it is amazing
+
+00:20:52.150 --> 00:20:54.830 align:middle line:84%
+that ramen has become a
+restaurant food after all.
+
+00:20:54.830 --> 00:20:56.570 align:middle line:84%
+It is in other
+countries, I realize.
+
+00:20:56.570 --> 00:20:59.170 align:middle line:84%
+But most consumption of ramen
+is done by cheap packets
+
+00:20:59.170 --> 00:21:00.830 align:middle line:90%
+of the supermarket.
+
+00:21:00.830 --> 00:21:04.085 align:middle line:84%
+As you get richer, you
+consume less ramen.
+
+00:21:04.085 --> 00:21:05.210 align:middle line:90%
+You might not consume zero.
+
+00:21:05.210 --> 00:21:06.820 align:middle line:84%
+You might still like it, but
+you're not eating it five days
+
+00:21:06.820 --> 00:21:09.100 align:middle line:84%
+a week like when you're
+starving entrepreneur trying
+
+00:21:09.100 --> 00:21:11.530 align:middle line:90%
+to make your own business.
+
+00:21:11.530 --> 00:21:14.395 align:middle line:84%
+So ramen is an example
+of an inferior good,
+
+00:21:14.395 --> 00:21:16.810 align:middle line:84%
+a good that as you get
+richer, you have less of it
+
+00:21:16.810 --> 00:21:20.740 align:middle line:84%
+because basically you're only
+eating it because it was cheap.
+
+00:21:20.740 --> 00:21:25.990 align:middle line:84%
+Now even within normal
+goods, we have a distinction,
+
+00:21:25.990 --> 00:21:27.910 align:middle line:84%
+which is within normal
+goods, we distinguish
+
+00:21:27.910 --> 00:21:30.820 align:middle line:84%
+between two things, which
+is gamma greater than 1,
+
+00:21:30.820 --> 00:21:34.275 align:middle line:90%
+and gamma less than 1.
+
+00:21:34.275 --> 00:21:36.650 align:middle line:84%
+What do you think we call
+goods with gamma greater than 1
+
+00:21:36.650 --> 00:21:37.830 align:middle line:90%
+versus gamma less than 1?
+
+00:21:37.830 --> 00:21:41.000 align:middle line:84%
+And this relates to examples
+that were given before.
+
+00:21:41.000 --> 00:21:41.872 align:middle line:90%
+Yeah.
+
+00:21:41.872 --> 00:21:42.830 align:middle line:90%
+AUDIENCE: Luxury goods.
+
+00:21:42.830 --> 00:21:43.940 align:middle line:90%
+JONATHAN GRUBER: Are which one?
+
+00:21:43.940 --> 00:21:44.960 align:middle line:90%
+AUDIENCE: Greater than 1.
+
+00:21:44.960 --> 00:21:46.293 align:middle line:90%
+JONATHAN GRUBER: Greater than 1.
+
+00:21:46.293 --> 00:21:50.120 align:middle line:84%
+So basically, luxury goods are
+where as your income rises,
+
+00:21:50.120 --> 00:21:53.550 align:middle line:84%
+the percent of your income
+spent on the good goes up.
+
+00:21:53.550 --> 00:21:54.920 align:middle line:90%
+Let's be very clear.
+
+00:21:54.920 --> 00:21:57.260 align:middle line:84%
+As your income rises, you
+consume more of everything
+
+00:21:57.260 --> 00:21:58.550 align:middle line:90%
+generally.
+
+00:21:58.550 --> 00:22:02.340 align:middle line:84%
+But it's, how does the
+budget share change?
+
+00:22:02.340 --> 00:22:04.760 align:middle line:84%
+Do you spend more and more
+of your budget on that good
+
+00:22:04.760 --> 00:22:05.880 align:middle line:90%
+as you get richer?
+
+00:22:05.880 --> 00:22:07.920 align:middle line:84%
+And that's what we
+call a luxury good.
+
+00:22:07.920 --> 00:22:12.150 align:middle line:84%
+So a classic luxury good would
+be eating at restaurants.
+
+00:22:12.150 --> 00:22:14.523 align:middle line:84%
+When you're poor,
+you have to buy--
+
+00:22:14.523 --> 00:22:16.940 align:middle line:84%
+you have to make your own
+dinners because the restaurant's
+
+00:22:16.940 --> 00:22:17.910 align:middle line:90%
+too expensive.
+
+00:22:17.910 --> 00:22:20.960 align:middle line:84%
+As you get richer, a larger
+and larger share of your budget
+
+00:22:20.960 --> 00:22:24.945 align:middle line:84%
+will be consumed by
+eating at restaurants.
+
+00:22:24.945 --> 00:22:25.820 align:middle line:90%
+That's a luxury good.
+
+00:22:25.820 --> 00:22:27.090 align:middle line:90%
+What about gamma less than 1?
+
+00:22:27.090 --> 00:22:27.840 align:middle line:90%
+What we call that?
+
+00:22:27.840 --> 00:22:31.270 align:middle line:90%
+
+
+00:22:31.270 --> 00:22:33.110 align:middle line:90%
+Got any ideas?
+
+00:22:33.110 --> 00:22:33.950 align:middle line:90%
+Gamma less than 1.
+
+00:22:33.950 --> 00:22:34.450 align:middle line:90%
+Yeah.
+
+00:22:34.450 --> 00:22:35.290 align:middle line:90%
+AUDIENCE: Giffen good.
+
+00:22:35.290 --> 00:22:36.200 align:middle line:90%
+JONATHAN GRUBER: What's that?
+
+00:22:36.200 --> 00:22:37.030 align:middle line:90%
+AUDIENCE: Giffen good.
+
+00:22:37.030 --> 00:22:37.863 align:middle line:90%
+JONATHAN GRUBER: No.
+
+00:22:37.863 --> 00:22:40.743 align:middle line:84%
+Giffen good is-- well,
+we'll come back to that.
+
+00:22:40.743 --> 00:22:41.660 align:middle line:90%
+You're one step ahead.
+
+00:22:41.660 --> 00:22:42.500 align:middle line:90%
+Gamma less than 1.
+
+00:22:42.500 --> 00:22:43.430 align:middle line:90%
+Simpler than that.
+
+00:22:43.430 --> 00:22:47.230 align:middle line:84%
+So if these are
+luxuries, what are these?
+
+00:22:47.230 --> 00:22:49.990 align:middle line:90%
+Necessities.
+
+00:22:49.990 --> 00:22:51.390 align:middle line:90%
+Sorry for the small writing.
+
+00:22:51.390 --> 00:22:54.100 align:middle line:90%
+
+
+00:22:54.100 --> 00:22:54.940 align:middle line:90%
+Necessities.
+
+00:22:54.940 --> 00:22:57.680 align:middle line:84%
+These are goods where
+as your income goes up,
+
+00:22:57.680 --> 00:22:59.000 align:middle line:90%
+you don't have less of them.
+
+00:22:59.000 --> 00:23:00.470 align:middle line:90%
+Ramen is an inferior good.
+
+00:23:00.470 --> 00:23:02.480 align:middle line:90%
+You literally have less ramen.
+
+00:23:02.480 --> 00:23:04.930 align:middle line:90%
+But this is like eating at home.
+
+00:23:04.930 --> 00:23:06.650 align:middle line:84%
+Eating at home, you
+don't necessarily--
+
+00:23:06.650 --> 00:23:10.360 align:middle line:84%
+you don't spend less on eating
+at home as you get richer,
+
+00:23:10.360 --> 00:23:12.200 align:middle line:84%
+but you might spend
+a lower share.
+
+00:23:12.200 --> 00:23:14.120 align:middle line:90%
+Or this could be clothes.
+
+00:23:14.120 --> 00:23:16.870 align:middle line:90%
+Or this could be rent.
+
+00:23:16.870 --> 00:23:19.283 align:middle line:84%
+Things where if I get rich,
+you get a nicer apartment.
+
+00:23:19.283 --> 00:23:21.200 align:middle line:84%
+But if you get really
+rich-- when you're poor,
+
+00:23:21.200 --> 00:23:23.138 align:middle line:84%
+your apartment is
+60% of your income.
+
+00:23:23.138 --> 00:23:24.680 align:middle line:84%
+When you're rich,
+it's going to fall.
+
+00:23:24.680 --> 00:23:25.600 align:middle line:90%
+Yeah.
+
+00:23:25.600 --> 00:23:28.340 align:middle line:84%
+AUDIENCE: So for necessities,
+it's less than 1,
+
+00:23:28.340 --> 00:23:29.357 align:middle line:90%
+but more than 0, right?
+
+00:23:29.357 --> 00:23:30.690 align:middle line:90%
+JONATHAN GRUBER: More than zero.
+
+00:23:30.690 --> 00:23:31.640 align:middle line:90%
+Exactly.
+
+00:23:31.640 --> 00:23:32.190 align:middle line:90%
+Exactly.
+
+00:23:32.190 --> 00:23:33.690 align:middle line:84%
+It's less than 1
+but more than zero.
+
+00:23:33.690 --> 00:23:34.565 align:middle line:90%
+That's a great point.
+
+00:23:34.565 --> 00:23:35.948 align:middle line:90%
+These are both greater than 1.
+
+00:23:35.948 --> 00:23:37.740 align:middle line:84%
+This is less than 1,
+but greater than zero.
+
+00:23:37.740 --> 00:23:39.390 align:middle line:84%
+If it's less than
+0, it's inferior.
+
+00:23:39.390 --> 00:23:41.240 align:middle line:84%
+So that's the
+interesting distinction
+
+00:23:41.240 --> 00:23:42.895 align:middle line:90%
+between necessity and inferior.
+
+00:23:42.895 --> 00:23:43.520 align:middle line:90%
+Let me explain.
+
+00:23:43.520 --> 00:23:44.280 align:middle line:90%
+It's very clear.
+
+00:23:44.280 --> 00:23:46.830 align:middle line:84%
+Inferior is-- it's
+very unclear, I mean.
+
+00:23:46.830 --> 00:23:48.840 align:middle line:84%
+Inferior is as your
+income goes up,
+
+00:23:48.840 --> 00:23:50.900 align:middle line:90%
+you literally have less of it.
+
+00:23:50.900 --> 00:23:53.730 align:middle line:84%
+Necessity as your income
+goes up, you have more of it.
+
+00:23:53.730 --> 00:23:57.120 align:middle line:84%
+But it goes-- but it rises
+slower than your income.
+
+00:23:57.120 --> 00:23:59.280 align:middle line:90%
+So rent is the perfect example.
+
+00:23:59.280 --> 00:24:01.980 align:middle line:84%
+Richer people have nicer
+apartments than poorer people,
+
+00:24:01.980 --> 00:24:03.980 align:middle line:84%
+but richer people
+spend a smaller share
+
+00:24:03.980 --> 00:24:07.740 align:middle line:84%
+of their budget on apartments
+than do poorer people.
+
+00:24:07.740 --> 00:24:09.030 align:middle line:90%
+It's a necessity.
+
+00:24:09.030 --> 00:24:12.360 align:middle line:84%
+Richer people have nicer
+watches than poor people,
+
+00:24:12.360 --> 00:24:14.230 align:middle line:84%
+and it's a rising
+share of their budget
+
+00:24:14.230 --> 00:24:16.730 align:middle line:84%
+as they get richer because they
+don't have a nice watch when
+
+00:24:16.730 --> 00:24:17.355 align:middle line:90%
+they're poorer.
+
+00:24:17.355 --> 00:24:20.150 align:middle line:84%
+And as they get rich, they
+buy nicer, nicer watches.
+
+00:24:20.150 --> 00:24:21.323 align:middle line:90%
+Yeah.
+
+00:24:21.323 --> 00:24:23.690 align:middle line:84%
+AUDIENCE: Is there a way
+to connect [INAUDIBLE]?
+
+00:24:23.690 --> 00:24:27.640 align:middle line:84%
+JONATHAN GRUBER: We're going
+to do that in one minute.
+
+00:24:27.640 --> 00:24:29.920 align:middle line:90%
+Other questions?
+
+00:24:29.920 --> 00:24:32.920 align:middle line:84%
+These are the
+primitives that allow
+
+00:24:32.920 --> 00:24:38.770 align:middle line:84%
+us to go on to do
+the fundamental goal
+
+00:24:38.770 --> 00:24:44.268 align:middle line:84%
+of this lecture, which is to
+get behind the mechanics of what
+
+00:24:44.268 --> 00:24:45.560 align:middle line:90%
+happens when you change prices.
+
+00:24:45.560 --> 00:24:46.518 align:middle line:90%
+Does everyone get this?
+
+00:24:46.518 --> 00:24:48.310 align:middle line:90%
+Can I put this up?
+
+00:24:48.310 --> 00:24:49.000 align:middle line:90%
+OK.
+
+00:24:49.000 --> 00:24:50.680 align:middle line:90%
+What happens?
+
+00:24:50.680 --> 00:24:55.150 align:middle line:84%
+What's the mechanics of what
+happens when you change prices?
+
+00:24:55.150 --> 00:24:57.773 align:middle line:84%
+Now you said-- you
+say, John, you just
+
+00:24:57.773 --> 00:24:59.690 align:middle line:84%
+showed us what happens
+when you change prices.
+
+00:24:59.690 --> 00:25:02.177 align:middle line:84%
+The price goes up,
+people want less of it.
+
+00:25:02.177 --> 00:25:04.010 align:middle line:84%
+The price goes down,
+people want more of it.
+
+00:25:04.010 --> 00:25:05.950 align:middle line:84%
+You derived the demand curve,
+Let us go a half hour early.
+
+00:25:05.950 --> 00:25:08.690 align:middle line:84%
+And I say, no, I will not
+let you go a half hour early,
+
+00:25:08.690 --> 00:25:13.480 align:middle line:84%
+because there's actually a very
+important underlying mechanics
+
+00:25:13.480 --> 00:25:15.680 align:middle line:90%
+going on when the price changes.
+
+00:25:15.680 --> 00:25:20.710 align:middle line:84%
+And this mechanics is largely
+not so relevant for most goods
+
+00:25:20.710 --> 00:25:23.060 align:middle line:84%
+we do, but for some goods
+if we delay the semester,
+
+00:25:23.060 --> 00:25:24.050 align:middle line:90%
+it'll be critical.
+
+00:25:24.050 --> 00:25:26.467 align:middle line:84%
+And that's why it's important
+to understand the mechanics.
+
+00:25:26.467 --> 00:25:30.660 align:middle line:84%
+And this is basically the
+fact that when a price
+
+00:25:30.660 --> 00:25:33.580 align:middle line:90%
+changes, when a price changes--
+
+00:25:33.580 --> 00:25:35.945 align:middle line:84%
+so this is called mechanics
+of a price change.
+
+00:25:35.945 --> 00:25:39.330 align:middle line:90%
+
+
+00:25:39.330 --> 00:25:42.533 align:middle line:84%
+When a price changes, two
+things happen simultaneously.
+
+00:25:42.533 --> 00:25:44.950 align:middle line:84%
+You may not realize it, but
+actually when a price changes,
+
+00:25:44.950 --> 00:25:46.650 align:middle line:90%
+two things happen.
+
+00:25:46.650 --> 00:25:50.660 align:middle line:84%
+The first is what we call
+the substitution effect.
+
+00:25:50.660 --> 00:25:56.400 align:middle line:90%
+
+
+00:25:56.400 --> 00:26:01.690 align:middle line:84%
+The substitution effect, which
+is when relative prices change,
+
+00:26:01.690 --> 00:26:03.990 align:middle line:84%
+you want to shift away
+from the good that's
+
+00:26:03.990 --> 00:26:06.780 align:middle line:84%
+gotten relatively expensive
+towards the good that's
+
+00:26:06.780 --> 00:26:09.690 align:middle line:90%
+gotten less expensive.
+
+00:26:09.690 --> 00:26:10.982 align:middle line:90%
+That's the substitution effect.
+
+00:26:10.982 --> 00:26:12.440 align:middle line:84%
+And you say yeah,
+that makes sense.
+
+00:26:12.440 --> 00:26:13.500 align:middle line:90%
+That's a price change.
+
+00:26:13.500 --> 00:26:18.930 align:middle line:84%
+But the second one
+is the income effect,
+
+00:26:18.930 --> 00:26:22.980 align:middle line:84%
+which is when a price changes,
+you're also effectively
+
+00:26:22.980 --> 00:26:24.430 align:middle line:90%
+richer or poorer.
+
+00:26:24.430 --> 00:26:27.430 align:middle line:84%
+And that also
+affects your demand.
+
+00:26:27.430 --> 00:26:30.670 align:middle line:84%
+So when a price changes,
+two things happen.
+
+00:26:30.670 --> 00:26:33.160 align:middle line:84%
+Goods become
+differentially attractive
+
+00:26:33.160 --> 00:26:35.420 align:middle line:90%
+and you're richer or poorer.
+
+00:26:35.420 --> 00:26:38.352 align:middle line:84%
+And both things drive your
+response to that price change.
+
+00:26:38.352 --> 00:26:40.810 align:middle line:84%
+And it turns out, understanding
+the difference between them
+
+00:26:40.810 --> 00:26:42.310 align:middle line:84%
+will end up being critical
+for a number of things
+
+00:26:42.310 --> 00:26:43.617 align:middle line:90%
+we'll do this semester.
+
+00:26:43.617 --> 00:26:45.450 align:middle line:84%
+And that's why I'm
+bothering telling you so.
+
+00:26:45.450 --> 00:26:50.860 align:middle line:90%
+
+
+00:26:50.860 --> 00:26:52.947 align:middle line:84%
+So to understand
+this, we're going
+
+00:26:52.947 --> 00:26:55.030 align:middle line:84%
+to go through one of the
+more complicated examples
+
+00:26:55.030 --> 00:26:56.120 align:middle line:90%
+of this class.
+
+00:26:56.120 --> 00:26:58.430 align:middle line:84%
+So that's why I'm
+leaving time for it.
+
+00:26:58.430 --> 00:27:00.790 align:middle line:84%
+We're going to talk
+about decomposing a price
+
+00:27:00.790 --> 00:27:04.060 align:middle line:84%
+change into an income
+and substitution effect.
+
+00:27:04.060 --> 00:27:06.433 align:middle line:84%
+And then we're going to do
+the math of this in section.
+
+00:27:06.433 --> 00:27:08.350 align:middle line:84%
+Or did we-- yeah, and
+we'll do the mathematics
+
+00:27:08.350 --> 00:27:09.050 align:middle line:90%
+of this in section.
+
+00:27:09.050 --> 00:27:11.550 align:middle line:84%
+It's hard enough I'll do the
+graphics here in the intuition.
+
+00:27:11.550 --> 00:27:14.220 align:middle line:84%
+The math will be
+covered in section.
+
+00:27:14.220 --> 00:27:17.510 align:middle line:84%
+So now let's go back
+to our classic example.
+
+00:27:17.510 --> 00:27:21.080 align:middle line:84%
+We start at point A. We're on
+original budget constraint 1.
+
+00:27:21.080 --> 00:27:22.720 align:middle line:90%
+So this is figure 4.5.
+
+00:27:22.720 --> 00:27:24.370 align:middle line:90%
+Look at BC1.
+
+00:27:24.370 --> 00:27:25.800 align:middle line:84%
+That's original
+budget constraint,
+
+00:27:25.800 --> 00:27:28.017 align:middle line:84%
+and our indifference curve
+is tangent at point A.
+
+00:27:28.017 --> 00:27:30.100 align:middle line:84%
+So as we've said a number
+of times this semester--
+
+00:27:30.100 --> 00:27:33.970 align:middle line:84%
+this lecture, we choose six
+cookies and three pizzas.
+
+00:27:33.970 --> 00:27:36.840 align:middle line:90%
+That's our base case.
+
+00:27:36.840 --> 00:27:43.140 align:middle line:84%
+Now, imagine that the price of
+cookies rises from $2 to $3.
+
+00:27:43.140 --> 00:27:44.290 align:middle line:90%
+Well, we know what happens.
+
+00:27:44.290 --> 00:27:46.420 align:middle line:84%
+We solved for that already
+earlier in this lecture.
+
+00:27:46.420 --> 00:27:48.280 align:middle line:84%
+When the price of cookies
+rise from $2 to $3,
+
+00:27:48.280 --> 00:27:49.863 align:middle line:84%
+we know you move
+from point A to point
+
+00:27:49.863 --> 00:27:52.793 align:middle line:84%
+C. You move from consuming
+six cookies and three
+
+00:27:52.793 --> 00:27:55.210 align:middle line:84%
+slices of pizza to four cookies
+and three slices of pizza.
+
+00:27:55.210 --> 00:27:56.410 align:middle line:90%
+We already solved for that.
+
+00:27:56.410 --> 00:27:56.910 align:middle line:90%
+Great.
+
+00:27:56.910 --> 00:27:57.827 align:middle line:90%
+You already know that.
+
+00:27:57.827 --> 00:27:58.690 align:middle line:90%
+Why aren't we done?
+
+00:27:58.690 --> 00:28:01.740 align:middle line:84%
+We aren't done because that's
+composed of two effects.
+
+00:28:01.740 --> 00:28:04.680 align:middle line:84%
+A substitution effect
+and income effect.
+
+00:28:04.680 --> 00:28:06.040 align:middle line:90%
+How do we measure these?
+
+00:28:06.040 --> 00:28:09.180 align:middle line:84%
+Well, the way we do
+it graphically is we
+
+00:28:09.180 --> 00:28:11.670 align:middle line:84%
+say the substitution
+effect is technically
+
+00:28:11.670 --> 00:28:16.710 align:middle line:84%
+defined as the change in
+the quantity purchased
+
+00:28:16.710 --> 00:28:18.940 align:middle line:90%
+holding utility constant.
+
+00:28:18.940 --> 00:28:27.130 align:middle line:84%
+So it's delta q at u bar
+holding your utility constant.
+
+00:28:27.130 --> 00:28:31.360 align:middle line:84%
+How would you change
+your mix of goods?
+
+00:28:31.360 --> 00:28:32.870 align:middle line:90%
+How do we measure that?
+
+00:28:32.870 --> 00:28:35.540 align:middle line:84%
+We measure by drawing an
+imaginary budget constraint,
+
+00:28:35.540 --> 00:28:36.873 align:middle line:90%
+BC prime.
+
+00:28:36.873 --> 00:28:39.040 align:middle line:84%
+This isn't a real budget
+constraint, it's imaginary.
+
+00:28:39.040 --> 00:28:40.790 align:middle line:90%
+And we find the point.
+
+00:28:40.790 --> 00:28:42.080 align:middle line:90%
+And what is BC prime?
+
+00:28:42.080 --> 00:28:43.670 align:middle line:90%
+BC prime has two features.
+
+00:28:43.670 --> 00:28:48.010 align:middle line:84%
+First of all, it is parallel
+to the new budget constraint.
+
+00:28:48.010 --> 00:28:52.430 align:middle line:84%
+It's parallel to the-- it's
+got the new price ratios.
+
+00:28:52.430 --> 00:28:55.240 align:middle line:84%
+The slope of the new budget
+constraint of BC prime
+
+00:28:55.240 --> 00:28:56.990 align:middle line:90%
+is the same as BC2.
+
+00:28:56.990 --> 00:28:58.490 align:middle line:90%
+So minus 3/4, right?
+
+00:28:58.490 --> 00:29:03.350 align:middle line:84%
+That was the-- the slope
+was, yeah, minus 3/4.
+
+00:29:03.350 --> 00:29:06.680 align:middle line:84%
+So the new budget constraint
+has a slope of minus 3/4.
+
+00:29:06.680 --> 00:29:11.270 align:middle line:84%
+But it is tangent to the
+original indifference curve,
+
+00:29:11.270 --> 00:29:14.200 align:middle line:90%
+the one that contains point A.
+
+00:29:14.200 --> 00:29:17.238 align:middle line:84%
+So once again, how do we
+measure the substitution effect?
+
+00:29:17.238 --> 00:29:19.280 align:middle line:84%
+We measure it by drawing
+a new budget constraint,
+
+00:29:19.280 --> 00:29:22.500 align:middle line:84%
+an imaginary budget
+constraint, that is parallel
+
+00:29:22.500 --> 00:29:23.800 align:middle line:90%
+to the new budget constraint.
+
+00:29:23.800 --> 00:29:27.730 align:middle line:84%
+It's the new price ratio,
+minus 3/4 instead of minus 1/2,
+
+00:29:27.730 --> 00:29:30.400 align:middle line:84%
+but tangent to the old
+indifference curve.
+
+00:29:30.400 --> 00:29:31.870 align:middle line:84%
+And think about
+what that's doing.
+
+00:29:31.870 --> 00:29:34.150 align:middle line:84%
+We're showing you the
+change in quantity
+
+00:29:34.150 --> 00:29:36.040 align:middle line:90%
+you get at a constant utility.
+
+00:29:36.040 --> 00:29:37.600 align:middle line:90%
+How do we keep utility constant?
+
+00:29:37.600 --> 00:29:39.800 align:middle line:84%
+We stay in the same
+indifference curve.
+
+00:29:39.800 --> 00:29:41.550 align:middle line:84%
+So by staying the same
+indifference curve,
+
+00:29:41.550 --> 00:29:43.090 align:middle line:90%
+we're holding utility constant.
+
+00:29:43.090 --> 00:29:46.140 align:middle line:84%
+And we're showing you that
+even with utility constant,
+
+00:29:46.140 --> 00:29:48.240 align:middle line:90%
+you would want fewer cookies.
+
+00:29:48.240 --> 00:29:51.190 align:middle line:84%
+Why would you want-- why
+would you want fewer cookies?
+
+00:29:51.190 --> 00:29:53.830 align:middle line:84%
+You'd move from six
+cookies to 4.89 cookies.
+
+00:29:53.830 --> 00:29:54.570 align:middle line:90%
+Why?
+
+00:29:54.570 --> 00:29:59.040 align:middle line:84%
+Because cookies have gotten more
+expensive relative to pizza.
+
+00:29:59.040 --> 00:30:00.400 align:middle line:90%
+That's the pure substitution.
+
+00:30:00.400 --> 00:30:01.660 align:middle line:84%
+It doesn't matter if
+you're rich or poor.
+
+00:30:01.660 --> 00:30:03.535 align:middle line:84%
+It's just cookies have
+gotten more expensive,
+
+00:30:03.535 --> 00:30:05.043 align:middle line:90%
+so you want fewer of them.
+
+00:30:05.043 --> 00:30:06.960 align:middle line:84%
+It's easy to understand
+this if we go directly
+
+00:30:06.960 --> 00:30:08.940 align:middle line:90%
+to the second effect.
+
+00:30:08.940 --> 00:30:15.398 align:middle line:84%
+If we go directly to the
+second effect, which is--
+
+00:30:15.398 --> 00:30:15.940 align:middle line:90%
+oh, well, no.
+
+00:30:15.940 --> 00:30:17.980 align:middle line:84%
+Actually, let me
+do one thing first.
+
+00:30:17.980 --> 00:30:22.630 align:middle line:84%
+I want to first prove to
+you that the substitution
+
+00:30:22.630 --> 00:30:25.450 align:middle line:90%
+effect is always negative.
+
+00:30:25.450 --> 00:30:31.010 align:middle line:84%
+The substitution effect
+is always negative.
+
+00:30:31.010 --> 00:30:32.510 align:middle line:90%
+So to prove that--
+
+00:30:32.510 --> 00:30:34.930 align:middle line:84%
+so graphically,
+we can prove that
+
+00:30:34.930 --> 00:30:40.150 align:middle line:84%
+by just noting that if you're
+on the same indifference curve
+
+00:30:40.150 --> 00:30:43.840 align:middle line:84%
+and you're tangent to a
+steeper budget constraint,
+
+00:30:43.840 --> 00:30:45.522 align:middle line:90%
+you must be to the left.
+
+00:30:45.522 --> 00:30:47.980 align:middle line:84%
+If I'm on the same indifference
+curve, the budget is steep,
+
+00:30:47.980 --> 00:30:50.330 align:middle line:84%
+then I must be to the left
+of the original point.
+
+00:30:50.330 --> 00:30:52.900 align:middle line:84%
+So it's got to be
+a negative effect.
+
+00:30:52.900 --> 00:30:57.460 align:middle line:84%
+Mathematically, think
+of this in five steps.
+
+00:30:57.460 --> 00:31:01.330 align:middle line:84%
+Step 1, the substitution
+effect puts you
+
+00:31:01.330 --> 00:31:06.190 align:middle line:84%
+at the tangency of the
+indifference curve and prices.
+
+00:31:06.190 --> 00:31:17.020 align:middle line:84%
+We know at that tangency that
+MUc over MUs equals pc over ps.
+
+00:31:17.020 --> 00:31:19.300 align:middle line:90%
+I just canceled the negatives.
+
+00:31:19.300 --> 00:31:20.370 align:middle line:90%
+We know those are equal.
+
+00:31:20.370 --> 00:31:22.860 align:middle line:84%
+At any tangency, we
+know those are equal.
+
+00:31:22.860 --> 00:31:25.020 align:middle line:90%
+At every tangency.
+
+00:31:25.020 --> 00:31:28.660 align:middle line:90%
+We know that this has gone up.
+
+00:31:28.660 --> 00:31:30.910 align:middle line:84%
+Price of cookies has gone
+up relative to pizza slices.
+
+00:31:30.910 --> 00:31:31.530 align:middle line:90%
+Right?
+
+00:31:31.530 --> 00:31:35.010 align:middle line:84%
+Once again, jump in if
+anything's not clear.
+
+00:31:35.010 --> 00:31:36.940 align:middle line:84%
+If that goes up,
+what has to happen?
+
+00:31:36.940 --> 00:31:38.800 align:middle line:90%
+This has to go up.
+
+00:31:38.800 --> 00:31:40.420 align:middle line:90%
+They have to be equal.
+
+00:31:40.420 --> 00:31:42.820 align:middle line:84%
+The right side went up, so
+the left side has to go up.
+
+00:31:42.820 --> 00:31:48.370 align:middle line:84%
+How do you make the marginal
+utility ratio go up?
+
+00:31:48.370 --> 00:31:51.870 align:middle line:84%
+How do you make it so that
+the ratio of marginal cookies
+
+00:31:51.870 --> 00:31:53.500 align:middle line:90%
+to marginal slices goes up?
+
+00:31:53.500 --> 00:31:54.930 align:middle line:90%
+What do you do?
+
+00:31:54.930 --> 00:31:58.500 align:middle line:90%
+How can you operationalize that?
+
+00:31:58.500 --> 00:32:00.370 align:middle line:84%
+Well, how do you make
+the numerator higher.
+
+00:32:00.370 --> 00:32:03.810 align:middle line:84%
+How do you make the marginal
+utility of cookies bigger?
+
+00:32:03.810 --> 00:32:04.330 align:middle line:90%
+Yeah.
+
+00:32:04.330 --> 00:32:05.580 align:middle line:90%
+AUDIENCE: By marginal utility.
+
+00:32:05.580 --> 00:32:06.100 align:middle line:90%
+JONATHAN GRUBER: Yeah.
+
+00:32:06.100 --> 00:32:08.190 align:middle line:84%
+Remember, marginal utilities are
+negative functions of quantity.
+
+00:32:08.190 --> 00:32:09.780 align:middle line:90%
+I said they're confusing.
+
+00:32:09.780 --> 00:32:14.040 align:middle line:84%
+The fewer cookies you have,
+the more each cookie is worth.
+
+00:32:14.040 --> 00:32:15.690 align:middle line:84%
+If you have fewer
+cookies, that means
+
+00:32:15.690 --> 00:32:17.165 align:middle line:90%
+you have to have more slices.
+
+00:32:17.165 --> 00:32:18.790 align:middle line:84%
+If you have more
+slices, what does that
+
+00:32:18.790 --> 00:32:20.332 align:middle line:84%
+do to the marginal
+utility of slices?
+
+00:32:20.332 --> 00:32:22.030 align:middle line:90%
+It lowers it.
+
+00:32:22.030 --> 00:32:27.290 align:middle line:84%
+So by shifting from cookies to
+slices, you lower the ratio--
+
+00:32:27.290 --> 00:32:29.990 align:middle line:84%
+I'm sorry, you raise the
+ratio of marginal utilities.
+
+00:32:29.990 --> 00:32:32.380 align:middle line:84%
+You raise the numerator
+and lower the denominator
+
+00:32:32.380 --> 00:32:34.210 align:middle line:90%
+through that shift.
+
+00:32:34.210 --> 00:32:39.250 align:middle line:84%
+So you therefore say that if
+you're going to be tangent
+
+00:32:39.250 --> 00:32:41.420 align:middle line:84%
+and you're going to have
+a higher price ratio,
+
+00:32:41.420 --> 00:32:47.803 align:middle line:84%
+you must have fewer cookies
+and more slices by definition.
+
+00:32:47.803 --> 00:32:49.720 align:middle line:84%
+And that's the proof
+that substitution effects
+
+00:32:49.720 --> 00:32:52.960 align:middle line:90%
+are negative.
+
+00:32:52.960 --> 00:32:53.620 align:middle line:90%
+OK?
+
+00:32:53.620 --> 00:32:55.516 align:middle line:90%
+Questions about that?
+
+00:32:55.516 --> 00:32:59.072 align:middle line:84%
+AUDIENCE: So the substitution
+effect is if the price goes up?
+
+00:32:59.072 --> 00:33:00.530 align:middle line:84%
+JONATHAN GRUBER:
+The price goes up.
+
+00:33:00.530 --> 00:33:01.330 align:middle line:90%
+Absolutely.
+
+00:33:01.330 --> 00:33:01.913 align:middle line:90%
+AUDIENCE: How?
+
+00:33:01.913 --> 00:33:03.913 align:middle line:84%
+JONATHAN GRUBER: I'll
+tell you that in a minute.
+
+00:33:03.913 --> 00:33:05.410 align:middle line:84%
+But this is if
+the price goes up.
+
+00:33:05.410 --> 00:33:05.910 align:middle line:90%
+OK.
+
+00:33:05.910 --> 00:33:08.810 align:middle line:90%
+
+
+00:33:08.810 --> 00:33:09.975 align:middle line:90%
+Other questions?
+
+00:33:09.975 --> 00:33:10.850 align:middle line:90%
+It's a good question.
+
+00:33:10.850 --> 00:33:12.020 align:middle line:90%
+Good clarification.
+
+00:33:12.020 --> 00:33:13.205 align:middle line:90%
+OK.
+
+00:33:13.205 --> 00:33:15.950 align:middle line:84%
+Now Let's go to the second
+effect, the income effect.
+
+00:33:15.950 --> 00:33:20.930 align:middle line:84%
+The income effect is
+measuring the change--
+
+00:33:20.930 --> 00:33:26.410 align:middle line:84%
+the effect of the delta
+quantity due to income
+
+00:33:26.410 --> 00:33:29.350 align:middle line:90%
+effectively rising.
+
+00:33:29.350 --> 00:33:30.680 align:middle line:90%
+What do you mean income rises?
+
+00:33:30.680 --> 00:33:33.220 align:middle line:90%
+Your income hasn't changed here.
+
+00:33:33.220 --> 00:33:35.770 align:middle line:84%
+Why has income
+effectively risen?
+
+00:33:35.770 --> 00:33:37.310 align:middle line:90%
+Why are you effectively rich?
+
+00:33:37.310 --> 00:33:38.200 align:middle line:90%
+I'm sorry.
+
+00:33:38.200 --> 00:33:38.720 align:middle line:90%
+I'm sorry.
+
+00:33:38.720 --> 00:33:39.410 align:middle line:90%
+The income has fallen.
+
+00:33:39.410 --> 00:33:39.910 align:middle line:90%
+My bad.
+
+00:33:39.910 --> 00:33:42.110 align:middle line:84%
+Your income is effectively
+falling in this case.
+
+00:33:42.110 --> 00:33:44.715 align:middle line:84%
+Why are you
+effectively poor now?
+
+00:33:44.715 --> 00:33:47.090 align:middle line:84%
+Your income hasn't changed,
+why are you effectively poor?
+
+00:33:47.090 --> 00:33:47.620 align:middle line:90%
+Yeah.
+
+00:33:47.620 --> 00:33:49.528 align:middle line:84%
+AUDIENCE: Opportunity
+set is constricted.
+
+00:33:49.528 --> 00:33:51.070 align:middle line:84%
+JONATHAN GRUBER:
+Your opportunity set
+
+00:33:51.070 --> 00:33:52.420 align:middle line:90%
+has been constricted.
+
+00:33:52.420 --> 00:33:55.510 align:middle line:84%
+So your income itself hasn't
+fallen, but your resources have,
+
+00:33:55.510 --> 00:33:57.410 align:middle line:84%
+what you can buy with
+that income has fallen.
+
+00:33:57.410 --> 00:34:00.790 align:middle line:90%
+You're effectively poor.
+
+00:34:00.790 --> 00:34:02.660 align:middle line:84%
+So it's not really
+that why has fallen,
+
+00:34:02.660 --> 00:34:05.725 align:middle line:84%
+it's why over the
+composite price.
+
+00:34:05.725 --> 00:34:09.469 align:middle line:90%
+The price level has fallen.
+
+00:34:09.469 --> 00:34:11.480 align:middle line:90%
+Why has the price levels fallen?
+
+00:34:11.480 --> 00:34:14.480 align:middle line:84%
+The overall price level
+in society has increased.
+
+00:34:14.480 --> 00:34:16.909 align:middle line:84%
+Pizza is the same,
+cookies are up.
+
+00:34:16.909 --> 00:34:19.110 align:middle line:84%
+So your effective
+income is falling.
+
+00:34:19.110 --> 00:34:21.980 align:middle line:90%
+Your real income has fallen.
+
+00:34:21.980 --> 00:34:23.707 align:middle line:90%
+OK, you're effectively poor.
+
+00:34:23.707 --> 00:34:24.540 align:middle line:90%
+What does that mean?
+
+00:34:24.540 --> 00:34:28.310 align:middle line:84%
+If you're effectively poor,
+what's going to happen?
+
+00:34:28.310 --> 00:34:29.850 align:middle line:90%
+Well, what does that depend on?
+
+00:34:29.850 --> 00:34:34.790 align:middle line:90%
+That depends on this.
+
+00:34:34.790 --> 00:34:36.739 align:middle line:84%
+That's why I bother
+telling you so.
+
+00:34:36.739 --> 00:34:39.120 align:middle line:90%
+I'm a big Doctor Seuss fan.
+
+00:34:39.120 --> 00:34:45.330 align:middle line:84%
+Basically, if it's a normal
+good and your income goes down,
+
+00:34:45.330 --> 00:34:46.560 align:middle line:90%
+what will you do?
+
+00:34:46.560 --> 00:34:48.230 align:middle line:90%
+You'll have less of it.
+
+00:34:48.230 --> 00:34:52.159 align:middle line:84%
+But if it's an inferior good
+and income goes down, what will
+
+00:34:52.159 --> 00:34:52.889 align:middle line:90%
+you do?
+
+00:34:52.889 --> 00:34:54.949 align:middle line:90%
+You'll have more of it.
+
+00:34:54.949 --> 00:34:57.660 align:middle line:84%
+So while the substitution
+effect can be signed,
+
+00:34:57.660 --> 00:35:00.135 align:middle line:90%
+the income effect cannot.
+
+00:35:00.135 --> 00:35:02.510 align:middle line:84%
+The effect cannot be signed
+because it depends on whether
+
+00:35:02.510 --> 00:35:03.820 align:middle line:90%
+it's a normal or inferior good.
+
+00:35:03.820 --> 00:35:06.782 align:middle line:90%
+
+
+00:35:06.782 --> 00:35:10.770 align:middle line:84%
+In the case we're showing
+here in figure 4.5,
+
+00:35:10.770 --> 00:35:12.900 align:middle line:90%
+this is a normal good.
+
+00:35:12.900 --> 00:35:15.450 align:middle line:84%
+So the income effect
+works in tandem
+
+00:35:15.450 --> 00:35:17.320 align:middle line:90%
+with the substitution effect.
+
+00:35:17.320 --> 00:35:19.330 align:middle line:84%
+The substitution
+effect, you want--
+
+00:35:19.330 --> 00:35:21.330 align:middle line:84%
+so you want fewer
+cookies for two reasons.
+
+00:35:21.330 --> 00:35:22.210 align:middle line:90%
+Here's the intuition.
+
+00:35:22.210 --> 00:35:23.252 align:middle line:90%
+Here's the key intuition.
+
+00:35:23.252 --> 00:35:25.450 align:middle line:84%
+You want fewer cookies
+for two reasons.
+
+00:35:25.450 --> 00:35:28.270 align:middle line:90%
+First, cookies are a worse deal.
+
+00:35:28.270 --> 00:35:32.160 align:middle line:84%
+Yet the opportunity cost
+of cookies has risen.
+
+00:35:32.160 --> 00:35:35.110 align:middle line:90%
+Second, you're effectively poor.
+
+00:35:35.110 --> 00:35:37.140 align:middle line:84%
+Your opportunity
+set is constricted,
+
+00:35:37.140 --> 00:35:39.600 align:middle line:90%
+and cookies are a normal good.
+
+00:35:39.600 --> 00:35:43.230 align:middle line:84%
+So for those two reasons,
+you want fewer cookies.
+
+00:35:43.230 --> 00:35:45.640 align:middle line:84%
+But what if cookies
+were an inferior good?
+
+00:35:45.640 --> 00:35:49.420 align:middle line:84%
+Then the graph would
+look like figure 4.6.
+
+00:35:49.420 --> 00:35:50.920 align:middle line:84%
+The graph will look
+like figure 4.6.
+
+00:35:50.920 --> 00:35:53.212 align:middle line:84%
+In this case, the substitution
+effect would go one way,
+
+00:35:53.212 --> 00:35:57.400 align:middle line:84%
+but the income effect
+would go the other way.
+
+00:35:57.400 --> 00:35:59.790 align:middle line:90%
+And the net would be unclear.
+
+00:35:59.790 --> 00:36:03.030 align:middle line:84%
+Now we've drawn figure 4.6 such
+that the demand for cookies
+
+00:36:03.030 --> 00:36:04.185 align:middle line:90%
+still falls.
+
+00:36:04.185 --> 00:36:05.810 align:middle line:84%
+But you don't have
+to draw it that way.
+
+00:36:05.810 --> 00:36:08.440 align:middle line:90%
+
+
+00:36:08.440 --> 00:36:11.500 align:middle line:84%
+So the key thing is
+the substitution effect
+
+00:36:11.500 --> 00:36:14.130 align:middle line:84%
+has to be the opposite of
+the sign of the price change
+
+00:36:14.130 --> 00:36:14.630 align:middle line:90%
+to negative.
+
+00:36:14.630 --> 00:36:16.370 align:middle line:84%
+But let's be clear,
+it's good clarification.
+
+00:36:16.370 --> 00:36:18.620 align:middle line:84%
+Substitution effect has to
+be the opposite of the sign
+
+00:36:18.620 --> 00:36:19.900 align:middle line:90%
+of the price change.
+
+00:36:19.900 --> 00:36:21.342 align:middle line:90%
+The income effect does not.
+
+00:36:21.342 --> 00:36:23.050 align:middle line:84%
+The income effect
+depends on whether it's
+
+00:36:23.050 --> 00:36:25.240 align:middle line:90%
+a normal or inferior good.
+
+00:36:25.240 --> 00:36:27.110 align:middle line:90%
+This is pretty confusing.
+
+00:36:27.110 --> 00:36:33.470 align:middle line:84%
+So I find it's useful to
+actually think about--
+
+00:36:33.470 --> 00:36:35.570 align:middle line:84%
+Well, let's actually
+rush through figure 4.6.
+
+00:36:35.570 --> 00:36:37.987 align:middle line:84%
+Let's talk about what figure
+4.6 is because it's not the--
+
+00:36:37.987 --> 00:36:39.200 align:middle line:90%
+I rushed through figure 4.6.
+
+00:36:39.200 --> 00:36:39.800 align:middle line:90%
+Let's go back.
+
+00:36:39.800 --> 00:36:42.020 align:middle line:84%
+Figure 4.6 is no longer
+pizza and cookies.
+
+00:36:42.020 --> 00:36:44.970 align:middle line:84%
+Figure 4.6 is now
+steak and potatoes.
+
+00:36:44.970 --> 00:36:46.970 align:middle line:84%
+Because pizza and cookies
+are both normal goods.
+
+00:36:46.970 --> 00:36:50.520 align:middle line:84%
+Potatoes is the
+classic inferior good.
+
+00:36:50.520 --> 00:36:51.020 align:middle line:90%
+Right?
+
+00:36:51.020 --> 00:36:52.850 align:middle line:84%
+Poor people, especially
+back in the day,
+
+00:36:52.850 --> 00:36:55.350 align:middle line:84%
+used to have to eat potatoes
+because they were cheap to grow
+
+00:36:55.350 --> 00:36:56.380 align:middle line:90%
+and very filling.
+
+00:36:56.380 --> 00:36:58.930 align:middle line:90%
+And steak was unaffordable.
+
+00:36:58.930 --> 00:37:01.020 align:middle line:84%
+But basically as
+you get richer, you
+
+00:37:01.020 --> 00:37:03.680 align:middle line:84%
+want fewer potatoes
+and more steak
+
+00:37:03.680 --> 00:37:05.600 align:middle line:84%
+Especially in
+agricultural society.
+
+00:37:05.600 --> 00:37:09.730 align:middle line:84%
+So let's say originally
+people are at BC1 where
+
+00:37:09.730 --> 00:37:14.760 align:middle line:84%
+the price of steak is $5,
+the price of potatoes is $1.
+
+00:37:14.760 --> 00:37:18.370 align:middle line:84%
+The price of steak is $5,
+the price of potatoes is $1.
+
+00:37:18.370 --> 00:37:20.170 align:middle line:84%
+And let's say their
+income is $25.
+
+00:37:20.170 --> 00:37:24.480 align:middle line:84%
+So in this example,
+income is 25.
+
+00:37:24.480 --> 00:37:33.915 align:middle line:84%
+The price of a steak is 5 and
+the price of potatoes is 1.
+
+00:37:33.915 --> 00:37:37.440 align:middle line:84%
+So the budget constraint
+looks like BC1.
+
+00:37:37.440 --> 00:37:42.180 align:middle line:84%
+You can do that for $25, you can
+have 25 potatoes or five steaks.
+
+00:37:42.180 --> 00:37:44.490 align:middle line:84%
+And let's say your preferences
+are such that you end up
+
+00:37:44.490 --> 00:37:47.970 align:middle line:84%
+at point A. You choose to have
+3 and 1/2 steaks and 7 and 1/2
+
+00:37:47.970 --> 00:37:49.140 align:middle line:90%
+potatoes.
+
+00:37:49.140 --> 00:37:51.120 align:middle line:84%
+Once again, I just got
+that through the magic
+
+00:37:51.120 --> 00:37:52.000 align:middle line:90%
+we showed you last time.
+
+00:37:52.000 --> 00:37:52.960 align:middle line:84%
+This is a constrained
+optimization.
+
+00:37:52.960 --> 00:37:54.710 align:middle line:84%
+I'm not writing down
+the utility function.
+
+00:37:54.710 --> 00:37:56.380 align:middle line:84%
+I'm just going right
+to the results.
+
+00:37:56.380 --> 00:37:58.710 align:middle line:90%
+But you know how to get there.
+
+00:37:58.710 --> 00:38:03.210 align:middle line:84%
+Now let's say that things
+change and the price of potatoes
+
+00:38:03.210 --> 00:38:07.230 align:middle line:90%
+rise to $3 a pound.
+
+00:38:07.230 --> 00:38:10.190 align:middle line:84%
+Steak is still $5 a pound,
+potatoes are now $3 a pound.
+
+00:38:10.190 --> 00:38:13.353 align:middle line:84%
+Now, what happens is your budget
+constraint shifts into BC2.
+
+00:38:13.353 --> 00:38:15.940 align:middle line:90%
+
+
+00:38:15.940 --> 00:38:18.350 align:middle line:84%
+Your budget constraint
+is pivoted in massively.
+
+00:38:18.350 --> 00:38:21.160 align:middle line:84%
+So now you still have five
+steaks and all you want
+
+00:38:21.160 --> 00:38:23.350 align:middle line:84%
+is steak, but you can
+only have 8.3 potatoes
+
+00:38:23.350 --> 00:38:25.330 align:middle line:90%
+on your $25 of income.
+
+00:38:25.330 --> 00:38:28.510 align:middle line:90%
+Your budget constraint is BC2.
+
+00:38:28.510 --> 00:38:29.187 align:middle line:90%
+What happens?
+
+00:38:29.187 --> 00:38:31.520 align:middle line:84%
+Well, let's look at the income
+and substitution effects.
+
+00:38:31.520 --> 00:38:34.300 align:middle line:84%
+The substitution effect we get
+by drawing an imaginary budget
+
+00:38:34.300 --> 00:38:35.680 align:middle line:90%
+constraint, BC prime.
+
+00:38:35.680 --> 00:38:37.580 align:middle line:84%
+What are the
+features of BC prime?
+
+00:38:37.580 --> 00:38:41.110 align:middle line:84%
+It is parallel to the
+new budget constraint,
+
+00:38:41.110 --> 00:38:44.920 align:middle line:84%
+but tangent to the old
+indifference curve.
+
+00:38:44.920 --> 00:38:48.670 align:middle line:90%
+And so that puts us at point B.
+
+00:38:48.670 --> 00:38:54.960 align:middle line:84%
+So substitution effect lowers
+our demand for potatoes from 7
+
+00:38:54.960 --> 00:38:56.800 align:middle line:90%
+and 1/2 to 4.
+
+00:38:56.800 --> 00:38:57.947 align:middle line:90%
+We knew it had to lower it.
+
+00:38:57.947 --> 00:38:59.780 align:middle line:84%
+Substitution effect is
+unambiguously signed.
+
+00:38:59.780 --> 00:39:02.350 align:middle line:84%
+The price went up, so you
+got to have fewer of them.
+
+00:39:02.350 --> 00:39:04.210 align:middle line:90%
+That's unambiguous.
+
+00:39:04.210 --> 00:39:07.420 align:middle line:84%
+The income effect,
+however, goes the other way
+
+00:39:07.420 --> 00:39:08.950 align:middle line:90%
+because potatoes are inferior.
+
+00:39:08.950 --> 00:39:10.783 align:middle line:84%
+In other words, now
+that you're so poor,
+
+00:39:10.783 --> 00:39:12.200 align:middle line:84%
+now potatoes are
+so expensive, you
+
+00:39:12.200 --> 00:39:13.950 align:middle line:84%
+don't have enough money
+for steak anymore.
+
+00:39:13.950 --> 00:39:15.490 align:middle line:84%
+So you got to have
+more potatoes.
+
+00:39:15.490 --> 00:39:16.720 align:middle line:90%
+It's ironic, right?
+
+00:39:16.720 --> 00:39:19.480 align:middle line:84%
+But basic potatoes getting
+expensive has made you poor.
+
+00:39:19.480 --> 00:39:22.980 align:middle line:84%
+When you're poor, you got
+to have more potatoes.
+
+00:39:22.980 --> 00:39:25.380 align:middle line:84%
+And so the income effect
+goes the other way
+
+00:39:25.380 --> 00:39:27.125 align:middle line:84%
+because potatoes are
+an inferior good.
+
+00:39:27.125 --> 00:39:28.500 align:middle line:84%
+So you, in effect,
+takes you back
+
+00:39:28.500 --> 00:39:32.940 align:middle line:84%
+from wanting four potatoes
+up to wanting five potatoes.
+
+00:39:32.940 --> 00:39:35.938 align:middle line:84%
+So the net effect, if we didn't
+talk about income substitution,
+
+00:39:35.938 --> 00:39:36.730 align:middle line:90%
+would we just see--
+
+00:39:36.730 --> 00:39:40.830 align:middle line:84%
+We draw demand curve, we
+just say, oh, well, demand
+
+00:39:40.830 --> 00:39:43.052 align:middle line:90%
+curves slope down.
+
+00:39:43.052 --> 00:39:45.457 align:middle line:84%
+We get a higher price
+leads to fewer potatoes,
+
+00:39:45.457 --> 00:39:47.790 align:middle line:84%
+but we'd miss the fact that
+the substitution effects are
+
+00:39:47.790 --> 00:39:48.986 align:middle line:90%
+going opposite directions.
+
+00:39:48.986 --> 00:39:51.630 align:middle line:90%
+
+
+00:39:51.630 --> 00:39:54.090 align:middle line:90%
+Questions about that example?
+
+00:39:54.090 --> 00:39:56.203 align:middle line:84%
+AUDIENCE: So the
+potatoes, that's
+
+00:39:56.203 --> 00:39:57.370 align:middle line:90%
+their price going up, right?
+
+00:39:57.370 --> 00:39:59.037 align:middle line:84%
+JONATHAN GRUBER: Yeah,
+they're all price
+
+00:39:59.037 --> 00:40:01.680 align:middle line:84%
+going-- there's the price
+of potatoes going up to 3.
+
+00:40:01.680 --> 00:40:06.160 align:middle line:84%
+I'm sorry, the price of
+potatoes went from 1 to 3.
+
+00:40:06.160 --> 00:40:07.270 align:middle line:90%
+OK.
+
+00:40:07.270 --> 00:40:09.140 align:middle line:90%
+Price went from 1 to 3.
+
+00:40:09.140 --> 00:40:10.638 align:middle line:84%
+That led to a
+substitution effect
+
+00:40:10.638 --> 00:40:11.930 align:middle line:90%
+that we know which way it goes.
+
+00:40:11.930 --> 00:40:13.305 align:middle line:84%
+When a price goes up, you
+want less of something
+
+00:40:13.305 --> 00:40:14.472 align:middle line:90%
+for the substitution effect.
+
+00:40:14.472 --> 00:40:16.630 align:middle line:84%
+But an income effect,
+that went the other way.
+
+00:40:16.630 --> 00:40:19.720 align:middle line:84%
+Now that leads to
+the natural question,
+
+00:40:19.720 --> 00:40:22.780 align:middle line:84%
+can you actually
+get an income effect
+
+00:40:22.780 --> 00:40:24.490 align:middle line:84%
+for an inferior good
+that ends up bigger
+
+00:40:24.490 --> 00:40:25.940 align:middle line:90%
+than the substitution effect?
+
+00:40:25.940 --> 00:40:29.300 align:middle line:84%
+That is, could you actually get
+demand curves to not slope down?
+
+00:40:29.300 --> 00:40:31.210 align:middle line:84%
+Think about what would
+happen if the income
+
+00:40:31.210 --> 00:40:34.730 align:middle line:84%
+effect was so big that it pushed
+you past the original point?
+
+00:40:34.730 --> 00:40:37.640 align:middle line:84%
+It pushed you to the right
+past the original intersection?
+
+00:40:37.640 --> 00:40:39.950 align:middle line:84%
+Well, that would
+imply something funky.
+
+00:40:39.950 --> 00:40:42.820 align:middle line:84%
+That would imply demand
+curves slope down.
+
+00:40:42.820 --> 00:40:44.990 align:middle line:84%
+Demand curves slope up
+instead of sloping down.
+
+00:40:44.990 --> 00:40:46.407 align:middle line:84%
+That imply demand
+curves slope up.
+
+00:40:46.407 --> 00:40:47.950 align:middle line:84%
+That would say
+higher prices make
+
+00:40:47.950 --> 00:40:50.250 align:middle line:84%
+you want more of something,
+which violates what
+
+00:40:50.250 --> 00:40:52.000 align:middle line:84%
+we-- the very first
+lecture of this class,
+
+00:40:52.000 --> 00:40:55.060 align:middle line:84%
+we said demand
+curves slope down.
+
+00:40:55.060 --> 00:40:57.850 align:middle line:84%
+But it's possible
+theoretically that you can get
+
+00:40:57.850 --> 00:40:59.325 align:middle line:90%
+what's called a Giffen good.
+
+00:40:59.325 --> 00:41:03.790 align:middle line:90%
+
+
+00:41:03.790 --> 00:41:07.830 align:middle line:84%
+A Giffen is a good where
+the income effect, the good
+
+00:41:07.830 --> 00:41:11.513 align:middle line:84%
+is so inferior that the
+income effect dominates
+
+00:41:11.513 --> 00:41:12.930 align:middle line:84%
+the substitution
+effect you end up
+
+00:41:12.930 --> 00:41:16.300 align:middle line:84%
+with a wrong signed relationship
+between price and demand.
+
+00:41:16.300 --> 00:41:18.120 align:middle line:84%
+You actually get
+that a higher price
+
+00:41:18.120 --> 00:41:23.160 align:middle line:84%
+leads to more demand, or an
+upward sloping demand curve.
+
+00:41:23.160 --> 00:41:25.300 align:middle line:90%
+Now, can that happen?
+
+00:41:25.300 --> 00:41:28.480 align:middle line:84%
+Well, I like the name Giffen
+because it rhymes with Griffin.
+
+00:41:28.480 --> 00:41:30.930 align:middle line:90%
+And Griffins are imaginary.
+
+00:41:30.930 --> 00:41:33.370 align:middle line:84%
+Giffen goods are also
+largely imaginary.
+
+00:41:33.370 --> 00:41:35.050 align:middle line:84%
+It's a great
+theoretical concept,
+
+00:41:35.050 --> 00:41:36.217 align:middle line:90%
+but they don't really exist.
+
+00:41:36.217 --> 00:41:36.810 align:middle line:90%
+Yeah.
+
+00:41:36.810 --> 00:41:37.710 align:middle line:90%
+AUDIENCE: A Veblen good.
+
+00:41:37.710 --> 00:41:38.940 align:middle line:84%
+JONATHAN GRUBER: A Veblen
+goods is a different--
+
+00:41:38.940 --> 00:41:40.732 align:middle line:84%
+Veblen, that's a totally
+different concept.
+
+00:41:40.732 --> 00:41:42.742 align:middle line:84%
+That's the concept
+that basically you
+
+00:41:42.742 --> 00:41:44.700 align:middle line:84%
+want more when the price
+is up because you care
+
+00:41:44.700 --> 00:41:46.500 align:middle line:90%
+about your social standing.
+
+00:41:46.500 --> 00:41:48.580 align:middle line:84%
+But that's a behavioral
+economics thing.
+
+00:41:48.580 --> 00:41:50.288 align:middle line:84%
+We'll come back to
+that type of behavior.
+
+00:41:50.288 --> 00:41:52.140 align:middle line:84%
+It's not a standard
+economics effect.
+
+00:41:52.140 --> 00:41:55.260 align:middle line:84%
+So Giffen goods
+really don't exist.
+
+00:41:55.260 --> 00:41:58.150 align:middle line:84%
+The classic example
+people often had was,
+
+00:41:58.150 --> 00:42:02.520 align:middle line:84%
+well, gee, when the
+price of potatoes
+
+00:42:02.520 --> 00:42:05.980 align:middle line:84%
+went up in Ireland because
+of the potato blight,
+
+00:42:05.980 --> 00:42:08.360 align:middle line:84%
+people ended up
+consuming more potatoes.
+
+00:42:08.360 --> 00:42:11.320 align:middle line:84%
+So potato consumption went
+up per person in Ireland
+
+00:42:11.320 --> 00:42:13.850 align:middle line:84%
+when the price of potatoes went
+up during the potato blight.
+
+00:42:13.850 --> 00:42:16.158 align:middle line:84%
+People said, aha, potatoes
+are a Giffen good.
+
+00:42:16.158 --> 00:42:17.450 align:middle line:90%
+But here's what they got wrong.
+
+00:42:17.450 --> 00:42:19.400 align:middle line:84%
+Here's where empirical
+economics is fun.
+
+00:42:19.400 --> 00:42:22.060 align:middle line:84%
+They miss the fact
+that what other effect
+
+00:42:22.060 --> 00:42:23.770 align:middle line:90%
+did the potato blight have?
+
+00:42:23.770 --> 00:42:26.920 align:middle line:84%
+It chased all the people who
+could afford it out of Ireland.
+
+00:42:26.920 --> 00:42:29.200 align:middle line:84%
+The only people who were
+left were super poor.
+
+00:42:29.200 --> 00:42:30.080 align:middle line:90%
+So, yeah.
+
+00:42:30.080 --> 00:42:32.225 align:middle line:84%
+So yeah, on average,
+potatoes per person went up.
+
+00:42:32.225 --> 00:42:34.100 align:middle line:84%
+But it wasn't that each
+person consumed more.
+
+00:42:34.100 --> 00:42:36.260 align:middle line:84%
+It's just the people who didn't
+consume many potatoes left.
+
+00:42:36.260 --> 00:42:38.690 align:middle line:84%
+And all the people left were
+just huge potato consumers.
+
+00:42:38.690 --> 00:42:41.930 align:middle line:84%
+So if you look at the data, you
+see potatoes per capita went up.
+
+00:42:41.930 --> 00:42:42.770 align:middle line:90%
+It's a Giffen good.
+
+00:42:42.770 --> 00:42:45.520 align:middle line:84%
+What you're missing is
+the capitas are different.
+
+00:42:45.520 --> 00:42:47.240 align:middle line:90%
+Each person needs more potatoes.
+
+00:42:47.240 --> 00:42:49.042 align:middle line:84%
+It's just the
+non-potato eaters left.
+
+00:42:49.042 --> 00:42:50.750 align:middle line:84%
+Those people left were
+the potato eaters.
+
+00:42:50.750 --> 00:42:52.700 align:middle line:84%
+And that's why empirical
+economics is fun
+
+00:42:52.700 --> 00:42:55.000 align:middle line:84%
+because it can help explain
+these kind of anomalies.
+
+00:42:55.000 --> 00:42:56.750 align:middle line:90%
+So where does this leave us?
+
+00:42:56.750 --> 00:43:00.431 align:middle line:84%
+Let's draw a chart here
+to explain this all.
+
+00:43:00.431 --> 00:43:02.850 align:middle line:84%
+So this, let's
+imagine we're going
+
+00:43:02.850 --> 00:43:05.820 align:middle line:90%
+to have here the price change.
+
+00:43:05.820 --> 00:43:07.300 align:middle line:90%
+The price change.
+
+00:43:07.300 --> 00:43:11.580 align:middle line:84%
+We're going to have the
+substitution effect, the income
+
+00:43:11.580 --> 00:43:17.020 align:middle line:90%
+effect, and the net effect.
+
+00:43:17.020 --> 00:43:20.730 align:middle line:84%
+And we're going to
+start with normal goods.
+
+00:43:20.730 --> 00:43:22.180 align:middle line:90%
+We start with normal goods.
+
+00:43:22.180 --> 00:43:25.620 align:middle line:84%
+So with normal goods
+if the price goes up,
+
+00:43:25.620 --> 00:43:29.340 align:middle line:84%
+like I just showed you,
+the substitution effect
+
+00:43:29.340 --> 00:43:30.550 align:middle line:90%
+must be negative.
+
+00:43:30.550 --> 00:43:34.020 align:middle line:84%
+It must be the opposite
+of the price change.
+
+00:43:34.020 --> 00:43:38.950 align:middle line:84%
+The income effect, if
+it's a normal good,
+
+00:43:38.950 --> 00:43:42.000 align:middle line:90%
+must also be negative.
+
+00:43:42.000 --> 00:43:45.870 align:middle line:84%
+Therefore, on net,
+you get a higher price
+
+00:43:45.870 --> 00:43:48.780 align:middle line:90%
+leads to lower demand.
+
+00:43:48.780 --> 00:43:50.620 align:middle line:84%
+Likewise, if the
+price goes down,
+
+00:43:50.620 --> 00:43:53.202 align:middle line:84%
+this is what this good
+question was highlighting.
+
+00:43:53.202 --> 00:43:54.910 align:middle line:84%
+I was just looking at
+the price going up.
+
+00:43:54.910 --> 00:43:57.190 align:middle line:84%
+Well, in that case, the
+substitution effect--
+
+00:43:57.190 --> 00:43:59.010 align:middle line:90%
+let's think about the intuition.
+
+00:43:59.010 --> 00:44:02.320 align:middle line:84%
+If the price of
+cookies went down,
+
+00:44:02.320 --> 00:44:04.720 align:middle line:84%
+we have just lowered
+the opportunity cost
+
+00:44:04.720 --> 00:44:06.880 align:middle line:90%
+of having cookies.
+
+00:44:06.880 --> 00:44:09.640 align:middle line:84%
+Therefore, we're going to want
+more cookies and fewer pizza
+
+00:44:09.640 --> 00:44:11.620 align:middle line:90%
+through the substitution effect.
+
+00:44:11.620 --> 00:44:14.050 align:middle line:84%
+So therefore, the
+substitution effect
+
+00:44:14.050 --> 00:44:17.620 align:middle line:84%
+will be positive if
+the price goes down.
+
+00:44:17.620 --> 00:44:20.410 align:middle line:84%
+The income effect
+will also be positive.
+
+00:44:20.410 --> 00:44:20.987 align:middle line:90%
+Why?
+
+00:44:20.987 --> 00:44:22.820 align:middle line:84%
+Why would the income
+effect will be positive
+
+00:44:22.820 --> 00:44:25.233 align:middle line:84%
+if the price of
+cookies goes down?
+
+00:44:25.233 --> 00:44:26.900 align:middle line:84%
+Why would the income
+effect be positive?
+
+00:44:26.900 --> 00:44:27.500 align:middle line:90%
+Yeah.
+
+00:44:27.500 --> 00:44:28.720 align:middle line:90%
+AUDIENCE: Because you're richer.
+
+00:44:28.720 --> 00:44:29.840 align:middle line:84%
+JONATHAN GRUBER: You're
+effectively richer.
+
+00:44:29.840 --> 00:44:32.010 align:middle line:84%
+You can buy more cookies
+with the same money.
+
+00:44:32.010 --> 00:44:34.010 align:middle line:84%
+Since you're richer, you
+want more normal goods.
+
+00:44:34.010 --> 00:44:36.310 align:middle line:84%
+Cookies are normal good,
+you want more cookies.
+
+00:44:36.310 --> 00:44:39.220 align:middle line:90%
+So this goes up.
+
+00:44:39.220 --> 00:44:41.140 align:middle line:84%
+Now what's more
+interesting is what
+
+00:44:41.140 --> 00:44:43.220 align:middle line:90%
+if these goods were inferior?
+
+00:44:43.220 --> 00:44:45.730 align:middle line:90%
+What if cookies were inferior?
+
+00:44:45.730 --> 00:44:49.120 align:middle line:84%
+So now when the
+price goes up, what
+
+00:44:49.120 --> 00:44:51.610 align:middle line:84%
+happens to the
+substitution effect?
+
+00:44:51.610 --> 00:44:53.890 align:middle line:84%
+The substitution
+effect, it goes down,
+
+00:44:53.890 --> 00:44:55.840 align:middle line:84%
+as this gentleman
+helpfully pointed.
+
+00:44:55.840 --> 00:44:56.900 align:middle line:90%
+It goes down.
+
+00:44:56.900 --> 00:44:57.400 align:middle line:90%
+Why?
+
+00:44:57.400 --> 00:44:59.200 align:middle line:84%
+Because we know the sign
+of substitution effects
+
+00:44:59.200 --> 00:45:00.940 align:middle line:84%
+are always the opposite
+of price change.
+
+00:45:00.940 --> 00:45:02.640 align:middle line:90%
+No mystery there.
+
+00:45:02.640 --> 00:45:06.430 align:middle line:84%
+Price goes up, substitution
+effect drives demand down.
+
+00:45:06.430 --> 00:45:08.580 align:middle line:84%
+Price goes down,
+substitution effect--
+
+00:45:08.580 --> 00:45:10.330 align:middle line:90%
+I'm sorry, goes up.
+
+00:45:10.330 --> 00:45:11.940 align:middle line:90%
+Yeah, right.
+
+00:45:11.940 --> 00:45:14.850 align:middle line:84%
+Price goes up, substitution
+effect drives demand down.
+
+00:45:14.850 --> 00:45:17.140 align:middle line:84%
+Price goes down, substitution
+effect drives demand up.
+
+00:45:17.140 --> 00:45:18.130 align:middle line:90%
+Those never change.
+
+00:45:18.130 --> 00:45:20.340 align:middle line:84%
+So here, if the price goes
+down, substitution effect
+
+00:45:20.340 --> 00:45:21.090 align:middle line:90%
+would be positive.
+
+00:45:21.090 --> 00:45:21.970 align:middle line:90%
+Those don't change.
+
+00:45:21.970 --> 00:45:24.570 align:middle line:84%
+What changes is
+the income effect.
+
+00:45:24.570 --> 00:45:28.890 align:middle line:84%
+If it's an inferior good,
+if it's an inferior good,
+
+00:45:28.890 --> 00:45:33.360 align:middle line:84%
+now when the price goes
+up, when the price goes up,
+
+00:45:33.360 --> 00:45:35.850 align:middle line:90%
+you want more of it.
+
+00:45:35.850 --> 00:45:39.420 align:middle line:84%
+And when the price goes
+down, you want less of it.
+
+00:45:39.420 --> 00:45:41.053 align:middle line:90%
+So the net is unclear.
+
+00:45:41.053 --> 00:45:46.215 align:middle line:90%
+
+
+00:45:46.215 --> 00:45:50.310 align:middle line:84%
+So once again, if
+goods are normal,
+
+00:45:50.310 --> 00:45:52.065 align:middle line:90%
+then demand curves look like--
+
+00:45:52.065 --> 00:45:54.722 align:middle line:90%
+then basically there's no--
+
+00:45:54.722 --> 00:45:56.430 align:middle line:84%
+if goods are normal,
+it seems like I just
+
+00:45:56.430 --> 00:45:57.970 align:middle line:90%
+wasted 20 minutes of your time.
+
+00:45:57.970 --> 00:45:58.670 align:middle line:90%
+Right?
+
+00:45:58.670 --> 00:45:59.750 align:middle line:84%
+because if goods
+are normal, it's
+
+00:45:59.750 --> 00:46:01.200 align:middle line:84%
+like, well, look, yeah,
+they build on each other,
+
+00:46:01.200 --> 00:46:03.492 align:middle line:84%
+but we end up in the same
+place and the constraints are
+
+00:46:03.492 --> 00:46:04.830 align:middle line:90%
+imaginary anyway, so who cares?
+
+00:46:04.830 --> 00:46:07.850 align:middle line:84%
+The answer is, I'll tell you
+why we care in three or four--
+
+00:46:07.850 --> 00:46:10.280 align:middle line:90%
+in about six lectures.
+
+00:46:10.280 --> 00:46:13.760 align:middle line:84%
+Because it turns out when you
+make your decisions about how
+
+00:46:13.760 --> 00:46:16.370 align:middle line:84%
+hard you're going to work or
+how much you're going to save,
+
+00:46:16.370 --> 00:46:17.912 align:middle line:84%
+income substitution
+effects are going
+
+00:46:17.912 --> 00:46:20.300 align:middle line:84%
+to start to work
+against each other.
+
+00:46:20.300 --> 00:46:22.040 align:middle line:84%
+This case is only
+really interesting
+
+00:46:22.040 --> 00:46:23.340 align:middle line:90%
+if the income effects--
+
+00:46:23.340 --> 00:46:25.457 align:middle line:84%
+if it's an inferior
+good, and then
+
+00:46:25.457 --> 00:46:26.790 align:middle line:90%
+you get some interesting things.
+
+00:46:26.790 --> 00:46:29.123 align:middle line:84%
+Although in practice, we don't
+really have Giffen goods.
+
+00:46:29.123 --> 00:46:31.550 align:middle line:84%
+But in theory, at least you
+can get interesting things.
+
+00:46:31.550 --> 00:46:32.360 align:middle line:90%
+OK?
+
+00:46:32.360 --> 00:46:34.940 align:middle line:90%
+Questions about that?
+
+00:46:34.940 --> 00:46:35.630 align:middle line:90%
+OK.
+
+00:46:35.630 --> 00:46:37.583 align:middle line:84%
+One other announcement--
+please don't go.
+
+00:46:37.583 --> 00:46:39.500 align:middle line:84%
+I really love that you
+guys come after lecture
+
+00:46:39.500 --> 00:46:40.350 align:middle line:90%
+and ask me questions.
+
+00:46:40.350 --> 00:46:40.890 align:middle line:90%
+That's awesome.
+
+00:46:40.890 --> 00:46:42.265 align:middle line:84%
+I just do have to
+say on Mondays,
+
+00:46:42.265 --> 00:46:44.300 align:middle line:84%
+I have to book out of
+here fairly quickly,
+
+00:46:44.300 --> 00:46:45.540 align:middle line:90%
+so don't feel dissed.
+
+00:46:45.540 --> 00:46:46.680 align:middle line:90%
+I do have office hours.
+
+00:46:46.680 --> 00:46:48.930 align:middle line:84%
+And if you can't make the
+office hours, just email me.
+
+00:46:48.930 --> 00:46:50.532 align:middle line:90%
+I'm in the office lots of times.
+
+00:46:50.532 --> 00:46:51.240 align:middle line:90%
+So just email me.
+
+00:46:51.240 --> 00:46:51.990 align:middle line:90%
+We can talk.
+
+00:46:51.990 --> 00:46:53.490 align:middle line:90%
+Thanks.
+
+00:46:53.490 --> 00:46:55.210 align:middle line:90%
+AUDIENCE: Thank you.
+
+00:46:55.210 --> 00:46:58.000 align:middle line:90%

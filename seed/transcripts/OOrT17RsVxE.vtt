@@ -1,0 +1,5505 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.936 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.936 --> 00:00:03.388 align:middle line:90%
+[RUSTLING]
+
+00:00:03.388 --> 00:00:05.808 align:middle line:90%
+[CLICKING]
+
+00:00:05.808 --> 00:00:11.616 align:middle line:90%
+
+
+00:00:11.616 --> 00:00:15.040 align:middle line:84%
+BERTHOLD HORN: We talked
+some about noise gain.
+
+00:00:15.040 --> 00:00:24.110 align:middle line:84%
+And in the 1D case where
+we have one unknown and one
+
+00:00:24.110 --> 00:00:26.040 align:middle line:84%
+measurement, it
+was pretty simple
+
+00:00:26.040 --> 00:00:31.195 align:middle line:84%
+because we just looked at
+the inverse of the slope.
+
+00:00:31.195 --> 00:00:42.270 align:middle line:90%
+
+
+00:00:42.270 --> 00:00:44.960 align:middle line:84%
+So we had some
+small increment here
+
+00:00:44.960 --> 00:00:49.340 align:middle line:84%
+and the relationship with the
+small increment over here.
+
+00:00:49.340 --> 00:00:52.460 align:middle line:84%
+So x, in this case, is
+the unknown quantity,
+
+00:00:52.460 --> 00:00:54.920 align:middle line:84%
+and y is the measurement
+we're making,
+
+00:00:54.920 --> 00:00:56.930 align:middle line:90%
+and we're trying to estimate x.
+
+00:00:56.930 --> 00:01:00.620 align:middle line:84%
+And obviously, if this
+curve is very low slope,
+
+00:01:00.620 --> 00:01:06.290 align:middle line:84%
+then a small error here can be
+amplified into a large error
+
+00:01:06.290 --> 00:01:06.810 align:middle line:90%
+there.
+
+00:01:06.810 --> 00:01:10.010 align:middle line:84%
+So that's very simple
+in the 1D case.
+
+00:01:10.010 --> 00:01:13.340 align:middle line:84%
+But of course, we'll be looking
+at more complicated cases
+
+00:01:13.340 --> 00:01:16.880 align:middle line:84%
+where we're trying to estimate
+three-dimensional quantities.
+
+00:01:16.880 --> 00:01:20.630 align:middle line:84%
+And so I want to take a
+little detour now, and talk
+
+00:01:20.630 --> 00:01:24.410 align:middle line:84%
+about at least the 2D
+case, which comes up
+
+00:01:24.410 --> 00:01:27.860 align:middle line:84%
+in the optical mouse
+and some other things
+
+00:01:27.860 --> 00:01:30.380 align:middle line:84%
+that we'll be talking
+about pretty soon.
+
+00:01:30.380 --> 00:01:42.870 align:middle line:84%
+So we're going to talk a
+little bit about eigenvectors
+
+00:01:42.870 --> 00:01:44.070 align:middle line:90%
+an eigenvalues.
+
+00:01:44.070 --> 00:01:46.200 align:middle line:84%
+And if you are
+familiar with them,
+
+00:01:46.200 --> 00:01:49.620 align:middle line:84%
+then just go to sleep
+for the next 10 minutes,
+
+00:01:49.620 --> 00:01:52.440 align:middle line:84%
+but I think it's important
+to get everyone up
+
+00:01:52.440 --> 00:01:54.510 align:middle line:90%
+to speed on this.
+
+00:01:54.510 --> 00:01:55.560 align:middle line:90%
+So what are these?
+
+00:01:55.560 --> 00:02:03.480 align:middle line:84%
+Well, if we take matrix, m,
+and we multiply some vector,
+
+00:02:03.480 --> 00:02:05.940 align:middle line:84%
+we're going to get
+a new vector, which
+
+00:02:05.940 --> 00:02:08.940 align:middle line:84%
+is a different size,
+typically, and pointing
+
+00:02:08.940 --> 00:02:11.600 align:middle line:90%
+in a different direction.
+
+00:02:11.600 --> 00:02:15.920 align:middle line:84%
+And so an interesting
+question is,
+
+00:02:15.920 --> 00:02:20.580 align:middle line:84%
+do we ever have a situation
+where the vector we get
+
+00:02:20.580 --> 00:02:23.880 align:middle line:84%
+is pointing in the same
+direction as the vector
+
+00:02:23.880 --> 00:02:27.970 align:middle line:84%
+that we multiply
+the matrix with?
+
+00:02:27.970 --> 00:02:31.530 align:middle line:84%
+And so those are
+considered special.
+
+00:02:31.530 --> 00:02:35.220 align:middle line:84%
+And in some sense, they are
+characteristic of that matrix,
+
+00:02:35.220 --> 00:02:38.700 align:middle line:84%
+and so sometimes they're
+called characteristic vectors
+
+00:02:38.700 --> 00:02:40.710 align:middle line:90%
+with characteristic values.
+
+00:02:40.710 --> 00:02:45.510 align:middle line:84%
+And I guess "eigen" is
+the German word for "own".
+
+00:02:45.510 --> 00:02:50.190 align:middle line:84%
+It's the vectors and values
+that the matrix owns.
+
+00:02:50.190 --> 00:02:52.470 align:middle line:84%
+And so we're looking
+at a situation
+
+00:02:52.470 --> 00:02:59.410 align:middle line:84%
+where the vector we get
+is parallel to the vector
+
+00:02:59.410 --> 00:03:04.900 align:middle line:84%
+that we pump into the matrix,
+and it may be a different size.
+
+00:03:04.900 --> 00:03:08.180 align:middle line:90%
+So that's the definition.
+
+00:03:08.180 --> 00:03:12.170 align:middle line:84%
+And we're mostly going to focus
+on real symmetric matrices.
+
+00:03:12.170 --> 00:03:13.610 align:middle line:90%
+We can generalize this.
+
+00:03:13.610 --> 00:03:16.290 align:middle line:84%
+But for the moment,
+that's all we need.
+
+00:03:16.290 --> 00:03:17.750 align:middle line:84%
+And so obviously
+this isn't going
+
+00:03:17.750 --> 00:03:20.240 align:middle line:90%
+to be true for typical vectors.
+
+00:03:20.240 --> 00:03:23.120 align:middle line:84%
+Also notice that
+the scale doesn't
+
+00:03:23.120 --> 00:03:28.910 align:middle line:84%
+matter because if
+e is an eigenvector
+
+00:03:28.910 --> 00:03:35.170 align:middle line:84%
+and I multiply it by k,
+the equation still holds.
+
+00:03:35.170 --> 00:03:36.560 align:middle line:90%
+It's still an eigenvector.
+
+00:03:36.560 --> 00:03:39.880 align:middle line:84%
+So for many purposes,
+we'll either just
+
+00:03:39.880 --> 00:03:43.720 align:middle line:84%
+ignore the magnitude or make it
+a unit vector for simplicity.
+
+00:03:43.720 --> 00:03:45.230 align:middle line:90%
+So the size doesn't matter.
+
+00:03:45.230 --> 00:03:48.700 align:middle line:84%
+And by the way, that includes
+multiplication by minus 1.
+
+00:03:48.700 --> 00:03:54.320 align:middle line:84%
+So if V is an eigenvector, then
+minus V is also an eigenvector.
+
+00:03:54.320 --> 00:03:54.820 align:middle line:90%
+OK.
+
+00:03:54.820 --> 00:03:57.400 align:middle line:84%
+So then the question is,
+how do we find these things?
+
+00:03:57.400 --> 00:03:58.630 align:middle line:90%
+And how many are there?
+
+00:03:58.630 --> 00:04:00.890 align:middle line:90%
+And things of that nature.
+
+00:04:00.890 --> 00:04:04.150 align:middle line:84%
+Well, one thing we can do
+is we can try and solve
+
+00:04:04.150 --> 00:04:14.680 align:middle line:84%
+this equation by bringing
+this over to the other side.
+
+00:04:14.680 --> 00:04:19.560 align:middle line:84%
+So I is just the identity
+matrix of the appropriate size,
+
+00:04:19.560 --> 00:04:23.790 align:middle line:84%
+m is m by n, then
+I will be n by n.
+
+00:04:23.790 --> 00:04:27.150 align:middle line:84%
+And so this is exactly
+the same equation,
+
+00:04:27.150 --> 00:04:31.030 align:middle line:84%
+M times e minus
+lambda times e is 0.
+
+00:04:31.030 --> 00:04:31.530 align:middle line:90%
+OK.
+
+00:04:31.530 --> 00:04:36.480 align:middle line:84%
+So there's a set of
+linear equations,
+
+00:04:36.480 --> 00:04:38.340 align:middle line:84%
+and we've been
+bragging about how
+
+00:04:38.340 --> 00:04:41.070 align:middle line:90%
+linear equations are so easy.
+
+00:04:41.070 --> 00:04:50.230 align:middle line:84%
+And obviously, what
+we can say is that.
+
+00:04:50.230 --> 00:04:54.610 align:middle line:84%
+We just invert that matrix
+and we multiply it by--
+
+00:04:54.610 --> 00:04:56.740 align:middle line:90%
+and what do we get?
+
+00:04:56.740 --> 00:04:57.610 align:middle line:90%
+0, right?
+
+00:04:57.610 --> 00:05:01.510 align:middle line:84%
+So that's called the
+trivial solution.
+
+00:05:01.510 --> 00:05:08.180 align:middle line:84%
+And if we can do this, then
+that's not going to be helpful.
+
+00:05:08.180 --> 00:05:10.630 align:middle line:90%
+So what is it we're looking?
+
+00:05:10.630 --> 00:05:13.210 align:middle line:84%
+We're looking for the case
+where actually this inverse
+
+00:05:13.210 --> 00:05:15.480 align:middle line:90%
+doesn't exist.
+
+00:05:15.480 --> 00:05:19.700 align:middle line:84%
+So usually, we're very keen to
+make sure that inverses exist.
+
+00:05:19.700 --> 00:05:21.560 align:middle line:90%
+In this case, we're not.
+
+00:05:21.560 --> 00:05:29.160 align:middle line:90%
+So first of all, terminology.
+
+00:05:29.160 --> 00:05:32.250 align:middle line:84%
+Here we have a set of
+equations that are homogeneous.
+
+00:05:32.250 --> 00:05:35.970 align:middle line:84%
+That means that the
+right-hand side is 0.
+
+00:05:35.970 --> 00:05:37.830 align:middle line:84%
+And amongst other
+things, that means
+
+00:05:37.830 --> 00:05:40.800 align:middle line:84%
+that if you have a
+solution, then any multiple
+
+00:05:40.800 --> 00:05:43.860 align:middle line:84%
+of that solution is
+also a solution, which
+
+00:05:43.860 --> 00:05:47.340 align:middle line:84%
+is not the case normally when
+we're solving linear equations.
+
+00:05:47.340 --> 00:05:50.970 align:middle line:84%
+There's a unique solution,
+and any multiple of it
+
+00:05:50.970 --> 00:05:56.290 align:middle line:84%
+is not a solution, so
+any non-one multiple.
+
+00:05:56.290 --> 00:05:56.790 align:middle line:90%
+OK.
+
+00:05:56.790 --> 00:06:00.780 align:middle line:84%
+So what we're
+looking for, then, is
+
+00:06:00.780 --> 00:06:05.604 align:middle line:90%
+that we have a singular matrix.
+
+00:06:05.604 --> 00:06:08.640 align:middle line:84%
+So that means that the
+determinant of that matrix
+
+00:06:08.640 --> 00:06:11.520 align:middle line:90%
+is 0.
+
+00:06:11.520 --> 00:06:14.700 align:middle line:90%
+And so what does that mean?
+
+00:06:14.700 --> 00:06:16.920 align:middle line:84%
+Unfortunately,
+the determinant is
+
+00:06:16.920 --> 00:06:20.310 align:middle line:90%
+this complicated, messy thing.
+
+00:06:20.310 --> 00:06:24.390 align:middle line:84%
+But if you think about
+it, we can say something
+
+00:06:24.390 --> 00:06:25.710 align:middle line:90%
+about the determinant.
+
+00:06:25.710 --> 00:06:36.880 align:middle line:90%
+
+
+00:06:36.880 --> 00:06:43.290 align:middle line:84%
+But if we write this thing out,
+3 minus lambda, what we've done
+
+00:06:43.290 --> 00:06:45.270 align:middle line:84%
+is we've taken the
+matrix, m, which
+
+00:06:45.270 --> 00:06:49.110 align:middle line:84%
+is some n by n real
+symmetric matrix,
+
+00:06:49.110 --> 00:06:53.220 align:middle line:84%
+and we subtracted
+lambda off the diagonal.
+
+00:06:53.220 --> 00:06:57.300 align:middle line:84%
+And now we're talking about
+the properties of this matrix,
+
+00:06:57.300 --> 00:07:01.020 align:middle line:84%
+and we actually want this one
+to be singular because otherwise
+
+00:07:01.020 --> 00:07:07.930 align:middle line:84%
+that equation has nothing
+but the obvious solution.
+
+00:07:07.930 --> 00:07:10.090 align:middle line:84%
+So what's the
+determinant of this?
+
+00:07:10.090 --> 00:07:10.990 align:middle line:90%
+Well, I don't know.
+
+00:07:10.990 --> 00:07:14.230 align:middle line:84%
+You might remember that
+the determinant involves
+
+00:07:14.230 --> 00:07:16.900 align:middle line:84%
+taking this and multiplying
+it by the determinant
+
+00:07:16.900 --> 00:07:20.980 align:middle line:84%
+of that matrix plus this
+times the determinant
+
+00:07:20.980 --> 00:07:22.960 align:middle line:90%
+of some submatrix.
+
+00:07:22.960 --> 00:07:25.660 align:middle line:90%
+Or you may remember it as--
+
+00:07:25.660 --> 00:07:29.030 align:middle line:84%
+take one from column A, one from
+column B, and one from column
+
+00:07:29.030 --> 00:07:29.530 align:middle line:90%
+C.
+
+00:07:29.530 --> 00:07:32.590 align:middle line:84%
+And depending on whether the
+number of switches in direction
+
+00:07:32.590 --> 00:07:37.072 align:middle line:84%
+is even or odd, you
+add a minus sign.
+
+00:07:37.072 --> 00:07:38.780 align:middle line:84%
+Don't need to remember
+the exact formula,
+
+00:07:38.780 --> 00:07:41.180 align:middle line:84%
+the key thing is that
+we're taking something
+
+00:07:41.180 --> 00:07:44.510 align:middle line:84%
+from here, and something
+from there, and so on.
+
+00:07:44.510 --> 00:07:47.972 align:middle line:84%
+Never repeating columns
+or rows, and there
+
+00:07:47.972 --> 00:07:49.850 align:middle line:84%
+are large numbers
+of ways of doing
+
+00:07:49.850 --> 00:07:53.690 align:middle line:84%
+that, which is why it's actually
+computationally expensive.
+
+00:07:53.690 --> 00:07:58.340 align:middle line:84%
+But the key thing is that
+we can get a term as large
+
+00:07:58.340 --> 00:08:03.660 align:middle line:84%
+as this one along the
+diagonal in terms of lambda.
+
+00:08:03.660 --> 00:08:07.640 align:middle line:84%
+So if we look at
+the product of all
+
+00:08:07.640 --> 00:08:09.440 align:middle line:84%
+of the terms on the
+diagonal, that'll
+
+00:08:09.440 --> 00:08:13.910 align:middle line:84%
+be part of the determinant,
+one of many parts.
+
+00:08:13.910 --> 00:08:18.820 align:middle line:84%
+And it's got lambda
+to the n in it, right?
+
+00:08:18.820 --> 00:08:23.530 align:middle line:84%
+We're taking m11 minus lambda,
+m22 minus lambda, and so on.
+
+00:08:23.530 --> 00:08:25.360 align:middle line:90%
+So what's the determinant?
+
+00:08:25.360 --> 00:08:31.090 align:middle line:84%
+Well, it's a
+polynomial in lambda,
+
+00:08:31.090 --> 00:08:33.909 align:middle line:84%
+and it's an n-th order
+polynomial in lambda.
+
+00:08:33.909 --> 00:08:39.960 align:middle line:84%
+And polynomials of n-th
+order have how many roots?
+
+00:08:39.960 --> 00:08:40.980 align:middle line:90%
+N, good.
+
+00:08:40.980 --> 00:08:43.710 align:middle line:90%
+So we're going to n roots.
+
+00:08:43.710 --> 00:08:48.810 align:middle line:84%
+And so that means that not only
+is there a solution to this,
+
+00:08:48.810 --> 00:08:53.340 align:middle line:84%
+but there are going
+to be n solutions,
+
+00:08:53.340 --> 00:08:58.710 align:middle line:84%
+and those are the things
+that we'll be looking for.
+
+00:08:58.710 --> 00:09:02.750 align:middle line:84%
+So just to make this concrete,
+let's look at a very simple
+
+00:09:02.750 --> 00:09:06.290 align:middle line:84%
+example, also because
+that's the one
+
+00:09:06.290 --> 00:09:10.910 align:middle line:84%
+that we're dealing
+with right now
+
+00:09:10.910 --> 00:09:12.560 align:middle line:90%
+with, say, the optical mouse.
+
+00:09:12.560 --> 00:09:15.690 align:middle line:90%
+
+
+00:09:15.690 --> 00:09:19.340 align:middle line:84%
+So we already mentioned
+that-- just saying
+
+00:09:19.340 --> 00:09:23.600 align:middle line:84%
+that the solution is unstable
+that the noise gain is high
+
+00:09:23.600 --> 00:09:26.300 align:middle line:84%
+isn't enough when we're dealing
+with multidimensional problems.
+
+00:09:26.300 --> 00:09:28.280 align:middle line:90%
+It's fine for-- this is it.
+
+00:09:28.280 --> 00:09:30.830 align:middle line:90%
+The noise gain is a scalar.
+
+00:09:30.830 --> 00:09:31.790 align:middle line:90%
+We're done.
+
+00:09:31.790 --> 00:09:34.040 align:middle line:84%
+But in the case of
+the optical mouse,
+
+00:09:34.040 --> 00:09:36.380 align:middle line:84%
+we're recovering
+u and v, so it's
+
+00:09:36.380 --> 00:09:39.110 align:middle line:84%
+a three-dimensional problem,
+and it may very well
+
+00:09:39.110 --> 00:09:41.510 align:middle line:84%
+be that the error in
+certain directions
+
+00:09:41.510 --> 00:09:44.700 align:middle line:84%
+is very different from the
+error in other directions.
+
+00:09:44.700 --> 00:09:47.480 align:middle line:84%
+So we want to have a
+more nuanced picture.
+
+00:09:47.480 --> 00:09:51.020 align:middle line:84%
+We can have a kind of
+a gross statement that
+
+00:09:51.020 --> 00:09:54.050 align:middle line:84%
+says, OK, it's bad if
+the determinant is small.
+
+00:09:54.050 --> 00:09:58.140 align:middle line:84%
+That's a good start, but
+that's a scalar constraint,
+
+00:09:58.140 --> 00:10:00.410 align:middle line:84%
+and it doesn't tell you
+that actually if you
+
+00:10:00.410 --> 00:10:03.380 align:middle line:84%
+move in this direction, you
+have very good knowledge
+
+00:10:03.380 --> 00:10:04.010 align:middle line:90%
+of the motion.
+
+00:10:04.010 --> 00:10:07.080 align:middle line:84%
+But if you move in some
+other direction, you don't.
+
+00:10:07.080 --> 00:10:07.580 align:middle line:90%
+OK.
+
+00:10:07.580 --> 00:10:08.690 align:middle line:90%
+So let's look at this.
+
+00:10:08.690 --> 00:10:19.570 align:middle line:84%
+Well, following what
+we did over there,
+
+00:10:19.570 --> 00:10:23.920 align:middle line:84%
+that's the condition for that
+set of homogeneous equations
+
+00:10:23.920 --> 00:10:28.370 align:middle line:90%
+to have a non-trivial solution.
+
+00:10:28.370 --> 00:10:32.180 align:middle line:84%
+So homogeneous equations, we
+don't run across a whole lot.
+
+00:10:32.180 --> 00:10:34.760 align:middle line:84%
+We almost always have
+inhomogeneous equations,
+
+00:10:34.760 --> 00:10:39.440 align:middle line:84%
+then they have solution
+unless the determinant is 0.
+
+00:10:39.440 --> 00:10:42.290 align:middle line:84%
+And homogeneous equations
+had some very interesting
+
+00:10:42.290 --> 00:10:46.330 align:middle line:84%
+properties, and we'll just
+look at them a little bit.
+
+00:10:46.330 --> 00:10:46.830 align:middle line:90%
+OK.
+
+00:10:46.830 --> 00:10:49.070 align:middle line:84%
+So what is the
+determinant of that?
+
+00:10:49.070 --> 00:10:59.260 align:middle line:84%
+Well, it's just that times
+that minus that times that.
+
+00:10:59.260 --> 00:11:14.860 align:middle line:84%
+And if I multiply that out, I
+get a second order polynomial
+
+00:11:14.860 --> 00:11:21.880 align:middle line:84%
+in lambda that I can solve
+using the usual formula
+
+00:11:21.880 --> 00:11:22.840 align:middle line:90%
+for quadratic.
+
+00:11:22.840 --> 00:11:38.520 align:middle line:90%
+
+
+00:11:38.520 --> 00:11:41.500 align:middle line:84%
+Actually, I simplified
+something here.
+
+00:11:41.500 --> 00:11:45.030 align:middle line:84%
+So before I simplified
+it, this was
+
+00:11:45.030 --> 00:11:50.670 align:middle line:84%
+a plus c squared minus
+4ac minus b squared.
+
+00:11:50.670 --> 00:11:56.190 align:middle line:84%
+So it's B squared, which
+is now this term, minus 4
+
+00:11:56.190 --> 00:11:58.420 align:middle line:90%
+times that term.
+
+00:11:58.420 --> 00:12:02.580 align:middle line:84%
+And then when I multiply that
+out and rearrange the terms,
+
+00:12:02.580 --> 00:12:04.860 align:middle line:90%
+I get this.
+
+00:12:04.860 --> 00:12:07.100 align:middle line:90%
+So those are the eigenvalues.
+
+00:12:07.100 --> 00:12:12.140 align:middle line:84%
+So there will be
+two vectors that
+
+00:12:12.140 --> 00:12:15.410 align:middle line:84%
+have this property
+that when you multiply
+
+00:12:15.410 --> 00:12:17.120 align:middle line:84%
+that matrix by the
+vector, you get
+
+00:12:17.120 --> 00:12:19.010 align:middle line:90%
+a vector in the same direction.
+
+00:12:19.010 --> 00:12:23.150 align:middle line:84%
+And the length will be changed
+by this quantity, that's
+
+00:12:23.150 --> 00:12:26.300 align:middle line:84%
+how much they'll be
+magnified or demagnified.
+
+00:12:26.300 --> 00:12:27.770 align:middle line:84%
+And we're very
+interested in that
+
+00:12:27.770 --> 00:12:31.190 align:middle line:84%
+because typically what's
+on the right-hand side
+
+00:12:31.190 --> 00:12:34.070 align:middle line:84%
+is the measurement,
+including the error,
+
+00:12:34.070 --> 00:12:38.090 align:middle line:84%
+and so these eigenvalues
+will determine how much
+
+00:12:38.090 --> 00:12:40.980 align:middle line:90%
+the error will be magnified.
+
+00:12:40.980 --> 00:12:45.050 align:middle line:84%
+So just for cutting
+down on the writing,
+
+00:12:45.050 --> 00:12:52.775 align:middle line:84%
+let me give this a name so
+that I can abbreviate things.
+
+00:12:52.775 --> 00:12:59.075 align:middle line:90%
+
+
+00:12:59.075 --> 00:12:59.575 align:middle line:90%
+OK.
+
+00:12:59.575 --> 00:13:04.630 align:middle line:90%
+
+
+00:13:04.630 --> 00:13:07.540 align:middle line:84%
+So those are the
+eigenvalues, and I'll
+
+00:13:07.540 --> 00:13:09.220 align:middle line:84%
+be interested in
+how big they are.
+
+00:13:09.220 --> 00:13:12.380 align:middle line:84%
+Now in our case
+with optical mouse,
+
+00:13:12.380 --> 00:13:14.530 align:middle line:84%
+these were integrals
+of ex squared
+
+00:13:14.530 --> 00:13:18.500 align:middle line:84%
+and integrals of ex,
+ey, and stuff like that,
+
+00:13:18.500 --> 00:13:20.590 align:middle line:84%
+and then we can plug
+that into the formula
+
+00:13:20.590 --> 00:13:25.790 align:middle line:84%
+to find out what those
+eigenvalues actually are.
+
+00:13:25.790 --> 00:13:28.700 align:middle line:84%
+Now in practice, if
+someone's finding
+
+00:13:28.700 --> 00:13:31.790 align:middle line:84%
+eigenvalues and
+eigenvectors, they just
+
+00:13:31.790 --> 00:13:33.800 align:middle line:90%
+go to MATLAB or whatever.
+
+00:13:33.800 --> 00:13:38.690 align:middle line:84%
+But I want you to get a feel for
+this at this trivial level of 2
+
+00:13:38.690 --> 00:13:39.650 align:middle line:90%
+by 2.
+
+00:13:39.650 --> 00:13:44.240 align:middle line:84%
+And then if you're going
+to do a 13 by 13 matrix,
+
+00:13:44.240 --> 00:13:46.620 align:middle line:84%
+of course you're not
+going to do it by hand,
+
+00:13:46.620 --> 00:13:51.290 align:middle line:84%
+but it's useful to do this
+and get a clear idea of what
+
+00:13:51.290 --> 00:13:52.350 align:middle line:90%
+it's all about.
+
+00:13:52.350 --> 00:13:52.850 align:middle line:90%
+OK.
+
+00:13:52.850 --> 00:13:55.770 align:middle line:84%
+So those are the eigenvalues,
+what about the eigenvectors?
+
+00:13:55.770 --> 00:13:58.550 align:middle line:84%
+So they are going to
+be special directions
+
+00:13:58.550 --> 00:14:01.440 align:middle line:90%
+in which this property holds.
+
+00:14:01.440 --> 00:14:04.190 align:middle line:84%
+And so how do we
+solve for those?
+
+00:14:04.190 --> 00:14:07.530 align:middle line:84%
+Well, now we have to solve
+the homogeneous equations.
+
+00:14:07.530 --> 00:14:10.760 align:middle line:84%
+So we got this matrix,
+a minus lambda b.
+
+00:14:10.760 --> 00:14:17.800 align:middle line:90%
+
+
+00:14:17.800 --> 00:14:23.310 align:middle line:84%
+So this is going to be our
+eigenvector, the one that
+
+00:14:23.310 --> 00:14:26.610 align:middle line:90%
+corresponds to the lambda.
+
+00:14:26.610 --> 00:14:29.670 align:middle line:84%
+We have two choices
+that we pick.
+
+00:14:29.670 --> 00:14:32.580 align:middle line:84%
+And so we're now
+assuming that we'll
+
+00:14:32.580 --> 00:14:35.370 align:middle line:84%
+be plugging in a
+specific value of lambda,
+
+00:14:35.370 --> 00:14:38.200 align:middle line:90%
+namely one of these two.
+
+00:14:38.200 --> 00:14:41.110 align:middle line:90%
+So what does this mean?
+
+00:14:41.110 --> 00:14:44.250 align:middle line:84%
+Well, it means that
+there's a relationship
+
+00:14:44.250 --> 00:14:47.190 align:middle line:84%
+between this vector
+and that vector,
+
+00:14:47.190 --> 00:14:49.590 align:middle line:84%
+and between this
+vector and that vector,
+
+00:14:49.590 --> 00:14:51.680 align:middle line:90%
+namely they're orthogonal.
+
+00:14:51.680 --> 00:14:52.950 align:middle line:90%
+So why is that?
+
+00:14:52.950 --> 00:14:58.830 align:middle line:84%
+Well, this 0 up here comes from
+multiplying this row vector
+
+00:14:58.830 --> 00:15:00.210 align:middle line:90%
+by this column vector.
+
+00:15:00.210 --> 00:15:04.800 align:middle line:84%
+So it's a minus lambda
+times x plus by is 0.
+
+00:15:04.800 --> 00:15:06.520 align:middle line:90%
+That's the first equation.
+
+00:15:06.520 --> 00:15:11.250 align:middle line:84%
+And then the other 0 comes from
+multiplying this row vector
+
+00:15:11.250 --> 00:15:12.520 align:middle line:90%
+by that vector.
+
+00:15:12.520 --> 00:15:14.010 align:middle line:90%
+So I get bx.
+
+00:15:14.010 --> 00:15:19.280 align:middle line:90%
+
+
+00:15:19.280 --> 00:15:27.660 align:middle line:84%
+And so I can think of
+this as a dot product,
+
+00:15:27.660 --> 00:15:35.120 align:middle line:84%
+and I can think of this then
+as vectors being orthogonal
+
+00:15:35.120 --> 00:15:36.860 align:middle line:90%
+to one another.
+
+00:15:36.860 --> 00:15:40.820 align:middle line:84%
+So this means that
+a minus lambda b
+
+00:15:40.820 --> 00:15:44.330 align:middle line:90%
+is perpendicular to xy.
+
+00:15:44.330 --> 00:15:50.000 align:middle line:84%
+And by the way, b minus
+c lambda, c minus lambda,
+
+00:15:50.000 --> 00:15:54.010 align:middle line:84%
+is also perpendicular
+to x and y.
+
+00:15:54.010 --> 00:15:57.910 align:middle line:84%
+So in solving these
+homogeneous equations,
+
+00:15:57.910 --> 00:16:02.230 align:middle line:84%
+I can note that basically I'm
+saying that the solution is
+
+00:16:02.230 --> 00:16:04.750 align:middle line:90%
+perpendicular to the rows.
+
+00:16:04.750 --> 00:16:14.990 align:middle line:84%
+And so I can write down
+the answer very easily,
+
+00:16:14.990 --> 00:16:17.850 align:middle line:90%
+particularly in the 2 by 2 case.
+
+00:16:17.850 --> 00:16:19.860 align:middle line:84%
+All I need to do
+is find something
+
+00:16:19.860 --> 00:16:22.560 align:middle line:84%
+that's perpendicular
+to a minus lambda b,
+
+00:16:22.560 --> 00:16:24.780 align:middle line:90%
+and so how about this?
+
+00:16:24.780 --> 00:16:30.860 align:middle line:90%
+
+
+00:16:30.860 --> 00:16:34.490 align:middle line:84%
+If I multiply that
+by a minus lambda b,
+
+00:16:34.490 --> 00:16:36.740 align:middle line:84%
+I just get two terms
+with opposite sides,
+
+00:16:36.740 --> 00:16:39.170 align:middle line:90%
+and they cancel out.
+
+00:16:39.170 --> 00:16:41.840 align:middle line:90%
+So there's an eigenvector.
+
+00:16:41.840 --> 00:16:43.130 align:middle line:90%
+How big is it?
+
+00:16:43.130 --> 00:16:45.020 align:middle line:84%
+As we said, in a
+sense it doesn't
+
+00:16:45.020 --> 00:16:49.130 align:middle line:84%
+matter because any
+multiple of an eigenvector
+
+00:16:49.130 --> 00:16:52.230 align:middle line:90%
+is also an eigenvector.
+
+00:16:52.230 --> 00:16:52.730 align:middle line:90%
+OK.
+
+00:16:52.730 --> 00:16:55.670 align:middle line:90%
+So that's one of them.
+
+00:16:55.670 --> 00:16:58.870 align:middle line:90%
+
+
+00:16:58.870 --> 00:17:02.560 align:middle line:84%
+Actually, that's two
+of them because we
+
+00:17:02.560 --> 00:17:04.739 align:middle line:84%
+can plug-in the two
+different values of lambda
+
+00:17:04.739 --> 00:17:08.050 align:middle line:84%
+and we get two
+different vectors.
+
+00:17:08.050 --> 00:17:10.390 align:middle line:90%
+But why focus on the first row?
+
+00:17:10.390 --> 00:17:13.099 align:middle line:84%
+This should be true of
+the other row as well.
+
+00:17:13.099 --> 00:17:14.920 align:middle line:84%
+So let's try it
+on the other row.
+
+00:17:14.920 --> 00:17:16.119 align:middle line:90%
+Well, on the other row--
+
+00:17:16.119 --> 00:17:19.450 align:middle line:90%
+
+
+00:17:19.450 --> 00:17:23.359 align:middle line:84%
+here's a perpendicular
+to the other row.
+
+00:17:23.359 --> 00:17:25.690 align:middle line:84%
+If I take the dot product
+of that with the second row,
+
+00:17:25.690 --> 00:17:28.310 align:middle line:84%
+I get two terms that are equal
+in magnitude and opposite
+
+00:17:28.310 --> 00:17:28.810 align:middle line:90%
+in sign.
+
+00:17:28.810 --> 00:17:30.000 align:middle line:90%
+So they cancel it out.
+
+00:17:30.000 --> 00:17:33.380 align:middle line:90%
+So that's also an eigenvector.
+
+00:17:33.380 --> 00:17:35.420 align:middle line:84%
+And now that's getting
+a little confusing
+
+00:17:35.420 --> 00:17:39.240 align:middle line:84%
+because now I can plug-in the
+two different values of lambda,
+
+00:17:39.240 --> 00:17:42.830 align:middle line:90%
+so I get four eigenvectors.
+
+00:17:42.830 --> 00:17:45.350 align:middle line:84%
+Well, it turns out
+those actually point
+
+00:17:45.350 --> 00:17:53.220 align:middle line:84%
+in the same direction,
+and they are the same
+
+00:17:53.220 --> 00:17:57.570 align:middle line:84%
+if lambda is given by
+that expression up there.
+
+00:17:57.570 --> 00:18:03.080 align:middle line:90%
+
+
+00:18:03.080 --> 00:18:06.260 align:middle line:84%
+And I'm not going to
+bore you with algebra,
+
+00:18:06.260 --> 00:18:10.380 align:middle line:84%
+it's pretty straightforward
+to show that.
+
+00:18:10.380 --> 00:18:15.390 align:middle line:84%
+So altogether, we can
+actually write the result--
+
+00:18:15.390 --> 00:18:17.280 align:middle line:84%
+if we want the unit,
+eigenvector, we
+
+00:18:17.280 --> 00:18:18.390 align:middle line:90%
+can normalize this.
+
+00:18:18.390 --> 00:18:21.630 align:middle line:84%
+So we just divide
+by the square root
+
+00:18:21.630 --> 00:18:25.680 align:middle line:84%
+of the sum of squares of these
+two terms, and we get something
+
+00:18:25.680 --> 00:18:26.235 align:middle line:90%
+like this.
+
+00:18:26.235 --> 00:18:36.910 align:middle line:90%
+
+
+00:18:36.910 --> 00:18:41.630 align:middle line:84%
+And the plus minus applies to
+the two different solutions,
+
+00:18:41.630 --> 00:18:49.785 align:middle line:84%
+the top sign always
+corresponding to one case--
+
+00:18:49.785 --> 00:18:57.930 align:middle line:90%
+
+
+00:18:57.930 --> 00:19:02.740 align:middle line:84%
+I should mention
+that this is all
+
+00:19:02.740 --> 00:19:07.120 align:middle line:84%
+written up in this little
+four-page pamphlet that's
+
+00:19:07.120 --> 00:19:09.130 align:middle line:90%
+on the materials.
+
+00:19:09.130 --> 00:19:13.710 align:middle line:90%
+So you can check on it there.
+
+00:19:13.710 --> 00:19:16.620 align:middle line:90%
+I'm leaving out some details.
+
+00:19:16.620 --> 00:19:19.230 align:middle line:90%
+OK.
+
+00:19:19.230 --> 00:19:24.120 align:middle line:84%
+You might think, well, gee,
+this is what it is for 2 by 2.
+
+00:19:24.120 --> 00:19:28.230 align:middle line:84%
+This must be pretty complicated
+if I get to 10 by 10,
+
+00:19:28.230 --> 00:19:32.430 align:middle line:84%
+and it is, and that's
+why typically you
+
+00:19:32.430 --> 00:19:35.490 align:middle line:90%
+use some prepackaged tools.
+
+00:19:35.490 --> 00:19:38.140 align:middle line:84%
+But it's good to
+see how this works.
+
+00:19:38.140 --> 00:19:41.490 align:middle line:84%
+So for an m by n matrix,
+real symmetric matrix,
+
+00:19:41.490 --> 00:19:44.220 align:middle line:84%
+we're going to have n
+of these, typically,
+
+00:19:44.220 --> 00:19:49.800 align:middle line:84%
+and there'll be corresponding
+eigenvalues and eigenvectors.
+
+00:19:49.800 --> 00:19:55.610 align:middle line:84%
+And they allow us to talk
+about error amplification,
+
+00:19:55.610 --> 00:19:58.410 align:middle line:84%
+and let's see how
+that works, what's
+
+00:19:58.410 --> 00:20:00.420 align:middle line:84%
+the relationship to
+error amplification.
+
+00:20:00.420 --> 00:20:03.910 align:middle line:90%
+
+
+00:20:03.910 --> 00:20:08.290 align:middle line:84%
+So I think I
+mentioned this before,
+
+00:20:08.290 --> 00:20:14.390 align:middle line:84%
+but we were thinking of our
+vectors as column vectors,
+
+00:20:14.390 --> 00:20:18.860 align:middle line:84%
+and we can alternatively, or
+equivalently, think of them
+
+00:20:18.860 --> 00:20:21.560 align:middle line:90%
+as skinny matrices.
+
+00:20:21.560 --> 00:20:26.780 align:middle line:84%
+And so I can, on the one hand,
+write a dot product this way,
+
+00:20:26.780 --> 00:20:28.770 align:middle line:90%
+or I can write it like this.
+
+00:20:28.770 --> 00:20:30.620 align:middle line:90%
+And so what is that?
+
+00:20:30.620 --> 00:20:31.730 align:middle line:90%
+Well, a1, a2.
+
+00:20:31.730 --> 00:20:39.120 align:middle line:90%
+
+
+00:20:39.120 --> 00:20:42.510 align:middle line:84%
+And obviously, if I multiply
+these two skinny matrices,
+
+00:20:42.510 --> 00:20:46.350 align:middle line:84%
+I get a scalar, which is
+just the product of a1 and b1
+
+00:20:46.350 --> 00:20:48.730 align:middle line:84%
+plus the product a2
+and b2, and so on.
+
+00:20:48.730 --> 00:20:50.950 align:middle line:90%
+So that's just the dot product.
+
+00:20:50.950 --> 00:20:54.170 align:middle line:84%
+And that's a
+convenient notation,
+
+00:20:54.170 --> 00:20:58.930 align:middle line:84%
+and we extend that
+to matrices as well.
+
+00:20:58.930 --> 00:21:04.865 align:middle line:84%
+So in our context over
+here, what we can show is--
+
+00:21:04.865 --> 00:21:15.890 align:middle line:90%
+
+
+00:21:15.890 --> 00:21:19.940 align:middle line:84%
+there's a line of algebra
+which I'm leaving out,
+
+00:21:19.940 --> 00:21:21.650 align:middle line:90%
+which is in this pamphlet.
+
+00:21:21.650 --> 00:21:23.720 align:middle line:90%
+So you can verify it.
+
+00:21:23.720 --> 00:21:25.220 align:middle line:90%
+So that's surprising.
+
+00:21:25.220 --> 00:21:27.980 align:middle line:84%
+What this is saying
+is, OK, I can
+
+00:21:27.980 --> 00:21:31.680 align:middle line:84%
+the 1, multiply
+the matrix by that,
+
+00:21:31.680 --> 00:21:35.780 align:middle line:84%
+and then I get something new,
+and I take the dot product
+
+00:21:35.780 --> 00:21:42.260 align:middle line:84%
+with the other eigenvector, and
+it's the same as flipping it.
+
+00:21:42.260 --> 00:21:45.260 align:middle line:84%
+Like, I don't know, m
+could be a rotation.
+
+00:21:45.260 --> 00:21:47.630 align:middle line:84%
+So it's like I'm
+rotating e1 and then
+
+00:21:47.630 --> 00:21:49.760 align:middle line:84%
+taking the dot product
+with e2, and that's
+
+00:21:49.760 --> 00:21:53.105 align:middle line:84%
+the same as rotating e2 and
+taking the dot product with e1.
+
+00:21:53.105 --> 00:21:57.030 align:middle line:90%
+
+
+00:21:57.030 --> 00:22:01.050 align:middle line:84%
+Well, if that's
+the case, then we
+
+00:22:01.050 --> 00:22:06.540 align:middle line:84%
+can show that these have
+to actually be orthogonal.
+
+00:22:06.540 --> 00:22:07.740 align:middle line:90%
+So that's where we're going.
+
+00:22:07.740 --> 00:22:10.740 align:middle line:84%
+We want to show that these
+eigenvectors are actually
+
+00:22:10.740 --> 00:22:11.910 align:middle line:90%
+orthogonal.
+
+00:22:11.910 --> 00:22:13.780 align:middle line:90%
+So let's first look at this.
+
+00:22:13.780 --> 00:22:18.130 align:middle line:90%
+
+
+00:22:18.130 --> 00:22:19.370 align:middle line:90%
+How do I know that?
+
+00:22:19.370 --> 00:22:21.700 align:middle line:84%
+Well, because the whole
+point of these eigenvectors,
+
+00:22:21.700 --> 00:22:24.160 align:middle line:84%
+eigenvalues was
+that Me1 is going
+
+00:22:24.160 --> 00:22:27.700 align:middle line:84%
+to be in the direction
+e1, but a different length
+
+00:22:27.700 --> 00:22:32.860 align:middle line:90%
+multiplied by the eigenvalue.
+
+00:22:32.860 --> 00:22:37.870 align:middle line:84%
+And this one here
+is going to be--
+
+00:22:37.870 --> 00:22:43.060 align:middle line:84%
+Me2 is the vector e2 just
+multiplied by the eigenvector.
+
+00:22:43.060 --> 00:22:50.010 align:middle line:90%
+
+
+00:22:50.010 --> 00:22:52.230 align:middle line:84%
+So the part that
+takes a few steps
+
+00:22:52.230 --> 00:22:54.300 align:middle line:84%
+is proving that these
+are actually equal,
+
+00:22:54.300 --> 00:22:55.810 align:middle line:90%
+but it's in the paper.
+
+00:22:55.810 --> 00:22:56.310 align:middle line:90%
+OK.
+
+00:22:56.310 --> 00:22:59.480 align:middle line:90%
+Now what does this say?
+
+00:22:59.480 --> 00:23:13.730 align:middle line:84%
+Well, I can gather this
+up, and that tells me
+
+00:23:13.730 --> 00:23:21.100 align:middle line:90%
+that e1 dot e2 is 0.
+
+00:23:21.100 --> 00:23:24.040 align:middle line:84%
+So that means they're
+perpendicular.
+
+00:23:24.040 --> 00:23:27.160 align:middle line:84%
+Well, there's another
+thing that can happen.
+
+00:23:27.160 --> 00:23:31.490 align:middle line:90%
+
+
+00:23:31.490 --> 00:23:33.650 align:middle line:84%
+If lambda 2 is the
+same as lambda 1,
+
+00:23:33.650 --> 00:23:36.455 align:middle line:90%
+then that doesn't follow.
+
+00:23:36.455 --> 00:23:39.590 align:middle line:90%
+
+
+00:23:39.590 --> 00:23:43.740 align:middle line:84%
+So when I take the roots
+of this polynomial,
+
+00:23:43.740 --> 00:23:46.040 align:middle line:84%
+and the roots are
+all different, that
+
+00:23:46.040 --> 00:23:49.170 align:middle line:84%
+means that all of the
+eigenvectors are orthogonal.
+
+00:23:49.170 --> 00:23:51.410 align:middle line:90%
+So that's what that says.
+
+00:23:51.410 --> 00:23:54.080 align:middle line:84%
+And if they're
+not all different,
+
+00:23:54.080 --> 00:23:57.290 align:middle line:84%
+if there's a
+multiplicity, it turns out
+
+00:23:57.290 --> 00:23:59.990 align:middle line:84%
+I can pick the eigenvectors
+to be orthogonal.
+
+00:23:59.990 --> 00:24:03.560 align:middle line:90%
+So the example would be--
+
+00:24:03.560 --> 00:24:07.790 align:middle line:84%
+the eigenvectors are in
+a plane, and I can pick
+
+00:24:07.790 --> 00:24:10.490 align:middle line:90%
+any two vectors in that plane.
+
+00:24:10.490 --> 00:24:12.410 align:middle line:84%
+They'll all work,
+all of the vectors
+
+00:24:12.410 --> 00:24:15.710 align:middle line:84%
+in that plane,
+eigenvectors, but I
+
+00:24:15.710 --> 00:24:19.610 align:middle line:84%
+can pick two of them
+that are orthogonal.
+
+00:24:19.610 --> 00:24:23.580 align:middle line:84%
+So yes, if two of the roots
+happen to be the same,
+
+00:24:23.580 --> 00:24:27.830 align:middle line:84%
+then this doesn't force the
+eigenvectors to be orthogonal,
+
+00:24:27.830 --> 00:24:31.460 align:middle line:84%
+but I can just pick out of all
+the possible ones too that are.
+
+00:24:31.460 --> 00:24:35.270 align:middle line:84%
+And the idea is to construct
+a whole coordinate system.
+
+00:24:35.270 --> 00:24:38.630 align:middle line:84%
+So I've got all of these
+orthogonal vectors, and they,
+
+00:24:38.630 --> 00:24:41.330 align:middle line:84%
+of course, define a basis
+for the vector space.
+
+00:24:41.330 --> 00:24:54.460 align:middle line:90%
+
+
+00:24:54.460 --> 00:24:57.670 align:middle line:84%
+So in the 2 by 2
+case, what happens?
+
+00:24:57.670 --> 00:25:05.050 align:middle line:84%
+Well, I get a eigenvector
+here, and the other one better
+
+00:25:05.050 --> 00:25:08.310 align:middle line:90%
+be perpendicular to it.
+
+00:25:08.310 --> 00:25:11.100 align:middle line:84%
+And of course, I can
+use those to talk
+
+00:25:11.100 --> 00:25:14.230 align:middle line:84%
+about points in the plane just
+as I can use my original x
+
+00:25:14.230 --> 00:25:14.730 align:middle line:90%
+and y-axes.
+
+00:25:14.730 --> 00:25:18.030 align:middle line:90%
+
+
+00:25:18.030 --> 00:25:19.510 align:middle line:90%
+They form a basis.
+
+00:25:19.510 --> 00:25:29.210 align:middle line:84%
+And so that means that
+I can write any vector
+
+00:25:29.210 --> 00:25:33.650 align:middle line:84%
+as a weighted sum of
+these eigenvectors
+
+00:25:33.650 --> 00:25:35.120 align:middle line:90%
+because they form a basis.
+
+00:25:35.120 --> 00:25:39.720 align:middle line:90%
+
+
+00:25:39.720 --> 00:25:42.210 align:middle line:90%
+So what are these alpha I's?
+
+00:25:42.210 --> 00:25:43.620 align:middle line:90%
+How do I find them?
+
+00:25:43.620 --> 00:25:47.640 align:middle line:84%
+Well, that's pretty easy
+because I just do v dot e--
+
+00:25:47.640 --> 00:25:49.920 align:middle line:90%
+I don't know, let's call it j.
+
+00:25:49.920 --> 00:25:52.500 align:middle line:84%
+We don't want to get in
+conflict with I, which
+
+00:25:52.500 --> 00:25:54.450 align:middle line:90%
+is a dummy variable in the sum.
+
+00:25:54.450 --> 00:26:04.320 align:middle line:90%
+
+
+00:26:04.320 --> 00:26:06.810 align:middle line:84%
+And we said that
+the eigenvectors
+
+00:26:06.810 --> 00:26:09.010 align:middle line:90%
+are orthogonal to each other.
+
+00:26:09.010 --> 00:26:11.310 align:middle line:84%
+So that means that all
+of these dot products
+
+00:26:11.310 --> 00:26:16.980 align:middle line:84%
+are 0 except one,
+which is ei dot ei.
+
+00:26:16.980 --> 00:26:20.940 align:middle line:84%
+And so this is going to
+give me alpha I, right?
+
+00:26:20.940 --> 00:26:24.400 align:middle line:84%
+If I pick the unit
+vector version.
+
+00:26:24.400 --> 00:26:24.900 align:middle line:90%
+OK.
+
+00:26:24.900 --> 00:26:28.530 align:middle line:84%
+So this is the sum, but I don't
+care about most of the terms
+
+00:26:28.530 --> 00:26:33.330 align:middle line:84%
+because they're multiplied
+by 0, this dot perfect.
+
+00:26:33.330 --> 00:26:35.580 align:middle line:84%
+The only one I
+care about is where
+
+00:26:35.580 --> 00:26:37.530 align:middle line:90%
+these two are the same vectors.
+
+00:26:37.530 --> 00:26:41.460 align:middle line:84%
+And in that case, if I pick
+unit vectors, such as 1,
+
+00:26:41.460 --> 00:26:45.900 align:middle line:84%
+so I just get alpha
+I. So it's very easy
+
+00:26:45.900 --> 00:26:51.570 align:middle line:84%
+to re-express any vector in
+terms of the eigenvectors.
+
+00:26:51.570 --> 00:27:00.325 align:middle line:90%
+
+
+00:27:00.325 --> 00:27:00.825 align:middle line:90%
+OK.
+
+00:27:00.825 --> 00:27:03.720 align:middle line:90%
+
+
+00:27:03.720 --> 00:27:10.180 align:middle line:84%
+So then let's look at
+Mv is sigma alpha i, M--
+
+00:27:10.180 --> 00:27:17.620 align:middle line:90%
+
+
+00:27:17.620 --> 00:27:22.090 align:middle line:84%
+So now we get to the
+juicy part, the conclusion
+
+00:27:22.090 --> 00:27:27.490 align:middle line:84%
+here, which is that if we
+take an arbitrary vector
+
+00:27:27.490 --> 00:27:31.420 align:middle line:84%
+measurement, and we multiply
+the matrix by that measurement
+
+00:27:31.420 --> 00:27:36.070 align:middle line:84%
+to obtain our unknown
+variables, what happens
+
+00:27:36.070 --> 00:27:42.215 align:middle line:84%
+is that different components are
+magnified by different amounts.
+
+00:27:42.215 --> 00:27:45.490 align:middle line:90%
+
+
+00:27:45.490 --> 00:27:50.040 align:middle line:84%
+So those directions are special
+in that along those directions,
+
+00:27:50.040 --> 00:27:52.710 align:middle line:84%
+we know how much the
+error is magnified.
+
+00:27:52.710 --> 00:28:00.950 align:middle line:84%
+And so in this case, obviously
+if we have a large eigenvalue,
+
+00:28:00.950 --> 00:28:04.430 align:middle line:84%
+the component in that direction
+will be magnified a lot.
+
+00:28:04.430 --> 00:28:08.180 align:middle line:84%
+If we have a small eigenvalue,
+it will be minified,
+
+00:28:08.180 --> 00:28:13.250 align:middle line:84%
+it'll be diminished,
+and we'll be happy.
+
+00:28:13.250 --> 00:28:14.690 align:middle line:90%
+OK.
+
+00:28:14.690 --> 00:28:17.690 align:middle line:84%
+So that's the connection
+to the error gained.
+
+00:28:17.690 --> 00:28:21.020 align:middle line:84%
+But we mostly are
+dealing with inverses.
+
+00:28:21.020 --> 00:28:24.710 align:middle line:84%
+So this is what happens if
+we multiply by a matrix, m,
+
+00:28:24.710 --> 00:28:27.020 align:middle line:84%
+but we're typically
+solving inverse problems
+
+00:28:27.020 --> 00:28:29.360 align:middle line:84%
+where we're dealing
+with the inverse matrix.
+
+00:28:29.360 --> 00:28:32.090 align:middle line:84%
+And so what are the
+eigenvalues and eigenvectors
+
+00:28:32.090 --> 00:28:34.140 align:middle line:90%
+of the inverse matrix?
+
+00:28:34.140 --> 00:28:39.680 align:middle line:84%
+So to see that I want to first
+introduce something else we're
+
+00:28:39.680 --> 00:28:40.280 align:middle line:90%
+going to need.
+
+00:28:40.280 --> 00:28:48.550 align:middle line:90%
+
+
+00:28:48.550 --> 00:28:54.280 align:middle line:84%
+So that looks like what we did
+for dot product, but not quite.
+
+00:28:54.280 --> 00:28:57.910 align:middle line:84%
+Now it's the other one
+that has a transpose on it,
+
+00:28:57.910 --> 00:29:00.920 align:middle line:84%
+and we'll use this
+notation quite a bit.
+
+00:29:00.920 --> 00:29:04.230 align:middle line:84%
+And so let's write
+this out, a1, a2, an.
+
+00:29:04.230 --> 00:29:10.260 align:middle line:90%
+
+
+00:29:10.260 --> 00:29:13.920 align:middle line:84%
+And that's not a scalar,
+it's not a dot product
+
+00:29:13.920 --> 00:29:17.460 align:middle line:84%
+because what you're going to do
+is multiply the first term here
+
+00:29:17.460 --> 00:29:20.700 align:middle line:84%
+by the first term
+here, a1, b1, and then
+
+00:29:20.700 --> 00:29:22.450 align:middle line:84%
+the first term here
+by the first term
+
+00:29:22.450 --> 00:29:28.160 align:middle line:84%
+there, a1, b2 dot
+dot dot a1, bn.
+
+00:29:28.160 --> 00:29:31.880 align:middle line:84%
+And then we go down to the
+next row here, we get a2--
+
+00:29:31.880 --> 00:29:36.950 align:middle line:84%
+so again, if we treat these
+vectors as skinny matrices,
+
+00:29:36.950 --> 00:29:38.660 align:middle line:90%
+this is what we get.
+
+00:29:38.660 --> 00:29:42.140 align:middle line:90%
+
+
+00:29:42.140 --> 00:29:48.070 align:middle line:84%
+So altogether, the dyadic
+product of n vectors
+
+00:29:48.070 --> 00:29:56.240 align:middle line:84%
+is an n by n matrix, and
+that'll be handy for us.
+
+00:29:56.240 --> 00:29:58.910 align:middle line:90%
+So let's apply that idea.
+
+00:29:58.910 --> 00:30:02.930 align:middle line:90%
+So we've got V, we expanded it.
+
+00:30:02.930 --> 00:30:08.060 align:middle line:90%
+
+
+00:30:08.060 --> 00:30:12.050 align:middle line:84%
+Right over there, we said that
+because these eigenvectors form
+
+00:30:12.050 --> 00:30:14.060 align:middle line:84%
+a basis, we can
+express an arbitrary
+
+00:30:14.060 --> 00:30:18.350 align:middle line:84%
+vector in terms of it, and then
+we found the actual weights.
+
+00:30:18.350 --> 00:30:21.750 align:middle line:84%
+And when we plug that
+in, we get this formula.
+
+00:30:21.750 --> 00:30:25.980 align:middle line:84%
+And so we can now rewrite
+that in various ways.
+
+00:30:25.980 --> 00:30:32.445 align:middle line:84%
+So one way to rewrite this
+is v transpose times eI.
+
+00:30:32.445 --> 00:30:36.840 align:middle line:90%
+
+
+00:30:36.840 --> 00:30:46.050 align:middle line:84%
+Or another way of writing it
+is eI, eI transpose, v. So this
+
+00:30:46.050 --> 00:30:49.050 align:middle line:84%
+is just taking the dot
+product and rewriting it.
+
+00:30:49.050 --> 00:30:51.450 align:middle line:90%
+And how do we get here?
+
+00:30:51.450 --> 00:30:53.580 align:middle line:84%
+In the dot product,
+it's commutative.
+
+00:30:53.580 --> 00:30:56.610 align:middle line:90%
+We can flip the v and the eI.
+
+00:30:56.610 --> 00:30:59.610 align:middle line:84%
+And therefore, we can get this
+expression for the dot product
+
+00:30:59.610 --> 00:31:01.930 align:middle line:90%
+just as easily as that one.
+
+00:31:01.930 --> 00:31:04.110 align:middle line:84%
+And then taking a
+scalar times the vector
+
+00:31:04.110 --> 00:31:07.320 align:middle line:84%
+is the same as multiplying
+the vector by the scalar,
+
+00:31:07.320 --> 00:31:08.610 align:middle line:90%
+so we get this.
+
+00:31:08.610 --> 00:31:09.850 align:middle line:90%
+And why is this interesting?
+
+00:31:09.850 --> 00:31:13.800 align:middle line:84%
+Well, because when we do
+these matrix products,
+
+00:31:13.800 --> 00:31:15.900 align:middle line:84%
+they are associative
+so we can rewrite
+
+00:31:15.900 --> 00:31:26.760 align:middle line:84%
+this as eI, eI transpose, v. And
+up there, we have a sum over I,
+
+00:31:26.760 --> 00:31:33.570 align:middle line:84%
+and v is not dependent on I. So
+we can actually factor this out
+
+00:31:33.570 --> 00:31:35.870 align:middle line:90%
+like this.
+
+00:31:35.870 --> 00:31:40.910 align:middle line:90%
+So these terms all depend on I.
+
+00:31:40.910 --> 00:31:44.480 align:middle line:84%
+So in the sum, every
+term has a different one.
+
+00:31:44.480 --> 00:31:48.350 align:middle line:84%
+But the v is the same, so
+I can separate that out.
+
+00:31:48.350 --> 00:31:53.280 align:middle line:84%
+And wait a minute, I'm saying
+v equals something times v?
+
+00:31:53.280 --> 00:31:54.810 align:middle line:90%
+So what is this?
+
+00:31:54.810 --> 00:31:58.620 align:middle line:90%
+
+
+00:31:58.620 --> 00:32:00.760 align:middle line:90%
+That's the identity matrix.
+
+00:32:00.760 --> 00:32:03.750 align:middle line:84%
+So this is a very
+long way around
+
+00:32:03.750 --> 00:32:07.680 align:middle line:90%
+to write the identity matrix.
+
+00:32:07.680 --> 00:32:11.490 align:middle line:84%
+And the reason we're doing it
+is because with a slight change,
+
+00:32:11.490 --> 00:32:16.710 align:middle line:84%
+we can now write the matrix,
+m, using the same idea.
+
+00:32:16.710 --> 00:32:31.520 align:middle line:90%
+
+
+00:32:31.520 --> 00:32:41.000 align:middle line:84%
+And so we can actually
+get to this version of m.
+
+00:32:41.000 --> 00:32:43.400 align:middle line:90%
+And why is this interesting?
+
+00:32:43.400 --> 00:32:49.810 align:middle line:84%
+Because now we can see the
+properties of the eigenvalues
+
+00:32:49.810 --> 00:32:51.430 align:middle line:90%
+that we're interested in.
+
+00:32:51.430 --> 00:32:54.830 align:middle line:90%
+And then how do we check this?
+
+00:32:54.830 --> 00:32:58.390 align:middle line:84%
+Well, we can perform
+operations of m on some vector
+
+00:32:58.390 --> 00:33:01.360 align:middle line:84%
+and see whether it
+produces the same result.
+
+00:33:01.360 --> 00:33:07.900 align:middle line:84%
+So we can check this by doing,
+for example, m times eI,
+
+00:33:07.900 --> 00:33:10.060 align:middle line:90%
+checking that this is true.
+
+00:33:10.060 --> 00:33:11.320 align:middle line:90%
+Let's make it--
+
+00:33:11.320 --> 00:33:15.290 align:middle line:84%
+I guess we got eI here,
+so we'll make this j.
+
+00:33:15.290 --> 00:33:16.730 align:middle line:90%
+That's very easy to check.
+
+00:33:16.730 --> 00:33:20.660 align:middle line:84%
+And if that's true,
+then this is true.
+
+00:33:20.660 --> 00:33:22.800 align:middle line:90%
+More interestingly is this one.
+
+00:33:22.800 --> 00:33:24.590 align:middle line:84%
+So this is the
+one we finally get
+
+00:33:24.590 --> 00:33:28.490 align:middle line:90%
+to that's the most interesting.
+
+00:33:28.490 --> 00:33:30.890 align:middle line:90%
+And how do we check this?
+
+00:33:30.890 --> 00:33:35.960 align:middle line:84%
+Well, an easy way is to
+take this expression for m,
+
+00:33:35.960 --> 00:33:38.660 align:middle line:84%
+multiply it by this
+expression for m inverse,
+
+00:33:38.660 --> 00:33:42.500 align:middle line:84%
+and show that you get this
+expression, the identity
+
+00:33:42.500 --> 00:33:43.710 align:middle line:90%
+matrix.
+
+00:33:43.710 --> 00:33:44.210 align:middle line:90%
+OK.
+
+00:33:44.210 --> 00:33:47.090 align:middle line:84%
+So this may be going
+a little bit fast.
+
+00:33:47.090 --> 00:33:49.400 align:middle line:84%
+But remember, it's
+all there, and it all
+
+00:33:49.400 --> 00:33:54.800 align:middle line:84%
+fits on four pages like those
+Facebook comments that say,
+
+00:33:54.800 --> 00:33:58.140 align:middle line:84%
+oh, and it's only
+three pages long.
+
+00:33:58.140 --> 00:33:58.640 align:middle line:90%
+OK.
+
+00:33:58.640 --> 00:34:00.950 align:middle line:84%
+So why are we
+interested in this?
+
+00:34:00.950 --> 00:34:04.070 align:middle line:90%
+Here's the key.
+
+00:34:04.070 --> 00:34:09.949 align:middle line:84%
+This matrix we're using to
+solve our vision problem, which
+
+00:34:09.949 --> 00:34:14.659 align:middle line:84%
+takes a measurement and turns it
+into some quantity of interest
+
+00:34:14.659 --> 00:34:19.340 align:middle line:84%
+to us, displacement, velocity,
+whatever, it multiplies
+
+00:34:19.340 --> 00:34:23.420 align:middle line:84%
+components of the signal
+by 1 over lambda I.
+
+00:34:23.420 --> 00:34:30.130 align:middle line:84%
+So it's bad if
+lambda I is small.
+
+00:34:30.130 --> 00:34:31.900 align:middle line:84%
+So that's where we're
+going with this.
+
+00:34:31.900 --> 00:34:35.980 align:middle line:84%
+So often, the way
+we can understand
+
+00:34:35.980 --> 00:34:39.880 align:middle line:84%
+the performance of
+one of these methods
+
+00:34:39.880 --> 00:34:43.510 align:middle line:84%
+is to look at what
+the noise gain is.
+
+00:34:43.510 --> 00:34:47.710 align:middle line:84%
+And when we get up
+from one dimension,
+
+00:34:47.710 --> 00:34:50.870 align:middle line:84%
+this is the way to do
+it, we take that matrix,
+
+00:34:50.870 --> 00:34:53.830 align:middle line:90%
+we find its eigenvalues.
+
+00:34:53.830 --> 00:34:56.320 align:middle line:84%
+And if some of
+them are small, we
+
+00:34:56.320 --> 00:34:59.980 align:middle line:84%
+know that it's an
+ill-posed problem.
+
+00:34:59.980 --> 00:35:02.350 align:middle line:84%
+It's not going to have
+a stable solution.
+
+00:35:02.350 --> 00:35:04.690 align:middle line:84%
+If you make a small
+change in the measurement,
+
+00:35:04.690 --> 00:35:06.740 align:middle line:84%
+you'll get a big
+change in the result.
+
+00:35:06.740 --> 00:35:10.090 align:middle line:84%
+So I know I'm saying this
+again, and again, and again,
+
+00:35:10.090 --> 00:35:12.050 align:middle line:90%
+and it's because key.
+
+00:35:12.050 --> 00:35:13.820 align:middle line:90%
+It's important.
+
+00:35:13.820 --> 00:35:18.430 align:middle line:84%
+So for example, in our optical
+mouse situation where we just
+
+00:35:18.430 --> 00:35:26.490 align:middle line:84%
+have the 2 by 2 case, we end
+up with a diagram like this
+
+00:35:26.490 --> 00:35:31.200 align:middle line:84%
+where we have two directions
+that are eigenvectors.
+
+00:35:31.200 --> 00:35:36.780 align:middle line:84%
+And if one of them has
+a small eigenvalue,
+
+00:35:36.780 --> 00:35:39.840 align:middle line:84%
+then it's going to be hard
+for us to accurately compute
+
+00:35:39.840 --> 00:35:41.790 align:middle line:90%
+the motion of the mouse.
+
+00:35:41.790 --> 00:35:44.520 align:middle line:84%
+And it turns out that in
+that case, one of them
+
+00:35:44.520 --> 00:35:47.670 align:middle line:84%
+is the direction
+of the isophote,
+
+00:35:47.670 --> 00:35:52.270 align:middle line:84%
+and the other one is the
+direction of the gradient.
+
+00:35:52.270 --> 00:35:58.100 align:middle line:84%
+So remember that isophote
+are just lines of brightness
+
+00:35:58.100 --> 00:36:01.700 align:middle line:84%
+is constant, and they're
+very handy for drawing things
+
+00:36:01.700 --> 00:36:04.430 align:middle line:84%
+on the blackboard because
+I can't draw gray levels.
+
+00:36:04.430 --> 00:36:06.200 align:middle line:84%
+And they have the
+property that they're
+
+00:36:06.200 --> 00:36:12.370 align:middle line:84%
+perpendicular to the gradient
+where the gradient is just
+
+00:36:12.370 --> 00:36:19.480 align:middle line:84%
+the two vector of derivatives
+with respect to x and y.
+
+00:36:19.480 --> 00:36:26.590 align:middle line:84%
+And it turns out that the
+eigenvalue that corresponds
+
+00:36:26.590 --> 00:36:31.870 align:middle line:84%
+to the isophote
+direction is very small,
+
+00:36:31.870 --> 00:36:35.980 align:middle line:84%
+in the ideal case, 0, and the
+one in the gradient direction
+
+00:36:35.980 --> 00:36:36.760 align:middle line:90%
+is not.
+
+00:36:36.760 --> 00:36:44.350 align:middle line:84%
+So invert that, that means
+that in the isophote direction,
+
+00:36:44.350 --> 00:36:47.920 align:middle line:84%
+any small error will
+be magnified hugely
+
+00:36:47.920 --> 00:36:51.310 align:middle line:84%
+whereas in the other direction,
+the gradient direction,
+
+00:36:51.310 --> 00:36:52.660 align:middle line:90%
+it's OK.
+
+00:36:52.660 --> 00:36:54.790 align:middle line:84%
+And so that corresponds
+with our understanding
+
+00:36:54.790 --> 00:36:59.020 align:middle line:84%
+that if you move this image
+in the gradient direction,
+
+00:36:59.020 --> 00:37:00.430 align:middle line:90%
+things change.
+
+00:37:00.430 --> 00:37:03.760 align:middle line:84%
+This isophote is now down
+here, and the brightness here
+
+00:37:03.760 --> 00:37:05.050 align:middle line:90%
+has changed.
+
+00:37:05.050 --> 00:37:09.070 align:middle line:84%
+Whereas if you move it in the
+direction of the isophote--
+
+00:37:09.070 --> 00:37:12.250 align:middle line:84%
+by definition, isophote
+meaning constant brightness,
+
+00:37:12.250 --> 00:37:16.480 align:middle line:84%
+the brightness tends not to
+change, or not change by much,
+
+00:37:16.480 --> 00:37:20.410 align:middle line:84%
+and so that's then
+a motion that is not
+
+00:37:20.410 --> 00:37:22.510 align:middle line:90%
+easy to detect accurately.
+
+00:37:22.510 --> 00:37:28.140 align:middle line:84%
+So this is kind of a little
+story about eigenvectors
+
+00:37:28.140 --> 00:37:29.130 align:middle line:90%
+and eigenvalues.
+
+00:37:29.130 --> 00:37:32.310 align:middle line:84%
+And we'll see that
+they'll play a role,
+
+00:37:32.310 --> 00:37:34.380 align:middle line:84%
+and it's not just
+in error analysis,
+
+00:37:34.380 --> 00:37:39.430 align:middle line:84%
+but this is one of
+their main uses.
+
+00:37:39.430 --> 00:37:39.930 align:middle line:90%
+OK.
+
+00:37:39.930 --> 00:37:44.760 align:middle line:84%
+Back to slightly
+less abstract stuff,
+
+00:37:44.760 --> 00:37:48.510 align:middle line:84%
+photometric stereo,
+and we discussed that
+
+00:37:48.510 --> 00:37:51.660 align:middle line:90%
+somewhat last time.
+
+00:37:51.660 --> 00:37:57.590 align:middle line:84%
+So the idea is that a single
+brightness measurement doesn't
+
+00:37:57.590 --> 00:38:03.150 align:middle line:84%
+give us enough information to
+recover surface orientation
+
+00:38:03.150 --> 00:38:07.050 align:middle line:84%
+because surface orientation
+has two degrees of freedom,
+
+00:38:07.050 --> 00:38:09.410 align:middle line:90%
+and so we need more constraints.
+
+00:38:09.410 --> 00:38:11.420 align:middle line:84%
+And one way to get
+more constraint
+
+00:38:11.420 --> 00:38:13.280 align:middle line:90%
+is to take more pictures.
+
+00:38:13.280 --> 00:38:15.500 align:middle line:84%
+But of course, if they're
+under the same conditions,
+
+00:38:15.500 --> 00:38:18.650 align:middle line:84%
+they'll be just the same
+picture with a little bit
+
+00:38:18.650 --> 00:38:20.210 align:middle line:90%
+of different noise.
+
+00:38:20.210 --> 00:38:21.980 align:middle line:84%
+But the difference
+in noise isn't
+
+00:38:21.980 --> 00:38:24.680 align:middle line:84%
+going to buy you much other
+than maybe you can average
+
+00:38:24.680 --> 00:38:26.720 align:middle line:90%
+them to reduce the noise.
+
+00:38:26.720 --> 00:38:32.090 align:middle line:84%
+So we ended up with a system
+where we took three pictures
+
+00:38:32.090 --> 00:38:35.990 align:middle line:84%
+to make things simple under
+three different lighting
+
+00:38:35.990 --> 00:38:36.770 align:middle line:90%
+conditions.
+
+00:38:36.770 --> 00:38:41.770 align:middle line:90%
+
+
+00:38:41.770 --> 00:38:42.670 align:middle line:90%
+OK.
+
+00:38:42.670 --> 00:38:46.680 align:middle line:84%
+And we started off
+with a real simple case
+
+00:38:46.680 --> 00:38:49.020 align:middle line:84%
+where we said that
+the brightness was
+
+00:38:49.020 --> 00:38:54.690 align:middle line:84%
+proportional to cosine
+of the incident angle,
+
+00:38:54.690 --> 00:39:01.910 align:middle line:84%
+and that, of course, is the dot
+product of the surface normal
+
+00:39:01.910 --> 00:39:05.860 align:middle line:84%
+and the direction
+to the light source.
+
+00:39:05.860 --> 00:39:08.780 align:middle line:84%
+And in a minute,
+we'll talk about,
+
+00:39:08.780 --> 00:39:11.020 align:middle line:84%
+what if the surface doesn't
+satisfy that constraint?
+
+00:39:11.020 --> 00:39:13.450 align:middle line:84%
+Because obviously,
+real surfaces don't.
+
+00:39:13.450 --> 00:39:15.010 align:middle line:90%
+They may approximate this.
+
+00:39:15.010 --> 00:39:17.920 align:middle line:84%
+Some surfaces approximate
+this rather well,
+
+00:39:17.920 --> 00:39:23.130 align:middle line:84%
+but we want to deal
+with arbitrary surfaces.
+
+00:39:23.130 --> 00:39:24.060 align:middle line:90%
+OK.
+
+00:39:24.060 --> 00:39:32.960 align:middle line:84%
+So we might have, for example,
+one brightness measurement.
+
+00:39:32.960 --> 00:39:35.200 align:middle line:84%
+So we're now talking about
+a particular pixel, right?
+
+00:39:35.200 --> 00:39:39.520 align:middle line:84%
+So we're going to focus on
+doing this at every pixel,
+
+00:39:39.520 --> 00:39:42.130 align:middle line:84%
+and so looking at
+a particular pixel,
+
+00:39:42.130 --> 00:39:45.230 align:middle line:84%
+and this is the brightness, the
+gray level we measure there.
+
+00:39:45.230 --> 00:39:52.290 align:middle line:84%
+And I've put in this row,
+which I'll call the albedo,
+
+00:39:52.290 --> 00:39:56.070 align:middle line:84%
+as a way of describing how much
+light the surface reflects.
+
+00:39:56.070 --> 00:39:58.620 align:middle line:84%
+So a white surface,
+the row would be 1,
+
+00:39:58.620 --> 00:40:00.780 align:middle line:84%
+and a black surface
+row would be 0,
+
+00:40:00.780 --> 00:40:04.300 align:middle line:84%
+and a real surface would
+be somewhere in between.
+
+00:40:04.300 --> 00:40:08.970 align:middle line:84%
+And one reason I do
+that is because I can,
+
+00:40:08.970 --> 00:40:12.240 align:middle line:84%
+and because it makes the
+problem actually easier--
+
+00:40:12.240 --> 00:40:14.260 align:middle line:84%
+because now I've
+got three unknowns.
+
+00:40:14.260 --> 00:40:17.610 align:middle line:84%
+And if I have three
+constraints that are linear,
+
+00:40:17.610 --> 00:40:21.630 align:middle line:84%
+I can use my great
+linear equation
+
+00:40:21.630 --> 00:40:24.740 align:middle line:90%
+solving methods to solve them.
+
+00:40:24.740 --> 00:40:28.760 align:middle line:84%
+In a way, two images
+would be enough
+
+00:40:28.760 --> 00:40:34.080 align:middle line:84%
+because if we have two
+equations and two unknowns,
+
+00:40:34.080 --> 00:40:37.100 align:middle line:84%
+there's usually a finite
+number of solutions.
+
+00:40:37.100 --> 00:40:40.370 align:middle line:84%
+The trouble is the finite
+number may not be 1.
+
+00:40:40.370 --> 00:40:43.310 align:middle line:84%
+And in this case, the
+finite number is 2.
+
+00:40:43.310 --> 00:40:46.850 align:middle line:84%
+And so I've
+disambiguated hugely.
+
+00:40:46.850 --> 00:40:49.280 align:middle line:84%
+Before I didn't know what
+the orientation was at all,
+
+00:40:49.280 --> 00:40:52.340 align:middle line:84%
+now I know it's one of
+these two possibilities.
+
+00:40:52.340 --> 00:40:56.300 align:middle line:84%
+But it's easier to
+deal first with a case
+
+00:40:56.300 --> 00:40:58.820 align:middle line:84%
+where we can completely
+disambiguate it
+
+00:40:58.820 --> 00:41:02.870 align:middle line:84%
+by introducing a problem
+with three unknowns and three
+
+00:41:02.870 --> 00:41:04.170 align:middle line:90%
+measurements.
+
+00:41:04.170 --> 00:41:04.670 align:middle line:90%
+OK.
+
+00:41:04.670 --> 00:41:11.760 align:middle line:84%
+So then I use a
+different light source,
+
+00:41:11.760 --> 00:41:13.770 align:middle line:90%
+and I get a second measurement.
+
+00:41:13.770 --> 00:41:16.260 align:middle line:84%
+And then I use a
+third light source,
+
+00:41:16.260 --> 00:41:21.090 align:middle line:84%
+and I get a third measurement,
+and we did this last time.
+
+00:41:21.090 --> 00:41:24.390 align:middle line:84%
+And this is where we use that
+notation for a dot product,
+
+00:41:24.390 --> 00:41:28.660 align:middle line:90%
+and we use it to talk about--
+
+00:41:28.660 --> 00:41:30.270 align:middle line:90%
+let's do that [INAUDIBLE].
+
+00:41:30.270 --> 00:41:36.600 align:middle line:90%
+
+
+00:41:36.600 --> 00:41:37.890 align:middle line:90%
+So what's this?
+
+00:41:37.890 --> 00:41:40.180 align:middle line:90%
+This is a 3 by 3 matrix.
+
+00:41:40.180 --> 00:41:45.000 align:middle line:84%
+S1 transpose is the vector
+to the light source one just
+
+00:41:45.000 --> 00:41:48.070 align:middle line:84%
+flipped from being a column
+vector into a row vector.
+
+00:41:48.070 --> 00:41:52.230 align:middle line:84%
+So the first row of this matrix
+is S1 just turned on its side,
+
+00:41:52.230 --> 00:41:53.580 align:middle line:90%
+and this is S2, and so on.
+
+00:41:53.580 --> 00:41:56.340 align:middle line:84%
+And so when you multiply
+this matrix by that vector,
+
+00:41:56.340 --> 00:41:59.820 align:middle line:84%
+the first thing you get is
+the dot product of S1 and n,
+
+00:41:59.820 --> 00:42:02.310 align:middle line:90%
+and that of course is E1.
+
+00:42:02.310 --> 00:42:07.610 align:middle line:90%
+
+
+00:42:07.610 --> 00:42:09.950 align:middle line:90%
+OK.
+
+00:42:09.950 --> 00:42:13.955 align:middle line:84%
+And here, I'm using
+the shorthand notation.
+
+00:42:13.955 --> 00:42:18.390 align:middle line:90%
+
+
+00:42:18.390 --> 00:42:21.570 align:middle line:84%
+So I'm absorbing that
+lambda into the n.
+
+00:42:21.570 --> 00:42:23.640 align:middle line:84%
+And that's convenient
+because now,
+
+00:42:23.640 --> 00:42:25.830 align:middle line:84%
+instead of having to
+deal with a unit vector,
+
+00:42:25.830 --> 00:42:27.960 align:middle line:90%
+I have an arbitrary 3-vector.
+
+00:42:27.960 --> 00:42:32.190 align:middle line:84%
+And that means I don't need
+to deal with a nasty nonlinear
+
+00:42:32.190 --> 00:42:34.980 align:middle line:90%
+constraint.
+
+00:42:34.980 --> 00:42:39.480 align:middle line:84%
+The thing that leads to two
+solutions is a quadratic,
+
+00:42:39.480 --> 00:42:41.970 align:middle line:90%
+and why do we get a quadratic?
+
+00:42:41.970 --> 00:42:45.750 align:middle line:84%
+Well, because we have this
+second order constraint on n.
+
+00:42:45.750 --> 00:42:51.850 align:middle line:84%
+But by doing this, we
+avoid having to do that.
+
+00:42:51.850 --> 00:42:52.350 align:middle line:90%
+OK.
+
+00:42:52.350 --> 00:42:55.020 align:middle line:84%
+So that, I can just
+write as a matrix s
+
+00:42:55.020 --> 00:43:00.270 align:middle line:84%
+times vector n is vector
+E. So the vector E
+
+00:43:00.270 --> 00:43:03.580 align:middle line:84%
+is just I'm stacking up
+my three measurements.
+
+00:43:03.580 --> 00:43:07.170 align:middle line:84%
+So again, to be clear,
+so I take one picture,
+
+00:43:07.170 --> 00:43:09.630 align:middle line:90%
+I look at this pixel, I get E1.
+
+00:43:09.630 --> 00:43:12.960 align:middle line:84%
+Then I turn on a different
+light source, I take a picture.
+
+00:43:12.960 --> 00:43:15.300 align:middle line:90%
+At that same pixel, I get E2.
+
+00:43:15.300 --> 00:43:17.520 align:middle line:84%
+And then I turn on the
+third light source,
+
+00:43:17.520 --> 00:43:20.040 align:middle line:84%
+I look at that particular
+pixel, and I get E3,
+
+00:43:20.040 --> 00:43:22.620 align:middle line:84%
+and I stack them together
+to make this vector, E1.
+
+00:43:22.620 --> 00:43:27.700 align:middle line:90%
+
+
+00:43:27.700 --> 00:43:32.800 align:middle line:84%
+And so the solution is very
+simple and extremely cheap
+
+00:43:32.800 --> 00:43:33.970 align:middle line:90%
+to compute.
+
+00:43:33.970 --> 00:43:38.080 align:middle line:84%
+In particular, I can
+precompute this matrix
+
+00:43:38.080 --> 00:43:40.640 align:middle line:84%
+assuming that the light
+sources are in fixed positions.
+
+00:43:40.640 --> 00:43:42.520 align:middle line:84%
+So if I know where
+the light sources are,
+
+00:43:42.520 --> 00:43:46.630 align:middle line:84%
+I know S1, S2, and S3, I can
+just construct this matrix
+
+00:43:46.630 --> 00:43:49.750 align:middle line:84%
+and invert it ahead
+of time, and then
+
+00:43:49.750 --> 00:43:51.700 align:middle line:84%
+this is just a
+multiplication of the 3
+
+00:43:51.700 --> 00:43:54.190 align:middle line:90%
+by 3 matrix by a 3 vector.
+
+00:43:54.190 --> 00:43:56.740 align:middle line:84%
+And we talked about
+this last time,
+
+00:43:56.740 --> 00:44:01.360 align:middle line:84%
+and we also said that's assuming
+that this matrix doesn't
+
+00:44:01.360 --> 00:44:03.770 align:middle line:90%
+give us problems.
+
+00:44:03.770 --> 00:44:08.270 align:middle line:84%
+So the problem would be
+where the matrix is singular,
+
+00:44:08.270 --> 00:44:09.910 align:middle line:90%
+then we can't invert it.
+
+00:44:09.910 --> 00:44:12.700 align:middle line:84%
+Or if it's nearly singular,
+we can't invert it.
+
+00:44:12.700 --> 00:44:14.210 align:middle line:90%
+So when does that happen?
+
+00:44:14.210 --> 00:44:19.010 align:middle line:84%
+Well, it happens when the rows
+are not linearly independent.
+
+00:44:19.010 --> 00:44:20.740 align:middle line:90%
+So that's when this blows up.
+
+00:44:20.740 --> 00:44:25.210 align:middle line:84%
+And for example,
+let's try this, S3
+
+00:44:25.210 --> 00:44:34.330 align:middle line:84%
+is some combination of S1,
+some linear combination of S2.
+
+00:44:34.330 --> 00:44:38.770 align:middle line:84%
+So that's how we
+create problems, right?
+
+00:44:38.770 --> 00:44:42.220 align:middle line:84%
+If the third row is just a
+combination of the first two
+
+00:44:42.220 --> 00:44:43.060 align:middle line:90%
+rows.
+
+00:44:43.060 --> 00:44:46.510 align:middle line:84%
+Or in general, if there's a
+linear combination of the three
+
+00:44:46.510 --> 00:44:47.785 align:middle line:90%
+rows, that gives us 0.
+
+00:44:47.785 --> 00:44:50.370 align:middle line:90%
+
+
+00:44:50.370 --> 00:44:51.690 align:middle line:90%
+OK.
+
+00:44:51.690 --> 00:44:53.970 align:middle line:90%
+So why is this bad?
+
+00:44:53.970 --> 00:45:01.380 align:middle line:84%
+Well, because this means that
+E3 is alpha E1 plus beta E2.
+
+00:45:01.380 --> 00:45:03.750 align:middle line:84%
+I just need to take the dot
+product of this equation
+
+00:45:03.750 --> 00:45:08.260 align:middle line:84%
+with n, and I get this
+result, and that tells me
+
+00:45:08.260 --> 00:45:10.000 align:middle line:84%
+that the third
+measurement is redundant.
+
+00:45:10.000 --> 00:45:11.770 align:middle line:84%
+It's not telling
+me anything new.
+
+00:45:11.770 --> 00:45:13.780 align:middle line:90%
+So no wonder it blows up, right?
+
+00:45:13.780 --> 00:45:16.157 align:middle line:90%
+It's like you're cheating.
+
+00:45:16.157 --> 00:45:17.740 align:middle line:84%
+For example, if you
+made the third row
+
+00:45:17.740 --> 00:45:20.008 align:middle line:84%
+the same as the first
+row, it's pretty clear
+
+00:45:20.008 --> 00:45:22.300 align:middle line:84%
+that the matrix is singular,
+and it's also pretty clear
+
+00:45:22.300 --> 00:45:24.620 align:middle line:84%
+that you're not getting
+any new information.
+
+00:45:24.620 --> 00:45:26.725 align:middle line:90%
+So it all makes intuitive sense.
+
+00:45:26.725 --> 00:45:29.440 align:middle line:90%
+
+
+00:45:29.440 --> 00:45:35.965 align:middle line:84%
+So I can think about
+this as a picture.
+
+00:45:35.965 --> 00:45:43.590 align:middle line:90%
+
+
+00:45:43.590 --> 00:45:47.660 align:middle line:84%
+This is a case where S1
+plus S2 plus S3 is 0,
+
+00:45:47.660 --> 00:45:51.950 align:middle line:90%
+and that's clearly a bad case.
+
+00:45:51.950 --> 00:45:56.540 align:middle line:84%
+And I can be fancier, and I
+can put multipliers on these,
+
+00:45:56.540 --> 00:46:01.100 align:middle line:84%
+I can put alpha on
+this and beta on that,
+
+00:46:01.100 --> 00:46:02.840 align:middle line:84%
+and if you'd like,
+gamma on that.
+
+00:46:02.840 --> 00:46:08.990 align:middle line:84%
+So if some multiple of those
+three vectors adds up to 0,
+
+00:46:08.990 --> 00:46:10.010 align:middle line:90%
+this won't work.
+
+00:46:10.010 --> 00:46:13.130 align:middle line:90%
+And what is that condition?
+
+00:46:13.130 --> 00:46:19.000 align:middle line:84%
+How can I geometrically
+say what the condition
+
+00:46:19.000 --> 00:46:20.480 align:middle line:90%
+is for this to go wrong?
+
+00:46:20.480 --> 00:46:24.085 align:middle line:84%
+So the vectors S1,
+S2, and S3 are--
+
+00:46:24.085 --> 00:46:27.390 align:middle line:90%
+
+
+00:46:27.390 --> 00:46:28.680 align:middle line:90%
+for this loop to close.
+
+00:46:28.680 --> 00:46:30.060 align:middle line:90%
+Remember, this is now in 3D.
+
+00:46:30.060 --> 00:46:34.200 align:middle line:84%
+So we've got a vector
+going a certain way,
+
+00:46:34.200 --> 00:46:37.030 align:middle line:84%
+of a certain length,
+then another vector.
+
+00:46:37.030 --> 00:46:38.790 align:middle line:84%
+You start at the tip
+of that first vector
+
+00:46:38.790 --> 00:46:41.220 align:middle line:84%
+and you put the tail of
+the second vector there.
+
+00:46:41.220 --> 00:46:44.890 align:middle line:84%
+And then when you get to
+the third vector, it closes.
+
+00:46:44.890 --> 00:46:47.250 align:middle line:84%
+So what is the condition
+on those three vectors,
+
+00:46:47.250 --> 00:46:50.190 align:middle line:84%
+geometrically, that
+makes that possible?
+
+00:46:50.190 --> 00:46:52.980 align:middle line:90%
+AUDIENCE: [INAUDIBLE].
+
+00:46:52.980 --> 00:46:54.980 align:middle line:84%
+BERTHOLD HORN: They're
+in the same plane, right?
+
+00:46:54.980 --> 00:46:58.560 align:middle line:84%
+If I had x, y, and z axes,
+obviously you can't do that.
+
+00:46:58.560 --> 00:47:01.193 align:middle line:84%
+One goes off in the x
+direction, one goes off
+
+00:47:01.193 --> 00:47:03.360 align:middle line:84%
+in the y direction, one
+goes off in the z direction,
+
+00:47:03.360 --> 00:47:04.530 align:middle line:90%
+they're going to close.
+
+00:47:04.530 --> 00:47:10.200 align:middle line:84%
+So the problem is if they're
+coplanar, so that's bad.
+
+00:47:10.200 --> 00:47:11.880 align:middle line:90%
+That's when this method fails.
+
+00:47:11.880 --> 00:47:16.320 align:middle line:84%
+And so obviously
+when you do this,
+
+00:47:16.320 --> 00:47:22.340 align:middle line:84%
+you should place them so
+that they're kind of as far
+
+00:47:22.340 --> 00:47:24.950 align:middle line:90%
+as possible from being coplanar.
+
+00:47:24.950 --> 00:47:32.280 align:middle line:84%
+For example, you could
+put them at x, y, z axes.
+
+00:47:32.280 --> 00:47:36.760 align:middle line:84%
+So you could have an arrangement
+where the object is down here.
+
+00:47:36.760 --> 00:47:41.970 align:middle line:84%
+And then you can erect some
+rectangular coordinate system,
+
+00:47:41.970 --> 00:47:46.380 align:middle line:84%
+and S1 goes there, and S2
+goes there, and S3 goes there.
+
+00:47:46.380 --> 00:47:49.070 align:middle line:84%
+And now they're not coplanar
+so this won't happen,
+
+00:47:49.070 --> 00:47:50.280 align:middle line:90%
+they won't fall apart.
+
+00:47:50.280 --> 00:47:53.970 align:middle line:84%
+And then there are questions
+of, well, which is best?
+
+00:47:53.970 --> 00:47:58.020 align:middle line:84%
+Obviously if I make
+them almost coplanar,
+
+00:47:58.020 --> 00:48:01.320 align:middle line:84%
+I'm going to get
+unstable results,
+
+00:48:01.320 --> 00:48:03.760 align:middle line:90%
+some eigenvalue will be small.
+
+00:48:03.760 --> 00:48:07.080 align:middle line:84%
+And if I take the inverse,
+the inverse of the eigenvalue
+
+00:48:07.080 --> 00:48:12.175 align:middle line:84%
+will be large, and so the noise
+amplification will be large.
+
+00:48:12.175 --> 00:48:12.675 align:middle line:90%
+OK.
+
+00:48:12.675 --> 00:48:16.030 align:middle line:90%
+
+
+00:48:16.030 --> 00:48:18.970 align:middle line:84%
+So if you're doing this
+in an industrial setting,
+
+00:48:18.970 --> 00:48:21.700 align:middle line:84%
+you are in control of
+where the light sources go.
+
+00:48:21.700 --> 00:48:27.340 align:middle line:84%
+So that's all you need to
+know, don't make them coplanar.
+
+00:48:27.340 --> 00:48:31.150 align:middle line:84%
+And probably, the
+closer you can get
+
+00:48:31.150 --> 00:48:33.970 align:middle line:84%
+to this arrangement, the
+better where they're actually
+
+00:48:33.970 --> 00:48:37.050 align:middle line:90%
+at right angles to each other.
+
+00:48:37.050 --> 00:48:46.320 align:middle line:84%
+So this is where I want to talk
+briefly about the Earth, moon,
+
+00:48:46.320 --> 00:48:46.890 align:middle line:90%
+and the sun.
+
+00:48:46.890 --> 00:48:54.170 align:middle line:84%
+So let's suppose that the
+moon is made of green cheese,
+
+00:48:54.170 --> 00:48:57.920 align:middle line:84%
+and green cheese has a
+Lambertian-reflecting property.
+
+00:48:57.920 --> 00:49:00.020 align:middle line:84%
+And so we are on
+Earth, and we're
+
+00:49:00.020 --> 00:49:05.300 align:middle line:84%
+trying to get a topographic
+map of the moon, which
+
+00:49:05.300 --> 00:49:08.900 align:middle line:84%
+would be a useful thing to
+do before people land there.
+
+00:49:08.900 --> 00:49:11.640 align:middle line:84%
+Of course now we
+did a long time ago.
+
+00:49:11.640 --> 00:49:14.690 align:middle line:84%
+But before people landed there,
+there was a lot of uncertainty.
+
+00:49:14.690 --> 00:49:18.680 align:middle line:84%
+People didn't know, for example,
+whether the solar wind had
+
+00:49:18.680 --> 00:49:20.570 align:middle line:84%
+pummeled the surface
+to such an extent
+
+00:49:20.570 --> 00:49:22.970 align:middle line:84%
+that there was 10
+meters of dust.
+
+00:49:22.970 --> 00:49:25.220 align:middle line:84%
+And if you were
+landing on it, you'll
+
+00:49:25.220 --> 00:49:27.290 align:middle line:90%
+just disappear into that dust.
+
+00:49:27.290 --> 00:49:29.090 align:middle line:84%
+Anyway, so there was
+a lot of interest
+
+00:49:29.090 --> 00:49:33.170 align:middle line:84%
+in trying to figure out
+how tall are these craters.
+
+00:49:33.170 --> 00:49:36.823 align:middle line:84%
+We can see these nice
+craters, but what's the slope?
+
+00:49:36.823 --> 00:49:38.240 align:middle line:84%
+We don't want to
+land on something
+
+00:49:38.240 --> 00:49:40.460 align:middle line:90%
+that has a very large slope.
+
+00:49:40.460 --> 00:49:45.410 align:middle line:84%
+So it would be really great if
+we could use photometric stereo
+
+00:49:45.410 --> 00:49:48.710 align:middle line:84%
+because the sun does illuminate
+the moon in different ways,
+
+00:49:48.710 --> 00:49:52.010 align:middle line:90%
+different parts of the cycle.
+
+00:49:52.010 --> 00:50:00.440 align:middle line:84%
+So here, as you know, the moon
+is always showing the same face
+
+00:50:00.440 --> 00:50:03.510 align:middle line:84%
+to the Earth, and
+the other side,
+
+00:50:03.510 --> 00:50:07.160 align:middle line:84%
+which is stupidly called
+the dark side of the moon,
+
+00:50:07.160 --> 00:50:10.040 align:middle line:90%
+is not visible from the Earth.
+
+00:50:10.040 --> 00:50:12.230 align:middle line:90%
+And so if you think about--
+
+00:50:12.230 --> 00:50:15.800 align:middle line:84%
+let's take a
+particular point here--
+
+00:50:15.800 --> 00:50:20.030 align:middle line:84%
+while it's in the cycle
+here, the sun is over there.
+
+00:50:20.030 --> 00:50:23.010 align:middle line:84%
+But here, the sun is
+in that direction.
+
+00:50:23.010 --> 00:50:25.470 align:middle line:84%
+And here, the sun is
+in that direction.
+
+00:50:25.470 --> 00:50:30.290 align:middle line:84%
+So we could easily
+arrange three, 10,
+
+00:50:30.290 --> 00:50:33.650 align:middle line:84%
+however many measurements
+at different positions
+
+00:50:33.650 --> 00:50:38.278 align:middle line:84%
+in the orbit, and we
+can use this method.
+
+00:50:38.278 --> 00:50:39.570 align:middle line:90%
+Well, there's some assumptions.
+
+00:50:39.570 --> 00:50:43.040 align:middle line:84%
+One of them is that it has
+Lambertion reflectance, which
+
+00:50:43.040 --> 00:50:47.990 align:middle line:84%
+it doesn't, but we'll
+try and fix that later.
+
+00:50:47.990 --> 00:50:53.360 align:middle line:84%
+And annoyingly, it doesn't
+work, and the reason
+
+00:50:53.360 --> 00:51:01.800 align:middle line:84%
+is that this plane here that
+contains the moon's orbit
+
+00:51:01.800 --> 00:51:05.130 align:middle line:84%
+is pretty much the same
+plane as the plane that
+
+00:51:05.130 --> 00:51:07.930 align:middle line:84%
+contains the orbit of
+the Earth around the sun.
+
+00:51:07.930 --> 00:51:11.280 align:middle line:84%
+So you can see what's
+going to happen
+
+00:51:11.280 --> 00:51:16.560 align:middle line:84%
+that these three vectors, or
+more, are coplanar, or almost
+
+00:51:16.560 --> 00:51:17.780 align:middle line:90%
+coplanar.
+
+00:51:17.780 --> 00:51:21.300 align:middle line:84%
+The moon's orbit is a couple
+of degrees off the Earth
+
+00:51:21.300 --> 00:51:22.510 align:middle line:90%
+orbit around the sun.
+
+00:51:22.510 --> 00:51:24.210 align:middle line:84%
+So you get a tiny
+change, but it's not
+
+00:51:24.210 --> 00:51:26.490 align:middle line:84%
+enough to make a
+useful measurement.
+
+00:51:26.490 --> 00:51:29.520 align:middle line:90%
+And so it's amazing.
+
+00:51:29.520 --> 00:51:32.160 align:middle line:84%
+We've just done something
+very simple here,
+
+00:51:32.160 --> 00:51:35.310 align:middle line:84%
+and we've already reached a
+very profound conclusion, which
+
+00:51:35.310 --> 00:51:40.350 align:middle line:84%
+is that you can't get the
+moon's topography from Earth
+
+00:51:40.350 --> 00:51:43.440 align:middle line:84%
+measurements as it
+goes through its orbit,
+
+00:51:43.440 --> 00:51:46.650 align:middle line:84%
+and different parts are
+illuminated differently
+
+00:51:46.650 --> 00:51:53.250 align:middle line:84%
+as it does so, which is
+a pretty amazing thing.
+
+00:51:53.250 --> 00:51:54.770 align:middle line:90%
+OK.
+
+00:51:54.770 --> 00:52:00.950 align:middle line:84%
+So let's talk a little bit
+about the Lambertion assumption.
+
+00:52:00.950 --> 00:52:06.590 align:middle line:84%
+So Lambert was this monk,
+and he did these experiments.
+
+00:52:06.590 --> 00:52:07.850 align:middle line:90%
+Now why was he a monk?
+
+00:52:07.850 --> 00:52:10.430 align:middle line:84%
+Well, because there was
+a time in our history
+
+00:52:10.430 --> 00:52:12.560 align:middle line:84%
+in the Western world
+where the only people who
+
+00:52:12.560 --> 00:52:17.495 align:middle line:84%
+could learn anything were
+in the religious domain.
+
+00:52:17.495 --> 00:52:20.120 align:middle line:84%
+Ordinary people
+couldn't read or write,
+
+00:52:20.120 --> 00:52:22.310 align:middle line:84%
+and they weren't allowed
+to read or write,
+
+00:52:22.310 --> 00:52:25.700 align:middle line:84%
+and monks did all of these
+interesting things like figure
+
+00:52:25.700 --> 00:52:27.890 align:middle line:90%
+out how to brew rum and whatnot.
+
+00:52:27.890 --> 00:52:37.310 align:middle line:84%
+And this particular guy, he had
+wrapped up his lunch in paper,
+
+00:52:37.310 --> 00:52:40.310 align:middle line:90%
+and it contained some oily fish.
+
+00:52:40.310 --> 00:52:45.530 align:middle line:84%
+And so a piece of the
+paper was infused with oil.
+
+00:52:45.530 --> 00:52:48.740 align:middle line:84%
+And I think you've seen
+this, white piece of paper
+
+00:52:48.740 --> 00:52:53.480 align:middle line:84%
+with some oil on it, the oily
+area looks kind of darker.
+
+00:52:53.480 --> 00:52:55.640 align:middle line:84%
+And then if you hold it
+up and move it around,
+
+00:52:55.640 --> 00:52:58.130 align:middle line:84%
+you see that it has different
+reflecting and transmitting
+
+00:52:58.130 --> 00:52:59.330 align:middle line:90%
+properties.
+
+00:52:59.330 --> 00:53:02.930 align:middle line:84%
+And so what he discovered was
+that he could make measurements
+
+00:53:02.930 --> 00:53:05.900 align:middle line:90%
+of light using this tool.
+
+00:53:05.900 --> 00:53:10.790 align:middle line:84%
+Today, of course, we'd
+use an $100,000 computer
+
+00:53:10.790 --> 00:53:16.620 align:middle line:84%
+and PIN photodiodes, but
+he used a piece of paper.
+
+00:53:16.620 --> 00:53:18.800 align:middle line:90%
+And so the idea is this.
+
+00:53:18.800 --> 00:53:22.160 align:middle line:84%
+Here's our piece of paper
+and here's the fatty spot,
+
+00:53:22.160 --> 00:53:26.030 align:middle line:84%
+and what happens is
+that the paper is not
+
+00:53:26.030 --> 00:53:27.510 align:middle line:90%
+absorbing any light.
+
+00:53:27.510 --> 00:53:29.210 align:middle line:90%
+It's a white paper.
+
+00:53:29.210 --> 00:53:31.160 align:middle line:84%
+Ideally-- it could
+absorb a little bit,
+
+00:53:31.160 --> 00:53:32.790 align:middle line:84%
+but let's assume
+it absorbed none.
+
+00:53:32.790 --> 00:53:34.760 align:middle line:90%
+So it only has two choices.
+
+00:53:34.760 --> 00:53:40.110 align:middle line:84%
+The one is sunlight arrives
+and is reflected back,
+
+00:53:40.110 --> 00:53:45.640 align:middle line:84%
+and a little bit of it goes
+through to the other side.
+
+00:53:45.640 --> 00:53:50.590 align:middle line:84%
+Now in the fatty part, sunlight
+arrives and a little bit of it
+
+00:53:50.590 --> 00:53:54.052 align:middle line:84%
+is reflected back, but
+a lot goes through.
+
+00:53:54.052 --> 00:53:55.510 align:middle line:90%
+OK?
+
+00:53:55.510 --> 00:53:57.670 align:middle line:84%
+So that's the difference
+about the two parts.
+
+00:53:57.670 --> 00:54:02.080 align:middle line:84%
+The fatty substance basically
+fills in the air voids,
+
+00:54:02.080 --> 00:54:05.800 align:middle line:84%
+and so the surface is no
+longer as reflective as before,
+
+00:54:05.800 --> 00:54:08.620 align:middle line:84%
+but is not an absorbing
+material so what happens
+
+00:54:08.620 --> 00:54:10.280 align:middle line:90%
+is the light just go through.
+
+00:54:10.280 --> 00:54:10.780 align:middle line:90%
+OK.
+
+00:54:10.780 --> 00:54:12.760 align:middle line:84%
+So why would this
+be of interest?
+
+00:54:12.760 --> 00:54:18.880 align:middle line:84%
+It allows you to compare two
+illumination intensities,
+
+00:54:18.880 --> 00:54:22.330 align:middle line:84%
+and you do it basically
+by illuminating
+
+00:54:22.330 --> 00:54:30.120 align:middle line:84%
+this side with one
+source, and this side
+
+00:54:30.120 --> 00:54:34.380 align:middle line:84%
+with the other source,
+and then you balance it
+
+00:54:34.380 --> 00:54:36.045 align:middle line:84%
+so that you can't
+see the fatty spot.
+
+00:54:36.045 --> 00:54:39.050 align:middle line:90%
+
+
+00:54:39.050 --> 00:54:40.410 align:middle line:90%
+When can that happen?
+
+00:54:40.410 --> 00:54:42.320 align:middle line:84%
+Well, we could
+write out equations,
+
+00:54:42.320 --> 00:54:43.880 align:middle line:84%
+but I think you can
+see what's going
+
+00:54:43.880 --> 00:54:46.025 align:middle line:84%
+to happen is if the
+same amount of light
+
+00:54:46.025 --> 00:54:48.380 align:middle line:84%
+is coming in from this
+side as from that side,
+
+00:54:48.380 --> 00:54:51.380 align:middle line:90%
+then these will balance.
+
+00:54:51.380 --> 00:54:54.800 align:middle line:84%
+This will appear equally
+bright when looked at from here
+
+00:54:54.800 --> 00:54:55.460 align:middle line:90%
+as that.
+
+00:54:55.460 --> 00:55:00.120 align:middle line:90%
+
+
+00:55:00.120 --> 00:55:02.310 align:middle line:90%
+So that's a very powerful idea.
+
+00:55:02.310 --> 00:55:05.250 align:middle line:84%
+And he didn't really do
+this with these lunch paper,
+
+00:55:05.250 --> 00:55:08.700 align:middle line:90%
+but that was where he went.
+
+00:55:08.700 --> 00:55:12.210 align:middle line:84%
+He had white paper, which was
+pretty precious at the time.
+
+00:55:12.210 --> 00:55:15.270 align:middle line:84%
+You may remember that
+people would sometimes
+
+00:55:15.270 --> 00:55:19.410 align:middle line:84%
+write something-- and then
+because paper was expensive,
+
+00:55:19.410 --> 00:55:22.200 align:middle line:84%
+they would write something
+at 45 degrees on top of it
+
+00:55:22.200 --> 00:55:23.490 align:middle line:90%
+and maybe more.
+
+00:55:23.490 --> 00:55:26.410 align:middle line:84%
+So anyway, he had this
+nice piece of paper.
+
+00:55:26.410 --> 00:55:29.340 align:middle line:84%
+And this way, he could
+compare brightness.
+
+00:55:29.340 --> 00:55:31.440 align:middle line:84%
+And one of the
+things you can do,
+
+00:55:31.440 --> 00:55:35.410 align:middle line:84%
+then, is get the
+inverse square law.
+
+00:55:35.410 --> 00:55:41.210 align:middle line:84%
+So he might put four
+candles on this side and one
+
+00:55:41.210 --> 00:55:46.850 align:middle line:84%
+at twice the distance as one
+candle on this side, right?
+
+00:55:46.850 --> 00:55:49.380 align:middle line:90%
+And so it should match.
+
+00:55:49.380 --> 00:55:53.810 align:middle line:84%
+So he was able to do all of
+these amazing experiments
+
+00:55:53.810 --> 00:56:01.110 align:middle line:84%
+with this very simple apparatus
+and get the inverse square law.
+
+00:56:01.110 --> 00:56:05.360 align:middle line:84%
+And of course people like Newton
+would say, well, it's obvious,
+
+00:56:05.360 --> 00:56:07.880 align:middle line:84%
+you don't need to
+do an experiment.
+
+00:56:07.880 --> 00:56:10.430 align:middle line:84%
+The energy is going over
+the surface of a sphere,
+
+00:56:10.430 --> 00:56:13.950 align:middle line:84%
+and the surface of the sphere
+is 4 pi r squared rr squared.
+
+00:56:13.950 --> 00:56:16.850 align:middle line:84%
+So anyway, then the
+next thing he did was he
+
+00:56:16.850 --> 00:56:19.010 align:middle line:84%
+wondered how surfaces
+reflect light
+
+00:56:19.010 --> 00:56:21.710 align:middle line:84%
+when they illuminated
+from different directions.
+
+00:56:21.710 --> 00:56:23.900 align:middle line:84%
+And using methods
+like this, he came up
+
+00:56:23.900 --> 00:56:33.550 align:middle line:84%
+with what's now called Lambert
+law, which is that it's
+
+00:56:33.550 --> 00:56:35.275 align:middle line:90%
+cosine of incident angle--
+
+00:56:35.275 --> 00:56:38.100 align:middle line:90%
+
+
+00:56:38.100 --> 00:56:40.620 align:middle line:84%
+the brightness is proportional
+to cosine of incident angle.
+
+00:56:40.620 --> 00:56:43.980 align:middle line:84%
+Now of course, part of that
+is, again, not something
+
+00:56:43.980 --> 00:56:45.810 align:middle line:84%
+that you need to do
+an experiment about.
+
+00:56:45.810 --> 00:56:47.580 align:middle line:84%
+We already talked
+about foreshortening,
+
+00:56:47.580 --> 00:56:50.340 align:middle line:84%
+and we know that the amount of
+light falling on the surface
+
+00:56:50.340 --> 00:56:53.010 align:middle line:84%
+varies as to cosine
+of the incident angle.
+
+00:56:53.010 --> 00:56:57.750 align:middle line:84%
+But what he talked about
+was, how bright does it look?
+
+00:56:57.750 --> 00:56:59.790 align:middle line:84%
+In other words, how
+much light does it
+
+00:56:59.790 --> 00:57:03.170 align:middle line:90%
+reflect, and in what direction?
+
+00:57:03.170 --> 00:57:04.100 align:middle line:90%
+OK.
+
+00:57:04.100 --> 00:57:08.370 align:middle line:84%
+Now to talk about
+this in more detail,
+
+00:57:08.370 --> 00:57:12.610 align:middle line:84%
+we need to have a way of talking
+about surface orientation
+
+00:57:12.610 --> 00:57:15.220 align:middle line:84%
+because the brightness is
+going to depend on surface
+
+00:57:15.220 --> 00:57:21.470 align:middle line:84%
+orientation, and it may do
+so in a more complicated way
+
+00:57:21.470 --> 00:57:24.110 align:middle line:90%
+than Lambert.
+
+00:57:24.110 --> 00:57:27.380 align:middle line:84%
+I put law in quotation marks
+because it's not a law,
+
+00:57:27.380 --> 00:57:32.330 align:middle line:90%
+it's a phenomenological model.
+
+00:57:32.330 --> 00:57:33.360 align:middle line:90%
+What does that mean?
+
+00:57:33.360 --> 00:57:36.080 align:middle line:84%
+That means that you
+postulate a particular way
+
+00:57:36.080 --> 00:57:39.890 align:middle line:84%
+something behaves and
+then give it a name.
+
+00:57:39.890 --> 00:57:45.380 align:middle line:84%
+And it's not like there's a real
+surface that does exactly this.
+
+00:57:45.380 --> 00:57:49.100 align:middle line:84%
+Many real surfaces like paper
+are good approximations,
+
+00:57:49.100 --> 00:57:52.540 align:middle line:90%
+but they don't do exactly that.
+
+00:57:52.540 --> 00:57:53.040 align:middle line:90%
+OK.
+
+00:57:53.040 --> 00:57:57.000 align:middle line:84%
+We already talked a little
+bit about surface orientation.
+
+00:57:57.000 --> 00:58:01.370 align:middle line:90%
+
+
+00:58:01.370 --> 00:58:05.375 align:middle line:84%
+We said that we can
+erect a unit normal.
+
+00:58:05.375 --> 00:58:12.790 align:middle line:90%
+
+
+00:58:12.790 --> 00:58:15.110 align:middle line:84%
+So here's a little
+patch of the surface,
+
+00:58:15.110 --> 00:58:16.570 align:middle line:84%
+and we've erected
+something that's
+
+00:58:16.570 --> 00:58:18.170 align:middle line:90%
+perpendicular to the surface.
+
+00:58:18.170 --> 00:58:20.800 align:middle line:84%
+And that's a way of talking
+about the orientation,
+
+00:58:20.800 --> 00:58:23.320 align:middle line:84%
+and we mentioned that it
+has two degrees of freedom
+
+00:58:23.320 --> 00:58:26.020 align:middle line:84%
+because it's a 3-vector,
+but there's a constraint
+
+00:58:26.020 --> 00:58:27.190 align:middle line:90%
+that it's a unit vector.
+
+00:58:27.190 --> 00:58:30.477 align:middle line:90%
+So 3 minus 1 is 2.
+
+00:58:30.477 --> 00:58:32.060 align:middle line:84%
+So that's one way
+of talking about it.
+
+00:58:32.060 --> 00:58:33.970 align:middle line:84%
+And for an extended
+surface, you can
+
+00:58:33.970 --> 00:58:37.300 align:middle line:84%
+imagine that we do
+this for little facets
+
+00:58:37.300 --> 00:58:38.950 align:middle line:84%
+all over the surface,
+and they'll all
+
+00:58:38.950 --> 00:58:41.510 align:middle line:90%
+be pointing different ways.
+
+00:58:41.510 --> 00:58:44.980 align:middle line:84%
+But if you pick a
+small enough area,
+
+00:58:44.980 --> 00:58:49.430 align:middle line:84%
+as long as the surface is
+reasonably smooth, then
+
+00:58:49.430 --> 00:58:53.900 align:middle line:90%
+we can reduce it to this case.
+
+00:58:53.900 --> 00:58:57.305 align:middle line:84%
+We have to exclude things that
+mathematicians will construct
+
+00:58:57.305 --> 00:59:04.100 align:middle line:84%
+like a surface that 1 where
+x is a rational number and 0
+
+00:59:04.100 --> 00:59:07.410 align:middle line:84%
+where x is an irrational
+number, we can't do that there.
+
+00:59:07.410 --> 00:59:11.120 align:middle line:84%
+But for real surfaces,
+we can facet it.
+
+00:59:11.120 --> 00:59:14.820 align:middle line:84%
+And for different
+facets, we can do that.
+
+00:59:14.820 --> 00:59:18.500 align:middle line:84%
+Then we also mentioned
+since it's a unit vector,
+
+00:59:18.500 --> 00:59:21.020 align:middle line:84%
+we can talk about
+orientation in terms of point
+
+00:59:21.020 --> 00:59:23.210 align:middle line:84%
+on the unit sphere,
+and we'll find
+
+00:59:23.210 --> 00:59:25.040 align:middle line:90%
+that pretty handy later on.
+
+00:59:25.040 --> 00:59:27.890 align:middle line:84%
+For example, if you want
+to talk about all possible
+
+00:59:27.890 --> 00:59:32.660 align:middle line:84%
+orientations, that's the
+whole surface of the sphere,
+
+00:59:32.660 --> 00:59:35.480 align:middle line:84%
+or there's certain operations
+that we'll be doing
+
+00:59:35.480 --> 00:59:37.230 align:middle line:90%
+on the surface of the sphere.
+
+00:59:37.230 --> 00:59:41.010 align:middle line:84%
+So those are representations,
+but we need something else.
+
+00:59:41.010 --> 00:59:47.530 align:middle line:90%
+So let's look at this.
+
+00:59:47.530 --> 00:59:58.230 align:middle line:84%
+So here's a Taylor
+series expansion
+
+00:59:58.230 --> 01:00:02.370 align:middle line:84%
+where the dots indicate
+higher order terms,
+
+01:00:02.370 --> 01:00:07.020 align:middle line:84%
+which we can ignore as long
+as we make the infinitesimally
+
+01:00:07.020 --> 01:00:08.510 align:middle line:90%
+small enough.
+
+01:00:08.510 --> 01:00:09.010 align:middle line:90%
+OK.
+
+01:00:09.010 --> 01:00:13.730 align:middle line:90%
+
+
+01:00:13.730 --> 01:00:17.790 align:middle line:84%
+So the difference of these
+two, we can write as delta z.
+
+01:00:17.790 --> 01:00:23.776 align:middle line:90%
+
+
+01:00:23.776 --> 01:00:25.140 align:middle line:90%
+So that's the same equation.
+
+01:00:25.140 --> 01:00:33.950 align:middle line:90%
+
+
+01:00:33.950 --> 01:00:36.440 align:middle line:84%
+So I'm introducing p
+and q as shorthands
+
+01:00:36.440 --> 01:00:41.900 align:middle line:90%
+for these derivatives.
+
+01:00:41.900 --> 01:00:44.210 align:middle line:84%
+And this is just
+analogous to what
+
+01:00:44.210 --> 01:00:49.100 align:middle line:84%
+we've done before where we
+introduced u and v as shorthand
+
+01:00:49.100 --> 01:00:53.660 align:middle line:84%
+for dx/dt and dy/dt, partly
+because it's too much
+
+01:00:53.660 --> 01:00:56.330 align:middle line:84%
+bother writing all that
+stuff, and partly because it
+
+01:00:56.330 --> 01:00:59.670 align:middle line:84%
+makes it look too intimidating
+when it's actually very simple.
+
+01:00:59.670 --> 01:01:02.540 align:middle line:90%
+So p and q are slopes.
+
+01:01:02.540 --> 01:01:08.970 align:middle line:84%
+And in fact, p and q is the
+gradient on the surface.
+
+01:01:08.970 --> 01:01:12.140 align:middle line:84%
+So remember how I said that
+one way to think about an image
+
+01:01:12.140 --> 01:01:16.380 align:middle line:84%
+is that it's height
+above some ground level.
+
+01:01:16.380 --> 01:01:19.800 align:middle line:84%
+So we have x and y
+in the image plane,
+
+01:01:19.800 --> 01:01:22.160 align:middle line:84%
+and then we can
+plot the brightness
+
+01:01:22.160 --> 01:01:23.463 align:middle line:90%
+as height above that.
+
+01:01:23.463 --> 01:01:25.880 align:middle line:84%
+And then when we talked about
+the brightness gradient, ex,
+
+01:01:25.880 --> 01:01:30.470 align:middle line:84%
+ey, I was saying that it's
+gradient of that surface.
+
+01:01:30.470 --> 01:01:32.150 align:middle line:84%
+Well, here's a case
+where we actually
+
+01:01:32.150 --> 01:01:36.380 align:middle line:84%
+are talking about a surface in
+3D, and this is its gradient.
+
+01:01:36.380 --> 01:01:39.980 align:middle line:90%
+It's dz/dx, dz/dy.
+
+01:01:39.980 --> 01:01:40.820 align:middle line:90%
+OK.
+
+01:01:40.820 --> 01:01:45.170 align:middle line:84%
+One way to make a
+picture of that is this.
+
+01:01:45.170 --> 01:01:54.000 align:middle line:90%
+
+
+01:01:54.000 --> 01:01:54.500 align:middle line:90%
+OK.
+
+01:01:54.500 --> 01:01:59.120 align:middle line:84%
+So this is our surface
+with normal vector,
+
+01:01:59.120 --> 01:02:04.880 align:middle line:84%
+and this edge is delta x,
+and this edge is delta y.
+
+01:02:04.880 --> 01:02:14.370 align:middle line:84%
+And this part here is q delta
+y, and this part is p delta x.
+
+01:02:14.370 --> 01:02:17.400 align:middle line:84%
+So this is a diagram
+that basically
+
+01:02:17.400 --> 01:02:19.170 align:middle line:90%
+illustrates this idea.
+
+01:02:19.170 --> 01:02:21.700 align:middle line:84%
+I take a small step
+in the x direction,
+
+01:02:21.700 --> 01:02:28.500 align:middle line:84%
+delta x, and the surface goes
+up by dz/dx times the delta x.
+
+01:02:28.500 --> 01:02:30.810 align:middle line:84%
+Then I take a small
+step in the y direction,
+
+01:02:30.810 --> 01:02:35.220 align:middle line:84%
+and the surface goes
+up by dz/dy times delta
+
+01:02:35.220 --> 01:02:36.690 align:middle line:90%
+y because it might go down.
+
+01:02:36.690 --> 01:02:39.850 align:middle line:84%
+Just in this particular
+picture, it goes up.
+
+01:02:39.850 --> 01:02:41.730 align:middle line:84%
+So this is another
+way of understanding
+
+01:02:41.730 --> 01:02:45.630 align:middle line:90%
+what this equation is saying.
+
+01:02:45.630 --> 01:02:52.850 align:middle line:84%
+Now we'll find that the places
+where the unit normal notation
+
+01:02:52.850 --> 01:02:55.730 align:middle line:84%
+works for us, and there are
+places where the gradient
+
+01:02:55.730 --> 01:02:58.190 align:middle line:84%
+notation works for
+us, and so we need
+
+01:02:58.190 --> 01:03:00.990 align:middle line:84%
+to have ways of
+switching back and forth.
+
+01:03:00.990 --> 01:03:04.820 align:middle line:84%
+And this is very common
+in computational problems
+
+01:03:04.820 --> 01:03:07.910 align:middle line:84%
+where some problems are
+easily done in one domain,
+
+01:03:07.910 --> 01:03:10.230 align:middle line:84%
+and some are easily
+done in another domain.
+
+01:03:10.230 --> 01:03:13.460 align:middle line:84%
+So it ends up being a
+problem of conversion.
+
+01:03:13.460 --> 01:03:16.880 align:middle line:84%
+Like Cartesian coordinates
+and polar coordinates,
+
+01:03:16.880 --> 01:03:19.670 align:middle line:84%
+some things are easy to
+do in polar coordinates,
+
+01:03:19.670 --> 01:03:21.540 align:middle line:84%
+some are easy to do in
+Cartesian coordinates
+
+01:03:21.540 --> 01:03:24.290 align:middle line:84%
+so you just want to be able
+to convert back and forth,
+
+01:03:24.290 --> 01:03:25.490 align:middle line:90%
+and so same here.
+
+01:03:25.490 --> 01:03:27.050 align:middle line:90%
+So how are these related?
+
+01:03:27.050 --> 01:03:32.330 align:middle line:90%
+How is n related to p and q?
+
+01:03:32.330 --> 01:03:37.310 align:middle line:84%
+Well, one thing we can do
+is look at this surface,
+
+01:03:37.310 --> 01:03:39.800 align:middle line:90%
+which has a normal n.
+
+01:03:39.800 --> 01:03:43.290 align:middle line:84%
+Any line in the surface has to
+be perpendicular to n, right?
+
+01:03:43.290 --> 01:03:46.850 align:middle line:84%
+That's the whole idea of n is
+perpendicular to the surface,
+
+01:03:46.850 --> 01:03:50.300 align:middle line:84%
+meaning it's perpendicular
+to any line in that surface.
+
+01:03:50.300 --> 01:03:55.340 align:middle line:84%
+And if I have any two lines
+in the surface that are not
+
+01:03:55.340 --> 01:04:00.890 align:middle line:84%
+the same, then I'm done because
+if n is perpendicular to two
+
+01:04:00.890 --> 01:04:04.920 align:middle line:84%
+lines, I can just take
+the cross product, right?
+
+01:04:04.920 --> 01:04:07.020 align:middle line:84%
+Because the cross
+product of two vectors
+
+01:04:07.020 --> 01:04:09.210 align:middle line:84%
+is perpendicular to
+both of those vectors.
+
+01:04:09.210 --> 01:04:14.450 align:middle line:84%
+So I need to find some
+tangents in the surface.
+
+01:04:14.450 --> 01:04:15.530 align:middle line:90%
+Well, here's one.
+
+01:04:15.530 --> 01:04:18.350 align:middle line:84%
+This is an edge which
+lies in that surface,
+
+01:04:18.350 --> 01:04:22.260 align:middle line:90%
+and what is its direction?
+
+01:04:22.260 --> 01:04:28.130 align:middle line:84%
+Well, the x component of
+that vector is delta x,
+
+01:04:28.130 --> 01:04:31.010 align:middle line:84%
+it has no y component
+so that's 0,
+
+01:04:31.010 --> 01:04:36.890 align:middle line:84%
+and the z component
+is p delta x.
+
+01:04:36.890 --> 01:04:39.770 align:middle line:84%
+So that's a vector
+in the red direction.
+
+01:04:39.770 --> 01:04:44.930 align:middle line:84%
+And I can take the delta x
+outside because it's arbitrary
+
+01:04:44.930 --> 01:04:48.510 align:middle line:90%
+length, and I get that vector.
+
+01:04:48.510 --> 01:04:51.860 align:middle line:90%
+So that's a tangent.
+
+01:04:51.860 --> 01:04:52.940 align:middle line:90%
+I can get another one.
+
+01:04:52.940 --> 01:04:56.340 align:middle line:90%
+I can get this one here.
+
+01:04:56.340 --> 01:05:00.540 align:middle line:84%
+And that one, as I
+move along that edge,
+
+01:05:00.540 --> 01:05:01.980 align:middle line:90%
+there's no change in x.
+
+01:05:01.980 --> 01:05:04.140 align:middle line:90%
+So this is 0.
+
+01:05:04.140 --> 01:05:05.820 align:middle line:90%
+There's a change in y, right?
+
+01:05:05.820 --> 01:05:08.700 align:middle line:84%
+I'm moving along
+here, so delta y.
+
+01:05:08.700 --> 01:05:13.800 align:middle line:84%
+And there's a change in
+height, which is q delta y,
+
+01:05:13.800 --> 01:05:15.900 align:middle line:84%
+and so I can take
+the delta y of--
+
+01:05:15.900 --> 01:05:18.870 align:middle line:90%
+
+
+01:05:18.870 --> 01:05:19.370 align:middle line:90%
+OK.
+
+01:05:19.370 --> 01:05:21.050 align:middle line:90%
+So what have I got?
+
+01:05:21.050 --> 01:05:25.062 align:middle line:84%
+I have two directions
+that lie in the surface.
+
+01:05:25.062 --> 01:05:26.770 align:middle line:84%
+I could have picked
+some other direction,
+
+01:05:26.770 --> 01:05:31.130 align:middle line:84%
+those just happen to be very
+convenient to calculate.
+
+01:05:31.130 --> 01:05:41.650 align:middle line:84%
+And so what I need to do
+is take the cross product,
+
+01:05:41.650 --> 01:05:46.390 align:middle line:84%
+and that should
+be parallel to n.
+
+01:05:46.390 --> 01:05:49.360 align:middle line:84%
+It'll have some size,
+which we don't care about.
+
+01:05:49.360 --> 01:05:53.740 align:middle line:84%
+We're only worried about the
+direction of that unit vector.
+
+01:05:53.740 --> 01:05:56.410 align:middle line:90%
+So what's that cross product?
+
+01:05:56.410 --> 01:05:59.440 align:middle line:90%
+I think it's minus p minus q1.
+
+01:05:59.440 --> 01:06:04.490 align:middle line:90%
+
+
+01:06:04.490 --> 01:06:08.180 align:middle line:84%
+So that's the connection
+between the two representations,
+
+01:06:08.180 --> 01:06:10.530 align:middle line:84%
+and now I can go a
+little bit further.
+
+01:06:10.530 --> 01:06:12.335 align:middle line:90%
+I can say the unit vector is--
+
+01:06:12.335 --> 01:06:16.650 align:middle line:90%
+
+
+01:06:16.650 --> 01:06:18.030 align:middle line:90%
+just normalize it.
+
+01:06:18.030 --> 01:06:21.160 align:middle line:90%
+
+
+01:06:21.160 --> 01:06:26.340 align:middle line:84%
+So if you give me p and q, I
+can compute the unit normal n,
+
+01:06:26.340 --> 01:06:29.980 align:middle line:84%
+and I guess we also want to be
+able to go the other direction.
+
+01:06:29.980 --> 01:06:34.350 align:middle line:90%
+So p is minus n dot x.
+
+01:06:34.350 --> 01:06:45.070 align:middle line:90%
+
+
+01:06:45.070 --> 01:06:48.810 align:middle line:84%
+So if I have to ever go the
+other direction, I can do this.
+
+01:06:48.810 --> 01:06:50.820 align:middle line:84%
+And it looks
+intimidating, but it's
+
+01:06:50.820 --> 01:06:54.880 align:middle line:84%
+just saying take the first
+component of n, namely
+
+01:06:54.880 --> 01:06:58.260 align:middle line:84%
+this minus p, and divide
+it by the last component
+
+01:06:58.260 --> 01:06:59.850 align:middle line:90%
+of n, which is 1.
+
+01:06:59.850 --> 01:07:01.110 align:middle line:90%
+So why did I do that?
+
+01:07:01.110 --> 01:07:04.740 align:middle line:84%
+Because what if n
+isn't the unit vector?
+
+01:07:04.740 --> 01:07:06.840 align:middle line:90%
+Then this will take care of it.
+
+01:07:06.840 --> 01:07:10.150 align:middle line:84%
+If it is a unit vector, I
+don't need to be this fancy.
+
+01:07:10.150 --> 01:07:10.650 align:middle line:90%
+OK.
+
+01:07:10.650 --> 01:07:12.850 align:middle line:84%
+So I can go back and forth
+between the two notations
+
+01:07:12.850 --> 01:07:15.880 align:middle line:84%
+representing surface, and
+what do I do with this?
+
+01:07:15.880 --> 01:07:20.700 align:middle line:84%
+Well, the great thing now
+is I have a way of mapping,
+
+01:07:20.700 --> 01:07:25.590 align:middle line:84%
+in the plane, all possible
+surface orientations.
+
+01:07:25.590 --> 01:07:28.260 align:middle line:84%
+I already kind of had that
+because I had the sphere.
+
+01:07:28.260 --> 01:07:31.620 align:middle line:84%
+I said that all possible
+surface orientations correspond
+
+01:07:31.620 --> 01:07:32.850 align:middle line:90%
+to points on the sphere.
+
+01:07:32.850 --> 01:07:35.970 align:middle line:84%
+Trouble is, I don't
+have spherical paper
+
+01:07:35.970 --> 01:07:37.860 align:middle line:84%
+and I don't have a
+spherical blackboard.
+
+01:07:37.860 --> 01:07:41.220 align:middle line:84%
+So this is a projection
+of the surface
+
+01:07:41.220 --> 01:07:44.040 align:middle line:84%
+of that sphere into
+the plane that's
+
+01:07:44.040 --> 01:07:49.440 align:middle line:84%
+particularly easy to understand
+because this is just the dz/dx
+
+01:07:49.440 --> 01:07:50.880 align:middle line:90%
+and this is just dz/dy.
+
+01:07:50.880 --> 01:07:53.530 align:middle line:90%
+
+
+01:07:53.530 --> 01:07:54.030 align:middle line:90%
+OK.
+
+01:07:54.030 --> 01:07:59.670 align:middle line:84%
+So as with velocity space, this
+is a very useful construct,
+
+01:07:59.670 --> 01:08:02.310 align:middle line:84%
+but it takes some
+getting used to.
+
+01:08:02.310 --> 01:08:06.360 align:middle line:84%
+So points in this plane
+are not points in the unit.
+
+01:08:06.360 --> 01:08:10.050 align:middle line:84%
+Points in this plane correspond
+to different p and q, i.e.
+
+01:08:10.050 --> 01:08:11.820 align:middle line:90%
+different surface orientations.
+
+01:08:11.820 --> 01:08:15.340 align:middle line:84%
+So for example, let's
+consider that point.
+
+01:08:15.340 --> 01:08:22.590 align:middle line:84%
+So that's the point where p is 0
+and q is 0, and that's a plane.
+
+01:08:22.590 --> 01:08:26.310 align:middle line:84%
+Now suppose that the flaw here
+has an xy coordinate system
+
+01:08:26.310 --> 01:08:30.899 align:middle line:84%
+and z comes up out of the
+floor, what type of a surface
+
+01:08:30.899 --> 01:08:36.000 align:middle line:84%
+would have this point
+in this representation?
+
+01:08:36.000 --> 01:08:37.410 align:middle line:90%
+Yes.
+
+01:08:37.410 --> 01:08:39.029 align:middle line:90%
+The floor, for example.
+
+01:08:39.029 --> 01:08:41.770 align:middle line:90%
+Anything that's level.
+
+01:08:41.770 --> 01:08:42.270 align:middle line:90%
+Why?
+
+01:08:42.270 --> 01:08:45.540 align:middle line:84%
+Well, because the zdx
+is 0 and the zdy is 0.
+
+01:08:45.540 --> 01:08:49.410 align:middle line:84%
+So if it had any tilt at
+all, then the zdx or the zdy
+
+01:08:49.410 --> 01:08:50.310 align:middle line:90%
+would be non-zero.
+
+01:08:50.310 --> 01:08:54.029 align:middle line:90%
+So the floor has this property.
+
+01:08:54.029 --> 01:08:58.080 align:middle line:84%
+But actually, any
+surface above the floor
+
+01:08:58.080 --> 01:09:00.810 align:middle line:90%
+that has the same orientation--
+
+01:09:00.810 --> 01:09:02.819 align:middle line:90%
+so there's an ambiguity here.
+
+01:09:02.819 --> 01:09:05.220 align:middle line:84%
+It's not telling us
+where this thing is.
+
+01:09:05.220 --> 01:09:09.580 align:middle line:84%
+It's only telling us how
+it's oriented in space,
+
+01:09:09.580 --> 01:09:11.560 align:middle line:84%
+and so that's going to
+be a secondary problem.
+
+01:09:11.560 --> 01:09:14.609 align:middle line:84%
+Suppose that we come up with
+a machine vision method, which
+
+01:09:14.609 --> 01:09:19.620 align:middle line:84%
+for every pixel, allows us to
+recover surface orientation
+
+01:09:19.620 --> 01:09:21.889 align:middle line:90%
+either this way or in p and q.
+
+01:09:21.889 --> 01:09:23.880 align:middle line:84%
+We still have to
+patch it together
+
+01:09:23.880 --> 01:09:26.460 align:middle line:84%
+to make a complete
+surface, but that
+
+01:09:26.460 --> 01:09:29.189 align:middle line:84%
+turns out to be easy
+because it's overdetermined
+
+01:09:29.189 --> 01:09:30.899 align:middle line:84%
+unlike most of the
+problems we deal
+
+01:09:30.899 --> 01:09:32.830 align:middle line:90%
+with which are underdetermined.
+
+01:09:32.830 --> 01:09:33.330 align:middle line:90%
+OK.
+
+01:09:33.330 --> 01:09:35.790 align:middle line:90%
+So that's that surface.
+
+01:09:35.790 --> 01:09:39.180 align:middle line:84%
+Now if I go over
+here to p equals 1,
+
+01:09:39.180 --> 01:09:41.310 align:middle line:84%
+let's suppose that
+x goes to the right
+
+01:09:41.310 --> 01:09:44.640 align:middle line:84%
+and y goes forward, that
+corresponds to the surface
+
+01:09:44.640 --> 01:09:50.390 align:middle line:84%
+where the slope going to the
+right is 1, 45 degree up.
+
+01:09:50.390 --> 01:09:53.240 align:middle line:84%
+That would be pretty
+steep, I would slide off it
+
+01:09:53.240 --> 01:09:54.140 align:middle line:90%
+with these shoes.
+
+01:09:54.140 --> 01:09:57.860 align:middle line:84%
+So then if I go over
+here, what's that?
+
+01:09:57.860 --> 01:10:01.070 align:middle line:84%
+Well, that's a surface where the
+slope in the y direction is 1.
+
+01:10:01.070 --> 01:10:05.210 align:middle line:84%
+So it's the kind of thing
+you find at EMS to check out
+
+01:10:05.210 --> 01:10:07.610 align:middle line:84%
+your rock-climbing
+boots, make sure
+
+01:10:07.610 --> 01:10:10.700 align:middle line:84%
+that they are fitting well,
+and you stand with your toes
+
+01:10:10.700 --> 01:10:11.720 align:middle line:90%
+up like this.
+
+01:10:11.720 --> 01:10:14.150 align:middle line:84%
+And then this one, of
+course, is a combination
+
+01:10:14.150 --> 01:10:16.730 align:middle line:84%
+where we have a slope
+to the right and a slope
+
+01:10:16.730 --> 01:10:19.460 align:middle line:90%
+to the forward, and so on.
+
+01:10:19.460 --> 01:10:23.810 align:middle line:84%
+And the further out I
+go, the steeper it gets.
+
+01:10:23.810 --> 01:10:25.880 align:middle line:90%
+So that's what this plane is.
+
+01:10:25.880 --> 01:10:28.670 align:middle line:84%
+Every point in this
+plane corresponds
+
+01:10:28.670 --> 01:10:31.890 align:middle line:84%
+to a particular
+surface orientation.
+
+01:10:31.890 --> 01:10:35.990 align:middle line:84%
+Now in application
+to machine vision,
+
+01:10:35.990 --> 01:10:39.810 align:middle line:84%
+we find that the brightness
+depends on surface orientation.
+
+01:10:39.810 --> 01:10:43.740 align:middle line:84%
+So this is a wonderful
+tool to plot brightness.
+
+01:10:43.740 --> 01:10:44.240 align:middle line:90%
+All right?
+
+01:10:44.240 --> 01:10:49.730 align:middle line:84%
+So just experimentally, I could
+take a patch of this material,
+
+01:10:49.730 --> 01:10:53.790 align:middle line:84%
+I could orient it flat,
+parallel to the ground.
+
+01:10:53.790 --> 01:10:59.210 align:middle line:84%
+I measure how bright it appears,
+and I put that number here, E1.
+
+01:10:59.210 --> 01:11:02.820 align:middle line:84%
+Then I tilt it up 45 degrees,
+and I put that number over
+
+01:11:02.820 --> 01:11:03.320 align:middle line:90%
+here.
+
+01:11:03.320 --> 01:11:05.600 align:middle line:90%
+And I tilt it up--
+
+01:11:05.600 --> 01:11:07.860 align:middle line:90%
+what's the slope of 2?
+
+01:11:07.860 --> 01:11:11.625 align:middle line:84%
+The inverse tangent of
+2, and I plot it here.
+
+01:11:11.625 --> 01:11:16.440 align:middle line:84%
+So I can plot my
+brightness values
+
+01:11:16.440 --> 01:11:19.840 align:middle line:84%
+as a function of
+surface orientation.
+
+01:11:19.840 --> 01:11:23.100 align:middle line:84%
+So this becomes kind of an
+image because at every point
+
+01:11:23.100 --> 01:11:25.230 align:middle line:84%
+there's a brightness,
+but it's not it's
+
+01:11:25.230 --> 01:11:27.900 align:middle line:84%
+not a transformation of
+an image that you take
+
+01:11:27.900 --> 01:11:29.820 align:middle line:90%
+with an optical system at all.
+
+01:11:29.820 --> 01:11:33.180 align:middle line:90%
+That's confusing, but it's not.
+
+01:11:33.180 --> 01:11:38.220 align:middle line:84%
+So everything in here
+corresponds to orientation,
+
+01:11:38.220 --> 01:11:43.230 align:middle line:84%
+and then we can plot whatever
+we want, such as brightness.
+
+01:11:43.230 --> 01:11:45.350 align:middle line:90%
+OK.
+
+01:11:45.350 --> 01:11:46.310 align:middle line:90%
+So where is this going?
+
+01:11:46.310 --> 01:11:49.340 align:middle line:84%
+Well, one idea is we
+can then invert this.
+
+01:11:49.340 --> 01:11:52.280 align:middle line:84%
+Suppose that we've
+made this map,
+
+01:11:52.280 --> 01:11:55.010 align:middle line:84%
+then you measure the
+certain brightness.
+
+01:11:55.010 --> 01:11:57.110 align:middle line:84%
+And then you go back
+to it and say, oh, that
+
+01:11:57.110 --> 01:11:59.750 align:middle line:84%
+means the surface
+orientation is such and such.
+
+01:11:59.750 --> 01:12:03.740 align:middle line:90%
+So that's the idea.
+
+01:12:03.740 --> 01:12:08.360 align:middle line:84%
+And you're probably
+saying, well, really?
+
+01:12:08.360 --> 01:12:13.250 align:middle line:84%
+Because maybe brightness down
+here is the same as there,
+
+01:12:13.250 --> 01:12:17.230 align:middle line:84%
+and maybe the brightness down
+here is the same as there.
+
+01:12:17.230 --> 01:12:19.150 align:middle line:84%
+And in fact, maybe
+there's a whole line
+
+01:12:19.150 --> 01:12:23.170 align:middle line:84%
+of points that have the same
+brightness and a whole line
+
+01:12:23.170 --> 01:12:25.210 align:middle line:84%
+of points that have
+the same brightness,
+
+01:12:25.210 --> 01:12:31.110 align:middle line:84%
+and just counting
+equations and constraints
+
+01:12:31.110 --> 01:12:33.300 align:middle line:90%
+tells you what the problem is.
+
+01:12:33.300 --> 01:12:35.250 align:middle line:84%
+If we make one
+brightness measurement,
+
+01:12:35.250 --> 01:12:37.570 align:middle line:90%
+we can't recover two unknowns.
+
+01:12:37.570 --> 01:12:42.960 align:middle line:84%
+So just as with
+velocity determination,
+
+01:12:42.960 --> 01:12:45.940 align:middle line:84%
+a single measurement
+won't be enough.
+
+01:12:45.940 --> 01:12:48.630 align:middle line:84%
+It will be a
+dramatic improvement
+
+01:12:48.630 --> 01:12:49.690 align:middle line:90%
+of a no measurement.
+
+01:12:49.690 --> 01:12:51.300 align:middle line:84%
+So if we don't
+take a measurement,
+
+01:12:51.300 --> 01:12:53.370 align:middle line:84%
+we don't know where we
+are in this plane at all.
+
+01:12:53.370 --> 01:12:56.400 align:middle line:84%
+We could have any orientation
+for a surface element.
+
+01:12:56.400 --> 01:12:58.050 align:middle line:84%
+If we take one
+measurement, we will
+
+01:12:58.050 --> 01:13:01.560 align:middle line:84%
+be constrained to some
+curve, and then we
+
+01:13:01.560 --> 01:13:04.080 align:middle line:84%
+need more constraint
+to actually pin it down
+
+01:13:04.080 --> 01:13:07.070 align:middle line:90%
+to a particular orientation.
+
+01:13:07.070 --> 01:13:11.320 align:middle line:84%
+So let's relate
+that to what we did
+
+01:13:11.320 --> 01:13:14.080 align:middle line:84%
+in our example of
+photometric stereo,
+
+01:13:14.080 --> 01:13:17.290 align:middle line:84%
+and also our
+discussion of Lambert.
+
+01:13:17.290 --> 01:13:21.820 align:middle line:84%
+Let's suppose that we
+have a Lambertion surface.
+
+01:13:21.820 --> 01:13:27.270 align:middle line:90%
+
+
+01:13:27.270 --> 01:13:30.770 align:middle line:84%
+So there's a common confusion,
+which is that this stuff only
+
+01:13:30.770 --> 01:13:32.358 align:middle line:90%
+applies to Lambertion surfaces.
+
+01:13:32.358 --> 01:13:33.900 align:middle line:84%
+Why are we doing
+Lambertion surfaces?
+
+01:13:33.900 --> 01:13:37.640 align:middle line:84%
+Because for Lambertion surfaces,
+I can show you nice diagrams,
+
+01:13:37.640 --> 01:13:39.320 align:middle line:90%
+I can solve equations.
+
+01:13:39.320 --> 01:13:42.950 align:middle line:84%
+In the real world, nothing
+is exactly Lambertion.
+
+01:13:42.950 --> 01:13:44.960 align:middle line:84%
+So if you want
+accurate result, you
+
+01:13:44.960 --> 01:13:49.740 align:middle line:84%
+will have to measure, calibrate,
+and we'll see how to do that.
+
+01:13:49.740 --> 01:13:52.730 align:middle line:84%
+But for the moment, let's just
+assume that, magically, we're
+
+01:13:52.730 --> 01:13:55.830 align:middle line:84%
+dealing with a
+Lambertion surface.
+
+01:13:55.830 --> 01:14:03.560 align:middle line:84%
+So then we have the
+surface normal proportional
+
+01:14:03.560 --> 01:14:04.520 align:middle line:90%
+to brightness.
+
+01:14:04.520 --> 01:14:07.760 align:middle line:84%
+So brightness is proportional
+to the cosine of the incident
+
+01:14:07.760 --> 01:14:12.320 align:middle line:84%
+angle, and that's the dot
+product of the surface normal
+
+01:14:12.320 --> 01:14:15.650 align:middle line:90%
+and the incident direction.
+
+01:14:15.650 --> 01:14:20.760 align:middle line:84%
+And now we want
+to translate that
+
+01:14:20.760 --> 01:14:23.250 align:middle line:90%
+into this notation, p and q.
+
+01:14:23.250 --> 01:14:26.550 align:middle line:84%
+But one thing
+that's important is
+
+01:14:26.550 --> 01:14:29.473 align:middle line:84%
+we're looking for
+isophotes in here.
+
+01:14:29.473 --> 01:14:30.765 align:middle line:90%
+We're looking for these curves.
+
+01:14:30.765 --> 01:14:34.240 align:middle line:90%
+
+
+01:14:34.240 --> 01:14:36.190 align:middle line:84%
+And so we'll be
+looking at places
+
+01:14:36.190 --> 01:14:39.760 align:middle line:84%
+where this is a constant,
+but let's just replace--
+
+01:14:39.760 --> 01:14:42.910 align:middle line:84%
+so the unit vector, n,
+is minus p minus q1.
+
+01:14:42.910 --> 01:14:48.620 align:middle line:90%
+
+
+01:14:48.620 --> 01:14:54.770 align:middle line:84%
+And we can take the dot product
+of that with some light source
+
+01:14:54.770 --> 01:15:00.740 align:middle line:84%
+direction, and then
+we can plot that.
+
+01:15:00.740 --> 01:15:04.190 align:middle line:90%
+
+
+01:15:04.190 --> 01:15:08.030 align:middle line:84%
+But there, it'll be
+handy to introduce
+
+01:15:08.030 --> 01:15:14.070 align:middle line:84%
+another little
+shortcut, which is
+
+01:15:14.070 --> 01:15:19.060 align:middle line:84%
+a different way of writing the
+direction to the light source.
+
+01:15:19.060 --> 01:15:22.620 align:middle line:84%
+So we thought of that equation
+there as kind of a mixture.
+
+01:15:22.620 --> 01:15:27.930 align:middle line:84%
+We've halfway gone from
+unit vectors to pq space.
+
+01:15:27.930 --> 01:15:29.430 align:middle line:90%
+Let's go fully.
+
+01:15:29.430 --> 01:15:41.940 align:middle line:84%
+And so the full way
+is to say, well,
+
+01:15:41.940 --> 01:15:45.330 align:middle line:84%
+to perform the same
+transformation on that unit
+
+01:15:45.330 --> 01:15:48.075 align:middle line:84%
+vector that we did on n,
+it's just the same equation.
+
+01:15:48.075 --> 01:15:50.520 align:middle line:84%
+It's just this time we're
+talking about the vector
+
+01:15:50.520 --> 01:15:54.120 align:middle line:84%
+to the light source rather
+than the unit normal.
+
+01:15:54.120 --> 01:15:59.900 align:middle line:84%
+And so to make that
+clearer, that point, ps,
+
+01:15:59.900 --> 01:16:03.510 align:middle line:90%
+qs, it's in that plane.
+
+01:16:03.510 --> 01:16:05.380 align:middle line:90%
+And what is it?
+
+01:16:05.380 --> 01:16:09.540 align:middle line:84%
+Well, it's the orientation
+where the incident light
+
+01:16:09.540 --> 01:16:14.630 align:middle line:84%
+rays are parallel to the
+surface normal, right?
+
+01:16:14.630 --> 01:16:16.580 align:middle line:90%
+So this is the point where--
+
+01:16:16.580 --> 01:16:31.990 align:middle line:90%
+
+
+01:16:31.990 --> 01:16:35.290 align:middle line:84%
+and so for the
+Lambertian surface,
+
+01:16:35.290 --> 01:16:37.300 align:middle line:84%
+that's going to be the
+brightest spot, right?
+
+01:16:37.300 --> 01:16:41.140 align:middle line:84%
+Because the angle between
+those two vectors is 0.
+
+01:16:41.140 --> 01:16:44.080 align:middle line:84%
+So the cosine of the
+incident angle is 1,
+
+01:16:44.080 --> 01:16:46.390 align:middle line:84%
+and that's as big
+as cosine can get.
+
+01:16:46.390 --> 01:16:49.615 align:middle line:84%
+So we picked this
+particular point, ps,
+
+01:16:49.615 --> 01:16:53.050 align:middle line:90%
+qs because it's in that plane--
+
+01:16:53.050 --> 01:16:55.480 align:middle line:84%
+because it's the one that
+gives us the brightest surface.
+
+01:16:55.480 --> 01:16:57.760 align:middle line:90%
+So it has some real meaning.
+
+01:16:57.760 --> 01:16:59.350 align:middle line:84%
+Other than
+geometrically, it just
+
+01:16:59.350 --> 01:17:03.470 align:middle line:84%
+means that we're
+illuminating the surface
+
+01:17:03.470 --> 01:17:07.220 align:middle line:90%
+right down the normal.
+
+01:17:07.220 --> 01:17:09.390 align:middle line:84%
+Another way to think about
+it is the foreshortening,
+
+01:17:09.390 --> 01:17:11.000 align:middle line:90%
+there's no foreshortening.
+
+01:17:11.000 --> 01:17:14.250 align:middle line:84%
+We haven't tilted the surface
+relative to the light source.
+
+01:17:14.250 --> 01:17:18.980 align:middle line:84%
+So we don't have the same power
+spread over a larger area.
+
+01:17:18.980 --> 01:17:22.360 align:middle line:84%
+Here it's concentrated in
+the smallest possible area.
+
+01:17:22.360 --> 01:17:23.360 align:middle line:90%
+It's the most efficient.
+
+01:17:23.360 --> 01:17:26.180 align:middle line:84%
+It's what you do with
+your solar collectors.
+
+01:17:26.180 --> 01:17:27.710 align:middle line:90%
+OK.
+
+01:17:27.710 --> 01:17:31.445 align:middle line:84%
+So that means we can rewrite
+n dot s in this form.
+
+01:17:31.445 --> 01:17:41.700 align:middle line:90%
+
+
+01:17:41.700 --> 01:17:46.510 align:middle line:84%
+So this is starting to
+look a little bit messy.
+
+01:17:46.510 --> 01:17:47.980 align:middle line:90%
+And what are we doing?
+
+01:17:47.980 --> 01:17:50.050 align:middle line:90%
+We want isophote.
+
+01:17:50.050 --> 01:17:52.930 align:middle line:84%
+So we want to know, where
+is this quantity constant?
+
+01:17:52.930 --> 01:17:58.720 align:middle line:84%
+What are the curves in that pq
+space, in gradient space where
+
+01:17:58.720 --> 01:18:00.350 align:middle line:90%
+that quantity is constant?
+
+01:18:00.350 --> 01:18:04.090 align:middle line:84%
+Well, I can square this and
+move things around a bit.
+
+01:18:04.090 --> 01:18:18.960 align:middle line:90%
+
+
+01:18:18.960 --> 01:18:25.070 align:middle line:84%
+Now this quantity here, this
+is just some constant, right?
+
+01:18:25.070 --> 01:18:30.120 align:middle line:84%
+Because I'm keeping the light
+source in a fixed position.
+
+01:18:30.120 --> 01:18:34.530 align:middle line:84%
+And then the question
+is, what kind of curve
+
+01:18:34.530 --> 01:18:39.560 align:middle line:90%
+does this define in pq space?
+
+01:18:39.560 --> 01:18:41.540 align:middle line:84%
+If you multiply it
+out, you're going
+
+01:18:41.540 --> 01:18:44.270 align:middle line:84%
+to get some constant terms,
+some terms proportional
+
+01:18:44.270 --> 01:18:46.730 align:middle line:90%
+to p, some proportional to q.
+
+01:18:46.730 --> 01:18:49.730 align:middle line:84%
+The highest order terms you're
+going to get are second order.
+
+01:18:49.730 --> 01:18:57.300 align:middle line:90%
+
+
+01:18:57.300 --> 01:19:01.400 align:middle line:84%
+So when you multiply it
+all out, which is messy,
+
+01:19:01.400 --> 01:19:05.520 align:middle line:84%
+you'll have something that's
+second order in p and q.
+
+01:19:05.520 --> 01:19:09.225 align:middle line:84%
+So the question is, what kind
+of a curve does that define?
+
+01:19:09.225 --> 01:19:14.010 align:middle line:90%
+
+
+01:19:14.010 --> 01:19:17.430 align:middle line:84%
+And it may be hard to think
+about it in terms of p and q.
+
+01:19:17.430 --> 01:19:20.220 align:middle line:84%
+We're not just talking
+about geometry in the plane.
+
+01:19:20.220 --> 01:19:24.630 align:middle line:84%
+So imagine you have an x
+and y-- you have an equation
+
+01:19:24.630 --> 01:19:28.065 align:middle line:84%
+that's got x squared,
+y squared, x times y,
+
+01:19:28.065 --> 01:19:32.910 align:middle line:84%
+x, y, and a constant
+in it all added up,
+
+01:19:32.910 --> 01:19:35.560 align:middle line:84%
+what curve would
+that correspond?
+
+01:19:35.560 --> 01:19:36.060 align:middle line:90%
+Yes.
+
+01:19:36.060 --> 01:19:38.440 align:middle line:90%
+AUDIENCE: [INAUDIBLE] parabola.
+
+01:19:38.440 --> 01:19:41.260 align:middle line:84%
+BERTHOLD HORN: It could
+be a parabola, yeah.
+
+01:19:41.260 --> 01:19:42.010 align:middle line:90%
+Anything else?
+
+01:19:42.010 --> 01:19:45.724 align:middle line:90%
+
+
+01:19:45.724 --> 01:19:46.708 align:middle line:90%
+AUDIENCE: Ellipse.
+
+01:19:46.708 --> 01:19:48.160 align:middle line:90%
+BERTHOLD HORN: Ellipse, Yes.
+
+01:19:48.160 --> 01:19:50.200 align:middle line:90%
+OK, great.
+
+01:19:50.200 --> 01:19:51.685 align:middle line:90%
+Generalize it a little bit more.
+
+01:19:51.685 --> 01:19:52.465 align:middle line:90%
+AUDIENCE: Conic section.
+
+01:19:52.465 --> 01:19:53.270 align:middle line:90%
+BERTHOLD HORN: Sorry?
+
+01:19:53.270 --> 01:19:53.942 align:middle line:90%
+AUDIENCE: Conic section.
+
+01:19:53.942 --> 01:19:55.510 align:middle line:84%
+BERTHOLD HORN: It's
+a Conic section.
+
+01:19:55.510 --> 01:19:56.170 align:middle line:90%
+OK.
+
+01:19:56.170 --> 01:19:58.840 align:middle line:90%
+Yes, those are great examples.
+
+01:19:58.840 --> 01:20:01.510 align:middle line:90%
+Overall, they're conic sections.
+
+01:20:01.510 --> 01:20:06.670 align:middle line:84%
+And so yes, we can
+have a parabola.
+
+01:20:06.670 --> 01:20:09.980 align:middle line:90%
+We can have an ellipse.
+
+01:20:09.980 --> 01:20:13.930 align:middle line:90%
+We can even have a circle.
+
+01:20:13.930 --> 01:20:18.050 align:middle line:84%
+We can have a line, a
+special degenerate case.
+
+01:20:18.050 --> 01:20:22.480 align:middle line:84%
+We can have a point, even
+more special degenerate case,
+
+01:20:22.480 --> 01:20:26.530 align:middle line:84%
+and we can even
+have a hyperbola.
+
+01:20:26.530 --> 01:20:27.030 align:middle line:90%
+OK.
+
+01:20:27.030 --> 01:20:36.460 align:middle line:84%
+So I want to plot
+this thing, and this
+
+01:20:36.460 --> 01:20:41.180 align:middle line:84%
+is like a preview of what
+it's going to look like.
+
+01:20:41.180 --> 01:20:48.170 align:middle line:90%
+So if c is 0--
+
+01:20:48.170 --> 01:20:50.660 align:middle line:90%
+let's look at that special case.
+
+01:20:50.660 --> 01:20:53.810 align:middle line:90%
+If c is 0, then this is 0.
+
+01:20:53.810 --> 01:21:00.730 align:middle line:84%
+And that means that 1
+plus psp plus qsq is 0.
+
+01:21:00.730 --> 01:21:04.700 align:middle line:84%
+And what kind of an
+equation in p and q is that?
+
+01:21:04.700 --> 01:21:05.360 align:middle line:90%
+That's a line.
+
+01:21:05.360 --> 01:21:07.710 align:middle line:84%
+It's a linear equation so
+it's just a straight line.
+
+01:21:07.710 --> 01:21:11.540 align:middle line:90%
+So that's one special case.
+
+01:21:11.540 --> 01:21:13.860 align:middle line:84%
+So there's going to be
+some sort of line in here,
+
+01:21:13.860 --> 01:21:18.610 align:middle line:84%
+and it's where the
+brightness is 0.
+
+01:21:18.610 --> 01:21:19.330 align:middle line:90%
+OK.
+
+01:21:19.330 --> 01:21:21.520 align:middle line:84%
+And then another
+special case is where
+
+01:21:21.520 --> 01:21:25.930 align:middle line:90%
+p equals ps and q equals qs.
+
+01:21:25.930 --> 01:21:29.110 align:middle line:84%
+And that's a
+special case where--
+
+01:21:29.110 --> 01:21:33.040 align:middle line:84%
+we talked about here where the
+normal is pointing straight
+
+01:21:33.040 --> 01:21:37.330 align:middle line:84%
+at the light source, and we're
+getting the maximum brightness.
+
+01:21:37.330 --> 01:21:45.310 align:middle line:84%
+So there's some point over here
+where E is 1 if we normalize it
+
+01:21:45.310 --> 01:21:46.430 align:middle line:90%
+appropriately.
+
+01:21:46.430 --> 01:21:46.930 align:middle line:90%
+OK.
+
+01:21:46.930 --> 01:21:51.350 align:middle line:84%
+And then the rest, you can
+plot from using some sort
+
+01:21:51.350 --> 01:21:53.020 align:middle line:90%
+of program, if you'd like.
+
+01:21:53.020 --> 01:22:03.160 align:middle line:90%
+
+
+01:22:03.160 --> 01:22:03.660 align:middle line:90%
+OK.
+
+01:22:03.660 --> 01:22:09.750 align:middle line:84%
+So that's a very handy
+diagram for graphics
+
+01:22:09.750 --> 01:22:13.110 align:middle line:84%
+because if I have a
+surface that I'm plotting,
+
+01:22:13.110 --> 01:22:17.220 align:middle line:84%
+I can easily determine
+the unit normal from it,
+
+01:22:17.220 --> 01:22:20.400 align:middle line:84%
+I can get p and q, or I
+can get p and q directly.
+
+01:22:20.400 --> 01:22:22.170 align:middle line:84%
+And then I'd just
+go to this diagram
+
+01:22:22.170 --> 01:22:25.050 align:middle line:84%
+and I read off whatever
+the brightness is here,
+
+01:22:25.050 --> 01:22:29.610 align:middle line:84%
+and I use that as a gray
+level, or color, in the image
+
+01:22:29.610 --> 01:22:31.648 align:middle line:90%
+that I'm plotting.
+
+01:22:31.648 --> 01:22:33.690 align:middle line:84%
+What we're doing is kind
+of the other way around.
+
+01:22:33.690 --> 01:22:40.810 align:middle line:84%
+What we want to do is say, OK,
+I've measured E as point two,
+
+01:22:40.810 --> 01:22:44.860 align:middle line:90%
+what's the orientation?
+
+01:22:44.860 --> 01:22:48.180 align:middle line:90%
+In this case, that's that curve.
+
+01:22:48.180 --> 01:22:53.240 align:middle line:84%
+So I don't get a unique answer,
+but it's heavily constrained.
+
+01:22:53.240 --> 01:22:55.655 align:middle line:90%
+It has to be on that curve.
+
+01:22:55.655 --> 01:22:59.140 align:middle line:90%
+
+
+01:22:59.140 --> 01:23:01.810 align:middle line:90%
+OK.
+
+01:23:01.810 --> 01:23:05.860 align:middle line:84%
+Now if I had more constraint,
+I can improve on this.
+
+01:23:05.860 --> 01:23:09.520 align:middle line:84%
+For example, suppose now
+I move the light source,
+
+01:23:09.520 --> 01:23:12.970 align:middle line:84%
+then this whole
+diagram changes, right?
+
+01:23:12.970 --> 01:23:18.860 align:middle line:84%
+Because remember
+this point here is
+
+01:23:18.860 --> 01:23:21.140 align:middle line:84%
+one that basically
+depends on the position
+
+01:23:21.140 --> 01:23:23.000 align:middle line:90%
+of the light source.
+
+01:23:23.000 --> 01:23:29.630 align:middle line:84%
+It's ps, qs from this equation,
+it's related to the direction
+
+01:23:29.630 --> 01:23:31.820 align:middle line:90%
+to the light source.
+
+01:23:31.820 --> 01:23:33.830 align:middle line:90%
+OK.
+
+01:23:33.830 --> 01:23:35.540 align:middle line:84%
+I don't want to mess
+up this diagram,
+
+01:23:35.540 --> 01:23:37.880 align:middle line:84%
+but imagine that I
+mirror image this
+
+01:23:37.880 --> 01:23:40.010 align:middle line:84%
+by moving the light
+source over here.
+
+01:23:40.010 --> 01:23:43.550 align:middle line:84%
+So I'll have a second
+set of isophote
+
+01:23:43.550 --> 01:23:45.710 align:middle line:90%
+that now intersect with these.
+
+01:23:45.710 --> 01:23:48.230 align:middle line:84%
+And if I make a measurement
+under those other light
+
+01:23:48.230 --> 01:23:53.720 align:middle line:84%
+conditions, then the answer
+has to be on both curves,
+
+01:23:53.720 --> 01:23:59.450 align:middle line:84%
+and then I get the
+solution from that.
+
+01:23:59.450 --> 01:24:03.470 align:middle line:84%
+So just for fun, let's
+suppose that the other curve
+
+01:24:03.470 --> 01:24:06.910 align:middle line:90%
+was like this.
+
+01:24:06.910 --> 01:24:09.040 align:middle line:84%
+They're curves,
+they're not lines.
+
+01:24:09.040 --> 01:24:14.320 align:middle line:84%
+So it is quite possible for
+them to intersect in two places.
+
+01:24:14.320 --> 01:24:18.130 align:middle line:90%
+
+
+01:24:18.130 --> 01:24:25.800 align:middle line:84%
+So I have a finite number of
+solutions in general, not one.
+
+01:24:25.800 --> 01:24:28.470 align:middle line:84%
+And that's why we
+focus more on the case
+
+01:24:28.470 --> 01:24:31.880 align:middle line:84%
+where we use three light
+sources instead of two.
+
+01:24:31.880 --> 01:24:35.690 align:middle line:84%
+So just a note on, why
+are they conic sections?
+
+01:24:35.690 --> 01:24:39.260 align:middle line:84%
+Well, that actually
+also has an easy answer,
+
+01:24:39.260 --> 01:24:42.500 align:middle line:84%
+which is suppose I take
+a brightness measurement
+
+01:24:42.500 --> 01:24:44.280 align:middle line:90%
+of a Lambertian surface--
+
+01:24:44.280 --> 01:24:49.610 align:middle line:84%
+so here's my light
+source, here's a surface.
+
+01:24:49.610 --> 01:24:53.105 align:middle line:84%
+And from the brightness, I
+can calculate this angle.
+
+01:24:53.105 --> 01:24:59.110 align:middle line:90%
+
+
+01:24:59.110 --> 01:25:03.640 align:middle line:84%
+But of course, I can spin
+this vector around this line
+
+01:25:03.640 --> 01:25:04.810 align:middle line:90%
+to the light source.
+
+01:25:04.810 --> 01:25:10.540 align:middle line:84%
+I can spin that around,
+and what do I get?
+
+01:25:10.540 --> 01:25:12.630 align:middle line:90%
+I get a cone.
+
+01:25:12.630 --> 01:25:14.310 align:middle line:84%
+If I measure a
+different brightness,
+
+01:25:14.310 --> 01:25:23.470 align:middle line:84%
+it'll be a different angle,
+I'll get a different cone,
+
+01:25:23.470 --> 01:25:24.130 align:middle line:90%
+and so on.
+
+01:25:24.130 --> 01:25:29.430 align:middle line:84%
+So again, imagine some
+third surface element,
+
+01:25:29.430 --> 01:25:33.790 align:middle line:84%
+I measure yet another angle,
+and I get, say, this cone.
+
+01:25:33.790 --> 01:25:37.530 align:middle line:84%
+So there are these
+nested cones, and now
+
+01:25:37.530 --> 01:25:39.900 align:middle line:84%
+imagine that you cut
+this with a plane.
+
+01:25:39.900 --> 01:25:50.010 align:middle line:84%
+So this is our pq plane,
+and ta-da, conic sections.
+
+01:25:50.010 --> 01:25:54.360 align:middle line:84%
+And yes, you won't
+just get ellipses,
+
+01:25:54.360 --> 01:25:56.220 align:middle line:90%
+you may get a hyperbola.
+
+01:25:56.220 --> 01:25:58.620 align:middle line:84%
+As long as this bottom
+edge of the cone
+
+01:25:58.620 --> 01:26:01.710 align:middle line:84%
+is actually below
+this plane, you
+
+01:26:01.710 --> 01:26:05.280 align:middle line:84%
+will not get a closed curve,
+so parabolas are possible.
+
+01:26:05.280 --> 01:26:06.150 align:middle line:90%
+Yeah.
+
+01:26:06.150 --> 01:26:07.500 align:middle line:90%
+OK.
+
+01:26:07.500 --> 01:26:10.300 align:middle line:84%
+Let me first address that
+one, other side of the line.
+
+01:26:10.300 --> 01:26:13.350 align:middle line:84%
+So we said that
+it's cosine theta
+
+01:26:13.350 --> 01:26:15.690 align:middle line:90%
+except when it's negative.
+
+01:26:15.690 --> 01:26:19.080 align:middle line:84%
+This is where cosine
+theta I goes negative.
+
+01:26:19.080 --> 01:26:22.170 align:middle line:84%
+And I haven't purposefully
+drawn this part of the diagram
+
+01:26:22.170 --> 01:26:25.200 align:middle line:84%
+because in practice,
+brightness doesn't go negative.
+
+01:26:25.200 --> 01:26:28.210 align:middle line:84%
+It's a measure of power,
+so it can't be negative.
+
+01:26:28.210 --> 01:26:33.030 align:middle line:84%
+So if I were to just plot
+cosine theta, it would continue.
+
+01:26:33.030 --> 01:26:36.460 align:middle line:84%
+But we're having max
+of 0 and cosine theta,
+
+01:26:36.460 --> 01:26:37.470 align:middle line:90%
+so we have this part.
+
+01:26:37.470 --> 01:26:40.800 align:middle line:90%
+
+
+01:26:40.800 --> 01:26:42.270 align:middle line:84%
+The other part of
+the question is,
+
+01:26:42.270 --> 01:26:47.340 align:middle line:84%
+where does it turn from being
+closed curve to being open?
+
+01:26:47.340 --> 01:26:52.490 align:middle line:84%
+I'll leave that as a puzzle
+for a future homework problem.
+
+01:26:52.490 --> 01:26:52.990 align:middle line:90%
+Why?
+
+01:26:52.990 --> 01:26:54.323 align:middle line:90%
+Because I don't know the answer.
+
+01:26:54.323 --> 01:26:56.660 align:middle line:90%
+So I'll let you figure it out.
+
+01:26:56.660 --> 01:26:58.100 align:middle line:90%
+OK.
+
+01:26:58.100 --> 01:26:59.240 align:middle line:90%
+That's it for today.
+
+01:26:59.240 --> 01:27:03.580 align:middle line:84%
+So I guess you all
+know there's a homework
+
+01:27:03.580 --> 01:27:06.280 align:middle line:90%
+problem out that will be due.
+
+01:27:06.280 --> 01:27:10.000 align:middle line:84%
+And please make sure
+you are signed up
+
+01:27:10.000 --> 01:27:12.430 align:middle line:84%
+on Piazza because a
+lot of announcements
+
+01:27:12.430 --> 01:27:16.750 align:middle line:84%
+are on there about office
+hours, homework problems,
+
+01:27:16.750 --> 01:27:19.050 align:middle line:90%
+and stuff like that.
+
+01:27:19.050 --> 01:27:24.000 align:middle line:90%

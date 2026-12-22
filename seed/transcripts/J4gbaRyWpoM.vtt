@@ -1,0 +1,5418 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.992 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.992 --> 00:00:04.482 align:middle line:90%
+[RUSTLING]
+
+00:00:04.482 --> 00:00:05.478 align:middle line:90%
+[CLICKING]
+
+00:00:05.478 --> 00:00:14.940 align:middle line:90%
+
+
+00:00:14.940 --> 00:00:19.580 align:middle line:84%
+PROFESSOR: Recovering the
+shapes of objects using
+
+00:00:19.580 --> 00:00:21.440 align:middle line:90%
+image brightness measurements.
+
+00:00:21.440 --> 00:00:26.190 align:middle line:84%
+And we talked at some length
+about photometric stereo,
+
+00:00:26.190 --> 00:00:31.490 align:middle line:84%
+which was a method that
+gets us the result.
+
+00:00:31.490 --> 00:00:34.250 align:middle line:84%
+But it's kind of
+unnatural in that
+
+00:00:34.250 --> 00:00:36.440 align:middle line:90%
+it requires multiple exposures.
+
+00:00:36.440 --> 00:00:39.770 align:middle line:84%
+And we're about to
+transition into shape
+
+00:00:39.770 --> 00:00:42.590 align:middle line:84%
+from shading, which is
+a method for doing this
+
+00:00:42.590 --> 00:00:44.120 align:middle line:90%
+with a single image.
+
+00:00:44.120 --> 00:00:48.530 align:middle line:84%
+And we've already talked
+about a few different types
+
+00:00:48.530 --> 00:00:52.670 align:middle line:84%
+of surface materials and
+their reflecting properties.
+
+00:00:52.670 --> 00:00:56.210 align:middle line:84%
+In particular, we talked
+about the Lambertian surfaces,
+
+00:00:56.210 --> 00:00:58.370 align:middle line:84%
+and we started to
+talk a little bit
+
+00:00:58.370 --> 00:01:03.770 align:middle line:84%
+about Hapke, which is a
+model for the reflection
+
+00:01:03.770 --> 00:01:07.020 align:middle line:90%
+from rocky planets.
+
+00:01:07.020 --> 00:01:11.150 align:middle line:84%
+And I want to introduce
+a third one, which
+
+00:01:11.150 --> 00:01:12.980 align:middle line:90%
+has to do with microscopy.
+
+00:01:12.980 --> 00:01:16.010 align:middle line:84%
+So that's a scanning
+electron microscope.
+
+00:01:16.010 --> 00:01:18.950 align:middle line:84%
+But first, for
+comparison, here's
+
+00:01:18.950 --> 00:01:23.030 align:middle line:84%
+some pictures of transmission
+electron microscopes.
+
+00:01:23.030 --> 00:01:24.920 align:middle line:84%
+As you probably
+know, they allow you
+
+00:01:24.920 --> 00:01:30.740 align:middle line:84%
+to achieve a huge
+magnification, much larger
+
+00:01:30.740 --> 00:01:34.010 align:middle line:84%
+than with visible light,
+because you're limited
+
+00:01:34.010 --> 00:01:36.080 align:middle line:90%
+by the wavelength of light.
+
+00:01:36.080 --> 00:01:41.000 align:middle line:84%
+And the wavelength of
+electrons at kilovolt energies
+
+00:01:41.000 --> 00:01:44.810 align:middle line:84%
+is very much shorter,
+potentially allowing you
+
+00:01:44.810 --> 00:01:48.110 align:middle line:90%
+to image large molecules.
+
+00:01:48.110 --> 00:01:51.320 align:middle line:84%
+And they haven't yet
+achieved their limit.
+
+00:01:51.320 --> 00:01:54.830 align:middle line:84%
+They theoretically would be able
+to resolve individual molecules
+
+00:01:54.830 --> 00:01:57.620 align:middle line:84%
+and atoms, and in
+some cases, they do.
+
+00:01:57.620 --> 00:02:01.700 align:middle line:84%
+Anyway, if you do a search,
+electron transmission, electron
+
+00:02:01.700 --> 00:02:03.650 align:middle line:84%
+microscope, you
+click on Images, you
+
+00:02:03.650 --> 00:02:08.630 align:middle line:84%
+get all of these pictures of
+these types of microscopes.
+
+00:02:08.630 --> 00:02:11.390 align:middle line:84%
+And then eventually,
+you get some pictures
+
+00:02:11.390 --> 00:02:14.390 align:middle line:84%
+of things that might have
+been imaged with an electron
+
+00:02:14.390 --> 00:02:19.520 align:middle line:84%
+microscope, like this
+thing on the right.
+
+00:02:19.520 --> 00:02:24.800 align:middle line:84%
+And this is a cell with a
+nucleus and some vacuoles
+
+00:02:24.800 --> 00:02:26.840 align:middle line:90%
+and so on.
+
+00:02:26.840 --> 00:02:30.260 align:middle line:84%
+And it's an extremely
+useful technique
+
+00:02:30.260 --> 00:02:36.650 align:middle line:84%
+for seeing fine detail,
+but it has its limitations
+
+00:02:36.650 --> 00:02:39.440 align:middle line:90%
+in terms of interpretation.
+
+00:02:39.440 --> 00:02:40.670 align:middle line:90%
+So you look at--
+
+00:02:40.670 --> 00:02:45.020 align:middle line:84%
+well, what we will
+do in the moment
+
+00:02:45.020 --> 00:02:49.130 align:middle line:84%
+is look at the comparison with
+other kinds of microscopy.
+
+00:02:49.130 --> 00:02:50.090 align:middle line:90%
+So let's see.
+
+00:02:50.090 --> 00:02:53.760 align:middle line:84%
+I was going to
+click on this thing.
+
+00:02:53.760 --> 00:02:57.030 align:middle line:84%
+So I guess you can
+make sense of it,
+
+00:02:57.030 --> 00:03:01.380 align:middle line:84%
+but it's a very thin
+slice of something,
+
+00:03:01.380 --> 00:03:06.330 align:middle line:84%
+and you'd need to know the
+details of what that is.
+
+00:03:06.330 --> 00:03:11.070 align:middle line:84%
+Now if in comparison, we do a
+search on the scanning electron
+
+00:03:11.070 --> 00:03:15.030 align:middle line:84%
+microscopes and click
+on Images, we get this.
+
+00:03:15.030 --> 00:03:17.190 align:middle line:84%
+And you have to
+scroll down before you
+
+00:03:17.190 --> 00:03:19.530 align:middle line:90%
+get a picture of a microscope.
+
+00:03:19.530 --> 00:03:20.560 align:middle line:90%
+Why is that?
+
+00:03:20.560 --> 00:03:23.190 align:middle line:84%
+Well, because scanning
+electron microscopes
+
+00:03:23.190 --> 00:03:26.610 align:middle line:84%
+make these great pictures
+that people love.
+
+00:03:26.610 --> 00:03:29.700 align:middle line:84%
+The transmission electron
+microscope make great pictures
+
+00:03:29.700 --> 00:03:33.180 align:middle line:84%
+that scientists involved
+in the research love,
+
+00:03:33.180 --> 00:03:36.060 align:middle line:84%
+but they're not
+easily interpretable
+
+00:03:36.060 --> 00:03:39.510 align:middle line:84%
+whereas these scanning
+electron microscope pictures,
+
+00:03:39.510 --> 00:03:41.040 align:middle line:90%
+they're very popular.
+
+00:03:41.040 --> 00:03:42.450 align:middle line:90%
+They're just fabulous.
+
+00:03:42.450 --> 00:03:46.770 align:middle line:90%
+I mean, look at that.
+
+00:03:46.770 --> 00:03:48.990 align:middle line:84%
+I mean, you can
+immediately see the head
+
+00:03:48.990 --> 00:03:55.140 align:middle line:84%
+of this jumping spider, and
+it's six of its eight eyes
+
+00:03:55.140 --> 00:03:56.790 align:middle line:90%
+and so on.
+
+00:03:56.790 --> 00:03:59.355 align:middle line:90%
+And why is that?
+
+00:03:59.355 --> 00:04:04.000 align:middle line:90%
+
+
+00:04:04.000 --> 00:04:07.390 align:middle line:84%
+Beautiful pictures that we
+find very easy to interpret,
+
+00:04:07.390 --> 00:04:09.010 align:middle line:90%
+know exactly what that is.
+
+00:04:09.010 --> 00:04:11.390 align:middle line:84%
+And this is a surface
+of who knows what.
+
+00:04:11.390 --> 00:04:14.740 align:middle line:84%
+But you can immediately
+tell the shape and where
+
+00:04:14.740 --> 00:04:16.790 align:middle line:90%
+the crevices are and so on.
+
+00:04:16.790 --> 00:04:22.720 align:middle line:84%
+So the point is that these
+scanning electron microscopes
+
+00:04:22.720 --> 00:04:26.900 align:middle line:84%
+produce images that we
+find easy to interpret.
+
+00:04:26.900 --> 00:04:28.420 align:middle line:90%
+So I don't know.
+
+00:04:28.420 --> 00:04:32.620 align:middle line:84%
+Can you think of a reason why
+we don't find the transmission
+
+00:04:32.620 --> 00:04:35.170 align:middle line:84%
+electron microscope images
+so easy to interpret,
+
+00:04:35.170 --> 00:04:42.225 align:middle line:84%
+but these we can given
+where we are in the course?
+
+00:04:42.225 --> 00:04:46.330 align:middle line:90%
+
+
+00:04:46.330 --> 00:04:47.830 align:middle line:84%
+Well, if you look
+at these pictures,
+
+00:04:47.830 --> 00:04:50.430 align:middle line:84%
+you see that there's a
+variation in brightness.
+
+00:04:50.430 --> 00:04:52.890 align:middle line:90%
+So that's pretty obvious.
+
+00:04:52.890 --> 00:04:56.420 align:middle line:84%
+But it's a variation
+that's sort of special.
+
+00:04:56.420 --> 00:04:59.300 align:middle line:84%
+As you approach
+the edges, things
+
+00:04:59.300 --> 00:05:05.400 align:middle line:84%
+get brighter whereas if you're
+looking at the frontal surface,
+
+00:05:05.400 --> 00:05:06.770 align:middle line:90%
+they're darker.
+
+00:05:06.770 --> 00:05:10.460 align:middle line:84%
+So there's a variation
+in brightness
+
+00:05:10.460 --> 00:05:13.070 align:middle line:84%
+depending on
+surface orientation.
+
+00:05:13.070 --> 00:05:15.270 align:middle line:84%
+Ta-da, that's what
+we're talking about.
+
+00:05:15.270 --> 00:05:18.590 align:middle line:84%
+So the reason we find these
+images so appealing and easy
+
+00:05:18.590 --> 00:05:22.250 align:middle line:84%
+to interpret is because
+they have shading.
+
+00:05:22.250 --> 00:05:25.760 align:middle line:84%
+They Have a dependence
+of brightness
+
+00:05:25.760 --> 00:05:27.590 align:middle line:90%
+on surface orientation.
+
+00:05:27.590 --> 00:05:32.450 align:middle line:84%
+And so this is obviously
+the head of some moth.
+
+00:05:32.450 --> 00:05:34.340 align:middle line:90%
+You can see the compound eyes.
+
+00:05:34.340 --> 00:05:37.370 align:middle line:84%
+You can see the schnozzle
+there all rolled up.
+
+00:05:37.370 --> 00:05:42.690 align:middle line:84%
+So it's so easy to
+see what's going on.
+
+00:05:42.690 --> 00:05:44.285 align:middle line:90%
+There's an alien landing on--
+
+00:05:44.285 --> 00:05:47.560 align:middle line:90%
+
+
+00:05:47.560 --> 00:05:51.250 align:middle line:84%
+and so the only thing
+that's a little bit odd
+
+00:05:51.250 --> 00:05:54.850 align:middle line:84%
+is if you look at these
+shapes, so this is obviously
+
+00:05:54.850 --> 00:06:01.750 align:middle line:84%
+some ovoid football-like shape,
+it's darkest in the middle,
+
+00:06:01.750 --> 00:06:04.190 align:middle line:84%
+and it gets bright
+towards the edges.
+
+00:06:04.190 --> 00:06:07.720 align:middle line:84%
+So that's sort of
+anti-Lambertian.
+
+00:06:07.720 --> 00:06:12.250 align:middle line:84%
+With Lambertian, we get the
+brightest surface reflection
+
+00:06:12.250 --> 00:06:14.950 align:middle line:84%
+where the surface is
+perpendicular to the incident
+
+00:06:14.950 --> 00:06:15.490 align:middle line:90%
+light.
+
+00:06:15.490 --> 00:06:20.470 align:middle line:84%
+And so we expect that as you
+approach the occluding contour,
+
+00:06:20.470 --> 00:06:21.700 align:middle line:90%
+it gets darker.
+
+00:06:21.700 --> 00:06:26.050 align:middle line:84%
+So if we look at the isophotes
+on, say, the image of a sphere,
+
+00:06:26.050 --> 00:06:29.320 align:middle line:84%
+it'll be concentric curves
+that sort of drop off
+
+00:06:29.320 --> 00:06:30.460 align:middle line:90%
+towards the edge.
+
+00:06:30.460 --> 00:06:33.380 align:middle line:90%
+And these go the other way.
+
+00:06:33.380 --> 00:06:35.590 align:middle line:84%
+And so that's kind
+of interesting
+
+00:06:35.590 --> 00:06:40.180 align:middle line:84%
+because if we grew up in a world
+where most things were sort
+
+00:06:40.180 --> 00:06:42.460 align:middle line:84%
+of Lambertian,
+we'd get very good
+
+00:06:42.460 --> 00:06:46.840 align:middle line:84%
+at interpreting shape of things
+that have that type of surface.
+
+00:06:46.840 --> 00:06:52.450 align:middle line:84%
+And yet we're able to interpret
+the shape of this very well.
+
+00:06:52.450 --> 00:06:57.610 align:middle line:84%
+And at one point, I had a UROP
+take a bunch of these pictures
+
+00:06:57.610 --> 00:07:00.040 align:middle line:84%
+and reverse the contrast
+because they should
+
+00:07:00.040 --> 00:07:01.270 align:middle line:90%
+be much easier to interpret.
+
+00:07:01.270 --> 00:07:03.340 align:middle line:90%
+Why didn't anyone think of that?
+
+00:07:03.340 --> 00:07:06.970 align:middle line:84%
+And well, it was not a very
+successful UROP assignment
+
+00:07:06.970 --> 00:07:09.250 align:middle line:84%
+because with the
+reverse contrast,
+
+00:07:09.250 --> 00:07:10.880 align:middle line:84%
+the pictures didn't
+look any better.
+
+00:07:10.880 --> 00:07:14.320 align:middle line:84%
+In fact, they were marginally
+harder to interpret,
+
+00:07:14.320 --> 00:07:18.020 align:middle line:84%
+and we had some
+explanations for that.
+
+00:07:18.020 --> 00:07:19.590 align:middle line:90%
+So it shows a couple of things.
+
+00:07:19.590 --> 00:07:24.310 align:middle line:84%
+First of all, this modality
+of microscopic imaging
+
+00:07:24.310 --> 00:07:28.480 align:middle line:84%
+is very nice from
+our point of view
+
+00:07:28.480 --> 00:07:30.820 align:middle line:84%
+because we can
+understand these images.
+
+00:07:30.820 --> 00:07:33.820 align:middle line:84%
+We don't need some
+complicated calculation.
+
+00:07:33.820 --> 00:07:37.150 align:middle line:84%
+And the other one is that the
+human visual system apparently
+
+00:07:37.150 --> 00:07:39.820 align:middle line:84%
+can do this as
+well, and it's not
+
+00:07:39.820 --> 00:07:44.920 align:middle line:84%
+hardwired to have any particular
+idea about what the surface
+
+00:07:44.920 --> 00:07:45.910 align:middle line:90%
+material is.
+
+00:07:45.910 --> 00:07:47.870 align:middle line:90%
+It can adapt and deal--
+
+00:07:47.870 --> 00:07:51.940 align:middle line:84%
+I mean, we can see that this
+is not a Lambertian surface.
+
+00:07:51.940 --> 00:07:54.670 align:middle line:84%
+At the same time, we can
+have a pretty good idea
+
+00:07:54.670 --> 00:07:55.630 align:middle line:90%
+of what the shape is.
+
+00:07:55.630 --> 00:07:58.240 align:middle line:84%
+I mean, maybe not
+metrically accurate,
+
+00:07:58.240 --> 00:08:01.060 align:middle line:90%
+but that's another story.
+
+00:08:01.060 --> 00:08:05.960 align:middle line:84%
+OK, so that's what we're
+going to talk about next.
+
+00:08:05.960 --> 00:08:08.305 align:middle line:90%
+So let me get rid of that.
+
+00:08:08.305 --> 00:08:11.940 align:middle line:90%
+
+
+00:08:11.940 --> 00:08:12.970 align:middle line:90%
+How do we do this?
+
+00:08:12.970 --> 00:08:14.250 align:middle line:90%
+How do we implement this?
+
+00:08:14.250 --> 00:08:18.740 align:middle line:90%
+
+
+00:08:18.740 --> 00:08:20.360 align:middle line:90%
+Yes, I want to shut down.
+
+00:08:20.360 --> 00:08:25.800 align:middle line:90%
+
+
+00:08:25.800 --> 00:08:29.070 align:middle line:84%
+So first, a little note on
+how these scanning electron
+
+00:08:29.070 --> 00:08:30.090 align:middle line:90%
+microscopes works.
+
+00:08:30.090 --> 00:08:32.679 align:middle line:90%
+
+
+00:08:32.679 --> 00:08:36.039 align:middle line:84%
+You're all probably too young
+to remember cathode ray tubes,
+
+00:08:36.039 --> 00:08:42.789 align:middle line:84%
+but people used to create images
+by deflecting electron beams
+
+00:08:42.789 --> 00:08:46.000 align:middle line:84%
+and having them impinge on
+phosphorus, which would then
+
+00:08:46.000 --> 00:08:46.840 align:middle line:90%
+glow.
+
+00:08:46.840 --> 00:08:50.590 align:middle line:84%
+And those devices had
+a source of electrons.
+
+00:08:50.590 --> 00:08:53.830 align:middle line:84%
+Basically, you're sort
+of boiling electrons
+
+00:08:53.830 --> 00:08:55.190 align:middle line:90%
+off some surface.
+
+00:08:55.190 --> 00:08:57.730 align:middle line:90%
+So that's a little heated coil.
+
+00:08:57.730 --> 00:08:59.740 align:middle line:84%
+So that's the
+source of electrons.
+
+00:08:59.740 --> 00:09:02.840 align:middle line:90%
+
+
+00:09:02.840 --> 00:09:05.440 align:middle line:84%
+And they just sort of
+bubble off the surface.
+
+00:09:05.440 --> 00:09:18.830 align:middle line:84%
+And then you accelerate them
+by having some electrode, which
+
+00:09:18.830 --> 00:09:20.442 align:middle line:90%
+we'll call the anode.
+
+00:09:20.442 --> 00:09:24.090 align:middle line:84%
+And, well, a lot of the
+electrons end up there.
+
+00:09:24.090 --> 00:09:26.600 align:middle line:84%
+But other electrons are
+accelerated through.
+
+00:09:26.600 --> 00:09:29.100 align:middle line:90%
+And then we have lenses.
+
+00:09:29.100 --> 00:09:33.490 align:middle line:84%
+And these typically
+are magnetic.
+
+00:09:33.490 --> 00:09:37.240 align:middle line:84%
+And they can also be
+electrostatic lenses.
+
+00:09:37.240 --> 00:09:39.850 align:middle line:84%
+And the idea is that
+we're going to focus
+
+00:09:39.850 --> 00:09:42.370 align:middle line:90%
+this beam onto some object.
+
+00:09:42.370 --> 00:09:47.420 align:middle line:84%
+So make some space for
+some object down here.
+
+00:09:47.420 --> 00:09:52.600 align:middle line:84%
+So with suitable cleverness
+and enough money,
+
+00:09:52.600 --> 00:09:57.640 align:middle line:84%
+you can focus that beam
+down to a very small point.
+
+00:09:57.640 --> 00:10:01.400 align:middle line:90%
+And then what do you do?
+
+00:10:01.400 --> 00:10:04.660 align:middle line:84%
+Well, the electrons hit that
+object, and some of them
+
+00:10:04.660 --> 00:10:05.390 align:middle line:90%
+bounce off.
+
+00:10:05.390 --> 00:10:12.220 align:middle line:84%
+So we have backscatter,
+backscatter the electrons.
+
+00:10:12.220 --> 00:10:14.710 align:middle line:90%
+But most of them penetrate.
+
+00:10:14.710 --> 00:10:17.290 align:middle line:84%
+And in the process,
+they lose energy
+
+00:10:17.290 --> 00:10:19.690 align:middle line:90%
+and create secondary electrons.
+
+00:10:19.690 --> 00:10:24.090 align:middle line:90%
+
+
+00:10:24.090 --> 00:10:28.250 align:middle line:84%
+So you can sort of think of
+them as bumping into molecules
+
+00:10:28.250 --> 00:10:33.170 align:middle line:84%
+and losing some
+energy and creating--
+
+00:10:33.170 --> 00:10:36.860 align:middle line:84%
+bumping electrons
+off ionizing things.
+
+00:10:36.860 --> 00:10:39.260 align:middle line:84%
+And some of those
+secondary electrons
+
+00:10:39.260 --> 00:10:41.180 align:middle line:84%
+come out of the
+object, and they're
+
+00:10:41.180 --> 00:10:44.420 align:middle line:84%
+gathered by some kind of
+electrode, which is also--
+
+00:10:44.420 --> 00:10:51.800 align:middle line:90%
+
+
+00:10:51.800 --> 00:10:52.800 align:middle line:90%
+there are other effects.
+
+00:10:52.800 --> 00:10:58.530 align:middle line:84%
+For example, there will be some
+fluorescence at X-ray energies.
+
+00:10:58.530 --> 00:11:02.070 align:middle line:84%
+So some people measure
+the X-rays coming off.
+
+00:11:02.070 --> 00:11:05.080 align:middle line:84%
+And there may also be
+visible light and so on.
+
+00:11:05.080 --> 00:11:07.560 align:middle line:84%
+But we're going to focus
+on the secondary electrons
+
+00:11:07.560 --> 00:11:10.830 align:middle line:84%
+because that's what's
+used in imaging
+
+00:11:10.830 --> 00:11:13.740 align:middle line:84%
+and creating those
+images that I showed you.
+
+00:11:13.740 --> 00:11:17.820 align:middle line:84%
+So why does the
+secondary electron
+
+00:11:17.820 --> 00:11:23.700 align:middle line:84%
+current, which we measure
+here, vary with the surface?
+
+00:11:23.700 --> 00:11:27.150 align:middle line:84%
+Well, first of all,
+the way I've drawn it,
+
+00:11:27.150 --> 00:11:29.250 align:middle line:84%
+it's not a whole lot
+of use because we just
+
+00:11:29.250 --> 00:11:31.060 align:middle line:90%
+get one measurement.
+
+00:11:31.060 --> 00:11:34.350 align:middle line:84%
+So what we really want
+to do is scan this.
+
+00:11:34.350 --> 00:11:36.420 align:middle line:84%
+So some of these
+electrodes-- well,
+
+00:11:36.420 --> 00:11:38.430 align:middle line:84%
+typically, it's
+done magnetically.
+
+00:11:38.430 --> 00:11:42.630 align:middle line:84%
+As you know, electron in a
+magnetic field will turn.
+
+00:11:42.630 --> 00:11:45.870 align:middle line:84%
+And so using two
+orthogonal magnetic fields
+
+00:11:45.870 --> 00:11:47.940 align:middle line:84%
+that you can control
+from the computer,
+
+00:11:47.940 --> 00:11:50.580 align:middle line:84%
+you can direct that
+beam anywhere you want,
+
+00:11:50.580 --> 00:11:54.780 align:middle line:84%
+and you can scan the object
+in a raster-like fashion,
+
+00:11:54.780 --> 00:11:55.630 align:middle line:90%
+for example.
+
+00:11:55.630 --> 00:12:10.730 align:middle line:84%
+So this always reminds me of
+Mr. Farnborough, who has--
+
+00:12:10.730 --> 00:12:14.090 align:middle line:84%
+his claim to fame is that he
+has a dirt road named after him
+
+00:12:14.090 --> 00:12:15.980 align:middle line:90%
+a few miles from where I live.
+
+00:12:15.980 --> 00:12:18.860 align:middle line:84%
+He's the guy who
+invented television.
+
+00:12:18.860 --> 00:12:21.930 align:middle line:84%
+Nobody's giving him
+any credit for it,
+
+00:12:21.930 --> 00:12:27.230 align:middle line:84%
+and that's because he was a
+very clever person but not
+
+00:12:27.230 --> 00:12:30.560 align:middle line:84%
+a good businessman,
+and he got shafted
+
+00:12:30.560 --> 00:12:33.290 align:middle line:84%
+by the people who
+ran RCA, et cetera.
+
+00:12:33.290 --> 00:12:35.510 align:middle line:84%
+Anyway, probably
+never heard of him.
+
+00:12:35.510 --> 00:12:37.520 align:middle line:84%
+But when he was
+asked by a reporter,
+
+00:12:37.520 --> 00:12:39.590 align:middle line:84%
+you know, how did you
+come up with this idea--
+
+00:12:39.590 --> 00:12:42.090 align:middle line:84%
+I mean, to us now, it
+all seems pretty obvious.
+
+00:12:42.090 --> 00:12:44.870 align:middle line:84%
+But at the time,
+what was available?
+
+00:12:44.870 --> 00:12:51.170 align:middle line:84%
+Well, there was telegraph,
+the beginnings of telephone,
+
+00:12:51.170 --> 00:12:56.630 align:middle line:84%
+and the big question was audio
+is a one dimensional signal.
+
+00:12:56.630 --> 00:13:01.760 align:middle line:84%
+So we understand how to measure
+that, how to transmit it,
+
+00:13:01.760 --> 00:13:03.200 align:middle line:90%
+how to reproduce it.
+
+00:13:03.200 --> 00:13:05.390 align:middle line:90%
+But this image is 2D.
+
+00:13:05.390 --> 00:13:06.440 align:middle line:90%
+How do you do that?
+
+00:13:06.440 --> 00:13:10.610 align:middle line:84%
+And there were all kinds of
+crazy, harebrained schemes.
+
+00:13:10.610 --> 00:13:16.220 align:middle line:84%
+And supposedly, his
+inspiration were the furrows
+
+00:13:16.220 --> 00:13:19.610 align:middle line:84%
+in his father's
+farm because I guess
+
+00:13:19.610 --> 00:13:24.950 align:middle line:84%
+he had to walk behind the
+oxen and hold the plow.
+
+00:13:24.950 --> 00:13:30.020 align:middle line:84%
+And he decided that, well, just
+as I can plow this whole area
+
+00:13:30.020 --> 00:13:35.990 align:middle line:84%
+by turning it into a 1D problem,
+I can do the same with images.
+
+00:13:35.990 --> 00:13:39.080 align:middle line:84%
+To be honest, I think that's
+an explanatio he came up
+
+00:13:39.080 --> 00:13:43.550 align:middle line:84%
+with when a reporter asked
+because a lot of times, people
+
+00:13:43.550 --> 00:13:46.550 align:middle line:84%
+need some way of
+understanding how on Earth
+
+00:13:46.550 --> 00:13:48.420 align:middle line:90%
+you ever got to the solution.
+
+00:13:48.420 --> 00:13:50.540 align:middle line:84%
+And then you have to
+dream up some reason.
+
+00:13:50.540 --> 00:13:52.070 align:middle line:90%
+So anyway, that's what he did.
+
+00:13:52.070 --> 00:13:54.120 align:middle line:90%
+And that's applied here.
+
+00:13:54.120 --> 00:13:56.150 align:middle line:90%
+So we scan in a raster fashion.
+
+00:13:56.150 --> 00:13:57.540 align:middle line:90%
+And then what do we do?
+
+00:13:57.540 --> 00:14:00.890 align:middle line:84%
+We use the current measured
+here to modulate a light beam
+
+00:14:00.890 --> 00:14:06.590 align:middle line:84%
+in display, either another
+CRT or read it into a computer
+
+00:14:06.590 --> 00:14:08.960 align:middle line:90%
+and display it on an LCD.
+
+00:14:08.960 --> 00:14:12.830 align:middle line:84%
+And then you can control
+the magnification.
+
+00:14:12.830 --> 00:14:13.950 align:middle line:90%
+How do you do that?
+
+00:14:13.950 --> 00:14:15.650 align:middle line:84%
+Well, you just control
+the deflection.
+
+00:14:15.650 --> 00:14:20.030 align:middle line:84%
+So if you deflect
+the beam a lot,
+
+00:14:20.030 --> 00:14:22.080 align:middle line:84%
+you don't get much
+magnification.
+
+00:14:22.080 --> 00:14:24.110 align:middle line:84%
+And as you reduce
+the deflection,
+
+00:14:24.110 --> 00:14:26.060 align:middle line:84%
+you get more and
+more magnification.
+
+00:14:26.060 --> 00:14:31.940 align:middle line:84%
+And so you can get
+thousands, tens of thousands
+
+00:14:31.940 --> 00:14:35.540 align:middle line:84%
+compared to optical
+microscopy, which maxes out
+
+00:14:35.540 --> 00:14:39.050 align:middle line:84%
+below 1,000 pretty much
+despite all sorts of incredibly
+
+00:14:39.050 --> 00:14:40.750 align:middle line:90%
+clever tricks.
+
+00:14:40.750 --> 00:14:45.080 align:middle line:84%
+OK, why do we create
+shaded images?
+
+00:14:45.080 --> 00:14:48.550 align:middle line:84%
+So we have to look at
+how the surface interacts
+
+00:14:48.550 --> 00:14:50.720 align:middle line:90%
+with the beam.
+
+00:14:50.720 --> 00:14:56.380 align:middle line:84%
+So here's the beam coming in,
+electrons at several electron
+
+00:14:56.380 --> 00:14:56.990 align:middle line:90%
+volts.
+
+00:14:56.990 --> 00:14:59.830 align:middle line:84%
+And they hit this material,
+and they start interacting.
+
+00:14:59.830 --> 00:15:04.030 align:middle line:84%
+They bump into things, and they
+create secondary electrons.
+
+00:15:04.030 --> 00:15:06.110 align:middle line:90%
+And they lose energy as they go.
+
+00:15:06.110 --> 00:15:08.980 align:middle line:84%
+So the first few rather
+high energy, and then they
+
+00:15:08.980 --> 00:15:12.070 align:middle line:84%
+get lower energy, and those
+guys bump into things.
+
+00:15:12.070 --> 00:15:17.380 align:middle line:84%
+And most of those electrons
+just disappear in this object,
+
+00:15:17.380 --> 00:15:21.010 align:middle line:84%
+but some of them that are
+near the surface escape
+
+00:15:21.010 --> 00:15:26.470 align:middle line:84%
+and are measured by our
+secondary electron collector.
+
+00:15:26.470 --> 00:15:29.320 align:middle line:84%
+And so basically,
+what we're displaying
+
+00:15:29.320 --> 00:15:31.600 align:middle line:84%
+is what fraction of
+the incoming beam
+
+00:15:31.600 --> 00:15:34.840 align:middle line:84%
+actually makes it
+back out again.
+
+00:15:34.840 --> 00:15:37.540 align:middle line:84%
+By the way, one
+of the limitations
+
+00:15:37.540 --> 00:15:39.790 align:middle line:84%
+is this thing
+better be conductive
+
+00:15:39.790 --> 00:15:41.800 align:middle line:84%
+because you're pumping
+all these electrons.
+
+00:15:41.800 --> 00:15:44.770 align:middle line:84%
+It's not a huge current,
+micro amp or less.
+
+00:15:44.770 --> 00:15:48.160 align:middle line:84%
+But still, this
+insect is in there,
+
+00:15:48.160 --> 00:15:51.040 align:middle line:84%
+and you're putting a
+micro amp of current,
+
+00:15:51.040 --> 00:15:53.440 align:middle line:84%
+and pretty soon,
+it'll charge up to be
+
+00:15:53.440 --> 00:15:57.250 align:middle line:84%
+some significant fraction of
+a Coulomb, and it'll explode.
+
+00:15:57.250 --> 00:16:01.810 align:middle line:84%
+So in order to do this,
+you typically gold plate
+
+00:16:01.810 --> 00:16:04.770 align:middle line:84%
+these objects so that
+they're conductive.
+
+00:16:04.770 --> 00:16:05.460 align:middle line:90%
+Why gold?
+
+00:16:05.460 --> 00:16:06.930 align:middle line:90%
+Well, because it doesn't outgas.
+
+00:16:06.930 --> 00:16:09.210 align:middle line:84%
+This whole thing has
+to be done in vacuum.
+
+00:16:09.210 --> 00:16:12.270 align:middle line:84%
+OK, so that's what we have
+in the vertical situation.
+
+00:16:12.270 --> 00:16:17.910 align:middle line:84%
+Now imagine that we have
+a highly inclined beam,
+
+00:16:17.910 --> 00:16:19.350 align:middle line:90%
+surface element.
+
+00:16:19.350 --> 00:16:24.420 align:middle line:84%
+Well, now many more
+of the electrons
+
+00:16:24.420 --> 00:16:29.390 align:middle line:84%
+are going to escape because
+they're generated closer
+
+00:16:29.390 --> 00:16:30.390 align:middle line:90%
+to the surface.
+
+00:16:30.390 --> 00:16:33.260 align:middle line:84%
+So that means the currently
+we measure will be higher
+
+00:16:33.260 --> 00:16:37.100 align:middle line:84%
+when we're dealing with a
+surface that's inclined.
+
+00:16:37.100 --> 00:16:39.560 align:middle line:90%
+And so that's it.
+
+00:16:39.560 --> 00:16:43.040 align:middle line:84%
+That's the mechanism for
+turning surface orientation
+
+00:16:43.040 --> 00:16:44.120 align:middle line:90%
+into brightness.
+
+00:16:44.120 --> 00:16:46.550 align:middle line:90%
+And our job is to invert that.
+
+00:16:46.550 --> 00:16:50.130 align:middle line:90%
+
+
+00:16:50.130 --> 00:16:52.610 align:middle line:84%
+So one way we can
+understand this
+
+00:16:52.610 --> 00:16:59.330 align:middle line:84%
+is to plot the
+reflectance map, which
+
+00:16:59.330 --> 00:17:02.540 align:middle line:84%
+we've already done for
+Lambertian surfaces
+
+00:17:02.540 --> 00:17:04.414 align:middle line:90%
+and Hapke surfaces.
+
+00:17:04.414 --> 00:17:07.000 align:middle line:90%
+
+
+00:17:07.000 --> 00:17:12.280 align:middle line:84%
+Brightness versus
+orientation-- so in this case,
+
+00:17:12.280 --> 00:17:16.750 align:middle line:84%
+coming straight down means that
+we get a relatively dark image
+
+00:17:16.750 --> 00:17:19.000 align:middle line:84%
+because a lot of the
+secondary electrons
+
+00:17:19.000 --> 00:17:23.410 align:middle line:84%
+are just never going to
+make it out of the surface.
+
+00:17:23.410 --> 00:17:27.339 align:middle line:84%
+Then as we go to higher
+surface inclination,
+
+00:17:27.339 --> 00:17:31.030 align:middle line:84%
+it gets brighter because more of
+the secondary electrons escape.
+
+00:17:31.030 --> 00:17:36.730 align:middle line:84%
+And in typical arrangements,
+the thing is axially symmetric.
+
+00:17:36.730 --> 00:17:39.310 align:middle line:84%
+So whether these
+electrons come out
+
+00:17:39.310 --> 00:17:40.960 align:middle line:84%
+in this direction
+or that direction,
+
+00:17:40.960 --> 00:17:43.880 align:middle line:84%
+if they get out of the surface,
+they're going to be counted.
+
+00:17:43.880 --> 00:17:46.900 align:middle line:84%
+And so that means that this
+is going to be symmetric.
+
+00:17:46.900 --> 00:17:50.560 align:middle line:84%
+And so if we plot
+the isophotes, we're
+
+00:17:50.560 --> 00:17:52.600 align:middle line:84%
+going to get
+something like that.
+
+00:17:52.600 --> 00:17:55.140 align:middle line:90%
+
+
+00:17:55.140 --> 00:17:58.190 align:middle line:90%
+Put numbers on it.
+
+00:17:58.190 --> 00:18:03.870 align:middle line:84%
+Where it gets bigger,
+the further out we get,
+
+00:18:03.870 --> 00:18:07.500 align:middle line:90%
+the more inclined the surfaces.
+
+00:18:07.500 --> 00:18:10.980 align:middle line:90%
+And yes, you can modify this.
+
+00:18:10.980 --> 00:18:13.890 align:middle line:84%
+You can remove some
+of the collectors
+
+00:18:13.890 --> 00:18:16.860 align:middle line:84%
+or wire this collector to
+a different sensor and so
+
+00:18:16.860 --> 00:18:19.110 align:middle line:90%
+on and make this asymmetrical.
+
+00:18:19.110 --> 00:18:21.900 align:middle line:84%
+But the standard way
+of using it is just
+
+00:18:21.900 --> 00:18:25.730 align:middle line:84%
+to measure the total
+secondary electron current.
+
+00:18:25.730 --> 00:18:30.130 align:middle line:84%
+And that gives us that
+type of reflectance map.
+
+00:18:30.130 --> 00:18:33.150 align:middle line:84%
+OK, so now if I
+measure the brightness
+
+00:18:33.150 --> 00:18:35.850 align:middle line:84%
+at a particular
+point in the image,
+
+00:18:35.850 --> 00:18:38.710 align:middle line:90%
+I get the slope of the surface.
+
+00:18:38.710 --> 00:18:40.600 align:middle line:84%
+So I can directly
+translate that.
+
+00:18:40.600 --> 00:18:44.380 align:middle line:84%
+If it's 0.7, then the slope
+is whatever that distance
+
+00:18:44.380 --> 00:18:47.170 align:middle line:90%
+from the origin is.
+
+00:18:47.170 --> 00:18:50.935 align:middle line:90%
+But I don't get the gradient.
+
+00:18:50.935 --> 00:18:56.220 align:middle line:90%
+
+
+00:18:56.220 --> 00:18:58.920 align:middle line:84%
+Right, what I'd like to know is
+what's the surface orientation.
+
+00:18:58.920 --> 00:19:02.040 align:middle line:84%
+And as usual, we got
+two unknowns, p and q.
+
+00:19:02.040 --> 00:19:03.270 align:middle line:90%
+We only have one constraint.
+
+00:19:03.270 --> 00:19:04.560 align:middle line:90%
+We measure the brightness.
+
+00:19:04.560 --> 00:19:07.890 align:middle line:84%
+And so yes, we've reduced
+the number of possibilities,
+
+00:19:07.890 --> 00:19:10.590 align:middle line:84%
+but we still have
+a one dimensional,
+
+00:19:10.590 --> 00:19:14.490 align:middle line:90%
+infinite set of possibilities.
+
+00:19:14.490 --> 00:19:21.740 align:middle line:84%
+So the slope typically
+is thought of as a scalar
+
+00:19:21.740 --> 00:19:24.710 align:middle line:90%
+whereas this is a vector.
+
+00:19:24.710 --> 00:19:30.530 align:middle line:84%
+So it's a little bit like
+speed versus velocity.
+
+00:19:30.530 --> 00:19:33.120 align:middle line:84%
+I mean, not everyone agrees
+on those definitions.
+
+00:19:33.120 --> 00:19:38.370 align:middle line:84%
+But to me, speed is a scalar
+quantity going 50 miles an hour
+
+00:19:38.370 --> 00:19:41.720 align:middle line:84%
+whereas velocity is
+a directed vector.
+
+00:19:41.720 --> 00:19:43.640 align:middle line:90%
+So OK.
+
+00:19:43.640 --> 00:19:47.030 align:middle line:90%
+So what to do?
+
+00:19:47.030 --> 00:19:50.240 align:middle line:84%
+Well, it's just another
+example of this shape
+
+00:19:50.240 --> 00:19:51.470 align:middle line:90%
+from shading problem.
+
+00:19:51.470 --> 00:19:53.600 align:middle line:84%
+We're going to have
+some distribution
+
+00:19:53.600 --> 00:19:55.340 align:middle line:90%
+of some pattern of brightness.
+
+00:19:55.340 --> 00:19:59.760 align:middle line:84%
+And our job is to estimate
+what the surface shape is,
+
+00:19:59.760 --> 00:20:04.940 align:middle line:84%
+and we have a reflectance
+map to help us with that
+
+00:20:04.940 --> 00:20:08.360 align:middle line:84%
+because it allows us to look up
+for any particular brightness
+
+00:20:08.360 --> 00:20:12.080 align:middle line:84%
+we measure what the slope is,
+unfortunately not the gradient.
+
+00:20:12.080 --> 00:20:17.600 align:middle line:84%
+If it was the gradient, then
+we would be in better shape.
+
+00:20:17.600 --> 00:20:22.820 align:middle line:84%
+And we're going to do this
+for various special cases
+
+00:20:22.820 --> 00:20:26.690 align:middle line:84%
+and then for the general
+case, where we can use
+
+00:20:26.690 --> 00:20:28.560 align:middle line:90%
+any reflectance map we like.
+
+00:20:28.560 --> 00:20:32.330 align:middle line:84%
+And that's important because
+we don't want this to only work
+
+00:20:32.330 --> 00:20:37.380 align:middle line:84%
+for say, Lambertian, surfaces or
+the lunar surface or whatever.
+
+00:20:37.380 --> 00:20:40.730 align:middle line:90%
+So OK.
+
+00:20:40.730 --> 00:20:45.800 align:middle line:84%
+So when you get
+a chance, look up
+
+00:20:45.800 --> 00:20:48.290 align:middle line:84%
+scanning electron
+microscope images
+
+00:20:48.290 --> 00:20:53.660 align:middle line:84%
+and just Marvel at the wonderful
+world that exists there
+
+00:20:53.660 --> 00:20:57.560 align:middle line:84%
+and how we're able to
+understand it so well.
+
+00:20:57.560 --> 00:21:02.870 align:middle line:84%
+And, you know,
+puzzles like why is it
+
+00:21:02.870 --> 00:21:04.820 align:middle line:84%
+that if you reverse
+the contrast,
+
+00:21:04.820 --> 00:21:07.370 align:middle line:84%
+it's not easier to
+interpret the image, which
+
+00:21:07.370 --> 00:21:08.600 align:middle line:90%
+is what you'd expect.
+
+00:21:08.600 --> 00:21:10.910 align:middle line:84%
+You'd expect that
+a surface that's
+
+00:21:10.910 --> 00:21:14.240 align:middle line:84%
+brightest where it's facing you
+would be easier to understand
+
+00:21:14.240 --> 00:21:18.110 align:middle line:90%
+that than one that's darkest.
+
+00:21:18.110 --> 00:21:23.710 align:middle line:84%
+OK, so in preparation
+for this, I
+
+00:21:23.710 --> 00:21:31.290 align:middle line:84%
+want to talk a little bit about
+how to go from a needle diagram
+
+00:21:31.290 --> 00:21:31.965 align:middle line:90%
+to shape.
+
+00:21:31.965 --> 00:21:34.910 align:middle line:90%
+
+
+00:21:34.910 --> 00:21:38.480 align:middle line:84%
+Now where are we
+going with this is
+
+00:21:38.480 --> 00:21:42.680 align:middle line:84%
+we're going directly to
+a method that takes us
+
+00:21:42.680 --> 00:21:45.380 align:middle line:90%
+from a single image to a shape.
+
+00:21:45.380 --> 00:21:47.780 align:middle line:84%
+But meantime, we
+have some tools,
+
+00:21:47.780 --> 00:21:51.330 align:middle line:84%
+and I want to
+exploit those tools.
+
+00:21:51.330 --> 00:21:54.620 align:middle line:84%
+So for example, what's
+a needle diagram?
+
+00:21:54.620 --> 00:22:06.120 align:middle line:84%
+Well, it's just surface
+orientation at every pixel.
+
+00:22:06.120 --> 00:22:07.440 align:middle line:90%
+And what are the needles?
+
+00:22:07.440 --> 00:22:10.110 align:middle line:84%
+Well, you can think of
+each facet of the surface
+
+00:22:10.110 --> 00:22:12.630 align:middle line:84%
+as having a normal
+that's sticking out.
+
+00:22:12.630 --> 00:22:14.590 align:middle line:84%
+And you're looking
+down at that normal.
+
+00:22:14.590 --> 00:22:15.900 align:middle line:90%
+That's the needle.
+
+00:22:15.900 --> 00:22:20.700 align:middle line:84%
+And the view of it,
+you may remember
+
+00:22:20.700 --> 00:22:24.960 align:middle line:84%
+from the very first
+class, if you're
+
+00:22:24.960 --> 00:22:27.910 align:middle line:84%
+looking straight down
+perpendicular to the surface,
+
+00:22:27.910 --> 00:22:30.350 align:middle line:84%
+then that needle
+is just a point.
+
+00:22:30.350 --> 00:22:34.030 align:middle line:84%
+And if it's not, then it'll
+be pointing in a direction.
+
+00:22:34.030 --> 00:22:36.810 align:middle line:84%
+that tells you what the
+surface gradient direction is.
+
+00:22:36.810 --> 00:22:40.020 align:middle line:84%
+And the length of it will tell
+you how steep the surface is.
+
+00:22:40.020 --> 00:22:42.180 align:middle line:90%
+So where do we get these?
+
+00:22:42.180 --> 00:22:44.590 align:middle line:84%
+Well, we're not going
+to get them from there.
+
+00:22:44.590 --> 00:22:46.510 align:middle line:90%
+So there's more work to be done.
+
+00:22:46.510 --> 00:22:50.880 align:middle line:84%
+But for example, we get this
+from photometric stereo.
+
+00:22:50.880 --> 00:22:53.370 align:middle line:84%
+So in photometric
+stereo, we're not
+
+00:22:53.370 --> 00:22:55.635 align:middle line:84%
+computing z as a
+function of x and y.
+
+00:22:55.635 --> 00:22:59.430 align:middle line:90%
+
+
+00:22:59.430 --> 00:23:09.220 align:middle line:84%
+What we're getting instead is p
+and q as a function of x and y,
+
+00:23:09.220 --> 00:23:16.280 align:middle line:84%
+of course remembering that
+p is dzdx and q is dzdy.
+
+00:23:16.280 --> 00:23:22.600 align:middle line:84%
+Well, it's our estimate
+based on our image brightness
+
+00:23:22.600 --> 00:23:23.710 align:middle line:90%
+measurements.
+
+00:23:23.710 --> 00:23:26.900 align:middle line:90%
+
+
+00:23:26.900 --> 00:23:32.500 align:middle line:84%
+OK, so that seems actually
+like a very simple problem.
+
+00:23:32.500 --> 00:23:33.000 align:middle line:90%
+Why?
+
+00:23:33.000 --> 00:23:37.200 align:middle line:84%
+Well, in the discrete
+case, we have
+
+00:23:37.200 --> 00:23:39.750 align:middle line:84%
+a number of unknowns equal
+to the number of pixels.
+
+00:23:39.750 --> 00:23:43.470 align:middle line:84%
+We're trying to recover z
+at every pixel, let's say.
+
+00:23:43.470 --> 00:23:46.620 align:middle line:84%
+So there are
+millions of unknowns.
+
+00:23:46.620 --> 00:23:53.370 align:middle line:84%
+But at every pixel, we also
+have two pieces of information--
+
+00:23:53.370 --> 00:23:54.600 align:middle line:90%
+p and q.
+
+00:23:54.600 --> 00:23:57.900 align:middle line:84%
+So if we have a
+million pixel image,
+
+00:23:57.900 --> 00:24:01.170 align:middle line:84%
+we have 2 million
+pieces of information.
+
+00:24:01.170 --> 00:24:02.940 align:middle line:90%
+So it's overdetermined.
+
+00:24:02.940 --> 00:24:06.510 align:middle line:84%
+We actually have more
+information than we need.
+
+00:24:06.510 --> 00:24:09.840 align:middle line:84%
+And as we saw,
+that's always handy
+
+00:24:09.840 --> 00:24:12.600 align:middle line:84%
+because that means
+that we would be
+
+00:24:12.600 --> 00:24:17.280 align:middle line:84%
+able to reduce noise and get a
+better result than if it wasn't
+
+00:24:17.280 --> 00:24:18.060 align:middle line:90%
+overdetermined.
+
+00:24:18.060 --> 00:24:20.640 align:middle line:84%
+So in fact, we have
+twice as many constraints
+
+00:24:20.640 --> 00:24:22.710 align:middle line:90%
+as there are known.
+
+00:24:22.710 --> 00:24:24.280 align:middle line:90%
+OK, so what can we do?
+
+00:24:24.280 --> 00:24:29.580 align:middle line:84%
+Well, one thing we can do
+is suppose we start here
+
+00:24:29.580 --> 00:24:38.370 align:middle line:84%
+and just integrate out p,
+which is dz dx along this axis.
+
+00:24:38.370 --> 00:24:40.400 align:middle line:84%
+And what we'll get is
+the change in height.
+
+00:24:40.400 --> 00:24:44.360 align:middle line:90%
+So z of x is z of, let's say, 0.
+
+00:24:44.360 --> 00:24:52.310 align:middle line:84%
+Suppose we start at the
+origin plus from 0 to x.
+
+00:24:52.310 --> 00:24:54.990 align:middle line:90%
+
+
+00:24:54.990 --> 00:24:57.930 align:middle line:84%
+Right, because dz dx
+is the derivative.
+
+00:24:57.930 --> 00:25:00.720 align:middle line:84%
+You integrate the
+derivative here.
+
+00:25:00.720 --> 00:25:02.070 align:middle line:90%
+You know all that.
+
+00:25:02.070 --> 00:25:05.670 align:middle line:84%
+So OK, so I can get the height
+anywhere along the x-axis.
+
+00:25:05.670 --> 00:25:07.860 align:middle line:84%
+And similarly, I
+can get the height
+
+00:25:07.860 --> 00:25:14.000 align:middle line:84%
+anywhere along the
+y-axis by integrating
+
+00:25:14.000 --> 00:25:16.730 align:middle line:90%
+the other thing I know.
+
+00:25:16.730 --> 00:25:20.960 align:middle line:84%
+So then from there,
+I can combine them,
+
+00:25:20.960 --> 00:25:23.180 align:middle line:84%
+and I can go partway
+up on the y-axis
+
+00:25:23.180 --> 00:25:24.810 align:middle line:90%
+and across on the x-axis.
+
+00:25:24.810 --> 00:25:26.680 align:middle line:84%
+So I can get partway
+on the x-- so I
+
+00:25:26.680 --> 00:25:30.440 align:middle line:84%
+can fill in the whole area
+in various ways like this.
+
+00:25:30.440 --> 00:25:33.750 align:middle line:84%
+And actually, I
+could take a curve.
+
+00:25:33.750 --> 00:25:35.520 align:middle line:90%
+So let's take that curve.
+
+00:25:35.520 --> 00:25:37.880 align:middle line:84%
+And so along that curve,
+what we're looking at
+
+00:25:37.880 --> 00:25:42.640 align:middle line:90%
+is a combination.
+
+00:25:42.640 --> 00:25:51.170 align:middle line:90%
+
+
+00:25:51.170 --> 00:25:53.720 align:middle line:90%
+Right, so what is this?
+
+00:25:53.720 --> 00:25:57.340 align:middle line:84%
+Well, that's just the dot
+product of the gradient pq dot
+
+00:25:57.340 --> 00:25:59.750 align:middle line:90%
+dx dy.
+
+00:25:59.750 --> 00:26:03.110 align:middle line:84%
+So that just tells me
+the change in height.
+
+00:26:03.110 --> 00:26:08.090 align:middle line:84%
+So this is actually
+delta z, If you like.
+
+00:26:08.090 --> 00:26:09.770 align:middle line:84%
+That's a change in
+height if I take
+
+00:26:09.770 --> 00:26:12.320 align:middle line:84%
+a small step in the x-direction
+and then a small step
+
+00:26:12.320 --> 00:26:15.080 align:middle line:90%
+in the y-direction.
+
+00:26:15.080 --> 00:26:17.330 align:middle line:90%
+Pretty obvious.
+
+00:26:17.330 --> 00:26:19.760 align:middle line:84%
+And so I can do that
+for all these points.
+
+00:26:19.760 --> 00:26:23.610 align:middle line:84%
+I just pick contours
+and integrate up.
+
+00:26:23.610 --> 00:26:29.280 align:middle line:84%
+Well, that's OK, but
+what if somebody else
+
+00:26:29.280 --> 00:26:31.890 align:middle line:84%
+comes along and says, oh,
+I don't like the contour
+
+00:26:31.890 --> 00:26:32.970 align:middle line:90%
+you chose?
+
+00:26:32.970 --> 00:26:34.380 align:middle line:90%
+I'm going to go this way.
+
+00:26:34.380 --> 00:26:37.200 align:middle line:90%
+
+
+00:26:37.200 --> 00:26:41.460 align:middle line:84%
+And what you'd hope, of course,
+is they get the same answer.
+
+00:26:41.460 --> 00:26:46.020 align:middle line:84%
+But there's no guarantee of
+that because these p and q's are
+
+00:26:46.020 --> 00:26:47.430 align:middle line:90%
+determined experimentally.
+
+00:26:47.430 --> 00:26:49.420 align:middle line:84%
+They're subject to
+measurement noise.
+
+00:26:49.420 --> 00:26:50.650 align:middle line:90%
+So they're not perfect.
+
+00:26:50.650 --> 00:26:53.430 align:middle line:84%
+They're not actually
+the derivatives
+
+00:26:53.430 --> 00:26:57.300 align:middle line:84%
+of z with respect to x and the
+derivative of z with respect
+
+00:26:57.300 --> 00:26:57.900 align:middle line:90%
+to y.
+
+00:26:57.900 --> 00:27:00.660 align:middle line:84%
+They're our estimates
+which include some noise.
+
+00:27:00.660 --> 00:27:07.660 align:middle line:84%
+So OK, well, what we'd hope is
+that they come out the same.
+
+00:27:07.660 --> 00:27:10.380 align:middle line:84%
+And what that means is that
+actually, what we're hoping
+
+00:27:10.380 --> 00:27:15.740 align:middle line:84%
+is that if you go
+around the loop,
+
+00:27:15.740 --> 00:27:21.540 align:middle line:84%
+if we go this way, da da da, up
+there, and then we come back,
+
+00:27:21.540 --> 00:27:22.845 align:middle line:90%
+what should this equal?
+
+00:27:22.845 --> 00:27:25.950 align:middle line:90%
+
+
+00:27:25.950 --> 00:27:26.603 align:middle line:90%
+STUDENT: Zero.
+
+00:27:26.603 --> 00:27:28.020 align:middle line:84%
+PROFESSOR: So that
+should be zero.
+
+00:27:28.020 --> 00:27:29.040 align:middle line:90%
+Yes, thank you.
+
+00:27:29.040 --> 00:27:32.040 align:middle line:84%
+And every jogger knows
+that that's not true.
+
+00:27:32.040 --> 00:27:37.530 align:middle line:84%
+If you jog in a loop, you seem
+to be going uphill all the way.
+
+00:27:37.530 --> 00:27:39.660 align:middle line:84%
+OK, I guess we don't
+have many joggers here.
+
+00:27:39.660 --> 00:27:42.450 align:middle line:90%
+So-- oh, it's like--
+
+00:27:42.450 --> 00:27:43.440 align:middle line:90%
+well, OK.
+
+00:27:43.440 --> 00:27:47.560 align:middle line:90%
+So that should be true.
+
+00:27:47.560 --> 00:27:50.550 align:middle line:84%
+So there's no
+guarantee that when
+
+00:27:50.550 --> 00:27:53.520 align:middle line:84%
+we measure p and
+q experimentally,
+
+00:27:53.520 --> 00:27:56.470 align:middle line:84%
+we estimate them, that
+this is going to be true.
+
+00:27:56.470 --> 00:27:59.510 align:middle line:90%
+So what do we do with that?
+
+00:27:59.510 --> 00:28:01.330 align:middle line:84%
+Well, one thing
+we can think about
+
+00:28:01.330 --> 00:28:06.760 align:middle line:84%
+is turning this into some
+sort of condition on p and q.
+
+00:28:06.760 --> 00:28:09.820 align:middle line:84%
+That is, p and q have to
+satisfy some constraint for this
+
+00:28:09.820 --> 00:28:10.630 align:middle line:90%
+to be true.
+
+00:28:10.630 --> 00:28:14.920 align:middle line:84%
+And this has to be true for
+any loop, not just that one.
+
+00:28:14.920 --> 00:28:19.550 align:middle line:84%
+And I can decompose a large
+loop like that into small loops.
+
+00:28:19.550 --> 00:28:26.760 align:middle line:84%
+So suppose it's
+true for that loop.
+
+00:28:26.760 --> 00:28:28.950 align:middle line:84%
+Well, then I can
+put another loop
+
+00:28:28.950 --> 00:28:34.670 align:middle line:90%
+next to it and another loop.
+
+00:28:34.670 --> 00:28:44.060 align:middle line:90%
+
+
+00:28:44.060 --> 00:28:47.420 align:middle line:84%
+And now rather than go
+around these four loops,
+
+00:28:47.420 --> 00:28:52.220 align:middle line:84%
+I can eliminate the inner parts,
+and they cancel each other.
+
+00:28:52.220 --> 00:28:54.050 align:middle line:84%
+See, if I am going
+from here to there
+
+00:28:54.050 --> 00:28:55.760 align:middle line:84%
+and then I'm going
+from there to here,
+
+00:28:55.760 --> 00:28:57.110 align:middle line:90%
+I'm back at the same place.
+
+00:28:57.110 --> 00:29:05.150 align:middle line:84%
+So this is a crude
+way of proving
+
+00:29:05.150 --> 00:29:10.970 align:middle line:84%
+that if it's true for a small
+loop, for any small loop,
+
+00:29:10.970 --> 00:29:14.330 align:middle line:84%
+I can decompose any large
+loop into lots of small loops.
+
+00:29:14.330 --> 00:29:18.090 align:middle line:84%
+And then it's going to be true
+for the large loop as well.
+
+00:29:18.090 --> 00:29:22.170 align:middle line:90%
+So OK, so let's see what--
+
+00:29:22.170 --> 00:29:29.050 align:middle line:90%
+
+
+00:29:29.050 --> 00:29:42.730 align:middle line:84%
+so let's have a small
+group of size delta
+
+00:29:42.730 --> 00:29:46.100 align:middle line:84%
+x in this direction and
+delta y in that direction.
+
+00:29:46.100 --> 00:29:49.980 align:middle line:84%
+And let's suppose that
+this is the point xy.
+
+00:29:49.980 --> 00:29:52.170 align:middle line:84%
+And let's see how
+the height changes
+
+00:29:52.170 --> 00:29:55.860 align:middle line:90%
+as we go around this loop.
+
+00:29:55.860 --> 00:29:58.060 align:middle line:90%
+Start down here, say.
+
+00:29:58.060 --> 00:30:01.380 align:middle line:84%
+Well, then we need to
+know what the slope is
+
+00:30:01.380 --> 00:30:03.700 align:middle line:90%
+in the x-direction.
+
+00:30:03.700 --> 00:30:05.550 align:middle line:90%
+So that's p.
+
+00:30:05.550 --> 00:30:09.570 align:middle line:84%
+And let's take the slope at the
+center of this stretch, which
+
+00:30:09.570 --> 00:30:16.040 align:middle line:84%
+is going to be p of x and
+y minus delta y over 2.
+
+00:30:16.040 --> 00:30:21.150 align:middle line:84%
+And that's the slope, and we're
+going delta x with that slope.
+
+00:30:21.150 --> 00:30:23.840 align:middle line:84%
+So we make this
+loop small enough
+
+00:30:23.840 --> 00:30:26.720 align:middle line:84%
+so that we can use this
+linear approximation,
+
+00:30:26.720 --> 00:30:31.340 align:middle line:84%
+that the slope is pretty much
+constant over that stretch.
+
+00:30:31.340 --> 00:30:32.810 align:middle line:90%
+Then we go up.
+
+00:30:32.810 --> 00:30:34.880 align:middle line:84%
+OK, so that's going to
+be-- we need the slope
+
+00:30:34.880 --> 00:30:36.800 align:middle line:90%
+in the y-direction, which is q.
+
+00:30:36.800 --> 00:30:39.470 align:middle line:84%
+And we'll take the slope
+and estimate it based
+
+00:30:39.470 --> 00:30:41.670 align:middle line:90%
+on the center of this line.
+
+00:30:41.670 --> 00:30:48.560 align:middle line:84%
+So that's at x plus delta
+x over 2 and delta y.
+
+00:30:48.560 --> 00:30:50.351 align:middle line:90%
+Sorry.
+
+00:30:50.351 --> 00:30:53.030 align:middle line:84%
+And and then we
+go across the top,
+
+00:30:53.030 --> 00:30:58.700 align:middle line:90%
+minus p xy plus delta y over 2.
+
+00:30:58.700 --> 00:31:00.290 align:middle line:90%
+Oh, this is times delta y.
+
+00:31:00.290 --> 00:31:02.930 align:middle line:90%
+
+
+00:31:02.930 --> 00:31:04.490 align:middle line:90%
+And then we go down.
+
+00:31:04.490 --> 00:31:06.250 align:middle line:90%
+So this is minus q.
+
+00:31:06.250 --> 00:31:12.166 align:middle line:90%
+
+
+00:31:12.166 --> 00:31:13.800 align:middle line:90%
+And that should be 0.
+
+00:31:13.800 --> 00:31:16.710 align:middle line:84%
+We should be back
+at ground zero.
+
+00:31:16.710 --> 00:31:19.700 align:middle line:90%
+
+
+00:31:19.700 --> 00:31:26.150 align:middle line:84%
+So what we get here is if
+we do the Taylor series
+
+00:31:26.150 --> 00:31:28.850 align:middle line:90%
+expansion of that, we get--
+
+00:31:28.850 --> 00:31:38.500 align:middle line:90%
+
+
+00:31:38.500 --> 00:31:46.970 align:middle line:84%
+and down here, we get p of
+x comma y plus higher order
+
+00:31:46.970 --> 00:31:47.870 align:middle line:90%
+terms.
+
+00:31:47.870 --> 00:31:49.500 align:middle line:90%
+And then we expand this.
+
+00:31:49.500 --> 00:31:54.485 align:middle line:84%
+We get q of x comma y
+plus delta x over 2qx--
+
+00:31:54.485 --> 00:32:04.900 align:middle line:90%
+
+
+00:32:04.900 --> 00:32:06.355 align:middle line:90%
+let's see-- plus.
+
+00:32:06.355 --> 00:32:12.980 align:middle line:90%
+
+
+00:32:12.980 --> 00:32:18.230 align:middle line:84%
+OK, and of course,
+these terms cancel.
+
+00:32:18.230 --> 00:32:28.950 align:middle line:84%
+So we end up with py delta x
+delta y minus qx delta x delta
+
+00:32:28.950 --> 00:32:30.210 align:middle line:90%
+y is 0.
+
+00:32:30.210 --> 00:32:32.850 align:middle line:84%
+Or in other words,
+these two are the same
+
+00:32:32.850 --> 00:32:40.460 align:middle line:84%
+and cancel out the the
+sides of this little box.
+
+00:32:40.460 --> 00:32:42.320 align:middle line:90%
+And so we get pi is qx.
+
+00:32:42.320 --> 00:32:44.870 align:middle line:90%
+
+
+00:32:44.870 --> 00:32:53.300 align:middle line:84%
+So if this is true
+of very small areas,
+
+00:32:53.300 --> 00:32:56.490 align:middle line:84%
+then that condition
+has to be true.
+
+00:32:56.490 --> 00:33:02.570 align:middle line:84%
+And that makes sense
+because p was supposed
+
+00:33:02.570 --> 00:33:08.675 align:middle line:84%
+to be our measurement
+of dz dx and q
+
+00:33:08.675 --> 00:33:14.360 align:middle line:84%
+was supposed to be our
+measurement of dz dy.
+
+00:33:14.360 --> 00:33:21.150 align:middle line:84%
+And so that's z sub x
+y, and that's z sub y x.
+
+00:33:21.150 --> 00:33:24.830 align:middle line:90%
+
+
+00:33:24.830 --> 00:33:28.550 align:middle line:84%
+Now it's slightly confusing
+because that's obviously true
+
+00:33:28.550 --> 00:33:32.270 align:middle line:84%
+of the original surface as
+long as it's smooth enough
+
+00:33:32.270 --> 00:33:35.060 align:middle line:84%
+that the next partial
+derivatives don't
+
+00:33:35.060 --> 00:33:37.070 align:middle line:90%
+depend on the order.
+
+00:33:37.070 --> 00:33:42.230 align:middle line:84%
+OK, so if p and q really were
+the derivatives of the surface
+
+00:33:42.230 --> 00:33:45.470 align:middle line:84%
+z of xy, then this
+would be true.
+
+00:33:45.470 --> 00:33:49.080 align:middle line:84%
+But we're measuring them
+from experimental data.
+
+00:33:49.080 --> 00:33:54.050 align:middle line:84%
+So this typically won't be true,
+and if we take this integral,
+
+00:33:54.050 --> 00:33:56.300 align:middle line:84%
+we will get different
+results depending
+
+00:33:56.300 --> 00:33:58.410 align:middle line:90%
+on different directions.
+
+00:33:58.410 --> 00:34:04.340 align:middle line:84%
+And so this is like
+overdetermined linear
+
+00:34:04.340 --> 00:34:05.030 align:middle line:90%
+equations.
+
+00:34:05.030 --> 00:34:07.160 align:middle line:90%
+There is no solution.
+
+00:34:07.160 --> 00:34:12.090 align:middle line:84%
+All we can do is find some
+least squares approximation.
+
+00:34:12.090 --> 00:34:18.290 align:middle line:84%
+So same here-- there is no
+surface z of x,y that will give
+
+00:34:18.290 --> 00:34:23.630 align:middle line:84%
+us exactly the p and q that
+we measured from photometric
+
+00:34:23.630 --> 00:34:27.909 align:middle line:84%
+stereo or some
+other visual method.
+
+00:34:27.909 --> 00:34:33.760 align:middle line:84%
+OK, now actually,
+we can get there
+
+00:34:33.760 --> 00:34:36.880 align:middle line:84%
+a more elegant way, which
+is handy because we'll
+
+00:34:36.880 --> 00:34:38.570 align:middle line:90%
+use this again later.
+
+00:34:38.570 --> 00:34:44.260 align:middle line:84%
+So like many important theorems,
+this one has many names.
+
+00:34:44.260 --> 00:34:46.750 align:middle line:84%
+I guess it's
+attributed to Gauss,
+
+00:34:46.750 --> 00:34:51.040 align:middle line:84%
+and it's a special case of
+more general theorems used
+
+00:34:51.040 --> 00:34:52.520 align:middle line:90%
+in fluid dynamics.
+
+00:34:52.520 --> 00:34:55.989 align:middle line:84%
+But what it does is it
+relates contour integral
+
+00:34:55.989 --> 00:35:14.760 align:middle line:90%
+to an area integral where--
+
+00:35:14.760 --> 00:35:18.200 align:middle line:90%
+let's draw some sort of shape.
+
+00:35:18.200 --> 00:35:24.410 align:middle line:84%
+So l is this contour
+and D is that area.
+
+00:35:24.410 --> 00:35:27.510 align:middle line:90%
+So why do we care?
+
+00:35:27.510 --> 00:35:29.180 align:middle line:84%
+Well, in machine
+vision, often we
+
+00:35:29.180 --> 00:35:33.560 align:middle line:84%
+have computations that
+take us over all pixels.
+
+00:35:33.560 --> 00:35:35.950 align:middle line:90%
+And there are a lot of pixels.
+
+00:35:35.950 --> 00:35:38.740 align:middle line:84%
+Any time you can
+reduce that computation
+
+00:35:38.740 --> 00:35:43.070 align:middle line:84%
+to a computation about the
+boundary of a region alone,
+
+00:35:43.070 --> 00:35:44.290 align:middle line:90%
+you've got a huge win.
+
+00:35:44.290 --> 00:35:47.080 align:middle line:84%
+You're down from
+millions of calculations
+
+00:35:47.080 --> 00:35:49.160 align:middle line:90%
+to thousands of calculations.
+
+00:35:49.160 --> 00:35:51.250 align:middle line:84%
+So there are several
+places in machine vision
+
+00:35:51.250 --> 00:35:58.350 align:middle line:84%
+where we use a trick like
+this to turn an integral
+
+00:35:58.350 --> 00:36:01.830 align:middle line:84%
+over an area into an
+integral over just
+
+00:36:01.830 --> 00:36:04.950 align:middle line:90%
+a curve with a huge benefit.
+
+00:36:04.950 --> 00:36:07.570 align:middle line:84%
+Of course, it's a very
+specialized thing.
+
+00:36:07.570 --> 00:36:11.100 align:middle line:84%
+There are only that many things
+that have the special property,
+
+00:36:11.100 --> 00:36:14.090 align:middle line:84%
+namely things that can
+be written in this form.
+
+00:36:14.090 --> 00:36:16.280 align:middle line:84%
+But you know,
+suppose, for example,
+
+00:36:16.280 --> 00:36:18.980 align:middle line:84%
+you want to compute
+the area of a blob.
+
+00:36:18.980 --> 00:36:20.450 align:middle line:90%
+Well, you can count the pixels.
+
+00:36:20.450 --> 00:36:22.160 align:middle line:84%
+You can just go
+row by row by row,
+
+00:36:22.160 --> 00:36:24.840 align:middle line:84%
+see, OK, this pixel's in
+the blob, that one's not,
+
+00:36:24.840 --> 00:36:25.740 align:middle line:90%
+and so on.
+
+00:36:25.740 --> 00:36:28.550 align:middle line:84%
+Or you can just
+trace the outline.
+
+00:36:28.550 --> 00:36:30.290 align:middle line:84%
+Turns out you can
+compute the area
+
+00:36:30.290 --> 00:36:33.550 align:middle line:90%
+just by tracing the outline.
+
+00:36:33.550 --> 00:36:35.830 align:middle line:84%
+In fact, there used to be a
+wonderful instrument which
+
+00:36:35.830 --> 00:36:39.190 align:middle line:84%
+is fiendishly difficult
+to understand.
+
+00:36:39.190 --> 00:36:46.270 align:middle line:84%
+But it allowed people to compute
+integrals in an analog fashion.
+
+00:36:46.270 --> 00:36:47.590 align:middle line:90%
+You should look it up.
+
+00:36:47.590 --> 00:36:51.040 align:middle line:84%
+It's an instrument that often
+was made out of precious metals
+
+00:36:51.040 --> 00:36:55.780 align:middle line:84%
+because it was only for
+special people like surveyors.
+
+00:36:55.780 --> 00:36:59.590 align:middle line:84%
+And you would basically
+hold one part of it
+
+00:36:59.590 --> 00:37:06.270 align:middle line:84%
+and trace the outline
+and compute the area.
+
+00:37:06.270 --> 00:37:08.500 align:middle line:84%
+Once you complete the loop,
+you've computed the area.
+
+00:37:08.500 --> 00:37:10.360 align:middle line:84%
+You can read it
+off the instrument.
+
+00:37:10.360 --> 00:37:14.080 align:middle line:84%
+And that's an
+example where we're
+
+00:37:14.080 --> 00:37:19.450 align:middle line:84%
+turning an area integral, the
+integral of 1 over that area,
+
+00:37:19.450 --> 00:37:21.730 align:middle line:90%
+into a contour integral.
+
+00:37:21.730 --> 00:37:23.890 align:middle line:84%
+As you go around
+the edge, there's
+
+00:37:23.890 --> 00:37:27.470 align:middle line:84%
+a little wheel that slips on
+the paper in just the right way
+
+00:37:27.470 --> 00:37:28.600 align:middle line:90%
+and so on.
+
+00:37:28.600 --> 00:37:32.530 align:middle line:84%
+So this isn't just something
+useful in digital domain.
+
+00:37:32.530 --> 00:37:36.260 align:middle line:84%
+It's been used in the
+analog world as well.
+
+00:37:36.260 --> 00:37:38.080 align:middle line:84%
+So area is an
+example of something
+
+00:37:38.080 --> 00:37:41.320 align:middle line:84%
+where this is a useful formula
+because we can compute area
+
+00:37:41.320 --> 00:37:43.240 align:middle line:84%
+by doing something
+on the boundary
+
+00:37:43.240 --> 00:37:45.550 align:middle line:84%
+instead of doing
+something in the interior.
+
+00:37:45.550 --> 00:37:48.340 align:middle line:84%
+But it turns out that there
+are lots of other things
+
+00:37:48.340 --> 00:37:48.970 align:middle line:90%
+we want to do.
+
+00:37:48.970 --> 00:37:51.040 align:middle line:84%
+For example, in
+vision, often we want
+
+00:37:51.040 --> 00:37:52.450 align:middle line:90%
+to know where something is.
+
+00:37:52.450 --> 00:37:56.560 align:middle line:84%
+And in the simple case, it's
+a blob, and where is it?
+
+00:37:56.560 --> 00:37:59.200 align:middle line:84%
+Well, the centroid
+is a very good way
+
+00:37:59.200 --> 00:38:02.320 align:middle line:84%
+of talking about the position
+of a blob in an image.
+
+00:38:02.320 --> 00:38:04.510 align:middle line:84%
+And so how do you
+compute the centroid?
+
+00:38:04.510 --> 00:38:09.280 align:middle line:84%
+Well, again, you can go pixel
+by pixel and cumulate x times
+
+00:38:09.280 --> 00:38:11.380 align:middle line:84%
+something, throw
+it in accumulator,
+
+00:38:11.380 --> 00:38:13.300 align:middle line:84%
+and when you're
+done, you divide,
+
+00:38:13.300 --> 00:38:15.730 align:middle line:90%
+and you get the centroid.
+
+00:38:15.730 --> 00:38:19.780 align:middle line:84%
+Or you can go around the
+boundary, which is much faster.
+
+00:38:19.780 --> 00:38:24.820 align:middle line:84%
+And continuing along
+that line of reasoning,
+
+00:38:24.820 --> 00:38:27.700 align:middle line:84%
+there are things
+called moments of which
+
+00:38:27.700 --> 00:38:29.950 align:middle line:84%
+the centroid
+computation is the first
+
+00:38:29.950 --> 00:38:33.190 align:middle line:84%
+and the area computation
+is the zeroth.
+
+00:38:33.190 --> 00:38:35.410 align:middle line:84%
+But generally, you
+can compute moments
+
+00:38:35.410 --> 00:38:37.060 align:middle line:84%
+by just going
+around the boundary.
+
+00:38:37.060 --> 00:38:40.690 align:middle line:84%
+And moments are useful
+in describing shapes.
+
+00:38:40.690 --> 00:38:45.400 align:middle line:84%
+So so far, we talked about
+area and position, centroid.
+
+00:38:45.400 --> 00:38:48.280 align:middle line:84%
+But you might also want to be
+able to say something like,
+
+00:38:48.280 --> 00:38:50.800 align:middle line:90%
+oh, it's elongated.
+
+00:38:50.800 --> 00:38:54.490 align:middle line:84%
+And so these moments
+are useful for that,
+
+00:38:54.490 --> 00:38:58.700 align:middle line:84%
+and they can all be
+computed in this clever way.
+
+00:38:58.700 --> 00:39:02.110 align:middle line:90%
+So let's apply Green's theorem.
+
+00:39:02.110 --> 00:39:07.570 align:middle line:84%
+There's a 3D version of that,
+turning 3D integral, volume
+
+00:39:07.570 --> 00:39:09.970 align:middle line:84%
+integrals, into
+surface area integrals.
+
+00:39:09.970 --> 00:39:14.230 align:middle line:84%
+But since our images are 2D,
+we typically don't need that.
+
+00:39:14.230 --> 00:39:16.675 align:middle line:84%
+OK, so we apply
+this to our problem.
+
+00:39:16.675 --> 00:39:19.200 align:middle line:90%
+
+
+00:39:19.200 --> 00:39:23.030 align:middle line:84%
+So we're trying to match
+something in this formula
+
+00:39:23.030 --> 00:39:24.680 align:middle line:84%
+with what we were
+doing, and I guess
+
+00:39:24.680 --> 00:39:28.290 align:middle line:90%
+we had pdx plus qdy up here.
+
+00:39:28.290 --> 00:39:29.400 align:middle line:90%
+So let's try that.
+
+00:39:29.400 --> 00:39:40.810 align:middle line:90%
+Let's try using Green's theorem.
+
+00:39:40.810 --> 00:39:47.575 align:middle line:90%
+So m is q dq dx minus l is p.
+
+00:39:47.575 --> 00:39:52.370 align:middle line:90%
+
+
+00:39:52.370 --> 00:39:56.273 align:middle line:84%
+And we're saying that
+that is zero, right?
+
+00:39:56.273 --> 00:39:57.440 align:middle line:90%
+We're going around the loop.
+
+00:39:57.440 --> 00:40:00.810 align:middle line:90%
+
+
+00:40:00.810 --> 00:40:08.470 align:middle line:84%
+OK, and this has to be true for
+all, not just particular loop,
+
+00:40:08.470 --> 00:40:13.370 align:middle line:84%
+but any loop-- small loop,
+large loop, whatever.
+
+00:40:13.370 --> 00:40:21.070 align:middle line:84%
+And that can only be true
+if the qdx equals dpdy
+
+00:40:21.070 --> 00:40:25.930 align:middle line:84%
+because suppose that
+quantity, that interbrand,
+
+00:40:25.930 --> 00:40:28.130 align:middle line:90%
+was non-zero at some point.
+
+00:40:28.130 --> 00:40:29.890 align:middle line:84%
+All I need to do is
+construct the loop
+
+00:40:29.890 --> 00:40:34.900 align:middle line:84%
+that includes that point,
+and I'd have a contradiction.
+
+00:40:34.900 --> 00:40:38.560 align:middle line:84%
+So that again confirms
+the conclusion
+
+00:40:38.560 --> 00:40:43.150 align:middle line:84%
+we arrived at painfully here
+by making a small square
+
+00:40:43.150 --> 00:40:45.220 align:middle line:90%
+and then using Taylor series.
+
+00:40:45.220 --> 00:40:47.350 align:middle line:84%
+This is a slightly
+more elegant way
+
+00:40:47.350 --> 00:40:49.540 align:middle line:90%
+of getting to the same thing.
+
+00:40:49.540 --> 00:40:53.580 align:middle line:90%
+OK, so what to do?
+
+00:40:53.580 --> 00:40:56.690 align:middle line:84%
+p and q do not satisfy
+that constraint.
+
+00:40:56.690 --> 00:40:59.080 align:middle line:84%
+So we could try to introduce
+that as a constraint.
+
+00:40:59.080 --> 00:41:02.020 align:middle line:84%
+You could say, OK,
+find the z of x and y
+
+00:41:02.020 --> 00:41:06.550 align:middle line:84%
+that has these p's and q's
+as derivatives approximately
+
+00:41:06.550 --> 00:41:08.925 align:middle line:84%
+and also satisfy
+that constraint.
+
+00:41:08.925 --> 00:41:10.300 align:middle line:84%
+Well, we haven't
+talked about how
+
+00:41:10.300 --> 00:41:13.840 align:middle line:84%
+to solve constraint
+optimization problems.
+
+00:41:13.840 --> 00:41:15.400 align:middle line:84%
+That's a little
+harder than the least
+
+00:41:15.400 --> 00:41:17.990 align:middle line:90%
+squares we've done so far.
+
+00:41:17.990 --> 00:41:24.660 align:middle line:90%
+So let's try a different tack.
+
+00:41:24.660 --> 00:41:29.655 align:middle line:84%
+So let's basically do just
+brute force least squares.
+
+00:41:29.655 --> 00:41:33.680 align:middle line:90%
+
+
+00:41:33.680 --> 00:41:44.730 align:middle line:84%
+So we try and look for a
+surface z such that that
+
+00:41:44.730 --> 00:41:46.065 align:middle line:90%
+is the smallest possible.
+
+00:41:46.065 --> 00:41:52.450 align:middle line:90%
+
+
+00:41:52.450 --> 00:41:55.750 align:middle line:84%
+Right, so ideally, if there
+was no measurement error
+
+00:41:55.750 --> 00:41:59.200 align:middle line:84%
+and we had the correct
+surface, then there
+
+00:41:59.200 --> 00:42:02.020 align:middle line:84%
+was a z such that
+its x derivative
+
+00:42:02.020 --> 00:42:05.080 align:middle line:84%
+matched the p we computed
+from the image and its y
+
+00:42:05.080 --> 00:42:08.020 align:middle line:90%
+derivative matched the--
+
+00:42:08.020 --> 00:42:10.840 align:middle line:84%
+sorry, the p that we got
+from the image and this one
+
+00:42:10.840 --> 00:42:13.030 align:middle line:84%
+matched the q that we
+got from the image.
+
+00:42:13.030 --> 00:42:15.520 align:middle line:84%
+But because of
+measurement noise,
+
+00:42:15.520 --> 00:42:18.770 align:middle line:84%
+we expect that will
+not be possible.
+
+00:42:18.770 --> 00:42:22.650 align:middle line:84%
+So let's at least try and
+make it as small as possible.
+
+00:42:22.650 --> 00:42:28.130 align:middle line:84%
+OK, so that's the least
+squares problem in a nutshell.
+
+00:42:28.130 --> 00:42:36.030 align:middle line:90%
+And well, we solve it as usual.
+
+00:42:36.030 --> 00:42:38.985 align:middle line:84%
+We just differentiate
+with respect to z.
+
+00:42:38.985 --> 00:42:41.490 align:middle line:90%
+
+
+00:42:41.490 --> 00:42:45.050 align:middle line:90%
+Yes, can we do that?
+
+00:42:45.050 --> 00:42:47.190 align:middle line:90%
+What is z?
+
+00:42:47.190 --> 00:42:50.920 align:middle line:90%
+Is z a parameter?
+
+00:42:50.920 --> 00:42:54.160 align:middle line:84%
+Right, so now unfortunately,
+we can't do that.
+
+00:42:54.160 --> 00:42:56.470 align:middle line:84%
+If we had a finite
+number of knobs,
+
+00:42:56.470 --> 00:42:59.088 align:middle line:84%
+we could turn--
+parameters, variables.
+
+00:42:59.088 --> 00:43:01.630 align:middle line:84%
+Then we could just differentiate
+with respect to each of them
+
+00:43:01.630 --> 00:43:04.000 align:middle line:84%
+and set the result equal
+to 0 and we're done.
+
+00:43:04.000 --> 00:43:06.160 align:middle line:90%
+That's what we've been doing.
+
+00:43:06.160 --> 00:43:08.950 align:middle line:84%
+Unfortunately, z
+here is a function.
+
+00:43:08.950 --> 00:43:12.610 align:middle line:90%
+
+
+00:43:12.610 --> 00:43:15.720 align:middle line:84%
+And so there's no
+sort of sense of a way
+
+00:43:15.720 --> 00:43:19.180 align:middle line:84%
+of talking about the derivative
+with respect to a function.
+
+00:43:19.180 --> 00:43:22.590 align:middle line:84%
+So it has not a finite
+number of degrees of freedom.
+
+00:43:22.590 --> 00:43:24.960 align:middle line:84%
+It has an infinite number
+of degrees of freedom.
+
+00:43:24.960 --> 00:43:28.890 align:middle line:84%
+And there's a subject
+in mathematics
+
+00:43:28.890 --> 00:43:30.780 align:middle line:90%
+that deals with that--
+
+00:43:30.780 --> 00:43:32.930 align:middle line:90%
+calculus of variations.
+
+00:43:32.930 --> 00:43:36.540 align:middle line:90%
+
+
+00:43:36.540 --> 00:43:38.820 align:middle line:84%
+And it's called that
+because basically, you
+
+00:43:38.820 --> 00:43:42.150 align:middle line:84%
+say something like suppose
+that z is the solution.
+
+00:43:42.150 --> 00:43:45.180 align:middle line:84%
+Then if I make any
+small variation on z,
+
+00:43:45.180 --> 00:43:47.380 align:middle line:90%
+that integral should go up.
+
+00:43:47.380 --> 00:43:51.690 align:middle line:84%
+And based on that
+very sensible idea,
+
+00:43:51.690 --> 00:43:53.670 align:middle line:84%
+you can come up
+with some equations
+
+00:43:53.670 --> 00:43:55.290 align:middle line:90%
+for solving that problem.
+
+00:43:55.290 --> 00:44:00.300 align:middle line:84%
+But we're going to
+remain in the trenches
+
+00:44:00.300 --> 00:44:05.980 align:middle line:84%
+and work with discrete
+version for a moment because--
+
+00:44:05.980 --> 00:44:09.500 align:middle line:84%
+and this particular
+problem is pretty simple.
+
+00:44:09.500 --> 00:44:11.200 align:middle line:84%
+The reason to work
+through it in detail
+
+00:44:11.200 --> 00:44:14.710 align:middle line:84%
+is because it hides
+a lot of the pitfalls
+
+00:44:14.710 --> 00:44:17.080 align:middle line:84%
+that you might run
+into when you solve
+
+00:44:17.080 --> 00:44:19.520 align:middle line:90%
+a more complicated problem.
+
+00:44:19.520 --> 00:44:26.750 align:middle line:84%
+OK, in a discrete case, we don't
+have a function of x and y.
+
+00:44:26.750 --> 00:44:32.330 align:middle line:84%
+What we have is a bunch of
+discrete values on a grid, so
+
+00:44:32.330 --> 00:44:34.820 align:middle line:90%
+a finite number of unknowns--
+
+00:44:34.820 --> 00:44:38.020 align:middle line:90%
+maybe huge, maybe a million.
+
+00:44:38.020 --> 00:44:41.020 align:middle line:84%
+But we can use calculus,
+ordinary calculus.
+
+00:44:41.020 --> 00:44:43.030 align:middle line:84%
+Just differentiate with
+respect to each of them.
+
+00:44:43.030 --> 00:44:44.620 align:middle line:90%
+Set the result equal to 0.
+
+00:44:44.620 --> 00:44:46.960 align:middle line:84%
+So true, we're going to
+get a lot of equations,
+
+00:44:46.960 --> 00:44:48.980 align:middle line:90%
+but our methods apply.
+
+00:44:48.980 --> 00:44:51.140 align:middle line:84%
+We don't need to
+invent something new.
+
+00:44:51.140 --> 00:44:52.990 align:middle line:84%
+So this is what
+we're looking for,
+
+00:44:52.990 --> 00:44:59.740 align:middle line:84%
+and what we're given is
+again a set of gradients
+
+00:44:59.740 --> 00:45:03.580 align:middle line:84%
+on a grid with
+measurement noise in them.
+
+00:45:03.580 --> 00:45:09.530 align:middle line:84%
+And we're trying to
+find a value of z
+
+00:45:09.530 --> 00:45:14.930 align:middle line:84%
+at every grid point that
+will make the error as
+
+00:45:14.930 --> 00:45:16.490 align:middle line:84%
+small as possible
+where the error is
+
+00:45:16.490 --> 00:45:19.260 align:middle line:84%
+the discrete equivalent
+of this thing.
+
+00:45:19.260 --> 00:45:20.210 align:middle line:90%
+So let's look at that.
+
+00:45:20.210 --> 00:45:25.260 align:middle line:90%
+
+
+00:45:25.260 --> 00:45:29.550 align:middle line:84%
+So i and j are row
+and column numbers.
+
+00:45:29.550 --> 00:45:35.970 align:middle line:90%
+
+
+00:45:35.970 --> 00:45:41.880 align:middle line:84%
+So slight annoyance here
+for computer scientists
+
+00:45:41.880 --> 00:45:44.880 align:middle line:84%
+and mathematicians,
+which is that you
+
+00:45:44.880 --> 00:45:47.490 align:middle line:84%
+would like the first
+discrete index to correspond
+
+00:45:47.490 --> 00:45:51.270 align:middle line:84%
+to x and the second discrete
+index to correspond to y.
+
+00:45:51.270 --> 00:45:55.110 align:middle line:84%
+And as a student, I had a
+real hard time with that.
+
+00:45:55.110 --> 00:45:58.200 align:middle line:84%
+But of course, in
+mathematics, we
+
+00:45:58.200 --> 00:46:02.910 align:middle line:84%
+count rows down
+and columns across,
+
+00:46:02.910 --> 00:46:07.290 align:middle line:84%
+and we write them ij in the
+other order and also with I
+
+00:46:07.290 --> 00:46:08.580 align:middle line:90%
+reverse.
+
+00:46:08.580 --> 00:46:10.350 align:middle line:90%
+OK, so this is-- what is this?
+
+00:46:10.350 --> 00:46:13.660 align:middle line:84%
+We're trying to estimate the
+derivative in the x direction.
+
+00:46:13.660 --> 00:46:17.970 align:middle line:84%
+And that's why we were varying
+y rather than i, right?
+
+00:46:17.970 --> 00:46:20.820 align:middle line:84%
+And so this is our
+estimate of the derivative
+
+00:46:20.820 --> 00:46:21.930 align:middle line:90%
+in the x direction.
+
+00:46:21.930 --> 00:46:24.390 align:middle line:90%
+And that should be small.
+
+00:46:24.390 --> 00:46:30.600 align:middle line:84%
+It should match what we
+observed from the image.
+
+00:46:30.600 --> 00:46:41.350 align:middle line:84%
+And we also need to
+add in the other term.
+
+00:46:41.350 --> 00:46:45.250 align:middle line:84%
+We also want to match the
+derivative in the y direction.
+
+00:46:45.250 --> 00:46:48.910 align:middle line:84%
+And now typically, there
+aren't the set of values of z
+
+00:46:48.910 --> 00:46:50.950 align:middle line:84%
+that will make both
+of those terms zero.
+
+00:46:50.950 --> 00:46:52.300 align:middle line:90%
+So we kind of compromise.
+
+00:46:52.300 --> 00:46:55.490 align:middle line:84%
+We just want to make them
+as small as possible.
+
+00:46:55.490 --> 00:46:56.980 align:middle line:90%
+So we're going to minimize this.
+
+00:46:56.980 --> 00:46:58.450 align:middle line:90%
+And what can we minimize?
+
+00:46:58.450 --> 00:47:01.436 align:middle line:90%
+Well we have the set of zij's.
+
+00:47:01.436 --> 00:47:07.950 align:middle line:90%
+
+
+00:47:07.950 --> 00:47:22.450 align:middle line:84%
+OK, so we then
+differentiate and set
+
+00:47:22.450 --> 00:47:26.230 align:middle line:84%
+the result equal to 0 for
+all possible values of ij.
+
+00:47:26.230 --> 00:47:28.600 align:middle line:84%
+So if the image has
+a million pixels,
+
+00:47:28.600 --> 00:47:31.570 align:middle line:84%
+there be a million
+equations coming from that.
+
+00:47:31.570 --> 00:47:34.990 align:middle line:84%
+Fortunately, because we
+picked least squares,
+
+00:47:34.990 --> 00:47:37.190 align:middle line:84%
+the equations are all
+going to be linear.
+
+00:47:37.190 --> 00:47:41.830 align:middle line:84%
+So as much as the
+disadvantages to using
+
+00:47:41.830 --> 00:47:46.210 align:middle line:84%
+least squares, such as not
+being robust against outliers,
+
+00:47:46.210 --> 00:47:48.730 align:middle line:84%
+we can solve these equations
+because they're just
+
+00:47:48.730 --> 00:47:51.190 align:middle line:90%
+going to be linear equations.
+
+00:47:51.190 --> 00:47:53.590 align:middle line:90%
+OK, so here, pay attention.
+
+00:47:53.590 --> 00:47:56.350 align:middle line:84%
+Big problem-- if you
+differentiate with respect
+
+00:47:56.350 --> 00:47:59.410 align:middle line:84%
+to zij, you get
+the wrong answer.
+
+00:47:59.410 --> 00:48:01.070 align:middle line:90%
+Why is that?
+
+00:48:01.070 --> 00:48:04.580 align:middle line:84%
+Well, ij up here, these
+are dummy variables.
+
+00:48:04.580 --> 00:48:08.610 align:middle line:90%
+
+
+00:48:08.610 --> 00:48:13.140 align:middle line:84%
+If I replace ij with alpha
+and beta, it's the same sum.
+
+00:48:13.140 --> 00:48:18.210 align:middle line:84%
+But then if you differentiate
+with respect to zij,
+
+00:48:18.210 --> 00:48:21.330 align:middle line:84%
+so another way of thinking
+about it in programming language
+
+00:48:21.330 --> 00:48:23.910 align:middle line:84%
+terms-- you know, you've
+got an identifier collision.
+
+00:48:23.910 --> 00:48:27.930 align:middle line:84%
+You're using i and j to
+mean one thing in here,
+
+00:48:27.930 --> 00:48:31.260 align:middle line:84%
+and now you're trying to
+make it mean something else.
+
+00:48:31.260 --> 00:48:35.010 align:middle line:84%
+So here we have a sum of all
+possible ij's, and now you're
+
+00:48:35.010 --> 00:48:36.190 align:middle line:90%
+going to differentiate.
+
+00:48:36.190 --> 00:48:41.280 align:middle line:84%
+So long story short, pick
+some other identifier names.
+
+00:48:41.280 --> 00:48:43.810 align:middle line:90%
+
+
+00:48:43.810 --> 00:48:47.140 align:middle line:84%
+And you might think, OK,
+that's kind of obvious.
+
+00:48:47.140 --> 00:48:49.930 align:middle line:84%
+Yes, but there have been papers
+published that got this wrong.
+
+00:48:49.930 --> 00:48:54.530 align:middle line:90%
+So it's possible.
+
+00:48:54.530 --> 00:48:55.580 align:middle line:90%
+It can happen.
+
+00:48:55.580 --> 00:48:58.640 align:middle line:84%
+OK, so, well, this
+sounds kind of messy
+
+00:48:58.640 --> 00:49:02.258 align:middle line:84%
+because we have a sum
+over a million terms,
+
+00:49:02.258 --> 00:49:03.800 align:middle line:84%
+and now we're going
+to differentiate.
+
+00:49:03.800 --> 00:49:06.890 align:middle line:84%
+But the good thing is that,
+yes, we have a lot of equations,
+
+00:49:06.890 --> 00:49:11.090 align:middle line:84%
+but they are all very sparse
+because if you think about,
+
+00:49:11.090 --> 00:49:17.270 align:middle line:84%
+OK anything here having to
+do with row 1,000, when you
+
+00:49:17.270 --> 00:49:22.820 align:middle line:84%
+differentiate with
+respect to z in row 990,
+
+00:49:22.820 --> 00:49:24.630 align:middle line:84%
+it's not going to
+have any effect.
+
+00:49:24.630 --> 00:49:29.330 align:middle line:84%
+So all of those derivatives
+are 0 except a small number,
+
+00:49:29.330 --> 00:49:32.480 align:middle line:84%
+the small number
+where kl matches up
+
+00:49:32.480 --> 00:49:40.380 align:middle line:84%
+with an index in here, ij, or kl
+matches ij plus 1 or kl matches
+
+00:49:40.380 --> 00:49:41.210 align:middle line:90%
+plus 11j.
+
+00:49:41.210 --> 00:49:42.998 align:middle line:90%
+That's it, three terms.
+
+00:49:42.998 --> 00:49:45.290 align:middle line:84%
+So we're going to have a lot
+of equations each of which
+
+00:49:45.290 --> 00:49:48.560 align:middle line:90%
+has three terms in this case.
+
+00:49:48.560 --> 00:49:49.950 align:middle line:90%
+OK, so let's try that.
+
+00:49:49.950 --> 00:49:59.440 align:middle line:84%
+So let's first try where
+we match kl is i comma j.
+
+00:49:59.440 --> 00:50:01.730 align:middle line:90%
+So there's a square.
+
+00:50:01.730 --> 00:50:16.850 align:middle line:84%
+So differentiate that, we get 2
+times that times the derivative
+
+00:50:16.850 --> 00:50:21.770 align:middle line:84%
+of the thing inside with
+respect to zkl, which is going
+
+00:50:21.770 --> 00:50:24.650 align:middle line:90%
+to be minus 1 over epsilon.
+
+00:50:24.650 --> 00:50:25.760 align:middle line:90%
+Right, so it's a square.
+
+00:50:25.760 --> 00:50:27.003 align:middle line:90%
+We get twice that term.
+
+00:50:27.003 --> 00:50:28.670 align:middle line:84%
+And then we have to
+differentiate what's
+
+00:50:28.670 --> 00:50:30.770 align:middle line:90%
+inside with respect to zkl.
+
+00:50:30.770 --> 00:50:33.040 align:middle line:84%
+And we said that it
+matches this term.
+
+00:50:33.040 --> 00:50:36.320 align:middle line:84%
+So it's going to be
+minus 1 over epsilon.
+
+00:50:36.320 --> 00:50:39.410 align:middle line:84%
+And sorry if I'm going over
+this in a very pedestrian way,
+
+00:50:39.410 --> 00:50:43.670 align:middle line:84%
+but you'll need to do this in
+a more complicated example,
+
+00:50:43.670 --> 00:50:47.630 align:middle line:84%
+and it's easy to
+not do it right.
+
+00:50:47.630 --> 00:50:50.160 align:middle line:90%
+So OK, so that's that one.
+
+00:50:50.160 --> 00:50:52.070 align:middle line:90%
+But there's also this match.
+
+00:50:52.070 --> 00:50:55.595 align:middle line:84%
+So we have to add to
+this 2 times this term.
+
+00:50:55.595 --> 00:51:03.560 align:middle line:90%
+
+
+00:51:03.560 --> 00:51:05.390 align:middle line:84%
+So we get twice
+this term and then
+
+00:51:05.390 --> 00:51:09.600 align:middle line:84%
+differentiate this with respect
+to zkl, which is matching that.
+
+00:51:09.600 --> 00:51:13.300 align:middle line:84%
+So that gives me minus
+1 over epsilon again.
+
+00:51:13.300 --> 00:51:16.930 align:middle line:84%
+OK, so that's--
+there are two terms.
+
+00:51:16.930 --> 00:51:24.400 align:middle line:84%
+Then we also have to consider
+where kl is ij plus 1.
+
+00:51:24.400 --> 00:51:26.500 align:middle line:90%
+In other words, k is i.
+
+00:51:26.500 --> 00:51:31.330 align:middle line:84%
+l is j plus 1, or
+conversely, j is l minus 1.
+
+00:51:31.330 --> 00:51:33.530 align:middle line:84%
+Right, so we differentiated
+with respect to that.
+
+00:51:33.530 --> 00:51:43.000 align:middle line:90%
+We get 2 times this OK, OK.
+
+00:51:43.000 --> 00:51:50.750 align:middle line:90%
+
+
+00:51:50.750 --> 00:51:52.610 align:middle line:84%
+So we get twice
+that term, and we
+
+00:51:52.610 --> 00:51:56.420 align:middle line:84%
+have to differentiate what's
+inside with respect to zkl,
+
+00:51:56.420 --> 00:51:57.830 align:middle line:90%
+which matches that one.
+
+00:51:57.830 --> 00:52:01.320 align:middle line:84%
+So it's going to be
+plus 1 over epsilon.
+
+00:52:01.320 --> 00:52:02.400 align:middle line:90%
+And we're almost done.
+
+00:52:02.400 --> 00:52:05.340 align:middle line:90%
+Just one more term.
+
+00:52:05.340 --> 00:52:11.970 align:middle line:84%
+This one here, now we have
+k comma l is i plus 1j.
+
+00:52:11.970 --> 00:52:17.070 align:middle line:84%
+Or in other words, k matches i
+plus 1, meaning i is k minus 1.
+
+00:52:17.070 --> 00:52:18.720 align:middle line:90%
+And l is just j.
+
+00:52:18.720 --> 00:52:20.220 align:middle line:90%
+So we get that one.
+
+00:52:20.220 --> 00:52:24.900 align:middle line:90%
+That's going to be zkl minus z.
+
+00:52:24.900 --> 00:52:30.960 align:middle line:84%
+OK, i is k minus 1, l
+over epsilon minus--
+
+00:52:30.960 --> 00:52:37.910 align:middle line:90%
+
+
+00:52:37.910 --> 00:52:40.500 align:middle line:90%
+and plus 1 over epsilon.
+
+00:52:40.500 --> 00:52:44.340 align:middle line:84%
+And all of that's
+supposed to be 0, right?
+
+00:52:44.340 --> 00:52:46.780 align:middle line:90%
+That's the least squares method.
+
+00:52:46.780 --> 00:52:50.640 align:middle line:84%
+And this is going to be true
+for all points in the image.
+
+00:52:50.640 --> 00:52:54.490 align:middle line:90%
+
+
+00:52:54.490 --> 00:52:58.020 align:middle line:90%
+So fortunately, this simplifies.
+
+00:52:58.020 --> 00:53:00.600 align:middle line:84%
+So first of all, of course,
+I can ignore the two
+
+00:53:00.600 --> 00:53:03.930 align:middle line:84%
+because if twice something
+is 0, then something is 0.
+
+00:53:03.930 --> 00:53:06.150 align:middle line:90%
+So forget the 2.
+
+00:53:06.150 --> 00:53:08.700 align:middle line:84%
+I could also cancel
+out one of the epsilon,
+
+00:53:08.700 --> 00:53:11.592 align:middle line:84%
+but I'll keep them
+just for reasons
+
+00:53:11.592 --> 00:53:12.675 align:middle line:90%
+that will become apparent.
+
+00:53:12.675 --> 00:53:15.320 align:middle line:90%
+
+
+00:53:15.320 --> 00:53:17.690 align:middle line:84%
+OK, so now I'm going
+to gather up the terms.
+
+00:53:17.690 --> 00:53:20.030 align:middle line:84%
+Let me first gather
+up all the terms in p.
+
+00:53:20.030 --> 00:53:21.510 align:middle line:84%
+Well, there are
+only two of them.
+
+00:53:21.510 --> 00:53:23.280 align:middle line:84%
+So that's pretty
+straightforward.
+
+00:53:23.280 --> 00:53:31.190 align:middle line:84%
+So I get pkl minus pkl
+minus 1 divided by epsilon--
+
+00:53:31.190 --> 00:53:33.690 align:middle line:90%
+so those two terms.
+
+00:53:33.690 --> 00:53:38.070 align:middle line:84%
+And let me gather up
+all the terms in q.
+
+00:53:38.070 --> 00:53:49.110 align:middle line:84%
+So I get qkl minus qk
+minus 1l over epsilon.
+
+00:53:49.110 --> 00:53:52.680 align:middle line:84%
+And then let me gather
+up all the terms in z.
+
+00:53:52.680 --> 00:53:55.740 align:middle line:84%
+Well, there are a
+bunch more of those.
+
+00:53:55.740 --> 00:53:58.360 align:middle line:84%
+And they are 1 over
+epsilon squared.
+
+00:53:58.360 --> 00:54:00.090 align:middle line:90%
+So let me write that out front.
+
+00:54:00.090 --> 00:54:06.270 align:middle line:84%
+So we're going to have
+minus zkl plus 1 minus zk
+
+00:54:06.270 --> 00:54:13.320 align:middle line:84%
+plus 1l minus zkl minus
+1 minus zk minus 1l.
+
+00:54:13.320 --> 00:54:16.755 align:middle line:90%
+And then zkl occurs four times.
+
+00:54:16.755 --> 00:54:25.050 align:middle line:90%
+
+
+00:54:25.050 --> 00:54:27.900 align:middle line:84%
+Well, let me just keep
+the epsilon squared.
+
+00:54:27.900 --> 00:54:31.690 align:middle line:90%
+
+
+00:54:31.690 --> 00:54:33.165 align:middle line:84%
+And all of that's
+supposed to be 0.
+
+00:54:33.165 --> 00:54:36.890 align:middle line:90%
+
+
+00:54:36.890 --> 00:54:39.380 align:middle line:90%
+So what are those terms?
+
+00:54:39.380 --> 00:54:44.540 align:middle line:84%
+Well, this looks awfully like
+the x derivative of p, right?
+
+00:54:44.540 --> 00:54:49.130 align:middle line:84%
+Because we take the value of p
+at positions, separate it in x,
+
+00:54:49.130 --> 00:54:51.440 align:middle line:90%
+and we divide by epsilon.
+
+00:54:51.440 --> 00:54:55.070 align:middle line:84%
+So we can think of
+this as p sub x.
+
+00:54:55.070 --> 00:54:59.590 align:middle line:84%
+And this looks awfully
+like y derivative of q.
+
+00:54:59.590 --> 00:55:04.575 align:middle line:90%
+
+
+00:55:04.575 --> 00:55:08.270 align:middle line:84%
+And then I claim that this
+thing here corresponds
+
+00:55:08.270 --> 00:55:10.130 align:middle line:90%
+to the Laplacian of z.
+
+00:55:10.130 --> 00:55:13.390 align:middle line:90%
+
+
+00:55:13.390 --> 00:55:15.250 align:middle line:90%
+Let me see why.
+
+00:55:15.250 --> 00:55:19.990 align:middle line:84%
+OK, so I can draw a little
+diagram here and gather up
+
+00:55:19.990 --> 00:55:20.780 align:middle line:90%
+all these terms.
+
+00:55:20.780 --> 00:55:26.800 align:middle line:84%
+So I get 1 over epsilon
+squared, and I have four for kl
+
+00:55:26.800 --> 00:55:31.750 align:middle line:84%
+and then minus 1 for
+all of the neighbors.
+
+00:55:31.750 --> 00:55:53.210 align:middle line:84%
+And now z sub xx OK, so those
+things I'm drawing down there
+
+00:55:53.210 --> 00:55:56.900 align:middle line:84%
+are variously called
+computational molecules
+
+00:55:56.900 --> 00:55:59.290 align:middle line:84%
+or stencils or
+something like that,
+
+00:55:59.290 --> 00:56:04.630 align:middle line:84%
+and they're a graphic way
+of showing how to compute
+
+00:56:04.630 --> 00:56:06.290 align:middle line:90%
+an estimated derivative.
+
+00:56:06.290 --> 00:56:09.190 align:middle line:90%
+
+
+00:56:09.190 --> 00:56:12.790 align:middle line:84%
+Now I didn't bother
+for these, but I could.
+
+00:56:12.790 --> 00:56:13.840 align:middle line:90%
+So I could, for example--
+
+00:56:13.840 --> 00:56:16.970 align:middle line:90%
+
+
+00:56:16.970 --> 00:56:20.750 align:middle line:84%
+that's the computational
+molecule for the x derivative.
+
+00:56:20.750 --> 00:56:23.150 align:middle line:84%
+And then here's the
+computational molecule
+
+00:56:23.150 --> 00:56:26.180 align:middle line:90%
+for the y derivative.
+
+00:56:26.180 --> 00:56:28.920 align:middle line:84%
+It's so obvious, we don't
+even bother with that.
+
+00:56:28.920 --> 00:56:30.740 align:middle line:84%
+But when we get to
+higher derivatives,
+
+00:56:30.740 --> 00:56:33.030 align:middle line:84%
+it's handy to draw
+these diagrams.
+
+00:56:33.030 --> 00:56:36.260 align:middle line:84%
+So if we could convolve
+this with itself--
+
+00:56:36.260 --> 00:56:40.860 align:middle line:84%
+remember 603--
+then you get that.
+
+00:56:40.860 --> 00:56:42.850 align:middle line:84%
+And if you convolve
+this with itself,
+
+00:56:42.850 --> 00:56:46.170 align:middle line:90%
+you get this second derivative.
+
+00:56:46.170 --> 00:56:48.690 align:middle line:90%
+So just how do you convolve?
+
+00:56:48.690 --> 00:56:51.420 align:middle line:90%
+You flip and shift.
+
+00:56:51.420 --> 00:56:55.260 align:middle line:84%
+Anyway, you could also get
+this from Taylor series
+
+00:56:55.260 --> 00:57:00.540 align:middle line:84%
+or any number of other methods
+for estimating derivatives.
+
+00:57:00.540 --> 00:57:05.650 align:middle line:84%
+OK, so then if we combine
+these two, if we add these two,
+
+00:57:05.650 --> 00:57:06.960 align:middle line:90%
+we get that diagram--
+
+00:57:06.960 --> 00:57:09.160 align:middle line:90%
+well, except for the sign.
+
+00:57:09.160 --> 00:57:12.690 align:middle line:84%
+So this is actually
+minus the Laplacian
+
+00:57:12.690 --> 00:57:15.880 align:middle line:84%
+but it occurs on the same
+side of the equal sign.
+
+00:57:15.880 --> 00:57:17.910 align:middle line:84%
+So when we move it
+to the other side,
+
+00:57:17.910 --> 00:57:20.262 align:middle line:90%
+it becomes plus the Laplacian.
+
+00:57:20.262 --> 00:57:22.920 align:middle line:90%
+
+
+00:57:22.920 --> 00:57:25.560 align:middle line:84%
+So the Laplacian is
+actually heavily used
+
+00:57:25.560 --> 00:57:29.910 align:middle line:84%
+in machine vision,
+particularly pre-processing.
+
+00:57:29.910 --> 00:57:32.550 align:middle line:84%
+So we should become
+familiar with it.
+
+00:57:32.550 --> 00:57:35.580 align:middle line:90%
+
+
+00:57:35.580 --> 00:57:38.670 align:middle line:84%
+By the way, another way
+of writing it is that.
+
+00:57:38.670 --> 00:57:42.060 align:middle line:84%
+And engineers have
+a different point
+
+00:57:42.060 --> 00:57:43.920 align:middle line:84%
+of view on that
+as mathematicians.
+
+00:57:43.920 --> 00:57:47.310 align:middle line:84%
+I gather mathematicians
+prefer the first way
+
+00:57:47.310 --> 00:57:51.870 align:middle line:84%
+of writing the Laplacian,
+and fluid dynamics
+
+00:57:51.870 --> 00:57:53.700 align:middle line:90%
+people like the other one.
+
+00:57:53.700 --> 00:57:54.570 align:middle line:90%
+But whatever.
+
+00:57:54.570 --> 00:57:55.710 align:middle line:90%
+It's a Laplacian.
+
+00:57:55.710 --> 00:57:57.870 align:middle line:84%
+So the Laplacian is an
+interesting operator
+
+00:57:57.870 --> 00:58:00.240 align:middle line:90%
+from many points of view.
+
+00:58:00.240 --> 00:58:02.190 align:middle line:90%
+It's a derivative operator.
+
+00:58:02.190 --> 00:58:04.050 align:middle line:84%
+We've already seen the
+brightness gradient
+
+00:58:04.050 --> 00:58:05.760 align:middle line:90%
+plays an important role.
+
+00:58:05.760 --> 00:58:11.580 align:middle line:84%
+First derivatives-- for
+some operations on images,
+
+00:58:11.580 --> 00:58:14.760 align:middle line:84%
+we would like things to
+be rotationally invariant.
+
+00:58:14.760 --> 00:58:18.270 align:middle line:84%
+In other words, if you are
+performing some image operation
+
+00:58:18.270 --> 00:58:21.510 align:middle line:84%
+enhancing edge
+detection, you don't
+
+00:58:21.510 --> 00:58:24.690 align:middle line:84%
+want to depend on your choice
+of xy-coordinate system
+
+00:58:24.690 --> 00:58:27.000 align:middle line:84%
+so that when you
+turn the coordinates,
+
+00:58:27.000 --> 00:58:29.943 align:middle line:84%
+you would expect things to
+work out pretty much the same.
+
+00:58:29.943 --> 00:58:31.860 align:middle line:84%
+Of course, they'll have
+different coordinates,
+
+00:58:31.860 --> 00:58:34.600 align:middle line:84%
+but they'll be in the
+corresponding place.
+
+00:58:34.600 --> 00:58:39.820 align:middle line:84%
+So one of the big questions is,
+are there derivative operators,
+
+00:58:39.820 --> 00:58:42.300 align:middle line:84%
+which are very useful
+in edge detection, that
+
+00:58:42.300 --> 00:58:44.640 align:middle line:84%
+are rotationally
+symmetric so that when
+
+00:58:44.640 --> 00:58:48.580 align:middle line:84%
+you rotate the coordinate
+system, they do the same thing?
+
+00:58:48.580 --> 00:58:56.880 align:middle line:84%
+Well, the Laplacian is the
+lowest order linear derivative
+
+00:58:56.880 --> 00:58:59.285 align:middle line:90%
+combination that does that.
+
+00:58:59.285 --> 00:59:00.660 align:middle line:84%
+It doesn't look
+like it, does it,
+
+00:59:00.660 --> 00:59:04.530 align:middle line:84%
+because we're adding second
+partial derivative with respect
+
+00:59:04.530 --> 00:59:08.970 align:middle line:84%
+to x and the second partial
+derivative with respect to y.
+
+00:59:08.970 --> 00:59:12.390 align:middle line:84%
+But if you go through
+the pain and agony
+
+00:59:12.390 --> 00:59:14.520 align:middle line:84%
+of changing coordinate
+systems and computing
+
+00:59:14.520 --> 00:59:16.560 align:middle line:84%
+the first derivative
+and then computing
+
+00:59:16.560 --> 00:59:18.420 align:middle line:84%
+the second derivatives
+and you add them up,
+
+00:59:18.420 --> 00:59:21.240 align:middle line:84%
+and magically, in the
+new coordinate system,
+
+00:59:21.240 --> 00:59:22.720 align:middle line:90%
+you get exactly the same.
+
+00:59:22.720 --> 00:59:25.590 align:middle line:84%
+So suppose we have a
+coordinate system like this,
+
+00:59:25.590 --> 00:59:28.530 align:middle line:84%
+and then we go to a
+rotated coordinate system.
+
+00:59:28.530 --> 00:59:30.405 align:middle line:90%
+It turns out that zx prime--
+
+00:59:30.405 --> 00:59:38.840 align:middle line:90%
+
+
+00:59:38.840 --> 00:59:41.020 align:middle line:84%
+that in that rotated
+coordinate system,
+
+00:59:41.020 --> 00:59:42.230 align:middle line:90%
+the Laplacian is the same.
+
+00:59:42.230 --> 00:59:43.940 align:middle line:90%
+I'll spare you the details.
+
+00:59:43.940 --> 00:59:45.320 align:middle line:90%
+It's pretty boring.
+
+00:59:45.320 --> 00:59:49.100 align:middle line:84%
+But this makes the
+Laplacian a lot
+
+00:59:49.100 --> 00:59:53.420 align:middle line:84%
+of interest in all sorts of
+image processing operations
+
+00:59:53.420 --> 00:59:55.370 align:middle line:84%
+because it is
+rotationally symmetric.
+
+00:59:55.370 --> 00:59:56.930 align:middle line:84%
+Of course, on a
+discreet grid, we
+
+00:59:56.930 --> 00:59:59.150 align:middle line:84%
+are going to be
+somewhat biased anyway.
+
+00:59:59.150 --> 01:00:01.640 align:middle line:84%
+Like, does this look
+rotationally asymmetric?
+
+01:00:01.640 --> 01:00:03.740 align:middle line:90%
+Well, not terribly.
+
+01:00:03.740 --> 01:00:05.990 align:middle line:84%
+So there are actually
+better approximations
+
+01:00:05.990 --> 01:00:09.330 align:middle line:84%
+if you're on a square grid,
+and we'll talk about them.
+
+01:00:09.330 --> 01:00:12.300 align:middle line:84%
+And if you're not on a square
+grid, you can do even better.
+
+01:00:12.300 --> 01:00:15.380 align:middle line:84%
+For example, if you're
+on a hexagonal grid,
+
+01:00:15.380 --> 01:00:17.510 align:middle line:84%
+you can get a better
+approximation.
+
+01:00:17.510 --> 01:00:19.050 align:middle line:90%
+Anyway, back to this--
+
+01:00:19.050 --> 01:00:23.390 align:middle line:84%
+so what we've done
+over here is we've
+
+01:00:23.390 --> 01:00:26.960 align:middle line:84%
+bypassed the calculus of
+variation for the moment,
+
+01:00:26.960 --> 01:00:31.490 align:middle line:84%
+and we somewhat painfully
+went into the discrete world
+
+01:00:31.490 --> 01:00:32.900 align:middle line:90%
+of discrete pixels.
+
+01:00:32.900 --> 01:00:36.230 align:middle line:84%
+And we found an
+equation that has
+
+01:00:36.230 --> 01:00:40.280 align:middle line:84%
+to be true at every
+pixel in order for this
+
+01:00:40.280 --> 01:00:43.670 align:middle line:90%
+to be a least squares solution.
+
+01:00:43.670 --> 01:00:46.830 align:middle line:84%
+That is, this is a solution
+that minimizes that error.
+
+01:00:46.830 --> 01:00:48.210 align:middle line:90%
+It's the best fit.
+
+01:00:48.210 --> 01:00:50.330 align:middle line:90%
+It's as good as we can get.
+
+01:00:50.330 --> 01:00:53.810 align:middle line:84%
+And then sort of looking
+at this formula here,
+
+01:00:53.810 --> 01:00:57.470 align:middle line:84%
+we decided oh, maybe
+that's the discrete version
+
+01:00:57.470 --> 01:00:59.840 align:middle line:90%
+of that continuous equation.
+
+01:00:59.840 --> 01:01:02.510 align:middle line:84%
+And that's exactly
+right because if we
+
+01:01:02.510 --> 01:01:05.600 align:middle line:84%
+use the calculus of
+variation, we go directly
+
+01:01:05.600 --> 01:01:07.350 align:middle line:90%
+to that in one step.
+
+01:01:07.350 --> 01:01:08.760 align:middle line:90%
+So why didn't we do that?
+
+01:01:08.760 --> 01:01:11.760 align:middle line:84%
+Well, because there's
+this huge learning curve.
+
+01:01:11.760 --> 01:01:14.630 align:middle line:84%
+So it's one step after
+you do a lot of stuff,
+
+01:01:14.630 --> 01:01:16.980 align:middle line:84%
+and I didn't want to
+do that right now.
+
+01:01:16.980 --> 01:01:19.850 align:middle line:84%
+So anyway, what do we
+do with these equations?
+
+01:01:19.850 --> 01:01:21.685 align:middle line:90%
+How do we solve them?
+
+01:01:21.685 --> 01:01:23.560 align:middle line:84%
+Of course, we can--
+they're linear equations.
+
+01:01:23.560 --> 01:01:27.990 align:middle line:84%
+So we can use Gaussian
+elimination or some perhaps
+
+01:01:27.990 --> 01:01:31.590 align:middle line:84%
+slightly more sophisticated
+algorithm, all of which
+
+01:01:31.590 --> 01:01:35.130 align:middle line:84%
+take a long time for
+lots of equations.
+
+01:01:35.130 --> 01:01:37.690 align:middle line:90%
+
+
+01:01:37.690 --> 01:01:40.650 align:middle line:84%
+Right, typically, they
+go something like n
+
+01:01:40.650 --> 01:01:44.230 align:middle line:84%
+cubed or, if you're a
+complexity theory person,
+
+01:01:44.230 --> 01:01:51.220 align:middle line:84%
+n to the 2.76 or whatever with a
+very large multiplier in front.
+
+01:01:51.220 --> 01:01:51.910 align:middle line:90%
+But whatever.
+
+01:01:51.910 --> 01:01:55.570 align:middle line:84%
+Once n is a million or 10
+million, that's a large number,
+
+01:01:55.570 --> 01:01:58.360 align:middle line:84%
+and it's not likely
+you're actually
+
+01:01:58.360 --> 01:01:59.960 align:middle line:90%
+going to be doing that.
+
+01:01:59.960 --> 01:02:02.990 align:middle line:90%
+So what to do instead--
+
+01:02:02.990 --> 01:02:08.150 align:middle line:84%
+well, the great thing is that we
+have a sparse set of equations.
+
+01:02:08.150 --> 01:02:10.690 align:middle line:84%
+So we got a million
+equations, but each of them
+
+01:02:10.690 --> 01:02:13.420 align:middle line:84%
+only has a handful
+of terms in it.
+
+01:02:13.420 --> 01:02:17.230 align:middle line:90%
+So they only involve--
+
+01:02:17.230 --> 01:02:22.510 align:middle line:84%
+each equation only
+involves five values of z.
+
+01:02:22.510 --> 01:02:25.310 align:middle line:84%
+So we got-- you think
+of writing them out.
+
+01:02:25.310 --> 01:02:28.450 align:middle line:84%
+There's a million rows of
+these, but each row only
+
+01:02:28.450 --> 01:02:29.980 align:middle line:90%
+has five non-zero elements.
+
+01:02:29.980 --> 01:02:33.755 align:middle line:84%
+Well, it turns out we can then
+solve this iteratively pretty
+
+01:02:33.755 --> 01:02:34.255 align:middle line:90%
+simply.
+
+01:02:34.255 --> 01:02:39.740 align:middle line:90%
+
+
+01:02:39.740 --> 01:02:44.390 align:middle line:84%
+And of course, it's easy to
+propose an iterative solution.
+
+01:02:44.390 --> 01:02:47.040 align:middle line:84%
+It's hard to show
+that it converges.
+
+01:02:47.040 --> 01:02:52.460 align:middle line:84%
+So we leave out that
+part, and we'll just
+
+01:02:52.460 --> 01:02:55.650 align:middle line:84%
+appeal to the textbooks that
+say that it does converge.
+
+01:02:55.650 --> 01:02:57.840 align:middle line:90%
+So what can we do here?
+
+01:02:57.840 --> 01:03:01.550 align:middle line:84%
+Well, we can pull out
+one of these terms
+
+01:03:01.550 --> 01:03:04.130 align:middle line:90%
+and pretend that we know--
+
+01:03:04.130 --> 01:03:05.850 align:middle line:90%
+we have an initial guess.
+
+01:03:05.850 --> 01:03:09.690 align:middle line:84%
+So we know what these
+values are at the moment.
+
+01:03:09.690 --> 01:03:13.250 align:middle line:84%
+And we're going to compute
+a new value for this one.
+
+01:03:13.250 --> 01:03:16.850 align:middle line:84%
+So let's see if I got
+it written down or not.
+
+01:03:16.850 --> 01:03:22.130 align:middle line:90%
+
+
+01:03:22.130 --> 01:03:24.970 align:middle line:84%
+So I'm going to use
+subscript in parenthesis
+
+01:03:24.970 --> 01:03:27.190 align:middle line:84%
+as a way of indicating
+the iteration step.
+
+01:03:27.190 --> 01:03:29.140 align:middle line:90%
+So this is step n plus 1.
+
+01:03:29.140 --> 01:03:34.480 align:middle line:90%
+
+
+01:03:34.480 --> 01:03:35.740 align:middle line:90%
+And that's step n.
+
+01:03:35.740 --> 01:04:09.580 align:middle line:90%
+
+
+01:04:09.580 --> 01:04:15.490 align:middle line:84%
+OK, I almost wrote
+superscript parenthesis n here
+
+01:04:15.490 --> 01:04:16.540 align:middle line:90%
+for the n step.
+
+01:04:16.540 --> 01:04:18.340 align:middle line:84%
+But no, these are
+from the image.
+
+01:04:18.340 --> 01:04:19.240 align:middle line:90%
+They're fixed.
+
+01:04:19.240 --> 01:04:23.680 align:middle line:84%
+Once we've processed the
+images, that's given.
+
+01:04:23.680 --> 01:04:26.220 align:middle line:84%
+The only thing that
+might change is this lot.
+
+01:04:26.220 --> 01:04:27.740 align:middle line:90%
+And what is that?
+
+01:04:27.740 --> 01:04:29.500 align:middle line:90%
+Well, that's local average.
+
+01:04:29.500 --> 01:04:32.390 align:middle line:90%
+
+
+01:04:32.390 --> 01:04:39.430 align:middle line:84%
+And in our case, with that
+computational molecule, that,
+
+01:04:39.430 --> 01:04:41.660 align:middle line:90%
+looks like that.
+
+01:04:41.660 --> 01:04:46.460 align:middle line:84%
+So the iterative
+step is very simple.
+
+01:04:46.460 --> 01:04:50.080 align:middle line:84%
+We go to a particular pixel,
+and we get a new value
+
+01:04:50.080 --> 01:04:53.470 align:middle line:84%
+by taking the average
+of the neighbors
+
+01:04:53.470 --> 01:04:55.450 align:middle line:90%
+from the previous step.
+
+01:04:55.450 --> 01:04:57.280 align:middle line:84%
+And then we add
+in this correction
+
+01:04:57.280 --> 01:05:02.720 align:middle line:84%
+here, which is based on
+the image information.
+
+01:05:02.720 --> 01:05:04.890 align:middle line:90%
+And what does this do?
+
+01:05:04.890 --> 01:05:07.790 align:middle line:84%
+Well, it brings us closer
+to satisfying the Laplacian
+
+01:05:07.790 --> 01:05:11.390 align:middle line:84%
+condition because this
+is the estimate of p sub
+
+01:05:11.390 --> 01:05:15.500 align:middle line:84%
+x and this is the
+estimate of q sub y.
+
+01:05:15.500 --> 01:05:17.540 align:middle line:84%
+and the difference
+between this and that
+
+01:05:17.540 --> 01:05:19.430 align:middle line:90%
+is our estimate of a Laplacian.
+
+01:05:19.430 --> 01:05:26.030 align:middle line:84%
+So as we go along, we adjust
+that pixel value using
+
+01:05:26.030 --> 01:05:27.330 align:middle line:90%
+that very simple equation.
+
+01:05:27.330 --> 01:05:29.810 align:middle line:84%
+So here's where the
+sparseness comes in.
+
+01:05:29.810 --> 01:05:34.130 align:middle line:84%
+This wouldn't be very useful if
+we had a million terms in this.
+
+01:05:34.130 --> 01:05:40.400 align:middle line:84%
+But we've only got four
+neighbors to consider.
+
+01:05:40.400 --> 01:05:42.980 align:middle line:84%
+And you can show
+that this converges.
+
+01:05:42.980 --> 01:05:44.540 align:middle line:90%
+We won't do that.
+
+01:05:44.540 --> 01:05:49.970 align:middle line:84%
+And it's going to be very much
+faster than trying to solve it
+
+01:05:49.970 --> 01:05:53.450 align:middle line:84%
+with Gaussian elimination,
+particularly since you
+
+01:05:53.450 --> 01:05:54.710 align:middle line:90%
+don't need infinite precision.
+
+01:05:54.710 --> 01:06:00.770 align:middle line:84%
+You can stop after a
+certain point and relax.
+
+01:06:00.770 --> 01:06:03.560 align:middle line:84%
+So a couple of things to
+point out-- first of all, this
+
+01:06:03.560 --> 01:06:09.970 align:middle line:84%
+is closely related to solving
+the heat equation, this type
+
+01:06:09.970 --> 01:06:12.340 align:middle line:84%
+of iteration, because
+the heat equation
+
+01:06:12.340 --> 01:06:17.110 align:middle line:84%
+is the second order PDE just
+like the equation we have.
+
+01:06:17.110 --> 01:06:19.735 align:middle line:84%
+It's also the
+diffusion equation.
+
+01:06:19.735 --> 01:06:23.040 align:middle line:90%
+
+
+01:06:23.040 --> 01:06:26.660 align:middle line:84%
+And so there are
+loads of techniques
+
+01:06:26.660 --> 01:06:29.870 align:middle line:84%
+available from other
+fields that tell us
+
+01:06:29.870 --> 01:06:33.170 align:middle line:84%
+how to do this efficiently,
+how to do it in parallel,
+
+01:06:33.170 --> 01:06:35.240 align:middle line:90%
+and whatever.
+
+01:06:35.240 --> 01:06:38.480 align:middle line:84%
+So again, the idea is you
+step through the pixels.
+
+01:06:38.480 --> 01:06:42.230 align:middle line:84%
+And at each pixel, you compute
+the average of the neighbors
+
+01:06:42.230 --> 01:06:44.690 align:middle line:84%
+and then add in a
+correction to them.
+
+01:06:44.690 --> 01:06:45.937 align:middle line:90%
+And that's the new value.
+
+01:06:45.937 --> 01:06:47.270 align:middle line:90%
+And you just keep on doing that.
+
+01:06:47.270 --> 01:06:51.320 align:middle line:84%
+Now for a start, you don't
+have to do this sequentially
+
+01:06:51.320 --> 01:06:56.930 align:middle line:84%
+as Farnborough did
+the rows of his field.
+
+01:06:56.930 --> 01:06:58.870 align:middle line:84%
+You can do this in
+any order you want.
+
+01:06:58.870 --> 01:07:00.620 align:middle line:84%
+And in fact, there are
+advantages in terms
+
+01:07:00.620 --> 01:07:03.590 align:middle line:90%
+of convergence if you do that.
+
+01:07:03.590 --> 01:07:09.650 align:middle line:90%
+Also, you can parallelize this.
+
+01:07:09.650 --> 01:07:11.330 align:middle line:84%
+You can do as many
+of these as you
+
+01:07:11.330 --> 01:07:16.640 align:middle line:84%
+like in parallel as long as they
+don't touch each other, right?
+
+01:07:16.640 --> 01:07:21.740 align:middle line:84%
+So if you are making a change to
+a pixel based on some neighbor,
+
+01:07:21.740 --> 01:07:23.690 align:middle line:84%
+you do not want the
+computation that
+
+01:07:23.690 --> 01:07:26.690 align:middle line:84%
+changes the neighbor
+at the same timestep.
+
+01:07:26.690 --> 01:07:32.000 align:middle line:84%
+But that's huge
+because we can divide
+
+01:07:32.000 --> 01:07:36.410 align:middle line:84%
+the image into, I don't know,
+nine sub-images, little 3
+
+01:07:36.410 --> 01:07:37.175 align:middle line:90%
+by 3 blocks.
+
+01:07:37.175 --> 01:07:39.740 align:middle line:90%
+
+
+01:07:39.740 --> 01:07:42.480 align:middle line:84%
+And while we're
+operating on this one.
+
+01:07:42.480 --> 01:07:45.630 align:middle line:84%
+We're not allowed to
+touch these others.
+
+01:07:45.630 --> 01:07:46.580 align:middle line:90%
+But that's fine.
+
+01:07:46.580 --> 01:07:51.170 align:middle line:84%
+That means we can have huge
+parallelism, a million pixels
+
+01:07:51.170 --> 01:07:52.610 align:middle line:90%
+divided by 9.
+
+01:07:52.610 --> 01:07:56.720 align:middle line:84%
+Well, we probably don't
+have 110,000 processes.
+
+01:07:56.720 --> 01:07:59.870 align:middle line:84%
+So we can do something
+slightly more intelligent.
+
+01:07:59.870 --> 01:08:04.700 align:middle line:84%
+Anyway, methods for numerically
+solving these equations are
+
+01:08:04.700 --> 01:08:09.500 align:middle line:84%
+well--known, and it's a very
+stable problem in the sense
+
+01:08:09.500 --> 01:08:12.530 align:middle line:84%
+that if there's noise
+in your measurements,
+
+01:08:12.530 --> 01:08:13.880 align:middle line:90%
+it'll still converge.
+
+01:08:13.880 --> 01:08:17.810 align:middle line:84%
+It'll still work, and
+everything will be cool.
+
+01:08:17.810 --> 01:08:24.460 align:middle line:84%
+OK, so-- OK, we
+have a bit of time.
+
+01:08:24.460 --> 01:08:25.590 align:middle line:90%
+So what have we done?
+
+01:08:25.590 --> 01:08:30.029 align:middle line:84%
+Well, what we've done right
+now is learned some techniques
+
+01:08:30.029 --> 01:08:32.250 align:middle line:84%
+because in a way,
+this isn't directly
+
+01:08:32.250 --> 01:08:36.180 align:middle line:84%
+useful except for the case
+of photometric stereo.
+
+01:08:36.180 --> 01:08:38.970 align:middle line:84%
+And we now want to move on
+from photometric stereo.
+
+01:08:38.970 --> 01:08:45.270 align:middle line:84%
+But the kind of tools like this
+discretization and avoiding
+
+01:08:45.270 --> 01:08:50.160 align:middle line:84%
+the conflict of identifiers
+and then looking at the terms
+
+01:08:50.160 --> 01:08:52.890 align:middle line:84%
+and seeing, oh, this
+is an approximation
+
+01:08:52.890 --> 01:08:54.569 align:middle line:90%
+of the derivative--
+
+01:08:54.569 --> 01:08:56.380 align:middle line:90%
+those will reoccur.
+
+01:08:56.380 --> 01:08:58.260 align:middle line:90%
+So it was good that we did this.
+
+01:08:58.260 --> 01:09:03.689 align:middle line:84%
+But beyond that, this shows you
+if you have photometric stereo
+
+01:09:03.689 --> 01:09:07.680 align:middle line:84%
+data, you can reconstruct the
+surface in a least squares way
+
+01:09:07.680 --> 01:09:11.160 align:middle line:84%
+and get a reasonable
+solution that
+
+01:09:11.160 --> 01:09:14.399 align:middle line:90%
+matches the experimental data.
+
+01:09:14.399 --> 01:09:20.189 align:middle line:84%
+OK, now we're going to go
+back to the somewhat more
+
+01:09:20.189 --> 01:09:29.819 align:middle line:84%
+challenging problem of
+single image reconstructions.
+
+01:09:29.819 --> 01:09:34.649 align:middle line:84%
+And we solved one
+case already, which
+
+01:09:34.649 --> 01:09:38.130 align:middle line:84%
+is if the surface had these
+very special properties.
+
+01:09:38.130 --> 01:09:45.490 align:middle line:84%
+Right, so let's just go
+over that a little bit.
+
+01:09:45.490 --> 01:09:52.634 align:middle line:90%
+So this was where we had--
+
+01:09:52.634 --> 01:09:57.600 align:middle line:90%
+
+
+01:09:57.600 --> 01:10:02.610 align:middle line:84%
+brightness was a function
+of that, which was incident.
+
+01:10:02.610 --> 01:10:06.410 align:middle line:90%
+
+
+01:10:06.410 --> 01:10:08.570 align:middle line:84%
+And in this case,
+the reflectance map
+
+01:10:08.570 --> 01:10:09.590 align:middle line:90%
+was very simple.
+
+01:10:09.590 --> 01:10:19.220 align:middle line:90%
+
+
+01:10:19.220 --> 01:10:21.070 align:middle line:90%
+We had these parallel lines.
+
+01:10:21.070 --> 01:10:23.790 align:middle line:84%
+They won't be equally spaced
+because of the square root,
+
+01:10:23.790 --> 01:10:25.980 align:middle line:90%
+but they're parallel lines.
+
+01:10:25.980 --> 01:10:35.140 align:middle line:84%
+And each of them has the 1 plus
+psp plus qsq equals a constant.
+
+01:10:35.140 --> 01:10:39.680 align:middle line:84%
+So the isophotes in
+the reflectance map
+
+01:10:39.680 --> 01:10:42.590 align:middle line:84%
+are these parallel
+straight lines.
+
+01:10:42.590 --> 01:10:44.600 align:middle line:84%
+And that's actually
+what allowed us
+
+01:10:44.600 --> 01:10:47.370 align:middle line:84%
+to solve the problem
+because then we said,
+
+01:10:47.370 --> 01:10:55.290 align:middle line:84%
+well, suppose I rotate to a
+somewhat more useful coordinate
+
+01:10:55.290 --> 01:10:55.790 align:middle line:90%
+system.
+
+01:10:55.790 --> 01:10:58.320 align:middle line:90%
+
+
+01:10:58.320 --> 01:11:02.010 align:middle line:84%
+In that coordinate
+system, I can just
+
+01:11:02.010 --> 01:11:06.400 align:middle line:84%
+determine the slope in
+that special direction.
+
+01:11:06.400 --> 01:11:11.190 align:middle line:84%
+So if I read off
+brightness value like this,
+
+01:11:11.190 --> 01:11:12.990 align:middle line:84%
+in the original
+coordinate system,
+
+01:11:12.990 --> 01:11:15.600 align:middle line:84%
+it's a linear relationship
+between p and q.
+
+01:11:15.600 --> 01:11:17.340 align:middle line:84%
+But in the new
+coordinate system,
+
+01:11:17.340 --> 01:11:21.100 align:middle line:84%
+it's conveniently giving me
+an exact value of p-prime.
+
+01:11:21.100 --> 01:11:24.060 align:middle line:90%
+
+
+01:11:24.060 --> 01:11:26.940 align:middle line:84%
+And it tells me nothing
+about the q prime.
+
+01:11:26.940 --> 01:11:30.840 align:middle line:84%
+So I've sorted of maximized the
+information in one direction
+
+01:11:30.840 --> 01:11:34.080 align:middle line:84%
+and made it worse in
+another direction.
+
+01:11:34.080 --> 01:11:37.870 align:middle line:84%
+And I'm just going
+to write this down.
+
+01:11:37.870 --> 01:11:39.420 align:middle line:84%
+I'm not going to
+do this carefully,
+
+01:11:39.420 --> 01:11:42.360 align:middle line:84%
+but it turns out
+that we will need
+
+01:11:42.360 --> 01:11:45.870 align:middle line:84%
+to deal with these coordinated
+transformations at some point.
+
+01:11:45.870 --> 01:11:46.960 align:middle line:90%
+So-- oops.
+
+01:11:46.960 --> 01:11:55.720 align:middle line:90%
+So-- oh, and what is this angle?
+
+01:11:55.720 --> 01:11:57.040 align:middle line:90%
+Let's call it theta s.
+
+01:11:57.040 --> 01:11:59.760 align:middle line:90%
+
+
+01:11:59.760 --> 01:12:04.710 align:middle line:84%
+Since that ray,
+that access p prime,
+
+01:12:04.710 --> 01:12:08.370 align:middle line:84%
+is perpendicular to
+all of these lines--
+
+01:12:08.370 --> 01:12:16.520 align:middle line:84%
+right, I'm going to have
+that p comma q dot ps qs.
+
+01:12:16.520 --> 01:12:21.030 align:middle line:84%
+It's going to allow me
+to determine that angle
+
+01:12:21.030 --> 01:12:23.760 align:middle line:90%
+is given by this triangle.
+
+01:12:23.760 --> 01:12:30.800 align:middle line:90%
+qs-- so I can--
+
+01:12:30.800 --> 01:12:34.832 align:middle line:84%
+well, might as
+well write it down.
+
+01:12:34.832 --> 01:12:36.540 align:middle line:84%
+So whatever the light
+source position is,
+
+01:12:36.540 --> 01:12:39.680 align:middle line:84%
+I can figure out
+what that angle is.
+
+01:12:39.680 --> 01:12:43.880 align:middle line:84%
+So actually, the light source
+is somewhere along this line.
+
+01:12:43.880 --> 01:12:44.960 align:middle line:90%
+Let's say it's up here.
+
+01:12:44.960 --> 01:12:49.160 align:middle line:90%
+
+
+01:12:49.160 --> 01:12:57.280 align:middle line:84%
+OK, now what I want to do is
+rotate the image ahead of time
+
+01:12:57.280 --> 01:13:03.080 align:middle line:84%
+so to make this
+unnecessary later.
+
+01:13:03.080 --> 01:13:05.800 align:middle line:90%
+So what's the relationship?
+
+01:13:05.800 --> 01:13:08.695 align:middle line:90%
+Well, I'm sure you know this.
+
+01:13:08.695 --> 01:13:19.600 align:middle line:90%
+
+
+01:13:19.600 --> 01:13:23.500 align:middle line:84%
+And we can call it theta s
+or just theta for simplicity.
+
+01:13:23.500 --> 01:13:28.135 align:middle line:84%
+OK, but what we need is a
+relationship between p and q
+
+01:13:28.135 --> 01:13:30.040 align:middle line:90%
+and p prime and q prime
+
+01:13:30.040 --> 01:13:41.150 align:middle line:84%
+So we need dz dx prime is dz
+dx dx dx prime plus dz dy dy dx
+
+01:13:41.150 --> 01:13:41.650 align:middle line:90%
+prime.
+
+01:13:41.650 --> 01:13:44.610 align:middle line:90%
+
+
+01:13:44.610 --> 01:13:48.780 align:middle line:84%
+And of course, this is p
+prime that I want to go for.
+
+01:13:48.780 --> 01:13:50.730 align:middle line:90%
+This is p.
+
+01:13:50.730 --> 01:13:51.960 align:middle line:90%
+This is q.
+
+01:13:51.960 --> 01:13:54.690 align:middle line:90%
+And so I'm left with that.
+
+01:13:54.690 --> 01:13:58.440 align:middle line:84%
+Well, annoyingly, that's
+going the wrong way.
+
+01:13:58.440 --> 01:14:01.570 align:middle line:84%
+So I actually need the
+inverse transform of this.
+
+01:14:01.570 --> 01:14:06.210 align:middle line:84%
+So what's the inverse of
+rotating through theta?
+
+01:14:06.210 --> 01:14:08.190 align:middle line:84%
+Rotating through
+minus theta, right?
+
+01:14:08.190 --> 01:14:14.400 align:middle line:84%
+So x is x prime cos theta
+minus y prime sine theta, and y
+
+01:14:14.400 --> 01:14:18.240 align:middle line:90%
+is x prime sine theta plus.
+
+01:14:18.240 --> 01:14:22.020 align:middle line:90%
+
+
+01:14:22.020 --> 01:14:28.290 align:middle line:84%
+OK, so then this is dx.
+dx prime is cosine theta.
+
+01:14:28.290 --> 01:14:31.130 align:middle line:90%
+And this is dy dx prime.
+
+01:14:31.130 --> 01:14:34.660 align:middle line:90%
+So that's sine theta.
+
+01:14:34.660 --> 01:14:42.370 align:middle line:84%
+So actually, I got p prime is p
+cosine theta plus q sine theta.
+
+01:14:42.370 --> 01:14:46.180 align:middle line:84%
+And similarly, I'm going to
+get q prime is minus p sine.
+
+01:14:46.180 --> 01:14:51.880 align:middle line:90%
+So this is nice.
+
+01:14:51.880 --> 01:14:55.660 align:middle line:84%
+And you might say, well, I
+could have guessed that, right,
+
+01:14:55.660 --> 01:14:57.820 align:middle line:90%
+because it has the same form.
+
+01:14:57.820 --> 01:14:59.860 align:middle line:84%
+Well, think again
+because when you
+
+01:14:59.860 --> 01:15:02.080 align:middle line:84%
+get to the second derivative,
+this doesn't work.
+
+01:15:02.080 --> 01:15:04.000 align:middle line:90%
+You can't just guess the answer.
+
+01:15:04.000 --> 01:15:07.953 align:middle line:84%
+And that may be relevant because
+we will be talking about--
+
+01:15:07.953 --> 01:15:09.370 align:middle line:84%
+we're talking about
+the Laplacian.
+
+01:15:09.370 --> 01:15:11.440 align:middle line:84%
+So right there,
+if you were trying
+
+01:15:11.440 --> 01:15:14.620 align:middle line:84%
+to prove that theorem I said
+about rotational symmetry,
+
+01:15:14.620 --> 01:15:16.750 align:middle line:84%
+you'd need to get
+second derivatives,
+
+01:15:16.750 --> 01:15:18.130 align:middle line:90%
+and then this wouldn't work.
+
+01:15:18.130 --> 01:15:20.970 align:middle line:90%
+Anyway, so I'm going to do that.
+
+01:15:20.970 --> 01:15:24.340 align:middle line:84%
+I'm going to rotate
+these coordinate systems,
+
+01:15:24.340 --> 01:15:26.935 align:middle line:84%
+and then I'm going to end
+up with something like--
+
+01:15:26.935 --> 01:15:50.400 align:middle line:90%
+
+
+01:15:50.400 --> 01:15:54.480 align:middle line:84%
+which relates the image
+measurements to the slope.
+
+01:15:54.480 --> 01:15:58.240 align:middle line:84%
+And the details of the
+equation isn't so important.
+
+01:15:58.240 --> 01:16:00.630 align:middle line:84%
+What's important is that I
+can be at a particular point
+
+01:16:00.630 --> 01:16:01.350 align:middle line:90%
+in the image.
+
+01:16:01.350 --> 01:16:05.758 align:middle line:84%
+I read off the brightness,
+and I compute this quantity.
+
+01:16:05.758 --> 01:16:07.050 align:middle line:90%
+The other things are all known.
+
+01:16:07.050 --> 01:16:08.820 align:middle line:84%
+I know where the
+light source is.
+
+01:16:08.820 --> 01:16:10.875 align:middle line:84%
+And I've got the slope,
+which is amazing.
+
+01:16:10.875 --> 01:16:15.360 align:middle line:90%
+
+
+01:16:15.360 --> 01:16:18.870 align:middle line:84%
+I have the slope of the surface
+in a particular direction,
+
+01:16:18.870 --> 01:16:24.090 align:middle line:90%
+and that's enough.
+
+01:16:24.090 --> 01:16:30.060 align:middle line:84%
+We can now reconstruct
+the surface.
+
+01:16:30.060 --> 01:16:35.040 align:middle line:84%
+But this did require that we
+rotate the coordinate system,
+
+01:16:35.040 --> 01:16:36.970 align:middle line:84%
+that we have a
+particular direction.
+
+01:16:36.970 --> 01:16:38.980 align:middle line:84%
+And that's going to be
+true in the general case.
+
+01:16:38.980 --> 01:16:42.060 align:middle line:84%
+So this is only
+for Hapke, where we
+
+01:16:42.060 --> 01:16:44.940 align:middle line:84%
+have nice, straight
+line isophotes
+
+01:16:44.940 --> 01:16:46.530 align:middle line:90%
+in the reflections map.
+
+01:16:46.530 --> 01:16:48.570 align:middle line:90%
+But we'll generalize that.
+
+01:16:48.570 --> 01:16:51.760 align:middle line:84%
+And OK, so what do
+we do with that?
+
+01:16:51.760 --> 01:16:53.430 align:middle line:84%
+Well, we went over
+this a little bit
+
+01:16:53.430 --> 01:17:00.285 align:middle line:84%
+last time because we can just
+integrate out z of x is--
+
+01:17:00.285 --> 01:17:10.460 align:middle line:90%
+
+
+01:17:10.460 --> 01:17:12.760 align:middle line:90%
+right, so we have the slope.
+
+01:17:12.760 --> 01:17:14.470 align:middle line:90%
+We just integrate it out.
+
+01:17:14.470 --> 01:17:18.490 align:middle line:84%
+In terms of discrete
+implementation, we're here.
+
+01:17:18.490 --> 01:17:22.270 align:middle line:84%
+We go a small distance delta
+x-- like, I don't know, a pixel.
+
+01:17:22.270 --> 01:17:23.660 align:middle line:90%
+We know the slope.
+
+01:17:23.660 --> 01:17:27.370 align:middle line:84%
+So we know how
+much z is changing.
+
+01:17:27.370 --> 01:17:29.740 align:middle line:84%
+Right, so we have
+a new value of z
+
+01:17:29.740 --> 01:17:32.620 align:middle line:84%
+And then we look at the
+image and say, what's
+
+01:17:32.620 --> 01:17:33.790 align:middle line:90%
+the brightness here?
+
+01:17:33.790 --> 01:17:38.050 align:middle line:84%
+And using that formula, we
+find a new value for p prime,
+
+01:17:38.050 --> 01:17:40.420 align:middle line:90%
+and we continue.
+
+01:17:40.420 --> 01:17:42.670 align:middle line:84%
+We take another
+little step delta x,
+
+01:17:42.670 --> 01:17:45.830 align:middle line:90%
+and we get there and so on.
+
+01:17:45.830 --> 01:17:49.270 align:middle line:84%
+And so we can build up a
+shape in the discrete world.
+
+01:17:49.270 --> 01:17:51.820 align:middle line:84%
+And we can go the other
+direction as well.
+
+01:17:51.820 --> 01:17:58.290 align:middle line:84%
+We can go minus delta x and
+build up a profile this way.
+
+01:17:58.290 --> 01:18:02.430 align:middle line:84%
+So that's kind of amazing
+that you can do that.
+
+01:18:02.430 --> 01:18:04.320 align:middle line:90%
+Well, that's a single profile.
+
+01:18:04.320 --> 01:18:08.790 align:middle line:84%
+But now in the image,
+we have the y direction
+
+01:18:08.790 --> 01:18:10.140 align:middle line:90%
+to deal with as well.
+
+01:18:10.140 --> 01:18:23.250 align:middle line:84%
+But we can do this
+for any y, right?
+
+01:18:23.250 --> 01:18:26.340 align:middle line:84%
+But in each case, we're
+confined to running along a row.
+
+01:18:26.340 --> 01:18:28.620 align:middle line:84%
+There's no interaction
+between the rows.
+
+01:18:28.620 --> 01:18:32.610 align:middle line:84%
+We just treat it as a 1D
+problem along each row.
+
+01:18:32.610 --> 01:18:35.020 align:middle line:84%
+We read off the
+brightness at each pixel.
+
+01:18:35.020 --> 01:18:38.070 align:middle line:84%
+We convert it to the
+slope using that formula
+
+01:18:38.070 --> 01:18:43.090 align:middle line:84%
+and then use that slope
+to see where we go.
+
+01:18:43.090 --> 01:18:45.660 align:middle line:84%
+So there are couple
+of things about this
+
+01:18:45.660 --> 01:18:46.720 align:middle line:90%
+that are interesting.
+
+01:18:46.720 --> 01:18:51.600 align:middle line:84%
+So one is that if I
+add a constant to z,
+
+01:18:51.600 --> 01:18:52.800 align:middle line:90%
+does anything change?
+
+01:18:52.800 --> 01:18:56.980 align:middle line:90%
+
+
+01:18:56.980 --> 01:18:59.970 align:middle line:84%
+So in fact, let's go
+back to this one up here,
+
+01:18:59.970 --> 01:19:03.570 align:middle line:84%
+this overdetermined
+problem which
+
+01:19:03.570 --> 01:19:04.760 align:middle line:90%
+has now sort of disappeared.
+
+01:19:04.760 --> 01:19:07.410 align:middle line:90%
+
+
+01:19:07.410 --> 01:19:14.440 align:middle line:84%
+If you add a constant to z,
+does the Laplacian of z change?
+
+01:19:14.440 --> 01:19:15.130 align:middle line:90%
+No, right?
+
+01:19:15.130 --> 01:19:18.430 align:middle line:84%
+So that's interesting
+because that means
+
+01:19:18.430 --> 01:19:20.200 align:middle line:90%
+that, OK, you can recover z.
+
+01:19:20.200 --> 01:19:23.320 align:middle line:84%
+But actually, the absolute
+height of z you don't know.
+
+01:19:23.320 --> 01:19:26.530 align:middle line:84%
+And that's reasonable because
+if brightness depends on surface
+
+01:19:26.530 --> 01:19:29.410 align:middle line:84%
+orientation, then moving
+the surface up and down
+
+01:19:29.410 --> 01:19:31.190 align:middle line:90%
+shouldn't have any effect.
+
+01:19:31.190 --> 01:19:34.150 align:middle line:84%
+And in particular, in the case
+of orthographic projection,
+
+01:19:34.150 --> 01:19:36.010 align:middle line:90%
+it doesn't change in any way.
+
+01:19:36.010 --> 01:19:40.160 align:middle line:84%
+It's not even magnifying
+or minifying or something.
+
+01:19:40.160 --> 01:19:43.630 align:middle line:84%
+And so similarly here,
+the shading information
+
+01:19:43.630 --> 01:19:46.600 align:middle line:84%
+tells us nothing directly
+about depth, only about
+
+01:19:46.600 --> 01:19:47.620 align:middle line:90%
+relative depth.
+
+01:19:47.620 --> 01:19:49.640 align:middle line:84%
+You know, what's the
+slope of the surface?
+
+01:19:49.640 --> 01:19:53.770 align:middle line:84%
+And so here, to actually
+get a reconstruction,
+
+01:19:53.770 --> 01:20:02.130 align:middle line:90%
+I need an initial value for z.
+
+01:20:02.130 --> 01:20:06.630 align:middle line:90%
+And, well, that's a problem.
+
+01:20:06.630 --> 01:20:09.090 align:middle line:90%
+Now if it was just--
+
+01:20:09.090 --> 01:20:11.880 align:middle line:84%
+like in the case of
+the Laplacian solution,
+
+01:20:11.880 --> 01:20:14.970 align:middle line:84%
+if it's just an overall
+change in height,
+
+01:20:14.970 --> 01:20:16.710 align:middle line:90%
+that would be easy to deal with.
+
+01:20:16.710 --> 01:20:17.790 align:middle line:90%
+That's just one unknown.
+
+01:20:17.790 --> 01:20:21.390 align:middle line:84%
+But here, we potentially have
+a different initial value
+
+01:20:21.390 --> 01:20:23.580 align:middle line:84%
+for every row that
+we're integrating along.
+
+01:20:23.580 --> 01:20:28.560 align:middle line:84%
+So you can imagine that we're
+computing these solutions,
+
+01:20:28.560 --> 01:20:36.320 align:middle line:84%
+and we have an initial
+value, say, here.
+
+01:20:36.320 --> 01:20:37.500 align:middle line:90%
+And we integrate it out.
+
+01:20:37.500 --> 01:20:40.430 align:middle line:84%
+But we can pick
+those independently,
+
+01:20:40.430 --> 01:20:42.980 align:middle line:84%
+or somebody could go
+there and measure it.
+
+01:20:42.980 --> 01:20:45.170 align:middle line:90%
+But that defeats the purpose.
+
+01:20:45.170 --> 01:20:47.630 align:middle line:84%
+We're trying to find the
+surface shape of the moon
+
+01:20:47.630 --> 01:20:49.130 align:middle line:90%
+before anyone goes there.
+
+01:20:49.130 --> 01:20:52.910 align:middle line:84%
+And so having someone go there
+and survey it kind of defeats
+
+01:20:52.910 --> 01:20:55.700 align:middle line:84%
+the purpose, although it
+does mean that you only
+
+01:20:55.700 --> 01:20:59.450 align:middle line:84%
+have to survey one curve,
+and then everything else
+
+01:20:59.450 --> 01:21:01.790 align:middle line:90%
+sprouts off from that.
+
+01:21:01.790 --> 01:21:04.850 align:middle line:84%
+And we already talked
+about various heuristics
+
+01:21:04.850 --> 01:21:10.640 align:middle line:84%
+to try and build something
+even though we don't know that.
+
+01:21:10.640 --> 01:21:16.120 align:middle line:84%
+So we don't need to have
+these initial points
+
+01:21:16.120 --> 01:21:17.980 align:middle line:90%
+along the y-axis, though.
+
+01:21:17.980 --> 01:21:23.710 align:middle line:84%
+We could have initial
+points along any curve.
+
+01:21:23.710 --> 01:21:28.330 align:middle line:84%
+So that means what we actually
+need is an initial curve.
+
+01:21:28.330 --> 01:21:32.800 align:middle line:84%
+Doesn't really matter what the
+curve is as long as it's not
+
+01:21:32.800 --> 01:21:34.450 align:middle line:90%
+parallel to the x-prime .
+
+01:21:34.450 --> 01:21:37.000 align:middle line:90%
+Axis
+
+01:21:37.000 --> 01:21:39.820 align:middle line:84%
+OK, and then now,
+we can map this back
+
+01:21:39.820 --> 01:21:46.530 align:middle line:84%
+into our original
+unrotated world.
+
+01:21:46.530 --> 01:21:53.670 align:middle line:84%
+And these profiles now
+will run at an angle.
+
+01:21:53.670 --> 01:21:57.720 align:middle line:84%
+And we have some
+sort of curve here.
+
+01:21:57.720 --> 01:22:00.030 align:middle line:84%
+Now let me introduce
+coordinates.
+
+01:22:00.030 --> 01:22:02.850 align:middle line:90%
+
+
+01:22:02.850 --> 01:22:06.420 align:middle line:84%
+Let's call the initial curve
+is some function of eta.
+
+01:22:06.420 --> 01:22:13.880 align:middle line:84%
+So initial curve is x of
+eta, y of eta, z of eta.
+
+01:22:13.880 --> 01:22:16.860 align:middle line:84%
+Right, so we'll
+assume that's given.
+
+01:22:16.860 --> 01:22:24.900 align:middle line:84%
+And then we go away from that
+using some other parameter,
+
+01:22:24.900 --> 01:22:25.710 align:middle line:90%
+[INAUDIBLE].
+
+01:22:25.710 --> 01:22:28.900 align:middle line:84%
+And that's our x
+prime in this case,
+
+01:22:28.900 --> 01:22:31.230 align:middle line:90%
+but we want to generalize that.
+
+01:22:31.230 --> 01:22:38.560 align:middle line:84%
+So this is going to be very
+similar to the general method.
+
+01:22:38.560 --> 01:22:45.350 align:middle line:84%
+And so we take a step delta
+x along this curve, which
+
+01:22:45.350 --> 01:22:48.810 align:middle line:90%
+would be a step in x prime.
+
+01:22:48.810 --> 01:22:53.490 align:middle line:90%
+And because of the rotation--
+
+01:22:53.490 --> 01:23:26.230 align:middle line:90%
+
+
+01:23:26.230 --> 01:23:28.690 align:middle line:84%
+so this is the scheme
+we're following.
+
+01:23:28.690 --> 01:23:31.500 align:middle line:84%
+So we're we
+exploring the surface
+
+01:23:31.500 --> 01:23:36.540 align:middle line:84%
+by moving along these curves,
+and from step to step,
+
+01:23:36.540 --> 01:23:37.710 align:middle line:90%
+this is what we do.
+
+01:23:37.710 --> 01:23:42.900 align:middle line:84%
+We have delta x and
+delta y change in a way
+
+01:23:42.900 --> 01:23:47.820 align:middle line:84%
+that's at an angle, theta
+s, in this original xy
+
+01:23:47.820 --> 01:23:48.630 align:middle line:90%
+coordinate system.
+
+01:23:48.630 --> 01:23:51.047 align:middle line:84%
+I've gone back to that system
+because in general, we won't
+
+01:23:51.047 --> 01:23:52.590 align:middle line:90%
+be able to use this trick.
+
+01:23:52.590 --> 01:23:55.870 align:middle line:84%
+It's only for Hapke
+surfaces that it works.
+
+01:23:55.870 --> 01:23:57.870 align:middle line:84%
+And so you can see the
+numerical calculation
+
+01:23:57.870 --> 01:24:00.010 align:middle line:90%
+is very straightforward.
+
+01:24:00.010 --> 01:24:01.650 align:middle line:90%
+We pick up the image brightness.
+
+01:24:01.650 --> 01:24:03.810 align:middle line:84%
+We plug it into
+this formula, and we
+
+01:24:03.810 --> 01:24:06.610 align:middle line:90%
+get a step in the z direction.
+
+01:24:06.610 --> 01:24:11.280 align:middle line:84%
+And so we just continue doing
+that and explore that curve.
+
+01:24:11.280 --> 01:24:13.140 align:middle line:84%
+And then we do the same
+for the next curve,
+
+01:24:13.140 --> 01:24:14.940 align:middle line:84%
+and they can be
+computed independently.
+
+01:24:14.940 --> 01:24:17.040 align:middle line:84%
+So you can do them in
+parallel if you want.
+
+01:24:17.040 --> 01:24:19.980 align:middle line:90%
+
+
+01:24:19.980 --> 01:24:21.030 align:middle line:90%
+Just one little note--
+
+01:24:21.030 --> 01:24:24.110 align:middle line:90%
+
+
+01:24:24.110 --> 01:24:30.190 align:middle line:84%
+you can change the speed that
+you explore the solution in
+
+01:24:30.190 --> 01:24:34.990 align:middle line:84%
+because if this tells me to
+take a step delta x, delta y,
+
+01:24:34.990 --> 01:24:39.400 align:middle line:84%
+delta z, maybe I'll
+take 2 delta x, 2 delta
+
+01:24:39.400 --> 01:24:42.940 align:middle line:90%
+y, 2 delta z or a half.
+
+01:24:42.940 --> 01:24:44.410 align:middle line:90%
+And how would I decide?
+
+01:24:44.410 --> 01:24:47.080 align:middle line:84%
+Well, suppose that you
+only move 1/100 of a pixel.
+
+01:24:47.080 --> 01:24:50.770 align:middle line:84%
+That's probably a bad
+choice for increment.
+
+01:24:50.770 --> 01:24:52.503 align:middle line:90%
+Or suppose you move 10 pixels.
+
+01:24:52.503 --> 01:24:53.920 align:middle line:84%
+That's a bad choice
+for increment.
+
+01:24:53.920 --> 01:24:55.330 align:middle line:90%
+You want to reduce it.
+
+01:24:55.330 --> 01:24:57.970 align:middle line:84%
+And the convenient thing is we
+can easily change the speed.
+
+01:24:57.970 --> 01:25:01.820 align:middle line:84%
+We just multiply all three
+of them by the same constant.
+
+01:25:01.820 --> 01:25:05.770 align:middle line:84%
+And so if you want
+simple equations,
+
+01:25:05.770 --> 01:25:07.930 align:middle line:84%
+we can just multiply
+by that constant,
+
+01:25:07.930 --> 01:25:11.650 align:middle line:84%
+and you get a somewhat
+simpler looking expression.
+
+01:25:11.650 --> 01:25:14.240 align:middle line:90%
+
+
+01:25:14.240 --> 01:25:17.935 align:middle line:84%
+Right, so we're moving in the
+x direction proportional to qs.
+
+01:25:17.935 --> 01:25:20.060 align:middle line:84%
+We're moving in the y
+direction proportional to ps.
+
+01:25:20.060 --> 01:25:21.240 align:middle line:90%
+And those are fixed.
+
+01:25:21.240 --> 01:25:22.640 align:middle line:90%
+We're just driving along.
+
+01:25:22.640 --> 01:25:26.490 align:middle line:84%
+And then in the z direction
+we have this simple formula.
+
+01:25:26.490 --> 01:25:29.900 align:middle line:84%
+And so what we'll
+do next time is
+
+01:25:29.900 --> 01:25:33.050 align:middle line:84%
+generalize this to
+arbitrary reflectance map,
+
+01:25:33.050 --> 01:25:36.950 align:middle line:90%
+not just Hapke-type surfaces.
+
+01:25:36.950 --> 01:25:39.800 align:middle line:84%
+And please do have a
+look online for pictures
+
+01:25:39.800 --> 01:25:46.670 align:middle line:84%
+of images taken by scanning
+electron microscope.
+
+01:25:46.670 --> 01:25:49.250 align:middle line:84%
+They're really neat,
+and they provide
+
+01:25:49.250 --> 01:25:54.410 align:middle line:84%
+nice examples of shading and our
+ability to interpret shading.
+
+01:25:54.410 --> 01:25:55.960 align:middle line:90%
+So--
+
+01:25:55.960 --> 01:26:01.309 align:middle line:90%

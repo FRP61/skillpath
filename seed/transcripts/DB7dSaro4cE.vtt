@@ -1,0 +1,4369 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.856 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.856 --> 00:00:04.760 align:middle line:90%
+[RUSTLING]
+
+00:00:04.760 --> 00:00:05.712 align:middle line:90%
+[CLICKING]
+
+00:00:05.712 --> 00:00:10.310 align:middle line:90%
+
+
+00:00:10.310 --> 00:00:14.090 align:middle line:84%
+PROFESSOR: OK, so we're going
+to continue our discussion today
+
+00:00:14.090 --> 00:00:16.230 align:middle line:90%
+of redistribution and fairness.
+
+00:00:16.230 --> 00:00:18.500 align:middle line:84%
+Remember, we talked about
+how most of this class
+
+00:00:18.500 --> 00:00:22.430 align:middle line:84%
+was just about efficiency and
+we had that simple measure
+
+00:00:22.430 --> 00:00:25.200 align:middle line:84%
+of welfare, which is just adding
+consumer and producer surplus.
+
+00:00:25.200 --> 00:00:27.140 align:middle line:84%
+We talked last time
+about why that might not
+
+00:00:27.140 --> 00:00:30.140 align:middle line:84%
+be the right measure
+and how we can actually
+
+00:00:30.140 --> 00:00:32.369 align:middle line:84%
+do interpersonal
+comparisons in economics,
+
+00:00:32.369 --> 00:00:35.360 align:middle line:84%
+how it can move beyond the
+simple addition of consumer
+
+00:00:35.360 --> 00:00:39.140 align:middle line:84%
+producer surplus to richer
+interpersonal comparisons,
+
+00:00:39.140 --> 00:00:41.220 align:middle line:90%
+using a social welfare function.
+
+00:00:41.220 --> 00:00:43.970 align:middle line:84%
+And then we talked about the
+inherent equity efficiency
+
+00:00:43.970 --> 00:00:44.910 align:middle line:90%
+trade-off.
+
+00:00:44.910 --> 00:00:46.700 align:middle line:84%
+We went through a
+model that illustrated
+
+00:00:46.700 --> 00:00:49.620 align:middle line:84%
+the inefficiencies that
+come from the leaky bucket.
+
+00:00:49.620 --> 00:00:52.670 align:middle line:84%
+And we started, and finished
+in section, an example how
+
+00:00:52.670 --> 00:00:54.180 align:middle line:90%
+you can put that all together.
+
+00:00:54.180 --> 00:00:57.110 align:middle line:84%
+How you can take the
+concept of leaky bucket,
+
+00:00:57.110 --> 00:00:59.520 align:middle line:84%
+together with the concept
+of social welfare,
+
+00:00:59.520 --> 00:01:03.020 align:middle line:84%
+and use it to decide if a
+given redistribution raises
+
+00:01:03.020 --> 00:01:04.230 align:middle line:90%
+social welfare or lowers it.
+
+00:01:04.230 --> 00:01:08.510 align:middle line:84%
+In other words, is the benefit
+of redistributing the pie worth
+
+00:01:08.510 --> 00:01:09.720 align:middle line:90%
+shrinking the pie?
+
+00:01:09.720 --> 00:01:11.470 align:middle line:90%
+That's what it comes down to.
+
+00:01:11.470 --> 00:01:13.470 align:middle line:84%
+OK, we know how to maximize
+the size of the pie.
+
+00:01:13.470 --> 00:01:14.180 align:middle line:90%
+We learned that.
+
+00:01:14.180 --> 00:01:16.947 align:middle line:84%
+We were done with that, and
+we're with perfect competition.
+
+00:01:16.947 --> 00:01:18.780 align:middle line:84%
+We know how to maximize
+the size of the pie.
+
+00:01:18.780 --> 00:01:21.470 align:middle line:84%
+The question is, is it
+worth shrinking the pie
+
+00:01:21.470 --> 00:01:23.330 align:middle line:90%
+to redistribute the resources?
+
+00:01:23.330 --> 00:01:24.830 align:middle line:84%
+Now, what I want
+to talk about today
+
+00:01:24.830 --> 00:01:26.670 align:middle line:90%
+is how we do it in practice.
+
+00:01:26.670 --> 00:01:29.270 align:middle line:84%
+What do we do in practice
+to actually redistribute
+
+00:01:29.270 --> 00:01:30.210 align:middle line:90%
+money in the US?
+
+00:01:30.210 --> 00:01:35.000 align:middle line:84%
+And, like I said,
+we have two forms,
+
+00:01:35.000 --> 00:01:37.520 align:middle line:84%
+two potential leaks
+in the bucket, two
+
+00:01:37.520 --> 00:01:40.850 align:middle line:90%
+steps to redistributing money.
+
+00:01:40.850 --> 00:01:45.000 align:middle line:84%
+One is to tax the people
+who have the resources,
+
+00:01:45.000 --> 00:01:48.870 align:middle line:84%
+and the other is to transfer
+money to those who don't.
+
+00:01:48.870 --> 00:01:51.630 align:middle line:84%
+So I want to talk today about
+both sides of that equation.
+
+00:01:51.630 --> 00:01:55.650 align:middle line:84%
+Once again, doing what I do
+in about 12 lectures in 1441,
+
+00:01:55.650 --> 00:01:58.290 align:middle line:84%
+in one lecture here,
+at a very broad level,
+
+00:01:58.290 --> 00:02:01.510 align:middle line:84%
+to understand how taxation and
+transfers work in our country,
+
+00:02:01.510 --> 00:02:04.470 align:middle line:84%
+and how, in practice,
+we implement
+
+00:02:04.470 --> 00:02:08.650 align:middle line:84%
+the idea of redistributing
+social wealth.
+
+00:02:08.650 --> 00:02:10.419 align:middle line:90%
+Let's start with figure 23-1.
+
+00:02:10.419 --> 00:02:12.940 align:middle line:84%
+The figure say, all
+be from my textbook.
+
+00:02:12.940 --> 00:02:18.160 align:middle line:84%
+Figure 23-1 shows how we
+raise money in America.
+
+00:02:18.160 --> 00:02:19.750 align:middle line:90%
+This is a simple pie chart.
+
+00:02:19.750 --> 00:02:23.310 align:middle line:84%
+So about 37% of the
+money we raise in America
+
+00:02:23.310 --> 00:02:26.020 align:middle line:90%
+is from individual income taxes.
+
+00:02:26.020 --> 00:02:28.807 align:middle line:84%
+That's the taxes you
+file every April 15.
+
+00:02:28.807 --> 00:02:30.390 align:middle line:84%
+You probably haven't
+much yet, but you
+
+00:02:30.390 --> 00:02:31.860 align:middle line:90%
+will when you're grown-ups.
+
+00:02:31.860 --> 00:02:36.780 align:middle line:84%
+The next biggest is Social
+Security contributions.
+
+00:02:36.780 --> 00:02:40.060 align:middle line:84%
+These are what we
+call payroll taxes.
+
+00:02:40.060 --> 00:02:42.028 align:middle line:84%
+These differ from
+income taxes in that
+
+00:02:42.028 --> 00:02:44.320 align:middle line:84%
+you don't pay it on your
+income at the end of the year.
+
+00:02:44.320 --> 00:02:47.110 align:middle line:84%
+You pay it on your earnings
+as the year goes on.
+
+00:02:47.110 --> 00:02:48.570 align:middle line:84%
+If you've ever
+earned money, you'll
+
+00:02:48.570 --> 00:02:51.960 align:middle line:84%
+see there's a line on your
+stub called FICA or another one
+
+00:02:51.960 --> 00:02:53.050 align:middle line:90%
+called Medicare.
+
+00:02:53.050 --> 00:02:55.660 align:middle line:84%
+These are our federal
+payroll contributions,
+
+00:02:55.660 --> 00:02:58.090 align:middle line:84%
+and that is the second
+biggest source of revenue.
+
+00:02:58.090 --> 00:02:59.850 align:middle line:84%
+The third biggest
+source of revenue
+
+00:02:59.850 --> 00:03:04.920 align:middle line:84%
+is consumption taxes, mostly
+state sales taxes, but also
+
+00:03:04.920 --> 00:03:07.260 align:middle line:84%
+excise taxes, on things
+like alcohol and cigarettes,
+
+00:03:07.260 --> 00:03:11.610 align:middle line:84%
+that specific taxes on
+alcohol, cigarettes, and gas.
+
+00:03:11.610 --> 00:03:14.980 align:middle line:84%
+The fourth biggest
+is the property tax,
+
+00:03:14.980 --> 00:03:19.470 align:middle line:84%
+which is basically the tax you
+pay on the value of your house.
+
+00:03:19.470 --> 00:03:22.440 align:middle line:84%
+And the fifth biggest,
+besides the other, actually
+
+00:03:22.440 --> 00:03:25.090 align:middle line:84%
+the sixth biggest after other,
+is a corporate income tax.
+
+00:03:25.090 --> 00:03:28.680 align:middle line:84%
+We only raise one in
+every $20 in America
+
+00:03:28.680 --> 00:03:31.140 align:middle line:90%
+from taxing corporations.
+
+00:03:31.140 --> 00:03:31.888 align:middle line:90%
+Think about that.
+
+00:03:31.888 --> 00:03:32.680 align:middle line:90%
+Look at this graph.
+
+00:03:32.680 --> 00:03:36.900 align:middle line:84%
+We raise 37% for income
+taxes, 25% for Social Security
+
+00:03:36.900 --> 00:03:40.530 align:middle line:84%
+contributions, 17% for
+consumption taxes, all taxes
+
+00:03:40.530 --> 00:03:45.420 align:middle line:84%
+that fall on the average
+Joe, and 5% from the taxes
+
+00:03:45.420 --> 00:03:47.730 align:middle line:90%
+raised on corporations.
+
+00:03:47.730 --> 00:03:49.530 align:middle line:90%
+How should we feel about that?
+
+00:03:49.530 --> 00:03:52.530 align:middle line:84%
+Should that make us irate, that
+we're favoring corporations,
+
+00:03:52.530 --> 00:03:53.350 align:middle line:90%
+or not?
+
+00:03:53.350 --> 00:03:55.890 align:middle line:84%
+It turns out the
+answer is not obvious,
+
+00:03:55.890 --> 00:03:59.650 align:middle line:84%
+because to understand
+the answer we need to,
+
+00:03:59.650 --> 00:04:02.580 align:middle line:84%
+when we talk about
+taxation, we need
+
+00:04:02.580 --> 00:04:06.840 align:middle line:84%
+to think about the fairness
+of the whole tax system,
+
+00:04:06.840 --> 00:04:12.180 align:middle line:84%
+or what we call in economics,
+the incidence of taxes.
+
+00:04:12.180 --> 00:04:14.740 align:middle line:90%
+Who actually bears the tax?
+
+00:04:14.740 --> 00:04:18.720 align:middle line:84%
+And it turns out, this
+chart is very misleading.
+
+00:04:18.720 --> 00:04:21.390 align:middle line:84%
+Because it turns
+out the party that
+
+00:04:21.390 --> 00:04:23.310 align:middle line:84%
+sends the money
+to the government
+
+00:04:23.310 --> 00:04:25.770 align:middle line:84%
+is not necessarily the
+party that actually
+
+00:04:25.770 --> 00:04:28.898 align:middle line:84%
+bears the burden of the tax,
+which is sort of weird, right?
+
+00:04:28.898 --> 00:04:30.190 align:middle line:90%
+You say, well, how can that be?
+
+00:04:30.190 --> 00:04:32.023 align:middle line:84%
+They're sending the
+money to the government.
+
+00:04:32.023 --> 00:04:35.550 align:middle line:84%
+And the answer is it ignores
+the fact that the market reacts
+
+00:04:35.550 --> 00:04:36.960 align:middle line:90%
+to taxation.
+
+00:04:36.960 --> 00:04:41.580 align:middle line:84%
+And that incidence is about
+who ultimately bears the burden
+
+00:04:41.580 --> 00:04:44.520 align:middle line:90%
+after the market has responded.
+
+00:04:44.520 --> 00:04:48.090 align:middle line:84%
+So we're going to define
+economic incidence of a tax
+
+00:04:48.090 --> 00:04:51.840 align:middle line:84%
+as the difference in an
+individual's resources
+
+00:04:51.840 --> 00:04:54.900 align:middle line:84%
+before and after
+a tax is imposed.
+
+00:04:54.900 --> 00:04:56.760 align:middle line:84%
+The economic incidence
+is not the amount
+
+00:04:56.760 --> 00:04:58.030 align:middle line:90%
+they send to the government.
+
+00:04:58.030 --> 00:05:00.690 align:middle line:84%
+It's the difference
+in their resources
+
+00:05:00.690 --> 00:05:04.030 align:middle line:84%
+from before to after
+the tax is imposed.
+
+00:05:04.030 --> 00:05:07.360 align:middle line:84%
+And we'll see that can end
+up being very different,
+
+00:05:07.360 --> 00:05:10.230 align:middle line:84%
+the amount, than the
+check they actually write.
+
+00:05:10.230 --> 00:05:20.070 align:middle line:84%
+To understand why, let's
+look at figure 23-2.
+
+00:05:20.070 --> 00:05:23.790 align:middle line:84%
+Figure 23-2 is an example of
+a market, the market for gas.
+
+00:05:23.790 --> 00:05:24.820 align:middle line:90%
+Gas is the market.
+
+00:05:24.820 --> 00:05:27.000 align:middle line:84%
+We have a specific
+excise tax on gas,
+
+00:05:27.000 --> 00:05:28.510 align:middle line:90%
+a certain amount per gallon.
+
+00:05:28.510 --> 00:05:29.860 align:middle line:90%
+There's a federal excise tax.
+
+00:05:29.860 --> 00:05:32.880 align:middle line:84%
+Then states layer excise
+tax on top of that.
+
+00:05:32.880 --> 00:05:35.880 align:middle line:84%
+So let's start by thinking
+about the market for gas,
+
+00:05:35.880 --> 00:05:37.780 align:middle line:84%
+standard supply
+and demand model.
+
+00:05:37.780 --> 00:05:40.530 align:middle line:84%
+You've got the quantity of gas
+on the x-axis, the price of gas
+
+00:05:40.530 --> 00:05:41.700 align:middle line:90%
+and the y-axis.
+
+00:05:41.700 --> 00:05:43.410 align:middle line:84%
+In this highly
+out of date graph,
+
+00:05:43.410 --> 00:05:45.040 align:middle line:84%
+that clearly needs
+to be updated,
+
+00:05:45.040 --> 00:05:48.330 align:middle line:84%
+I've got us selling 100
+billion gallons of gas at $1.50
+
+00:05:48.330 --> 00:05:49.120 align:middle line:90%
+a gallon.
+
+00:05:49.120 --> 00:05:51.370 align:middle line:90%
+My fantasies of past life.
+
+00:05:51.370 --> 00:05:52.330 align:middle line:90%
+OK.
+
+00:05:52.330 --> 00:05:55.480 align:middle line:84%
+So imagine we're initially
+in that equilibrium.
+
+00:05:55.480 --> 00:05:57.470 align:middle line:84%
+And remember, that
+is the equilibrium,
+
+00:05:57.470 --> 00:05:59.095 align:middle line:84%
+remember the definition
+of equilibrium,
+
+00:05:59.095 --> 00:06:01.220 align:middle line:84%
+that makes both producers
+and consumers happy.
+
+00:06:01.220 --> 00:06:05.380 align:middle line:84%
+Producers are willing to sell
+100 billion gallons at $1.50
+
+00:06:05.380 --> 00:06:06.260 align:middle line:90%
+a gallon.
+
+00:06:06.260 --> 00:06:09.580 align:middle line:84%
+Consumers are willing to buy
+100 billion gallons at $1.50
+
+00:06:09.580 --> 00:06:10.250 align:middle line:90%
+a gallon.
+
+00:06:10.250 --> 00:06:12.970 align:middle line:90%
+The market is in equilibrium.
+
+00:06:12.970 --> 00:06:21.140 align:middle line:84%
+Now, imagine that we levy
+a tax of $0.50 per gallon.
+
+00:06:21.140 --> 00:06:24.100 align:middle line:84%
+Let's say we levy it on
+the producers of gas.
+
+00:06:24.100 --> 00:06:25.600 align:middle line:84%
+Let's say we go to
+the gas companies
+
+00:06:25.600 --> 00:06:27.280 align:middle line:90%
+and say, look, for every--
+
+00:06:27.280 --> 00:06:28.880 align:middle line:90%
+you rich gas companies.
+
+00:06:28.880 --> 00:06:31.125 align:middle line:84%
+Gas companies are
+making record profits.
+
+00:06:31.125 --> 00:06:32.750 align:middle line:84%
+So we go to them and
+say you know what,
+
+00:06:32.750 --> 00:06:34.240 align:middle line:90%
+you rich oil and gas companies?
+
+00:06:34.240 --> 00:06:36.440 align:middle line:84%
+For every gallon
+of gas you sell,
+
+00:06:36.440 --> 00:06:38.590 align:middle line:84%
+we're going to make you
+send a check for $0.50
+
+00:06:38.590 --> 00:06:40.882 align:middle line:84%
+to the government because
+you're making too much money,
+
+00:06:40.882 --> 00:06:44.150 align:middle line:84%
+and we want to tax
+you, but not consumers.
+
+00:06:44.150 --> 00:06:46.220 align:middle line:84%
+We want to tax the
+greedy corporations.
+
+00:06:46.220 --> 00:06:50.320 align:middle line:84%
+So we say $0.50 per gallon, you
+have to write a check $0.50 per
+
+00:06:50.320 --> 00:06:51.230 align:middle line:90%
+gallon you sell.
+
+00:06:51.230 --> 00:06:52.670 align:middle line:90%
+What does that do to our graph?
+
+00:06:52.670 --> 00:06:56.030 align:middle line:84%
+Well, think of it from the
+producer's perspective.
+
+00:06:56.030 --> 00:07:00.410 align:middle line:84%
+What you've done is simply
+raise their marginal cost.
+
+00:07:00.410 --> 00:07:02.940 align:middle line:84%
+Whatever the marginal
+cost was before,
+
+00:07:02.940 --> 00:07:06.935 align:middle line:84%
+it's now $0.50 per gallon higher
+because for every gallon they
+
+00:07:06.935 --> 00:07:08.810 align:middle line:84%
+produce, they have to
+spend $0.50 more paying
+
+00:07:08.810 --> 00:07:10.070 align:middle line:90%
+the government.
+
+00:07:10.070 --> 00:07:15.830 align:middle line:84%
+So that acts as a shift
+inward in their supply curve.
+
+00:07:15.830 --> 00:07:18.800 align:middle line:84%
+In other words, the
+point is, before,
+
+00:07:18.800 --> 00:07:26.070 align:middle line:84%
+they were happy to provide
+100 billion gallons at $1.50.
+
+00:07:26.070 --> 00:07:30.000 align:middle line:84%
+But now, if you want to supply
+150, 100 billion gallons,
+
+00:07:30.000 --> 00:07:31.620 align:middle line:90%
+you're going to pay them $2.
+
+00:07:31.620 --> 00:07:32.240 align:middle line:90%
+Why?
+
+00:07:32.240 --> 00:07:35.390 align:middle line:84%
+Well, because in this
+perfectly competitive market,
+
+00:07:35.390 --> 00:07:37.512 align:middle line:84%
+there were 0 profit
+before at $1.50.
+
+00:07:37.512 --> 00:07:39.720 align:middle line:84%
+If they're spending $0.50
+a gallon in the government,
+
+00:07:39.720 --> 00:07:42.050 align:middle line:84%
+they have to make $2
+to be 0 profit now.
+
+00:07:42.050 --> 00:07:44.070 align:middle line:84%
+So this is, that's what
+they'd have to get.
+
+00:07:44.070 --> 00:07:45.390 align:middle line:90%
+So we get a shift in supply.
+
+00:07:45.390 --> 00:07:48.200 align:middle line:84%
+And, therefore, through the
+adjustment equilibrium we get
+
+00:07:48.200 --> 00:07:52.610 align:middle line:84%
+a new outcome, which is we
+get a new equilibrium point D,
+
+00:07:52.610 --> 00:07:56.350 align:middle line:84%
+which is since supplies
+shifted inward,
+
+00:07:56.350 --> 00:07:59.980 align:middle line:84%
+we get a new equilibrium with
+only $90 billion gallons of gas
+
+00:07:59.980 --> 00:08:03.820 align:middle line:90%
+being sold at a price of $1.80.
+
+00:08:03.820 --> 00:08:04.730 align:middle line:90%
+Why do we get there?
+
+00:08:04.730 --> 00:08:05.860 align:middle line:84%
+Well, it's a standard
+market adjustment
+
+00:08:05.860 --> 00:08:07.480 align:middle line:90%
+we've been through already.
+
+00:08:07.480 --> 00:08:09.310 align:middle line:84%
+And it could be
+$1.80, it could be--
+
+00:08:09.310 --> 00:08:11.210 align:middle line:84%
+I'm not saying this is
+the definite answer,
+
+00:08:11.210 --> 00:08:13.460 align:middle line:84%
+but it's just an example of
+how a market would adjust.
+
+00:08:13.460 --> 00:08:14.230 align:middle line:90%
+OK?
+
+00:08:14.230 --> 00:08:16.535 align:middle line:90%
+Questions about that?
+
+00:08:16.535 --> 00:08:18.410 align:middle line:84%
+Just an example of how
+a market would adjust.
+
+00:08:18.410 --> 00:08:24.320 align:middle line:84%
+Now let's ask what is
+the burden on producers.
+
+00:08:24.320 --> 00:08:28.250 align:middle line:84%
+What is the producer
+burden from this tax?
+
+00:08:28.250 --> 00:08:31.365 align:middle line:84%
+Well, let's just do
+some simple math.
+
+00:08:31.365 --> 00:08:41.360 align:middle line:90%
+
+
+00:08:41.360 --> 00:08:45.730 align:middle line:90%
+The producer used to get $1.50.
+
+00:08:45.730 --> 00:08:52.090 align:middle line:90%
+So they used to get $1.50.
+
+00:08:52.090 --> 00:08:58.390 align:middle line:84%
+Now they have to send
+$0.50 to the government.
+
+00:08:58.390 --> 00:09:03.490 align:middle line:84%
+But they now get
+$1.80 per gallon.
+
+00:09:03.490 --> 00:09:08.740 align:middle line:84%
+So on net, their
+burden is $0.20.
+
+00:09:08.740 --> 00:09:11.630 align:middle line:84%
+That is, they are bearing
+a burden of $0.20.
+
+00:09:11.630 --> 00:09:14.620 align:middle line:84%
+And you can see that, if
+you look at the graph,
+
+00:09:14.620 --> 00:09:20.900 align:middle line:90%
+the producer used to get $1.50.
+
+00:09:20.900 --> 00:09:23.110 align:middle line:90%
+Now they get $1.80.
+
+00:09:23.110 --> 00:09:24.533 align:middle line:90%
+So they get $0.30 more a gallon.
+
+00:09:24.533 --> 00:09:26.450 align:middle line:84%
+But they have to send
+$0.50 to the government.
+
+00:09:26.450 --> 00:09:28.630 align:middle line:90%
+So on net, they're out 20.
+
+00:09:28.630 --> 00:09:31.690 align:middle line:90%
+On net, they're out $0.20.
+
+00:09:31.690 --> 00:09:33.820 align:middle line:90%
+What's the consumer burden?
+
+00:09:33.820 --> 00:09:37.420 align:middle line:90%
+Well, the consumer used to pay--
+
+00:09:37.420 --> 00:09:43.810 align:middle line:84%
+the consumer used
+to-- now pays $1.80.
+
+00:09:43.810 --> 00:09:47.350 align:middle line:84%
+It used to pay, consumer
+used to pay $1.50.
+
+00:09:47.350 --> 00:09:51.932 align:middle line:90%
+So their burden is $0.30.
+
+00:09:51.932 --> 00:09:53.640 align:middle line:84%
+You can see that once
+again in the graph.
+
+00:09:53.640 --> 00:09:56.220 align:middle line:84%
+Consumers used to pay
+$1.50, now they pay $1.80.
+
+00:09:56.220 --> 00:09:57.780 align:middle line:90%
+They're not paying $0.30 more.
+
+00:09:57.780 --> 00:09:58.950 align:middle line:90%
+So look at what happened.
+
+00:09:58.950 --> 00:10:02.720 align:middle line:84%
+Who lost more from this
+tax, consumers or producers?
+
+00:10:02.720 --> 00:10:04.370 align:middle line:90%
+Consumers.
+
+00:10:04.370 --> 00:10:07.770 align:middle line:84%
+We were trying to tax
+the greedy oil companies,
+
+00:10:07.770 --> 00:10:09.600 align:middle line:90%
+but what did we end up doing?
+
+00:10:09.600 --> 00:10:14.240 align:middle line:84%
+We ended up making consumers
+$0.30 worse per gallon
+
+00:10:14.240 --> 00:10:17.930 align:middle line:84%
+and producers only
+$0.20 worse per gallon.
+
+00:10:17.930 --> 00:10:21.110 align:middle line:84%
+That is, the incidence
+was not the same
+
+00:10:21.110 --> 00:10:23.040 align:middle line:84%
+as the amount of
+the check sent in.
+
+00:10:23.040 --> 00:10:29.940 align:middle line:84%
+Even though the producers sent
+in a check for $0.50 a gallon,
+
+00:10:29.940 --> 00:10:32.450 align:middle line:84%
+that was offset by the fact
+they're getting $0.30 more
+
+00:10:32.450 --> 00:10:33.270 align:middle line:90%
+a gallon.
+
+00:10:33.270 --> 00:10:35.400 align:middle line:84%
+So in net, they only
+were out $0.20 a gallon.
+
+00:10:35.400 --> 00:10:37.050 align:middle line:84%
+Even though consumers
+weren't touched, in theory,
+
+00:10:37.050 --> 00:10:39.175 align:middle line:84%
+the government said, I'm
+not hurting you consumers,
+
+00:10:39.175 --> 00:10:41.780 align:middle line:84%
+in practice, the consumers
+were hurt because consumers had
+
+00:10:41.780 --> 00:10:43.500 align:middle line:90%
+to pay $0.30 more a gallon.
+
+00:10:43.500 --> 00:10:48.560 align:middle line:84%
+And this is why a graph like
+figure 23-1 can be misleading.
+
+00:10:48.560 --> 00:10:51.810 align:middle line:84%
+Because think
+about corporations.
+
+00:10:51.810 --> 00:10:54.872 align:middle line:84%
+When you tax corporations,
+some what's going to happen
+
+00:10:54.872 --> 00:10:57.330 align:middle line:84%
+is the rich corporation owners
+will take it, but some of it
+
+00:10:57.330 --> 00:11:00.990 align:middle line:84%
+is they'll pass it on to
+higher prices to consumers.
+
+00:11:00.990 --> 00:11:04.158 align:middle line:84%
+So it's not like taxing
+corporations is purely
+
+00:11:04.158 --> 00:11:05.200 align:middle line:90%
+getting at the rich guys.
+
+00:11:05.200 --> 00:11:06.367 align:middle line:90%
+It's also getting consumers.
+
+00:11:06.367 --> 00:11:08.970 align:middle line:84%
+It's not as easy as that
+graph makes it look.
+
+00:11:08.970 --> 00:11:10.740 align:middle line:90%
+OK?
+
+00:11:10.740 --> 00:11:14.320 align:middle line:90%
+Now, here's something to note.
+
+00:11:14.320 --> 00:11:16.390 align:middle line:84%
+Let's note the following
+interesting phenomenon.
+
+00:11:16.390 --> 00:11:17.595 align:middle line:90%
+Look at figure 23-3.
+
+00:11:17.595 --> 00:11:20.400 align:middle line:90%
+
+
+00:11:20.400 --> 00:11:26.040 align:middle line:84%
+Imagine that we had, instead
+of taxing producers, we
+
+00:11:26.040 --> 00:11:28.822 align:middle line:84%
+tax consumers, the way the
+gas tax usually works, right.
+
+00:11:28.822 --> 00:11:30.030 align:middle line:90%
+The way the Well, let's say--
+
+00:11:30.030 --> 00:11:30.250 align:middle line:90%
+No.
+
+00:11:30.250 --> 00:11:32.310 align:middle line:84%
+Let's say the way the gas
+tax worked is literally,
+
+00:11:32.310 --> 00:11:33.940 align:middle line:84%
+it's sort of weird, but
+the government said to you,
+
+00:11:33.940 --> 00:11:36.802 align:middle line:84%
+for every gallon you buy, I'm
+going to make you send me $0.50.
+
+00:11:36.802 --> 00:11:38.260 align:middle line:84%
+It'd be a weird
+tax to think about.
+
+00:11:38.260 --> 00:11:39.940 align:middle line:84%
+Let's imagine the way
+the tax worked, OK,
+
+00:11:39.940 --> 00:11:42.065 align:middle line:84%
+is the government said,
+I'm going to track your gas
+
+00:11:42.065 --> 00:11:44.140 align:middle line:84%
+purchases, and for
+every gallon you buy,
+
+00:11:44.140 --> 00:11:46.290 align:middle line:84%
+I'm going to make
+you send me $0.50.
+
+00:11:46.290 --> 00:11:48.430 align:middle line:84%
+Well, now the supply
+curve doesn't change.
+
+00:11:48.430 --> 00:11:51.210 align:middle line:84%
+Marginal cost hasn't
+changed, but demand changes.
+
+00:11:51.210 --> 00:11:54.890 align:middle line:84%
+Consumers used to be willing
+to buy 100 billion gallons
+
+00:11:54.890 --> 00:11:58.700 align:middle line:84%
+at $1.50, but now their margin
+[INAUDIBLE] to pay falls if they
+
+00:11:58.700 --> 00:12:02.960 align:middle line:84%
+were indifferent between paying
+$1.50 for the 100,000,000,000th
+
+00:12:02.960 --> 00:12:05.820 align:middle line:84%
+gallon, now they have to
+send $0.50 to the government.
+
+00:12:05.820 --> 00:12:08.250 align:middle line:84%
+They're paying $1 for the
+100,000,000,000th gallon.
+
+00:12:08.250 --> 00:12:10.110 align:middle line:84%
+They're not willing
+to pay $1.50 anymore.
+
+00:12:10.110 --> 00:12:11.670 align:middle line:90%
+They'll only willing to pay $1.
+
+00:12:11.670 --> 00:12:12.230 align:middle line:90%
+Why?
+
+00:12:12.230 --> 00:12:14.550 align:middle line:84%
+Because that last marginal
+consumer was indifferent.
+
+00:12:14.550 --> 00:12:17.690 align:middle line:84%
+His marginal willingness to pay
+for the 100,000,000,000th gallon
+
+00:12:17.690 --> 00:12:18.560 align:middle line:90%
+was $1.50.
+
+00:12:18.560 --> 00:12:20.060 align:middle line:84%
+That's his total
+willingness to pay.
+
+00:12:20.060 --> 00:12:21.768 align:middle line:84%
+He's got to send $0.50
+to the government,
+
+00:12:21.768 --> 00:12:24.290 align:middle line:84%
+he's only willing to pay $1
+to the gas company to get that
+
+00:12:24.290 --> 00:12:24.870 align:middle line:90%
+gallon.
+
+00:12:24.870 --> 00:12:28.260 align:middle line:84%
+So that's a shift downward
+in the demand curve.
+
+00:12:28.260 --> 00:12:29.700 align:middle line:90%
+The demand curve shifts down.
+
+00:12:29.700 --> 00:12:36.170 align:middle line:84%
+We get to a new equilibrium
+with a price of $1.30.
+
+00:12:36.170 --> 00:12:39.060 align:middle line:84%
+By the way, this
+shift, this is natural.
+
+00:12:39.060 --> 00:12:41.540 align:middle line:84%
+This is because these
+curves are the same.
+
+00:12:41.540 --> 00:12:43.850 align:middle line:90%
+What is the new producer burden?
+
+00:12:43.850 --> 00:12:45.320 align:middle line:90%
+Can someone tell me?
+
+00:12:45.320 --> 00:12:46.722 align:middle line:90%
+What's the new producer burden?
+
+00:12:46.722 --> 00:12:47.930 align:middle line:90%
+What's the incidence of this?
+
+00:12:47.930 --> 00:12:49.160 align:middle line:84%
+Even though producers
+aren't sending a check
+
+00:12:49.160 --> 00:12:50.900 align:middle line:84%
+to the government,
+what is the incidence
+
+00:12:50.900 --> 00:12:53.200 align:middle line:84%
+of this tax on
+producers in this case?
+
+00:12:53.200 --> 00:12:55.760 align:middle line:90%
+
+
+00:12:55.760 --> 00:12:57.180 align:middle line:84%
+How much worse
+off our producers?
+
+00:12:57.180 --> 00:12:57.890 align:middle line:90%
+Yeah.
+
+00:12:57.890 --> 00:12:58.730 align:middle line:90%
+$0.20.
+
+00:12:58.730 --> 00:12:59.230 align:middle line:90%
+Why?
+
+00:12:59.230 --> 00:13:01.820 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:13:01.820 --> 00:13:04.560 align:middle line:90%
+
+
+00:13:04.560 --> 00:13:05.390 align:middle line:90%
+PROFESSOR: Exactly.
+
+00:13:05.390 --> 00:13:06.973 align:middle line:84%
+And same person,
+what about consumers?
+
+00:13:06.973 --> 00:13:08.960 align:middle line:90%
+How much worse off are they?
+
+00:13:08.960 --> 00:13:10.580 align:middle line:90%
+Because?
+
+00:13:10.580 --> 00:13:12.945 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:13:12.945 --> 00:13:15.240 align:middle line:90%
+
+
+00:13:15.240 --> 00:13:17.160 align:middle line:84%
+PROFESSOR: They
+saved $0.20 a gallon,
+
+00:13:17.160 --> 00:13:19.370 align:middle line:84%
+but they send a $0.50
+check to the government.
+
+00:13:19.370 --> 00:13:22.987 align:middle line:84%
+Could producers, consumers
+get a lower price,
+
+00:13:22.987 --> 00:13:25.320 align:middle line:84%
+but then they have to send
+that check to the government.
+
+00:13:25.320 --> 00:13:26.990 align:middle line:90%
+So they're worse off $0.30.
+
+00:13:26.990 --> 00:13:28.920 align:middle line:84%
+Producers, who weren't
+involved in this,
+
+00:13:28.920 --> 00:13:31.170 align:middle line:84%
+it was just a tax on
+those greedy consumers,
+
+00:13:31.170 --> 00:13:34.410 align:middle line:84%
+they're getting $0.20
+less a gallon too.
+
+00:13:34.410 --> 00:13:36.320 align:middle line:90%
+Economic incidence is not--
+
+00:13:36.320 --> 00:13:38.430 align:middle line:90%
+So two points here.
+
+00:13:38.430 --> 00:13:40.837 align:middle line:84%
+First, it hammers home the
+point that economic difference
+
+00:13:40.837 --> 00:13:42.420 align:middle line:84%
+is different than
+who sends the check.
+
+00:13:42.420 --> 00:13:44.780 align:middle line:84%
+But second of all, it
+hammers home the point
+
+00:13:44.780 --> 00:13:49.180 align:middle line:84%
+that for a given tax,
+in a given market,
+
+00:13:49.180 --> 00:13:51.340 align:middle line:84%
+it does not matter
+who pays the tax.
+
+00:13:51.340 --> 00:13:53.460 align:middle line:90%
+This is a profound insight.
+
+00:13:53.460 --> 00:13:57.840 align:middle line:84%
+For a given supply and demand
+curve and a given total tax,
+
+00:13:57.840 --> 00:14:01.170 align:middle line:84%
+it doesn't matter who
+sends the check in.
+
+00:14:01.170 --> 00:14:03.090 align:middle line:90%
+The incidence is the same.
+
+00:14:03.090 --> 00:14:05.190 align:middle line:90%
+That's very profound.
+
+00:14:05.190 --> 00:14:07.030 align:middle line:84%
+That says it is
+totally irrelevant.
+
+00:14:07.030 --> 00:14:09.510 align:middle line:84%
+That says politicians are
+free to label attacks any way
+
+00:14:09.510 --> 00:14:10.740 align:middle line:90%
+they want.
+
+00:14:10.740 --> 00:14:13.000 align:middle line:84%
+But for a given market
+and a given size tax,
+
+00:14:13.000 --> 00:14:16.080 align:middle line:84%
+consumers and producers end
+up in the same position.
+
+00:14:16.080 --> 00:14:18.120 align:middle line:84%
+Or what we say in public
+finance is the side
+
+00:14:18.120 --> 00:14:19.690 align:middle line:90%
+of the market's irrelevant.
+
+00:14:19.690 --> 00:14:21.300 align:middle line:84%
+It doesn't matter
+who actually sends
+
+00:14:21.300 --> 00:14:24.060 align:middle line:90%
+the check to the government.
+
+00:14:24.060 --> 00:14:27.330 align:middle line:84%
+What matters is how big the
+tax is and what elasticity
+
+00:14:27.330 --> 00:14:28.300 align:middle line:90%
+of supply and demand.
+
+00:14:28.300 --> 00:14:30.070 align:middle line:90%
+That's incredibly powerful.
+
+00:14:30.070 --> 00:14:30.610 align:middle line:90%
+OK.
+
+00:14:30.610 --> 00:14:34.530 align:middle line:84%
+My guess is most of you, without
+spending a long time pondering
+
+00:14:34.530 --> 00:14:36.330 align:middle line:84%
+it, if I'd said,
+walking into this class,
+
+00:14:36.330 --> 00:14:39.360 align:middle line:84%
+doesn't matter if consumers pay
+the gas tax or oil companies pay
+
+00:14:39.360 --> 00:14:43.380 align:middle line:84%
+the gas tax, you would have said
+it does matter, but it doesn't.
+
+00:14:43.380 --> 00:14:46.500 align:middle line:84%
+It doesn't matter, as long
+as the tax is the same
+
+00:14:46.500 --> 00:14:47.940 align:middle line:90%
+and the market's the same.
+
+00:14:47.940 --> 00:14:50.377 align:middle line:90%
+Questions about that?
+
+00:14:50.377 --> 00:14:51.460 align:middle line:90%
+I've just blown your mind.
+
+00:14:51.460 --> 00:14:52.212 align:middle line:90%
+Yeah.
+
+00:14:52.212 --> 00:14:54.420 align:middle line:84%
+So does that mean that
+depending on how the market is
+
+00:14:54.420 --> 00:14:56.695 align:middle line:90%
+set up and also how elastic?
+
+00:14:56.695 --> 00:14:57.820 align:middle line:90%
+You're getting ahead of me.
+
+00:14:57.820 --> 00:14:58.570 align:middle line:90%
+Hold on.
+
+00:14:58.570 --> 00:14:59.980 align:middle line:90%
+Other questions about this?
+
+00:14:59.980 --> 00:15:00.930 align:middle line:90%
+Yeah.
+
+00:15:00.930 --> 00:15:05.280 align:middle line:84%
+Is there a certain
+value or at what
+
+00:15:05.280 --> 00:15:09.390 align:middle line:84%
+point is it that the consumer
+doesn't bear the entire burden?
+
+00:15:09.390 --> 00:15:11.020 align:middle line:90%
+Excellent, excellent question.
+
+00:15:11.020 --> 00:15:13.480 align:middle line:84%
+Both great questions that
+lead to the next point.
+
+00:15:13.480 --> 00:15:16.470 align:middle line:84%
+The next point is
+who bears the taxes?
+
+00:15:16.470 --> 00:15:17.633 align:middle line:90%
+Who actually bears them?
+
+00:15:17.633 --> 00:15:19.050 align:middle line:84%
+Well, that, it
+turns out, is going
+
+00:15:19.050 --> 00:15:22.810 align:middle line:84%
+to be determined by the
+elasticities of these curves.
+
+00:15:22.810 --> 00:15:26.040 align:middle line:90%
+Let's look at figure 23-4.
+
+00:15:26.040 --> 00:15:28.050 align:middle line:84%
+In the first case,
+we have a case
+
+00:15:28.050 --> 00:15:29.770 align:middle line:90%
+of inelastic demand for gas.
+
+00:15:29.770 --> 00:15:32.807 align:middle line:84%
+This is probably right in
+the very, very short run.
+
+00:15:32.807 --> 00:15:35.140 align:middle line:84%
+Probably, day to day, if the
+price of gas goes up a lot,
+
+00:15:35.140 --> 00:15:37.500 align:middle line:84%
+people don't adjust their
+consumption the next day.
+
+00:15:37.500 --> 00:15:39.990 align:middle line:84%
+So gas is probably
+pretty inelastic demand
+
+00:15:39.990 --> 00:15:40.900 align:middle line:90%
+in the short run.
+
+00:15:40.900 --> 00:15:42.310 align:middle line:84%
+Well, in that
+case, what happens?
+
+00:15:42.310 --> 00:15:45.340 align:middle line:84%
+Let's say we tax producers,
+the first example.
+
+00:15:45.340 --> 00:15:48.580 align:middle line:90%
+The supply curve shifts up.
+
+00:15:48.580 --> 00:15:50.590 align:middle line:90%
+But what happens to price?
+
+00:15:50.590 --> 00:15:53.150 align:middle line:84%
+It goes up by the
+amount of the tax.
+
+00:15:53.150 --> 00:15:53.855 align:middle line:90%
+Why?
+
+00:15:53.855 --> 00:15:56.230 align:middle line:84%
+Because consumers are going
+to buy the same amount of gas
+
+00:15:56.230 --> 00:15:58.772 align:middle line:84%
+no matter what, so you can just
+charge them whatever the hell
+
+00:15:58.772 --> 00:15:59.710 align:middle line:90%
+you want.
+
+00:15:59.710 --> 00:16:01.760 align:middle line:84%
+So who bears the
+burden of this tax?
+
+00:16:01.760 --> 00:16:03.550 align:middle line:84%
+How much is on
+producers and how much
+
+00:16:03.550 --> 00:16:06.700 align:middle line:84%
+is on consumers when
+demand is inelastic?
+
+00:16:06.700 --> 00:16:09.250 align:middle line:90%
+Yeah.
+
+00:16:09.250 --> 00:16:10.870 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:16:10.870 --> 00:16:11.780 align:middle line:90%
+PROFESSOR: Exactly.
+
+00:16:11.780 --> 00:16:13.610 align:middle line:90%
+It's all on consumers.
+
+00:16:13.610 --> 00:16:14.670 align:middle line:90%
+Flip that around.
+
+00:16:14.670 --> 00:16:15.170 align:middle line:90%
+That's good.
+
+00:16:15.170 --> 00:16:15.680 align:middle line:90%
+Good answer.
+
+00:16:15.680 --> 00:16:17.290 align:middle line:90%
+Flip that around.
+
+00:16:17.290 --> 00:16:17.990 align:middle line:90%
+OK.
+
+00:16:17.990 --> 00:16:20.380 align:middle line:84%
+Now imagine we're in the
+very long run, where people
+
+00:16:20.380 --> 00:16:22.540 align:middle line:84%
+can shift to bicycles
+and walk and demand
+
+00:16:22.540 --> 00:16:24.053 align:middle line:90%
+for gas is super elastic.
+
+00:16:24.053 --> 00:16:25.970 align:middle line:84%
+In fact, let's imagine
+it's perfectly elastic.
+
+00:16:25.970 --> 00:16:27.380 align:middle line:90%
+Not true, but let's imagine it.
+
+00:16:27.380 --> 00:16:28.430 align:middle line:90%
+Now what happens?
+
+00:16:28.430 --> 00:16:31.660 align:middle line:84%
+Well, we tax the
+producers, but they
+
+00:16:31.660 --> 00:16:36.730 align:middle line:84%
+can't raise the price because
+demand is perfectly elastic.
+
+00:16:36.730 --> 00:16:40.780 align:middle line:84%
+So now who bears the
+burden of the taxes?
+
+00:16:40.780 --> 00:16:42.023 align:middle line:90%
+The producer.
+
+00:16:42.023 --> 00:16:44.440 align:middle line:84%
+The consumer doesn't bear it
+because if the producer tries
+
+00:16:44.440 --> 00:16:47.880 align:middle line:84%
+to pass $0.01 on to them,
+they'll just stop buying gas.
+
+00:16:47.880 --> 00:16:49.780 align:middle line:84%
+So the producer
+has to bear it all.
+
+00:16:49.780 --> 00:16:55.350 align:middle line:84%
+So what determines who bears
+the taxes is elasticities.
+
+00:16:55.350 --> 00:16:58.560 align:middle line:84%
+And, basically,
+the bottom line is
+
+00:16:58.560 --> 00:17:04.619 align:middle line:84%
+those who are the
+most elastic will
+
+00:17:04.619 --> 00:17:06.790 align:middle line:90%
+be the best at avoiding taxes.
+
+00:17:06.790 --> 00:17:09.780 align:middle line:84%
+This is not the right intuition,
+but here's how I think about it.
+
+00:17:09.780 --> 00:17:12.150 align:middle line:84%
+I think of it like
+negotiating power.
+
+00:17:12.150 --> 00:17:14.127 align:middle line:84%
+Think about there's
+this tax and consumers
+
+00:17:14.127 --> 00:17:16.210 align:middle line:84%
+are producing negotiating,
+who's going to bear it?
+
+00:17:16.210 --> 00:17:18.970 align:middle line:84%
+Well, if consumers are perfectly
+elastic, they're like, fuck you.
+
+00:17:18.970 --> 00:17:19.900 align:middle line:90%
+I'm not to bear it.
+
+00:17:19.900 --> 00:17:21.810 align:middle line:84%
+You try to give me
+any of it, I'm gone.
+
+00:17:21.810 --> 00:17:24.427 align:middle line:84%
+But an inelastic producer is
+like, I'm sticking you with it,
+
+00:17:24.427 --> 00:17:27.010 align:middle line:84%
+and I know you're going to take
+it because you have no choice.
+
+00:17:27.010 --> 00:17:28.569 align:middle line:84%
+Your demand is
+perfectly inelastic.
+
+00:17:28.569 --> 00:17:33.962 align:middle line:84%
+AUDIENCE: Why are you
+measuring [INAUDIBLE]
+
+00:17:33.962 --> 00:17:35.170 align:middle line:90%
+AUDIENCE: Excellent question.
+
+00:17:35.170 --> 00:17:36.545 align:middle line:84%
+We're going to
+come back to that.
+
+00:17:36.545 --> 00:17:38.520 align:middle line:84%
+The way we think of
+incidence is the reason
+
+00:17:38.520 --> 00:17:40.570 align:middle line:84%
+we think about it as
+the change in price.
+
+00:17:40.570 --> 00:17:42.660 align:middle line:84%
+The reason we use price
+and we don't pay attention
+
+00:17:42.660 --> 00:17:45.100 align:middle line:84%
+to the x-axis at all, is
+another way I ask your question,
+
+00:17:45.100 --> 00:17:47.890 align:middle line:84%
+is we're thinking about an
+incremental, infinitesimally
+
+00:17:47.890 --> 00:17:48.920 align:middle line:90%
+small change.
+
+00:17:48.920 --> 00:17:50.670 align:middle line:90%
+So x wouldn't change
+
+00:17:50.670 --> 00:17:51.170 align:middle line:90%
+OK.
+
+00:17:51.170 --> 00:17:52.780 align:middle line:90%
+I mean x would change.
+
+00:17:52.780 --> 00:17:54.325 align:middle line:90%
+Basically, x does change.
+
+00:17:54.325 --> 00:17:54.950 align:middle line:90%
+Let me go back.
+
+00:17:54.950 --> 00:17:56.150 align:middle line:90%
+Let me say this differently.
+
+00:17:56.150 --> 00:18:01.330 align:middle line:84%
+We're focusing on incidence
+because, basically, the fairness
+
+00:18:01.330 --> 00:18:02.390 align:middle line:90%
+aspect--
+
+00:18:02.390 --> 00:18:03.890 align:middle line:90%
+Yeah, scratch my first answer.
+
+00:18:03.890 --> 00:18:04.960 align:middle line:90%
+Here's a better answer.
+
+00:18:04.960 --> 00:18:09.430 align:middle line:84%
+In both equilibriums,
+before and after the tax,
+
+00:18:09.430 --> 00:18:13.060 align:middle line:84%
+everyone is perfectly
+happy with where they are.
+
+00:18:13.060 --> 00:18:15.770 align:middle line:90%
+So it's not about efficiency.
+
+00:18:15.770 --> 00:18:18.800 align:middle line:84%
+You're an efficient outcome
+before or after, OK.
+
+00:18:18.800 --> 00:18:21.250 align:middle line:84%
+It's about fairness and
+fairness about who's
+
+00:18:21.250 --> 00:18:23.800 align:middle line:90%
+paying more before or after.
+
+00:18:23.800 --> 00:18:25.240 align:middle line:84%
+So not a great
+answer, but that's
+
+00:18:25.240 --> 00:18:26.470 align:middle line:90%
+the way to think about it.
+
+00:18:26.470 --> 00:18:28.780 align:middle line:84%
+But it leads to the next
+section I'm going teach.
+
+00:18:28.780 --> 00:18:32.080 align:middle line:90%
+OK, other questions about that?
+
+00:18:32.080 --> 00:18:37.030 align:middle line:84%
+OK, so elasticity determines
+who Bears the burden.
+
+00:18:37.030 --> 00:18:38.150 align:middle line:90%
+OK?
+
+00:18:38.150 --> 00:18:41.060 align:middle line:84%
+So here's a great
+example of that.
+
+00:18:41.060 --> 00:18:44.920 align:middle line:84%
+Let me ask a hard questions,
+see if you guys get this.
+
+00:18:44.920 --> 00:18:48.190 align:middle line:84%
+City's levy taxes on
+hotels, on hotel rooms.
+
+00:18:48.190 --> 00:18:49.940 align:middle line:84%
+When you go to a hotel
+room in a big city,
+
+00:18:49.940 --> 00:18:52.810 align:middle line:84%
+there's a city tax
+on that hotel room.
+
+00:18:52.810 --> 00:18:55.940 align:middle line:84%
+That tax on hotels
+rooms is borne,
+
+00:18:55.940 --> 00:19:00.220 align:middle line:84%
+as you can now know,
+partially by the hotels
+
+00:19:00.220 --> 00:19:03.310 align:middle line:84%
+and partially by the
+consumers of hotel rooms.
+
+00:19:03.310 --> 00:19:08.710 align:middle line:84%
+After Airbnb came
+along, how did that
+
+00:19:08.710 --> 00:19:11.080 align:middle line:90%
+shift the burden of that tax?
+
+00:19:11.080 --> 00:19:12.860 align:middle line:90%
+So there's taxes on hotels.
+
+00:19:12.860 --> 00:19:13.520 align:middle line:90%
+Whoa, OK.
+
+00:19:13.520 --> 00:19:15.145 align:middle line:84%
+How did it shift the
+burden of the tax?
+
+00:19:15.145 --> 00:19:16.400 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:19:16.400 --> 00:19:17.192 align:middle line:90%
+PROFESSOR: Because?
+
+00:19:17.192 --> 00:19:18.190 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:19:18.190 --> 00:19:19.330 align:middle line:90%
+PROFESSOR: Exactly.
+
+00:19:19.330 --> 00:19:23.230 align:middle line:84%
+What Airbnb did was make
+consumer demand for hotels
+
+00:19:23.230 --> 00:19:24.970 align:middle line:90%
+more elastic.
+
+00:19:24.970 --> 00:19:27.500 align:middle line:84%
+With consumer demands
+for hotels more elastic,
+
+00:19:27.500 --> 00:19:29.470 align:middle line:84%
+producers couldn't
+pass the tax on to them
+
+00:19:29.470 --> 00:19:32.530 align:middle line:84%
+as much, so producers
+had to bear more of it.
+
+00:19:32.530 --> 00:19:35.210 align:middle line:84%
+That's an example of how this
+matters in the real world,
+
+00:19:35.210 --> 00:19:37.480 align:middle line:90%
+and there's evidence of that.
+
+00:19:37.480 --> 00:19:38.470 align:middle line:90%
+OK.
+
+00:19:38.470 --> 00:19:39.880 align:middle line:90%
+So this isn't just saying--
+
+00:19:39.880 --> 00:19:41.630 align:middle line:84%
+a different question
+I could ask is, well,
+
+00:19:41.630 --> 00:19:43.047 align:middle line:84%
+what happens when
+Airbnb comes in?
+
+00:19:43.047 --> 00:19:44.360 align:middle line:90%
+Hotel prices will have to fall.
+
+00:19:44.360 --> 00:19:46.570 align:middle line:90%
+That's a different question.
+
+00:19:46.570 --> 00:19:47.200 align:middle line:90%
+OK.
+
+00:19:47.200 --> 00:19:49.090 align:middle line:84%
+This question is, what
+happens to the effect
+
+00:19:49.090 --> 00:19:50.120 align:middle line:90%
+of a tax on hotels?
+
+00:19:50.120 --> 00:19:52.328 align:middle line:84%
+And the answer is, it's
+borne more by hotels and less
+
+00:19:52.328 --> 00:19:55.060 align:middle line:84%
+by consumers, because consumers
+look more like the second panel,
+
+00:19:55.060 --> 00:19:58.900 align:middle line:84%
+figure 23-4, and less
+like the first panel.
+
+00:19:58.900 --> 00:20:03.430 align:middle line:84%
+So, basically, the more
+elastic consumers become,
+
+00:20:03.430 --> 00:20:06.080 align:middle line:84%
+the more they can avoid
+taxes, the less elastic,
+
+00:20:06.080 --> 00:20:08.560 align:middle line:84%
+the more they'll
+be stuck with them.
+
+00:20:08.560 --> 00:20:09.760 align:middle line:90%
+OK.
+
+00:20:09.760 --> 00:20:11.043 align:middle line:90%
+Now, that's fairness.
+
+00:20:11.043 --> 00:20:13.460 align:middle line:84%
+Let me come to this great
+question over here, which is OK,
+
+00:20:13.460 --> 00:20:14.330 align:middle line:90%
+that's just about prices.
+
+00:20:14.330 --> 00:20:15.122 align:middle line:90%
+What about profits?
+
+00:20:15.122 --> 00:20:16.300 align:middle line:90%
+What about quantities?
+
+00:20:16.300 --> 00:20:20.260 align:middle line:84%
+Well, that comes
+to the second, back
+
+00:20:20.260 --> 00:20:22.866 align:middle line:84%
+to our original concept,
+which is efficiency.
+
+00:20:22.866 --> 00:20:26.980 align:middle line:90%
+
+
+00:20:26.980 --> 00:20:30.093 align:middle line:84%
+Which is now let's talk about
+the efficient aspect of tax.
+
+00:20:30.093 --> 00:20:32.260 align:middle line:84%
+And I misspoke when I said
+to you isn't that they're
+
+00:20:32.260 --> 00:20:33.010 align:middle line:90%
+efficient both outcomes.
+
+00:20:33.010 --> 00:20:34.718 align:middle line:84%
+They're in equilibrium
+and both outcomes.
+
+00:20:34.718 --> 00:20:37.390 align:middle line:84%
+Let's come to the
+efficiency of taxation.
+
+00:20:37.390 --> 00:20:40.690 align:middle line:90%
+Now let's look at a tax--
+
+00:20:40.690 --> 00:20:42.920 align:middle line:90%
+Now let's go back to figure 2.
+
+00:20:42.920 --> 00:20:47.530 align:middle line:84%
+Our original figure 23.5
+goes back to our original tax
+
+00:20:47.530 --> 00:20:51.770 align:middle line:90%
+on producers of $0.50 a gallon.
+
+00:20:51.770 --> 00:20:55.390 align:middle line:84%
+Same thing, initially in
+equilibrium at P1, Q1.
+
+00:20:55.390 --> 00:20:59.140 align:middle line:84%
+Now you get new equilibrium
+at P1 and P2 Q2,
+
+00:20:59.140 --> 00:21:01.900 align:middle line:90%
+$1.80 and $90 billion gallons.
+
+00:21:01.900 --> 00:21:03.590 align:middle line:90%
+What about efficiency?
+
+00:21:03.590 --> 00:21:08.860 align:middle line:84%
+Well, efficiency is what has
+happened to the social surplus.
+
+00:21:08.860 --> 00:21:11.360 align:middle line:84%
+Fairness is about division
+of social surplus,
+
+00:21:11.360 --> 00:21:13.150 align:middle line:84%
+and that's why I just
+focused on prices.
+
+00:21:13.150 --> 00:21:15.830 align:middle line:84%
+Efficiency is about the
+size of the social surplus.
+
+00:21:15.830 --> 00:21:18.340 align:middle line:90%
+And now we focus on quantities.
+
+00:21:18.340 --> 00:21:21.500 align:middle line:84%
+Well, what's happened to the
+size of the social surplus?
+
+00:21:21.500 --> 00:21:25.580 align:middle line:84%
+Well, it used to be,
+if you look at it,
+
+00:21:25.580 --> 00:21:31.270 align:middle line:84%
+consumers used to have the
+consumer surplus of the area
+
+00:21:31.270 --> 00:21:35.770 align:middle line:84%
+above the $1.50 price line and
+below the blue demand line.
+
+00:21:35.770 --> 00:21:38.830 align:middle line:84%
+Producers used to have producer
+surplus the area below the $1.50
+
+00:21:38.830 --> 00:21:41.420 align:middle line:84%
+price line and above
+the blue supply line.
+
+00:21:41.420 --> 00:21:43.710 align:middle line:90%
+Now, the quantity is shrunk.
+
+00:21:43.710 --> 00:21:48.380 align:middle line:90%
+We've reduced consumer surplus.
+
+00:21:48.380 --> 00:21:50.430 align:middle line:84%
+And as a result--
+and we've reduced--
+
+00:21:50.430 --> 00:21:52.650 align:middle line:84%
+we've reduced consumer
+surplus and producer surplus.
+
+00:21:52.650 --> 00:21:55.490 align:middle line:84%
+Now, consumer surplus
+is just the amount
+
+00:21:55.490 --> 00:22:02.520 align:middle line:84%
+above the dollar 80 line
+and below the demand curve.
+
+00:22:02.520 --> 00:22:06.260 align:middle line:84%
+Producer surplus is
+just the amount above--
+
+00:22:06.260 --> 00:22:10.092 align:middle line:84%
+below the dollar 80 line and
+above the red supply curve.
+
+00:22:10.092 --> 00:22:12.050 align:middle line:84%
+Both consumer and producer
+surplus have shrunk,
+
+00:22:12.050 --> 00:22:15.950 align:middle line:84%
+and we've created
+a deadweight loss.
+
+00:22:15.950 --> 00:22:18.720 align:middle line:84%
+So there's an efficiency
+cost to taxation.
+
+00:22:18.720 --> 00:22:21.710 align:middle line:84%
+This is the source of
+the leak in the bucket.
+
+00:22:21.710 --> 00:22:24.162 align:middle line:84%
+I talked about it last
+time more casually.
+
+00:22:24.162 --> 00:22:26.120 align:middle line:84%
+I talked about why or I
+talked a couple lecture
+
+00:22:26.120 --> 00:22:27.840 align:middle line:84%
+about why we care
+about moral hazard,
+
+00:22:27.840 --> 00:22:30.860 align:middle line:84%
+why we care that there's people
+or, for example, not working.
+
+00:22:30.860 --> 00:22:34.088 align:middle line:84%
+Here, It's why do we care
+about the lost gallons of gas?
+
+00:22:34.088 --> 00:22:35.630 align:middle line:84%
+We care about the
+lost gallons of gas
+
+00:22:35.630 --> 00:22:38.090 align:middle line:84%
+because that's a
+cost to society.
+
+00:22:38.090 --> 00:22:40.880 align:middle line:84%
+There are 10 billion
+gallons of gas
+
+00:22:40.880 --> 00:22:44.570 align:middle line:84%
+that were being sold
+before, in trades
+
+00:22:44.570 --> 00:22:46.200 align:middle line:90%
+that make both parties happen.
+
+00:22:46.200 --> 00:22:49.460 align:middle line:90%
+Those trades have disappeared.
+
+00:22:49.460 --> 00:22:54.770 align:middle line:84%
+We have created an inefficiency
+by taxing the gas market.
+
+00:22:54.770 --> 00:22:57.660 align:middle line:84%
+That is the deadweight
+loss of taxation.
+
+00:22:57.660 --> 00:23:00.080 align:middle line:84%
+And that's the
+leak in the bucket.
+
+00:23:00.080 --> 00:23:04.580 align:middle line:84%
+The leak in the bucket
+from taxing things
+
+00:23:04.580 --> 00:23:08.400 align:middle line:84%
+is equal to the deadweight
+loss of taxation.
+
+00:23:08.400 --> 00:23:10.050 align:middle line:90%
+That's the first leak.
+
+00:23:10.050 --> 00:23:12.590 align:middle line:90%
+That's the tax leak.
+
+00:23:12.590 --> 00:23:17.850 align:middle line:84%
+The tax leak is the
+deadweight loss of taxation.
+
+00:23:17.850 --> 00:23:23.090 align:middle line:84%
+The inefficiency we've
+created by taxing goods.
+
+00:23:23.090 --> 00:23:25.110 align:middle line:84%
+Now, here's the
+mind blowing part.
+
+00:23:25.110 --> 00:23:27.590 align:middle line:90%
+Look at figure 23-6.
+
+00:23:27.590 --> 00:23:33.720 align:middle line:84%
+Now I ask Now I take a gas
+market with more and less--
+
+00:23:33.720 --> 00:23:35.627 align:middle line:84%
+I don't do perfectly--
+imperfectly elastic
+
+00:23:35.627 --> 00:23:36.210 align:middle line:90%
+and inelastic.
+
+00:23:36.210 --> 00:23:38.270 align:middle line:84%
+I do more or less, more
+realistically, more
+
+00:23:38.270 --> 00:23:39.510 align:middle line:90%
+or less elastic.
+
+00:23:39.510 --> 00:23:42.110 align:middle line:84%
+Look what happens to
+the deadweight loss.
+
+00:23:42.110 --> 00:23:45.950 align:middle line:84%
+When demand for gas
+is very inelastic,
+
+00:23:45.950 --> 00:23:49.460 align:middle line:84%
+the deadweight loss
+is much smaller
+
+00:23:49.460 --> 00:23:53.600 align:middle line:84%
+than when the demand
+for gas is very elastic.
+
+00:23:53.600 --> 00:23:57.840 align:middle line:84%
+Indeed, if the demand for
+gas were perfectly inelastic,
+
+00:23:57.840 --> 00:24:00.530 align:middle line:84%
+there'd be 0
+inefficiency from tax.
+
+00:24:00.530 --> 00:24:02.480 align:middle line:90%
+Why?
+
+00:24:02.480 --> 00:24:05.810 align:middle line:84%
+Why would taxes not
+be inefficient at all
+
+00:24:05.810 --> 00:24:07.410 align:middle line:90%
+if demand is inelastic? yeah.
+
+00:24:07.410 --> 00:24:08.948 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:24:08.948 --> 00:24:10.490 align:middle line:84%
+PROFESSOR: Because
+there's no change.
+
+00:24:10.490 --> 00:24:11.310 align:middle line:90%
+Consumers are going to buy it.
+
+00:24:11.310 --> 00:24:13.170 align:middle line:84%
+There's no trades that
+aren't being made.
+
+00:24:13.170 --> 00:24:14.640 align:middle line:90%
+You're screwing consumers.
+
+00:24:14.640 --> 00:24:16.020 align:middle line:90%
+That's the fairness part.
+
+00:24:16.020 --> 00:24:18.000 align:middle line:90%
+But there's no efficiency loss.
+
+00:24:18.000 --> 00:24:21.440 align:middle line:84%
+There's no trade
+that's not being made.
+
+00:24:21.440 --> 00:24:25.170 align:middle line:84%
+As a result, the more
+elastic demand gets,
+
+00:24:25.170 --> 00:24:27.230 align:middle line:84%
+the bigger the
+efficiency cost gets
+
+00:24:27.230 --> 00:24:32.720 align:middle line:84%
+because more and more trades are
+being blocked from happening.
+
+00:24:32.720 --> 00:24:39.000 align:middle line:84%
+So, basically, we get
+this interesting contrast,
+
+00:24:39.000 --> 00:24:46.100 align:middle line:84%
+which is that as elasticities
+go up, as elasticities of demand
+
+00:24:46.100 --> 00:24:52.100 align:middle line:84%
+go up, one the one hand,
+consumers escape taxation,
+
+00:24:52.100 --> 00:24:53.070 align:middle line:90%
+right?
+
+00:24:53.070 --> 00:24:55.680 align:middle line:84%
+On the other hand,
+they're escaping
+
+00:24:55.680 --> 00:24:59.300 align:middle line:84%
+the taxation is what creates
+inefficiency in deadweight loss.
+
+00:24:59.300 --> 00:25:03.350 align:middle line:84%
+Once again, an equity
+efficiency trade-off.
+
+00:25:03.350 --> 00:25:07.530 align:middle line:84%
+The most, the fairest
+taxes, the taxes,
+
+00:25:07.530 --> 00:25:09.528 align:middle line:84%
+which, if we consider
+ourselves as consumers,
+
+00:25:09.528 --> 00:25:11.070 align:middle line:84%
+we care about
+ourselves as consumers,
+
+00:25:11.070 --> 00:25:14.393 align:middle line:84%
+the fairest taxes are
+the taxes on goods
+
+00:25:14.393 --> 00:25:16.310 align:middle line:84%
+which are most elastically
+demanded because we
+
+00:25:16.310 --> 00:25:17.630 align:middle line:90%
+don't have to bear them.
+
+00:25:17.630 --> 00:25:20.220 align:middle line:84%
+But they're also the
+most distortionary tax,
+
+00:25:20.220 --> 00:25:23.060 align:middle line:84%
+the tax that create the
+biggest leak in the bucket.
+
+00:25:23.060 --> 00:25:25.460 align:middle line:84%
+Another way of thinking
+about this equity efficiency
+
+00:25:25.460 --> 00:25:30.230 align:middle line:84%
+trade-off, the more
+elastic is demand,
+
+00:25:30.230 --> 00:25:32.810 align:middle line:84%
+the more consumers avoid taxes,
+but the more inefficiencies
+
+00:25:32.810 --> 00:25:33.950 align:middle line:90%
+you'll cause.
+
+00:25:33.950 --> 00:25:35.060 align:middle line:90%
+OK.
+
+00:25:35.060 --> 00:25:37.510 align:middle line:90%
+Questions about that?
+
+00:25:37.510 --> 00:25:38.010 align:middle line:90%
+Yeah.
+
+00:25:38.010 --> 00:25:40.855 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:25:40.855 --> 00:25:48.480 align:middle line:90%
+
+
+00:25:48.480 --> 00:25:52.740 align:middle line:84%
+PROFESSOR: Well, let me ask
+the question differently.
+
+00:25:52.740 --> 00:25:59.730 align:middle line:84%
+Look at figure 23-4
+A, first panel.
+
+00:25:59.730 --> 00:26:01.540 align:middle line:84%
+Here's another way
+to ask your question.
+
+00:26:01.540 --> 00:26:04.830 align:middle line:84%
+Why aren't they
+charging infinity?
+
+00:26:04.830 --> 00:26:07.245 align:middle line:90%
+It's inelastic demand.
+
+00:26:07.245 --> 00:26:08.620 align:middle line:84%
+Why aren't they
+charging infinity
+
+00:26:08.620 --> 00:26:10.120 align:middle line:84%
+is another version
+of your question.
+
+00:26:10.120 --> 00:26:11.820 align:middle line:84%
+The answer is that
+there's always
+
+00:26:11.820 --> 00:26:13.240 align:middle line:90%
+external pressure on producers.
+
+00:26:13.240 --> 00:26:14.980 align:middle line:84%
+Why don't monopolists
+charge infinity?
+
+00:26:14.980 --> 00:26:16.990 align:middle line:84%
+Because, ultimately,
+there's external pressure.
+
+00:26:16.990 --> 00:26:21.240 align:middle line:84%
+Now, in this case, the reason
+they're not charging infinity
+
+00:26:21.240 --> 00:26:25.170 align:middle line:84%
+is because, at some point,
+people will start to drop out.
+
+00:26:25.170 --> 00:26:27.790 align:middle line:84%
+So your answer is why don't
+they just shift it more?
+
+00:26:27.790 --> 00:26:28.330 align:middle line:90%
+Well, sure.
+
+00:26:28.330 --> 00:26:30.900 align:middle line:84%
+But then why aren't they
+charging more today?
+
+00:26:30.900 --> 00:26:31.990 align:middle line:90%
+They could always charge.
+
+00:26:31.990 --> 00:26:34.600 align:middle line:84%
+The answer is there's other
+market forces constraining them.
+
+00:26:34.600 --> 00:26:36.850 align:middle line:84%
+Why isn't Apple charging
+us more for the iPhone?
+
+00:26:36.850 --> 00:26:38.600 align:middle line:84%
+Well, because the
+Android exists.
+
+00:26:38.600 --> 00:26:41.230 align:middle line:84%
+People prefer the iPhone,
+but Apple's clearly
+
+00:26:41.230 --> 00:26:43.040 align:middle line:84%
+decided that if it was
+two grand an iPhone,
+
+00:26:43.040 --> 00:26:44.957 align:middle line:84%
+people would just switch
+too much to Androids.
+
+00:26:44.957 --> 00:26:47.960 align:middle line:84%
+They're already making
+a ungodly profit.
+
+00:26:47.960 --> 00:26:48.502 align:middle line:90%
+Why not more?
+
+00:26:48.502 --> 00:26:50.835 align:middle line:84%
+Because they've reached some
+point where they've decided
+
+00:26:50.835 --> 00:26:52.040 align:middle line:90%
+it's the optimal point.
+
+00:26:52.040 --> 00:26:52.580 align:middle line:90%
+OK.
+
+00:26:52.580 --> 00:26:56.530 align:middle line:84%
+So, basically, the key point is
+market power doesn't necessarily
+
+00:26:56.530 --> 00:26:58.310 align:middle line:90%
+mean you can do what you want.
+
+00:26:58.310 --> 00:27:01.960 align:middle line:84%
+But this does raise the
+interesting issue, which
+
+00:27:01.960 --> 00:27:05.080 align:middle line:84%
+is beyond this class, but
+if you just take 1420,
+
+00:27:05.080 --> 00:27:07.570 align:middle line:84%
+industrial organization,
+which is a lot of people
+
+00:27:07.570 --> 00:27:11.330 align:middle line:84%
+claim that during this
+inflationary period,
+
+00:27:11.330 --> 00:27:14.950 align:middle line:84%
+part of what is driven inflation
+is firms increasing their profit
+
+00:27:14.950 --> 00:27:16.300 align:middle line:90%
+margins.
+
+00:27:16.300 --> 00:27:18.070 align:middle line:84%
+Now, you might say,
+well, look, why
+
+00:27:18.070 --> 00:27:19.840 align:middle line:84%
+would firms-- if firms can
+increase their profit margins
+
+00:27:19.840 --> 00:27:20.890 align:middle line:90%
+before, they would have.
+
+00:27:20.890 --> 00:27:22.220 align:middle line:90%
+Why are they doing it now?
+
+00:27:22.220 --> 00:27:24.250 align:middle line:84%
+And the answer is in
+this question, which
+
+00:27:24.250 --> 00:27:25.780 align:middle line:90%
+is a little bit hidden now.
+
+00:27:25.780 --> 00:27:27.970 align:middle line:90%
+Prices are going up anyway.
+
+00:27:27.970 --> 00:27:30.910 align:middle line:84%
+So they can blame the
+war or the president
+
+00:27:30.910 --> 00:27:32.860 align:middle line:90%
+or whoever they want to blame.
+
+00:27:32.860 --> 00:27:35.260 align:middle line:84%
+So it's a good time to
+raise their profit margin
+
+00:27:35.260 --> 00:27:36.427 align:middle line:90%
+because prices are going up.
+
+00:27:36.427 --> 00:27:38.603 align:middle line:84%
+It, five years ago,
+when inflation was 0,
+
+00:27:38.603 --> 00:27:41.020 align:middle line:84%
+if they raised their profit
+margins, everyone would notice
+
+00:27:41.020 --> 00:27:42.980 align:middle line:84%
+is hey, why is Coke
+more expensive?
+
+00:27:42.980 --> 00:27:45.130 align:middle line:84%
+But now Coke is getting
+way more expensive.
+
+00:27:45.130 --> 00:27:46.880 align:middle line:84%
+If you make it even
+$1 more expensive,
+
+00:27:46.880 --> 00:27:48.910 align:middle line:84%
+people think, well,
+that's just inflation.
+
+00:27:48.910 --> 00:27:50.440 align:middle line:90%
+So, actually, it becomes--
+
+00:27:50.440 --> 00:27:53.110 align:middle line:84%
+sort of an answer to your
+question, in the real world,
+
+00:27:53.110 --> 00:27:56.170 align:middle line:84%
+opportunities like
+taxation or inflation
+
+00:27:56.170 --> 00:27:57.910 align:middle line:84%
+are often opportunities
+companies use
+
+00:27:57.910 --> 00:28:00.520 align:middle line:90%
+to raise their profit margins.
+
+00:28:00.520 --> 00:28:02.800 align:middle line:84%
+But not in our
+more simple models.
+
+00:28:02.800 --> 00:28:05.120 align:middle line:90%
+OK.
+
+00:28:05.120 --> 00:28:07.210 align:middle line:90%
+Any other questions?
+
+00:28:07.210 --> 00:28:10.490 align:middle line:90%
+That's the tax side of it.
+
+00:28:10.490 --> 00:28:12.500 align:middle line:84%
+Now let's talk about
+the transfer side of it.
+
+00:28:12.500 --> 00:28:14.000 align:middle line:90%
+So that's the first leak.
+
+00:28:14.000 --> 00:28:19.970 align:middle line:84%
+The first leak is the deadweight
+loss caused by taxation.
+
+00:28:19.970 --> 00:28:25.460 align:middle line:84%
+The second leak in the
+bucket is the inefficiencies,
+
+00:28:25.460 --> 00:28:30.310 align:middle line:84%
+the deadweight loss
+caused by transfers.
+
+00:28:30.310 --> 00:28:35.200 align:middle line:90%
+So now let's go to figure 23-7.
+
+00:28:35.200 --> 00:28:38.940 align:middle line:90%
+
+
+00:28:38.940 --> 00:28:41.460 align:middle line:84%
+23-7 is the figure
+we had last time,
+
+00:28:41.460 --> 00:28:43.470 align:middle line:84%
+that showed the
+leaks in the bucket.
+
+00:28:43.470 --> 00:28:45.030 align:middle line:90%
+The tarp part of the--
+
+00:28:45.030 --> 00:28:46.620 align:middle line:84%
+Remember, the red,
+the black line
+
+00:28:46.620 --> 00:28:49.120 align:middle line:84%
+is your old budget constraint
+before the government came in.
+
+00:28:49.120 --> 00:28:49.995 align:middle line:90%
+Remember the program.
+
+00:28:49.995 --> 00:28:52.480 align:middle line:84%
+We're transferring money
+to people who were poor,
+
+00:28:52.480 --> 00:28:55.110 align:middle line:84%
+paid for by a tax on
+those who were richer.
+
+00:28:55.110 --> 00:29:00.300 align:middle line:84%
+The tax led to the inward
+shifted red budget line
+
+00:29:00.300 --> 00:29:02.730 align:middle line:84%
+to the left of the
+diagram, and we now
+
+00:29:02.730 --> 00:29:04.930 align:middle line:84%
+understand why that
+caused inefficiency.
+
+00:29:04.930 --> 00:29:06.780 align:middle line:90%
+People work less.
+
+00:29:06.780 --> 00:29:08.470 align:middle line:90%
+Less is produced in society.
+
+00:29:08.470 --> 00:29:09.790 align:middle line:90%
+That's a deadweight loss.
+
+00:29:09.790 --> 00:29:11.980 align:middle line:84%
+What about the part
+that we transfer?
+
+00:29:11.980 --> 00:29:14.230 align:middle line:84%
+Well, here, we see the
+inefficiency right away,
+
+00:29:14.230 --> 00:29:18.180 align:middle line:84%
+which is all those people who
+at least were working some,
+
+00:29:18.180 --> 00:29:20.250 align:middle line:90%
+now don't work at all.
+
+00:29:20.250 --> 00:29:23.260 align:middle line:84%
+Basically, if we set up a
+welfare program like this,
+
+00:29:23.260 --> 00:29:26.220 align:middle line:84%
+there is, if you are
+anyone who wanted
+
+00:29:26.220 --> 00:29:30.060 align:middle line:84%
+to work less than 250
+hours, then literally
+
+00:29:30.060 --> 00:29:31.650 align:middle line:84%
+there's 100% tax
+rate on your work.
+
+00:29:31.650 --> 00:29:32.380 align:middle line:90%
+Why work?
+
+00:29:32.380 --> 00:29:33.810 align:middle line:84%
+You're going to get the
+same amount of money
+
+00:29:33.810 --> 00:29:35.960 align:middle line:84%
+whether you work or not,
+because every dollar you earn,
+
+00:29:35.960 --> 00:29:37.250 align:middle line:90%
+there's going to take $1 away.
+
+00:29:37.250 --> 00:29:40.540 align:middle line:84%
+Remember, the transfer formula
+was the transfer we gave you was
+
+00:29:40.540 --> 00:29:46.075 align:middle line:84%
+the max of 0 or your
+income negative 5,000.
+
+00:29:46.075 --> 00:29:48.200 align:middle line:84%
+What that means is every
+dollar of income you earn,
+
+00:29:48.200 --> 00:29:49.605 align:middle line:90%
+we take $1 away of the transfer.
+
+00:29:49.605 --> 00:29:52.695 align:middle line:90%
+
+
+00:29:52.695 --> 00:29:54.320 align:middle line:84%
+No, I'm sorry, 5,000
+minus your income.
+
+00:29:54.320 --> 00:29:55.195 align:middle line:90%
+I had that backwards.
+
+00:29:55.195 --> 00:29:58.090 align:middle line:90%
+5,000 minus your income.
+
+00:29:58.090 --> 00:30:00.980 align:middle line:90%
+So it's like 100% tax on income.
+
+00:30:00.980 --> 00:30:03.320 align:middle line:84%
+Every dollar you
+earn, we take $1 away.
+
+00:30:03.320 --> 00:30:04.580 align:middle line:90%
+So why work?
+
+00:30:04.580 --> 00:30:08.920 align:middle line:84%
+That is the transfer
+side of the leaky bucket,
+
+00:30:08.920 --> 00:30:11.710 align:middle line:90%
+that people quit working.
+
+00:30:11.710 --> 00:30:16.250 align:middle line:84%
+So now the question is,
+what can we do about it?
+
+00:30:16.250 --> 00:30:18.350 align:middle line:84%
+And governments
+recognize this problem.
+
+00:30:18.350 --> 00:30:21.010 align:middle line:84%
+So here, you're a
+government, and you
+
+00:30:21.010 --> 00:30:23.930 align:middle line:84%
+want to redistribute from
+the rich to the poor.
+
+00:30:23.930 --> 00:30:25.630 align:middle line:84%
+And let's even solve
+the tax problem
+
+00:30:25.630 --> 00:30:29.210 align:middle line:84%
+by finding inelastic sources
+of inelastic markets to tax.
+
+00:30:29.210 --> 00:30:30.710 align:middle line:90%
+So you've even, you've reduced
+
+00:30:30.710 --> 00:30:33.160 align:middle line:84%
+So, for example, a very
+inelastic market to tax
+
+00:30:33.160 --> 00:30:34.210 align:middle line:90%
+is property.
+
+00:30:34.210 --> 00:30:36.380 align:middle line:90%
+People's houses are there.
+
+00:30:36.380 --> 00:30:38.450 align:middle line:84%
+So let's say you're
+taxing property.
+
+00:30:38.450 --> 00:30:39.587 align:middle line:90%
+That's pretty inelastic.
+
+00:30:39.587 --> 00:30:41.420 align:middle line:84%
+You don't create a
+deadweight loss tax side.
+
+00:30:41.420 --> 00:30:42.730 align:middle line:84%
+But now you want to
+say, I'm creating
+
+00:30:42.730 --> 00:30:44.200 align:middle line:84%
+all this deadweight loss
+on the transfer side
+
+00:30:44.200 --> 00:30:45.867 align:middle line:84%
+because I'm causing
+all these low income
+
+00:30:45.867 --> 00:30:47.210 align:middle line:90%
+people to just quit work.
+
+00:30:47.210 --> 00:30:48.970 align:middle line:90%
+Because why work?
+
+00:30:48.970 --> 00:30:50.950 align:middle line:90%
+How can I deal with that?
+
+00:30:50.950 --> 00:30:53.710 align:middle line:84%
+Well, there's two
+ways governments deal
+
+00:30:53.710 --> 00:30:55.870 align:middle line:90%
+with that problem, in reality.
+
+00:30:55.870 --> 00:30:58.630 align:middle line:84%
+The first way they deal
+with it is through what
+
+00:30:58.630 --> 00:31:00.323 align:middle line:90%
+we call categorical welfare.
+
+00:31:00.323 --> 00:31:03.460 align:middle line:90%
+
+
+00:31:03.460 --> 00:31:04.970 align:middle line:90%
+Categorical welfare.
+
+00:31:04.970 --> 00:31:09.160 align:middle line:84%
+We give cash not to
+everyone, but to people
+
+00:31:09.160 --> 00:31:11.210 align:middle line:90%
+who meet certain criteria.
+
+00:31:11.210 --> 00:31:15.290 align:middle line:84%
+So, for example, we have,
+in the US, the TANF program,
+
+00:31:15.290 --> 00:31:17.630 align:middle line:90%
+Temporary Aid to Needy Families.
+
+00:31:17.630 --> 00:31:21.200 align:middle line:84%
+That is money for
+poor single moms.
+
+00:31:21.200 --> 00:31:23.590 align:middle line:84%
+So it's not just
+being poor, but you
+
+00:31:23.590 --> 00:31:26.620 align:middle line:90%
+have to also be a single mom.
+
+00:31:26.620 --> 00:31:29.020 align:middle line:84%
+Our biggest cash
+transfer program
+
+00:31:29.020 --> 00:31:30.610 align:middle line:84%
+to the US to the
+poor people, it's
+
+00:31:30.610 --> 00:31:33.320 align:middle line:84%
+called SSI, Supplemental
+Security Income.
+
+00:31:33.320 --> 00:31:36.070 align:middle line:84%
+That's for poor,
+disabled people.
+
+00:31:36.070 --> 00:31:39.460 align:middle line:84%
+You have to be
+poor and disabled.
+
+00:31:39.460 --> 00:31:42.050 align:middle line:84%
+Why do we do
+categoric transfers?
+
+00:31:42.050 --> 00:31:45.726 align:middle line:84%
+Because we're trying to
+take advantage of targeting.
+
+00:31:45.726 --> 00:31:50.200 align:middle line:90%
+
+
+00:31:50.200 --> 00:31:53.890 align:middle line:84%
+We're trying to take
+advantage of targeting.
+
+00:31:53.890 --> 00:31:56.548 align:middle line:84%
+Obviously, we want to give
+money to low income people,
+
+00:31:56.548 --> 00:31:57.590 align:middle line:90%
+those people who need it.
+
+00:31:57.590 --> 00:31:59.548 align:middle line:84%
+We talked about how any
+sensible social welfare
+
+00:31:59.548 --> 00:32:02.140 align:middle line:84%
+function would deliver a
+redistribution to low income
+
+00:32:02.140 --> 00:32:02.870 align:middle line:90%
+people.
+
+00:32:02.870 --> 00:32:04.370 align:middle line:84%
+The problem is in
+giving to them,
+
+00:32:04.370 --> 00:32:07.182 align:middle line:84%
+we make this huge
+leak in the bucket.
+
+00:32:07.182 --> 00:32:09.640 align:middle line:84%
+What if, however, we could give
+it to them without creating
+
+00:32:09.640 --> 00:32:10.820 align:middle line:90%
+a leak in the bucket?
+
+00:32:10.820 --> 00:32:13.480 align:middle line:90%
+Think about a simple example.
+
+00:32:13.480 --> 00:32:17.470 align:middle line:84%
+Imagine that there's two
+reasons people are low income.
+
+00:32:17.470 --> 00:32:21.310 align:middle line:84%
+They're unskilled
+and they're lazy.
+
+00:32:21.310 --> 00:32:22.040 align:middle line:90%
+OK.
+
+00:32:22.040 --> 00:32:24.590 align:middle line:84%
+Now, we would like to
+protect the unskilled.
+
+00:32:24.590 --> 00:32:26.840 align:middle line:84%
+From behind the veil of
+ignorance, behind you're born,
+
+00:32:26.840 --> 00:32:28.690 align:middle line:84%
+you don't know if you're going
+to be skilled or unskilled.
+
+00:32:28.690 --> 00:32:30.273 align:middle line:84%
+So we'd like to all
+have a system that
+
+00:32:30.273 --> 00:32:31.232 align:middle line:90%
+protects the unskilled.
+
+00:32:31.232 --> 00:32:33.040 align:middle line:84%
+We're not sure we want
+to protect the lazy.
+
+00:32:33.040 --> 00:32:35.110 align:middle line:90%
+They should probably work.
+
+00:32:35.110 --> 00:32:35.980 align:middle line:90%
+OK.
+
+00:32:35.980 --> 00:32:40.490 align:middle line:84%
+Let's say we're all born with an
+irremovable tattoo on our head,
+
+00:32:40.490 --> 00:32:43.060 align:middle line:84%
+immovable and in-addable,
+you can't add it,
+
+00:32:43.060 --> 00:32:47.470 align:middle line:90%
+that says unskilled or skilled.
+
+00:32:47.470 --> 00:32:50.450 align:middle line:84%
+Well, then we simply say, I'm
+going to look at your tattoo.
+
+00:32:50.450 --> 00:32:53.060 align:middle line:84%
+If your tattoo says unskilled,
+I'm going to give you money.
+
+00:32:53.060 --> 00:32:54.500 align:middle line:84%
+If your tattoo says
+skilled, I'm not going to.
+
+00:32:54.500 --> 00:32:56.500 align:middle line:84%
+I don't care what your
+income is, because I know
+
+00:32:56.500 --> 00:32:57.670 align:middle line:90%
+you can make a good living.
+
+00:32:57.670 --> 00:33:00.880 align:middle line:84%
+If you're not doing so,
+it just means you're lazy.
+
+00:33:00.880 --> 00:33:03.820 align:middle line:84%
+Then we'd have no
+deadweight loss.
+
+00:33:03.820 --> 00:33:05.210 align:middle line:90%
+Because why?
+
+00:33:05.210 --> 00:33:07.120 align:middle line:84%
+Because you couldn't
+change deadweight losses
+
+00:33:07.120 --> 00:33:08.090 align:middle line:90%
+created by what?
+
+00:33:08.090 --> 00:33:10.995 align:middle line:84%
+People changing their
+behavior to avoid taxation.
+
+00:33:10.995 --> 00:33:13.120 align:middle line:84%
+Well, if it's based on a
+tattoo that's on your head
+
+00:33:13.120 --> 00:33:15.162 align:middle line:84%
+when you're born, you
+can't change your behavior,
+
+00:33:15.162 --> 00:33:17.960 align:middle line:84%
+unless parents can do in
+vitro tattooing or something.
+
+00:33:17.960 --> 00:33:18.490 align:middle line:90%
+OK.
+
+00:33:18.490 --> 00:33:19.980 align:middle line:90%
+You can't change your behavior.
+
+00:33:19.980 --> 00:33:21.230 align:middle line:90%
+So there's no deadweight loss.
+
+00:33:21.230 --> 00:33:21.920 align:middle line:90%
+It's inelastic.
+
+00:33:21.920 --> 00:33:25.295 align:middle line:84%
+The supply of unskilled
+tattoos is inelastic.
+
+00:33:25.295 --> 00:33:26.420 align:middle line:90%
+There's no deadweight loss.
+
+00:33:26.420 --> 00:33:31.112 align:middle line:84%
+So if we could simply
+know who was truly in need
+
+00:33:31.112 --> 00:33:32.570 align:middle line:84%
+and who wasn't
+really in need, they
+
+00:33:32.570 --> 00:33:35.630 align:middle line:84%
+were just quitting their
+job, we could redistribute
+
+00:33:35.630 --> 00:33:37.190 align:middle line:90%
+without deadweight loss.
+
+00:33:37.190 --> 00:33:38.870 align:middle line:90%
+The problem is we don't.
+
+00:33:38.870 --> 00:33:40.640 align:middle line:84%
+Probably a good
+thing that we don't.
+
+00:33:40.640 --> 00:33:42.890 align:middle line:84%
+We don't have to get into a
+debate between my daughter
+
+00:33:42.890 --> 00:33:44.010 align:middle line:90%
+and myself on tattoos.
+
+00:33:44.010 --> 00:33:45.320 align:middle line:90%
+That's for another day.
+
+00:33:45.320 --> 00:33:46.350 align:middle line:90%
+OK.
+
+00:33:46.350 --> 00:33:50.300 align:middle line:84%
+But what we do know
+is things which
+
+00:33:50.300 --> 00:33:54.390 align:middle line:84%
+are correlated with
+your underlying skill,
+
+00:33:54.390 --> 00:33:56.360 align:middle line:90%
+regardless of your work effort.
+
+00:33:56.360 --> 00:33:57.210 align:middle line:90%
+OK.
+
+00:33:57.210 --> 00:34:02.660 align:middle line:84%
+So let's take something
+like blindness, especially
+
+00:34:02.660 --> 00:34:04.020 align:middle line:90%
+genetic blindness.
+
+00:34:04.020 --> 00:34:05.630 align:middle line:90%
+You're born blind.
+
+00:34:05.630 --> 00:34:07.280 align:middle line:84%
+Well, that's pretty
+much like being
+
+00:34:07.280 --> 00:34:09.270 align:middle line:84%
+born with unskilled
+stamped on your head.
+
+00:34:09.270 --> 00:34:12.159 align:middle line:84%
+Now, to be fair, many blind
+people succeed enormously.
+
+00:34:12.159 --> 00:34:14.940 align:middle line:84%
+Blind students at MIT who go on
+to incredibly fruitful careers.
+
+00:34:14.940 --> 00:34:17.699 align:middle line:84%
+But it's true, that
+if you're blind,
+
+00:34:17.699 --> 00:34:20.600 align:middle line:84%
+you're most likely
+very needy of help.
+
+00:34:20.600 --> 00:34:22.610 align:middle line:84%
+Then we'd say we
+give to blind people.
+
+00:34:22.610 --> 00:34:26.360 align:middle line:84%
+By making it categorical,
+we're able to try
+
+00:34:26.360 --> 00:34:30.679 align:middle line:84%
+to target the benefits without
+creating deadweight loss.
+
+00:34:30.679 --> 00:34:31.400 align:middle line:90%
+OK.
+
+00:34:31.400 --> 00:34:32.780 align:middle line:90%
+That's why we have disability.
+
+00:34:32.780 --> 00:34:35.270 align:middle line:84%
+Single mom, well,
+basically, as long
+
+00:34:35.270 --> 00:34:37.560 align:middle line:84%
+as single moms didn't
+choose to be single moms,
+
+00:34:37.560 --> 00:34:40.790 align:middle line:84%
+they just got stuck with a
+kid because their partner left
+
+00:34:40.790 --> 00:34:42.588 align:middle line:84%
+them or something
+like that, then
+
+00:34:42.588 --> 00:34:44.130 align:middle line:84%
+it's going to be
+really hard to work.
+
+00:34:44.130 --> 00:34:44.760 align:middle line:90%
+We know they're needy.
+
+00:34:44.760 --> 00:34:45.810 align:middle line:84%
+Someone's got to keep
+an eye on the kid.
+
+00:34:45.810 --> 00:34:47.370 align:middle line:84%
+They can't work
+without childcare.
+
+00:34:47.370 --> 00:34:51.230 align:middle line:84%
+So that's another
+indicator of needing help.
+
+00:34:51.230 --> 00:34:52.350 align:middle line:90%
+Now that one is--
+
+00:34:52.350 --> 00:34:58.180 align:middle line:84%
+But that's a little
+tricky because is it
+
+00:34:58.180 --> 00:35:00.180 align:middle line:84%
+something people can
+change with their behavior?
+
+00:35:00.180 --> 00:35:04.430 align:middle line:84%
+Well, of course, people can
+choose to become single moms.
+
+00:35:04.430 --> 00:35:06.590 align:middle line:84%
+So it's not like
+genetic blindness, which
+
+00:35:06.590 --> 00:35:08.370 align:middle line:90%
+isn't changed by your behavior.
+
+00:35:08.370 --> 00:35:11.550 align:middle line:84%
+Single motherhood is potentially
+changed by your behavior.
+
+00:35:11.550 --> 00:35:13.040 align:middle line:84%
+So now we start to
+get into a murky
+
+00:35:13.040 --> 00:35:18.870 align:middle line:84%
+realm of is it a good idea to
+target benefits to single moms?
+
+00:35:18.870 --> 00:35:21.710 align:middle line:84%
+Or, in fact, as many
+conservatives claimed,
+
+00:35:21.710 --> 00:35:25.620 align:middle line:84%
+back in the 1980s when of became
+a major topic of discussion,
+
+00:35:25.620 --> 00:35:29.390 align:middle line:84%
+are we actually making society
+worse by creating single moms?
+
+00:35:29.390 --> 00:35:31.340 align:middle line:84%
+Are we actually
+making things worse
+
+00:35:31.340 --> 00:35:33.260 align:middle line:84%
+by targeting benefits
+to single moms
+
+00:35:33.260 --> 00:35:36.740 align:middle line:84%
+and actually creating single
+motherhood in America?
+
+00:35:36.740 --> 00:35:39.620 align:middle line:84%
+And, indeed, there
+was a very famous book
+
+00:35:39.620 --> 00:35:43.970 align:middle line:84%
+that was written
+in 1984 that looked
+
+00:35:43.970 --> 00:35:48.140 align:middle line:84%
+at a simple graph of the
+generosity of welfare
+
+00:35:48.140 --> 00:35:49.500 align:middle line:90%
+and single motherhood.
+
+00:35:49.500 --> 00:35:54.590 align:middle line:84%
+So this is time and
+this is like 1960,
+
+00:35:54.590 --> 00:35:58.470 align:middle line:84%
+and this is like 1980, which
+is when their data ended.
+
+00:35:58.470 --> 00:36:02.340 align:middle line:84%
+And if this was the generosity
+of welfare benefits,
+
+00:36:02.340 --> 00:36:04.610 align:middle line:84%
+welfare was getting
+more generous,
+
+00:36:04.610 --> 00:36:07.200 align:middle line:90%
+and this is single motherhood.
+
+00:36:07.200 --> 00:36:09.920 align:middle line:90%
+Single motherhood was going up.
+
+00:36:09.920 --> 00:36:12.695 align:middle line:84%
+So it was like, look, by
+making welfare generous,
+
+00:36:12.695 --> 00:36:14.070 align:middle line:84%
+we're encouraging
+single mothers.
+
+00:36:14.070 --> 00:36:15.750 align:middle line:84%
+We're not rewarding
+those who need it.
+
+00:36:15.750 --> 00:36:17.040 align:middle line:90%
+We're encouraging them.
+
+00:36:17.040 --> 00:36:19.525 align:middle line:84%
+The problem is, this is
+what's happened since.
+
+00:36:19.525 --> 00:36:22.100 align:middle line:90%
+
+
+00:36:22.100 --> 00:36:26.270 align:middle line:84%
+It turns out, through
+decades of careful study,
+
+00:36:26.270 --> 00:36:27.770 align:middle line:84%
+single motherhood
+has almost nothing
+
+00:36:27.770 --> 00:36:29.160 align:middle line:90%
+to do with welfare benefits.
+
+00:36:29.160 --> 00:36:31.910 align:middle line:84%
+Basically, people don't decide
+to become single mothers based
+
+00:36:31.910 --> 00:36:33.270 align:middle line:90%
+on cash concerns.
+
+00:36:33.270 --> 00:36:35.480 align:middle line:84%
+It's based on other
+concerns in their life.
+
+00:36:35.480 --> 00:36:39.200 align:middle line:84%
+So it turns out,
+the inefficiency
+
+00:36:39.200 --> 00:36:42.390 align:middle line:84%
+of targeting money to
+single moms is low.
+
+00:36:42.390 --> 00:36:44.490 align:middle line:84%
+Because what drives
+that inefficiency?
+
+00:36:44.490 --> 00:36:48.650 align:middle line:84%
+What drives it, is the
+elasticity of single motherhood
+
+00:36:48.650 --> 00:36:51.440 align:middle line:90%
+with respect to welfare.
+
+00:36:51.440 --> 00:36:53.310 align:middle line:90%
+That's the key parameter.
+
+00:36:53.310 --> 00:36:57.290 align:middle line:84%
+That's the key elasticity that
+drives the deadweight loss.
+
+00:36:57.290 --> 00:36:59.150 align:middle line:84%
+The more elastic
+single motherhood
+
+00:36:59.150 --> 00:37:01.250 align:middle line:84%
+is with respect to welfare,
+the more inefficiency
+
+00:37:01.250 --> 00:37:03.120 align:middle line:84%
+we get by targeting
+single motherhood.
+
+00:37:03.120 --> 00:37:07.220 align:middle line:84%
+But it turns out, this
+is approximately zero.
+
+00:37:07.220 --> 00:37:10.580 align:middle line:84%
+So it turns out this is a pretty
+good way to target people.
+
+00:37:10.580 --> 00:37:12.560 align:middle line:90%
+Here's what's ironic.
+
+00:37:12.560 --> 00:37:14.902 align:middle line:84%
+You might say, well, look,
+it's uncontroversial.
+
+00:37:14.902 --> 00:37:16.110 align:middle line:90%
+Single moms is controversial.
+
+00:37:16.110 --> 00:37:17.860 align:middle line:84%
+Targeting the disabled
+is uncontroversial.
+
+00:37:17.860 --> 00:37:20.210 align:middle line:84%
+Turns out, you'd
+have that backwards.
+
+00:37:20.210 --> 00:37:25.700 align:middle line:84%
+Turns out, the elasticity
+of claiming SSI with respect
+
+00:37:25.700 --> 00:37:29.911 align:middle line:84%
+to welfare benefits
+is greater than 0.
+
+00:37:29.911 --> 00:37:31.744 align:middle line:84%
+Because, as I mentioned
+when we were talking
+
+00:37:31.744 --> 00:37:34.150 align:middle line:84%
+about workers' comp, it is
+hard to monitor whether people
+
+00:37:34.150 --> 00:37:35.860 align:middle line:90%
+are truly disabled.
+
+00:37:35.860 --> 00:37:37.480 align:middle line:84%
+And it turns out
+the more generous
+
+00:37:37.480 --> 00:37:40.270 align:middle line:84%
+you make disability
+benefits, the more people
+
+00:37:40.270 --> 00:37:46.240 align:middle line:84%
+claim SSI, the more people
+claim that they're disabled.
+
+00:37:46.240 --> 00:37:49.988 align:middle line:84%
+So now-- So here's the
+way to think about it.
+
+00:37:49.988 --> 00:37:52.030 align:middle line:84%
+Let's go back to our equity
+efficiency trade-off.
+
+00:37:52.030 --> 00:37:55.340 align:middle line:84%
+With single mothers, there's
+no equity efficiency trade-off.
+
+00:37:55.340 --> 00:37:57.490 align:middle line:84%
+They are a poor group,
+and by giving them money,
+
+00:37:57.490 --> 00:37:59.500 align:middle line:84%
+you don't create
+deadweight loss.
+
+00:37:59.500 --> 00:38:03.830 align:middle line:84%
+With disabled people, there is
+an equity efficiency trade off,
+
+00:38:03.830 --> 00:38:06.520 align:middle line:84%
+which is there are poor people,
+but you create deadweight loss
+
+00:38:06.520 --> 00:38:07.685 align:middle line:90%
+by giving them money.
+
+00:38:07.685 --> 00:38:10.310 align:middle line:84%
+So for this one, you don't even
+need a social welfare function.
+
+00:38:10.310 --> 00:38:11.650 align:middle line:90%
+You're done.
+
+00:38:11.650 --> 00:38:13.650 align:middle line:84%
+For this one, you need a
+social welfare function
+
+00:38:13.650 --> 00:38:15.310 align:middle line:90%
+to decide if it's worth it.
+
+00:38:15.310 --> 00:38:18.020 align:middle line:84%
+To decide if the deadweight loss
+you're creating, how it compares
+
+00:38:18.020 --> 00:38:20.020 align:middle line:84%
+to the benefits you're
+getting from giving money
+
+00:38:20.020 --> 00:38:21.970 align:middle line:90%
+to poor and needy people.
+
+00:38:21.970 --> 00:38:22.700 align:middle line:90%
+OK.
+
+00:38:22.700 --> 00:38:25.860 align:middle line:90%
+Questions about that?
+
+00:38:25.860 --> 00:38:29.915 align:middle line:84%
+So that's one way we deal
+with this inefficiency,
+
+00:38:29.915 --> 00:38:30.790 align:middle line:90%
+this deadweight loss.
+
+00:38:30.790 --> 00:38:34.080 align:middle line:84%
+The other way is by changing
+the way we pay benefits
+
+00:38:34.080 --> 00:38:35.512 align:middle line:90%
+and making them in-kind.
+
+00:38:35.512 --> 00:38:39.390 align:middle line:90%
+
+
+00:38:39.390 --> 00:38:44.250 align:middle line:84%
+OK, the problem with
+cash transfer systems
+
+00:38:44.250 --> 00:38:46.680 align:middle line:90%
+is everyone likes cash.
+
+00:38:46.680 --> 00:38:49.140 align:middle line:84%
+So it creates a
+maximum incentive
+
+00:38:49.140 --> 00:38:51.610 align:middle line:84%
+to distort your
+behavior to qualify.
+
+00:38:51.610 --> 00:38:53.490 align:middle line:84%
+Well, what if instead
+of cash, I gave you
+
+00:38:53.490 --> 00:38:56.375 align:middle line:84%
+a shitty public apartment
+with a leaking roof,
+
+00:38:56.375 --> 00:38:57.750 align:middle line:84%
+and it's just a
+bad neighborhood,
+
+00:38:57.750 --> 00:38:59.250 align:middle line:90%
+and stuff like that?
+
+00:38:59.250 --> 00:39:03.420 align:middle line:84%
+Well, then maybe people wouldn't
+who didn't really need it
+
+00:39:03.420 --> 00:39:06.012 align:middle line:84%
+wouldn't change their
+behavior to get it.
+
+00:39:06.012 --> 00:39:07.720 align:middle line:84%
+Maybe the only people
+who would take that
+
+00:39:07.720 --> 00:39:10.050 align:middle line:84%
+would be the people
+who really need it.
+
+00:39:10.050 --> 00:39:14.560 align:middle line:84%
+So maybe we don't need to have
+you tattooed on your forehead.
+
+00:39:14.560 --> 00:39:18.630 align:middle line:84%
+Maybe we can get you to reveal
+whether you truly need help
+
+00:39:18.630 --> 00:39:22.950 align:middle line:84%
+or not, by giving you
+something that's not so great.
+
+00:39:22.950 --> 00:39:26.400 align:middle line:84%
+It's a perverse
+logic, but the logic
+
+00:39:26.400 --> 00:39:29.215 align:middle line:84%
+is the way we get people
+to reveal whether they're
+
+00:39:29.215 --> 00:39:30.840 align:middle line:84%
+truly needy is by
+giving them something
+
+00:39:30.840 --> 00:39:32.530 align:middle line:84%
+only truly needy
+people would want,
+
+00:39:32.530 --> 00:39:35.430 align:middle line:90%
+which is a crappy apartment.
+
+00:39:35.430 --> 00:39:41.370 align:middle line:84%
+And this is a major reason why
+we deliver most of the benefits
+
+00:39:41.370 --> 00:39:43.910 align:middle line:90%
+to the poor on an in-kind basis.
+
+00:39:43.910 --> 00:39:46.650 align:middle line:90%
+
+
+00:39:46.650 --> 00:39:50.490 align:middle line:84%
+There's about a 10 to 1 ratio
+in the US of the benefits
+
+00:39:50.490 --> 00:39:53.040 align:middle line:84%
+we give to the poor, through
+things like medical care
+
+00:39:53.040 --> 00:39:55.870 align:middle line:84%
+and housing and food, to
+what we give them in cash,
+
+00:39:55.870 --> 00:39:58.080 align:middle line:90%
+about a 10 to 1 ratio.
+
+00:39:58.080 --> 00:40:00.580 align:middle line:90%
+We give much more in goods.
+
+00:40:00.580 --> 00:40:04.000 align:middle line:84%
+Now, part of the reason is
+the theory I just gave you.
+
+00:40:04.000 --> 00:40:06.550 align:middle line:84%
+Part of the reason is because
+we're paternalistic in society.
+
+00:40:06.550 --> 00:40:08.890 align:middle line:84%
+You remember way back,
+in the third lecture,
+
+00:40:08.890 --> 00:40:11.310 align:middle line:84%
+I talked about food stamps
+and how it'd be more efficient
+
+00:40:11.310 --> 00:40:12.690 align:middle line:84%
+and give people cash, but
+we don't because they think
+
+00:40:12.690 --> 00:40:14.430 align:middle line:90%
+they'll spend it on cocaine.
+
+00:40:14.430 --> 00:40:17.380 align:middle line:84%
+That's the main reason we do
+in-kind benefits realistically,
+
+00:40:17.380 --> 00:40:19.630 align:middle line:84%
+is because we don't trust
+people to spend their money.
+
+00:40:19.630 --> 00:40:22.170 align:middle line:84%
+But there's an
+economic logic for it,
+
+00:40:22.170 --> 00:40:24.835 align:middle line:84%
+which is that it's a way to get
+people to reveal their types,
+
+00:40:24.835 --> 00:40:27.210 align:middle line:84%
+when you can't really know
+who should be targeted and who
+
+00:40:27.210 --> 00:40:29.130 align:middle line:90%
+shouldn't.
+
+00:40:29.130 --> 00:40:30.120 align:middle line:90%
+OK.
+
+00:40:30.120 --> 00:40:32.050 align:middle line:90%
+Once again, the trade-off.
+
+00:40:32.050 --> 00:40:34.917 align:middle line:84%
+We'd love to give everyone nice
+apartments, but in doing so,
+
+00:40:34.917 --> 00:40:37.500 align:middle line:84%
+we create a huge deadweight loss
+of people quitting their jobs
+
+00:40:37.500 --> 00:40:38.890 align:middle line:90%
+to get the nice apartments.
+
+00:40:38.890 --> 00:40:40.710 align:middle line:90%
+So it's a trade-off.
+
+00:40:40.710 --> 00:40:44.563 align:middle line:84%
+Now, once again, this
+is the dismal science,
+
+00:40:44.563 --> 00:40:46.480 align:middle line:84%
+and all I do is talk
+about trade-offs all day.
+
+00:40:46.480 --> 00:40:47.897 align:middle line:84%
+So let me actually
+end the lecture
+
+00:40:47.897 --> 00:40:50.520 align:middle line:84%
+on a positive note, which
+is there's actually one
+
+00:40:50.520 --> 00:40:53.370 align:middle line:90%
+program that's not a trade-off.
+
+00:40:53.370 --> 00:40:54.810 align:middle line:84%
+There's actually
+one program we've
+
+00:40:54.810 --> 00:40:58.260 align:middle line:84%
+discovered which
+actually redistributes
+
+00:40:58.260 --> 00:41:01.150 align:middle line:90%
+money and increases efficiency.
+
+00:41:01.150 --> 00:41:09.330 align:middle line:84%
+And that's what we call
+conditional cash transfers,
+
+00:41:09.330 --> 00:41:12.330 align:middle line:84%
+which is money we
+give to people,
+
+00:41:12.330 --> 00:41:16.890 align:middle line:84%
+conditional on them doing
+efficient activities.
+
+00:41:16.890 --> 00:41:19.410 align:middle line:84%
+The classic example
+in the US is called
+
+00:41:19.410 --> 00:41:23.890 align:middle line:90%
+the earned income tax credit.
+
+00:41:23.890 --> 00:41:29.770 align:middle line:84%
+The earned income tax credit
+is a wage subsidy program.
+
+00:41:29.770 --> 00:41:33.790 align:middle line:90%
+It's a wage subsidy.
+
+00:41:33.790 --> 00:41:35.470 align:middle line:90%
+What does that mean?
+
+00:41:35.470 --> 00:41:38.440 align:middle line:90%
+It's the opposite of a tax.
+
+00:41:38.440 --> 00:41:39.940 align:middle line:84%
+The earned income
+tax credit is such
+
+00:41:39.940 --> 00:41:43.317 align:middle line:84%
+that for the month,
+whenever you earn money,
+
+00:41:43.317 --> 00:41:44.900 align:middle line:84%
+the government said,
+taking some away,
+
+00:41:44.900 --> 00:41:47.770 align:middle line:84%
+we'll match it, as
+long as you're poor.
+
+00:41:47.770 --> 00:41:51.970 align:middle line:84%
+So if we look at figure 23-8,
+this shows how the income tax
+
+00:41:51.970 --> 00:41:53.140 align:middle line:90%
+credit works.
+
+00:41:53.140 --> 00:41:56.740 align:middle line:90%
+On the x-axis is earned income.
+
+00:41:56.740 --> 00:42:00.610 align:middle line:84%
+On the y-axis is the
+amount of the EITC you get.
+
+00:42:00.610 --> 00:42:02.313 align:middle line:84%
+What you see is if
+you earn no money,
+
+00:42:02.313 --> 00:42:04.480 align:middle line:84%
+you get nothing from the
+government of this program.
+
+00:42:04.480 --> 00:42:09.100 align:middle line:84%
+But as you earn money,
+until you make 14,800,
+
+00:42:09.100 --> 00:42:12.580 align:middle line:84%
+for every dollar you earn, the
+government gives you another
+
+00:42:12.580 --> 00:42:13.990 align:middle line:90%
+$0.40.
+
+00:42:13.990 --> 00:42:18.385 align:middle line:84%
+So the first $15,000 you earn,
+you get another $0.40 from
+
+00:42:18.385 --> 00:42:19.010 align:middle line:90%
+the government.
+
+00:42:19.010 --> 00:42:20.360 align:middle line:90%
+It's a negative tax.
+
+00:42:20.360 --> 00:42:22.690 align:middle line:90%
+At that point, it caps out.
+
+00:42:22.690 --> 00:42:24.670 align:middle line:84%
+The biggest checking
+out is $5,920.
+
+00:42:24.670 --> 00:42:28.090 align:middle line:84%
+And then they start
+to take it away.
+
+00:42:28.090 --> 00:42:28.960 align:middle line:90%
+Why?
+
+00:42:28.960 --> 00:42:31.280 align:middle line:84%
+Because they want this
+money to go to everyone.
+
+00:42:31.280 --> 00:42:32.780 align:middle line:84%
+They don't want to
+go to low income.
+
+00:42:32.780 --> 00:42:35.650 align:middle line:84%
+So by the time your income
+is 47,000, you're done.
+
+00:42:35.650 --> 00:42:39.520 align:middle line:84%
+So the idea is targeted
+to low income groups.
+
+00:42:39.520 --> 00:42:41.270 align:middle line:84%
+So you give these low
+income people money,
+
+00:42:41.270 --> 00:42:44.860 align:middle line:84%
+but then as their income goes
+up, you take it back away.
+
+00:42:44.860 --> 00:42:50.020 align:middle line:84%
+Now, the important point
+to know about this program
+
+00:42:50.020 --> 00:42:54.280 align:middle line:84%
+is it's not at all obvious
+what this program will do.
+
+00:42:54.280 --> 00:43:00.910 align:middle line:84%
+Think about someone who, if you
+think about someone who's below
+
+00:43:00.910 --> 00:43:04.930 align:middle line:84%
+14,800, the effect of
+the program is obvious.
+
+00:43:04.930 --> 00:43:08.020 align:middle line:90%
+Take someone who's earning zero.
+
+00:43:08.020 --> 00:43:11.360 align:middle line:84%
+What is the income effect
+on them of this program?
+
+00:43:11.360 --> 00:43:12.590 align:middle line:90%
+Well, it's 0.
+
+00:43:12.590 --> 00:43:14.000 align:middle line:90%
+They were earning zero.
+
+00:43:14.000 --> 00:43:15.470 align:middle line:90%
+What's the substitution effect?
+
+00:43:15.470 --> 00:43:16.910 align:middle line:90%
+It's massively positive.
+
+00:43:16.910 --> 00:43:20.860 align:middle line:84%
+Their wage has gone
+from x to x times 1.4.
+
+00:43:20.860 --> 00:43:22.870 align:middle line:84%
+So for someone
+earning 0, the effect
+
+00:43:22.870 --> 00:43:25.630 align:middle line:90%
+is unambiguously positive.
+
+00:43:25.630 --> 00:43:34.870 align:middle line:84%
+But now let's imagine
+someone earning $19,350,
+
+00:43:34.870 --> 00:43:38.320 align:middle line:84%
+and they're thinking about
+should I earn $100 more?
+
+00:43:38.320 --> 00:43:41.200 align:middle line:90%
+So they're at 19,350.
+
+00:43:41.200 --> 00:43:49.270 align:middle line:84%
+They're getting their check
+from the government of 5,920,
+
+00:43:49.270 --> 00:43:52.180 align:middle line:84%
+and now they're saying,
+should I earn $100 more?
+
+00:43:52.180 --> 00:43:53.840 align:middle line:84%
+What happens is
+they earn $100 more?
+
+00:43:53.840 --> 00:44:00.100 align:middle line:84%
+Well, they get the $100
+check, but they lose $21
+
+00:44:00.100 --> 00:44:01.760 align:middle line:90%
+of their $5,920.
+
+00:44:01.760 --> 00:44:08.290 align:middle line:90%
+Their $5,920 goes down by $21.
+
+00:44:08.290 --> 00:44:12.310 align:middle line:90%
+So they end up only at 5,899.
+
+00:44:12.310 --> 00:44:12.910 align:middle line:90%
+Why?
+
+00:44:12.910 --> 00:44:15.530 align:middle line:84%
+because we're taking it back
+away as they earn money.
+
+00:44:15.530 --> 00:44:19.900 align:middle line:84%
+So, effectively,
+we are taxing them.
+
+00:44:19.900 --> 00:44:23.860 align:middle line:90%
+So now we've created a new tax.
+
+00:44:23.860 --> 00:44:27.200 align:middle line:84%
+We're trying to help poor
+people, but in doing so,
+
+00:44:27.200 --> 00:44:28.520 align:middle line:90%
+we've created a new tax.
+
+00:44:28.520 --> 00:44:29.200 align:middle line:90%
+Why?
+
+00:44:29.200 --> 00:44:30.950 align:middle line:84%
+Because we want to
+keep it to poor people.
+
+00:44:30.950 --> 00:44:33.492 align:middle line:84%
+The only way to do that is to
+take it away as people's income
+
+00:44:33.492 --> 00:44:34.750 align:middle line:90%
+goes up.
+
+00:44:34.750 --> 00:44:36.618 align:middle line:84%
+So the effective
+program is ambiguous.
+
+00:44:36.618 --> 00:44:39.160 align:middle line:84%
+On the one hand, you take the
+guys who weren't working at all
+
+00:44:39.160 --> 00:44:40.970 align:middle line:84%
+and give them the big
+money to go to work.
+
+00:44:40.970 --> 00:44:43.150 align:middle line:84%
+But in order to
+phase that out, you
+
+00:44:43.150 --> 00:44:45.640 align:middle line:84%
+tax the people already
+working and make
+
+00:44:45.640 --> 00:44:47.350 align:middle line:90%
+them less likely to work.
+
+00:44:47.350 --> 00:44:50.880 align:middle line:84%
+It's assuming substitution
+effects dominate income effects.
+
+00:44:50.880 --> 00:44:51.380 align:middle line:90%
+OK.
+
+00:44:51.380 --> 00:44:52.338 align:middle line:90%
+People understand that?
+
+00:44:52.338 --> 00:44:53.270 align:middle line:90%
+Questions about that?
+
+00:44:53.270 --> 00:44:55.510 align:middle line:90%
+Yeah.
+
+00:44:55.510 --> 00:44:59.980 align:middle line:84%
+AUDIENCE: Why does it only cost
+people who are earning less than
+
+00:44:59.980 --> 00:45:02.748 align:middle line:90%
+[INAUDIBLE]
+
+00:45:02.748 --> 00:45:04.540 align:middle line:84%
+PROFESSOR: Oh, well,
+we have separate taxes
+
+00:45:04.540 --> 00:45:05.510 align:middle line:90%
+for the richer people.
+
+00:45:05.510 --> 00:45:07.640 align:middle line:84%
+This is just the Don't
+think of this as a tax.
+
+00:45:07.640 --> 00:45:09.250 align:middle line:84%
+Think of it as a
+targeting mechanism.
+
+00:45:09.250 --> 00:45:11.360 align:middle line:84%
+We're trying to target
+to low income people.
+
+00:45:11.360 --> 00:45:12.970 align:middle line:84%
+The way we target low income
+people is by taking away
+
+00:45:12.970 --> 00:45:14.000 align:middle line:90%
+as their income goes up.
+
+00:45:14.000 --> 00:45:17.350 align:middle line:84%
+We don't think we don't think
+anyone over 47,440 deserves this
+
+00:45:17.350 --> 00:45:18.800 align:middle line:90%
+low income transfer.
+
+00:45:18.800 --> 00:45:20.000 align:middle line:84%
+So we're taking [INAUDIBLE]
+by the time you get
+
+00:45:20.000 --> 00:45:21.250 align:middle line:90%
+there, you don't get any more.
+
+00:45:21.250 --> 00:45:22.740 align:middle line:84%
+We have separate
+tax on rich guys.
+
+00:45:22.740 --> 00:45:25.010 align:middle line:84%
+This is just this
+program, per se.
+
+00:45:25.010 --> 00:45:25.740 align:middle line:90%
+Good question.
+
+00:45:25.740 --> 00:45:26.840 align:middle line:90%
+Other questions?
+
+00:45:26.840 --> 00:45:27.530 align:middle line:90%
+Yeah.
+
+00:45:27.530 --> 00:45:29.612 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:45:29.612 --> 00:45:30.570 align:middle line:90%
+PROFESSOR: What's that?
+
+00:45:30.570 --> 00:45:32.240 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:45:32.240 --> 00:45:35.880 align:middle line:84%
+PROFESSOR: Oh, because for every
+$100 you earn, you lose $0.21.
+
+00:45:35.880 --> 00:45:39.620 align:middle line:84%
+You lose $0.21 per
+dollar on that slope.
+
+00:45:39.620 --> 00:45:40.530 align:middle line:90%
+OK.
+
+00:45:40.530 --> 00:45:41.400 align:middle line:90%
+Other questions?
+
+00:45:41.400 --> 00:45:42.650 align:middle line:90%
+Yeah.
+
+00:45:42.650 --> 00:45:44.977 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:45:44.977 --> 00:45:46.310 align:middle line:90%
+PROFESSOR: You could flatten it.
+
+00:45:46.310 --> 00:45:46.650 align:middle line:90%
+OK.
+
+00:45:46.650 --> 00:45:47.610 align:middle line:90%
+What would happen then?
+
+00:45:47.610 --> 00:45:50.160 align:middle line:84%
+Well, one good thing
+and one bad thing.
+
+00:45:50.160 --> 00:45:53.000 align:middle line:84%
+The good thing is there'd
+be a lower tax rate.
+
+00:45:53.000 --> 00:45:56.195 align:middle line:84%
+The bad thing is if we don't
+think people above 47,440 need
+
+00:45:56.195 --> 00:45:58.820 align:middle line:84%
+this money, we're giving money
+away to people who don't need it
+
+00:45:58.820 --> 00:46:01.447 align:middle line:84%
+because it would go
+out to 60,000 now.
+
+00:46:01.447 --> 00:46:03.780 align:middle line:84%
+So the trade-off is you could
+also get rid of the slope.
+
+00:46:03.780 --> 00:46:04.780 align:middle line:90%
+You could keep it there.
+
+00:46:04.780 --> 00:46:07.880 align:middle line:84%
+But then Bill Gates
+gets to check 5,920.
+
+00:46:07.880 --> 00:46:08.550 align:middle line:90%
+OK.
+
+00:46:08.550 --> 00:46:10.340 align:middle line:84%
+The point is if you want this
+[INAUDIBLE] low income people,
+
+00:46:10.340 --> 00:46:11.340 align:middle line:90%
+you have to phase it out.
+
+00:46:11.340 --> 00:46:13.290 align:middle line:84%
+Now, we can argue what
+the right phase out is.
+
+00:46:13.290 --> 00:46:15.120 align:middle line:84%
+You can always argue
+about these numbers.
+
+00:46:15.120 --> 00:46:16.580 align:middle line:84%
+And one awesome thing
+about working in government
+
+00:46:16.580 --> 00:46:18.038 align:middle line:84%
+is, literally,
+people in government
+
+00:46:18.038 --> 00:46:19.690 align:middle line:84%
+get to just come up
+with these numbers.
+
+00:46:19.690 --> 00:46:20.530 align:middle line:90%
+I mean, how cool is that?
+
+00:46:20.530 --> 00:46:22.230 align:middle line:84%
+You get to come up with
+how much money people are
+
+00:46:22.230 --> 00:46:23.540 align:middle line:90%
+going to get in their lives.
+
+00:46:23.540 --> 00:46:24.040 align:middle line:90%
+OK.
+
+00:46:24.040 --> 00:46:26.373 align:middle line:84%
+And there's lots of fights
+with these numbers should be.
+
+00:46:26.373 --> 00:46:28.620 align:middle line:84%
+But the bottom line is
+this structure, you need,
+
+00:46:28.620 --> 00:46:30.550 align:middle line:84%
+if you want a program
+that's targeted.
+
+00:46:30.550 --> 00:46:32.190 align:middle line:90%
+You need this structure.
+
+00:46:32.190 --> 00:46:33.850 align:middle line:90%
+So here's the trade off.
+
+00:46:33.850 --> 00:46:35.970 align:middle line:84%
+We encourage people at
+the bottom of the income
+
+00:46:35.970 --> 00:46:37.330 align:middle line:90%
+distribution to go to work.
+
+00:46:37.330 --> 00:46:39.900 align:middle line:84%
+But we discourage people in
+that middle part of the income
+
+00:46:39.900 --> 00:46:42.360 align:middle line:90%
+distribution from working.
+
+00:46:42.360 --> 00:46:43.570 align:middle line:90%
+Well, guess what?
+
+00:46:43.570 --> 00:46:45.430 align:middle line:84%
+We can go to the evidence
+and evaluate that,
+
+00:46:45.430 --> 00:46:46.660 align:middle line:90%
+and guess what we learn?
+
+00:46:46.660 --> 00:46:50.140 align:middle line:84%
+The first thing we learn is
+the first effect is huge.
+
+00:46:50.140 --> 00:46:52.920 align:middle line:84%
+The earned income tax
+credit has a huge effect
+
+00:46:52.920 --> 00:46:55.470 align:middle line:90%
+in encouraging people to work.
+
+00:46:55.470 --> 00:46:57.000 align:middle line:90%
+OK.
+
+00:46:57.000 --> 00:46:58.980 align:middle line:84%
+Best estimates are
+that, basically,
+
+00:46:58.980 --> 00:47:01.540 align:middle line:84%
+if you take especially
+single moms,
+
+00:47:01.540 --> 00:47:05.260 align:middle line:84%
+there's something like a 15%
+increase in the odds they work.
+
+00:47:05.260 --> 00:47:08.580 align:middle line:84%
+I mean, huge, the
+odds that they work.
+
+00:47:08.580 --> 00:47:13.380 align:middle line:84%
+And there is no evidence that it
+causes people on that other part
+
+00:47:13.380 --> 00:47:16.620 align:middle line:90%
+to work less.
+
+00:47:16.620 --> 00:47:18.750 align:middle line:84%
+So there's good evidence
+it takes the zero people
+
+00:47:18.750 --> 00:47:20.140 align:middle line:84%
+and brings them in
+the labor market.
+
+00:47:20.140 --> 00:47:22.765 align:middle line:84%
+There's no evidence that takes
+the 19,000 people and cause them
+
+00:47:22.765 --> 00:47:23.650 align:middle line:90%
+to work less.
+
+00:47:23.650 --> 00:47:24.550 align:middle line:90%
+Why is that?
+
+00:47:24.550 --> 00:47:26.550 align:middle line:84%
+Well, there's two
+possible reasons.
+
+00:47:26.550 --> 00:47:29.080 align:middle line:84%
+One is, remember,
+for the zero people,
+
+00:47:29.080 --> 00:47:32.350 align:middle line:84%
+the effect is unambiguous,
+zero income effect,
+
+00:47:32.350 --> 00:47:34.270 align:middle line:90%
+positive substitution effect.
+
+00:47:34.270 --> 00:47:36.445 align:middle line:84%
+For these people, the
+effect is ambiguous.
+
+00:47:36.445 --> 00:47:38.070 align:middle line:84%
+We talked about that
+with labor supply.
+
+00:47:38.070 --> 00:47:39.610 align:middle line:90%
+Income substitution effects.
+
+00:47:39.610 --> 00:47:43.450 align:middle line:84%
+Here, you have a substitution
+effect saying to work less,
+
+00:47:43.450 --> 00:47:45.580 align:middle line:84%
+but the income effect
+might go the other way.
+
+00:47:45.580 --> 00:47:46.270 align:middle line:90%
+Actually, no.
+
+00:47:46.270 --> 00:47:47.080 align:middle line:90%
+Let me go back.
+
+00:47:47.080 --> 00:47:48.600 align:middle line:90%
+That's wrong.
+
+00:47:48.600 --> 00:47:51.000 align:middle line:84%
+Because, remember, they
+do have more income.
+
+00:47:51.000 --> 00:47:51.910 align:middle line:90%
+They do more income.
+
+00:47:51.910 --> 00:47:53.550 align:middle line:84%
+So the income saying work
+less, substitution effects
+
+00:47:53.550 --> 00:47:54.250 align:middle line:90%
+working less.
+
+00:47:54.250 --> 00:47:55.450 align:middle line:90%
+So that can't explain it.
+
+00:47:55.450 --> 00:47:56.120 align:middle line:90%
+They're richer.
+
+00:47:56.120 --> 00:47:58.980 align:middle line:90%
+
+
+00:47:58.980 --> 00:48:00.280 align:middle line:90%
+No, I had it right.
+
+00:48:00.280 --> 00:48:01.000 align:middle line:90%
+Let me go back.
+
+00:48:01.000 --> 00:48:01.650 align:middle line:90%
+I had it right.
+
+00:48:01.650 --> 00:48:04.320 align:middle line:84%
+On the margin for
+that next $100,
+
+00:48:04.320 --> 00:48:05.620 align:middle line:90%
+there's a substitution effect.
+
+00:48:05.620 --> 00:48:08.040 align:middle line:84%
+They're getting
+$21 poorer, which
+
+00:48:08.040 --> 00:48:11.260 align:middle line:84%
+should make them take less
+leisure and work more.
+
+00:48:11.260 --> 00:48:14.845 align:middle line:84%
+But they're only taking home
+$0.79 on the dollar, which
+
+00:48:14.845 --> 00:48:16.720 align:middle line:84%
+has substitution effect
+makes them work less.
+
+00:48:16.720 --> 00:48:17.490 align:middle line:90%
+So it's ambiguous.
+
+00:48:17.490 --> 00:48:19.620 align:middle line:84%
+So on the one hand, you
+have an unambiguous effect.
+
+00:48:19.620 --> 00:48:24.020 align:middle line:84%
+Take people from 0 to working,
+an ambiguous effect here.
+
+00:48:24.020 --> 00:48:26.028 align:middle line:84%
+That could be why we
+don't see a difference.
+
+00:48:26.028 --> 00:48:28.070 align:middle line:84%
+But here's why we don't
+see a difference, really.
+
+00:48:28.070 --> 00:48:29.940 align:middle line:90%
+People don't understand.
+
+00:48:29.940 --> 00:48:31.080 align:middle line:90%
+It's super complicated.
+
+00:48:31.080 --> 00:48:32.970 align:middle line:84%
+If I say to you,
+hey, guess what?
+
+00:48:32.970 --> 00:48:34.830 align:middle line:90%
+You used to get x going to work.
+
+00:48:34.830 --> 00:48:36.300 align:middle line:90%
+Now you get x plus a big check.
+
+00:48:36.300 --> 00:48:37.172 align:middle line:90%
+I'll go to work.
+
+00:48:37.172 --> 00:48:39.630 align:middle line:84%
+If you say, well, on the margin,
+if you work one more hour,
+
+00:48:39.630 --> 00:48:40.980 align:middle line:90%
+your income goes down by $0.21.
+
+00:48:40.980 --> 00:48:43.910 align:middle line:84%
+I mean, you're MIT students and
+you didn't quite understand it.
+
+00:48:43.910 --> 00:48:46.738 align:middle line:84%
+So the answer is,
+I think, my theory,
+
+00:48:46.738 --> 00:48:48.155 align:middle line:84%
+there's not good
+evidence of this,
+
+00:48:48.155 --> 00:48:51.980 align:middle line:84%
+is that basically, this
+effect, this effect
+
+00:48:51.980 --> 00:48:55.640 align:middle line:84%
+is so subtle and complicated
+that people don't pay attention,
+
+00:48:55.640 --> 00:48:58.700 align:middle line:84%
+whereas you get a big new
+check if you go to work effect,
+
+00:48:58.700 --> 00:49:00.270 align:middle line:90%
+people pay attention to.
+
+00:49:00.270 --> 00:49:01.710 align:middle line:84%
+I'm not saying
+that's been proven.
+
+00:49:01.710 --> 00:49:03.230 align:middle line:90%
+That's my theory.
+
+00:49:03.230 --> 00:49:06.120 align:middle line:84%
+The bottom line is, it doesn't
+matter what the theory is.
+
+00:49:06.120 --> 00:49:08.130 align:middle line:90%
+This is a win-win.
+
+00:49:08.130 --> 00:49:10.850 align:middle line:84%
+This is a program which is
+redistributing people money
+
+00:49:10.850 --> 00:49:12.390 align:middle line:84%
+to the neediest
+people in society.
+
+00:49:12.390 --> 00:49:14.910 align:middle line:84%
+It's about something
+like oh God, I forget.
+
+00:49:14.910 --> 00:49:17.330 align:middle line:84%
+It's something like an $80
+billion a year program.
+
+00:49:17.330 --> 00:49:20.050 align:middle line:84%
+It's $80 billion going to the
+poorest members of society.
+
+00:49:20.050 --> 00:49:22.580 align:middle line:90%
+And it's increasing work.
+
+00:49:22.580 --> 00:49:23.960 align:middle line:90%
+It's increasing work.
+
+00:49:23.960 --> 00:49:25.310 align:middle line:90%
+It's increasing efficiency.
+
+00:49:25.310 --> 00:49:28.090 align:middle line:90%
+So that's a win-win program.
+
+00:49:28.090 --> 00:49:29.150 align:middle line:90%
+OK.
+
+00:49:29.150 --> 00:49:30.710 align:middle line:90%
+This is not just in America.
+
+00:49:30.710 --> 00:49:33.972 align:middle line:84%
+Mexico, is a great example,
+a wonderful example.
+
+00:49:33.972 --> 00:49:35.680 align:middle line:84%
+The president of Mexico
+had a good buddy,
+
+00:49:35.680 --> 00:49:38.300 align:middle line:84%
+who was a sociologist, who
+knew a lot of economics,
+
+00:49:38.300 --> 00:49:41.680 align:middle line:84%
+who convinced him to set up a
+program where they give money
+
+00:49:41.680 --> 00:49:44.970 align:middle line:84%
+to mothers only if their kids
+got their immunizations Sorry,
+
+00:49:44.970 --> 00:49:45.470 align:middle line:90%
+sorry.
+
+00:49:45.470 --> 00:49:49.150 align:middle line:84%
+RFK, got their immunizations,
+and were enrolled in school.
+
+00:49:49.150 --> 00:49:50.360 align:middle line:90%
+And guess what?
+
+00:49:50.360 --> 00:49:53.810 align:middle line:84%
+It had a huge effect on
+improving kids' outcomes,
+
+00:49:53.810 --> 00:49:55.640 align:middle line:84%
+even their incomes,
+later in life.
+
+00:49:55.640 --> 00:49:58.510 align:middle line:84%
+Sadly, the current president
+of Mexico got rid of it.
+
+00:49:58.510 --> 00:50:00.593 align:middle line:84%
+But this was an incredibly
+successful program.
+
+00:50:00.593 --> 00:50:02.260 align:middle line:84%
+These conditional
+cash transfer programs
+
+00:50:02.260 --> 00:50:04.278 align:middle line:84%
+have been successful
+all over the world.
+
+00:50:04.278 --> 00:50:06.320 align:middle line:84%
+And that's the way we can
+solve the leaky bucket.
+
+00:50:06.320 --> 00:50:09.080 align:middle line:84%
+It's a positive story for how
+government policy can do better.
+
+00:50:09.080 --> 00:50:10.430 align:middle line:90%
+Anyway, I'll stop there.
+
+00:50:10.430 --> 00:50:12.780 align:middle line:90%
+I'll see you all on Wednesday.
+
+00:50:12.780 --> 00:50:16.000 align:middle line:90%

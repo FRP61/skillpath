@@ -1,0 +1,4242 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.440 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.440 --> 00:00:04.392 align:middle line:90%
+[RUSTLING]
+
+00:00:04.392 --> 00:00:07.320 align:middle line:90%
+[CLICKING]
+
+00:00:07.320 --> 00:00:09.770 align:middle line:90%
+
+
+00:00:09.770 --> 00:00:12.140 align:middle line:84%
+JONATHAN GRUBER: We
+are talking about how
+
+00:00:12.140 --> 00:00:13.950 align:middle line:90%
+consumers make decisions.
+
+00:00:13.950 --> 00:00:17.925 align:middle line:84%
+Last time we talked about
+preferences and utility
+
+00:00:17.925 --> 00:00:20.300 align:middle line:84%
+functions, and we let you have
+as much money as you want.
+
+00:00:20.300 --> 00:00:21.720 align:middle line:90%
+Today is the bad news.
+
+00:00:21.720 --> 00:00:24.200 align:middle line:84%
+Today we impose a budget
+constraint and talk
+
+00:00:24.200 --> 00:00:26.870 align:middle line:84%
+about how consumers actually
+make decisions realistically
+
+00:00:26.870 --> 00:00:29.040 align:middle line:84%
+when they face a limit
+on their resources.
+
+00:00:29.040 --> 00:00:30.660 align:middle line:84%
+And that's what
+we focus on today.
+
+00:00:30.660 --> 00:00:34.710 align:middle line:84%
+So let's start by talking about
+what budget constraints are,
+
+00:00:34.710 --> 00:00:35.880 align:middle line:90%
+budget constraints.
+
+00:00:35.880 --> 00:00:41.540 align:middle line:84%
+And let's start by talking about
+budget constraint construction.
+
+00:00:41.540 --> 00:00:46.950 align:middle line:84%
+We're going to go back to our
+example of pizza and cookies.
+
+00:00:46.950 --> 00:00:50.850 align:middle line:84%
+And in particular, for
+the next, I don't know,
+
+00:00:50.850 --> 00:00:55.460 align:middle line:84%
+19 lectures, we are going to
+make the critical assumption
+
+00:00:55.460 --> 00:00:58.470 align:middle line:84%
+that your budget
+equals your income.
+
+00:00:58.470 --> 00:01:01.460 align:middle line:84%
+That is, there is no
+saving or borrowing.
+
+00:01:01.460 --> 00:01:03.220 align:middle line:90%
+You consume all your income, OK?
+
+00:01:03.220 --> 00:01:05.470 align:middle line:84%
+We'll come back and talk
+about how people make savings
+
+00:01:05.470 --> 00:01:07.060 align:middle line:90%
+and borrowing decisions later.
+
+00:01:07.060 --> 00:01:10.820 align:middle line:84%
+Sadly, this is not a terrible
+approximation for Americans.
+
+00:01:10.820 --> 00:01:15.280 align:middle line:84%
+The average American has less
+than $1,000 in available savings
+
+00:01:15.280 --> 00:01:16.570 align:middle line:90%
+to access.
+
+00:01:16.570 --> 00:01:19.420 align:middle line:84%
+So actually saying
+your consumption
+
+00:01:19.420 --> 00:01:21.940 align:middle line:84%
+equals your income is not
+a terrible approximation
+
+00:01:21.940 --> 00:01:24.220 align:middle line:84%
+to the way most
+people in America
+
+00:01:24.220 --> 00:01:26.060 align:middle line:90%
+have to live their lives today.
+
+00:01:26.060 --> 00:01:28.125 align:middle line:84%
+But it's very
+important to remember,
+
+00:01:28.125 --> 00:01:30.500 align:middle line:84%
+it's not what we're saying,
+people don't save and borrow.
+
+00:01:30.500 --> 00:01:31.310 align:middle line:90%
+They do both.
+
+00:01:31.310 --> 00:01:33.520 align:middle line:84%
+We're just going to leave
+that complication to later
+
+00:01:33.520 --> 00:01:35.750 align:middle line:84%
+and assume that every
+penny you have you're
+
+00:01:35.750 --> 00:01:37.250 align:middle line:84%
+going to spend on
+consumption goods.
+
+00:01:37.250 --> 00:01:39.790 align:middle line:84%
+And in this case, it's
+just two consumption goods,
+
+00:01:39.790 --> 00:01:41.023 align:middle line:90%
+slice of pizza and cookies.
+
+00:01:41.023 --> 00:01:42.940 align:middle line:84%
+So we're going to write
+your budget constraint
+
+00:01:42.940 --> 00:01:48.100 align:middle line:84%
+as your income equals
+the number of cookies
+
+00:01:48.100 --> 00:01:51.970 align:middle line:84%
+times the price of cookies
+plus the number of slices
+
+00:01:51.970 --> 00:01:56.470 align:middle line:84%
+of pizza times the price
+of a slice of pizza.
+
+00:01:56.470 --> 00:01:58.355 align:middle line:84%
+That is, your total
+spending on cookies
+
+00:01:58.355 --> 00:01:59.730 align:middle line:84%
+will be the number
+of cookies you
+
+00:01:59.730 --> 00:02:02.140 align:middle line:84%
+eat times the number of
+the price per cookie.
+
+00:02:02.140 --> 00:02:03.870 align:middle line:84%
+Your total spending
+on pizza slices
+
+00:02:03.870 --> 00:02:05.370 align:middle line:84%
+will be the number
+of slices you eat
+
+00:02:05.370 --> 00:02:07.120 align:middle line:90%
+times your spending per slice.
+
+00:02:07.120 --> 00:02:09.509 align:middle line:84%
+And that will add
+up to your income
+
+00:02:09.509 --> 00:02:12.210 align:middle line:84%
+because you got to
+spend your income.
+
+00:02:12.210 --> 00:02:16.170 align:middle line:84%
+And that leads us to what
+we see in figure 3.1, which
+
+00:02:16.170 --> 00:02:17.910 align:middle line:84%
+is the budget
+constraint, something
+
+00:02:17.910 --> 00:02:20.640 align:middle line:84%
+you'll become very, very
+familiar with over the coming
+
+00:02:20.640 --> 00:02:21.630 align:middle line:90%
+weeks.
+
+00:02:21.630 --> 00:02:25.020 align:middle line:84%
+It's just a graph of
+this representation.
+
+00:02:25.020 --> 00:02:28.380 align:middle line:84%
+The x-axis represents
+how many cookies
+
+00:02:28.380 --> 00:02:30.490 align:middle line:84%
+you'd get if you spent all
+your income on cookies,
+
+00:02:30.490 --> 00:02:33.150 align:middle line:84%
+which is your income divided
+by the price of cookies.
+
+00:02:33.150 --> 00:02:35.580 align:middle line:84%
+The y-axis represents
+how much you'd
+
+00:02:35.580 --> 00:02:37.750 align:middle line:84%
+get if you spend all your
+income on slices of pizza.
+
+00:02:37.750 --> 00:02:41.130 align:middle line:84%
+What's your income divided by
+the cost of a slice of pizza?
+
+00:02:41.130 --> 00:02:45.120 align:middle line:84%
+And the slope, critically,
+is the opposite
+
+00:02:45.120 --> 00:02:48.000 align:middle line:84%
+of-- is the negative
+price ratio.
+
+00:02:48.000 --> 00:02:50.400 align:middle line:84%
+Critically, the slope is
+the negative of the price
+
+00:02:50.400 --> 00:02:55.740 align:middle line:90%
+ratio minus PC over PS, OK?
+
+00:02:55.740 --> 00:02:57.650 align:middle line:84%
+This is critical,
+and we're going
+
+00:02:57.650 --> 00:03:00.350 align:middle line:84%
+to come back to why this is such
+a critical concept, the slope
+
+00:03:00.350 --> 00:03:02.000 align:middle line:90%
+of the budget constraint.
+
+00:03:02.000 --> 00:03:03.660 align:middle line:90%
+But let's start with an example.
+
+00:03:03.660 --> 00:03:13.220 align:middle line:84%
+Imagine that your income is $24,
+that the price of cookies is $2,
+
+00:03:13.220 --> 00:03:17.000 align:middle line:84%
+and the price of
+slice of pizza is $4.
+
+00:03:17.000 --> 00:03:20.070 align:middle line:84%
+Imagine those are the
+parameters you were given.
+
+00:03:20.070 --> 00:03:22.423 align:middle line:84%
+Now, you might ask, where's
+your income come from?
+
+00:03:22.423 --> 00:03:23.840 align:middle line:84%
+Where's the price
+of cookies come?
+
+00:03:23.840 --> 00:03:25.298 align:middle line:84%
+Where's the price
+slices come from?
+
+00:03:25.298 --> 00:03:27.110 align:middle line:84%
+These two things,
+we will tell you
+
+00:03:27.110 --> 00:03:29.970 align:middle line:84%
+where they come from when
+we get to producer theory.
+
+00:03:29.970 --> 00:03:32.460 align:middle line:84%
+We'll talk to you about
+how firms set these prices.
+
+00:03:32.460 --> 00:03:36.683 align:middle line:84%
+But in consumer theory, we're
+taking them as given, OK?
+
+00:03:36.683 --> 00:03:38.600 align:middle line:84%
+So for the consumer
+theory part of the course,
+
+00:03:38.600 --> 00:03:41.100 align:middle line:84%
+for this lecture
+and next lecture,
+
+00:03:41.100 --> 00:03:42.930 align:middle line:90%
+we take these things as given.
+
+00:03:42.930 --> 00:03:45.600 align:middle line:84%
+We get to the producer theory,
+we derive where they come from.
+
+00:03:45.600 --> 00:03:50.037 align:middle line:84%
+Income comes from
+how hard you work
+
+00:03:50.037 --> 00:03:51.870 align:middle line:84%
+and what are the sources
+of income you have.
+
+00:03:51.870 --> 00:03:53.750 align:middle line:84%
+We'll talk about that
+in a few lectures.
+
+00:03:53.750 --> 00:03:56.310 align:middle line:84%
+For the next couple lectures
+we'll take that as given.
+
+00:03:56.310 --> 00:03:58.610 align:middle line:84%
+So for today's purposes
+you are given an income.
+
+00:03:58.610 --> 00:04:00.580 align:middle line:84%
+You're given
+prices, and you have
+
+00:04:00.580 --> 00:04:04.030 align:middle line:84%
+to decide how you're going
+to optimize your bundle given
+
+00:04:04.030 --> 00:04:06.170 align:middle line:84%
+your preferences and given
+that budget constraint.
+
+00:04:06.170 --> 00:04:07.430 align:middle line:84%
+And what's cool about
+this course, like I said,
+
+00:04:07.430 --> 00:04:08.420 align:middle line:90%
+it's a layered course.
+
+00:04:08.420 --> 00:04:09.280 align:middle line:84%
+We'll come back
+and tell you where
+
+00:04:09.280 --> 00:04:10.520 align:middle line:90%
+all these things come from.
+
+00:04:10.520 --> 00:04:12.410 align:middle line:84%
+But we go step by
+step to develop it.
+
+00:04:12.410 --> 00:04:16.462 align:middle line:84%
+Right now, we take the step
+of those things as given, OK?
+
+00:04:16.462 --> 00:04:21.730 align:middle line:84%
+Now what this means is the slope
+of the budget constraint in this
+
+00:04:21.730 --> 00:04:25.450 align:middle line:90%
+example is minus 1/2.
+
+00:04:25.450 --> 00:04:29.650 align:middle line:84%
+So minus the price of cookies
+over the price slice of pizza is
+
+00:04:29.650 --> 00:04:31.040 align:middle line:90%
+minus 1/2.
+
+00:04:31.040 --> 00:04:33.490 align:middle line:84%
+That's the slope of
+the budget constraint.
+
+00:04:33.490 --> 00:04:40.310 align:middle line:84%
+And we're going to call this the
+marginal rate of transformation.
+
+00:04:40.310 --> 00:04:43.090 align:middle line:84%
+Remember, last time we had the
+marginal rate of substitution.
+
+00:04:43.090 --> 00:04:46.150 align:middle line:84%
+This is the marginal
+rate of transformation.
+
+00:04:46.150 --> 00:04:49.480 align:middle line:84%
+This is the rate at
+which you can effectively
+
+00:04:49.480 --> 00:04:53.320 align:middle line:84%
+transform cookies and
+in a slice of pizza.
+
+00:04:53.320 --> 00:04:55.270 align:middle line:84%
+And this is not a
+course about alchemy.
+
+00:04:55.270 --> 00:04:58.030 align:middle line:84%
+We're not going to teach you how
+to transform cookies into pizza.
+
+00:04:58.030 --> 00:05:01.440 align:middle line:84%
+But given these
+prices in your income,
+
+00:05:01.440 --> 00:05:06.190 align:middle line:84%
+opportunity costs dictates that
+every time you eat a cookie,
+
+00:05:06.190 --> 00:05:09.430 align:middle line:84%
+you effectively are eating
+1/2 fewer slice of pizza.
+
+00:05:09.430 --> 00:05:10.043 align:middle line:90%
+Why?
+
+00:05:10.043 --> 00:05:11.460 align:middle line:84%
+Because cookies
+cost half as much,
+
+00:05:11.460 --> 00:05:12.970 align:middle line:84%
+and you have to
+spend your income.
+
+00:05:12.970 --> 00:05:14.760 align:middle line:84%
+So you spend it on cookies,
+you're not spending on pizza,
+
+00:05:14.760 --> 00:05:15.400 align:middle line:90%
+and vice versa.
+
+00:05:15.400 --> 00:05:17.610 align:middle line:84%
+Every slice of pizza you
+have, effectively that's
+
+00:05:17.610 --> 00:05:18.580 align:middle line:90%
+two fewer cookies.
+
+00:05:18.580 --> 00:05:20.760 align:middle line:84%
+So you're effectively
+transforming pizza
+
+00:05:20.760 --> 00:05:23.460 align:middle line:84%
+into cookies and vice
+versa through the market,
+
+00:05:23.460 --> 00:05:24.490 align:middle line:90%
+through the market.
+
+00:05:24.490 --> 00:05:26.530 align:middle line:84%
+By choosing one, you're
+not choosing the other.
+
+00:05:26.530 --> 00:05:28.360 align:middle line:84%
+That's why we're called
+the dismal science.
+
+00:05:28.360 --> 00:05:30.790 align:middle line:84%
+That's the concept
+of opportunity cost.
+
+00:05:30.790 --> 00:05:31.810 align:middle line:90%
+Nothing is free.
+
+00:05:31.810 --> 00:05:33.490 align:middle line:84%
+Every cookie you have
+means less pizza.
+
+00:05:33.490 --> 00:05:36.460 align:middle line:84%
+Every pizza you have
+means less cookies, OK?
+
+00:05:36.460 --> 00:05:42.300 align:middle line:84%
+So that is exactly the
+application of opportunity cost.
+
+00:05:42.300 --> 00:05:47.440 align:middle line:84%
+So this is a difficult
+concept, I think.
+
+00:05:47.440 --> 00:05:49.920 align:middle line:84%
+So I like to think about
+this in perhaps the best
+
+00:05:49.920 --> 00:05:52.590 align:middle line:84%
+real-world example
+of how people can
+
+00:05:52.590 --> 00:05:55.890 align:middle line:84%
+use budget constraints in their
+lives, which is Weight Watchers.
+
+00:05:55.890 --> 00:05:58.070 align:middle line:90%
+You guys are all young and fit.
+
+00:05:58.070 --> 00:05:59.070 align:middle line:90%
+It is amazing.
+
+00:05:59.070 --> 00:06:01.020 align:middle line:84%
+We'll come back and talk
+about obesity later.
+
+00:06:01.020 --> 00:06:03.930 align:middle line:84%
+It is amazing to look
+around this room.
+
+00:06:03.930 --> 00:06:05.610 align:middle line:84%
+You guys are incredibly
+young and fit.
+
+00:06:05.610 --> 00:06:10.430 align:middle line:84%
+You do realize that 1/3 of
+Americans your age are obese,
+
+00:06:10.430 --> 00:06:14.585 align:middle line:84%
+1/3, 0% of this class
+and 1/3 of Americans,
+
+00:06:14.585 --> 00:06:17.210 align:middle line:84%
+something to just think about as
+we think about what's the role
+
+00:06:17.210 --> 00:06:19.890 align:middle line:84%
+of the government in dealing
+with the problems of society
+
+00:06:19.890 --> 00:06:22.832 align:middle line:84%
+to realize that we've really
+separated a lot between
+
+00:06:22.832 --> 00:06:25.290 align:middle line:84%
+the haves and the have nots on
+many things, not just money,
+
+00:06:25.290 --> 00:06:26.997 align:middle line:90%
+but also health, OK?
+
+00:06:26.997 --> 00:06:28.080 align:middle line:90%
+Let me ask you a question.
+
+00:06:28.080 --> 00:06:32.605 align:middle line:84%
+How many of you guys drink
+calorie or noncalorie soda?
+
+00:06:32.605 --> 00:06:35.140 align:middle line:90%
+
+
+00:06:35.140 --> 00:06:35.640 align:middle line:90%
+OK.
+
+00:06:35.640 --> 00:06:36.910 align:middle line:90%
+That is stunning.
+
+00:06:36.910 --> 00:06:37.410 align:middle line:90%
+OK.
+
+00:06:37.410 --> 00:06:38.160 align:middle line:90%
+That is stunning.
+
+00:06:38.160 --> 00:06:41.610 align:middle line:84%
+20 years ago, it would
+have been 100%, OK?
+
+00:06:41.610 --> 00:06:42.660 align:middle line:90%
+It is really amazing.
+
+00:06:42.660 --> 00:06:43.910 align:middle line:90%
+We've switched away from soda.
+
+00:06:43.910 --> 00:06:46.410 align:middle line:84%
+We do all exercise, switched
+away from bad eating habits.
+
+00:06:46.410 --> 00:06:47.220 align:middle line:90%
+It's just amazing.
+
+00:06:47.220 --> 00:06:49.865 align:middle line:84%
+But only in the most educated
+populations has this happened.
+
+00:06:49.865 --> 00:06:50.990 align:middle line:90%
+It's really quite striking.
+
+00:06:50.990 --> 00:06:55.300 align:middle line:84%
+Anyway, so for many people,
+struggling with your weight
+
+00:06:55.300 --> 00:06:56.200 align:middle line:90%
+is an issue.
+
+00:06:56.200 --> 00:06:59.420 align:middle line:84%
+And Weight Watchers has a
+program that's very effective.
+
+00:06:59.420 --> 00:07:01.570 align:middle line:84%
+It's one of the few
+scientifically shown methods
+
+00:07:01.570 --> 00:07:02.810 align:middle line:90%
+to actually lose weight.
+
+00:07:02.810 --> 00:07:04.370 align:middle line:90%
+What does Weight Watchers do?
+
+00:07:04.370 --> 00:07:07.690 align:middle line:84%
+They recognize that
+dieting does not work.
+
+00:07:07.690 --> 00:07:10.400 align:middle line:84%
+Telling people eat this
+and eat that does not work.
+
+00:07:10.400 --> 00:07:13.790 align:middle line:84%
+There is no evidence that
+any diet ever works, OK?
+
+00:07:13.790 --> 00:07:18.230 align:middle line:84%
+What Weight Watchers instead is
+establish a budget constraint.
+
+00:07:18.230 --> 00:07:20.570 align:middle line:84%
+They say, look, we're not
+going to tell you what to eat.
+
+00:07:20.570 --> 00:07:22.990 align:middle line:84%
+We're just going to tell
+you what each piece of food
+
+00:07:22.990 --> 00:07:25.430 align:middle line:84%
+costs effectively in
+terms of weight gain.
+
+00:07:25.430 --> 00:07:29.510 align:middle line:84%
+And we do that by assigning
+each piece of food a weight.
+
+00:07:29.510 --> 00:07:35.950 align:middle line:84%
+So they say, for instance,
+a carrot has zero points.
+
+00:07:35.950 --> 00:07:40.720 align:middle line:90%
+A Snickers bar has six points.
+
+00:07:40.720 --> 00:07:43.713 align:middle line:84%
+And you just add up the points
+of what you eat up to the point
+
+00:07:43.713 --> 00:07:44.630 align:middle line:90%
+total you want to hit.
+
+00:07:44.630 --> 00:07:47.088 align:middle line:84%
+They say, look, you tell us--
+you can go on Weight Watchers
+
+00:07:47.088 --> 00:07:48.160 align:middle line:90%
+and set it up for free.
+
+00:07:48.160 --> 00:07:50.440 align:middle line:84%
+None of you have to,
+but when you're older,
+
+00:07:50.440 --> 00:07:52.060 align:middle line:84%
+you can always set
+it up for free.
+
+00:07:52.060 --> 00:07:56.072 align:middle line:84%
+And you basically say, what
+weight do you want to hit?
+
+00:07:56.072 --> 00:07:57.780 align:middle line:84%
+And they say, OK, this
+is how many points
+
+00:07:57.780 --> 00:07:59.020 align:middle line:90%
+you can have per day.
+
+00:07:59.020 --> 00:08:01.530 align:middle line:84%
+Plus you get a cheat--
+you get some cheat points.
+
+00:08:01.530 --> 00:08:05.140 align:middle line:84%
+And if you consume those
+points per day within x weeks,
+
+00:08:05.140 --> 00:08:06.690 align:middle line:90%
+you will hit your goal weight.
+
+00:08:06.690 --> 00:08:08.560 align:middle line:90%
+But you decide how to do it.
+
+00:08:08.560 --> 00:08:11.487 align:middle line:84%
+So for example, let's say you
+go to McDonald's for lunch.
+
+00:08:11.487 --> 00:08:13.320 align:middle line:84%
+And let's say your
+budget's 30 points, which
+
+00:08:13.320 --> 00:08:15.810 align:middle line:90%
+is a pretty typical budget, OK?
+
+00:08:15.810 --> 00:08:17.920 align:middle line:84%
+What that would say
+is for 30 points,
+
+00:08:17.920 --> 00:08:20.760 align:middle line:84%
+if you go to lunch at McDonald's
+and you get a classic number
+
+00:08:20.760 --> 00:08:25.560 align:middle line:84%
+one, that's a Big Mac, 14
+points, fries 10 points,
+
+00:08:25.560 --> 00:08:27.190 align:middle line:90%
+and a Coke which is 6 points.
+
+00:08:27.190 --> 00:08:28.990 align:middle line:90%
+That's 30 points on lunch.
+
+00:08:28.990 --> 00:08:29.920 align:middle line:90%
+You're done.
+
+00:08:29.920 --> 00:08:31.620 align:middle line:90%
+Nothing else for the day.
+
+00:08:31.620 --> 00:08:34.299 align:middle line:84%
+On the other hand, you
+could say, well, wait,
+
+00:08:34.299 --> 00:08:37.210 align:middle line:84%
+if I got a 10-piece
+Nugget, that's 12 points.
+
+00:08:37.210 --> 00:08:39.330 align:middle line:90%
+Apple slices is 1 point.
+
+00:08:39.330 --> 00:08:41.320 align:middle line:90%
+And a Diet Coke is 0 points.
+
+00:08:41.320 --> 00:08:43.049 align:middle line:90%
+You've only used 13 points.
+
+00:08:43.049 --> 00:08:45.610 align:middle line:84%
+Now, unless you
+have strange tastes,
+
+00:08:45.610 --> 00:08:47.410 align:middle line:90%
+that's a way worse lunch.
+
+00:08:47.410 --> 00:08:49.980 align:middle line:84%
+Who wouldn't rather a Big Mac
+and fries and a Coke than apple
+
+00:08:49.980 --> 00:08:52.350 align:middle line:90%
+slices and chicken nuggets.
+
+00:08:52.350 --> 00:08:52.850 align:middle line:90%
+Come on.
+
+00:08:52.850 --> 00:08:56.140 align:middle line:84%
+But it's less than
+half as expensive
+
+00:08:56.140 --> 00:08:57.620 align:middle line:90%
+in terms of weight gain.
+
+00:08:57.620 --> 00:08:58.933 align:middle line:90%
+And you can make that decision.
+
+00:08:58.933 --> 00:09:00.350 align:middle line:84%
+Some days you might
+say, screw it.
+
+00:09:00.350 --> 00:09:01.142 align:middle line:90%
+I want a big lunch.
+
+00:09:01.142 --> 00:09:01.910 align:middle line:90%
+I'll skip dinner.
+
+00:09:01.910 --> 00:09:04.340 align:middle line:84%
+Some days you might say, I
+got a nice dinner coming.
+
+00:09:04.340 --> 00:09:05.780 align:middle line:90%
+I'll have a lower calorie lunch.
+
+00:09:05.780 --> 00:09:08.350 align:middle line:84%
+But you decide because
+the budget constraint
+
+00:09:08.350 --> 00:09:09.200 align:middle line:90%
+is laid out for you.
+
+00:09:09.200 --> 00:09:10.950 align:middle line:84%
+And that's why it's
+the most effective way
+
+00:09:10.950 --> 00:09:13.330 align:middle line:84%
+to lose weight because
+it empowers the consumer
+
+00:09:13.330 --> 00:09:15.760 align:middle line:84%
+to not follow arbitrary rules
+but to follow their hearts
+
+00:09:15.760 --> 00:09:16.790 align:middle line:90%
+within the constraint.
+
+00:09:16.790 --> 00:09:18.820 align:middle line:84%
+It's basically what
+we're going to do
+
+00:09:18.820 --> 00:09:20.570 align:middle line:84%
+in this class of
+constrained optimization.
+
+00:09:20.570 --> 00:09:22.090 align:middle line:84%
+It says make
+yourself as well off
+
+00:09:22.090 --> 00:09:23.832 align:middle line:84%
+as possible subject
+to a constraint.
+
+00:09:23.832 --> 00:09:25.540 align:middle line:84%
+And that constraint
+is expressed in terms
+
+00:09:25.540 --> 00:09:26.870 align:middle line:90%
+of the points assigned to food.
+
+00:09:26.870 --> 00:09:28.630 align:middle line:84%
+So that's a great
+real-world example
+
+00:09:28.630 --> 00:09:32.500 align:middle line:84%
+of how people can use
+budget constraints, OK?
+
+00:09:32.500 --> 00:09:35.320 align:middle line:90%
+Questions about that.
+
+00:09:35.320 --> 00:09:36.170 align:middle line:90%
+OK.
+
+00:09:36.170 --> 00:09:40.210 align:middle line:84%
+Let's now talk about what
+happens when we shock the budget
+
+00:09:40.210 --> 00:09:44.120 align:middle line:84%
+constraint, when various things
+change to move the budget
+
+00:09:44.120 --> 00:09:44.870 align:middle line:90%
+constraint around.
+
+00:09:44.870 --> 00:09:46.240 align:middle line:90%
+Let's talk about how that works.
+
+00:09:46.240 --> 00:09:46.820 align:middle line:90%
+OK.
+
+00:09:46.820 --> 00:09:51.130 align:middle line:84%
+So for example, imagine
+prices change, OK?
+
+00:09:51.130 --> 00:09:56.670 align:middle line:84%
+Imagine the price of pizza
+slices goes from $4 up to $6
+
+00:09:56.670 --> 00:10:00.637 align:middle line:90%
+a slice, $4 up to $6 a slice.
+
+00:10:00.637 --> 00:10:02.470 align:middle line:84%
+What does this do to
+your budget constraint?
+
+00:10:02.470 --> 00:10:04.980 align:middle line:84%
+Well, that's illustrated
+in figure 3.2.
+
+00:10:04.980 --> 00:10:09.700 align:middle line:84%
+Note the x-intercept
+does not change.
+
+00:10:09.700 --> 00:10:11.590 align:middle line:90%
+Why does the x-axis not change?
+
+00:10:11.590 --> 00:10:14.185 align:middle line:84%
+Because if all you're buying
+is cookies, nothing's changed.
+
+00:10:14.185 --> 00:10:15.810 align:middle line:84%
+The only thing that's
+changed is if you
+
+00:10:15.810 --> 00:10:17.560 align:middle line:90%
+want to buy a slice of pizza.
+
+00:10:17.560 --> 00:10:20.400 align:middle line:84%
+Now, let's say you
+only want a pizza.
+
+00:10:20.400 --> 00:10:23.440 align:middle line:84%
+Instead of being able to afford
+six slices on your $24 income,
+
+00:10:23.440 --> 00:10:25.060 align:middle line:90%
+you can only afford four slices.
+
+00:10:25.060 --> 00:10:27.840 align:middle line:84%
+The budget constraint
+has pivoted inward,
+
+00:10:27.840 --> 00:10:31.990 align:middle line:84%
+and the new slope, instead
+of being minus 1/2,
+
+00:10:31.990 --> 00:10:34.560 align:middle line:90%
+is now minus 1/3.
+
+00:10:34.560 --> 00:10:40.890 align:middle line:84%
+The opportunity cost
+of cookies has fallen.
+
+00:10:40.890 --> 00:10:44.820 align:middle line:84%
+The opportunity cost
+of pizza has risen.
+
+00:10:44.820 --> 00:10:50.280 align:middle line:84%
+And critically, your entire
+opportunity set has shrunk.
+
+00:10:50.280 --> 00:10:52.430 align:middle line:90%
+You are worse off.
+
+00:10:52.430 --> 00:10:54.000 align:middle line:90%
+Why are you worse off?
+
+00:10:54.000 --> 00:10:57.770 align:middle line:84%
+Because the area underneath
+the budget constraint
+
+00:10:57.770 --> 00:10:59.540 align:middle line:84%
+represents the
+full set of choices
+
+00:10:59.540 --> 00:11:00.900 align:middle line:90%
+that are available to you.
+
+00:11:00.900 --> 00:11:02.840 align:middle line:90%
+And that area has shrunken.
+
+00:11:02.840 --> 00:11:04.590 align:middle line:90%
+This is a critical insight.
+
+00:11:04.590 --> 00:11:07.160 align:middle line:84%
+Remember, I'm going to
+overstate that term, OK,
+
+00:11:07.160 --> 00:11:09.810 align:middle line:84%
+which is basically that
+your income hasn't changed.
+
+00:11:09.810 --> 00:11:11.460 align:middle line:90%
+You've still got 24 bucks.
+
+00:11:11.460 --> 00:11:12.660 align:middle line:90%
+All that's changed is price.
+
+00:11:12.660 --> 00:11:13.798 align:middle line:90%
+Yet, you're worse off.
+
+00:11:13.798 --> 00:11:16.340 align:middle line:84%
+You're worse off because your
+income is just a representation
+
+00:11:16.340 --> 00:11:17.258 align:middle line:90%
+of what you can buy.
+
+00:11:17.258 --> 00:11:19.050 align:middle line:84%
+And as the price goes
+up, you can buy less.
+
+00:11:19.050 --> 00:11:21.742 align:middle line:84%
+So your opportunity set, which
+is the area under the budget
+
+00:11:21.742 --> 00:11:24.200 align:middle line:84%
+constraint, has shrunk from
+the much larger area, including
+
+00:11:24.200 --> 00:11:26.720 align:middle line:84%
+the light dots, to
+only the darkened area.
+
+00:11:26.720 --> 00:11:29.750 align:middle line:84%
+So it's a shrinkage in your
+opportunity set because you
+
+00:11:29.750 --> 00:11:30.810 align:middle line:90%
+can buy fewer stuff.
+
+00:11:30.810 --> 00:11:32.240 align:middle line:84%
+Now, once again, that's
+irrelevant if all you like
+
+00:11:32.240 --> 00:11:32.970 align:middle line:90%
+is cookies.
+
+00:11:32.970 --> 00:11:36.320 align:middle line:84%
+But for everyone else
+they are worse off.
+
+00:11:36.320 --> 00:11:40.850 align:middle line:84%
+So that's one example of how the
+budget constraint can change.
+
+00:11:40.850 --> 00:11:43.700 align:middle line:84%
+Another example of how
+budget constraint can change
+
+00:11:43.700 --> 00:11:48.360 align:middle line:90%
+is your income can change, OK?
+
+00:11:48.360 --> 00:11:53.268 align:middle line:84%
+Let's imagine, for example,
+your income decreases to $20.
+
+00:11:53.268 --> 00:11:55.560 align:middle line:84%
+Let's say instead we'll go
+back to the original prices.
+
+00:11:55.560 --> 00:12:00.510 align:middle line:84%
+But say your income goes
+from $24 to $20, OK?
+
+00:12:00.510 --> 00:12:04.610 align:middle line:84%
+Well, what happens there is
+illustrated in figure 3.3.
+
+00:12:04.610 --> 00:12:09.570 align:middle line:84%
+Now, here it's a parallel shift
+in in the budget constraint.
+
+00:12:09.570 --> 00:12:10.490 align:middle line:90%
+Why is that?
+
+00:12:10.490 --> 00:12:12.320 align:middle line:84%
+Why is the budget
+constraint shift parallel
+
+00:12:12.320 --> 00:12:14.085 align:middle line:90%
+as opposed to pivoting?
+
+00:12:14.085 --> 00:12:14.585 align:middle line:90%
+Yeah.
+
+00:12:14.585 --> 00:12:16.080 align:middle line:84%
+AUDIENCE: The slope
+doesn't change?
+
+00:12:16.080 --> 00:12:17.730 align:middle line:84%
+JONATHAN GRUBER: The slope
+doesn't change, and why?
+
+00:12:17.730 --> 00:12:19.310 align:middle line:90%
+AUDIENCE: Because of the prices?
+
+00:12:19.310 --> 00:12:21.590 align:middle line:84%
+JONATHAN GRUBER: Yeah,
+the relative costs
+
+00:12:21.590 --> 00:12:23.460 align:middle line:84%
+of pizza and cookies
+has not changed.
+
+00:12:23.460 --> 00:12:25.820 align:middle line:84%
+The opportunity cost of
+giving up cookies for pizza
+
+00:12:25.820 --> 00:12:26.610 align:middle line:90%
+is the same.
+
+00:12:26.610 --> 00:12:28.670 align:middle line:84%
+It's just you can
+have less of both.
+
+00:12:28.670 --> 00:12:32.420 align:middle line:84%
+So it's a parallel shift
+in in the budget constraint
+
+00:12:32.420 --> 00:12:35.600 align:middle line:84%
+but once again a shrinkage
+in your opportunity set.
+
+00:12:35.600 --> 00:12:37.872 align:middle line:84%
+You are worse off but
+for a different reason.
+
+00:12:37.872 --> 00:12:39.830 align:middle line:84%
+You're worse off now for
+a more obvious reason,
+
+00:12:39.830 --> 00:12:41.870 align:middle line:90%
+which is you have less money.
+
+00:12:41.870 --> 00:12:44.310 align:middle line:90%
+So two different changes.
+
+00:12:44.310 --> 00:12:46.390 align:middle line:84%
+One change is one
+pivots the slope.
+
+00:12:46.390 --> 00:12:48.340 align:middle line:84%
+One just is an inward
+parallel shift.
+
+00:12:48.340 --> 00:12:51.520 align:middle line:84%
+Both reduce your
+opportunity cost, OK?
+
+00:12:51.520 --> 00:12:58.080 align:middle line:84%
+In both cases, you are
+unambiguously worse off.
+
+00:12:58.080 --> 00:12:59.177 align:middle line:90%
+You're worse off.
+
+00:12:59.177 --> 00:13:01.510 align:middle line:84%
+Now, you might say, well,
+technically in the first case,
+
+00:13:01.510 --> 00:13:03.427 align:middle line:84%
+you're not worse off if
+you like only cookies.
+
+00:13:03.427 --> 00:13:05.350 align:middle line:90%
+But remember, taste can change.
+
+00:13:05.350 --> 00:13:06.490 align:middle line:90%
+Things can happen.
+
+00:13:06.490 --> 00:13:08.170 align:middle line:84%
+You might someday
+want a slice of pizza.
+
+00:13:08.170 --> 00:13:09.370 align:middle line:90%
+So we say you're worse off.
+
+00:13:09.370 --> 00:13:11.162 align:middle line:84%
+Even if you're someone
+who chooses cookies,
+
+00:13:11.162 --> 00:13:13.260 align:middle line:84%
+your opportunities have
+shrunk, so you're still
+
+00:13:13.260 --> 00:13:16.440 align:middle line:84%
+technically worse off because
+you have fewer opportunities
+
+00:13:16.440 --> 00:13:17.140 align:middle line:90%
+to eat pizza.
+
+00:13:17.140 --> 00:13:17.670 align:middle line:90%
+Yeah.
+
+00:13:17.670 --> 00:13:21.090 align:middle line:84%
+AUDIENCE: Will this count if
+there is inflation [INAUDIBLE]?
+
+00:13:21.090 --> 00:13:23.050 align:middle line:84%
+JONATHAN GRUBER:
+So great question.
+
+00:13:23.050 --> 00:13:25.080 align:middle line:84%
+So the question is like
+what happens if there's
+
+00:13:25.080 --> 00:13:26.590 align:middle line:90%
+inflation, et cetera.
+
+00:13:26.590 --> 00:13:27.820 align:middle line:90%
+We'll cover all that.
+
+00:13:27.820 --> 00:13:29.050 align:middle line:84%
+Once again, we're
+going to go in steps.
+
+00:13:29.050 --> 00:13:30.675 align:middle line:84%
+We'll cover inflation
+and what it does.
+
+00:13:30.675 --> 00:13:33.383 align:middle line:84%
+But obviously, inflation
+would be like a price change.
+
+00:13:33.383 --> 00:13:34.800 align:middle line:84%
+Now, what's
+interesting is if it's
+
+00:13:34.800 --> 00:13:40.150 align:middle line:84%
+uniform inflation that would
+look like figure 3.3, right?
+
+00:13:40.150 --> 00:13:43.620 align:middle line:84%
+If all prices go up constantly
+by a constant percentage,
+
+00:13:43.620 --> 00:13:45.628 align:middle line:84%
+like figure 3.3, if its
+differential inflation,
+
+00:13:45.628 --> 00:13:47.670 align:middle line:84%
+if cookies and pizza have
+differential inflation,
+
+00:13:47.670 --> 00:13:49.723 align:middle line:84%
+it will look more
+like figure 3.2, OK?
+
+00:13:49.723 --> 00:13:51.140 align:middle line:84%
+So what's going
+to happen is going
+
+00:13:51.140 --> 00:13:54.470 align:middle line:84%
+to depend on the
+nature of inflation.
+
+00:13:54.470 --> 00:13:55.227 align:middle line:90%
+Yeah.
+
+00:13:55.227 --> 00:13:56.810 align:middle line:84%
+AUDIENCE: If we're
+assuming that there
+
+00:13:56.810 --> 00:13:58.640 align:middle line:84%
+are no savings, that
+all income was spent,
+
+00:13:58.640 --> 00:14:00.900 align:middle line:84%
+why are we looking at
+the area below the curve?
+
+00:14:00.900 --> 00:14:02.550 align:middle line:84%
+JONATHAN GRUBER:
+Ah, great question.
+
+00:14:02.550 --> 00:14:05.330 align:middle line:84%
+Great segue to the next point,
+which is, why wouldn't you
+
+00:14:05.330 --> 00:14:06.450 align:middle line:90%
+always be on the line?
+
+00:14:06.450 --> 00:14:09.350 align:middle line:84%
+And the answer is
+you would be, OK?
+
+00:14:09.350 --> 00:14:11.690 align:middle line:84%
+The opportunity set is
+still a relevant concept
+
+00:14:11.690 --> 00:14:14.697 align:middle line:84%
+because even if you're on
+the line, the line is lower.
+
+00:14:14.697 --> 00:14:16.280 align:middle line:84%
+But you're asking a
+great point, which
+
+00:14:16.280 --> 00:14:18.050 align:middle line:84%
+is why would you ever
+spend less than your income
+
+00:14:18.050 --> 00:14:19.758 align:middle line:84%
+if you can't spend
+more than your income?
+
+00:14:19.758 --> 00:14:21.870 align:middle line:84%
+And the answer is
+you wouldn't, OK?
+
+00:14:21.870 --> 00:14:25.790 align:middle line:84%
+So basically, now we
+come back to combining
+
+00:14:25.790 --> 00:14:29.250 align:middle line:84%
+what we learned last time
+with what I just taught you.
+
+00:14:29.250 --> 00:14:34.370 align:middle line:84%
+And we come to the fundamental
+tool of consumer choice, which
+
+00:14:34.370 --> 00:14:35.545 align:middle line:90%
+is constrained choice.
+
+00:14:35.545 --> 00:14:40.340 align:middle line:90%
+
+
+00:14:40.340 --> 00:14:43.670 align:middle line:84%
+We said last time you want
+to have as much as you can.
+
+00:14:43.670 --> 00:14:45.010 align:middle line:90%
+More is better.
+
+00:14:45.010 --> 00:14:47.380 align:middle line:84%
+We said this time you
+can't consume more
+
+00:14:47.380 --> 00:14:48.560 align:middle line:90%
+than your budget constraint.
+
+00:14:48.560 --> 00:14:50.780 align:middle line:84%
+As this points out, as
+this question points out,
+
+00:14:50.780 --> 00:14:53.710 align:middle line:84%
+that means you're going to
+choose a point in your budget
+
+00:14:53.710 --> 00:14:54.230 align:middle line:90%
+constraint.
+
+00:14:54.230 --> 00:14:57.550 align:middle line:84%
+In particular, you're
+going to choose the highest
+
+00:14:57.550 --> 00:15:01.480 align:middle line:84%
+possible indifference curve
+you can reach given your budget
+
+00:15:01.480 --> 00:15:02.390 align:middle line:90%
+constraint.
+
+00:15:02.390 --> 00:15:04.870 align:middle line:84%
+In other words,
+you will optimize
+
+00:15:04.870 --> 00:15:10.812 align:middle line:84%
+at the point of tangency
+between your budget constraint
+
+00:15:10.812 --> 00:15:12.020 align:middle line:90%
+and your indifference curves.
+
+00:15:12.020 --> 00:15:14.680 align:middle line:84%
+And the intuition is just
+what this gentleman said.
+
+00:15:14.680 --> 00:15:17.290 align:middle line:84%
+Higher indifference
+curves are better.
+
+00:15:17.290 --> 00:15:20.000 align:middle line:84%
+You can only go as far as
+your budget constraint.
+
+00:15:20.000 --> 00:15:21.568 align:middle line:84%
+Therefore, the best
+possible choice
+
+00:15:21.568 --> 00:15:23.860 align:middle line:84%
+is when the indifference
+curve is tangent to the budget
+
+00:15:23.860 --> 00:15:24.360 align:middle line:90%
+constraint.
+
+00:15:24.360 --> 00:15:27.500 align:middle line:84%
+That's the furthest
+out you can get, OK?
+
+00:15:27.500 --> 00:15:32.380 align:middle line:84%
+And we can see
+this in figure 3.4.
+
+00:15:32.380 --> 00:15:35.440 align:middle line:84%
+Figure 3.4 is our first example
+of making constrained choice
+
+00:15:35.440 --> 00:15:36.140 align:middle line:90%
+decision.
+
+00:15:36.140 --> 00:15:39.370 align:middle line:84%
+So what we have here is
+the budget constraint
+
+00:15:39.370 --> 00:15:41.620 align:middle line:84%
+I laid out there and
+the utility function
+
+00:15:41.620 --> 00:15:44.560 align:middle line:84%
+we used last time-- utility
+is square root of C times S,
+
+00:15:44.560 --> 00:15:46.830 align:middle line:90%
+of cookies time slices, OK?
+
+00:15:46.830 --> 00:15:50.250 align:middle line:84%
+And the budget constraints the
+one up there, income of $24,
+
+00:15:50.250 --> 00:15:53.970 align:middle line:84%
+price of cookies $2,
+price of pizza $4.
+
+00:15:53.970 --> 00:15:57.580 align:middle line:84%
+That is illustrated
+in figure 3.4.
+
+00:15:57.580 --> 00:15:58.690 align:middle line:90%
+How is it illustrated?
+
+00:15:58.690 --> 00:16:00.440 align:middle line:84%
+Well, how to draw the
+indifference curves.
+
+00:16:00.440 --> 00:16:03.048 align:middle line:84%
+We taught you that
+last time, OK?
+
+00:16:03.048 --> 00:16:04.840 align:middle line:84%
+You know how to draw
+the budget constraint.
+
+00:16:04.840 --> 00:16:05.950 align:middle line:90%
+I just taught you that.
+
+00:16:05.950 --> 00:16:10.440 align:middle line:84%
+So you just draw both, and you
+find the one with the tangency.
+
+00:16:10.440 --> 00:16:13.650 align:middle line:84%
+So the optimal
+choice is going to be
+
+00:16:13.650 --> 00:16:18.810 align:middle line:84%
+at point D. That's the
+farthest possible indifference
+
+00:16:18.810 --> 00:16:21.900 align:middle line:84%
+curve that can be reached
+given your budget.
+
+00:16:21.900 --> 00:16:23.520 align:middle line:84%
+And this gives you
+utility-- point
+
+00:16:23.520 --> 00:16:27.700 align:middle line:84%
+D gives utility of
+square root of 18.
+
+00:16:27.700 --> 00:16:30.120 align:middle line:84%
+Now, once again, that
+number is meaningless.
+
+00:16:30.120 --> 00:16:34.390 align:middle line:84%
+But it's useful in ordinal
+sense, which lets us ask, well,
+
+00:16:34.390 --> 00:16:36.220 align:middle line:84%
+could we do better
+at another point?
+
+00:16:36.220 --> 00:16:39.876 align:middle line:84%
+So for example,
+take point E, OK?
+
+00:16:39.876 --> 00:16:43.220 align:middle line:90%
+
+
+00:16:43.220 --> 00:16:45.320 align:middle line:84%
+What would our
+utility be at point E?
+
+00:16:45.320 --> 00:16:46.428 align:middle line:90%
+And why can't we have it?
+
+00:16:46.428 --> 00:16:47.970 align:middle line:84%
+Someone raise their
+hand and tell me.
+
+00:16:47.970 --> 00:16:49.220 align:middle line:90%
+Yeah.
+
+00:16:49.220 --> 00:16:52.070 align:middle line:84%
+AUDIENCE: It's the
+square root of 12.
+
+00:16:52.070 --> 00:16:53.880 align:middle line:84%
+JONATHAN GRUBER: No
+point E. I'm sorry.
+
+00:16:53.880 --> 00:16:55.343 align:middle line:90%
+Square root of 32, right?
+
+00:16:55.343 --> 00:16:56.510 align:middle line:90%
+AUDIENCE: Square root of 32.
+
+00:16:56.510 --> 00:16:56.765 align:middle line:90%
+JONATHAN GRUBER: Yeah.
+
+00:16:56.765 --> 00:16:58.490 align:middle line:84%
+AUDIENCE: [INAUDIBLE]
+it's not on your budget.
+
+00:16:58.490 --> 00:16:59.532 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:16:59.532 --> 00:17:03.660 align:middle line:84%
+So Point E, square root
+of 32, you're happier,
+
+00:17:03.660 --> 00:17:06.500 align:middle line:90%
+but you can't afford it.
+
+00:17:06.500 --> 00:17:10.920 align:middle line:90%
+What about point A?
+
+00:17:10.920 --> 00:17:12.839 align:middle line:84%
+This is on the
+budget constraint.
+
+00:17:12.839 --> 00:17:15.410 align:middle line:90%
+Why don't you choose that point?
+
+00:17:15.410 --> 00:17:16.400 align:middle line:90%
+Yeah.
+
+00:17:16.400 --> 00:17:17.900 align:middle line:84%
+AUDIENCE: Square
+root of 10 is less.
+
+00:17:17.900 --> 00:17:18.650 align:middle line:90%
+JONATHAN GRUBER: I'm sorry?
+
+00:17:18.650 --> 00:17:20.858 align:middle line:84%
+AUDIENCE: Square root of 10
+is less than [INAUDIBLE].
+
+00:17:20.858 --> 00:17:23.428 align:middle line:84%
+JONATHAN GRUBER: Yes, so
+point A, you can afford it,
+
+00:17:23.428 --> 00:17:24.720 align:middle line:90%
+but it's the square root of 10.
+
+00:17:24.720 --> 00:17:26.660 align:middle line:90%
+Why would you want it?
+
+00:17:26.660 --> 00:17:29.910 align:middle line:84%
+The point is, you
+can show yourself--
+
+00:17:29.910 --> 00:17:34.638 align:middle line:84%
+and then similarly point C
+would be crazy because then,
+
+00:17:34.638 --> 00:17:36.180 align:middle line:84%
+as this earlier
+question pointed out,
+
+00:17:36.180 --> 00:17:37.805 align:middle line:84%
+you're way inside
+your opportunity set.
+
+00:17:37.805 --> 00:17:39.260 align:middle line:90%
+You're wasting money.
+
+00:17:39.260 --> 00:17:42.580 align:middle line:84%
+So the bottom line is you
+could show yourself graphically
+
+00:17:42.580 --> 00:17:47.710 align:middle line:84%
+why the tangency is the best
+possible choice you can make,
+
+00:17:47.710 --> 00:17:49.212 align:middle line:90%
+OK?
+
+00:17:49.212 --> 00:17:50.920 align:middle line:84%
+Now, once again, I
+want you to understand
+
+00:17:50.920 --> 00:17:54.320 align:middle line:84%
+this intuitively, graphically,
+and now mathematically.
+
+00:17:54.320 --> 00:17:58.172 align:middle line:84%
+So let's do the math of
+constrained choice, OK?
+
+00:17:58.172 --> 00:18:00.380 align:middle line:84%
+Always a risk when I start
+writing math on the board.
+
+00:18:00.380 --> 00:18:02.755 align:middle line:84%
+So if I make a mistake, please
+don't jump down my throat.
+
+00:18:02.755 --> 00:18:04.460 align:middle line:90%
+Just kindly point it out to me.
+
+00:18:04.460 --> 00:18:06.340 align:middle line:90%
+OK.
+
+00:18:06.340 --> 00:18:10.850 align:middle line:84%
+All right, so basically, the
+key decision consumers make--
+
+00:18:10.850 --> 00:18:14.600 align:middle line:84%
+and this is one of the harder
+intuitions in economics.
+
+00:18:14.600 --> 00:18:17.240 align:middle line:84%
+It's never about
+how much you have.
+
+00:18:17.240 --> 00:18:20.000 align:middle line:84%
+It's about the next thing
+you might want to get.
+
+00:18:20.000 --> 00:18:22.550 align:middle line:90%
+We operate in marginal space.
+
+00:18:22.550 --> 00:18:25.100 align:middle line:84%
+We're always about not how
+many cookies do I have,
+
+00:18:25.100 --> 00:18:27.070 align:middle line:90%
+but do I want another one?
+
+00:18:27.070 --> 00:18:29.457 align:middle line:84%
+It's always about the
+marginal decision.
+
+00:18:29.457 --> 00:18:31.540 align:middle line:84%
+We talked about marginal
+utility and marginal rate
+
+00:18:31.540 --> 00:18:32.623 align:middle line:90%
+of substitution last time.
+
+00:18:32.623 --> 00:18:35.090 align:middle line:84%
+It's always about
+what is on the margin?
+
+00:18:35.090 --> 00:18:38.492 align:middle line:84%
+Should I be moving in
+one direction or another?
+
+00:18:38.492 --> 00:18:42.880 align:middle line:84%
+And basically, if we said that
+the equilibrium is the tangency,
+
+00:18:42.880 --> 00:18:44.710 align:middle line:84%
+what's the slope of
+the indifference curve?
+
+00:18:44.710 --> 00:18:46.168 align:middle line:84%
+The slope of the
+indifference curve
+
+00:18:46.168 --> 00:18:48.210 align:middle line:84%
+is the marginal rate
+of substitution.
+
+00:18:48.210 --> 00:18:53.050 align:middle line:84%
+We derived that last time, the
+marginal rate of substitution,
+
+00:18:53.050 --> 00:19:01.830 align:middle line:90%
+which is minus Mu C over Mu S.
+
+00:19:01.830 --> 00:19:05.970 align:middle line:84%
+Now, if that's
+tangent, that means
+
+00:19:05.970 --> 00:19:09.450 align:middle line:84%
+that it's equal to the
+marginal rate of transformation
+
+00:19:09.450 --> 00:19:11.430 align:middle line:90%
+at that tangency.
+
+00:19:11.430 --> 00:19:13.710 align:middle line:84%
+We define the marginal
+rate of transformation
+
+00:19:13.710 --> 00:19:16.530 align:middle line:90%
+as minus PC over PS.
+
+00:19:16.530 --> 00:19:20.040 align:middle line:84%
+And that leads us to
+the fundamental rule
+
+00:19:20.040 --> 00:19:22.800 align:middle line:84%
+of consumer utility
+maximization, which
+
+00:19:22.800 --> 00:19:30.780 align:middle line:84%
+is set Mu C over Mu S where marg
+util is equal to price ratios.
+
+00:19:30.780 --> 00:19:35.940 align:middle line:84%
+Utility is optimized when the
+ratio of marginal utilities
+
+00:19:35.940 --> 00:19:37.790 align:middle line:90%
+equals the ratio of prices.
+
+00:19:37.790 --> 00:19:40.160 align:middle line:90%
+We didn't have to think about--
+
+00:19:40.160 --> 00:19:42.390 align:middle line:84%
+we don't go and
+think like, well,
+
+00:19:42.390 --> 00:19:43.680 align:middle line:90%
+let's take a slice of pizza.
+
+00:19:43.680 --> 00:19:44.888 align:middle line:90%
+Let's take 10 slice of pizza.
+
+00:19:44.888 --> 00:19:47.370 align:middle line:84%
+No, we say at the
+point we're at,
+
+00:19:47.370 --> 00:19:51.560 align:middle line:84%
+how do we feel about
+incrementally trading pizza
+
+00:19:51.560 --> 00:19:53.190 align:middle line:90%
+for cookies, pizza for cookies?
+
+00:19:53.190 --> 00:19:54.480 align:middle line:84%
+That's the way to think
+about the decision.
+
+00:19:54.480 --> 00:19:55.940 align:middle line:84%
+Don't think of it like do I
+want eight slices of pizza
+
+00:19:55.940 --> 00:19:57.150 align:middle line:90%
+or five cookies or whatever?
+
+00:19:57.150 --> 00:19:58.442 align:middle line:90%
+No, don't think of it that way.
+
+00:19:58.442 --> 00:20:01.130 align:middle line:84%
+Think from where
+I'm at today, do I
+
+00:20:01.130 --> 00:20:02.995 align:middle line:84%
+want to move in one
+direction or another?
+
+00:20:02.995 --> 00:20:04.370 align:middle line:84%
+And the answer is
+you always want
+
+00:20:04.370 --> 00:20:05.828 align:middle line:84%
+to move in one
+direction or another
+
+00:20:05.828 --> 00:20:08.090 align:middle line:90%
+until you get this equality.
+
+00:20:08.090 --> 00:20:13.460 align:middle line:84%
+And if not you're
+not optimizing.
+
+00:20:13.460 --> 00:20:17.275 align:middle line:90%
+Now, basically, this kind of--
+
+00:20:17.275 --> 00:20:18.650 align:middle line:84%
+the fundamental
+rule will do when
+
+00:20:18.650 --> 00:20:20.400 align:middle line:84%
+we do this constrained
+choice in economics
+
+00:20:20.400 --> 00:20:22.760 align:middle line:84%
+is we're always going
+to in general be
+
+00:20:22.760 --> 00:20:26.300 align:middle line:84%
+setting marginal benefits
+equal to marginal costs.
+
+00:20:26.300 --> 00:20:28.710 align:middle line:84%
+That's how we make
+decisions in economics.
+
+00:20:28.710 --> 00:20:31.160 align:middle line:84%
+For every decision, we set
+the marginal benefit, that
+
+00:20:31.160 --> 00:20:33.140 align:middle line:84%
+is the incremental
+benefit of a decision,
+
+00:20:33.140 --> 00:20:35.880 align:middle line:84%
+equal to the marginal
+cost, the incremental cost.
+
+00:20:35.880 --> 00:20:37.400 align:middle line:90%
+And that's expressed here.
+
+00:20:37.400 --> 00:20:40.060 align:middle line:90%
+What's the marginal benefit?
+
+00:20:40.060 --> 00:20:45.160 align:middle line:84%
+What is the marginal
+benefit of the next--
+
+00:20:45.160 --> 00:20:47.150 align:middle line:90%
+what's this ratio?
+
+00:20:47.150 --> 00:20:50.920 align:middle line:84%
+This is saying how much is the
+next cookie worth to me, to me,
+
+00:20:50.920 --> 00:20:53.050 align:middle line:90%
+relative to pizza slices?
+
+00:20:53.050 --> 00:20:56.180 align:middle line:84%
+And what's it going to cost
+me relative to pizza slices?
+
+00:20:56.180 --> 00:20:58.060 align:middle line:84%
+The marginal
+benefit is how happy
+
+00:20:58.060 --> 00:21:00.430 align:middle line:84%
+I am with the next cookie
+in terms of how much pizza I
+
+00:21:00.430 --> 00:21:02.080 align:middle line:90%
+have to give up.
+
+00:21:02.080 --> 00:21:05.980 align:middle line:84%
+The cost is how much do I have
+to spend for the next cookie
+
+00:21:05.980 --> 00:21:08.470 align:middle line:84%
+relative to what the next
+pizza is going to cost?
+
+00:21:08.470 --> 00:21:10.930 align:middle line:90%
+Now, I find--
+
+00:21:10.930 --> 00:21:13.280 align:middle line:84%
+I find this a hard
+formula intuitively.
+
+00:21:13.280 --> 00:21:16.760 align:middle line:84%
+I like to rewrite it for my
+own intuition in this way.
+
+00:21:16.760 --> 00:21:22.450 align:middle line:84%
+I like to transform it and
+write it as Mu C over PC
+
+00:21:22.450 --> 00:21:25.340 align:middle line:90%
+equals Mu S over PS.
+
+00:21:25.340 --> 00:21:27.940 align:middle line:84%
+And I call this a bang
+for the buck equation.
+
+00:21:27.940 --> 00:21:31.120 align:middle line:84%
+Think of it as you want to
+consume pizza and cookies
+
+00:21:31.120 --> 00:21:34.600 align:middle line:84%
+until the ratio
+of your happiness
+
+00:21:34.600 --> 00:21:36.420 align:middle line:84%
+from each good to the
+price of that good
+
+00:21:36.420 --> 00:21:37.840 align:middle line:90%
+is equal to all the other goods.
+
+00:21:37.840 --> 00:21:39.370 align:middle line:90%
+It's your bang for your buck.
+
+00:21:39.370 --> 00:21:40.870 align:middle line:84%
+Your bang is your
+marginal utility.
+
+00:21:40.870 --> 00:21:42.850 align:middle line:84%
+Your buck is what it's
+going to cost you, OK?
+
+00:21:42.850 --> 00:21:44.350 align:middle line:84%
+Different ways of
+thinking about it.
+
+00:21:44.350 --> 00:21:45.090 align:middle line:84%
+And once again,
+this is something
+
+00:21:45.090 --> 00:21:46.382 align:middle line:90%
+you need to spend some time on.
+
+00:21:46.382 --> 00:21:49.235 align:middle line:90%
+
+
+00:21:49.235 --> 00:21:53.740 align:middle line:84%
+So let's think for a second
+about why this rule makes sense.
+
+00:21:53.740 --> 00:21:57.600 align:middle line:84%
+Imagine you are
+in a place like--
+
+00:21:57.600 --> 00:22:02.070 align:middle line:84%
+you're on a place where the
+marginal utility of cookies
+
+00:22:02.070 --> 00:22:06.030 align:middle line:84%
+over the marginal
+utility of pizza
+
+00:22:06.030 --> 00:22:10.650 align:middle line:84%
+is greater than the price of
+cookies over the price of pizza.
+
+00:22:10.650 --> 00:22:15.030 align:middle line:84%
+Can anyone tell me what
+point on this graph
+
+00:22:15.030 --> 00:22:16.110 align:middle line:90%
+would illustrate that?
+
+00:22:16.110 --> 00:22:18.540 align:middle line:84%
+Of the labeled
+points, which point
+
+00:22:18.540 --> 00:22:23.370 align:middle line:84%
+would illustrate that
+disequilibrium and why?
+
+00:22:23.370 --> 00:22:27.210 align:middle line:84%
+Which point illustrates
+a higher marginal set
+
+00:22:27.210 --> 00:22:30.085 align:middle line:84%
+of marginal utilities
+than prices?
+
+00:22:30.085 --> 00:22:30.960 align:middle line:90%
+It's a hard question.
+
+00:22:30.960 --> 00:22:33.060 align:middle line:90%
+Can anyone get that one?
+
+00:22:33.060 --> 00:22:34.710 align:middle line:90%
+Yeah, go ahead.
+
+00:22:34.710 --> 00:22:37.610 align:middle line:90%
+AUDIENCE: Would it be C?
+
+00:22:37.610 --> 00:22:39.782 align:middle line:84%
+JONATHAN GRUBER: And
+why would it be C?
+
+00:22:39.782 --> 00:22:43.673 align:middle line:84%
+AUDIENCE: Because we have
+little of what we want.
+
+00:22:43.673 --> 00:22:45.840 align:middle line:84%
+JONATHAN GRUBER: So that's
+a great-- it's not right,
+
+00:22:45.840 --> 00:22:48.650 align:middle line:84%
+but a very illustrative
+wrong answer because that
+
+00:22:48.650 --> 00:22:51.170 align:middle line:84%
+illustrates why we want to do
+marginal thinking economics.
+
+00:22:51.170 --> 00:22:52.640 align:middle line:84%
+You're saying, well,
+point C is screwed up
+
+00:22:52.640 --> 00:22:53.670 align:middle line:84%
+because we want to
+spend anything we have.
+
+00:22:53.670 --> 00:22:54.750 align:middle line:90%
+Well, that's irrelevant.
+
+00:22:54.750 --> 00:22:56.610 align:middle line:84%
+It's about the
+marginal decision.
+
+00:22:56.610 --> 00:22:59.970 align:middle line:84%
+It's about the next cookie
+versus the next slice of pizza.
+
+00:22:59.970 --> 00:23:01.950 align:middle line:90%
+So it's not point C, OK?
+
+00:23:01.950 --> 00:23:05.120 align:middle line:84%
+It's, in fact, not point
+D or E because that all
+
+00:23:05.120 --> 00:23:09.380 align:middle line:84%
+of those points,
+this ratio holds.
+
+00:23:09.380 --> 00:23:12.500 align:middle line:84%
+At point C, D, and
+E, this ratio holds.
+
+00:23:12.500 --> 00:23:17.660 align:middle line:84%
+At all those points you're
+going to get those being equal.
+
+00:23:17.660 --> 00:23:20.780 align:middle line:84%
+It's either point A
+or B. Anyone know?
+
+00:23:20.780 --> 00:23:21.810 align:middle line:90%
+50% chance.
+
+00:23:21.810 --> 00:23:22.520 align:middle line:90%
+Yeah.
+
+00:23:22.520 --> 00:23:24.260 align:middle line:90%
+AUDIENCE: A because the slope--
+
+00:23:24.260 --> 00:23:27.070 align:middle line:84%
+the negative slope of A is
+greater than the negative slope
+
+00:23:27.070 --> 00:23:27.570 align:middle line:90%
+of [? C. ?]
+
+00:23:27.570 --> 00:23:28.612 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:23:28.612 --> 00:23:30.537 align:middle line:84%
+Because at point A
+the indifference curve
+
+00:23:30.537 --> 00:23:32.370 align:middle line:84%
+is cutting the budget
+constraint from above.
+
+00:23:32.370 --> 00:23:34.100 align:middle line:90%
+So it's a steeper slope.
+
+00:23:34.100 --> 00:23:36.790 align:middle line:84%
+So this number,
+this absolute value
+
+00:23:36.790 --> 00:23:38.510 align:middle line:84%
+is larger than this
+absolute value.
+
+00:23:38.510 --> 00:23:39.350 align:middle line:90%
+It's cutting it from above.
+
+00:23:39.350 --> 00:23:40.630 align:middle line:84%
+So it's a steeper slope
+of the indifference
+
+00:23:40.630 --> 00:23:42.670 align:middle line:84%
+curve than the slope of
+the budget constraint.
+
+00:23:42.670 --> 00:23:48.350 align:middle line:84%
+So here's how to think about
+reestablishing equilibrium, OK?
+
+00:23:48.350 --> 00:23:49.780 align:middle line:90%
+What that says is--
+
+00:23:49.780 --> 00:23:52.030 align:middle line:90%
+let's say this very precisely.
+
+00:23:52.030 --> 00:23:53.500 align:middle line:90%
+Listen it's very precisely.
+
+00:23:53.500 --> 00:23:59.090 align:middle line:84%
+At point A-- it's so important
+I'm going to read my notes, OK?
+
+00:23:59.090 --> 00:24:03.430 align:middle line:84%
+The rate at which you're willing
+to give up slices for cookies
+
+00:24:03.430 --> 00:24:07.510 align:middle line:84%
+is greater than the rate at
+which the market's demanding
+
+00:24:07.510 --> 00:24:10.891 align:middle line:90%
+you give up slices for cookies.
+
+00:24:10.891 --> 00:24:13.540 align:middle line:84%
+So that is, the
+marginal benefit to you
+
+00:24:13.540 --> 00:24:17.770 align:middle line:84%
+of another cookie in terms of
+slices is greater than the price
+
+00:24:17.770 --> 00:24:20.300 align:middle line:84%
+to you of another cookie
+in terms of slices.
+
+00:24:20.300 --> 00:24:23.080 align:middle line:84%
+So in other words,
+at point A-- so
+
+00:24:23.080 --> 00:24:25.460 align:middle line:84%
+let's show this
+mathematically, OK?
+
+00:24:25.460 --> 00:24:30.578 align:middle line:84%
+At point a, at point A, what's
+the marginal utility of cookies?
+
+00:24:30.578 --> 00:24:32.370 align:middle line:84%
+Well, we use to say
+math we used last time.
+
+00:24:32.370 --> 00:24:35.330 align:middle line:84%
+Utility function is
+square root of C times S.
+
+00:24:35.330 --> 00:24:37.200 align:middle line:84%
+So what's the marginal
+utility of cookies?
+
+00:24:37.200 --> 00:24:42.350 align:middle line:84%
+The marginal utility of
+cookies is the derivative
+
+00:24:42.350 --> 00:24:45.650 align:middle line:84%
+of this with respect
+to C. So it's 0.5 times
+
+00:24:45.650 --> 00:24:51.620 align:middle line:90%
+S over square root of S times C.
+
+00:24:51.620 --> 00:24:55.820 align:middle line:84%
+At marginal utility of
+pizza slices, 0.5 times
+
+00:24:55.820 --> 00:25:03.270 align:middle line:84%
+C over square root of S
+times C, that's our formulas.
+
+00:25:03.270 --> 00:25:09.180 align:middle line:84%
+At point A, you have
+two slices of pizza, OK?
+
+00:25:09.180 --> 00:25:12.660 align:middle line:84%
+So this marginal utility you
+have two slices of pizza.
+
+00:25:12.660 --> 00:25:16.220 align:middle line:84%
+So this is marginal utility
+is 1 over square root of 10.
+
+00:25:16.220 --> 00:25:17.580 align:middle line:90%
+And you have five cookies.
+
+00:25:17.580 --> 00:25:22.255 align:middle line:84%
+This is marginal utility is 2
+and 1/2 over square root of 10.
+
+00:25:22.255 --> 00:25:25.640 align:middle line:90%
+
+
+00:25:25.640 --> 00:25:29.960 align:middle line:84%
+So the marginal utility, so the
+marginal rate of substitution
+
+00:25:29.960 --> 00:25:37.160 align:middle line:90%
+at this point is minus 2.5.
+
+00:25:37.160 --> 00:25:38.480 align:middle line:90%
+What does that mean?
+
+00:25:38.480 --> 00:25:46.060 align:middle line:84%
+That means you would like, you'd
+be willing to give up 2 and 1/2
+
+00:25:46.060 --> 00:25:49.420 align:middle line:84%
+slices of pizza
+to get one cookie.
+
+00:25:49.420 --> 00:25:53.357 align:middle line:84%
+You have so few cookies at point
+A that you're willing to give up
+
+00:25:53.357 --> 00:25:55.190 align:middle line:84%
+2 and 1/2 slices of
+pizza to get one cookie.
+
+00:25:55.190 --> 00:25:55.910 align:middle line:90%
+Let me just pause there.
+
+00:25:55.910 --> 00:25:57.080 align:middle line:90%
+This is from last lecture.
+
+00:25:57.080 --> 00:25:58.840 align:middle line:90%
+People understand that.
+
+00:25:58.840 --> 00:26:01.185 align:middle line:90%
+Given your preferences-- yeah.
+
+00:26:01.185 --> 00:26:02.644 align:middle line:84%
+AUDIENCE: I'm a
+little bit confused
+
+00:26:02.644 --> 00:26:04.933 align:middle line:84%
+on where you get
+square root S times C.
+
+00:26:04.933 --> 00:26:06.850 align:middle line:84%
+JONATHAN GRUBER: The
+square root of S times C,
+
+00:26:06.850 --> 00:26:08.600 align:middle line:90%
+it's derivative of this.
+
+00:26:08.600 --> 00:26:10.270 align:middle line:84%
+It's just the
+derivative formula.
+
+00:26:10.270 --> 00:26:14.287 align:middle line:84%
+The derivative of square root of
+C times S is 0.5S times-- well,
+
+00:26:14.287 --> 00:26:16.370 align:middle line:84%
+I wrote S times C. It's C
+times S. Doesn't matter.
+
+00:26:16.370 --> 00:26:19.100 align:middle line:90%
+But it's the derivative formula.
+
+00:26:19.100 --> 00:26:22.810 align:middle line:84%
+Once again, I said I don't
+require 1801, but you do
+
+00:26:22.810 --> 00:26:24.920 align:middle line:84%
+need to know basic
+differentiation and stuff.
+
+00:26:24.920 --> 00:26:26.510 align:middle line:90%
+So I still don't know it.
+
+00:26:26.510 --> 00:26:28.700 align:middle line:84%
+It's always good
+to review it, OK?
+
+00:26:28.700 --> 00:26:29.970 align:middle line:90%
+Other questions.
+
+00:26:29.970 --> 00:26:35.160 align:middle line:84%
+So what this is saying is your
+preferences are such that you
+
+00:26:35.160 --> 00:26:38.190 align:middle line:84%
+would be willing to give up 2
+and 1/2 slices of pizza to get
+
+00:26:38.190 --> 00:26:38.740 align:middle line:90%
+a cookie.
+
+00:26:38.740 --> 00:26:39.840 align:middle line:90%
+But here's the question.
+
+00:26:39.840 --> 00:26:42.370 align:middle line:84%
+What does the market tell
+you you have to give up?
+
+00:26:42.370 --> 00:26:44.328 align:middle line:84%
+How many slices of pizza
+do you have to give up
+
+00:26:44.328 --> 00:26:46.710 align:middle line:90%
+to get a cookie in the market?
+
+00:26:46.710 --> 00:26:47.350 align:middle line:90%
+How many?
+
+00:26:47.350 --> 00:26:49.510 align:middle line:84%
+How many slices of pizza do you
+have to give up to get a cookie?
+
+00:26:49.510 --> 00:26:50.070 align:middle line:90%
+AUDIENCE: Two.
+
+00:26:50.070 --> 00:26:51.790 align:middle line:84%
+JONATHAN GRUBER: Someone
+raise their hand and tell me.
+
+00:26:51.790 --> 00:26:54.457 align:middle line:84%
+How many slices of pizza do you
+have to give up to get a cookie?
+
+00:26:54.457 --> 00:26:56.238 align:middle line:90%
+
+
+00:26:56.238 --> 00:26:58.030 align:middle line:84%
+You guys are so afraid
+of getting it wrong.
+
+00:26:58.030 --> 00:26:58.798 align:middle line:90%
+You know this.
+
+00:26:58.798 --> 00:27:00.340 align:middle line:84%
+Someone raise their
+hand and tell me.
+
+00:27:00.340 --> 00:27:00.840 align:middle line:90%
+Yeah.
+
+00:27:00.840 --> 00:27:01.560 align:middle line:90%
+AUDIENCE: A 1/2.
+
+00:27:01.560 --> 00:27:04.650 align:middle line:84%
+JONATHAN GRUBER: A 1/2 because
+cookies cost $2 and pizzas cost
+
+00:27:04.650 --> 00:27:05.530 align:middle line:90%
+$4.
+
+00:27:05.530 --> 00:27:08.823 align:middle line:84%
+So you're saying, I would give
+up 2 and 1/2 slices of pizza
+
+00:27:08.823 --> 00:27:09.490 align:middle line:90%
+to get a cookie?
+
+00:27:09.490 --> 00:27:10.960 align:middle line:84%
+The market's saying,
+you know what?
+
+00:27:10.960 --> 00:27:13.543 align:middle line:84%
+You only have to give up 1/2 a
+slice of pizza to get a cookie.
+
+00:27:13.543 --> 00:27:15.348 align:middle line:90%
+So what are you going to do?
+
+00:27:15.348 --> 00:27:16.390 align:middle line:90%
+What are you going to do?
+
+00:27:16.390 --> 00:27:19.170 align:middle line:90%
+Buy more cookies and less pizza.
+
+00:27:19.170 --> 00:27:22.020 align:middle line:84%
+The market is saying you
+can move in a direction that
+
+00:27:22.020 --> 00:27:23.340 align:middle line:90%
+makes you happier.
+
+00:27:23.340 --> 00:27:26.168 align:middle line:84%
+You can move in a
+direction that makes
+
+00:27:26.168 --> 00:27:28.460 align:middle line:84%
+you happier because right
+now you're willing to give up
+
+00:27:28.460 --> 00:27:29.550 align:middle line:90%
+a lot of pizza to get cookies.
+
+00:27:29.550 --> 00:27:30.568 align:middle line:90%
+But you don't have to.
+
+00:27:30.568 --> 00:27:33.110 align:middle line:84%
+You only have to give up 1/2 a
+slice of pizza to get cookies.
+
+00:27:33.110 --> 00:27:36.710 align:middle line:84%
+The marginal rate of
+substitution is greater,
+
+00:27:36.710 --> 00:27:40.140 align:middle line:84%
+is greater than the marginal
+rate of transformation,
+
+00:27:40.140 --> 00:27:44.220 align:middle line:90%
+which is minus 1/2, OK?
+
+00:27:44.220 --> 00:27:46.500 align:middle line:84%
+The marginal rate of
+substitution is minus 2 and 1/2.
+
+00:27:46.500 --> 00:27:48.390 align:middle line:84%
+The marginal rate of
+transformation is minus 1/2.
+
+00:27:48.390 --> 00:27:50.307 align:middle line:84%
+That's why the slope of
+the indifference curve
+
+00:27:50.307 --> 00:27:53.150 align:middle line:84%
+is steeper than the slope
+of the budget constraint.
+
+00:27:53.150 --> 00:27:55.850 align:middle line:84%
+Therefore, you are willing
+to make trades the market is
+
+00:27:55.850 --> 00:27:57.030 align:middle line:90%
+happy to let you make.
+
+00:27:57.030 --> 00:27:59.880 align:middle line:84%
+And so you should move, and
+you should continue to do that.
+
+00:27:59.880 --> 00:28:01.730 align:middle line:84%
+You'll see by that
+logic, you will
+
+00:28:01.730 --> 00:28:10.220 align:middle line:84%
+continue to do that until
+you come to rest at point D.
+
+00:28:10.220 --> 00:28:12.830 align:middle line:84%
+Now, given my bad
+handwriting, I'm
+
+00:28:12.830 --> 00:28:14.580 align:middle line:84%
+not going to go through
+the opposite case.
+
+00:28:14.580 --> 00:28:17.480 align:middle line:84%
+I strongly urge you to go home
+right away while it's still
+
+00:28:17.480 --> 00:28:20.390 align:middle line:84%
+in your mind and redo
+this for point B.
+
+00:28:20.390 --> 00:28:23.670 align:middle line:84%
+And show yourself that you
+get the opposite conclusion.
+
+00:28:23.670 --> 00:28:26.680 align:middle line:84%
+At point B, you
+will find that you
+
+00:28:26.680 --> 00:28:30.190 align:middle line:84%
+are happy to give up a lot
+of cookies to get pizza.
+
+00:28:30.190 --> 00:28:32.857 align:middle line:84%
+Well, shit, the market
+says that's a great deal.
+
+00:28:32.857 --> 00:28:34.940 align:middle line:84%
+You only have to give up
+two cookies to get pizza.
+
+00:28:34.940 --> 00:28:36.610 align:middle line:84%
+You're going to be happy to give
+up lots more than two cookies
+
+00:28:36.610 --> 00:28:37.370 align:middle line:90%
+to get pizza.
+
+00:28:37.370 --> 00:28:39.170 align:middle line:84%
+So you'll move back
+to the middle again.
+
+00:28:39.170 --> 00:28:42.430 align:middle line:84%
+So there is pressure--
+the disequilibrium
+
+00:28:42.430 --> 00:28:44.830 align:middle line:84%
+between the marginal
+rate of substitution
+
+00:28:44.830 --> 00:28:46.810 align:middle line:84%
+and the marginal rate
+of transformation
+
+00:28:46.810 --> 00:28:49.790 align:middle line:84%
+leads to pressure to move to
+the point where they're equal.
+
+00:28:49.790 --> 00:28:53.030 align:middle line:84%
+There's a natural
+equilibrating mechanism,
+
+00:28:53.030 --> 00:28:57.340 align:middle line:84%
+which is the difference
+between your preferences
+
+00:28:57.340 --> 00:29:01.270 align:middle line:84%
+and the market's prices will
+drive you to equalize those.
+
+00:29:01.270 --> 00:29:02.600 align:middle line:90%
+And that's it.
+
+00:29:02.600 --> 00:29:05.287 align:middle line:84%
+That's how we make
+all decisions ever.
+
+00:29:05.287 --> 00:29:07.870 align:middle line:84%
+I've now explained the entire
+process of human decision making
+
+00:29:07.870 --> 00:29:08.920 align:middle line:90%
+to you.
+
+00:29:08.920 --> 00:29:10.370 align:middle line:90%
+Ignore psychology.
+
+00:29:10.370 --> 00:29:11.830 align:middle line:90%
+I'm just joking.
+
+00:29:11.830 --> 00:29:14.390 align:middle line:84%
+But actually, the
+truth is, once again,
+
+00:29:14.390 --> 00:29:16.658 align:middle line:84%
+this simple model we learned
+in a lecture and a half--
+
+00:29:16.658 --> 00:29:18.200 align:middle line:84%
+remember, the last
+lecture was short,
+
+00:29:18.200 --> 00:29:20.680 align:middle line:84%
+so really a lecture
+and 1/4, OK--
+
+00:29:20.680 --> 00:29:25.000 align:middle line:84%
+can explain probably 90%
+of everything consumers do.
+
+00:29:25.000 --> 00:29:26.980 align:middle line:84%
+It's an incredibly
+powerful tool.
+
+00:29:26.980 --> 00:29:27.690 align:middle line:90%
+Yeah.
+
+00:29:27.690 --> 00:29:29.370 align:middle line:84%
+AUDIENCE: Where did you
+get the negative 2 and 1/2?
+
+00:29:29.370 --> 00:29:30.700 align:middle line:84%
+JONATHAN GRUBER: Oh, the
+marginal substitution, remember,
+
+00:29:30.700 --> 00:29:33.030 align:middle line:84%
+is the negative of the
+ratio of marginal utilities
+
+00:29:33.030 --> 00:29:33.950 align:middle line:90%
+definitionally.
+
+00:29:33.950 --> 00:29:36.450 align:middle line:84%
+Marginal rate of substitution--
+so it's the marginal utility
+
+00:29:36.450 --> 00:29:39.302 align:middle line:84%
+of cookies, which is 1
+over square root of 10 over
+
+00:29:39.302 --> 00:29:41.760 align:middle line:84%
+the marginal rate of slices,
+which is 2 and 1/2 over square
+
+00:29:41.760 --> 00:29:43.380 align:middle line:84%
+root of 10 and a negative
+sign in front of it
+
+00:29:43.380 --> 00:29:44.922 align:middle line:84%
+because it's
+definitionally negative.
+
+00:29:44.922 --> 00:29:47.790 align:middle line:84%
+AUDIENCE: Would you get
+[INAUDIBLE] 2 and a 1/2 though?
+
+00:29:47.790 --> 00:29:49.150 align:middle line:90%
+JONATHAN GRUBER: The marginal--
+
+00:29:49.150 --> 00:29:51.960 align:middle line:84%
+AUDIENCE: You'd do the marginal
+utility of the root number
+
+00:29:51.960 --> 00:29:55.290 align:middle line:90%
+of [INAUDIBLE].
+
+00:29:55.290 --> 00:29:57.452 align:middle line:84%
+JONATHAN GRUBER: What
+did I do wrong here?
+
+00:29:57.452 --> 00:29:59.792 align:middle line:84%
+AUDIENCE: Wouldn't it
+be 1 over root 10 over--
+
+00:29:59.792 --> 00:30:01.750 align:middle line:84%
+JONATHAN GRUBER: Oh, you
+know what I did wrong?
+
+00:30:01.750 --> 00:30:02.920 align:middle line:90%
+I did this wrong.
+
+00:30:02.920 --> 00:30:05.310 align:middle line:84%
+The number-- remember,
+we have-- here, we
+
+00:30:05.310 --> 00:30:07.570 align:middle line:84%
+have-- how many slices of
+pizza do we have at point A?
+
+00:30:07.570 --> 00:30:09.100 align:middle line:90%
+We have 5 slices of pizza.
+
+00:30:09.100 --> 00:30:10.210 align:middle line:90%
+So this is 2 and 1/2.
+
+00:30:10.210 --> 00:30:10.990 align:middle line:90%
+Good catch.
+
+00:30:10.990 --> 00:30:15.300 align:middle line:90%
+That's 2 and 1/2, and that's 1.
+
+00:30:15.300 --> 00:30:16.920 align:middle line:84%
+That's the mistake,
+which is I put
+
+00:30:16.920 --> 00:30:18.545 align:middle line:84%
+in the wrong number
+of slices of pizza.
+
+00:30:18.545 --> 00:30:20.415 align:middle line:84%
+I inserted here-- you
+should insert here
+
+00:30:20.415 --> 00:30:21.790 align:middle line:84%
+the number of
+slice-- good catch.
+
+00:30:21.790 --> 00:30:23.680 align:middle line:90%
+This is 5.
+
+00:30:23.680 --> 00:30:25.477 align:middle line:90%
+This is 2.
+
+00:30:25.477 --> 00:30:27.060 align:middle line:84%
+So I inserted the
+wrong numbers there.
+
+00:30:27.060 --> 00:30:27.870 align:middle line:90%
+So the ratio is right.
+
+00:30:27.870 --> 00:30:30.370 align:middle line:84%
+I just got these wrong in the
+marginal utility calculations.
+
+00:30:30.370 --> 00:30:31.630 align:middle line:90%
+It's a good catch.
+
+00:30:31.630 --> 00:30:32.130 align:middle line:90%
+OK.
+
+00:30:32.130 --> 00:30:33.200 align:middle line:90%
+Other questions.
+
+00:30:33.200 --> 00:30:36.920 align:middle line:84%
+And once again, please speak up
+on those things, OK, because now
+
+00:30:36.920 --> 00:30:38.510 align:middle line:84%
+look at all the
+people you've helped.
+
+00:30:38.510 --> 00:30:39.950 align:middle line:90%
+You're a giver.
+
+00:30:39.950 --> 00:30:40.676 align:middle line:90%
+OK.
+
+00:30:40.676 --> 00:30:41.270 align:middle line:90%
+AUDIENCE: [INAUDIBLE]
+
+00:30:41.270 --> 00:30:42.603 align:middle line:90%
+JONATHAN GRUBER: You're welcome.
+
+00:30:42.603 --> 00:30:43.470 align:middle line:90%
+OK.
+
+00:30:43.470 --> 00:30:45.830 align:middle line:90%
+Other questions about that.
+
+00:30:45.830 --> 00:30:46.800 align:middle line:90%
+OK.
+
+00:30:46.800 --> 00:30:49.100 align:middle line:90%
+Let's do an example.
+
+00:30:49.100 --> 00:30:51.680 align:middle line:84%
+And for the example
+I want to come
+
+00:30:51.680 --> 00:30:54.770 align:middle line:84%
+to one of the most
+important social programs
+
+00:30:54.770 --> 00:30:56.570 align:middle line:84%
+we have in the
+United States, which
+
+00:30:56.570 --> 00:31:00.650 align:middle line:84%
+is the SNAP program,
+Supplemental Nutrition
+
+00:31:00.650 --> 00:31:02.750 align:middle line:90%
+and Assistance Program.
+
+00:31:02.750 --> 00:31:06.380 align:middle line:84%
+Traditionally, when I was a
+kid, it was called food stamps.
+
+00:31:06.380 --> 00:31:09.920 align:middle line:84%
+It's basically the
+program in the US
+
+00:31:09.920 --> 00:31:15.210 align:middle line:84%
+that gives resources to people
+they can use to buy food.
+
+00:31:15.210 --> 00:31:17.600 align:middle line:84%
+Essentially, the way
+this program works
+
+00:31:17.600 --> 00:31:22.370 align:middle line:84%
+is if you're poor enough,
+we give you a debit card.
+
+00:31:22.370 --> 00:31:25.030 align:middle line:84%
+And that debit card had a
+certain amount of money on it
+
+00:31:25.030 --> 00:31:27.080 align:middle line:90%
+that you can use to buy food.
+
+00:31:27.080 --> 00:31:30.340 align:middle line:84%
+And the way it works is when
+you go to the grocery store,
+
+00:31:30.340 --> 00:31:32.590 align:middle line:84%
+there's certain items that
+the debit card will ring up
+
+00:31:32.590 --> 00:31:33.380 align:middle line:90%
+for and certain they won't.
+
+00:31:33.380 --> 00:31:35.870 align:middle line:84%
+So if you take a SNAP card
+and try to buy a magazine,
+
+00:31:35.870 --> 00:31:37.640 align:middle line:90%
+it won't ring up for that.
+
+00:31:37.640 --> 00:31:40.510 align:middle line:90%
+You can only use it to buy food.
+
+00:31:40.510 --> 00:31:42.730 align:middle line:84%
+It used to literally
+be you'd get stamps,
+
+00:31:42.730 --> 00:31:45.260 align:middle line:84%
+and you'd have to embarrassingly
+hand them to the cashier.
+
+00:31:45.260 --> 00:31:47.240 align:middle line:84%
+Now it just looks like
+a regular debit card.
+
+00:31:47.240 --> 00:31:49.750 align:middle line:84%
+The difference it can only
+be used on certain items.
+
+00:31:49.750 --> 00:31:52.600 align:middle line:84%
+And basically, roughly speaking,
+in the US we have something
+
+00:31:52.600 --> 00:31:53.870 align:middle line:90%
+called the poverty line.
+
+00:31:53.870 --> 00:31:55.820 align:middle line:84%
+We'll come back and
+talk more about this.
+
+00:31:55.820 --> 00:31:57.730 align:middle line:84%
+The poverty line
+is what we assume
+
+00:31:57.730 --> 00:32:01.870 align:middle line:84%
+is the minimum standard
+above which you need
+
+00:32:01.870 --> 00:32:04.090 align:middle line:90%
+to have to live in America.
+
+00:32:04.090 --> 00:32:05.300 align:middle line:90%
+It's embarrassingly low.
+
+00:32:05.300 --> 00:32:09.110 align:middle line:84%
+We say the poverty line for an
+individual is about $14,000.
+
+00:32:09.110 --> 00:32:11.480 align:middle line:84%
+I don't know how anyone would
+live in Boston on $14,000,
+
+00:32:11.480 --> 00:32:12.460 align:middle line:90%
+but whatever.
+
+00:32:12.460 --> 00:32:13.760 align:middle line:90%
+But that's the poverty line.
+
+00:32:13.760 --> 00:32:16.420 align:middle line:84%
+And basically, if you're below
+the poverty line or a little bit
+
+00:32:16.420 --> 00:32:19.540 align:middle line:84%
+above it, you get a couple
+hundred bucks a month
+
+00:32:19.540 --> 00:32:24.295 align:middle line:84%
+in food stamps, on
+your debit card.
+
+00:32:24.295 --> 00:32:27.340 align:middle line:84%
+Now, what I want to do is
+ask the following question.
+
+00:32:27.340 --> 00:32:28.660 align:middle line:90%
+Why do we do this?
+
+00:32:28.660 --> 00:32:30.360 align:middle line:84%
+Why don't we just
+give people cash?
+
+00:32:30.360 --> 00:32:32.163 align:middle line:84%
+If we want poor
+people to have money,
+
+00:32:32.163 --> 00:32:33.580 align:middle line:84%
+why don't we just
+give them money?
+
+00:32:33.580 --> 00:32:36.100 align:middle line:84%
+And so we're going to analyze
+the answer to that question,
+
+00:32:36.100 --> 00:32:38.610 align:middle line:84%
+not through introspection,
+but through economics.
+
+00:32:38.610 --> 00:32:40.830 align:middle line:84%
+So what we're
+going to do is talk
+
+00:32:40.830 --> 00:32:45.400 align:middle line:84%
+about how SNAP operates
+relative to giving people cash.
+
+00:32:45.400 --> 00:32:49.890 align:middle line:84%
+So to do this, let's
+go to figure 3-5A.
+
+00:32:49.890 --> 00:32:51.490 align:middle line:84%
+Let me walk you
+through this figure.
+
+00:32:51.490 --> 00:32:53.910 align:middle line:84%
+This is multiple things--
+if I had a projector,
+
+00:32:53.910 --> 00:32:55.540 align:middle line:90%
+this would be done in animation.
+
+00:32:55.540 --> 00:32:57.862 align:middle line:84%
+There's multiple things
+going on in this figure.
+
+00:32:57.862 --> 00:32:59.890 align:middle line:84%
+We have an original
+budget constraint.
+
+00:32:59.890 --> 00:33:02.680 align:middle line:90%
+Imagine someone has $5,000.
+
+00:33:02.680 --> 00:33:05.260 align:middle line:84%
+Imagine where someone
+has an income of $5,000.
+
+00:33:05.260 --> 00:33:10.540 align:middle line:84%
+They're very poor, and all they
+could spend their money on--
+
+00:33:10.540 --> 00:33:14.908 align:middle line:84%
+all they could spend their money
+on is either food or shelter.
+
+00:33:14.908 --> 00:33:16.450 align:middle line:84%
+Now, once again,
+you might say, well,
+
+00:33:16.450 --> 00:33:18.160 align:middle line:84%
+gee, don't they need
+health or whatever?
+
+00:33:18.160 --> 00:33:18.868 align:middle line:90%
+Leave that alone.
+
+00:33:18.868 --> 00:33:19.960 align:middle line:90%
+We're in a too-good world.
+
+00:33:19.960 --> 00:33:21.800 align:middle line:84%
+You can make this
+three-dimensional
+
+00:33:21.800 --> 00:33:22.920 align:middle line:90%
+in your free time.
+
+00:33:22.920 --> 00:33:26.150 align:middle line:84%
+So basically, think about a
+simple world where people have
+
+00:33:26.150 --> 00:33:28.710 align:middle line:84%
+$5,000 of income,
+very poor people.
+
+00:33:28.710 --> 00:33:31.260 align:middle line:84%
+And all they can spend
+it on is food or shelter.
+
+00:33:31.260 --> 00:33:33.090 align:middle line:84%
+And they spend all
+their income, of course.
+
+00:33:33.090 --> 00:33:34.760 align:middle line:84%
+So their original
+budget constraint
+
+00:33:34.760 --> 00:33:37.650 align:middle line:84%
+looks like the line that's
+labeled original budget line.
+
+00:33:37.650 --> 00:33:39.560 align:middle line:84%
+What I'm going to
+do is I'm going
+
+00:33:39.560 --> 00:33:44.540 align:middle line:84%
+to assume that the price of
+food equals the price of shelter
+
+00:33:44.540 --> 00:33:45.870 align:middle line:90%
+equals 1.
+
+00:33:45.870 --> 00:33:48.430 align:middle line:84%
+This is a trick we use in
+economics or in mathematics
+
+00:33:48.430 --> 00:33:48.930 align:middle line:90%
+in general.
+
+00:33:48.930 --> 00:33:51.710 align:middle line:90%
+It's called the numéraire good.
+
+00:33:51.710 --> 00:33:54.240 align:middle line:84%
+We don't want prices
+to mess up the math,
+
+00:33:54.240 --> 00:33:55.800 align:middle line:90%
+so we just set the prices to 1.
+
+00:33:55.800 --> 00:33:56.760 align:middle line:90%
+It doesn't do any harm.
+
+00:33:56.760 --> 00:33:57.840 align:middle line:90%
+It's generalizable.
+
+00:33:57.840 --> 00:34:00.680 align:middle line:84%
+And this way you could think
+of dollars as quantities.
+
+00:34:00.680 --> 00:34:03.330 align:middle line:84%
+So think of the amount you
+spend as the quantity you get.
+
+00:34:03.330 --> 00:34:05.580 align:middle line:84%
+And since food and shelter
+are vague concepts anyway--
+
+00:34:05.580 --> 00:34:06.960 align:middle line:90%
+I haven't defined what food is.
+
+00:34:06.960 --> 00:34:08.510 align:middle line:84%
+It's a basket of food,
+and shelter is a basket
+
+00:34:08.510 --> 00:34:09.630 align:middle line:90%
+of living arrangements.
+
+00:34:09.630 --> 00:34:11.540 align:middle line:90%
+No harm setting the price to 1.
+
+00:34:11.540 --> 00:34:12.949 align:middle line:90%
+So basically, the ratio--
+
+00:34:12.949 --> 00:34:15.150 align:middle line:84%
+the slope of the budget
+constraint is minus 1.
+
+00:34:15.150 --> 00:34:18.469 align:middle line:84%
+We set these prices to
+1 for some vague concept
+
+00:34:18.469 --> 00:34:20.870 align:middle line:84%
+called food and some vague
+concept called shelter.
+
+00:34:20.870 --> 00:34:22.550 align:middle line:90%
+We set the prices to 1.
+
+00:34:22.550 --> 00:34:24.760 align:middle line:84%
+We have a budget constraint
+where the intercepts are
+
+00:34:24.760 --> 00:34:27.860 align:middle line:84%
+at $5,000 on each axis because
+that's all the money you have.
+
+00:34:27.860 --> 00:34:30.159 align:middle line:90%
+And the slope is minus 1.
+
+00:34:30.159 --> 00:34:32.590 align:middle line:84%
+Once again, any question
+along the way, shout out,
+
+00:34:32.590 --> 00:34:34.987 align:middle line:90%
+raise your hand.
+
+00:34:34.987 --> 00:34:37.989 align:middle line:84%
+Now, imagine the
+government decides--
+
+00:34:37.989 --> 00:34:39.620 align:middle line:90%
+and this graph is not to scale.
+
+00:34:39.620 --> 00:34:41.179 align:middle line:90%
+I'll say that right up front.
+
+00:34:41.179 --> 00:34:46.130 align:middle line:84%
+The government decides they want
+to give every poor person $500.
+
+00:34:46.130 --> 00:34:50.199 align:middle line:84%
+They want to give every person
+$500, every poor person $500.
+
+00:34:50.199 --> 00:34:53.510 align:middle line:84%
+So for this person, what that
+means is they are now richer.
+
+00:34:53.510 --> 00:34:55.037 align:middle line:84%
+Their opportunity
+set is expanded.
+
+00:34:55.037 --> 00:34:56.620 align:middle line:84%
+Their budget constraint
+is shifted out
+
+00:34:56.620 --> 00:34:57.950 align:middle line:90%
+in a parallel fashion.
+
+00:34:57.950 --> 00:34:59.590 align:middle line:90%
+Prices haven't changed.
+
+00:34:59.590 --> 00:35:00.853 align:middle line:90%
+They're just richer.
+
+00:35:00.853 --> 00:35:03.020 align:middle line:84%
+So the budget constraint
+has shifted out from $5,000
+
+00:35:03.020 --> 00:35:03.537 align:middle line:90%
+to $5,500.
+
+00:35:03.537 --> 00:35:05.620 align:middle line:84%
+Once again, not to scale,
+but it allows some space
+
+00:35:05.620 --> 00:35:07.150 align:middle line:90%
+to illustrate things easily.
+
+00:35:07.150 --> 00:35:11.450 align:middle line:84%
+So the new budget
+constraint is at the point--
+
+00:35:11.450 --> 00:35:15.280 align:middle line:84%
+it is the same slope but
+the higher intercepts.
+
+00:35:15.280 --> 00:35:18.100 align:middle line:84%
+Now let's talk about
+two different people
+
+00:35:18.100 --> 00:35:20.680 align:middle line:90%
+and the choices they make.
+
+00:35:20.680 --> 00:35:26.420 align:middle line:84%
+Person x likes shelter and
+doesn't care much about food.
+
+00:35:26.420 --> 00:35:28.400 align:middle line:84%
+Once again, we can't
+judge preferences.
+
+00:35:28.400 --> 00:35:31.690 align:middle line:84%
+Preferences come from some
+innate psychological basis.
+
+00:35:31.690 --> 00:35:34.100 align:middle line:84%
+It turns out psychology
+does matter, OK?
+
+00:35:34.100 --> 00:35:36.430 align:middle line:84%
+We can't judge preferences,
+but their preferences
+
+00:35:36.430 --> 00:35:38.502 align:middle line:84%
+are such that they
+don't need to eat a lot,
+
+00:35:38.502 --> 00:35:39.710 align:middle line:90%
+but they really want shelter.
+
+00:35:39.710 --> 00:35:42.260 align:middle line:84%
+So originally, they
+spent, of their $5,000,
+
+00:35:42.260 --> 00:35:44.090 align:middle line:84%
+they spent almost
+nothing on food.
+
+00:35:44.090 --> 00:35:48.610 align:middle line:84%
+They spent $4,800 on
+shelter and $200 on food.
+
+00:35:48.610 --> 00:35:52.190 align:middle line:84%
+Person y, on the other hand,
+doesn't care much about shelter
+
+00:35:52.190 --> 00:35:53.560 align:middle line:90%
+but really needs to eat.
+
+00:35:53.560 --> 00:35:56.590 align:middle line:84%
+So they spend only $100 on
+shelter originally and $4,900
+
+00:35:56.590 --> 00:35:58.330 align:middle line:90%
+on food.
+
+00:35:58.330 --> 00:36:02.128 align:middle line:84%
+Now, what happens when you
+give each of them $500?
+
+00:36:02.128 --> 00:36:03.920 align:middle line:84%
+Well, I'm not going to
+go through the math.
+
+00:36:03.920 --> 00:36:06.630 align:middle line:84%
+These are actual choices and
+actual utility functions.
+
+00:36:06.630 --> 00:36:08.630 align:middle line:84%
+I'm not going to do the
+underlying math of this.
+
+00:36:08.630 --> 00:36:13.150 align:middle line:84%
+But given these
+preferences, person X
+
+00:36:13.150 --> 00:36:15.830 align:middle line:84%
+chooses to say,
+look, I love shelter.
+
+00:36:15.830 --> 00:36:18.750 align:middle line:84%
+I'm taking $400 of my $500
+bucks and spending on shelter.
+
+00:36:18.750 --> 00:36:23.000 align:middle line:84%
+So I'm going to go from $4,800
+bucks in shelter and $200
+
+00:36:23.000 --> 00:36:26.160 align:middle line:84%
+on food to $5,200 bucks on
+shelter and $300 on food.
+
+00:36:26.160 --> 00:36:28.308 align:middle line:84%
+Once again, that
+is mathematically
+
+00:36:28.308 --> 00:36:29.850 align:middle line:84%
+consistent with a
+set of preferences.
+
+00:36:29.850 --> 00:36:32.930 align:middle line:84%
+There are a set of preferences
+that deliver that outcome.
+
+00:36:32.930 --> 00:36:35.400 align:middle line:84%
+Person Y says, look,
+I love shelter,
+
+00:36:35.400 --> 00:36:38.330 align:middle line:84%
+so I'm going to spend most
+of my new money on shelter.
+
+00:36:38.330 --> 00:36:40.830 align:middle line:84%
+So it just reinforces
+their preferences.
+
+00:36:40.830 --> 00:36:43.130 align:middle line:84%
+If you will, they
+get wider apart.
+
+00:36:43.130 --> 00:36:45.050 align:middle line:84%
+They're both better
+off, but they're
+
+00:36:45.050 --> 00:36:47.270 align:middle line:84%
+more different in
+their choices, OK?
+
+00:36:47.270 --> 00:36:50.360 align:middle line:90%
+Questions about that.
+
+00:36:50.360 --> 00:36:52.490 align:middle line:90%
+Now is the hard part.
+
+00:36:52.490 --> 00:36:55.110 align:middle line:84%
+Imagine the government says,
+you know what, poor people?
+
+00:36:55.110 --> 00:36:57.540 align:middle line:84%
+We're not giving
+you $500 in cash.
+
+00:36:57.540 --> 00:37:00.830 align:middle line:84%
+We're going to give you a $500
+debit card that you can only
+
+00:37:00.830 --> 00:37:02.847 align:middle line:90%
+spend on food, not on shelter.
+
+00:37:02.847 --> 00:37:04.680 align:middle line:84%
+How does this change
+your budget constraint?
+
+00:37:04.680 --> 00:37:06.000 align:middle line:90%
+Here's the hard part, OK?
+
+00:37:06.000 --> 00:37:08.940 align:middle line:84%
+We start with the same
+original budget in figure 3.5B.
+
+00:37:08.940 --> 00:37:13.350 align:middle line:84%
+But now, it's different than
+giving the $500 in cash.
+
+00:37:13.350 --> 00:37:14.220 align:middle line:90%
+And why is that?
+
+00:37:14.220 --> 00:37:19.220 align:middle line:84%
+That's because for the
+first $500 in food,
+
+00:37:19.220 --> 00:37:22.840 align:middle line:84%
+there is no opportunity
+cost in terms of shelter.
+
+00:37:22.840 --> 00:37:25.910 align:middle line:84%
+If you spend-- you can get
+the same amount of shelter--
+
+00:37:25.910 --> 00:37:29.240 align:middle line:84%
+you can get the same
+amount of shelter
+
+00:37:29.240 --> 00:37:32.810 align:middle line:84%
+if you spend $100 on food or
+$200 on food or $500 on food.
+
+00:37:32.810 --> 00:37:39.400 align:middle line:84%
+So the budget is now flat from
+the y-axis to the point x2.
+
+00:37:39.400 --> 00:37:43.930 align:middle line:84%
+It's flat, and then it rejoins
+the original budget constraint.
+
+00:37:43.930 --> 00:37:45.230 align:middle line:90%
+Why is it flat?
+
+00:37:45.230 --> 00:37:46.750 align:middle line:90%
+Because think about it.
+
+00:37:46.750 --> 00:37:48.670 align:middle line:84%
+All those points on
+that flat segment
+
+00:37:48.670 --> 00:37:50.170 align:middle line:90%
+are now the feasible points.
+
+00:37:50.170 --> 00:37:52.060 align:middle line:90%
+If you want $5,000 in shelter--
+
+00:37:52.060 --> 00:37:55.330 align:middle line:84%
+before, if you wanted
+$5,000 in shelter,
+
+00:37:55.330 --> 00:37:56.480 align:middle line:90%
+you couldn't have any food.
+
+00:37:56.480 --> 00:37:59.110 align:middle line:84%
+Now you can have up to $500
+in food and still have $5,000
+
+00:37:59.110 --> 00:38:00.160 align:middle line:90%
+in shelter.
+
+00:38:00.160 --> 00:38:01.570 align:middle line:84%
+The budget constraint
+is now flat
+
+00:38:01.570 --> 00:38:03.580 align:middle line:84%
+and then rejoins the
+original budget constraint
+
+00:38:03.580 --> 00:38:06.820 align:middle line:90%
+at that point x2, OK?
+
+00:38:06.820 --> 00:38:08.548 align:middle line:84%
+We're going to
+practice in section
+
+00:38:08.548 --> 00:38:10.340 align:middle line:84%
+these kind of piecewise
+budget constraints.
+
+00:38:10.340 --> 00:38:13.330 align:middle line:84%
+This is hard to do,
+but you get good at it.
+
+00:38:13.330 --> 00:38:17.470 align:middle line:84%
+Now, let's ask, what effect does
+that have on people's choices?
+
+00:38:17.470 --> 00:38:23.680 align:middle line:84%
+Well, let's start with person
+Y. We've just said to person Y,
+
+00:38:23.680 --> 00:38:28.270 align:middle line:84%
+we're going to give you $500
+that you can only spend on food.
+
+00:38:28.270 --> 00:38:31.080 align:middle line:84%
+Yet, it has the same
+effect as giving them cash.
+
+00:38:31.080 --> 00:38:33.096 align:middle line:90%
+Why?
+
+00:38:33.096 --> 00:38:35.780 align:middle line:84%
+Why for person Y is there no
+difference between the two
+
+00:38:35.780 --> 00:38:38.280 align:middle line:84%
+panels, even though we've given
+the debit card they can only
+
+00:38:38.280 --> 00:38:40.740 align:middle line:90%
+be spent on food?
+
+00:38:40.740 --> 00:38:43.350 align:middle line:90%
+Why is there no difference?
+
+00:38:43.350 --> 00:38:44.640 align:middle line:90%
+Yeah.
+
+00:38:44.640 --> 00:38:47.010 align:middle line:84%
+AUDIENCE: Because their
+marginal rate of substitution
+
+00:38:47.010 --> 00:38:48.925 align:middle line:84%
+for food versus
+shelter is the same,
+
+00:38:48.925 --> 00:38:51.300 align:middle line:84%
+and they'd rather keep the
+[? additional ?] money on food
+
+00:38:51.300 --> 00:38:53.040 align:middle line:90%
+anyway.
+
+00:38:53.040 --> 00:38:55.740 align:middle line:90%
+JONATHAN GRUBER: OK.
+
+00:38:55.740 --> 00:38:58.210 align:middle line:84%
+That's partly right, but
+you've got the basic idea.
+
+00:38:58.210 --> 00:38:59.400 align:middle line:90%
+The important point is--
+
+00:38:59.400 --> 00:39:01.840 align:middle line:84%
+the important point is the
+second part of your sentence.
+
+00:39:01.840 --> 00:39:04.630 align:middle line:84%
+They're already spending
+that money on food anyway.
+
+00:39:04.630 --> 00:39:06.120 align:middle line:90%
+And money is money.
+
+00:39:06.120 --> 00:39:08.940 align:middle line:84%
+So they can just say,
+fine, I'll take $500 out
+
+00:39:08.940 --> 00:39:10.410 align:middle line:90%
+of spending on food.
+
+00:39:10.410 --> 00:39:14.120 align:middle line:84%
+I'll call it SNAP,
+and I'll replace it
+
+00:39:14.120 --> 00:39:18.260 align:middle line:84%
+with $500 more I can
+spend on something else.
+
+00:39:18.260 --> 00:39:20.070 align:middle line:90%
+Money is fungible.
+
+00:39:20.070 --> 00:39:21.778 align:middle line:84%
+As long as you're
+spending more than $500
+
+00:39:21.778 --> 00:39:23.820 align:middle line:84%
+on food, if I give you
+$500, it must be for food,
+
+00:39:23.820 --> 00:39:24.930 align:middle line:90%
+you're like, whatever.
+
+00:39:24.930 --> 00:39:26.430 align:middle line:84%
+I was always spending
+$500 on food.
+
+00:39:26.430 --> 00:39:28.440 align:middle line:90%
+I'll just relabel it, OK?
+
+00:39:28.440 --> 00:39:30.110 align:middle line:90%
+It doesn't affect my choices.
+
+00:39:30.110 --> 00:39:30.920 align:middle line:90%
+Yeah.
+
+00:39:30.920 --> 00:39:33.500 align:middle line:84%
+AUDIENCE: So they can
+spend it on something
+
+00:39:33.500 --> 00:39:34.787 align:middle line:90%
+different for food or shelter.
+
+00:39:34.787 --> 00:39:36.120 align:middle line:90%
+JONATHAN GRUBER: No, no, no, no.
+
+00:39:36.120 --> 00:39:37.290 align:middle line:84%
+They'll just spend it
+on-- in other words,
+
+00:39:37.290 --> 00:39:39.570 align:middle line:84%
+the point is think about
+when we give them cash.
+
+00:39:39.570 --> 00:39:40.320 align:middle line:90%
+This is confusing.
+
+00:39:40.320 --> 00:39:41.910 align:middle line:84%
+When we give them
+cash, they say,
+
+00:39:41.910 --> 00:39:43.440 align:middle line:90%
+great, you give me $500 cash.
+
+00:39:43.440 --> 00:39:48.953 align:middle line:84%
+I'm going to take my consumption
+from $4,900 to $5,100 of food.
+
+00:39:48.953 --> 00:39:51.120 align:middle line:84%
+I'm going to take my
+consumption of food, I'm sorry,
+
+00:39:51.120 --> 00:39:52.470 align:middle line:90%
+$4,100 to $5,100.
+
+00:39:52.470 --> 00:39:55.930 align:middle line:84%
+I'm taking my consumption of
+shelter from $100 to $400.
+
+00:39:55.930 --> 00:39:57.930 align:middle line:84%
+Now I say, oh, no, you
+have to spend it on cash.
+
+00:39:57.930 --> 00:40:00.740 align:middle line:90%
+You're like, fine, I don't care.
+
+00:40:00.740 --> 00:40:04.800 align:middle line:84%
+I'm still going to spend $5,100
+on food and $400 on shelter.
+
+00:40:04.800 --> 00:40:08.032 align:middle line:84%
+I'm just going to
+label $5,100 SNAP.
+
+00:40:08.032 --> 00:40:09.240 align:middle line:90%
+But nothing else has changed.
+
+00:40:09.240 --> 00:40:12.030 align:middle line:90%
+It's just a labeling thing, OK?
+
+00:40:12.030 --> 00:40:17.530 align:middle line:84%
+Now, think about person X.
+They can't pull off that trick.
+
+00:40:17.530 --> 00:40:19.050 align:middle line:90%
+Why?
+
+00:40:19.050 --> 00:40:23.380 align:middle line:84%
+Why is person X-- person X now
+has to make a different choice.
+
+00:40:23.380 --> 00:40:26.950 align:middle line:84%
+Instead of choosing what
+they wanted, which was x2,
+
+00:40:26.950 --> 00:40:30.000 align:middle line:84%
+they now have to
+choose x2 prime, which
+
+00:40:30.000 --> 00:40:31.680 align:middle line:84%
+is where a different
+indifference
+
+00:40:31.680 --> 00:40:37.650 align:middle line:84%
+curve hits that kink, where
+I3 prime hits that kink.
+
+00:40:37.650 --> 00:40:38.670 align:middle line:90%
+Why?
+
+00:40:38.670 --> 00:40:40.960 align:middle line:84%
+Why do they have to
+make a different choice?
+
+00:40:40.960 --> 00:40:42.165 align:middle line:90%
+Yeah.
+
+00:40:42.165 --> 00:40:44.790 align:middle line:84%
+AUDIENCE: Because they want them
+to spend that money on shelter
+
+00:40:44.790 --> 00:40:47.533 align:middle line:84%
+after the new $500
+are allocated.
+
+00:40:47.533 --> 00:40:48.700 align:middle line:90%
+JONATHAN GRUBER: They can't.
+
+00:40:48.700 --> 00:40:51.120 align:middle line:90%
+We're not letting them.
+
+00:40:51.120 --> 00:40:55.410 align:middle line:84%
+So what has happened is by
+constraining this money to be
+
+00:40:55.410 --> 00:40:58.560 align:middle line:84%
+on a debit card
+rather than cash,
+
+00:40:58.560 --> 00:41:02.860 align:middle line:84%
+we have changed their choice
+from what they wanted to do,
+
+00:41:02.860 --> 00:41:06.860 align:middle line:84%
+which is $5,200 in shelter
+and $300 in food to now $5,000
+
+00:41:06.860 --> 00:41:08.350 align:middle line:90%
+in shelter and $500 in food.
+
+00:41:08.350 --> 00:41:10.750 align:middle line:84%
+We forced them to have
+less shelter and more food.
+
+00:41:10.750 --> 00:41:13.200 align:middle line:84%
+And what have we done
+to their well-being?
+
+00:41:13.200 --> 00:41:14.730 align:middle line:84%
+Are they better
+off or worse off?
+
+00:41:14.730 --> 00:41:15.240 align:middle line:90%
+Tell me why.
+
+00:41:15.240 --> 00:41:15.810 align:middle line:90%
+Someone raise your hand.
+
+00:41:15.810 --> 00:41:16.490 align:middle line:90%
+Tell me why.
+
+00:41:16.490 --> 00:41:18.118 align:middle line:84%
+Is person X better
+off or worse off
+
+00:41:18.118 --> 00:41:19.410 align:middle line:90%
+when we constrain their choice?
+
+00:41:19.410 --> 00:41:20.142 align:middle line:90%
+Yeah.
+
+00:41:20.142 --> 00:41:22.100 align:middle line:84%
+AUDIENCE: They're worse
+off because now they're
+
+00:41:22.100 --> 00:41:23.060 align:middle line:90%
+in a different curve.
+
+00:41:23.060 --> 00:41:24.102 align:middle line:90%
+JONATHAN GRUBER: Exactly.
+
+00:41:24.102 --> 00:41:25.117 align:middle line:90%
+More is better.
+
+00:41:25.117 --> 00:41:26.700 align:middle line:84%
+They're in a lower
+indifference curve.
+
+00:41:26.700 --> 00:41:28.010 align:middle line:90%
+They are worse off.
+
+00:41:28.010 --> 00:41:31.490 align:middle line:84%
+By constraining their choice,
+we've made them worse off.
+
+00:41:31.490 --> 00:41:36.600 align:middle line:84%
+Definitionally, by giving people
+something other than cash,
+
+00:41:36.600 --> 00:41:39.530 align:middle line:90%
+we make them worse off.
+
+00:41:39.530 --> 00:41:41.870 align:middle line:90%
+But we do it anyway.
+
+00:41:41.870 --> 00:41:44.840 align:middle line:84%
+And to see why, let's
+think of a simple change
+
+00:41:44.840 --> 00:41:47.210 align:middle line:84%
+to this diagram, which
+represents the way policymakers
+
+00:41:47.210 --> 00:41:48.860 align:middle line:90%
+think about poor people.
+
+00:41:48.860 --> 00:41:53.300 align:middle line:84%
+Cross out-- on the y-axis,
+cross out the word shelter
+
+00:41:53.300 --> 00:41:54.583 align:middle line:90%
+and put in the word cocaine.
+
+00:41:54.583 --> 00:41:57.200 align:middle line:90%
+
+
+00:41:57.200 --> 00:41:59.240 align:middle line:84%
+Basically, policymakers
+think we can't
+
+00:41:59.240 --> 00:42:01.710 align:middle line:84%
+give these guys money because
+they'll just spend it badly.
+
+00:42:01.710 --> 00:42:03.870 align:middle line:84%
+They won't spend it on things
+we want them to spend it on.
+
+00:42:03.870 --> 00:42:05.130 align:middle line:84%
+We want them to
+spend it on food.
+
+00:42:05.130 --> 00:42:07.338 align:middle line:84%
+We're going to force them
+to spend it on food to make
+
+00:42:07.338 --> 00:42:08.970 align:middle line:90%
+sure they don't waste it.
+
+00:42:08.970 --> 00:42:10.540 align:middle line:84%
+Policymakers think,
+look, there's
+
+00:42:10.540 --> 00:42:14.183 align:middle line:84%
+a third option, which is
+cocaine or alcohol or whatever,
+
+00:42:14.183 --> 00:42:16.100 align:middle line:84%
+and we don't want them
+spending money on that.
+
+00:42:16.100 --> 00:42:20.020 align:middle line:84%
+So we are going to force them
+to make sure they have the food.
+
+00:42:20.020 --> 00:42:24.610 align:middle line:84%
+So that is why we have
+these kinds of what
+
+00:42:24.610 --> 00:42:26.060 align:middle line:90%
+we call in-kind benefits.
+
+00:42:26.060 --> 00:42:28.270 align:middle line:84%
+Indeed, as I'll teach
+you later in the semester
+
+00:42:28.270 --> 00:42:32.470 align:middle line:84%
+and as I spend a whole section
+of my course 1441 talking about,
+
+00:42:32.470 --> 00:42:36.910 align:middle line:84%
+the US government redistributes
+in goods vastly more
+
+00:42:36.910 --> 00:42:37.820 align:middle line:90%
+than in cash.
+
+00:42:37.820 --> 00:42:40.030 align:middle line:84%
+The amount of money we
+give poor people in goods
+
+00:42:40.030 --> 00:42:43.000 align:middle line:84%
+is something like 10
+times the amount of money
+
+00:42:43.000 --> 00:42:44.410 align:middle line:90%
+we give poor people in cash.
+
+00:42:44.410 --> 00:42:47.555 align:middle line:84%
+Between medical care,
+housing, and food,
+
+00:42:47.555 --> 00:42:49.180 align:middle line:84%
+those programs add
+up to about 10 times
+
+00:42:49.180 --> 00:42:52.780 align:middle line:84%
+of how much money we give people
+in cash, maybe 5 to 10 times,
+
+00:42:52.780 --> 00:42:55.280 align:middle line:84%
+OK, because of
+this exact problem,
+
+00:42:55.280 --> 00:42:58.210 align:middle line:84%
+because we think
+that we know better.
+
+00:42:58.210 --> 00:43:01.060 align:middle line:84%
+Government policymakers
+think that we
+
+00:43:01.060 --> 00:43:03.700 align:middle line:84%
+don't want to give people cash
+and worry what they spend it on.
+
+00:43:03.700 --> 00:43:09.210 align:middle line:84%
+So this raises the
+natural question of--
+
+00:43:09.210 --> 00:43:11.520 align:middle line:90%
+actually raises two questions.
+
+00:43:11.520 --> 00:43:18.240 align:middle line:84%
+One is the positive question
+of what effect does this have?
+
+00:43:18.240 --> 00:43:21.240 align:middle line:84%
+That is, how much
+more food do we
+
+00:43:21.240 --> 00:43:24.062 align:middle line:84%
+get people to eat by giving them
+debit cards rather than cash?
+
+00:43:24.062 --> 00:43:25.770 align:middle line:84%
+You don't know the
+answer from this graph
+
+00:43:25.770 --> 00:43:27.780 align:middle line:84%
+because maybe
+everyone's like, why?
+
+00:43:27.780 --> 00:43:29.230 align:middle line:90%
+Maybe no one's affected by this.
+
+00:43:29.230 --> 00:43:33.630 align:middle line:84%
+Maybe everyone-- so
+maybe the answer is zero.
+
+00:43:33.630 --> 00:43:36.820 align:middle line:84%
+The answer is-- and we've
+done this from experiments.
+
+00:43:36.820 --> 00:43:40.380 align:middle line:84%
+We basically convert-- we'll
+talk a lot about in this course
+
+00:43:40.380 --> 00:43:42.683 align:middle line:90%
+about experiments on economics.
+
+00:43:42.683 --> 00:43:44.100 align:middle line:84%
+And really a pioneer
+in that field
+
+00:43:44.100 --> 00:43:45.840 align:middle line:84%
+is our Nobel
+Prize-winning couple
+
+00:43:45.840 --> 00:43:49.020 align:middle line:84%
+of Esther Duflo and
+Abhijit Banerjee.
+
+00:43:49.020 --> 00:43:53.220 align:middle line:84%
+They've pioneered the use
+of wide-scale experiments
+
+00:43:53.220 --> 00:43:54.130 align:middle line:90%
+in economics.
+
+00:43:54.130 --> 00:43:56.250 align:middle line:84%
+One such experiment
+was run to actually
+
+00:43:56.250 --> 00:44:00.700 align:middle line:84%
+randomly give some people cash
+and some people food stamps.
+
+00:44:00.700 --> 00:44:02.880 align:middle line:84%
+And what they
+found was it does--
+
+00:44:02.880 --> 00:44:03.930 align:middle line:90%
+I'm sorry, SNAP.
+
+00:44:03.930 --> 00:44:06.340 align:middle line:84%
+Giving SNAP does increase
+consumption of food.
+
+00:44:06.340 --> 00:44:10.110 align:middle line:84%
+That is, there's enough X's
+out there that on average,
+
+00:44:10.110 --> 00:44:12.810 align:middle line:84%
+for every dollar you give in
+food stamps rather than cash,
+
+00:44:12.810 --> 00:44:13.790 align:middle line:90%
+you get about--
+
+00:44:13.790 --> 00:44:14.352 align:middle line:90%
+sorry, SNAP.
+
+00:44:14.352 --> 00:44:15.060 align:middle line:90%
+Sorry about that.
+
+00:44:15.060 --> 00:44:17.185 align:middle line:84%
+For every dollar you give
+in SNAP rather than cash,
+
+00:44:17.185 --> 00:44:21.840 align:middle line:84%
+you get about $0.15 more in
+food consumption, not $1.
+
+00:44:21.840 --> 00:44:24.920 align:middle line:84%
+There's some people
+like Y. But basically,
+
+00:44:24.920 --> 00:44:26.340 align:middle line:90%
+I have all the X and Y's.
+
+00:44:26.340 --> 00:44:28.530 align:middle line:84%
+By giving people
+SNAP instead of cash,
+
+00:44:28.530 --> 00:44:32.810 align:middle line:84%
+you do change their
+consumption behavior, OK?
+
+00:44:32.810 --> 00:44:37.440 align:middle line:84%
+So the positive question is, is
+SNAP having its intended effect?
+
+00:44:37.440 --> 00:44:39.560 align:middle line:90%
+The answer is yes.
+
+00:44:39.560 --> 00:44:42.860 align:middle line:84%
+The normative question
+is, should we do this?
+
+00:44:42.860 --> 00:44:49.760 align:middle line:84%
+Should we force people
+to take their good in--
+
+00:44:49.760 --> 00:44:52.230 align:middle line:84%
+take their goods in
+food rather than cash?
+
+00:44:52.230 --> 00:44:56.430 align:middle line:84%
+And here, once again, we come
+to the value of experiments.
+
+00:44:56.430 --> 00:44:59.535 align:middle line:84%
+It's a hard question
+to ask, but this
+
+00:44:59.535 --> 00:45:02.160 align:middle line:84%
+is where experimental economics,
+once again, is pioneered here.
+
+00:45:02.160 --> 00:45:04.410 align:middle line:84%
+And by their third Nobel
+Prize winner, Michael Kremer,
+
+00:45:04.410 --> 00:45:05.490 align:middle line:90%
+who's now in Chicago.
+
+00:45:05.490 --> 00:45:10.990 align:middle line:84%
+Duflo, Banerjee, and Kremer
+set up something called J-PAL,
+
+00:45:10.990 --> 00:45:13.040 align:middle line:90%
+the Jameel Poverty Action Lab.
+
+00:45:13.040 --> 00:45:15.310 align:middle line:84%
+It's in the Department
+of Economics here at MIT.
+
+00:45:15.310 --> 00:45:17.620 align:middle line:84%
+It is now the
+preeminent organization
+
+00:45:17.620 --> 00:45:20.685 align:middle line:84%
+in the world for
+using experiments,
+
+00:45:20.685 --> 00:45:24.248 align:middle line:84%
+like real scientists
+do, to actually answer
+
+00:45:24.248 --> 00:45:25.790 align:middle line:84%
+economic questions,
+to basically say,
+
+00:45:25.790 --> 00:45:27.915 align:middle line:84%
+if there's an interesting
+economic question we want
+
+00:45:27.915 --> 00:45:31.660 align:middle line:84%
+to answer, let's answer it by
+randomly running an experiment.
+
+00:45:31.660 --> 00:45:35.170 align:middle line:84%
+So for example, J-PAL has
+now run dozens of experiments
+
+00:45:35.170 --> 00:45:36.820 align:middle line:84%
+with the experiment
+with giving people
+
+00:45:36.820 --> 00:45:39.440 align:middle line:90%
+in developing countries cash.
+
+00:45:39.440 --> 00:45:41.968 align:middle line:84%
+They mostly focus on
+developing world, OK?
+
+00:45:41.968 --> 00:45:43.510 align:middle line:84%
+Giving people in
+developing countries
+
+00:45:43.510 --> 00:45:47.260 align:middle line:90%
+cash versus giving them goods.
+
+00:45:47.260 --> 00:45:53.050 align:middle line:84%
+And the answer seems to be that
+basically we should give people
+
+00:45:53.050 --> 00:45:57.580 align:middle line:84%
+cash, that basically give
+people cash, very little of it
+
+00:45:57.580 --> 00:45:59.800 align:middle line:90%
+gets spent on bad things.
+
+00:45:59.800 --> 00:46:03.370 align:middle line:84%
+Almost all of it gets spent on
+education for children or food
+
+00:46:03.370 --> 00:46:05.340 align:middle line:90%
+or shelter.
+
+00:46:05.340 --> 00:46:09.540 align:middle line:84%
+But moreover, giving
+very poor people cash
+
+00:46:09.540 --> 00:46:12.960 align:middle line:84%
+allows them to make
+investments to escape poverty.
+
+00:46:12.960 --> 00:46:16.290 align:middle line:84%
+So what they did is they took
+a group of poor women in Uganda
+
+00:46:16.290 --> 00:46:18.640 align:middle line:90%
+and gave them $150.
+
+00:46:18.640 --> 00:46:20.620 align:middle line:84%
+You might think,
+wow, big deal, $150.
+
+00:46:20.620 --> 00:46:24.250 align:middle line:84%
+That is 50% to 100% of the
+annual income in Uganda.
+
+00:46:24.250 --> 00:46:27.750 align:middle line:90%
+Let's be clear, OK?
+
+00:46:27.750 --> 00:46:31.470 align:middle line:84%
+About half the world lives
+on less than $2 a day.
+
+00:46:31.470 --> 00:46:33.730 align:middle line:90%
+So $150 is big money in Uganda.
+
+00:46:33.730 --> 00:46:35.470 align:middle line:90%
+What they found was--
+
+00:46:35.470 --> 00:46:37.470 align:middle line:84%
+and they gave some women
+that, and they randomly
+
+00:46:37.470 --> 00:46:40.450 align:middle line:84%
+gave other women did
+not give them the money.
+
+00:46:40.450 --> 00:46:43.060 align:middle line:84%
+What they found is
+18 months later,
+
+00:46:43.060 --> 00:46:45.940 align:middle line:84%
+the women who had gotten the
+cash had raised their earning,
+
+00:46:45.940 --> 00:46:47.730 align:middle line:90%
+had doubled their earnings.
+
+00:46:47.730 --> 00:46:48.330 align:middle line:90%
+Why?
+
+00:46:48.330 --> 00:46:49.872 align:middle line:84%
+Because they used
+that cash to set up
+
+00:46:49.872 --> 00:46:52.410 align:middle line:84%
+little shops, to buy a
+cow, to invest in how
+
+00:46:52.410 --> 00:46:53.910 align:middle line:90%
+they could make more money.
+
+00:46:53.910 --> 00:46:56.940 align:middle line:84%
+So not only do they
+spend very little of it
+
+00:46:56.940 --> 00:46:58.450 align:middle line:84%
+on things you
+might consider bad,
+
+00:46:58.450 --> 00:47:00.408 align:middle line:84%
+they used it in a productive
+way we didn't even
+
+00:47:00.408 --> 00:47:03.640 align:middle line:84%
+foresee to invest in their own
+futures and get better off.
+
+00:47:03.640 --> 00:47:05.402 align:middle line:90%
+There's a recent experiment in--
+
+00:47:05.402 --> 00:47:06.860 align:middle line:84%
+gosh, I don't
+remember what it was.
+
+00:47:06.860 --> 00:47:09.320 align:middle line:84%
+You might have read of where
+they gave homeless people
+
+00:47:09.320 --> 00:47:11.910 align:middle line:84%
+in the US $7,500, a small
+sample of homeless people,
+
+00:47:11.910 --> 00:47:12.950 align:middle line:90%
+like 60 homeless people.
+
+00:47:12.950 --> 00:47:15.200 align:middle line:84%
+And they found that, once
+again, they spent most of it
+
+00:47:15.200 --> 00:47:16.980 align:middle line:84%
+on getting their
+lives back together,
+
+00:47:16.980 --> 00:47:18.740 align:middle line:90%
+not on dangerous goods.
+
+00:47:18.740 --> 00:47:21.507 align:middle line:84%
+It's not to say that we
+shouldn't worry about people
+
+00:47:21.507 --> 00:47:22.590 align:middle line:90%
+consuming dangerous goods.
+
+00:47:22.590 --> 00:47:24.710 align:middle line:84%
+We'll talk a lot
+about this semester.
+
+00:47:24.710 --> 00:47:27.170 align:middle line:84%
+It is to say that
+when we want to make
+
+00:47:27.170 --> 00:47:30.660 align:middle line:84%
+a decision in economic policy,
+we look to the evidence.
+
+00:47:30.660 --> 00:47:33.830 align:middle line:84%
+And the evidence is, A, the
+positive evidence is, A,
+
+00:47:33.830 --> 00:47:37.260 align:middle line:84%
+giving SNAP cards rather than
+cash changes people's behavior.
+
+00:47:37.260 --> 00:47:40.850 align:middle line:84%
+And B, they seem to be better
+off if we give them cash.
+
+00:47:40.850 --> 00:47:43.280 align:middle line:84%
+And that's how we use
+the tools of economics
+
+00:47:43.280 --> 00:47:45.930 align:middle line:84%
+to make informed
+policy decisions, OK?
+
+00:47:45.930 --> 00:47:46.920 align:middle line:90%
+Let's stop there.
+
+00:47:46.920 --> 00:47:50.177 align:middle line:84%
+We'll come back next
+time and talk about more
+
+00:47:50.177 --> 00:47:51.510 align:middle line:90%
+about putting this all together.
+
+00:47:51.510 --> 00:47:54.150 align:middle line:84%
+First problem set is
+handed out Friday.
+
+00:47:54.150 --> 00:47:57.140 align:middle line:84%
+It is due in two weeks because
+we have no section next Friday,
+
+00:47:57.140 --> 00:48:00.700 align:middle line:84%
+at 5:00 PM in two
+weeks on September 30.
+
+00:48:00.700 --> 00:48:04.000 align:middle line:90%

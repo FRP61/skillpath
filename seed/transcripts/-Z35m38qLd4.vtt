@@ -1,0 +1,3795 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.400 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.400 --> 00:00:03.820 align:middle line:90%
+[RUSTLING]
+
+00:00:03.820 --> 00:00:04.320 align:middle line:90%
+
+
+00:00:04.320 --> 00:00:05.760 align:middle line:90%
+[CLICKING]
+
+00:00:05.760 --> 00:00:10.400 align:middle line:90%
+
+
+00:00:10.400 --> 00:00:12.780 align:middle line:84%
+PROFESSOR: All right,
+let's get started.
+
+00:00:12.780 --> 00:00:18.080 align:middle line:84%
+Today, we are going to start
+a new part of the course
+
+00:00:18.080 --> 00:00:20.780 align:middle line:84%
+and introduce really
+a new concept that
+
+00:00:20.780 --> 00:00:24.373 align:middle line:84%
+will guide a lot of what we'll
+do for the rest of the semester.
+
+00:00:24.373 --> 00:00:25.790 align:middle line:84%
+So what we're going
+to do is we're
+
+00:00:25.790 --> 00:00:28.467 align:middle line:84%
+going to return to our
+supply and demand framework.
+
+00:00:28.467 --> 00:00:30.050 align:middle line:84%
+But within that
+framework, we're going
+
+00:00:30.050 --> 00:00:32.420 align:middle line:84%
+to use it to turn to
+talk for the first time
+
+00:00:32.420 --> 00:00:34.170 align:middle line:90%
+about normative economics.
+
+00:00:34.170 --> 00:00:36.870 align:middle line:84%
+Remember, positive economics
+is the way things are.
+
+00:00:36.870 --> 00:00:39.330 align:middle line:84%
+Normative economics is
+the way things should be.
+
+00:00:39.330 --> 00:00:42.000 align:middle line:84%
+We haven't given you any tools
+of normative economics yet.
+
+00:00:42.000 --> 00:00:43.430 align:middle line:90%
+We will today.
+
+00:00:43.430 --> 00:00:48.510 align:middle line:84%
+So let's start with the standard
+supply and demand equilibrium.
+
+00:00:48.510 --> 00:00:54.870 align:middle line:84%
+And what happens when you shock,
+shocks to demand and supply.
+
+00:00:54.870 --> 00:00:58.318 align:middle line:84%
+We now know where the demand
+supply curves come from.
+
+00:00:58.318 --> 00:01:00.610 align:middle line:84%
+We developed the demand curve
+from for consumer theory.
+
+00:01:00.610 --> 00:01:02.230 align:middle line:84%
+The supply curve
+for producer theory.
+
+00:01:02.230 --> 00:01:05.610 align:middle line:84%
+You should be able to, at
+your leisure, if I give you
+
+00:01:05.610 --> 00:01:07.930 align:middle line:84%
+the primitives, like the
+utility function and prices,
+
+00:01:07.930 --> 00:01:10.138 align:middle line:84%
+or the production function
+and prices, and the nature
+
+00:01:10.138 --> 00:01:13.140 align:middle line:84%
+of the market, you should be
+able to derive demand and supply
+
+00:01:13.140 --> 00:01:14.100 align:middle line:90%
+curves.
+
+00:01:14.100 --> 00:01:17.700 align:middle line:84%
+So let's start with a
+standard market, which
+
+00:01:17.700 --> 00:01:19.300 align:middle line:90%
+is the market for gas.
+
+00:01:19.300 --> 00:01:22.865 align:middle line:84%
+So Figure 9-1 has the
+general market for gas.
+
+00:01:22.865 --> 00:01:24.240 align:middle line:84%
+On the x-axis,
+you have quantity,
+
+00:01:24.240 --> 00:01:25.810 align:middle line:90%
+which is gallons of gas.
+
+00:01:25.810 --> 00:01:29.170 align:middle line:84%
+In the y-axis, you have price,
+which is dollars per gallon.
+
+00:01:29.170 --> 00:01:32.400 align:middle line:84%
+You've got a demand
+curve, which measures
+
+00:01:32.400 --> 00:01:36.370 align:middle line:84%
+the willingness of consumers
+to pay for the good.
+
+00:01:36.370 --> 00:01:38.620 align:middle line:84%
+So it's the marginal
+willingness to pay.
+
+00:01:38.620 --> 00:01:41.160 align:middle line:84%
+Each point on that
+demand curve represents
+
+00:01:41.160 --> 00:01:44.280 align:middle line:84%
+the amount consumers are willing
+to pay for that next unit.
+
+00:01:44.280 --> 00:01:47.400 align:middle line:84%
+You have a supply curve,
+which is the producer's
+
+00:01:47.400 --> 00:01:49.870 align:middle line:90%
+marginal willingness to supply.
+
+00:01:49.870 --> 00:01:52.260 align:middle line:84%
+Each point on that
+curve represents
+
+00:01:52.260 --> 00:01:55.470 align:middle line:84%
+the producer's willingness
+to supply that next unit.
+
+00:01:55.470 --> 00:01:56.310 align:middle line:90%
+OK?
+
+00:01:56.310 --> 00:01:58.500 align:middle line:90%
+Demand curves slope up--
+
+00:01:58.500 --> 00:01:59.020 align:middle line:90%
+I'm sorry.
+
+00:01:59.020 --> 00:02:02.660 align:middle line:84%
+Demand curves slope down
+because as the price goes up,
+
+00:02:02.660 --> 00:02:05.090 align:middle line:84%
+you're less willing
+to buy the next unit.
+
+00:02:05.090 --> 00:02:08.750 align:middle line:84%
+Supply curves slope up
+because as the price goes up,
+
+00:02:08.750 --> 00:02:11.560 align:middle line:84%
+firms are more willing
+to supply the next unit.
+
+00:02:11.560 --> 00:02:16.100 align:middle line:84%
+And equilibrium is the point
+where supply equals demand.
+
+00:02:16.100 --> 00:02:17.780 align:middle line:90%
+We're both consumers.
+
+00:02:17.780 --> 00:02:19.360 align:middle line:90%
+And producers are happy.
+
+00:02:19.360 --> 00:02:23.140 align:middle line:84%
+At the point, P1,
+Q1, consumers are
+
+00:02:23.140 --> 00:02:27.580 align:middle line:84%
+willing to buy Q1
+gallons of the price P1.
+
+00:02:27.580 --> 00:02:29.620 align:middle line:90%
+That's on the demand curve.
+
+00:02:29.620 --> 00:02:34.210 align:middle line:84%
+Producers are willing to supply
+Q1 gallons at a price P1.
+
+00:02:34.210 --> 00:02:35.630 align:middle line:90%
+That's on the supply curve.
+
+00:02:35.630 --> 00:02:40.120 align:middle line:84%
+Therefore, you're in
+equilibrium at point little e1.
+
+00:02:40.120 --> 00:02:40.884 align:middle line:90%
+OK?
+
+00:02:40.884 --> 00:02:42.648 align:middle line:90%
+That's our basic framework.
+
+00:02:42.648 --> 00:02:44.690 align:middle line:84%
+That's literally going
+back to the first lecture.
+
+00:02:44.690 --> 00:02:47.060 align:middle line:84%
+We did this graph for
+roses rather than gasoline.
+
+00:02:47.060 --> 00:02:49.500 align:middle line:84%
+I've now told you where
+those curves come from.
+
+00:02:49.500 --> 00:02:52.000 align:middle line:84%
+In the first lecture, we just
+talked about the demand supply
+
+00:02:52.000 --> 00:02:52.700 align:middle line:90%
+framework.
+
+00:02:52.700 --> 00:02:54.880 align:middle line:84%
+I've now built up the
+primitives to tell you
+
+00:02:54.880 --> 00:02:58.180 align:middle line:90%
+where those curves come from.
+
+00:02:58.180 --> 00:03:00.970 align:middle line:84%
+Now, what I want to
+ask next is, what
+
+00:03:00.970 --> 00:03:05.600 align:middle line:84%
+happens if there's shocks in
+the demand and supply framework?
+
+00:03:05.600 --> 00:03:07.430 align:middle line:84%
+How does that affect
+the equilibrium?
+
+00:03:07.430 --> 00:03:10.150 align:middle line:84%
+How does it affect
+prices and quantities?
+
+00:03:10.150 --> 00:03:15.110 align:middle line:84%
+So for example, suppose
+that tastes change.
+
+00:03:15.110 --> 00:03:18.370 align:middle line:84%
+Remember, what determines the
+demand curve is utility function
+
+00:03:18.370 --> 00:03:19.632 align:middle line:90%
+and your budget constraint.
+
+00:03:19.632 --> 00:03:21.340 align:middle line:84%
+Your utility function
+is a representation
+
+00:03:21.340 --> 00:03:22.930 align:middle line:90%
+of your preferences.
+
+00:03:22.930 --> 00:03:26.570 align:middle line:84%
+Suppose your
+preferences change, OK?
+
+00:03:26.570 --> 00:03:30.730 align:middle line:84%
+Suppose, for example,
+that people suddenly start
+
+00:03:30.730 --> 00:03:33.070 align:middle line:90%
+to want to drive big cars.
+
+00:03:33.070 --> 00:03:35.150 align:middle line:84%
+So you say, look, I
+like having a big car.
+
+00:03:35.150 --> 00:03:36.560 align:middle line:90%
+I feel safer on the road.
+
+00:03:36.560 --> 00:03:38.060 align:middle line:90%
+It's better in bad weather.
+
+00:03:38.060 --> 00:03:40.150 align:middle line:84%
+I want to start driving
+SUVs, and minivans,
+
+00:03:40.150 --> 00:03:42.940 align:middle line:90%
+and other big cars.
+
+00:03:42.940 --> 00:03:44.570 align:middle line:84%
+We'll call that a
+preference shift.
+
+00:03:44.570 --> 00:03:46.400 align:middle line:84%
+So the utility
+function has changed.
+
+00:03:46.400 --> 00:03:49.150 align:middle line:84%
+People now have more
+preferences for big cars.
+
+00:03:49.150 --> 00:03:51.800 align:middle line:84%
+Well, what does that do
+to the market for gas?
+
+00:03:51.800 --> 00:03:58.760 align:middle line:84%
+Well, big cars are a
+complement to gasoline
+
+00:03:58.760 --> 00:04:01.460 align:middle line:90%
+because big cars use more gas.
+
+00:04:01.460 --> 00:04:06.050 align:middle line:84%
+So if you want a big car,
+you're going to use more gas.
+
+00:04:06.050 --> 00:04:08.750 align:middle line:84%
+What that means is
+that you're going
+
+00:04:08.750 --> 00:04:13.560 align:middle line:84%
+to see a shift outwards in
+the demand curve for gas.
+
+00:04:13.560 --> 00:04:14.730 align:middle line:90%
+People want big cars.
+
+00:04:14.730 --> 00:04:16.110 align:middle line:90%
+Big cars use more gas.
+
+00:04:16.110 --> 00:04:20.930 align:middle line:84%
+The demand curve shifts
+outwards from D1 to D2.
+
+00:04:20.930 --> 00:04:24.530 align:middle line:84%
+At any given price
+of gas, consumers
+
+00:04:24.530 --> 00:04:27.410 align:middle line:84%
+want more because their
+tastes are for a bigger
+
+00:04:27.410 --> 00:04:29.300 align:middle line:90%
+car that uses more gas.
+
+00:04:29.300 --> 00:04:34.580 align:middle line:84%
+So if we imagine for a minute
+the price being unchanged.
+
+00:04:34.580 --> 00:04:36.930 align:middle line:90%
+Imagine the price stayed at P1.
+
+00:04:36.930 --> 00:04:37.980 align:middle line:90%
+What would happen?
+
+00:04:37.980 --> 00:04:43.130 align:middle line:84%
+Well, if P1 suppliers are
+still willing to supply Q1,
+
+00:04:43.130 --> 00:04:47.780 align:middle line:90%
+but consumers now want Q1 Prime.
+
+00:04:47.780 --> 00:04:51.140 align:middle line:84%
+Since they want to drive big
+cars, if the price of gas
+
+00:04:51.140 --> 00:04:53.010 align:middle line:90%
+is the same, they want more gas.
+
+00:04:53.010 --> 00:04:56.090 align:middle line:84%
+The problem is producers
+won't produce it.
+
+00:04:56.090 --> 00:04:59.080 align:middle line:84%
+So we have what we
+call excess demand.
+
+00:04:59.080 --> 00:05:03.720 align:middle line:84%
+The difference between Q1
+Prime and Q1 is excess demand.
+
+00:05:03.720 --> 00:05:11.700 align:middle line:84%
+Consumers want more gas than
+producers are willing to supply.
+
+00:05:11.700 --> 00:05:13.180 align:middle line:90%
+So what happens?
+
+00:05:13.180 --> 00:05:15.250 align:middle line:90%
+Well, the market equilibrates.
+
+00:05:15.250 --> 00:05:19.680 align:middle line:84%
+What happens is you slide
+up the supply curve,
+
+00:05:19.680 --> 00:05:23.670 align:middle line:90%
+from point E1 to point E2.
+
+00:05:23.670 --> 00:05:26.640 align:middle line:84%
+Suppliers seeing
+the excess demand
+
+00:05:26.640 --> 00:05:29.350 align:middle line:90%
+say, hey, I can raise prices.
+
+00:05:29.350 --> 00:05:31.240 align:middle line:84%
+Consumers suddenly
+want more gas.
+
+00:05:31.240 --> 00:05:32.730 align:middle line:90%
+I can raise prices.
+
+00:05:32.730 --> 00:05:37.380 align:middle line:84%
+Consumers, as prices rise,
+want a little less gas
+
+00:05:37.380 --> 00:05:40.410 align:middle line:84%
+because the demand curve is,
+after all, downward sloping.
+
+00:05:40.410 --> 00:05:45.570 align:middle line:84%
+And that continues until
+you reach point little e2.
+
+00:05:45.570 --> 00:05:49.560 align:middle line:84%
+At point little e2, you
+are back in equilibrium,
+
+00:05:49.560 --> 00:05:53.700 align:middle line:84%
+because at point little
+e2, given the new tastes,
+
+00:05:53.700 --> 00:05:58.860 align:middle line:84%
+consumers are happy with Q2
+gallons of gas at a price P2.
+
+00:05:58.860 --> 00:06:01.310 align:middle line:84%
+They're willing to pay more
+to get more gas because they
+
+00:06:01.310 --> 00:06:03.740 align:middle line:90%
+want more gas-guzzling cars.
+
+00:06:03.740 --> 00:06:05.592 align:middle line:84%
+Producers are still
+in their supply curve.
+
+00:06:05.592 --> 00:06:06.300 align:middle line:90%
+So they're happy.
+
+00:06:06.300 --> 00:06:08.600 align:middle line:84%
+As long as they're in a
+supply curve, they're happy.
+
+00:06:08.600 --> 00:06:11.480 align:middle line:84%
+So basically, what
+happens is when
+
+00:06:11.480 --> 00:06:15.990 align:middle line:84%
+the shift in demand, and
+a shift outward in demand,
+
+00:06:15.990 --> 00:06:19.190 align:middle line:84%
+you instantaneously
+create excess demand.
+
+00:06:19.190 --> 00:06:23.570 align:middle line:84%
+Suppliers respond to that
+by raising the price.
+
+00:06:23.570 --> 00:06:25.940 align:middle line:84%
+And you eventually shift
+to a new equilibrium
+
+00:06:25.940 --> 00:06:29.480 align:middle line:84%
+where once again, both
+parties are happy.
+
+00:06:29.480 --> 00:06:30.150 align:middle line:90%
+OK?
+
+00:06:30.150 --> 00:06:32.750 align:middle line:84%
+You can't keep the price
+constant because given
+
+00:06:32.750 --> 00:06:36.530 align:middle line:84%
+new consumer tastes, that would
+lead to excess demand for gas.
+
+00:06:36.530 --> 00:06:37.940 align:middle line:90%
+OK?
+
+00:06:37.940 --> 00:06:41.240 align:middle line:90%
+Questions about that?
+
+00:06:41.240 --> 00:06:41.900 align:middle line:90%
+OK.
+
+00:06:41.900 --> 00:06:43.700 align:middle line:90%
+Let's do the flip side.
+
+00:06:43.700 --> 00:06:47.310 align:middle line:84%
+Let's say that the
+supply curve shifts.
+
+00:06:47.310 --> 00:06:49.865 align:middle line:84%
+Imagine there's suddenly
+a war in the Middle East.
+
+00:06:49.865 --> 00:06:52.500 align:middle line:90%
+
+
+00:06:52.500 --> 00:06:56.010 align:middle line:84%
+And suddenly gas gets
+much harder to get.
+
+00:06:56.010 --> 00:06:57.920 align:middle line:84%
+The marginal cost
+of producing gas
+
+00:06:57.920 --> 00:07:00.950 align:middle line:84%
+goes up, for example, because
+it's more expensive to ship it
+
+00:07:00.950 --> 00:07:02.785 align:middle line:90%
+from the Middle East to the US.
+
+00:07:02.785 --> 00:07:04.160 align:middle line:84%
+Or because, for
+example, we can't
+
+00:07:04.160 --> 00:07:05.810 align:middle line:84%
+buy from Middle
+East sources anymore
+
+00:07:05.810 --> 00:07:08.930 align:middle line:84%
+and we have to buy from
+less efficient, higher
+
+00:07:08.930 --> 00:07:14.090 align:middle line:84%
+minimum average cost
+sources, like the US.
+
+00:07:14.090 --> 00:07:18.080 align:middle line:84%
+So because of that, the
+marginal cost of producing gas
+
+00:07:18.080 --> 00:07:19.730 align:middle line:90%
+has gone up.
+
+00:07:19.730 --> 00:07:22.940 align:middle line:84%
+The supply curve is the
+marginal cost curve,
+
+00:07:22.940 --> 00:07:25.260 align:middle line:90%
+above the shutdown point.
+
+00:07:25.260 --> 00:07:29.660 align:middle line:84%
+So that means there is a shift
+upward and inward of the supply
+
+00:07:29.660 --> 00:07:30.830 align:middle line:90%
+curve.
+
+00:07:30.830 --> 00:07:33.560 align:middle line:84%
+In other words,
+producers are saying,
+
+00:07:33.560 --> 00:07:37.010 align:middle line:84%
+given the higher
+marginal cost, I
+
+00:07:37.010 --> 00:07:41.150 align:middle line:84%
+need to get a higher
+price to produce
+
+00:07:41.150 --> 00:07:44.450 align:middle line:90%
+any given quantity of gas.
+
+00:07:44.450 --> 00:07:49.310 align:middle line:84%
+So producers are saying, look,
+if the price stays at P1,
+
+00:07:49.310 --> 00:07:52.977 align:middle line:84%
+I'm only going to
+produce Q1 Prime,
+
+00:07:52.977 --> 00:07:54.060 align:middle line:90%
+I'm going to produce less.
+
+00:07:54.060 --> 00:07:56.370 align:middle line:84%
+If the price stays at P1, I'm
+not going to produce as much gas
+
+00:07:56.370 --> 00:07:58.270 align:middle line:84%
+because it's more
+costly to produce gas.
+
+00:07:58.270 --> 00:07:59.980 align:middle line:84%
+So I'm going to be
+further down my curve.
+
+00:07:59.980 --> 00:08:04.800 align:middle line:84%
+Well, at that point,
+consumers still want Q1.
+
+00:08:04.800 --> 00:08:07.750 align:middle line:84%
+Producers only want
+to produce Q1 Prime.
+
+00:08:07.750 --> 00:08:09.630 align:middle line:90%
+So what do we have again?
+
+00:08:09.630 --> 00:08:11.910 align:middle line:90%
+Excess demand.
+
+00:08:11.910 --> 00:08:14.400 align:middle line:84%
+Excess demand this
+time not coming
+
+00:08:14.400 --> 00:08:17.130 align:middle line:84%
+from a change in preferences,
+but from a change
+
+00:08:17.130 --> 00:08:19.920 align:middle line:84%
+in the underlying
+cost of production.
+
+00:08:19.920 --> 00:08:22.620 align:middle line:84%
+So what happens is excess
+demand, in this case,
+
+00:08:22.620 --> 00:08:25.770 align:middle line:90%
+you slide up the demand curve.
+
+00:08:25.770 --> 00:08:29.850 align:middle line:84%
+Consumers, knowing that
+they have extra demand,
+
+00:08:29.850 --> 00:08:32.610 align:middle line:84%
+say, look, we're willing
+to pay higher prices.
+
+00:08:32.610 --> 00:08:34.870 align:middle line:84%
+Producers say, well, if
+you pay higher prices,
+
+00:08:34.870 --> 00:08:36.480 align:middle line:90%
+we're willing to produce more.
+
+00:08:36.480 --> 00:08:40.230 align:middle line:84%
+And you end up at the new
+equilibrium, little e2.
+
+00:08:40.230 --> 00:08:44.970 align:middle line:84%
+At little e2, once again,
+both parties are happy.
+
+00:08:44.970 --> 00:08:49.620 align:middle line:84%
+Consumers are happy because
+they are still getting there
+
+00:08:49.620 --> 00:08:52.260 align:middle line:90%
+on the demand curve.
+
+00:08:52.260 --> 00:08:56.602 align:middle line:84%
+Their marginal willingness
+to pay for Q2 gallons is P2.
+
+00:08:56.602 --> 00:08:58.060 align:middle line:84%
+Producers are happy
+because they're
+
+00:08:58.060 --> 00:09:01.390 align:middle line:84%
+happy to produce
+Q2 gallons at P2.
+
+00:09:01.390 --> 00:09:03.140 align:middle line:84%
+Now you might say to
+yourself, well, gee,
+
+00:09:03.140 --> 00:09:05.890 align:middle line:90%
+how can consumers be happy?
+
+00:09:05.890 --> 00:09:07.550 align:middle line:90%
+Life has changed.
+
+00:09:07.550 --> 00:09:10.000 align:middle line:84%
+Well, I'm not comparing
+their happiness
+
+00:09:10.000 --> 00:09:11.390 align:middle line:90%
+across the two equilibriums.
+
+00:09:11.390 --> 00:09:12.902 align:middle line:84%
+I'm just saying
+their equilibrium.
+
+00:09:12.902 --> 00:09:14.860 align:middle line:84%
+We're going to come--
+that's exactly what we're
+
+00:09:14.860 --> 00:09:17.443 align:middle line:84%
+going to talk about in a little
+while, which is, what has this
+
+00:09:17.443 --> 00:09:19.477 align:middle line:84%
+done to the well-being
+of consumers?
+
+00:09:19.477 --> 00:09:21.310 align:middle line:84%
+What I'm talking about
+now, I shouldn't even
+
+00:09:21.310 --> 00:09:22.102 align:middle line:90%
+use the word happy.
+
+00:09:22.102 --> 00:09:23.510 align:middle line:90%
+I should say in equilibrium.
+
+00:09:23.510 --> 00:09:27.147 align:middle line:84%
+Consumers are willing to pay
+that price to get that quantity.
+
+00:09:27.147 --> 00:09:28.730 align:middle line:84%
+But you should
+immediately think, gee,
+
+00:09:28.730 --> 00:09:31.150 align:middle line:84%
+consumers look like they're
+kind of worse off here.
+
+00:09:31.150 --> 00:09:32.960 align:middle line:84%
+And we're going to
+come back to that.
+
+00:09:32.960 --> 00:09:37.464 align:middle line:84%
+That's what we'll be
+focusing on in this lecture.
+
+00:09:37.464 --> 00:09:39.980 align:middle line:84%
+Now what's an important
+thing to note,
+
+00:09:39.980 --> 00:09:43.090 align:middle line:84%
+if you look at
+Figure 9-2 and 9-3?
+
+00:09:43.090 --> 00:09:48.040 align:middle line:84%
+In both cases,
+the price went up.
+
+00:09:48.040 --> 00:09:51.380 align:middle line:84%
+Yet in one case,
+quantity went up.
+
+00:09:51.380 --> 00:09:54.370 align:middle line:84%
+And in one case,
+quantity went down.
+
+00:09:54.370 --> 00:09:57.520 align:middle line:84%
+The bottom line is, you can't
+tell from a price increase
+
+00:09:57.520 --> 00:10:02.470 align:middle line:84%
+alone if there's been a supply
+shift or a demand shift.
+
+00:10:02.470 --> 00:10:05.090 align:middle line:84%
+This is a lot of what
+drives empirical economics.
+
+00:10:05.090 --> 00:10:08.295 align:middle line:84%
+You can't just observe the one
+feature in the market and say,
+
+00:10:08.295 --> 00:10:10.670 align:middle line:84%
+I'll tell you what's going to
+happen to the two outcomes.
+
+00:10:10.670 --> 00:10:13.090 align:middle line:84%
+No, you have to observe
+both price and quantity
+
+00:10:13.090 --> 00:10:17.150 align:middle line:84%
+to tell me if there was
+supply shift or demand shift.
+
+00:10:17.150 --> 00:10:17.650 align:middle line:90%
+OK?
+
+00:10:17.650 --> 00:10:20.375 align:middle line:90%
+
+
+00:10:20.375 --> 00:10:24.470 align:middle line:84%
+Now let's ask, why do
+these curves shift?
+
+00:10:24.470 --> 00:10:26.830 align:middle line:84%
+Why, in general,
+we'll give you lots
+
+00:10:26.830 --> 00:10:29.350 align:middle line:84%
+of fun examples on
+tests and problem sets,
+
+00:10:29.350 --> 00:10:32.470 align:middle line:84%
+of shifting demand
+and supply curves.
+
+00:10:32.470 --> 00:10:33.890 align:middle line:90%
+Why do curves shift?
+
+00:10:33.890 --> 00:10:36.580 align:middle line:84%
+Well, why do demand
+curves shift?
+
+00:10:36.580 --> 00:10:39.550 align:middle line:84%
+They shift fundamentally
+for four reasons.
+
+00:10:39.550 --> 00:10:42.830 align:middle line:90%
+First, your income changes.
+
+00:10:42.830 --> 00:10:46.570 align:middle line:84%
+If people's income change,
+it shifts their demand curve.
+
+00:10:46.570 --> 00:10:48.370 align:middle line:90%
+OK?
+
+00:10:48.370 --> 00:10:52.220 align:middle line:84%
+The second could be
+the change in the price
+
+00:10:52.220 --> 00:10:53.480 align:middle line:90%
+of a complement good.
+
+00:10:53.480 --> 00:10:56.616 align:middle line:84%
+Change in the price
+of a complement.
+
+00:10:56.616 --> 00:11:00.740 align:middle line:90%
+
+
+00:11:00.740 --> 00:11:01.580 align:middle line:90%
+OK?
+
+00:11:01.580 --> 00:11:03.890 align:middle line:84%
+Change in the price
+of a complement.
+
+00:11:03.890 --> 00:11:07.260 align:middle line:84%
+There could also be a change
+in the price of a substitute.
+
+00:11:07.260 --> 00:11:08.960 align:middle line:84%
+I did a complement
+example, but you
+
+00:11:08.960 --> 00:11:11.990 align:middle line:84%
+should be able to see what, for
+example, would happen if people
+
+00:11:11.990 --> 00:11:13.825 align:middle line:84%
+suddenly wanted
+smaller cars and why
+
+00:11:13.825 --> 00:11:15.200 align:middle line:84%
+that would lead
+to a demand curve
+
+00:11:15.200 --> 00:11:17.360 align:middle line:90%
+to shift in the other direction.
+
+00:11:17.360 --> 00:11:20.720 align:middle line:84%
+And then finally, as we covered
+in our example, a change
+
+00:11:20.720 --> 00:11:21.576 align:middle line:90%
+in preferences.
+
+00:11:21.576 --> 00:11:25.430 align:middle line:90%
+
+
+00:11:25.430 --> 00:11:29.900 align:middle line:84%
+So those are the reasons
+why demand curves can shift.
+
+00:11:29.900 --> 00:11:31.780 align:middle line:90%
+Why does supply curve shift?
+
+00:11:31.780 --> 00:11:36.080 align:middle line:90%
+
+
+00:11:36.080 --> 00:11:37.470 align:middle line:90%
+Why does supply curve shift?
+
+00:11:37.470 --> 00:11:39.240 align:middle line:84%
+For really just for
+two simple reasons.
+
+00:11:39.240 --> 00:11:41.693 align:middle line:90%
+One is a change in input prices.
+
+00:11:41.693 --> 00:11:45.950 align:middle line:90%
+
+
+00:11:45.950 --> 00:11:48.856 align:middle line:84%
+And two is a change
+in technology.
+
+00:11:48.856 --> 00:11:52.140 align:middle line:90%
+
+
+00:11:52.140 --> 00:11:56.220 align:middle line:84%
+So these sorts of
+outside influences
+
+00:11:56.220 --> 00:11:58.980 align:middle line:84%
+can shift the demand
+supply curves.
+
+00:11:58.980 --> 00:12:02.020 align:middle line:84%
+In the video that
+accompanies this lecture,
+
+00:12:02.020 --> 00:12:04.560 align:middle line:84%
+I do a fun example,
+which is what
+
+00:12:04.560 --> 00:12:12.240 align:middle line:84%
+happened when Kim Kardashian,
+who has more Instagram
+
+00:12:12.240 --> 00:12:14.230 align:middle line:84%
+followers than there
+are people in France
+
+00:12:14.230 --> 00:12:17.790 align:middle line:84%
+plus England at
+this point, decided
+
+00:12:17.790 --> 00:12:20.850 align:middle line:84%
+to post that you
+could lose weight
+
+00:12:20.850 --> 00:12:22.930 align:middle line:90%
+by exercising in a corset.
+
+00:12:22.930 --> 00:12:24.750 align:middle line:84%
+A corset is a
+medieval thing women
+
+00:12:24.750 --> 00:12:27.510 align:middle line:84%
+used to wear to
+tighten their waists.
+
+00:12:27.510 --> 00:12:29.260 align:middle line:84%
+Fortunately, a couple
+hundred years ago,
+
+00:12:29.260 --> 00:12:31.360 align:middle line:84%
+women stopped having
+to wear those things.
+
+00:12:31.360 --> 00:12:33.372 align:middle line:84%
+But Kim Kardashian
+posted, in fact,
+
+00:12:33.372 --> 00:12:35.830 align:middle line:84%
+if you wear a corset while you
+exercise you'll lose weight.
+
+00:12:35.830 --> 00:12:37.830 align:middle line:90%
+Now, in fact, she's wrong.
+
+00:12:37.830 --> 00:12:40.537 align:middle line:84%
+There is no evidence that if
+you wear a corset while you
+
+00:12:40.537 --> 00:12:41.620 align:middle line:90%
+exercise, you lose weight.
+
+00:12:41.620 --> 00:12:44.230 align:middle line:84%
+But she's an
+influencer, as they say.
+
+00:12:44.230 --> 00:12:48.960 align:middle line:84%
+And immediately there was a
+surge in demand for corsets.
+
+00:12:48.960 --> 00:12:51.190 align:middle line:84%
+At that time, there
+was one corset company
+
+00:12:51.190 --> 00:12:53.500 align:middle line:90%
+because they're medieval.
+
+00:12:53.500 --> 00:12:57.370 align:middle line:84%
+And that corset company started
+making gobs and gobs of money.
+
+00:12:57.370 --> 00:12:58.600 align:middle line:90%
+Why?
+
+00:12:58.600 --> 00:13:04.240 align:middle line:84%
+Because since demand shifted
+out, they raised their prices
+
+00:13:04.240 --> 00:13:07.480 align:middle line:84%
+and raised the
+quantity, and they
+
+00:13:07.480 --> 00:13:09.370 align:middle line:90%
+started making a lot of profit.
+
+00:13:09.370 --> 00:13:12.310 align:middle line:84%
+So that's an example
+of a preference shift
+
+00:13:12.310 --> 00:13:13.910 align:middle line:90%
+that shifts demand.
+
+00:13:13.910 --> 00:13:17.740 align:middle line:84%
+But what do you
+think happened next?
+
+00:13:17.740 --> 00:13:19.700 align:middle line:84%
+I mean, later we realized
+it was a bad idea.
+
+00:13:19.700 --> 00:13:20.830 align:middle line:90%
+But before that.
+
+00:13:20.830 --> 00:13:24.670 align:middle line:84%
+What happened in the
+market for corsets next?
+
+00:13:24.670 --> 00:13:26.965 align:middle line:90%
+Yeah.
+
+00:13:26.965 --> 00:13:27.465 align:middle line:90%
+Go ahead.
+
+00:13:27.465 --> 00:13:28.660 align:middle line:90%
+AUDIENCE: Price increased.
+
+00:13:28.660 --> 00:13:29.530 align:middle line:84%
+PROFESSOR: There's
+a price increase.
+
+00:13:29.530 --> 00:13:30.048 align:middle line:90%
+I said that.
+
+00:13:30.048 --> 00:13:30.590 align:middle line:90%
+That's right.
+
+00:13:30.590 --> 00:13:31.310 align:middle line:90%
+And more profits.
+
+00:13:31.310 --> 00:13:33.498 align:middle line:90%
+But what happened after that?
+
+00:13:33.498 --> 00:13:35.540 align:middle line:84%
+AUDIENCE: Maybe there were
+more corset companies.
+
+00:13:35.540 --> 00:13:37.700 align:middle line:84%
+PROFESSOR: Yeah, remember
+our last lecture.
+
+00:13:37.700 --> 00:13:38.930 align:middle line:90%
+Firms entered.
+
+00:13:38.930 --> 00:13:42.410 align:middle line:84%
+When there's profits,
+it causes entry.
+
+00:13:42.410 --> 00:13:44.560 align:middle line:84%
+So suddenly there was a
+bunch of corset companies
+
+00:13:44.560 --> 00:13:48.583 align:middle line:84%
+that popped up and eventually
+drove the price back down.
+
+00:13:48.583 --> 00:13:50.750 align:middle line:84%
+Saw how much profit to be
+made in the corset market.
+
+00:13:50.750 --> 00:13:52.250 align:middle line:84%
+They're presumably
+all bankrupt now.
+
+00:13:52.250 --> 00:13:53.390 align:middle line:90%
+I don't know.
+
+00:13:53.390 --> 00:13:57.050 align:middle line:84%
+But basically that's an
+example of the dynamics
+
+00:13:57.050 --> 00:14:00.320 align:middle line:84%
+of how preference
+change can change
+
+00:14:00.320 --> 00:14:01.800 align:middle line:90%
+the functioning of a market.
+
+00:14:01.800 --> 00:14:04.550 align:middle line:84%
+The preference change
+shifted the demand curve out.
+
+00:14:04.550 --> 00:14:06.750 align:middle line:90%
+That led to higher prices.
+
+00:14:06.750 --> 00:14:09.080 align:middle line:84%
+Those higher prices led
+to an increase in profit
+
+00:14:09.080 --> 00:14:10.710 align:middle line:90%
+for the one manufacturer.
+
+00:14:10.710 --> 00:14:13.380 align:middle line:84%
+That led to more entry because
+it's a free entry market,
+
+00:14:13.380 --> 00:14:15.410 align:middle line:84%
+there's low-fixed costs
+in making corsets.
+
+00:14:15.410 --> 00:14:18.290 align:middle line:84%
+That drove the
+profits back down.
+
+00:14:18.290 --> 00:14:19.130 align:middle line:90%
+OK?
+
+00:14:19.130 --> 00:14:20.190 align:middle line:90%
+Questions about that?
+
+00:14:20.190 --> 00:14:21.155 align:middle line:90%
+Yeah?
+
+00:14:21.155 --> 00:14:23.280 align:middle line:84%
+AUDIENCE: Not necessarily
+about the corset example,
+
+00:14:23.280 --> 00:14:25.490 align:middle line:84%
+but can you go over the
+first bullet point for what
+
+00:14:25.490 --> 00:14:27.313 align:middle line:90%
+changes in the demand curves.
+
+00:14:27.313 --> 00:14:28.730 align:middle line:84%
+PROFESSOR: What
+are those demand--
+
+00:14:28.730 --> 00:14:30.710 align:middle line:90%
+the fourth one or all of them?
+
+00:14:30.710 --> 00:14:32.210 align:middle line:84%
+The first one is a
+change in income.
+
+00:14:32.210 --> 00:14:33.170 align:middle line:90%
+I'm sorry.
+
+00:14:33.170 --> 00:14:34.260 align:middle line:90%
+Change in income.
+
+00:14:34.260 --> 00:14:38.480 align:middle line:84%
+Income or preferences
+changing influences demand.
+
+00:14:38.480 --> 00:14:40.424 align:middle line:90%
+OK?
+
+00:14:40.424 --> 00:14:43.310 align:middle line:84%
+So now with that
+in mind, let's talk
+
+00:14:43.310 --> 00:14:48.940 align:middle line:84%
+about how all this depends on
+the shape of demand and supply.
+
+00:14:48.940 --> 00:14:53.818 align:middle line:90%
+
+
+00:14:53.818 --> 00:14:56.360 align:middle line:84%
+Let's talk about how all this
+depends on the shapes of demand
+
+00:14:56.360 --> 00:14:58.370 align:middle line:90%
+and supply.
+
+00:14:58.370 --> 00:14:59.690 align:middle line:90%
+OK?
+
+00:14:59.690 --> 00:15:05.158 align:middle line:84%
+Let's once again talk about
+an inward shift in supply,
+
+00:15:05.158 --> 00:15:06.950 align:middle line:84%
+like the war in the
+Middle East that raises
+
+00:15:06.950 --> 00:15:08.220 align:middle line:90%
+the cost of producing gas.
+
+00:15:08.220 --> 00:15:13.100 align:middle line:84%
+Figure 9-3 shows what happens
+with a standard supply curve.
+
+00:15:13.100 --> 00:15:17.630 align:middle line:84%
+With an inward shift in supply,
+prices rise, quantity falls.
+
+00:15:17.630 --> 00:15:24.860 align:middle line:84%
+What, however, if demand
+was perfectly inelastic?
+
+00:15:24.860 --> 00:15:28.490 align:middle line:84%
+Perfectly inelastic demand
+is a good where the quantity
+
+00:15:28.490 --> 00:15:30.000 align:middle line:90%
+demand is insensitive to price.
+
+00:15:30.000 --> 00:15:31.500 align:middle line:84%
+An example we talked
+about last time
+
+00:15:31.500 --> 00:15:34.460 align:middle line:84%
+was insulin for diabetics,
+where you're not
+
+00:15:34.460 --> 00:15:37.250 align:middle line:84%
+going to risk your life
+over $1 here or there,
+
+00:15:37.250 --> 00:15:38.733 align:middle line:90%
+OK, if you can afford it.
+
+00:15:38.733 --> 00:15:39.900 align:middle line:90%
+I don't want to be too glib.
+
+00:15:39.900 --> 00:15:42.360 align:middle line:84%
+Insulin is very expensive,
+but if you can afford it,
+
+00:15:42.360 --> 00:15:44.810 align:middle line:84%
+you'll pay for it
+regardless of the price.
+
+00:15:44.810 --> 00:15:48.100 align:middle line:84%
+That leads to a perfectly
+inelastic demand
+
+00:15:48.100 --> 00:15:48.850 align:middle line:90%
+curve for insulin.
+
+00:15:48.850 --> 00:15:51.310 align:middle line:84%
+A vertical demand
+curve for insulin.
+
+00:15:51.310 --> 00:15:55.110 align:middle line:84%
+Now what happens when
+the supply shock?
+
+00:15:55.110 --> 00:15:59.730 align:middle line:84%
+Well, supply shifts
+from S1 to S2.
+
+00:15:59.730 --> 00:16:02.460 align:middle line:84%
+Quantity does not
+change because quantity
+
+00:16:02.460 --> 00:16:04.120 align:middle line:90%
+can't change because inelastic.
+
+00:16:04.120 --> 00:16:06.280 align:middle line:84%
+All that happens
+is price goes up.
+
+00:16:06.280 --> 00:16:11.650 align:middle line:84%
+So we have a flat if we have a
+perfectly elastic demand curve.
+
+00:16:11.650 --> 00:16:13.110 align:middle line:84%
+Remember I talked
+last time, that
+
+00:16:13.110 --> 00:16:16.110 align:middle line:84%
+would be an example of something
+like McDonald's versus Burger
+
+00:16:16.110 --> 00:16:16.930 align:middle line:90%
+King.
+
+00:16:16.930 --> 00:16:20.160 align:middle line:84%
+In that case, if
+the supply shift,
+
+00:16:20.160 --> 00:16:21.837 align:middle line:90%
+it doesn't affect the price.
+
+00:16:21.837 --> 00:16:23.170 align:middle line:90%
+Why doesn't it affect the price?
+
+00:16:23.170 --> 00:16:25.087 align:middle line:84%
+Because remember the
+perfectly elastic demand,
+
+00:16:25.087 --> 00:16:27.540 align:middle line:90%
+you can't change price.
+
+00:16:27.540 --> 00:16:28.240 align:middle line:90%
+OK?
+
+00:16:28.240 --> 00:16:29.410 align:middle line:90%
+You can't change price.
+
+00:16:29.410 --> 00:16:31.905 align:middle line:84%
+Price is fixed because if
+you charge one penny less,
+
+00:16:31.905 --> 00:16:33.030 align:middle line:90%
+everyone will buy from you.
+
+00:16:33.030 --> 00:16:35.730 align:middle line:84%
+By one penny more,
+nobody will buy from you.
+
+00:16:35.730 --> 00:16:38.110 align:middle line:84%
+So these are the
+extreme examples.
+
+00:16:38.110 --> 00:16:41.790 align:middle line:84%
+And obviously, we
+have cases in between.
+
+00:16:41.790 --> 00:16:44.310 align:middle line:84%
+So that's where the
+elasticity of demand
+
+00:16:44.310 --> 00:16:47.140 align:middle line:84%
+comes in as we think about
+shifts in the demand and supply
+
+00:16:47.140 --> 00:16:48.640 align:middle line:90%
+curve.
+
+00:16:48.640 --> 00:16:51.550 align:middle line:84%
+OK, so that's just
+a little background
+
+00:16:51.550 --> 00:16:53.800 align:middle line:84%
+to the main highlight of
+today's lecture, which is not
+
+00:16:53.800 --> 00:16:59.650 align:middle line:84%
+the screaming gorilla, but
+rather thinking about consumer
+
+00:16:59.650 --> 00:17:00.643 align:middle line:90%
+and producer surplus.
+
+00:17:00.643 --> 00:17:03.880 align:middle line:90%
+
+
+00:17:03.880 --> 00:17:06.440 align:middle line:84%
+As I've said so far
+in this lecture,
+
+00:17:06.440 --> 00:17:10.270 align:middle line:84%
+we have focused purely
+on positive economics,
+
+00:17:10.270 --> 00:17:13.730 align:middle line:90%
+the way things are.
+
+00:17:13.730 --> 00:17:17.390 align:middle line:84%
+How consumers decide for a
+given set of price and income,
+
+00:17:17.390 --> 00:17:18.470 align:middle line:90%
+how many cookies to eat?
+
+00:17:18.470 --> 00:17:20.290 align:middle line:84%
+How producers decide
+for a given set
+
+00:17:20.290 --> 00:17:23.660 align:middle line:84%
+of input prices and a
+competitive market demand,
+
+00:17:23.660 --> 00:17:27.369 align:middle line:90%
+how many widgets to produce?
+
+00:17:27.369 --> 00:17:31.040 align:middle line:84%
+We've not talked about
+how we feel about that.
+
+00:17:31.040 --> 00:17:31.938 align:middle line:90%
+The normative side.
+
+00:17:31.938 --> 00:17:32.480 align:middle line:90%
+Is that good?
+
+00:17:32.480 --> 00:17:33.880 align:middle line:90%
+Is that bad?
+
+00:17:33.880 --> 00:17:36.880 align:middle line:84%
+In particular, let's say a
+particular extreme example.
+
+00:17:36.880 --> 00:17:42.820 align:middle line:84%
+We showed, in the long run, with
+a perfectly competitive market,
+
+00:17:42.820 --> 00:17:45.740 align:middle line:90%
+there are zero profits.
+
+00:17:45.740 --> 00:17:47.485 align:middle line:90%
+Well, how do we feel about that?
+
+00:17:47.485 --> 00:17:48.860 align:middle line:84%
+Well, on the hand,
+for consumers,
+
+00:17:48.860 --> 00:17:50.250 align:middle line:90%
+that's a pretty good deal.
+
+00:17:50.250 --> 00:17:53.190 align:middle line:84%
+The price is low as
+it possibly can be.
+
+00:17:53.190 --> 00:17:55.195 align:middle line:84%
+You're buying at the
+lowest possible price
+
+00:17:55.195 --> 00:17:57.570 align:middle line:84%
+because the product is producing
+efficiently as possible.
+
+00:17:57.570 --> 00:18:00.090 align:middle line:84%
+For a producer, not
+such a good deal.
+
+00:18:00.090 --> 00:18:02.240 align:middle line:90%
+They're making zero profits.
+
+00:18:02.240 --> 00:18:03.653 align:middle line:90%
+And maybe that matters.
+
+00:18:03.653 --> 00:18:05.070 align:middle line:84%
+Maybe we care about
+the companies.
+
+00:18:05.070 --> 00:18:06.320 align:middle line:84%
+Maybe we care about the
+companies in America
+
+00:18:06.320 --> 00:18:08.430 align:middle line:84%
+who have to hire us
+and give us our jobs.
+
+00:18:08.430 --> 00:18:11.660 align:middle line:84%
+Maybe we don't just care about
+the consumers who buy the goods.
+
+00:18:11.660 --> 00:18:14.420 align:middle line:84%
+So how do we think about
+whether that outcome
+
+00:18:14.420 --> 00:18:17.390 align:middle line:90%
+is one we like or don't like?
+
+00:18:17.390 --> 00:18:20.330 align:middle line:84%
+And the answer is, we
+turn to the tools of what
+
+00:18:20.330 --> 00:18:25.490 align:middle line:90%
+we call welfare economics.
+
+00:18:25.490 --> 00:18:26.700 align:middle line:90%
+Welfare economics.
+
+00:18:26.700 --> 00:18:28.952 align:middle line:84%
+Now sometimes people use
+welfare to refer to money
+
+00:18:28.952 --> 00:18:29.910 align:middle line:90%
+we give to poor people.
+
+00:18:29.910 --> 00:18:31.370 align:middle line:84%
+I'll come back to that
+later in the semester.
+
+00:18:31.370 --> 00:18:33.570 align:middle line:84%
+When I say welfare, almost
+always this semester,
+
+00:18:33.570 --> 00:18:36.270 align:middle line:84%
+I mean, it's an economic
+term for well-being.
+
+00:18:36.270 --> 00:18:38.370 align:middle line:84%
+Welfare is the
+welfare of society.
+
+00:18:38.370 --> 00:18:40.080 align:middle line:90%
+It's the well-being of society.
+
+00:18:40.080 --> 00:18:46.470 align:middle line:84%
+Welfare economics is the
+normative side of economics.
+
+00:18:46.470 --> 00:18:49.740 align:middle line:84%
+And basically the idea
+of welfare economics
+
+00:18:49.740 --> 00:18:55.650 align:middle line:84%
+is to measure the actual
+well-being that's created
+
+00:18:55.650 --> 00:18:58.230 align:middle line:90%
+by different circumstances.
+
+00:18:58.230 --> 00:19:01.470 align:middle line:84%
+Now to do so,
+technically, we would
+
+00:19:01.470 --> 00:19:03.690 align:middle line:90%
+measure the change in utils.
+
+00:19:03.690 --> 00:19:05.702 align:middle line:84%
+So we'd say in the two
+different outcomes,
+
+00:19:05.702 --> 00:19:06.910 align:middle line:90%
+how do people's utils change?
+
+00:19:06.910 --> 00:19:10.020 align:middle line:84%
+But I told you already,
+utils are meaningless.
+
+00:19:10.020 --> 00:19:13.500 align:middle line:84%
+Utility is an ordinal concept,
+not a cardinal concept.
+
+00:19:13.500 --> 00:19:16.480 align:middle line:84%
+So this stymied economists
+for a long time.
+
+00:19:16.480 --> 00:19:19.650 align:middle line:84%
+How do we measure well-being
+when we can't measure utility?
+
+00:19:19.650 --> 00:19:24.030 align:middle line:84%
+Until they come up with
+a very clever idea.
+
+00:19:24.030 --> 00:19:26.640 align:middle line:84%
+And the clever idea
+was to use what
+
+00:19:26.640 --> 00:19:37.590 align:middle line:84%
+we call compensating variation,
+which basically means,
+
+00:19:37.590 --> 00:19:40.840 align:middle line:84%
+instead of asking how
+happy or sad I am,
+
+00:19:40.840 --> 00:19:45.250 align:middle line:84%
+ask me how much money I
+would pay to be that happy
+
+00:19:45.250 --> 00:19:48.370 align:middle line:90%
+or pay to avoid being that sad.
+
+00:19:48.370 --> 00:19:52.846 align:middle line:84%
+Use a concept economists
+call revealed preference.
+
+00:19:52.846 --> 00:19:56.620 align:middle line:90%
+
+
+00:19:56.620 --> 00:19:58.670 align:middle line:84%
+Don't try to measure
+my preferences.
+
+00:19:58.670 --> 00:20:02.530 align:middle line:84%
+Get me to tell you what
+they are by getting
+
+00:20:02.530 --> 00:20:05.050 align:middle line:84%
+me to reveal the
+prices I will pay
+
+00:20:05.050 --> 00:20:07.540 align:middle line:84%
+for different changes
+in the environment.
+
+00:20:07.540 --> 00:20:12.700 align:middle line:84%
+OK, so consider my demand for
+my favorite band, The Killers.
+
+00:20:12.700 --> 00:20:14.380 align:middle line:90%
+OK?
+
+00:20:14.380 --> 00:20:16.400 align:middle line:84%
+Let's say The
+Killers are on tour.
+
+00:20:16.400 --> 00:20:18.440 align:middle line:84%
+I saw them three
+times their last tour.
+
+00:20:18.440 --> 00:20:20.180 align:middle line:90%
+OK, let's say they're on tour.
+
+00:20:20.180 --> 00:20:23.380 align:middle line:84%
+And let's say I get huge utility
+the first time I see them.
+
+00:20:23.380 --> 00:20:25.130 align:middle line:84%
+A little bit less
+utility the second time.
+
+00:20:25.130 --> 00:20:26.422 align:middle line:90%
+A little bit less in the third.
+
+00:20:26.422 --> 00:20:27.940 align:middle line:84%
+Still very positive,
+but it falls.
+
+00:20:27.940 --> 00:20:31.730 align:middle line:84%
+OK, because I just saw him
+the night before or whatever.
+
+00:20:31.730 --> 00:20:35.290 align:middle line:84%
+But I have diminishing marginal
+utility of Killer's concerts,
+
+00:20:35.290 --> 00:20:37.240 align:middle line:90%
+like with any other good.
+
+00:20:37.240 --> 00:20:38.090 align:middle line:90%
+OK.
+
+00:20:38.090 --> 00:20:41.290 align:middle line:84%
+So then you ask
+me, John, how much
+
+00:20:41.290 --> 00:20:45.790 align:middle line:84%
+would I have to pay you
+to miss a Killer show?
+
+00:20:45.790 --> 00:20:48.530 align:middle line:84%
+Or alternatively, if the tickets
+are sold out, you can ask me,
+
+00:20:48.530 --> 00:20:53.980 align:middle line:84%
+John, how much would you pay
+me to go to a Killer show?
+
+00:20:53.980 --> 00:20:57.100 align:middle line:84%
+OK, those are the
+kind of questions
+
+00:20:57.100 --> 00:21:00.130 align:middle line:90%
+that reveal my preferences.
+
+00:21:00.130 --> 00:21:03.970 align:middle line:84%
+And in particular, they
+reveal my consumer surplus.
+
+00:21:03.970 --> 00:21:07.780 align:middle line:84%
+My consumer surplus
+is the benefit
+
+00:21:07.780 --> 00:21:10.960 align:middle line:84%
+that a consumer
+gets from consuming
+
+00:21:10.960 --> 00:21:14.810 align:middle line:84%
+a good above and beyond
+the price they've paid.
+
+00:21:14.810 --> 00:21:19.150 align:middle line:84%
+The benefit the consumer
+gets from consuming the good
+
+00:21:19.150 --> 00:21:23.140 align:middle line:84%
+above and beyond the
+price they've paid.
+
+00:21:23.140 --> 00:21:26.590 align:middle line:84%
+So for example, imagine
+I could get a ticket
+
+00:21:26.590 --> 00:21:30.730 align:middle line:90%
+to a Killer show for $100.
+
+00:21:30.730 --> 00:21:34.360 align:middle line:84%
+If my marginal willingness
+to pay for that show
+
+00:21:34.360 --> 00:21:36.573 align:middle line:90%
+is exactly $100--
+
+00:21:36.573 --> 00:21:38.740 align:middle line:84%
+well, first of all, if my
+marginal pay for that show
+
+00:21:38.740 --> 00:21:40.460 align:middle line:90%
+is $90, what do I do?
+
+00:21:40.460 --> 00:21:42.020 align:middle line:90%
+I say no.
+
+00:21:42.020 --> 00:21:45.450 align:middle line:84%
+OK, what if my marginal
+willingness to pay is $100?
+
+00:21:45.450 --> 00:21:46.650 align:middle line:90%
+Well, then I'm indifferent.
+
+00:21:46.650 --> 00:21:48.150 align:middle line:90%
+Let's say I say yes.
+
+00:21:48.150 --> 00:21:50.400 align:middle line:90%
+Let's say it's $100.01.
+
+00:21:50.400 --> 00:21:52.580 align:middle line:90%
+So let's say I say yes.
+
+00:21:52.580 --> 00:21:55.610 align:middle line:84%
+But I get no consumer
+surplus because I
+
+00:21:55.610 --> 00:21:58.658 align:middle line:84%
+was pretty indifferent
+between going and not going.
+
+00:21:58.658 --> 00:22:00.200 align:middle line:84%
+But let's say my
+marginal willingness
+
+00:22:00.200 --> 00:22:01.250 align:middle line:84%
+to pay for a
+Killer's constant is
+
+00:22:01.250 --> 00:22:03.250 align:middle line:84%
+more realistically for
+the first show, at least,
+
+00:22:03.250 --> 00:22:04.722 align:middle line:90%
+more like $300 or $400.
+
+00:22:04.722 --> 00:22:06.680 align:middle line:84%
+OK, which I'd happily
+pay to go see The Killers
+
+00:22:06.680 --> 00:22:08.690 align:middle line:90%
+if they came back around again.
+
+00:22:08.690 --> 00:22:09.770 align:middle line:90%
+OK.
+
+00:22:09.770 --> 00:22:12.680 align:middle line:84%
+Well, then I've
+derived a huge surplus
+
+00:22:12.680 --> 00:22:15.540 align:middle line:84%
+because my marginal
+willingness to pay was $300,
+
+00:22:15.540 --> 00:22:17.990 align:middle line:84%
+but they're only
+charging me $100.
+
+00:22:17.990 --> 00:22:20.910 align:middle line:90%
+I have made surplus.
+
+00:22:20.910 --> 00:22:24.030 align:middle line:84%
+I am better off than if that
+opportunity never existed.
+
+00:22:24.030 --> 00:22:27.560 align:middle line:84%
+If the ticket was 100 and
+I was willing to pay 100,
+
+00:22:27.560 --> 00:22:30.290 align:middle line:84%
+then I'm no better off for
+The Killers coming to town.
+
+00:22:30.290 --> 00:22:31.500 align:middle line:90%
+I'm indifferent.
+
+00:22:31.500 --> 00:22:34.230 align:middle line:84%
+But the ticket was 100 and
+I was willing to pay 300,
+
+00:22:34.230 --> 00:22:35.750 align:middle line:84%
+then I'm better
+off because I got
+
+00:22:35.750 --> 00:22:39.020 align:middle line:84%
+to see The Killers at $200
+less than I wanted to pay.
+
+00:22:39.020 --> 00:22:42.660 align:middle line:84%
+So basically, consumer
+surplus is measured
+
+00:22:42.660 --> 00:22:45.600 align:middle line:90%
+by my willingness to pay.
+
+00:22:45.600 --> 00:22:48.250 align:middle line:84%
+Well, economically, how do we
+measure willingness to pay?
+
+00:22:48.250 --> 00:22:49.690 align:middle line:90%
+Well, how do we represent that?
+
+00:22:49.690 --> 00:22:51.232 align:middle line:84%
+Someone raise their
+hand and tell me.
+
+00:22:51.232 --> 00:22:54.820 align:middle line:84%
+How do you represent willingness
+to pay, in our models so far?
+
+00:22:54.820 --> 00:22:55.590 align:middle line:90%
+Yeah.
+
+00:22:55.590 --> 00:22:57.010 align:middle line:90%
+The demand curve.
+
+00:22:57.010 --> 00:23:00.060 align:middle line:84%
+We already have a measure
+of willingness to pay.
+
+00:23:00.060 --> 00:23:03.210 align:middle line:84%
+So the consumer
+surplus is simply
+
+00:23:03.210 --> 00:23:09.340 align:middle line:84%
+the demand curve above and
+beyond the price that's paid.
+
+00:23:09.340 --> 00:23:14.202 align:middle line:84%
+So look, for example,
+at Figure 9-6.
+
+00:23:14.202 --> 00:23:19.830 align:middle line:84%
+Suppose that my
+demand for concerts
+
+00:23:19.830 --> 00:23:22.830 align:middle line:90%
+is given by the blue line.
+
+00:23:22.830 --> 00:23:27.670 align:middle line:84%
+OK, I am willing to pay about
+500 for the first concert and so
+
+00:23:27.670 --> 00:23:28.170 align:middle line:90%
+on.
+
+00:23:28.170 --> 00:23:31.080 align:middle line:84%
+All the way down, I'm willing to
+pay $100 for the fifth Killer's
+
+00:23:31.080 --> 00:23:32.100 align:middle line:90%
+concert.
+
+00:23:32.100 --> 00:23:35.120 align:middle line:84%
+That's probably
+about right for me.
+
+00:23:35.120 --> 00:23:38.200 align:middle line:84%
+So basically, what
+does that mean?
+
+00:23:38.200 --> 00:23:42.130 align:middle line:84%
+That means that the
+consumer surplus
+
+00:23:42.130 --> 00:23:47.330 align:middle line:84%
+is the area above the price
+line below the main curve.
+
+00:23:47.330 --> 00:23:50.320 align:middle line:84%
+So for example, for that
+first Killer's concert,
+
+00:23:50.320 --> 00:23:57.680 align:middle line:84%
+I get a surplus of the
+triangle that is a base of 1.
+
+00:23:57.680 --> 00:24:02.900 align:middle line:84%
+And draw a line from 500
+over to the blue line.
+
+00:24:02.900 --> 00:24:05.620 align:middle line:84%
+The triangle above
+that is the surplus
+
+00:24:05.620 --> 00:24:08.838 align:middle line:84%
+I get from that first Killer's
+concert, that little triangle.
+
+00:24:08.838 --> 00:24:11.380 align:middle line:84%
+Or in other words, I'm willing
+to pay for that first Killer's
+
+00:24:11.380 --> 00:24:13.267 align:middle line:90%
+concert more than $500.
+
+00:24:13.267 --> 00:24:14.600 align:middle line:90%
+It's hard because it's discrete.
+
+00:24:14.600 --> 00:24:16.420 align:middle line:90%
+Let's say $500.
+
+00:24:16.420 --> 00:24:19.610 align:middle line:84%
+Well, that ticket, if
+the ticket's only $100,
+
+00:24:19.610 --> 00:24:22.210 align:middle line:90%
+then I make a huge surplus.
+
+00:24:22.210 --> 00:24:24.650 align:middle line:84%
+For the next concert, I'm
+willing to pay somewhat less,
+
+00:24:24.650 --> 00:24:26.150 align:middle line:90%
+but I still make a surplus.
+
+00:24:26.150 --> 00:24:30.820 align:middle line:84%
+By the time we get to the
+fifth concert, I'm indifferent.
+
+00:24:30.820 --> 00:24:35.532 align:middle line:84%
+I'll probably still go because
+I'm a nut, but I won't really--
+
+00:24:35.532 --> 00:24:36.740 align:middle line:90%
+I'll be indifferent about it.
+
+00:24:36.740 --> 00:24:38.800 align:middle line:90%
+I won't get any surplus.
+
+00:24:38.800 --> 00:24:41.510 align:middle line:84%
+So the surplus is what
+I get from all those
+
+00:24:41.510 --> 00:24:45.170 align:middle line:84%
+earlier concerts I was able to
+go to where the amount I valued
+
+00:24:45.170 --> 00:24:48.530 align:middle line:90%
+them was above the price.
+
+00:24:48.530 --> 00:24:50.480 align:middle line:90%
+OK.
+
+00:24:50.480 --> 00:24:53.327 align:middle line:84%
+So basically consumer
+surplus is how much--
+
+00:24:53.327 --> 00:24:55.410 align:middle line:84%
+it's sort of a weird--
+it's a theoretical concept,
+
+00:24:55.410 --> 00:24:56.310 align:middle line:90%
+but an important one.
+
+00:24:56.310 --> 00:24:59.330 align:middle line:84%
+Think about any trade
+you've ever made,
+
+00:24:59.330 --> 00:25:02.390 align:middle line:90%
+any good you've ever bought.
+
+00:25:02.390 --> 00:25:06.320 align:middle line:84%
+You have some underlying
+willingness to pay.
+
+00:25:06.320 --> 00:25:08.820 align:middle line:84%
+If your value of that good was
+below the willingness to pay,
+
+00:25:08.820 --> 00:25:09.480 align:middle line:90%
+you didn't buy it.
+
+00:25:09.480 --> 00:25:09.960 align:middle line:90%
+That's easy.
+
+00:25:09.960 --> 00:25:11.220 align:middle line:84%
+But you probably didn't
+think about, gee,
+
+00:25:11.220 --> 00:25:12.720 align:middle line:84%
+you probably many
+times in your life
+
+00:25:12.720 --> 00:25:14.210 align:middle line:84%
+have said, wow,
+what a great deal.
+
+00:25:14.210 --> 00:25:16.220 align:middle line:84%
+I would have paid
+a ton for that.
+
+00:25:16.220 --> 00:25:17.600 align:middle line:90%
+OK.
+
+00:25:17.600 --> 00:25:21.058 align:middle line:84%
+I saw an awesome concert
+last night that cost me $50.
+
+00:25:21.058 --> 00:25:23.100 align:middle line:84%
+I would have happily paid
+twice for that concert.
+
+00:25:23.100 --> 00:25:24.770 align:middle line:90%
+I got a big surplus.
+
+00:25:24.770 --> 00:25:29.720 align:middle line:84%
+OK, so basically we run this
+all the time in our lives.
+
+00:25:29.720 --> 00:25:31.770 align:middle line:90%
+Now questions about that?
+
+00:25:31.770 --> 00:25:32.670 align:middle line:90%
+About that concept?
+
+00:25:32.670 --> 00:25:33.653 align:middle line:90%
+Yeah.
+
+00:25:33.653 --> 00:25:35.820 align:middle line:84%
+AUDIENCE: What does the
+surplus actually do for you?
+
+00:25:35.820 --> 00:25:39.040 align:middle line:84%
+Is it something that
+you store up over time?
+
+00:25:39.040 --> 00:25:40.560 align:middle line:84%
+PROFESSOR: That's
+a great question.
+
+00:25:40.560 --> 00:25:44.730 align:middle line:84%
+Think of it right now
+as your well-being
+
+00:25:44.730 --> 00:25:46.390 align:middle line:90%
+that you get from that purchase.
+
+00:25:46.390 --> 00:25:48.280 align:middle line:90%
+It's a measure of utility.
+
+00:25:48.280 --> 00:25:49.902 align:middle line:90%
+It's a measure of your welfare.
+
+00:25:49.902 --> 00:25:52.110 align:middle line:84%
+So right now, just think of
+it as an abstract measure
+
+00:25:52.110 --> 00:25:52.990 align:middle line:90%
+of welfare.
+
+00:25:52.990 --> 00:25:54.270 align:middle line:90%
+How happy you are made?
+
+00:25:54.270 --> 00:25:56.020 align:middle line:84%
+That's why I shouldn't
+use the word happy.
+
+00:25:56.020 --> 00:25:57.850 align:middle line:84%
+Before I should have
+said equilibrium.
+
+00:25:57.850 --> 00:25:58.720 align:middle line:90%
+This is happy.
+
+00:25:58.720 --> 00:26:01.060 align:middle line:84%
+How happy you are made by
+getting to make that purchase.
+
+00:26:01.060 --> 00:26:02.602 align:middle line:84%
+So in other words,
+the fifth concert,
+
+00:26:02.602 --> 00:26:05.190 align:middle line:84%
+I am not made
+happy by buying it.
+
+00:26:05.190 --> 00:26:06.700 align:middle line:90%
+OK, but the other ones I am.
+
+00:26:06.700 --> 00:26:07.470 align:middle line:90%
+Yeah.
+
+00:26:07.470 --> 00:26:08.962 align:middle line:90%
+Speak up, so folks can hear.
+
+00:26:08.962 --> 00:26:11.170 align:middle line:84%
+AUDIENCE: So do insulin
+buyers never get any surplus?
+
+00:26:11.170 --> 00:26:11.860 align:middle line:90%
+PROFESSOR: Great question.
+
+00:26:11.860 --> 00:26:12.940 align:middle line:90%
+We'll come back to that.
+
+00:26:12.940 --> 00:26:17.850 align:middle line:84%
+So let's turn from
+individual consumer surplus,
+
+00:26:17.850 --> 00:26:19.680 align:middle line:84%
+this is my individual
+consumer surplus,
+
+00:26:19.680 --> 00:26:22.170 align:middle line:84%
+to market consumer
+surplus in Figure 9-7.
+
+00:26:22.170 --> 00:26:27.510 align:middle line:90%
+
+
+00:26:27.510 --> 00:26:30.900 align:middle line:84%
+Now we're back to
+the market for gas.
+
+00:26:30.900 --> 00:26:32.680 align:middle line:90%
+Now we have a whole market.
+
+00:26:32.680 --> 00:26:36.510 align:middle line:84%
+We have the quantity of
+gas and the price of gas.
+
+00:26:36.510 --> 00:26:40.710 align:middle line:84%
+Now let's not think now
+about each gallon of gas
+
+00:26:40.710 --> 00:26:42.070 align:middle line:90%
+a person buys.
+
+00:26:42.070 --> 00:26:44.070 align:middle line:84%
+Let's think about people
+lining up on this line.
+
+00:26:44.070 --> 00:26:45.862 align:middle line:84%
+Let's think about a
+simple case of everyone
+
+00:26:45.862 --> 00:26:47.650 align:middle line:84%
+wants one gallon, just
+to make life easy.
+
+00:26:47.650 --> 00:26:49.450 align:middle line:84%
+Everyone wants
+one gallon of gas.
+
+00:26:49.450 --> 00:26:53.550 align:middle line:84%
+Then this line, you could
+do gallons equal people.
+
+00:26:53.550 --> 00:26:54.210 align:middle line:90%
+OK?
+
+00:26:54.210 --> 00:26:56.730 align:middle line:84%
+You could do gallons
+equal people.
+
+00:26:56.730 --> 00:27:01.380 align:middle line:84%
+And what this says is the first
+person, the highest demander,
+
+00:27:01.380 --> 00:27:05.310 align:middle line:84%
+is willing to pay a ton
+for that gallon of gas.
+
+00:27:05.310 --> 00:27:07.300 align:middle line:84%
+But as you go down
+the demand curve,
+
+00:27:07.300 --> 00:27:10.680 align:middle line:84%
+you get to people who care
+about gas less and less.
+
+00:27:10.680 --> 00:27:14.730 align:middle line:84%
+Ultimately, there's
+a price of gas of $3.
+
+00:27:14.730 --> 00:27:18.480 align:middle line:84%
+I'm going to say that
+represents the 1,000th consumer.
+
+00:27:18.480 --> 00:27:20.610 align:middle line:84%
+What I'm going to
+say is that person
+
+00:27:20.610 --> 00:27:26.100 align:middle line:84%
+is indifferent between
+buying gas for $3 a gallon
+
+00:27:26.100 --> 00:27:27.730 align:middle line:84%
+and walking, or
+doing their bike,
+
+00:27:27.730 --> 00:27:30.540 align:middle line:84%
+or whatever else they do
+instead, or just not going out.
+
+00:27:30.540 --> 00:27:34.560 align:middle line:84%
+What that means is everyone
+to the right of Person
+
+00:27:34.560 --> 00:27:36.190 align:middle line:90%
+A won't buy gas.
+
+00:27:36.190 --> 00:27:37.160 align:middle line:90%
+We knew that already.
+
+00:27:37.160 --> 00:27:38.993 align:middle line:84%
+Their willingness to
+pay is below the price.
+
+00:27:38.993 --> 00:27:41.240 align:middle line:84%
+But everyone to the left
+of Person A gains welfare.
+
+00:27:41.240 --> 00:27:46.330 align:middle line:84%
+They gain well-being because
+they got a good deal.
+
+00:27:46.330 --> 00:27:47.770 align:middle line:90%
+OK?
+
+00:27:47.770 --> 00:27:50.620 align:middle line:84%
+And it's really,
+this is our measure
+
+00:27:50.620 --> 00:27:51.860 align:middle line:90%
+of utility in the real world.
+
+00:27:51.860 --> 00:27:53.120 align:middle line:84%
+Remember, I said you
+can't measure utility.
+
+00:27:53.120 --> 00:27:53.810 align:middle line:90%
+You can't measure utils.
+
+00:27:53.810 --> 00:27:55.037 align:middle line:90%
+Well, now we're measuring it.
+
+00:27:55.037 --> 00:27:56.870 align:middle line:84%
+I have just given you
+a measurable quantity.
+
+00:27:56.870 --> 00:27:58.508 align:middle line:84%
+We know how to draw
+a demand curve.
+
+00:27:58.508 --> 00:28:00.800 align:middle line:84%
+We know mathematically how
+to represent a demand curve.
+
+00:28:00.800 --> 00:28:02.900 align:middle line:84%
+You can mathematically compute
+the area of this triangle.
+
+00:28:02.900 --> 00:28:04.983 align:middle line:84%
+I've mathematically come
+to this question earlier.
+
+00:28:04.983 --> 00:28:06.550 align:middle line:84%
+I have mathematically
+represented
+
+00:28:06.550 --> 00:28:08.770 align:middle line:84%
+your welfare, your
+well-being because we
+
+00:28:08.770 --> 00:28:10.250 align:middle line:90%
+can compute this triangle.
+
+00:28:10.250 --> 00:28:12.408 align:middle line:84%
+And now I can make
+normative statements.
+
+00:28:12.408 --> 00:28:14.200 align:middle line:84%
+Before, I can only make
+positive statements
+
+00:28:14.200 --> 00:28:15.650 align:middle line:90%
+because utils were meaningless.
+
+00:28:15.650 --> 00:28:18.160 align:middle line:84%
+Now with this idea of
+compensating variation, consumer
+
+00:28:18.160 --> 00:28:20.240 align:middle line:84%
+surplus, I can make
+normative statements.
+
+00:28:20.240 --> 00:28:23.500 align:middle line:84%
+I could talk about
+how well off you are.
+
+00:28:23.500 --> 00:28:24.790 align:middle line:90%
+OK.
+
+00:28:24.790 --> 00:28:29.350 align:middle line:84%
+So let's talk about two
+applications of this consumer
+
+00:28:29.350 --> 00:28:30.170 align:middle line:90%
+surplus idea.
+
+00:28:30.170 --> 00:28:33.260 align:middle line:84%
+First is, what if
+the price rises?
+
+00:28:33.260 --> 00:28:35.540 align:middle line:84%
+So for example,
+look at Figure 9-8.
+
+00:28:35.540 --> 00:28:41.870 align:middle line:84%
+Imagine the price of gas rose
+from $3 to $3.50 a gallon.
+
+00:28:41.870 --> 00:28:43.680 align:middle line:90%
+Well, now what happens?
+
+00:28:43.680 --> 00:28:44.520 align:middle line:90%
+Two things happen.
+
+00:28:44.520 --> 00:28:46.950 align:middle line:84%
+First of all, fewer
+people want gas.
+
+00:28:46.950 --> 00:28:48.240 align:middle line:90%
+We knew that already.
+
+00:28:48.240 --> 00:28:51.330 align:middle line:84%
+We know that if the price goes
+up, demand curves slope down.
+
+00:28:51.330 --> 00:28:53.060 align:middle line:90%
+So fewer people want gas.
+
+00:28:53.060 --> 00:28:57.800 align:middle line:84%
+So now the marginal purchaser,
+the person for whom surplus is
+
+00:28:57.800 --> 00:29:01.790 align:middle line:84%
+0, is the 900th person, and
+Person 901 to 1,000 no longer
+
+00:29:01.790 --> 00:29:02.840 align:middle line:90%
+buy gas.
+
+00:29:02.840 --> 00:29:06.110 align:middle line:84%
+Person beyond 1,000
+didn't buy gas anyway.
+
+00:29:06.110 --> 00:29:08.550 align:middle line:84%
+So what has happened
+to consumer surplus?
+
+00:29:08.550 --> 00:29:10.520 align:middle line:90%
+Two things have happened.
+
+00:29:10.520 --> 00:29:16.730 align:middle line:84%
+First of all, fewer people
+are getting the surplus.
+
+00:29:16.730 --> 00:29:18.720 align:middle line:84%
+It used to be 1,000
+people got surplus.
+
+00:29:18.720 --> 00:29:20.960 align:middle line:90%
+Now only 900 people do.
+
+00:29:20.960 --> 00:29:25.610 align:middle line:84%
+Second of all, those 900
+people are getting less surplus
+
+00:29:25.610 --> 00:29:27.740 align:middle line:90%
+because the price has risen.
+
+00:29:27.740 --> 00:29:31.130 align:middle line:84%
+So there's a loss
+in consumer surplus
+
+00:29:31.130 --> 00:29:35.690 align:middle line:84%
+of the entire gray triangle,
+of the entire gray polygon.
+
+00:29:35.690 --> 00:29:38.810 align:middle line:90%
+
+
+00:29:38.810 --> 00:29:43.830 align:middle line:84%
+The rectangle, the
+rectangle is the amount
+
+00:29:43.830 --> 00:29:45.910 align:middle line:84%
+that the first 900
+consumers lost.
+
+00:29:45.910 --> 00:29:48.810 align:middle line:84%
+They still buy gas, but
+they're less happy about it.
+
+00:29:48.810 --> 00:29:52.410 align:middle line:84%
+They get less utility from it--
+not less utility, less welfare
+
+00:29:52.410 --> 00:29:55.110 align:middle line:84%
+from it, because the difference
+between their willingness
+
+00:29:55.110 --> 00:29:56.820 align:middle line:90%
+to pay and price has shrunk.
+
+00:29:56.820 --> 00:29:59.915 align:middle line:84%
+The little triangle represents
+a lost consumer surplus
+
+00:29:59.915 --> 00:30:02.040 align:middle line:84%
+because some people aren't
+getting consumer surplus
+
+00:30:02.040 --> 00:30:03.210 align:middle line:90%
+anymore.
+
+00:30:03.210 --> 00:30:07.470 align:middle line:84%
+So a price change causes
+this lost trapezoid
+
+00:30:07.470 --> 00:30:11.286 align:middle line:84%
+of consumer surplus through
+those two mechanisms.
+
+00:30:11.286 --> 00:30:15.540 align:middle line:90%
+
+
+00:30:15.540 --> 00:30:18.640 align:middle line:84%
+Now let's come to
+another question.
+
+00:30:18.640 --> 00:30:21.000 align:middle line:84%
+And the answer is
+already given here.
+
+00:30:21.000 --> 00:30:24.630 align:middle line:84%
+When is consumer
+surplus large or small?
+
+00:30:24.630 --> 00:30:28.200 align:middle line:84%
+Well, that's going to
+depend critically on what?
+
+00:30:28.200 --> 00:30:31.230 align:middle line:84%
+The elasticity of
+demand is going
+
+00:30:31.230 --> 00:30:37.070 align:middle line:84%
+to determine when consumer
+surplus is large or small.
+
+00:30:37.070 --> 00:30:39.700 align:middle line:84%
+So let's look, for
+example, at Figure 9-9.
+
+00:30:39.700 --> 00:30:42.280 align:middle line:90%
+
+
+00:30:42.280 --> 00:30:46.960 align:middle line:84%
+Here we have two downward
+sloping demand curves.
+
+00:30:46.960 --> 00:30:52.810 align:middle line:84%
+But one, the curve
+that is further
+
+00:30:52.810 --> 00:30:55.390 align:middle line:84%
+to the right on the
+x-axis and further down
+
+00:30:55.390 --> 00:30:59.260 align:middle line:84%
+on the y-axis, that
+curve, is steeper.
+
+00:30:59.260 --> 00:31:01.695 align:middle line:90%
+It is more elastic.
+
+00:31:01.695 --> 00:31:03.820 align:middle line:84%
+So that curve, the one
+that's further to the right,
+
+00:31:03.820 --> 00:31:06.340 align:middle line:84%
+that has intercept further
+to the right in the x-axis--
+
+00:31:06.340 --> 00:31:09.340 align:middle line:84%
+we should label these curves
+for next time, Andrew.
+
+00:31:09.340 --> 00:31:12.070 align:middle line:84%
+1 and 2 or something, so I
+can refer to them more easily.
+
+00:31:12.070 --> 00:31:16.750 align:middle line:84%
+The curve that curve
+is more elastic.
+
+00:31:16.750 --> 00:31:19.210 align:middle line:84%
+So let's look at consumer
+surplus that's provided
+
+00:31:19.210 --> 00:31:20.630 align:middle line:90%
+by each of these two curves.
+
+00:31:20.630 --> 00:31:22.690 align:middle line:84%
+So if you look at the
+more elastic curve,
+
+00:31:22.690 --> 00:31:27.690 align:middle line:84%
+the consumer surplus is
+the area under the curve,
+
+00:31:27.690 --> 00:31:31.280 align:middle line:84%
+the area under the curve
+above the price line.
+
+00:31:31.280 --> 00:31:33.800 align:middle line:90%
+That's the dark triangle.
+
+00:31:33.800 --> 00:31:39.920 align:middle line:84%
+Now as demand gets less elastic,
+consumer surplus goes up.
+
+00:31:39.920 --> 00:31:41.930 align:middle line:84%
+So it's actually the
+opposite of the intuition
+
+00:31:41.930 --> 00:31:43.830 align:middle line:90%
+that this person gave earlier.
+
+00:31:43.830 --> 00:31:47.540 align:middle line:84%
+The more inelastic,
+the more surplus.
+
+00:31:47.540 --> 00:31:49.160 align:middle line:90%
+Why?
+
+00:31:49.160 --> 00:31:51.330 align:middle line:84%
+Or the more elastic,
+the less surplus.
+
+00:31:51.330 --> 00:31:56.205 align:middle line:84%
+Indeed, with perfectly elastic
+demand, there is no surplus.
+
+00:31:56.205 --> 00:31:56.705 align:middle line:90%
+Why?
+
+00:31:56.705 --> 00:31:59.082 align:middle line:90%
+
+
+00:31:59.082 --> 00:32:01.790 align:middle line:84%
+Think about the case for elastic
+demand, McDonald's versus Burger
+
+00:32:01.790 --> 00:32:02.040 align:middle line:90%
+King.
+
+00:32:02.040 --> 00:32:03.498 align:middle line:84%
+Imagine you're
+totally indifferent.
+
+00:32:03.498 --> 00:32:05.510 align:middle line:84%
+It's trivial to
+shop between them.
+
+00:32:05.510 --> 00:32:10.370 align:middle line:84%
+Why, in that case, is
+there no surplus delivered?
+
+00:32:10.370 --> 00:32:11.630 align:middle line:90%
+Yeah.
+
+00:32:11.630 --> 00:32:14.792 align:middle line:84%
+AUDIENCE: [INAUDIBLE] willing
+to pay more for the [INAUDIBLE]
+
+00:32:14.792 --> 00:32:16.250 align:middle line:84%
+PROFESSOR: Yeah,
+you're never going
+
+00:32:16.250 --> 00:32:18.583 align:middle line:84%
+to pay more than the equilibrium
+because the equilibrium
+
+00:32:18.583 --> 00:32:21.690 align:middle line:84%
+price, anybody who charges you
+$0.01 more, you just switch.
+
+00:32:21.690 --> 00:32:22.530 align:middle line:90%
+Your price is fixed.
+
+00:32:22.530 --> 00:32:24.470 align:middle line:90%
+There's no surplus.
+
+00:32:24.470 --> 00:32:26.640 align:middle line:90%
+Now consider insulin.
+
+00:32:26.640 --> 00:32:31.370 align:middle line:84%
+With insulin, it's all
+surplus because your demand
+
+00:32:31.370 --> 00:32:34.820 align:middle line:84%
+is essentially infinite and
+the price is some level.
+
+00:32:34.820 --> 00:32:37.850 align:middle line:84%
+So subject to your resources,
+the demand for insulin,
+
+00:32:37.850 --> 00:32:41.180 align:middle line:84%
+it's huge surplus,
+because you've
+
+00:32:41.180 --> 00:32:44.000 align:middle line:84%
+got this entire infinite
+rectangle rising above the price
+
+00:32:44.000 --> 00:32:45.710 align:middle line:90%
+line.
+
+00:32:45.710 --> 00:32:50.450 align:middle line:84%
+So the size of consumer
+surplus will be determined
+
+00:32:50.450 --> 00:32:53.110 align:middle line:90%
+by the elasticity of demand.
+
+00:32:53.110 --> 00:32:56.540 align:middle line:90%
+
+
+00:32:56.540 --> 00:32:59.990 align:middle line:84%
+Essentially, consumer surplus
+will be inversely related
+
+00:32:59.990 --> 00:33:02.180 align:middle line:90%
+to demand elasticity.
+
+00:33:02.180 --> 00:33:03.260 align:middle line:90%
+OK.
+
+00:33:03.260 --> 00:33:04.405 align:middle line:90%
+Questions about that?
+
+00:33:04.405 --> 00:33:07.400 align:middle line:90%
+
+
+00:33:07.400 --> 00:33:08.342 align:middle line:90%
+OK.
+
+00:33:08.342 --> 00:33:10.800 align:middle line:84%
+People aren't the only thing
+we care about in this economy.
+
+00:33:10.800 --> 00:33:13.340 align:middle line:90%
+We care about firms, too.
+
+00:33:13.340 --> 00:33:16.320 align:middle line:84%
+So now we turn to
+the other side,
+
+00:33:16.320 --> 00:33:18.453 align:middle line:90%
+which is, producer surplus.
+
+00:33:18.453 --> 00:33:24.080 align:middle line:90%
+
+
+00:33:24.080 --> 00:33:25.263 align:middle line:90%
+Producer surplus.
+
+00:33:25.263 --> 00:33:32.108 align:middle line:90%
+
+
+00:33:32.108 --> 00:33:34.720 align:middle line:84%
+Basically, producer surplus
+is the flip of the analysis.
+
+00:33:34.720 --> 00:33:37.420 align:middle line:84%
+Instead of saying
+producer-- with consumers,
+
+00:33:37.420 --> 00:33:39.990 align:middle line:84%
+we say the surplus is between
+their willingness to pay
+
+00:33:39.990 --> 00:33:41.350 align:middle line:90%
+and the price.
+
+00:33:41.350 --> 00:33:44.100 align:middle line:84%
+For producers, it's the
+difference between their price
+
+00:33:44.100 --> 00:33:47.160 align:middle line:90%
+and their willingness to supply.
+
+00:33:47.160 --> 00:33:51.730 align:middle line:84%
+If producers get a price
+above their marginal cost,
+
+00:33:51.730 --> 00:33:52.793 align:middle line:90%
+they make a surplus.
+
+00:33:52.793 --> 00:33:55.460 align:middle line:90%
+
+
+00:33:55.460 --> 00:34:02.070 align:middle line:84%
+You can see that, for
+example, in Figure 9-10.
+
+00:34:02.070 --> 00:34:02.920 align:middle line:90%
+OK.
+
+00:34:02.920 --> 00:34:06.900 align:middle line:84%
+In Figure 9-10, this is
+an individual producer.
+
+00:34:06.900 --> 00:34:09.460 align:middle line:90%
+Imagine that the price--
+
+00:34:09.460 --> 00:34:11.170 align:middle line:84%
+this is an individual
+gas producer.
+
+00:34:11.170 --> 00:34:13.570 align:middle line:84%
+The price of gas
+in the market is 3.
+
+00:34:13.570 --> 00:34:16.139 align:middle line:84%
+And let's say that
+producer at that price
+
+00:34:16.139 --> 00:34:19.139 align:middle line:90%
+wants to produce 100 gallons.
+
+00:34:19.139 --> 00:34:22.770 align:middle line:84%
+That is their point of supply
+curve, where the price is 3,
+
+00:34:22.770 --> 00:34:25.170 align:middle line:90%
+their marginal supply is 100.
+
+00:34:25.170 --> 00:34:29.860 align:middle line:84%
+Well, that means that
+for the first 99 units,
+
+00:34:29.860 --> 00:34:32.110 align:middle line:90%
+they made surplus.
+
+00:34:32.110 --> 00:34:33.250 align:middle line:90%
+Why?
+
+00:34:33.250 --> 00:34:37.420 align:middle line:84%
+Because for the first
+99 units, the price
+
+00:34:37.420 --> 00:34:39.440 align:middle line:90%
+was above their willing supply.
+
+00:34:39.440 --> 00:34:40.370 align:middle line:90%
+Which is what?
+
+00:34:40.370 --> 00:34:42.380 align:middle line:84%
+What does supply
+curve represent?
+
+00:34:42.380 --> 00:34:45.489 align:middle line:90%
+
+
+00:34:45.489 --> 00:34:47.770 align:middle line:90%
+What is supply curve?
+
+00:34:47.770 --> 00:34:49.280 align:middle line:90%
+Marginal cost.
+
+00:34:49.280 --> 00:34:54.100 align:middle line:84%
+So for the first 99 units,
+price was above marginal cost.
+
+00:34:54.100 --> 00:34:56.260 align:middle line:90%
+So they made surplus.
+
+00:34:56.260 --> 00:34:59.050 align:middle line:84%
+Now in a perfectly
+competitive equilibrium,
+
+00:34:59.050 --> 00:35:02.340 align:middle line:84%
+we know marginal cost
+equals average cost.
+
+00:35:02.340 --> 00:35:04.930 align:middle line:90%
+
+
+00:35:04.930 --> 00:35:07.676 align:middle line:84%
+So what does that mean
+this shaded triangle is?
+
+00:35:07.676 --> 00:35:10.176 align:middle line:84%
+Can anyone tell me what the
+shaded triangle also represents?
+
+00:35:10.176 --> 00:35:14.990 align:middle line:90%
+
+
+00:35:14.990 --> 00:35:18.340 align:middle line:84%
+If the line is average
+cost, if the price
+
+00:35:18.340 --> 00:35:22.244 align:middle line:84%
+line is price minus average
+cost, what do we call that?
+
+00:35:22.244 --> 00:35:23.080 align:middle line:90%
+AUDIENCE: Profit.
+
+00:35:23.080 --> 00:35:24.400 align:middle line:90%
+PROFESSOR: Profit.
+
+00:35:24.400 --> 00:35:27.190 align:middle line:84%
+So in a long run perfectly
+competitive equilibrium,
+
+00:35:27.190 --> 00:35:29.163 align:middle line:84%
+producer surplus is way
+easier to understand
+
+00:35:29.163 --> 00:35:30.080 align:middle line:90%
+than consumer surplus.
+
+00:35:30.080 --> 00:35:31.450 align:middle line:84%
+Not some vague
+measure of well-being.
+
+00:35:31.450 --> 00:35:31.992 align:middle line:90%
+It's dollars.
+
+00:35:31.992 --> 00:35:32.970 align:middle line:90%
+It's profit.
+
+00:35:32.970 --> 00:35:35.200 align:middle line:84%
+Literally, in a perfectly
+competitive long run
+
+00:35:35.200 --> 00:35:37.498 align:middle line:84%
+equilibrium, produced
+surplus equals profit.
+
+00:35:37.498 --> 00:35:39.540 align:middle line:84%
+Now, in the short run,
+it's a little complicated,
+
+00:35:39.540 --> 00:35:41.320 align:middle line:90%
+and it's not as complicated.
+
+00:35:41.320 --> 00:35:44.870 align:middle line:84%
+But roughly speaking, OK,
+there's by and large no harm
+
+00:35:44.870 --> 00:35:46.870 align:middle line:84%
+if they can produce surplus
+[? equals ?] profit.
+
+00:35:46.870 --> 00:35:48.690 align:middle line:84%
+It's a lot easier to
+understand and you can really
+
+00:35:48.690 --> 00:35:50.773 align:middle line:84%
+put your hands around it,
+unlike consumer surplus,
+
+00:35:50.773 --> 00:35:54.120 align:middle line:90%
+which is harder to conceive of.
+
+00:35:54.120 --> 00:35:58.840 align:middle line:84%
+So likewise, if we go to
+the market, in Figure 9-11,
+
+00:35:58.840 --> 00:36:03.150 align:middle line:84%
+you see there's a
+market supply curve.
+
+00:36:03.150 --> 00:36:06.940 align:middle line:84%
+And this goes back to what
+I talked about last time.
+
+00:36:06.940 --> 00:36:11.110 align:middle line:84%
+About why, in fact, with
+heterogeneous firms,
+
+00:36:11.110 --> 00:36:13.630 align:middle line:84%
+with firms of different
+production functions,
+
+00:36:13.630 --> 00:36:17.970 align:middle line:84%
+there might be an upward
+sloping supply curve, even if--
+
+00:36:17.970 --> 00:36:20.160 align:middle line:84%
+there might be an upward
+sloping supply curve
+
+00:36:20.160 --> 00:36:21.760 align:middle line:90%
+even in perfect competition.
+
+00:36:21.760 --> 00:36:24.510 align:middle line:84%
+In this case, at a
+price of 3, there's
+
+00:36:24.510 --> 00:36:26.160 align:middle line:90%
+a bunch of firms producing.
+
+00:36:26.160 --> 00:36:29.760 align:middle line:90%
+The firm that produce--
+
+00:36:29.760 --> 00:36:33.040 align:middle line:84%
+Josh, there should be
+a big Q1 on the x-axis.
+
+00:36:33.040 --> 00:36:35.640 align:middle line:84%
+The firm that produces big Q1,
+which is where that dashed line
+
+00:36:35.640 --> 00:36:39.310 align:middle line:84%
+hits the x-axis, the firm
+that produces big Q1,
+
+00:36:39.310 --> 00:36:42.210 align:middle line:84%
+that marginal firm
+earns zero profit.
+
+00:36:42.210 --> 00:36:44.220 align:middle line:84%
+The price equals the
+marginal cost equals
+
+00:36:44.220 --> 00:36:46.500 align:middle line:90%
+the minimum average cost.
+
+00:36:46.500 --> 00:36:49.530 align:middle line:84%
+But all the other firms
+to the left earn profit.
+
+00:36:49.530 --> 00:36:51.900 align:middle line:84%
+They're the Pakistan
+cotton producers.
+
+00:36:51.900 --> 00:36:54.360 align:middle line:84%
+All the other firms to the
+left are earning profits
+
+00:36:54.360 --> 00:36:56.940 align:middle line:84%
+because the price is above
+their marginal cost, which
+
+00:36:56.940 --> 00:36:58.920 align:middle line:90%
+is their average cost.
+
+00:36:58.920 --> 00:37:01.920 align:middle line:84%
+So if you think about
+a market, there's
+
+00:37:01.920 --> 00:37:04.620 align:middle line:84%
+profit being made by all
+the particularly efficient
+
+00:37:04.620 --> 00:37:05.230 align:middle line:90%
+producers.
+
+00:37:05.230 --> 00:37:08.250 align:middle line:84%
+As long as demand
+hits the supply curve
+
+00:37:08.250 --> 00:37:12.270 align:middle line:84%
+at some point above
+the first producer,
+
+00:37:12.270 --> 00:37:13.390 align:middle line:90%
+this profit is being made.
+
+00:37:13.390 --> 00:37:14.980 align:middle line:84%
+This is like the
+example with cotton,
+
+00:37:14.980 --> 00:37:16.772 align:middle line:84%
+but instead of a
+step-wise supply function,
+
+00:37:16.772 --> 00:37:19.720 align:middle line:84%
+it's a constant supply function,
+a linear supply function.
+
+00:37:19.720 --> 00:37:21.750 align:middle line:84%
+And what you see is
+the same intuition.
+
+00:37:21.750 --> 00:37:23.820 align:middle line:84%
+That there's a bunch
+of providers of gas.
+
+00:37:23.820 --> 00:37:28.150 align:middle line:84%
+On the very left is the most
+efficient provider of gas.
+
+00:37:28.150 --> 00:37:31.690 align:middle line:90%
+Their marginal cost is epsilon.
+
+00:37:31.690 --> 00:37:33.500 align:middle line:84%
+They can produce
+gas for epsilon,
+
+00:37:33.500 --> 00:37:35.540 align:middle line:90%
+yet they get $3 a gallon.
+
+00:37:35.540 --> 00:37:37.510 align:middle line:90%
+That's all profit to them.
+
+00:37:37.510 --> 00:37:39.760 align:middle line:90%
+$3 minus epsilon.
+
+00:37:39.760 --> 00:37:42.620 align:middle line:84%
+As you move to the right,
+marginal cost rises.
+
+00:37:42.620 --> 00:37:44.260 align:middle line:90%
+So profit falls.
+
+00:37:44.260 --> 00:37:47.570 align:middle line:84%
+Until you reach Point
+A. For that producer,
+
+00:37:47.570 --> 00:37:48.970 align:middle line:84%
+marginal cost
+equals average cost
+
+00:37:48.970 --> 00:37:52.010 align:middle line:84%
+equals 3, which equals
+price of profits, or zero.
+
+00:37:52.010 --> 00:37:53.140 align:middle line:90%
+So they're indifferent.
+
+00:37:53.140 --> 00:37:55.780 align:middle line:84%
+And no one enters to
+the right of that.
+
+00:37:55.780 --> 00:37:57.640 align:middle line:84%
+So this is a linear
+representation
+
+00:37:57.640 --> 00:38:01.150 align:middle line:84%
+of the step-wise example
+we did last time.
+
+00:38:01.150 --> 00:38:04.220 align:middle line:84%
+So consumer surplus
+is your well-being.
+
+00:38:04.220 --> 00:38:06.130 align:middle line:90%
+Produce surplus is profits.
+
+00:38:06.130 --> 00:38:07.290 align:middle line:90%
+Questions about that?
+
+00:38:07.290 --> 00:38:09.970 align:middle line:90%
+
+
+00:38:09.970 --> 00:38:11.176 align:middle line:90%
+OK.
+
+00:38:11.176 --> 00:38:14.920 align:middle line:84%
+Now, armed with
+that, we can go on
+
+00:38:14.920 --> 00:38:18.430 align:middle line:84%
+and prove what Paul
+Samuelson modestly
+
+00:38:18.430 --> 00:38:23.370 align:middle line:84%
+labeled the First Fundamental
+Theorem of Welfare Economics.
+
+00:38:23.370 --> 00:38:25.370 align:middle line:84%
+Paul Samuelson, besides
+being a great economist,
+
+00:38:25.370 --> 00:38:26.420 align:middle line:90%
+was not a humble man.
+
+00:38:26.420 --> 00:38:29.970 align:middle line:84%
+I think his thesis was called
+something like economics.
+
+00:38:29.970 --> 00:38:31.580 align:middle line:84%
+You remember what
+he [INAUDIBLE].
+
+00:38:31.580 --> 00:38:34.590 align:middle line:84%
+Something like, discovering
+economics, inventing economics,
+
+00:38:34.590 --> 00:38:35.490 align:middle line:90%
+something like that.
+
+00:38:35.490 --> 00:38:38.870 align:middle line:84%
+Like, he was properly
+proud of what he was doing.
+
+00:38:38.870 --> 00:38:40.940 align:middle line:84%
+And he called this the
+First Fundamental Theorem
+
+00:38:40.940 --> 00:38:49.913 align:middle line:84%
+of Welfare Economics, which
+is that competition maximizes
+
+00:38:49.913 --> 00:38:50.413 align:middle line:90%
+welfare.
+
+00:38:50.413 --> 00:38:53.630 align:middle line:90%
+
+
+00:38:53.630 --> 00:38:56.550 align:middle line:90%
+Competition maximizes welfare.
+
+00:38:56.550 --> 00:39:00.410 align:middle line:84%
+It's a bold statement that
+says that the equilibrium we
+
+00:39:00.410 --> 00:39:04.560 align:middle line:84%
+got to last time,
+in a positive sense,
+
+00:39:04.560 --> 00:39:06.870 align:middle line:84%
+we showed the
+equilibrium last time,
+
+00:39:06.870 --> 00:39:09.530 align:middle line:84%
+is also, in a normative
+sense, the best
+
+00:39:09.530 --> 00:39:12.140 align:middle line:90%
+possible place we can be.
+
+00:39:12.140 --> 00:39:16.820 align:middle line:84%
+To see that, let's
+go to Figure 9-12.
+
+00:39:16.820 --> 00:39:21.480 align:middle line:84%
+This shows a demand and
+supply curve in equilibrium,
+
+00:39:21.480 --> 00:39:25.490 align:middle line:84%
+in competitive equilibrium,
+at point little e1,
+
+00:39:25.490 --> 00:39:31.520 align:middle line:84%
+where there's Q1 units per year
+being produced at a price of P1.
+
+00:39:31.520 --> 00:39:35.840 align:middle line:90%
+That's the initial equilibrium.
+
+00:39:35.840 --> 00:39:40.370 align:middle line:84%
+You can see-- and the consumer
+surplus in this example.
+
+00:39:40.370 --> 00:39:42.283 align:middle line:90%
+Well, somebody tell me.
+
+00:39:42.283 --> 00:39:43.200 align:middle line:90%
+Use the letters there.
+
+00:39:43.200 --> 00:39:45.668 align:middle line:84%
+What is the consumer
+surplus at point e1?
+
+00:39:45.668 --> 00:39:47.210 align:middle line:84%
+Someone raise their
+hand and tell me.
+
+00:39:47.210 --> 00:39:50.300 align:middle line:84%
+What letters represent
+consumer surplus?
+
+00:39:50.300 --> 00:39:51.650 align:middle line:90%
+Yeah.
+
+00:39:51.650 --> 00:39:53.280 align:middle line:90%
+R plus V. Exactly.
+
+00:39:53.280 --> 00:39:55.860 align:middle line:84%
+Same person, what letters
+represent producer surplus?
+
+00:39:55.860 --> 00:39:57.458 align:middle line:90%
+AUDIENCE: S plus T plus U.
+
+00:39:57.458 --> 00:39:58.250 align:middle line:90%
+PROFESSOR: Exactly.
+
+00:39:58.250 --> 00:40:03.920 align:middle line:84%
+So producer surplus is R
+plus V. So consumer surplus
+
+00:40:03.920 --> 00:40:09.020 align:middle line:84%
+equals R plus V. Producer
+surplus equals S plus T
+
+00:40:09.020 --> 00:40:17.120 align:middle line:84%
+plus U. You can see that
+the sum of those two
+
+00:40:17.120 --> 00:40:21.350 align:middle line:90%
+is maximized at point e1.
+
+00:40:21.350 --> 00:40:24.560 align:middle line:84%
+And we're going
+to define welfare
+
+00:40:24.560 --> 00:40:29.880 align:middle line:84%
+as just the sum of consumer
+surplus plus producer surplus.
+
+00:40:29.880 --> 00:40:32.243 align:middle line:84%
+Samuelson said, look, I
+have no strong feeling
+
+00:40:32.243 --> 00:40:33.660 align:middle line:84%
+about whether you
+should care more
+
+00:40:33.660 --> 00:40:34.900 align:middle line:90%
+about consumers or producers.
+
+00:40:34.900 --> 00:40:36.070 align:middle line:90%
+Producers hire workers.
+
+00:40:36.070 --> 00:40:37.180 align:middle line:90%
+We care about them too.
+
+00:40:37.180 --> 00:40:38.910 align:middle line:84%
+Let's just use an
+indifferent-- let's
+
+00:40:38.910 --> 00:40:41.250 align:middle line:84%
+just say social welfare
+is the sum of the two.
+
+00:40:41.250 --> 00:40:43.830 align:middle line:84%
+Let's just say that the
+total welfare society is just
+
+00:40:43.830 --> 00:40:46.920 align:middle line:84%
+the surplus produced on
+both sides of a transaction.
+
+00:40:46.920 --> 00:40:49.450 align:middle line:84%
+A transaction produces
+consumer surplus.
+
+00:40:49.450 --> 00:40:51.610 align:middle line:90%
+It produces producer surplus.
+
+00:40:51.610 --> 00:40:54.930 align:middle line:84%
+We'll add them up and
+call that welfare.
+
+00:40:54.930 --> 00:41:01.230 align:middle line:84%
+Well, you can see that concept
+will be maximized at point e1.
+
+00:41:01.230 --> 00:41:03.520 align:middle line:90%
+So let's do a simple example.
+
+00:41:03.520 --> 00:41:09.270 align:middle line:84%
+Imagine that you are someone
+who says, that's ridiculous.
+
+00:41:09.270 --> 00:41:11.070 align:middle line:84%
+Welfare is always
+better if prices
+
+00:41:11.070 --> 00:41:14.200 align:middle line:84%
+are lower because consumers
+get a better deal.
+
+00:41:14.200 --> 00:41:16.600 align:middle line:90%
+So I'm going to set a price cap.
+
+00:41:16.600 --> 00:41:21.060 align:middle line:84%
+I'm going to say, producers
+cannot charge more than P2.
+
+00:41:21.060 --> 00:41:25.270 align:middle line:90%
+A price ceiling of P2.
+
+00:41:25.270 --> 00:41:27.250 align:middle line:90%
+Well, what happens?
+
+00:41:27.250 --> 00:41:33.040 align:middle line:84%
+At P2, producers
+say, well, look,
+
+00:41:33.040 --> 00:41:36.970 align:middle line:84%
+if you can only give me P2,
+I'm only going to produce Q2.
+
+00:41:36.970 --> 00:41:39.520 align:middle line:90%
+I have to be on my supply curve.
+
+00:41:39.520 --> 00:41:42.230 align:middle line:84%
+My willingness to
+supply at P2 is Q2.
+
+00:41:42.230 --> 00:41:45.790 align:middle line:90%
+So I'm willing to produce Q2.
+
+00:41:45.790 --> 00:41:49.700 align:middle line:84%
+So the market has
+Q2 at price P2.
+
+00:41:49.700 --> 00:41:52.210 align:middle line:84%
+Well, what happens
+in that situation?
+
+00:41:52.210 --> 00:41:55.870 align:middle line:84%
+Well, what happens
+to consumer surplus?
+
+00:41:55.870 --> 00:41:57.170 align:middle line:90%
+It falls.
+
+00:41:57.170 --> 00:42:01.960 align:middle line:84%
+It falls by the amount
+V. It falls because there
+
+00:42:01.960 --> 00:42:05.170 align:middle line:84%
+are transactions that
+make consumers happy
+
+00:42:05.170 --> 00:42:07.450 align:middle line:90%
+that are not happening.
+
+00:42:07.450 --> 00:42:08.352 align:middle line:90%
+It's critical.
+
+00:42:08.352 --> 00:42:10.810 align:middle line:84%
+This is the key thing with
+welfare economics for consumers,
+
+00:42:10.810 --> 00:42:12.050 align:middle line:90%
+or for both sides.
+
+00:42:12.050 --> 00:42:15.850 align:middle line:84%
+A transaction that produces
+surplus that goes away
+
+00:42:15.850 --> 00:42:18.670 align:middle line:90%
+is welfare reducing.
+
+00:42:18.670 --> 00:42:21.470 align:middle line:84%
+Here's a transaction
+that produces surplus.
+
+00:42:21.470 --> 00:42:24.840 align:middle line:84%
+Consumers got benefits
+from going Q2 to Q1,
+
+00:42:24.840 --> 00:42:26.100 align:middle line:90%
+they no longer get them.
+
+00:42:26.100 --> 00:42:32.810 align:middle line:84%
+So consumer surplus
+is down by the area V.
+
+00:42:32.810 --> 00:42:36.870 align:middle line:84%
+Producer surplus is
+down by two things.
+
+00:42:36.870 --> 00:42:39.110 align:middle line:84%
+First of all,
+producers no longer
+
+00:42:39.110 --> 00:42:41.190 align:middle line:84%
+have transactions
+that made them happy.
+
+00:42:41.190 --> 00:42:45.150 align:middle line:84%
+They wanted to sell
+between Q2 to Q1 units,
+
+00:42:45.150 --> 00:42:48.950 align:middle line:84%
+and that gave them a
+surplus of U. That's gone.
+
+00:42:48.950 --> 00:42:51.020 align:middle line:90%
+But that's not all.
+
+00:42:51.020 --> 00:42:55.190 align:middle line:84%
+What also is gone is
+that now they lost
+
+00:42:55.190 --> 00:43:00.120 align:middle line:90%
+the area S. But is that gone?
+
+00:43:00.120 --> 00:43:01.230 align:middle line:90%
+Is S gone?
+
+00:43:01.230 --> 00:43:02.550 align:middle line:90%
+What happens to S?
+
+00:43:02.550 --> 00:43:03.450 align:middle line:90%
+Yeah.
+
+00:43:03.450 --> 00:43:05.033 align:middle line:84%
+AUDIENCE: It becomes
+consumer surplus.
+
+00:43:05.033 --> 00:43:07.610 align:middle line:84%
+PROFESSOR: It becomes
+consumer surplus.
+
+00:43:07.610 --> 00:43:10.600 align:middle line:84%
+S goes away and gets
+added to consumer surplus.
+
+00:43:10.600 --> 00:43:13.910 align:middle line:90%
+
+
+00:43:13.910 --> 00:43:18.140 align:middle line:84%
+So what has happened
+here is two things.
+
+00:43:18.140 --> 00:43:21.390 align:middle line:84%
+First of all, by doing
+this intervention,
+
+00:43:21.390 --> 00:43:23.100 align:middle line:84%
+by setting this
+price ceiling, we've
+
+00:43:23.100 --> 00:43:28.090 align:middle line:84%
+taken the area S and given it
+from producers to consumers.
+
+00:43:28.090 --> 00:43:28.720 align:middle line:90%
+See that?
+
+00:43:28.720 --> 00:43:30.220 align:middle line:84%
+Look at the new
+consumer surplus.
+
+00:43:30.220 --> 00:43:33.240 align:middle line:84%
+The new consumer
+surplus is S plus R.
+
+00:43:33.240 --> 00:43:36.000 align:middle line:90%
+So we've given S to consumers.
+
+00:43:36.000 --> 00:43:37.843 align:middle line:90%
+That is what we call a transfer.
+
+00:43:37.843 --> 00:43:41.520 align:middle line:90%
+
+
+00:43:41.520 --> 00:43:48.090 align:middle line:84%
+We have transferred surplus
+from one party to another.
+
+00:43:48.090 --> 00:43:50.520 align:middle line:84%
+In this case, we've
+transferred surplus,
+
+00:43:50.520 --> 00:43:52.770 align:middle line:84%
+which we can measure as
+dollars, literally transferred
+
+00:43:52.770 --> 00:43:57.130 align:middle line:84%
+that amount of dollars, S, and
+taking it away from producers,
+
+00:43:57.130 --> 00:43:58.920 align:middle line:90%
+give it to consumers.
+
+00:43:58.920 --> 00:44:01.030 align:middle line:90%
+Now how do we feel about that?
+
+00:44:01.030 --> 00:44:02.860 align:middle line:84%
+Well, we're indifferent
+about that, right?
+
+00:44:02.860 --> 00:44:05.027 align:middle line:84%
+Because all we care is
+consumers plus producer plus.
+
+00:44:05.027 --> 00:44:07.230 align:middle line:90%
+We don't care about transfers.
+
+00:44:07.230 --> 00:44:09.690 align:middle line:84%
+So the movement of S
+from one to the other
+
+00:44:09.690 --> 00:44:14.400 align:middle line:84%
+is irrelevant for total welfare,
+because welfare is the sum.
+
+00:44:14.400 --> 00:44:17.980 align:middle line:84%
+So transfers are
+irrelevant for welfare.
+
+00:44:17.980 --> 00:44:19.540 align:middle line:84%
+If you take something
+from one party,
+
+00:44:19.540 --> 00:44:23.280 align:middle line:84%
+give it to another,
+that doesn't matter.
+
+00:44:23.280 --> 00:44:26.260 align:middle line:84%
+What matters is
+that along the way,
+
+00:44:26.260 --> 00:44:29.760 align:middle line:90%
+the and you have disappeared.
+
+00:44:29.760 --> 00:44:32.190 align:middle line:90%
+Literally, they're gone.
+
+00:44:32.190 --> 00:44:37.590 align:middle line:90%
+We call that deadweight loss.
+
+00:44:37.590 --> 00:44:39.460 align:middle line:90%
+Deadweight loss.
+
+00:44:39.460 --> 00:44:42.960 align:middle line:84%
+Deadweight loss is
+the net reduction
+
+00:44:42.960 --> 00:44:48.780 align:middle line:84%
+in welfare from trades
+that are not made.
+
+00:44:48.780 --> 00:44:52.590 align:middle line:84%
+When there are trades that would
+make both parties better off
+
+00:44:52.590 --> 00:44:55.300 align:middle line:84%
+and they don't get
+made, that is bad.
+
+00:44:55.300 --> 00:44:56.920 align:middle line:90%
+That is a loss in welfare.
+
+00:44:56.920 --> 00:45:00.030 align:middle line:84%
+We are worse off as a society,
+in this perfectly competitive
+
+00:45:00.030 --> 00:45:05.400 align:middle line:84%
+market, if there are trades that
+would make both sides better off
+
+00:45:05.400 --> 00:45:07.710 align:middle line:90%
+and they don't get made.
+
+00:45:07.710 --> 00:45:10.140 align:middle line:90%
+We are worse off.
+
+00:45:10.140 --> 00:45:15.130 align:middle line:84%
+That is why the competitive
+equilibrium maximizes welfare.
+
+00:45:15.130 --> 00:45:17.640 align:middle line:84%
+Because every trade
+people want to make
+
+00:45:17.640 --> 00:45:21.130 align:middle line:84%
+and the firms are willing
+to do with them gets made.
+
+00:45:21.130 --> 00:45:24.220 align:middle line:84%
+Anything else takes
+away trades that
+
+00:45:24.220 --> 00:45:25.720 align:middle line:90%
+make both parties better off.
+
+00:45:25.720 --> 00:45:28.888 align:middle line:84%
+And by definition,
+that lowers welfare.
+
+00:45:28.888 --> 00:45:31.180 align:middle line:84%
+A trade that makes both
+parties better off, or at least
+
+00:45:31.180 --> 00:45:33.920 align:middle line:84%
+makes one party better off and
+the other party no worse off,
+
+00:45:33.920 --> 00:45:38.800 align:middle line:90%
+technically, should happen.
+
+00:45:38.800 --> 00:45:41.500 align:middle line:90%
+That raises welfare.
+
+00:45:41.500 --> 00:45:46.610 align:middle line:84%
+Now, this is, of
+course, a conclusion
+
+00:45:46.610 --> 00:45:48.710 align:middle line:84%
+under a very particular
+set of assumptions.
+
+00:45:48.710 --> 00:45:51.190 align:middle line:84%
+We can go back to the
+very first lecture.
+
+00:45:51.190 --> 00:45:53.500 align:middle line:84%
+Under these assumptions,
+we should let people
+
+00:45:53.500 --> 00:45:56.560 align:middle line:90%
+sell their kidneys on eBay.
+
+00:45:56.560 --> 00:46:00.440 align:middle line:84%
+The poor person who sells
+their kidney is better off.
+
+00:46:00.440 --> 00:46:02.917 align:middle line:84%
+The rich person who buys it
+and stays alive is better off.
+
+00:46:02.917 --> 00:46:05.000 align:middle line:84%
+That's a transaction made
+both parties better off.
+
+00:46:05.000 --> 00:46:06.640 align:middle line:90%
+We should let it happen.
+
+00:46:06.640 --> 00:46:08.230 align:middle line:84%
+We discussed in
+the first lecture
+
+00:46:08.230 --> 00:46:10.390 align:middle line:84%
+why I might not like that,
+for reasons of equity,
+
+00:46:10.390 --> 00:46:12.470 align:middle line:84%
+or because the market
+might not work well.
+
+00:46:12.470 --> 00:46:15.730 align:middle line:84%
+Well, those are all reasons why
+the model we've discussed so far
+
+00:46:15.730 --> 00:46:17.590 align:middle line:90%
+breaks down.
+
+00:46:17.590 --> 00:46:19.370 align:middle line:90%
+We're not getting there yet.
+
+00:46:19.370 --> 00:46:21.930 align:middle line:84%
+Well, remember, economics,
+I said at the beginning,
+
+00:46:21.930 --> 00:46:23.820 align:middle line:84%
+is fundamentally a
+right-wing science.
+
+00:46:23.820 --> 00:46:24.390 align:middle line:90%
+Maybe I didn't say it.
+
+00:46:24.390 --> 00:46:25.920 align:middle line:84%
+Maybe I'll say it now
+for the first time.
+
+00:46:25.920 --> 00:46:27.503 align:middle line:84%
+So finally, it's a
+right-wing science.
+
+00:46:27.503 --> 00:46:30.950 align:middle line:84%
+Economics starts with,
+the market knows best.
+
+00:46:30.950 --> 00:46:34.760 align:middle line:84%
+It starts with the first
+fundamental welfare theorem,
+
+00:46:34.760 --> 00:46:39.050 align:middle line:84%
+which is that, under
+the set of assumptions
+
+00:46:39.050 --> 00:46:43.370 align:middle line:84%
+of perfect competition,
+the best thing to do
+
+00:46:43.370 --> 00:46:46.460 align:middle line:90%
+is just let the market rip.
+
+00:46:46.460 --> 00:46:48.810 align:middle line:84%
+We will come back in
+a couple of lectures,
+
+00:46:48.810 --> 00:46:51.630 align:middle line:84%
+start talking about why those
+assumptions might not be true.
+
+00:46:51.630 --> 00:46:54.698 align:middle line:90%
+But let's not jump ahead.
+
+00:46:54.698 --> 00:46:56.240 align:middle line:84%
+This is our jumping
+off point for all
+
+00:46:56.240 --> 00:46:58.670 align:middle line:84%
+of economics, this
+fundamental theorem,
+
+00:46:58.670 --> 00:47:02.000 align:middle line:90%
+is that the market knows best.
+
+00:47:02.000 --> 00:47:04.910 align:middle line:84%
+That welfare is maximized by
+just letting the perfectly
+
+00:47:04.910 --> 00:47:07.810 align:middle line:90%
+competitive market rip.
+
+00:47:07.810 --> 00:47:09.480 align:middle line:90%
+That's the key conclusion here.
+
+00:47:09.480 --> 00:47:10.740 align:middle line:90%
+We'll stop now.
+
+00:47:10.740 --> 00:47:12.500 align:middle line:90%
+No class on Monday.
+
+00:47:12.500 --> 00:47:15.220 align:middle line:84%
+And I'll see you
+all on Wednesday.
+
+00:47:15.220 --> 00:47:21.000 align:middle line:90%

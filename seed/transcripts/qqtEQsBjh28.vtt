@@ -1,0 +1,5614 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.892 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.892 --> 00:00:04.338 align:middle line:90%
+[RUSTLING]
+
+00:00:04.338 --> 00:00:06.748 align:middle line:90%
+[CLICKING]
+
+00:00:06.748 --> 00:00:11.408 align:middle line:90%
+
+
+00:00:11.408 --> 00:00:12.950 align:middle line:84%
+BERTHOLD HORN: We're
+starting to talk
+
+00:00:12.950 --> 00:00:17.180 align:middle line:84%
+about what determines
+brightness in an image
+
+00:00:17.180 --> 00:00:21.260 align:middle line:90%
+and how we can exploit that.
+
+00:00:21.260 --> 00:00:26.060 align:middle line:84%
+And we introduced the
+idea of a gradient space.
+
+00:00:26.060 --> 00:00:34.720 align:middle line:90%
+
+
+00:00:34.720 --> 00:00:35.260 align:middle line:90%
+Why?
+
+00:00:35.260 --> 00:00:38.410 align:middle line:84%
+Well, because
+brightness is going
+
+00:00:38.410 --> 00:00:41.800 align:middle line:84%
+to depend on the
+illumination, obviously,
+
+00:00:41.800 --> 00:00:46.730 align:middle line:84%
+and it's going to depend on
+the geometry of the situation,
+
+00:00:46.730 --> 00:00:50.110 align:middle line:90%
+including surface orientation.
+
+00:00:50.110 --> 00:00:54.160 align:middle line:84%
+Obviously, the amount of light
+falling on the surface will,
+
+00:00:54.160 --> 00:00:57.910 align:middle line:84%
+per unit area, will
+depend on its orientation.
+
+00:00:57.910 --> 00:01:00.400 align:middle line:84%
+And then different
+types of surfaces
+
+00:01:00.400 --> 00:01:03.170 align:middle line:84%
+will reflect that light
+in different ways.
+
+00:01:03.170 --> 00:01:07.610 align:middle line:84%
+In any case, we expect
+that the brightness
+
+00:01:07.610 --> 00:01:10.550 align:middle line:84%
+we observe in an image
+is going to depend
+
+00:01:10.550 --> 00:01:14.090 align:middle line:84%
+on the surface orientation
+of the corresponding patch
+
+00:01:14.090 --> 00:01:15.800 align:middle line:90%
+on an object.
+
+00:01:15.800 --> 00:01:19.610 align:middle line:84%
+And so we need to talk about
+the orientation of the patch.
+
+00:01:19.610 --> 00:01:27.080 align:middle line:84%
+And we had unit normals,
+and then we had p and q,
+
+00:01:27.080 --> 00:01:34.340 align:middle line:84%
+but these are just convenient
+shorthands for those slopes
+
+00:01:34.340 --> 00:01:39.990 align:middle line:84%
+in the image, slopes
+on the surface.
+
+00:01:39.990 --> 00:01:41.990 align:middle line:84%
+So those are
+derivatives of height
+
+00:01:41.990 --> 00:01:46.130 align:middle line:84%
+rather than derivatives
+of brightness.
+
+00:01:46.130 --> 00:01:51.500 align:middle line:84%
+And then since we were busy
+with photometric stereo
+
+00:01:51.500 --> 00:02:08.410 align:middle line:84%
+and we just talked a bit
+about Lambertian surfaces,
+
+00:02:08.410 --> 00:02:11.980 align:middle line:84%
+which have a property that
+their brightness depends
+
+00:02:11.980 --> 00:02:15.070 align:middle line:84%
+on the cosine of
+the incident angle
+
+00:02:15.070 --> 00:02:17.810 align:middle line:84%
+and it does not depend
+on the viewing direction.
+
+00:02:17.810 --> 00:02:22.090 align:middle line:84%
+So a surface of that type will
+appear pretty much equally
+
+00:02:22.090 --> 00:02:27.290 align:middle line:84%
+bright from all viewing
+points that you might have,
+
+00:02:27.290 --> 00:02:34.520 align:middle line:84%
+which is fairly common for
+material on our human scale.
+
+00:02:34.520 --> 00:02:38.480 align:middle line:84%
+So what determines how
+surfaces reflect light?
+
+00:02:38.480 --> 00:02:40.580 align:middle line:84%
+Well, we're getting into
+that, but largely it's
+
+00:02:40.580 --> 00:02:41.900 align:middle line:90%
+microstructure.
+
+00:02:41.900 --> 00:02:47.110 align:middle line:84%
+You know, photons get into
+the fibers in my paper,
+
+00:02:47.110 --> 00:02:49.270 align:middle line:84%
+they bounce around,
+they come back out again
+
+00:02:49.270 --> 00:02:50.988 align:middle line:90%
+in a different direction.
+
+00:02:50.988 --> 00:02:53.530 align:middle line:84%
+And that's what determines how
+bright the surface will appear
+
+00:02:53.530 --> 00:02:56.240 align:middle line:90%
+from a certain direction.
+
+00:02:56.240 --> 00:03:00.900 align:middle line:84%
+And so a lot depends on
+the imaging situation.
+
+00:03:00.900 --> 00:03:06.410 align:middle line:84%
+If I'm looking at the moon,
+what constitute microstructure
+
+00:03:06.410 --> 00:03:10.610 align:middle line:84%
+are craters, not
+fibers of paper.
+
+00:03:10.610 --> 00:03:16.240 align:middle line:84%
+So as we'll discuss
+later, Lambertian surfaces
+
+00:03:16.240 --> 00:03:21.010 align:middle line:84%
+or near Lambertian surfaces
+are fairly common in our world.
+
+00:03:21.010 --> 00:03:24.430 align:middle line:84%
+A lot of matte surfaces are
+pretty good approximations,
+
+00:03:24.430 --> 00:03:26.710 align:middle line:90%
+snow and whatever.
+
+00:03:26.710 --> 00:03:31.330 align:middle line:84%
+But they don't necessarily apply
+when we go to microscopic scale
+
+00:03:31.330 --> 00:03:34.990 align:middle line:90%
+or to a cosmic scale.
+
+00:03:34.990 --> 00:03:41.860 align:middle line:84%
+Anyway, so Lambertian
+is a handy approximation
+
+00:03:41.860 --> 00:03:43.450 align:middle line:90%
+for some surfaces.
+
+00:03:43.450 --> 00:03:48.720 align:middle line:84%
+And we can address
+it in different ways.
+
+00:03:48.720 --> 00:03:52.120 align:middle line:84%
+And if we expand
+out that end on s,
+
+00:03:52.120 --> 00:03:58.450 align:middle line:84%
+you may remember we got
+something like this,
+
+00:03:58.450 --> 00:04:00.120 align:middle line:90%
+which is linear in p and q.
+
+00:04:00.120 --> 00:04:02.500 align:middle line:90%
+So that's the good part.
+
+00:04:02.500 --> 00:04:05.310 align:middle line:84%
+But then unfortunately,
+we divide by this term
+
+00:04:05.310 --> 00:04:09.060 align:middle line:84%
+here, which is not
+linear in p and q.
+
+00:04:09.060 --> 00:04:15.680 align:middle line:84%
+And there's also this
+term, although we
+
+00:04:15.680 --> 00:04:19.110 align:middle line:84%
+don't worry too much about
+that because that's a constant.
+
+00:04:19.110 --> 00:04:23.480 align:middle line:84%
+If the light source is
+somewhere as defined by ps qs,
+
+00:04:23.480 --> 00:04:25.190 align:middle line:90%
+then that's a constant.
+
+00:04:25.190 --> 00:04:27.230 align:middle line:84%
+And I'm going to get
+tired of writing that,
+
+00:04:27.230 --> 00:04:34.280 align:middle line:84%
+so I'm just going to introduce
+a constant rs to represent it.
+
+00:04:34.280 --> 00:04:36.500 align:middle line:84%
+And then we went
+through the business
+
+00:04:36.500 --> 00:04:38.810 align:middle line:90%
+of what are the isophotes.
+
+00:04:38.810 --> 00:04:41.390 align:middle line:84%
+Well, that's where this
+expression is constant.
+
+00:04:41.390 --> 00:04:44.420 align:middle line:84%
+And we can get rid of the
+square root by squaring.
+
+00:04:44.420 --> 00:04:47.060 align:middle line:84%
+And if we do that, we end
+up with an expression, which
+
+00:04:47.060 --> 00:04:49.295 align:middle line:90%
+is second order in p and q.
+
+00:04:49.295 --> 00:04:53.780 align:middle line:84%
+So it's got p's, p squared,
+q squared, pq, p and q,
+
+00:04:53.780 --> 00:04:54.950 align:middle line:90%
+and constant.
+
+00:04:54.950 --> 00:05:00.880 align:middle line:84%
+And plotting those
+gives us conic sections.
+
+00:05:00.880 --> 00:05:10.030 align:middle line:84%
+And in particular, we end
+up with a diagram like this.
+
+00:05:10.030 --> 00:05:14.560 align:middle line:90%
+
+
+00:05:14.560 --> 00:05:15.830 align:middle line:90%
+And what is this?
+
+00:05:15.830 --> 00:05:18.730 align:middle line:84%
+Well, this says if you
+tell me what the surface
+
+00:05:18.730 --> 00:05:20.860 align:middle line:84%
+orientation is, I can
+tell you how bright it's
+
+00:05:20.860 --> 00:05:22.480 align:middle line:90%
+supposed to look.
+
+00:05:22.480 --> 00:05:28.400 align:middle line:84%
+So again, imagine a terrain
+built above the floor.
+
+00:05:28.400 --> 00:05:32.200 align:middle line:84%
+And I don't know-- x-axis to
+the right and y-axis forward.
+
+00:05:32.200 --> 00:05:36.100 align:middle line:84%
+Then I can take the
+derivative in the x direction.
+
+00:05:36.100 --> 00:05:37.270 align:middle line:90%
+That's p.
+
+00:05:37.270 --> 00:05:39.580 align:middle line:84%
+And I can take the derivative
+in the y direction.
+
+00:05:39.580 --> 00:05:41.176 align:middle line:90%
+That's q.
+
+00:05:41.176 --> 00:05:45.520 align:middle line:84%
+And those define the orientation
+locally of that surface.
+
+00:05:45.520 --> 00:05:47.440 align:middle line:84%
+Of course, it might
+be a different p
+
+00:05:47.440 --> 00:05:49.690 align:middle line:90%
+and q somewhere else.
+
+00:05:49.690 --> 00:05:52.300 align:middle line:84%
+And that defines a
+point in this plane.
+
+00:05:52.300 --> 00:05:54.850 align:middle line:84%
+And I can go to
+that point and say,
+
+00:05:54.850 --> 00:05:58.120 align:middle line:84%
+what is the value of
+this function there?
+
+00:05:58.120 --> 00:06:01.780 align:middle line:90%
+And that will be the brightness.
+
+00:06:01.780 --> 00:06:04.510 align:middle line:84%
+And this is obviously
+handy in graphics
+
+00:06:04.510 --> 00:06:08.290 align:middle line:84%
+because we can have
+surface models.
+
+00:06:08.290 --> 00:06:13.210 align:middle line:84%
+We can determine not just the
+z position, the depth, but also
+
+00:06:13.210 --> 00:06:14.680 align:middle line:90%
+these derivatives--
+
+00:06:14.680 --> 00:06:16.330 align:middle line:90%
+surface orientation.
+
+00:06:16.330 --> 00:06:20.500 align:middle line:84%
+And then we go to this diagram
+which could be perhaps a lookup
+
+00:06:20.500 --> 00:06:21.940 align:middle line:90%
+table in the computer.
+
+00:06:21.940 --> 00:06:24.970 align:middle line:84%
+And we just look up the
+appropriate gray level
+
+00:06:24.970 --> 00:06:28.850 align:middle line:84%
+to paint at that
+point in the image.
+
+00:06:28.850 --> 00:06:30.270 align:middle line:90%
+That's the forward problem.
+
+00:06:30.270 --> 00:06:32.790 align:middle line:84%
+And we are dealing with
+the inverse problem.
+
+00:06:32.790 --> 00:06:34.970 align:middle line:84%
+So our problem is,
+OK, I have measured
+
+00:06:34.970 --> 00:06:39.680 align:middle line:90%
+the brightness of E equals E1.
+
+00:06:39.680 --> 00:06:42.350 align:middle line:84%
+What can you tell me about
+the surface orientation?
+
+00:06:42.350 --> 00:06:46.610 align:middle line:84%
+Well, it's confined
+to that curve.
+
+00:06:46.610 --> 00:06:50.060 align:middle line:84%
+It's unfortunately not going
+to tell me uniquely what
+
+00:06:50.060 --> 00:06:52.640 align:middle line:90%
+the surface orientation is.
+
+00:06:52.640 --> 00:06:59.960 align:middle line:84%
+But it's restricted
+now to a great deal.
+
+00:06:59.960 --> 00:07:02.790 align:middle line:84%
+And so I need
+additional information.
+
+00:07:02.790 --> 00:07:05.470 align:middle line:84%
+And there are various ways of
+getting additional information.
+
+00:07:05.470 --> 00:07:08.400 align:middle line:84%
+One is to say, well,
+most objects in the world
+
+00:07:08.400 --> 00:07:13.410 align:middle line:84%
+aren't haphazard collections
+of blobs in three space,
+
+00:07:13.410 --> 00:07:15.000 align:middle line:90%
+but they hang together.
+
+00:07:15.000 --> 00:07:16.770 align:middle line:90%
+Objects are solid.
+
+00:07:16.770 --> 00:07:18.690 align:middle line:90%
+They have surfaces.
+
+00:07:18.690 --> 00:07:22.260 align:middle line:84%
+Neighboring points tend to
+often have similar properties.
+
+00:07:22.260 --> 00:07:24.840 align:middle line:84%
+Different parts of this
+table have pretty much
+
+00:07:24.840 --> 00:07:28.740 align:middle line:84%
+the same surface orientation
+until you get to the edge.
+
+00:07:28.740 --> 00:07:33.230 align:middle line:84%
+But that's a hard
+constraint to implement.
+
+00:07:33.230 --> 00:07:35.390 align:middle line:90%
+We'll get to that later.
+
+00:07:35.390 --> 00:07:38.120 align:middle line:84%
+A much easier idea
+is, well, if I
+
+00:07:38.120 --> 00:07:39.860 align:middle line:84%
+illuminate the
+surface differently,
+
+00:07:39.860 --> 00:07:41.660 align:middle line:90%
+I'll get a different map.
+
+00:07:41.660 --> 00:07:45.930 align:middle line:84%
+And I'll get a
+constraint on that map.
+
+00:07:45.930 --> 00:07:49.850 align:middle line:84%
+So for example, suppose I
+move a light source from there
+
+00:07:49.850 --> 00:07:55.595 align:middle line:84%
+to over here, and then
+I draw the same diagram.
+
+00:07:55.595 --> 00:08:01.240 align:middle line:90%
+
+
+00:08:01.240 --> 00:08:03.930 align:middle line:84%
+And now I measure the
+brightness in that second image
+
+00:08:03.930 --> 00:08:05.700 align:middle line:90%
+under different illumination.
+
+00:08:05.700 --> 00:08:09.630 align:middle line:84%
+And let's suppose it comes out
+to be, I don't know, this one,
+
+00:08:09.630 --> 00:08:11.250 align:middle line:90%
+here.
+
+00:08:11.250 --> 00:08:14.790 align:middle line:84%
+Well, then I know that the
+surface orientation is where
+
+00:08:14.790 --> 00:08:18.580 align:middle line:90%
+those two curves intersect.
+
+00:08:18.580 --> 00:08:22.245 align:middle line:84%
+So that's photometric stereo
+done in the graphical way.
+
+00:08:22.245 --> 00:08:26.220 align:middle line:84%
+We've done it before
+in an algebraic way.
+
+00:08:26.220 --> 00:08:28.920 align:middle line:84%
+Of course, that
+algebraic way only
+
+00:08:28.920 --> 00:08:31.360 align:middle line:84%
+worked if we had
+Lambertian surfaces.
+
+00:08:31.360 --> 00:08:33.270 align:middle line:84%
+This is going to
+work for any surface
+
+00:08:33.270 --> 00:08:36.450 align:middle line:84%
+as long as you can draw
+this diagram, which
+
+00:08:36.450 --> 00:08:38.309 align:middle line:90%
+is called a reflectance map.
+
+00:08:38.309 --> 00:08:43.440 align:middle line:90%
+
+
+00:08:43.440 --> 00:08:46.830 align:middle line:84%
+So the reflectance map
+basically is a diagram
+
+00:08:46.830 --> 00:08:49.440 align:middle line:84%
+that shows you for
+every orientation how
+
+00:08:49.440 --> 00:08:54.730 align:middle line:84%
+bright that surface will
+look for that orientation.
+
+00:08:54.730 --> 00:08:59.490 align:middle line:84%
+Now we've talked a lot
+about Lambertian surfaces,
+
+00:08:59.490 --> 00:09:03.240 align:middle line:84%
+and that's mostly because
+they allow us to write down
+
+00:09:03.240 --> 00:09:04.770 align:middle line:90%
+the equations and solve them.
+
+00:09:04.770 --> 00:09:08.740 align:middle line:84%
+But real surfaces aren't
+perfectly Lambertian.
+
+00:09:08.740 --> 00:09:12.010 align:middle line:84%
+And some are dramatically
+non-Lambertian.
+
+00:09:12.010 --> 00:09:14.260 align:middle line:90%
+So what do we do in that case?
+
+00:09:14.260 --> 00:09:17.760 align:middle line:84%
+Well, it's pretty
+easy to imagine
+
+00:09:17.760 --> 00:09:22.590 align:middle line:84%
+we can create a diagram
+like this and use that.
+
+00:09:22.590 --> 00:09:27.930 align:middle line:84%
+And we can perhaps think
+about building a lookup table.
+
+00:09:27.930 --> 00:09:30.510 align:middle line:90%
+Now this is going the wrong way.
+
+00:09:30.510 --> 00:09:34.320 align:middle line:84%
+Here, if you've got p
+and q, you can look up
+
+00:09:34.320 --> 00:09:36.120 align:middle line:90%
+what the brightness should be.
+
+00:09:36.120 --> 00:09:38.710 align:middle line:84%
+We need a table that goes
+in the opposite direction.
+
+00:09:38.710 --> 00:09:41.470 align:middle line:84%
+So let's think about
+how to do that.
+
+00:09:41.470 --> 00:09:44.730 align:middle line:90%
+So one way is to--
+
+00:09:44.730 --> 00:09:47.145 align:middle line:84%
+let's just say a
+normal inversion.
+
+00:09:47.145 --> 00:09:55.460 align:middle line:90%
+
+
+00:09:55.460 --> 00:09:59.770 align:middle line:84%
+One way is to take
+a surface element
+
+00:09:59.770 --> 00:10:03.400 align:middle line:84%
+and look at it under
+different lighting conditions
+
+00:10:03.400 --> 00:10:07.360 align:middle line:84%
+and record what you see
+and then repeat that
+
+00:10:07.360 --> 00:10:09.070 align:middle line:90%
+for different orientations.
+
+00:10:09.070 --> 00:10:10.880 align:middle line:90%
+And you can do that.
+
+00:10:10.880 --> 00:10:13.810 align:middle line:84%
+It's going to get pretty tedious
+because you have to basically
+
+00:10:13.810 --> 00:10:15.970 align:middle line:90%
+explore this whole space.
+
+00:10:15.970 --> 00:10:19.900 align:middle line:84%
+And every cell in this
+space in your lookup table
+
+00:10:19.900 --> 00:10:25.630 align:middle line:84%
+is going to require that
+you reorient that piece.
+
+00:10:25.630 --> 00:10:28.840 align:middle line:84%
+Of course, you can automate
+that and have some robot
+
+00:10:28.840 --> 00:10:31.090 align:middle line:90%
+do the calibration for you.
+
+00:10:31.090 --> 00:10:34.600 align:middle line:84%
+But it's an alternative
+that's often easier
+
+00:10:34.600 --> 00:10:37.870 align:middle line:84%
+is to use a calibration
+object of known shape.
+
+00:10:37.870 --> 00:10:42.630 align:middle line:84%
+And what better than a
+sphere, partly because it's
+
+00:10:42.630 --> 00:10:44.790 align:middle line:90%
+very easy to make a sphere?
+
+00:10:44.790 --> 00:10:46.120 align:middle line:90%
+And what do we do?
+
+00:10:46.120 --> 00:10:48.870 align:middle line:90%
+Well, we take an image.
+
+00:10:48.870 --> 00:10:51.990 align:middle line:84%
+First, we'll have it
+lit up from all sides.
+
+00:10:51.990 --> 00:10:58.330 align:middle line:84%
+And the sphere, of course,
+we'll image as a circle.
+
+00:10:58.330 --> 00:11:03.390 align:middle line:84%
+And presumably the
+brightness inside the circle
+
+00:11:03.390 --> 00:11:05.830 align:middle line:84%
+is going to be much
+larger than outside.
+
+00:11:05.830 --> 00:11:09.090 align:middle line:84%
+So we should be able
+to distinguish the two
+
+00:11:09.090 --> 00:11:14.190 align:middle line:90%
+and fit a circle to this.
+
+00:11:14.190 --> 00:11:16.840 align:middle line:84%
+So we take this image,
+and then we fit a circle.
+
+00:11:16.840 --> 00:11:18.130 align:middle line:90%
+And what does that mean?
+
+00:11:18.130 --> 00:11:23.340 align:middle line:84%
+That means we find estimates
+for the center and the radius
+
+00:11:23.340 --> 00:11:26.550 align:middle line:84%
+such that all points
+within that are bright,
+
+00:11:26.550 --> 00:11:29.700 align:middle line:90%
+and all points out are not.
+
+00:11:29.700 --> 00:11:33.540 align:middle line:84%
+And you can do some
+subtle, clever things
+
+00:11:33.540 --> 00:11:36.930 align:middle line:84%
+to make that accurate
+to subpixels and so on,
+
+00:11:36.930 --> 00:11:40.020 align:middle line:84%
+but we won't talk
+about that now.
+
+00:11:40.020 --> 00:11:41.290 align:middle line:90%
+So what good is that?
+
+00:11:41.290 --> 00:11:46.880 align:middle line:84%
+Well, for a sphere, we have a
+very convenient relationship.
+
+00:11:46.880 --> 00:11:49.400 align:middle line:84%
+If we draw a point
+from the center
+
+00:11:49.400 --> 00:11:53.570 align:middle line:84%
+of the sphere to the
+surface, and then we,
+
+00:11:53.570 --> 00:11:57.830 align:middle line:84%
+at that point on the surface,
+draw a unit vector, guess what?
+
+00:11:57.830 --> 00:12:00.335 align:middle line:90%
+Those are parallel.
+
+00:12:00.335 --> 00:12:02.540 align:middle line:84%
+That's a unique
+property of the sphere.
+
+00:12:02.540 --> 00:12:05.000 align:middle line:84%
+So it makes it really easy
+to know what the surface
+
+00:12:05.000 --> 00:12:07.250 align:middle line:84%
+orientation is because
+we just connect
+
+00:12:07.250 --> 00:12:09.830 align:middle line:84%
+the center of the sphere to
+the point on the surface you're
+
+00:12:09.830 --> 00:12:12.950 align:middle line:90%
+interested in.
+
+00:12:12.950 --> 00:12:16.610 align:middle line:84%
+And of course, this doesn't
+quite apply to the Earth,
+
+00:12:16.610 --> 00:12:18.260 align:middle line:90%
+because it's not a sphere.
+
+00:12:18.260 --> 00:12:21.530 align:middle line:90%
+So need to modify that slightly.
+
+00:12:21.530 --> 00:12:23.780 align:middle line:84%
+And that's why there are
+several different definitions
+
+00:12:23.780 --> 00:12:26.150 align:middle line:84%
+of latitude, depending
+on whether you're
+
+00:12:26.150 --> 00:12:29.300 align:middle line:84%
+talking about the local
+surface normal or the vector
+
+00:12:29.300 --> 00:12:31.460 align:middle line:90%
+from the center of the Earth.
+
+00:12:31.460 --> 00:12:35.180 align:middle line:84%
+And usually we take
+the local surface
+
+00:12:35.180 --> 00:12:41.240 align:middle line:84%
+normal as the definition for
+the angle that's latitude.
+
+00:12:41.240 --> 00:12:42.290 align:middle line:90%
+So now what?
+
+00:12:42.290 --> 00:12:47.990 align:middle line:84%
+Well, we could be a little
+bit more precise here.
+
+00:12:47.990 --> 00:12:54.940 align:middle line:84%
+So we have-- for every
+point in this image now--
+
+00:12:54.940 --> 00:12:58.610 align:middle line:90%
+let's call this point x, y--
+
+00:12:58.610 --> 00:13:01.560 align:middle line:84%
+we can calculate what the
+surface orientation is.
+
+00:13:01.560 --> 00:13:02.940 align:middle line:90%
+And how do we do this?
+
+00:13:02.940 --> 00:13:05.450 align:middle line:84%
+Well, let's start
+with a cross-section.
+
+00:13:05.450 --> 00:13:13.360 align:middle line:90%
+
+
+00:13:13.360 --> 00:13:15.720 align:middle line:84%
+Here, we're looking
+down on the sphere.
+
+00:13:15.720 --> 00:13:18.980 align:middle line:84%
+Now we're looking
+sideways across it.
+
+00:13:18.980 --> 00:13:20.110 align:middle line:90%
+And I don't know.
+
+00:13:20.110 --> 00:13:24.800 align:middle line:90%
+The camera is way up there.
+
+00:13:24.800 --> 00:13:29.630 align:middle line:84%
+So the surface normal
+is parallel to this.
+
+00:13:29.630 --> 00:13:33.830 align:middle line:90%
+
+
+00:13:33.830 --> 00:13:38.390 align:middle line:84%
+It's just-- well, this
+is the point x0, y0, z0,
+
+00:13:38.390 --> 00:13:41.960 align:middle line:90%
+and this is the point x, y, z.
+
+00:13:41.960 --> 00:13:45.060 align:middle line:84%
+And so that's the
+surface normal.
+
+00:13:45.060 --> 00:13:50.820 align:middle line:84%
+So all we really need is
+a formula for z minus z0.
+
+00:13:50.820 --> 00:13:55.710 align:middle line:84%
+We're measuring x and y in the
+image plane, so we know those.
+
+00:13:55.710 --> 00:13:59.730 align:middle line:84%
+We can't measure the depth,
+so we have to calculate that.
+
+00:13:59.730 --> 00:14:03.660 align:middle line:84%
+And of course, it's just
+going to be r0 squared.
+
+00:14:03.660 --> 00:14:09.620 align:middle line:90%
+
+
+00:14:09.620 --> 00:14:10.700 align:middle line:90%
+Where's that come from?
+
+00:14:10.700 --> 00:14:12.200 align:middle line:84%
+Well, it just comes
+from the formula
+
+00:14:12.200 --> 00:14:18.470 align:middle line:84%
+for a sphere, which is that the
+radius vector has a fixed size.
+
+00:14:18.470 --> 00:14:20.930 align:middle line:84%
+x minus x0 squared
+plus y minus y0
+
+00:14:20.930 --> 00:14:24.230 align:middle line:84%
+squared plus z minus z0
+squared is r squared.
+
+00:14:24.230 --> 00:14:28.740 align:middle line:84%
+So having that, we can
+then compute p and q.
+
+00:14:28.740 --> 00:14:41.160 align:middle line:90%
+
+
+00:14:41.160 --> 00:14:44.350 align:middle line:84%
+That comes from the
+formula we had last time.
+
+00:14:44.350 --> 00:14:48.660 align:middle line:84%
+Last time, we showed how
+to compute n from p and q.
+
+00:14:48.660 --> 00:14:51.630 align:middle line:84%
+And we also said you
+can go the other way.
+
+00:14:51.630 --> 00:14:54.750 align:middle line:84%
+If you're given a p and
+q, you can compute n.
+
+00:14:54.750 --> 00:14:57.300 align:middle line:84%
+And so that's where
+that comes from.
+
+00:14:57.300 --> 00:15:01.080 align:middle line:90%
+And you'll notice that--
+
+00:15:01.080 --> 00:15:01.680 align:middle line:90%
+oh, sorry.
+
+00:15:01.680 --> 00:15:02.980 align:middle line:90%
+I think this is plus.
+
+00:15:02.980 --> 00:15:03.480 align:middle line:90%
+Let's see.
+
+00:15:03.480 --> 00:15:05.490 align:middle line:84%
+If we go to the
+right of the center,
+
+00:15:05.490 --> 00:15:08.740 align:middle line:84%
+the vector tilts to the
+right, so it's plus.
+
+00:15:08.740 --> 00:15:09.240 align:middle line:90%
+Sorry.
+
+00:15:09.240 --> 00:15:12.890 align:middle line:90%
+
+
+00:15:12.890 --> 00:15:16.706 align:middle line:90%
+So for every pixel, we can--
+
+00:15:16.706 --> 00:15:20.525 align:middle line:84%
+we know the orientation
+of the surface, p and q.
+
+00:15:20.525 --> 00:15:22.490 align:middle line:90%
+And then we take a picture.
+
+00:15:22.490 --> 00:15:28.500 align:middle line:84%
+And we get a map under
+different lighting conditions.
+
+00:15:28.500 --> 00:15:31.190 align:middle line:84%
+So under one lighting
+condition, we get one--
+
+00:15:31.190 --> 00:15:31.820 align:middle line:90%
+E1.
+
+00:15:31.820 --> 00:15:33.500 align:middle line:90%
+Under another one, we get E2.
+
+00:15:33.500 --> 00:15:35.540 align:middle line:90%
+And let's suppose we take three.
+
+00:15:35.540 --> 00:15:38.390 align:middle line:84%
+So we develop this
+numerical mapping
+
+00:15:38.390 --> 00:15:42.110 align:middle line:84%
+from surface orientation
+to brightness
+
+00:15:42.110 --> 00:15:45.000 align:middle line:84%
+in three pictures taken under
+different lighting conditions.
+
+00:15:45.000 --> 00:15:48.410 align:middle line:84%
+So we're treating pixels
+completely independently.
+
+00:15:48.410 --> 00:15:51.020 align:middle line:84%
+Just think of a single
+point that we're
+
+00:15:51.020 --> 00:15:53.720 align:middle line:84%
+imaging and a single pixel
+that's imaging because we
+
+00:15:53.720 --> 00:15:57.080 align:middle line:90%
+repeat that at all the others.
+
+00:15:57.080 --> 00:16:01.810 align:middle line:84%
+So now that's going
+the wrong way.
+
+00:16:01.810 --> 00:16:05.720 align:middle line:84%
+We really want to
+go the other way.
+
+00:16:05.720 --> 00:16:12.910 align:middle line:84%
+We want to use this information
+so that when we then later take
+
+00:16:12.910 --> 00:16:17.530 align:middle line:84%
+three images of an object under
+the three lighting conditions,
+
+00:16:17.530 --> 00:16:21.430 align:middle line:84%
+we can go to some sort of
+table or some calculation that
+
+00:16:21.430 --> 00:16:22.840 align:middle line:90%
+gives us p and q.
+
+00:16:22.840 --> 00:16:26.540 align:middle line:90%
+So we want to go that way.
+
+00:16:26.540 --> 00:16:31.330 align:middle line:84%
+And in terms of
+the implementation,
+
+00:16:31.330 --> 00:16:33.470 align:middle line:90%
+we left Lambertian behind.
+
+00:16:33.470 --> 00:16:35.030 align:middle line:90%
+Lambertian's nice and analytic.
+
+00:16:35.030 --> 00:16:37.050 align:middle line:84%
+You can invert it and
+do all sorts of stuff.
+
+00:16:37.050 --> 00:16:40.910 align:middle line:84%
+But once we've decided that we
+want to be completely general,
+
+00:16:40.910 --> 00:16:44.070 align:middle line:84%
+then we can't depend on
+analytically inverting things.
+
+00:16:44.070 --> 00:16:46.175 align:middle line:90%
+So let's use a numerical table.
+
+00:16:46.175 --> 00:16:52.910 align:middle line:90%
+
+
+00:16:52.910 --> 00:16:55.030 align:middle line:84%
+And so this is a
+three-dimensional array
+
+00:16:55.030 --> 00:16:57.280 align:middle line:90%
+in the computer.
+
+00:16:57.280 --> 00:17:03.340 align:middle line:84%
+And each little voxel
+here is one entry.
+
+00:17:03.340 --> 00:17:05.530 align:middle line:90%
+And what is in that box?
+
+00:17:05.530 --> 00:17:11.020 align:middle line:84%
+Well, each of these little
+boxes has a p and q.
+
+00:17:11.020 --> 00:17:14.980 align:middle line:84%
+So what I would do is I would
+make the measurement in three
+
+00:17:14.980 --> 00:17:17.589 align:middle line:90%
+image situations-- use them--
+
+00:17:17.589 --> 00:17:27.040 align:middle line:84%
+quantize them to the discrete
+intervals of this lookup table.
+
+00:17:27.040 --> 00:17:28.600 align:middle line:84%
+Go to that place,
+and it tells me
+
+00:17:28.600 --> 00:17:31.570 align:middle line:90%
+what the surface orientation is.
+
+00:17:31.570 --> 00:17:32.890 align:middle line:90%
+So that's what I'd like.
+
+00:17:32.890 --> 00:17:35.110 align:middle line:90%
+But how do I build that?
+
+00:17:35.110 --> 00:17:38.090 align:middle line:90%
+
+
+00:17:38.090 --> 00:17:38.930 align:middle line:90%
+So is that clear?
+
+00:17:38.930 --> 00:17:41.540 align:middle line:84%
+I mean, you can see how
+computationally trivial
+
+00:17:41.540 --> 00:17:42.320 align:middle line:90%
+this is.
+
+00:17:42.320 --> 00:17:45.920 align:middle line:84%
+It costs you nothing just about
+to interpret these images.
+
+00:17:45.920 --> 00:17:49.507 align:middle line:84%
+There's no complicated
+iteration or anything.
+
+00:17:49.507 --> 00:17:50.590 align:middle line:90%
+It's just a table look-up.
+
+00:17:50.590 --> 00:17:54.920 align:middle line:84%
+It's hard to imagine
+anything cheaper than that.
+
+00:17:54.920 --> 00:17:56.950 align:middle line:84%
+So if I can build
+this table, I'll
+
+00:17:56.950 --> 00:18:00.380 align:middle line:84%
+have a very efficient method
+for getting the shape.
+
+00:18:00.380 --> 00:18:01.540 align:middle line:90%
+Well, not quite.
+
+00:18:01.540 --> 00:18:03.870 align:middle line:84%
+We'll get local
+surface orientation.
+
+00:18:03.870 --> 00:18:06.730 align:middle line:84%
+We still have to talk about
+how to patch that together
+
+00:18:06.730 --> 00:18:07.420 align:middle line:90%
+into shape.
+
+00:18:07.420 --> 00:18:10.060 align:middle line:84%
+But for the moment,
+we're just going
+
+00:18:10.060 --> 00:18:13.240 align:middle line:90%
+to get surface orientation.
+
+00:18:13.240 --> 00:18:16.780 align:middle line:84%
+Now what I'm doing then is I'm
+running over this calibration
+
+00:18:16.780 --> 00:18:17.920 align:middle line:90%
+image.
+
+00:18:17.920 --> 00:18:21.220 align:middle line:84%
+And at every pixel,
+I'm looking--
+
+00:18:21.220 --> 00:18:23.330 align:middle line:90%
+I'm computing p and q.
+
+00:18:23.330 --> 00:18:26.800 align:middle line:84%
+And I'm measuring
+E1, E2, and E3.
+
+00:18:26.800 --> 00:18:30.830 align:middle line:84%
+And I use that to put
+something into this table.
+
+00:18:30.830 --> 00:18:34.330 align:middle line:90%
+So I can quantize my E1, E2, E3.
+
+00:18:34.330 --> 00:18:37.600 align:middle line:84%
+That gives me an index
+into this 3D array.
+
+00:18:37.600 --> 00:18:39.940 align:middle line:90%
+And I write the p and q there.
+
+00:18:39.940 --> 00:18:43.110 align:middle line:90%
+And I do this for every pixel.
+
+00:18:43.110 --> 00:18:47.190 align:middle line:84%
+And there might be
+some overlap because I
+
+00:18:47.190 --> 00:18:50.940 align:middle line:84%
+can't represent the table
+with infinite precision.
+
+00:18:50.940 --> 00:18:53.040 align:middle line:84%
+I'll have to make some
+sort of compromise
+
+00:18:53.040 --> 00:18:56.070 align:middle line:84%
+where I say, OK, I'm
+going to quantize--
+
+00:18:56.070 --> 00:18:59.280 align:middle line:84%
+let's suppose I quantize
+200 different values.
+
+00:18:59.280 --> 00:19:01.860 align:middle line:84%
+That means the lookup
+table will be what?
+
+00:19:01.860 --> 00:19:02.805 align:middle line:90%
+A million entries.
+
+00:19:02.805 --> 00:19:05.858 align:middle line:90%
+
+
+00:19:05.858 --> 00:19:08.820 align:middle line:84%
+It's a lot in terms of
+cache size and so on.
+
+00:19:08.820 --> 00:19:13.200 align:middle line:84%
+But it's a reasonable
+value, whereas, let's say,
+
+00:19:13.200 --> 00:19:17.340 align:middle line:84%
+a petabyte lookup table probably
+wouldn't be very satisfactory.
+
+00:19:17.340 --> 00:19:19.840 align:middle line:84%
+But in any case, that
+means we need to quantize.
+
+00:19:19.840 --> 00:19:24.700 align:middle line:84%
+And we might need to quantize
+fairly costly, like 1 and 100.
+
+00:19:24.700 --> 00:19:26.670 align:middle line:84%
+And that means that
+some of these points
+
+00:19:26.670 --> 00:19:28.440 align:middle line:90%
+may produce the same--
+
+00:19:28.440 --> 00:19:32.040 align:middle line:84%
+they happen to produce the
+same rounded-off values.
+
+00:19:32.040 --> 00:19:34.540 align:middle line:84%
+And so they'll be writing
+on top of each other.
+
+00:19:34.540 --> 00:19:37.030 align:middle line:84%
+So that's one issue, and, well,
+how do you deal with that?
+
+00:19:37.030 --> 00:19:40.140 align:middle line:84%
+Well, one way is to average
+them, because presumably,
+
+00:19:40.140 --> 00:19:42.330 align:middle line:84%
+they're slightly
+different p and q's.
+
+00:19:42.330 --> 00:19:45.360 align:middle line:84%
+And by combining them in
+some weighted fashion,
+
+00:19:45.360 --> 00:19:47.370 align:middle line:90%
+we can get higher accuracy.
+
+00:19:47.370 --> 00:19:50.670 align:middle line:84%
+But a more serious problem
+is there could be cells
+
+00:19:50.670 --> 00:19:54.420 align:middle line:84%
+here that never get touched,
+that never get filled in.
+
+00:19:54.420 --> 00:19:56.470 align:middle line:84%
+And there's a couple
+of reasons for that.
+
+00:19:56.470 --> 00:20:01.080 align:middle line:84%
+One is just the nature of these
+numerical quantization effects.
+
+00:20:01.080 --> 00:20:07.260 align:middle line:84%
+But there's a more basic
+one which is p and q.
+
+00:20:07.260 --> 00:20:11.030 align:middle line:84%
+Gradient space is a
+two-dimensional space.
+
+00:20:11.030 --> 00:20:15.390 align:middle line:84%
+And we're mapping it here into
+a three-dimensional space.
+
+00:20:15.390 --> 00:20:20.660 align:middle line:84%
+So we're not actually
+filling that space at all.
+
+00:20:20.660 --> 00:20:22.260 align:middle line:90%
+So what do we get?
+
+00:20:22.260 --> 00:20:25.140 align:middle line:84%
+Well, we get a
+surface in that space.
+
+00:20:25.140 --> 00:20:32.110 align:middle line:84%
+So if we ignore the
+quantization for the moment,
+
+00:20:32.110 --> 00:20:33.610 align:middle line:90%
+we're not filling that space.
+
+00:20:33.610 --> 00:20:36.250 align:middle line:90%
+We're getting some surface.
+
+00:20:36.250 --> 00:20:40.850 align:middle line:84%
+And if you like, you
+can address points
+
+00:20:40.850 --> 00:20:45.470 align:middle line:90%
+on that surface using p and q.
+
+00:20:45.470 --> 00:20:48.200 align:middle line:90%
+So that's point number one.
+
+00:20:48.200 --> 00:20:52.970 align:middle line:84%
+So that means that later on, if
+I find some combination of E1,
+
+00:20:52.970 --> 00:20:55.460 align:middle line:84%
+E2, and E3, it's quite
+possible that it won't
+
+00:20:55.460 --> 00:20:57.590 align:middle line:90%
+happen to be on that surface.
+
+00:20:57.590 --> 00:21:00.840 align:middle line:84%
+Then that means the lookup table
+is not giving me an answer.
+
+00:21:00.840 --> 00:21:03.120 align:middle line:90%
+So what's with that?
+
+00:21:03.120 --> 00:21:07.850 align:middle line:84%
+Well, if you remember, when we
+went from two images to three,
+
+00:21:07.850 --> 00:21:09.155 align:middle line:90%
+we introduced the albedo.
+
+00:21:09.155 --> 00:21:13.400 align:middle line:90%
+
+
+00:21:13.400 --> 00:21:15.640 align:middle line:84%
+So that was one case where
+making a problem more
+
+00:21:15.640 --> 00:21:18.250 align:middle line:90%
+complicated made it easier.
+
+00:21:18.250 --> 00:21:20.500 align:middle line:84%
+Before, we only had
+two unknowns, p and q.
+
+00:21:20.500 --> 00:21:22.930 align:middle line:84%
+And we ended up
+with a quadratic,
+
+00:21:22.930 --> 00:21:24.310 align:middle line:90%
+so we had two solutions.
+
+00:21:24.310 --> 00:21:27.040 align:middle line:90%
+And we said, ambiguity.
+
+00:21:27.040 --> 00:21:28.870 align:middle line:90%
+Let's add a third unknown.
+
+00:21:28.870 --> 00:21:32.990 align:middle line:84%
+And then suddenly, we get
+linear equations, unique answer.
+
+00:21:32.990 --> 00:21:36.120 align:middle line:84%
+Well, this would
+apply here as well.
+
+00:21:36.120 --> 00:21:38.970 align:middle line:84%
+So our calibration
+object, of course,
+
+00:21:38.970 --> 00:21:41.420 align:middle line:84%
+is made with one
+particular albedo.
+
+00:21:41.420 --> 00:21:46.340 align:middle line:84%
+Perhaps we painted it white, and
+so its albedo is basically 1.
+
+00:21:46.340 --> 00:21:50.750 align:middle line:84%
+But suppose we also want to
+deal with similar objects
+
+00:21:50.750 --> 00:21:53.760 align:middle line:84%
+where not all the
+light is reflected?
+
+00:21:53.760 --> 00:21:55.920 align:middle line:90%
+And so how do we do that?
+
+00:21:55.920 --> 00:22:01.100 align:middle line:84%
+Well, it's very easy,
+because rho albedo linearly
+
+00:22:01.100 --> 00:22:03.710 align:middle line:90%
+scales E1, E2, E3.
+
+00:22:03.710 --> 00:22:09.860 align:middle line:84%
+And so that means that anything
+on array out here is connected.
+
+00:22:09.860 --> 00:22:15.570 align:middle line:84%
+And rho is 0 on this
+end and 1 on that end.
+
+00:22:15.570 --> 00:22:19.460 align:middle line:84%
+So suppose we've painted
+our sphere nice and white,
+
+00:22:19.460 --> 00:22:21.140 align:middle line:90%
+and we made these measurements.
+
+00:22:21.140 --> 00:22:26.910 align:middle line:84%
+Then we've defined that shape,
+that surface in the space.
+
+00:22:26.910 --> 00:22:31.130 align:middle line:84%
+And now that's for
+rho equal to 1.
+
+00:22:31.130 --> 00:22:34.460 align:middle line:84%
+Because it's perfectly
+linear for other rhos,
+
+00:22:34.460 --> 00:22:37.920 align:middle line:90%
+we can just generate those.
+
+00:22:37.920 --> 00:22:44.270 align:middle line:84%
+So when we place an entry
+in the lookup table up here,
+
+00:22:44.270 --> 00:22:48.860 align:middle line:84%
+we can just say, OK, now
+we scan along this line.
+
+00:22:48.860 --> 00:22:54.320 align:middle line:84%
+And we fill in all
+of those cubes.
+
+00:22:54.320 --> 00:22:58.820 align:middle line:84%
+And now instead of
+just writing a p and q,
+
+00:22:58.820 --> 00:23:03.120 align:middle line:90%
+we write p, q, and rho in there.
+
+00:23:03.120 --> 00:23:06.360 align:middle line:84%
+So it's a 3 to 3 lookup
+table now-- three dimensions
+
+00:23:06.360 --> 00:23:07.500 align:middle line:90%
+to three dimensions.
+
+00:23:07.500 --> 00:23:11.040 align:middle line:84%
+And in a real
+situation, maybe you
+
+00:23:11.040 --> 00:23:14.400 align:middle line:84%
+know that the object is
+supposed to be a certain color.
+
+00:23:14.400 --> 00:23:18.660 align:middle line:84%
+And so having a value,
+different value of rho,
+
+00:23:18.660 --> 00:23:21.210 align:middle line:90%
+is not really acceptable.
+
+00:23:21.210 --> 00:23:22.980 align:middle line:84%
+It indicates there's
+something wrong.
+
+00:23:22.980 --> 00:23:25.350 align:middle line:84%
+And that can be pretty
+useful, like there's
+
+00:23:25.350 --> 00:23:28.920 align:middle line:84%
+a smudge on the surface, or
+it's not actually the surface
+
+00:23:28.920 --> 00:23:30.480 align:middle line:90%
+you were told it was.
+
+00:23:30.480 --> 00:23:34.440 align:middle line:90%
+So it's like a check--
+
+00:23:34.440 --> 00:23:36.668 align:middle line:84%
+an error condition
+that you can check for.
+
+00:23:36.668 --> 00:23:39.416 align:middle line:90%
+
+
+00:23:39.416 --> 00:23:42.860 align:middle line:84%
+Or, for example,
+suppose that there's
+
+00:23:42.860 --> 00:23:45.560 align:middle line:84%
+something blocking one of
+the three light sources,
+
+00:23:45.560 --> 00:23:46.880 align:middle line:90%
+casting a shadow.
+
+00:23:46.880 --> 00:23:49.760 align:middle line:84%
+Well, that means that
+one of these E1, E2, E3s
+
+00:23:49.760 --> 00:23:51.810 align:middle line:90%
+is going to be relatively small.
+
+00:23:51.810 --> 00:23:55.410 align:middle line:84%
+And so you'll be away
+from the surface.
+
+00:23:55.410 --> 00:23:59.090 align:middle line:84%
+And if you're using this
+method, you can pick that up
+
+00:23:59.090 --> 00:24:02.630 align:middle line:84%
+and say, oh, I don't know
+what p and q is here,
+
+00:24:02.630 --> 00:24:05.350 align:middle line:84%
+but there's something
+weird going on.
+
+00:24:05.350 --> 00:24:08.088 align:middle line:84%
+Or I don't know if you
+remember the slides,
+
+00:24:08.088 --> 00:24:09.880 align:middle line:84%
+but one of the other
+things that can happen
+
+00:24:09.880 --> 00:24:13.360 align:middle line:84%
+is that if highly
+reflective surfaces are
+
+00:24:13.360 --> 00:24:15.940 align:middle line:84%
+close to each other, there
+will be interreflection.
+
+00:24:15.940 --> 00:24:20.210 align:middle line:84%
+And we will have brightnesses
+that are abnormally high.
+
+00:24:20.210 --> 00:24:23.270 align:middle line:84%
+And we'll actually be
+outside the surface.
+
+00:24:23.270 --> 00:24:26.110 align:middle line:84%
+And again, we can
+say, OK, my method
+
+00:24:26.110 --> 00:24:28.510 align:middle line:84%
+doesn't tell me what the
+surface orientation is.
+
+00:24:28.510 --> 00:24:30.410 align:middle line:84%
+But there's something
+going on here.
+
+00:24:30.410 --> 00:24:34.000 align:middle line:84%
+And so I'm not going to make
+that part of the surface.
+
+00:24:34.000 --> 00:24:40.930 align:middle line:84%
+I'm going to use that to break
+up the image into parts that
+
+00:24:40.930 --> 00:24:42.920 align:middle line:84%
+hang together and
+parts that don't.
+
+00:24:42.920 --> 00:24:45.380 align:middle line:84%
+So in the case of those
+overlapping donuts,
+
+00:24:45.380 --> 00:24:49.780 align:middle line:84%
+this is a way to
+segment it into--
+
+00:24:49.780 --> 00:24:52.060 align:middle line:84%
+you start off, the
+image is one thing.
+
+00:24:52.060 --> 00:24:54.610 align:middle line:90%
+It's just e of x and y.
+
+00:24:54.610 --> 00:24:57.520 align:middle line:84%
+But you know that it's an
+image of multiple objects.
+
+00:24:57.520 --> 00:25:00.560 align:middle line:84%
+And so segmentation
+is a big problem.
+
+00:25:00.560 --> 00:25:05.680 align:middle line:84%
+And if we use these methods,
+we can segment on cast shadows
+
+00:25:05.680 --> 00:25:08.320 align:middle line:84%
+where one donut casts
+a shadow on another.
+
+00:25:08.320 --> 00:25:11.860 align:middle line:84%
+And we can segment on areas
+of high interreflection
+
+00:25:11.860 --> 00:25:13.750 align:middle line:90%
+which is where they touch.
+
+00:25:13.750 --> 00:25:18.430 align:middle line:84%
+And so what looks like
+a drawback can actually
+
+00:25:18.430 --> 00:25:21.380 align:middle line:90%
+be helpful.
+
+00:25:21.380 --> 00:25:23.510 align:middle line:84%
+Now this still doesn't
+guarantee that we'll
+
+00:25:23.510 --> 00:25:26.390 align:middle line:84%
+have filled in all of the
+voxels in this three-dimensional
+
+00:25:26.390 --> 00:25:27.330 align:middle line:90%
+space.
+
+00:25:27.330 --> 00:25:31.790 align:middle line:84%
+So actually, there's
+a customary way
+
+00:25:31.790 --> 00:25:33.860 align:middle line:84%
+of solving this kind
+of problem, which
+
+00:25:33.860 --> 00:25:35.970 align:middle line:90%
+is to go the other direction.
+
+00:25:35.970 --> 00:25:38.090 align:middle line:84%
+So what we did was
+we went to the image.
+
+00:25:38.090 --> 00:25:41.720 align:middle line:84%
+And we said, OK, for that
+pixel we get p and q.
+
+00:25:41.720 --> 00:25:46.620 align:middle line:84%
+And we measure E1, E2, 3, then
+we put that in this table.
+
+00:25:46.620 --> 00:25:48.650 align:middle line:84%
+The other way is to
+systematically step
+
+00:25:48.650 --> 00:25:51.260 align:middle line:84%
+through the table rather
+than step through the pixels,
+
+00:25:51.260 --> 00:25:53.750 align:middle line:84%
+and then for each
+of these voxels,
+
+00:25:53.750 --> 00:25:56.570 align:middle line:84%
+find the corresponding
+thing over there.
+
+00:25:56.570 --> 00:26:00.830 align:middle line:84%
+And that way, you can be assured
+that you filled in the table.
+
+00:26:00.830 --> 00:26:03.980 align:middle line:84%
+This way, it's you're
+projecting in a nonlinear
+
+00:26:03.980 --> 00:26:07.160 align:middle line:84%
+way from a lattice,
+a cubic lattice,
+
+00:26:07.160 --> 00:26:10.190 align:middle line:90%
+onto this curvilinear space.
+
+00:26:10.190 --> 00:26:12.950 align:middle line:84%
+And there's no guarantee
+that you won't have overlaps,
+
+00:26:12.950 --> 00:26:15.410 align:middle line:84%
+and yet you will
+fill everything in.
+
+00:26:15.410 --> 00:26:20.590 align:middle line:84%
+But that's fairly boring,
+so I won't talk about that.
+
+00:26:20.590 --> 00:26:24.460 align:middle line:84%
+Now I was going to talk
+about Lambert's lunch paper
+
+00:26:24.460 --> 00:26:29.680 align:middle line:84%
+and explain exactly why when
+you cannot see the fatty spot,
+
+00:26:29.680 --> 00:26:33.460 align:middle line:84%
+the illumination from the
+left and the right is equal.
+
+00:26:33.460 --> 00:26:36.510 align:middle line:84%
+But I'm hoping
+you'll believe me.
+
+00:26:36.510 --> 00:26:39.160 align:middle line:84%
+It's just a page of
+fairly boring algebra.
+
+00:26:39.160 --> 00:26:43.530 align:middle line:84%
+So maybe we'll turn it into a
+homework problem or something.
+
+00:26:43.530 --> 00:26:47.070 align:middle line:84%
+Anyway, that was
+Lambert's instrument
+
+00:26:47.070 --> 00:26:50.370 align:middle line:84%
+for discovering a lot of
+things about photometry.
+
+00:26:50.370 --> 00:26:53.940 align:middle line:84%
+So let's get a little more
+serious about photometry.
+
+00:26:53.940 --> 00:26:57.036 align:middle line:90%
+
+
+00:26:57.036 --> 00:27:00.720 align:middle line:84%
+We use these terms like
+"brightness" and "intensity"
+
+00:27:00.720 --> 00:27:01.890 align:middle line:90%
+rather loosely.
+
+00:27:01.890 --> 00:27:06.265 align:middle line:84%
+And it's good to
+make them precise.
+
+00:27:06.265 --> 00:27:08.940 align:middle line:90%
+
+
+00:27:08.940 --> 00:27:14.430 align:middle line:84%
+So the first term
+is "irradiance."
+
+00:27:14.430 --> 00:27:20.170 align:middle line:84%
+And it's the most trivial
+concept you can imagine.
+
+00:27:20.170 --> 00:27:23.520 align:middle line:84%
+Here's a patch of the
+surface of area delta A.
+
+00:27:23.520 --> 00:27:27.720 align:middle line:90%
+And here's some light source.
+
+00:27:27.720 --> 00:27:33.910 align:middle line:84%
+And there's a bit
+of the power emitted
+
+00:27:33.910 --> 00:27:37.900 align:middle line:84%
+by the light source, which is
+intercepted by the surface.
+
+00:27:37.900 --> 00:27:46.275 align:middle line:84%
+And the irradiance is just
+a power per unit area.
+
+00:27:46.275 --> 00:27:52.750 align:middle line:90%
+
+
+00:27:52.750 --> 00:27:54.370 align:middle line:90%
+And in terms of--
+
+00:27:54.370 --> 00:27:58.200 align:middle line:84%
+it's watts per square
+meter, if you like.
+
+00:27:58.200 --> 00:28:02.940 align:middle line:84%
+And just for reference,
+noonday sun in Washington, DC
+
+00:28:02.940 --> 00:28:07.250 align:middle line:84%
+is supposedly 1 kilowatt
+per square meter.
+
+00:28:07.250 --> 00:28:08.940 align:middle line:90%
+And what does that mean?
+
+00:28:08.940 --> 00:28:11.030 align:middle line:84%
+Well, it's not a
+very precise value,
+
+00:28:11.030 --> 00:28:13.790 align:middle line:84%
+because it will depend on
+the state of the atmosphere
+
+00:28:13.790 --> 00:28:15.590 align:middle line:90%
+and the time of year.
+
+00:28:15.590 --> 00:28:17.990 align:middle line:90%
+And what are you measuring?
+
+00:28:17.990 --> 00:28:20.540 align:middle line:84%
+Are you measuring
+only visible light?
+
+00:28:20.540 --> 00:28:24.080 align:middle line:84%
+Are you measuring near
+infrared as well, and so on?
+
+00:28:24.080 --> 00:28:26.060 align:middle line:84%
+But roughly speaking,
+that's a useful number
+
+00:28:26.060 --> 00:28:29.300 align:middle line:84%
+to know, because from that,
+we can calculate things like--
+
+00:28:29.300 --> 00:28:33.500 align:middle line:84%
+suppose you have an image sensor
+that's 4 microns by 4 microns.
+
+00:28:33.500 --> 00:28:36.040 align:middle line:90%
+What energy falls on that?
+
+00:28:36.040 --> 00:28:37.480 align:middle line:84%
+And then you put
+that image sensor
+
+00:28:37.480 --> 00:28:40.240 align:middle line:84%
+behind the lens, which
+attenuates it even more.
+
+00:28:40.240 --> 00:28:41.450 align:middle line:90%
+How much comes out?
+
+00:28:41.450 --> 00:28:43.150 align:middle line:90%
+So it's a very simple concept.
+
+00:28:43.150 --> 00:28:45.910 align:middle line:84%
+And unfortunately, it's
+not terribly useful for us,
+
+00:28:45.910 --> 00:28:47.800 align:middle line:84%
+because we have
+an imaging system.
+
+00:28:47.800 --> 00:28:52.210 align:middle line:84%
+We're not exposing the sensor
+directly to the illumination.
+
+00:28:52.210 --> 00:28:54.340 align:middle line:84%
+Well, if we did, we
+wouldn't learn anything
+
+00:28:54.340 --> 00:28:58.690 align:middle line:90%
+about the environment.
+
+00:28:58.690 --> 00:29:00.910 align:middle line:84%
+Now you might say,
+well, what we're
+
+00:29:00.910 --> 00:29:03.280 align:middle line:84%
+interested in is how
+much light comes off.
+
+00:29:03.280 --> 00:29:13.730 align:middle line:84%
+So we could have perhaps
+a complementary idea
+
+00:29:13.730 --> 00:29:16.430 align:middle line:90%
+where we have--
+
+00:29:16.430 --> 00:29:24.550 align:middle line:84%
+give a name to this quantity,
+where we take the power that's
+
+00:29:24.550 --> 00:29:28.000 align:middle line:90%
+emitted divided by the area.
+
+00:29:28.000 --> 00:29:31.690 align:middle line:84%
+Trouble is, that could
+be going anywhere.
+
+00:29:31.690 --> 00:29:34.200 align:middle line:90%
+
+
+00:29:34.200 --> 00:29:36.760 align:middle line:84%
+And there is terminology
+for this quantity,
+
+00:29:36.760 --> 00:29:38.590 align:middle line:84%
+but since it's
+useless to us, we're
+
+00:29:38.590 --> 00:29:40.400 align:middle line:90%
+not going to bother with it.
+
+00:29:40.400 --> 00:29:43.120 align:middle line:84%
+So, I mean, this
+is obviously useful
+
+00:29:43.120 --> 00:29:45.370 align:middle line:84%
+if you're worrying
+about heat exchange,
+
+00:29:45.370 --> 00:29:49.390 align:middle line:84%
+like how do I keep my
+satellite cool enough given
+
+00:29:49.390 --> 00:29:51.610 align:middle line:84%
+that the sun is
+illuminating it on one side,
+
+00:29:51.610 --> 00:29:55.930 align:middle line:84%
+and there's heat going
+off into black space
+
+00:29:55.930 --> 00:29:57.580 align:middle line:90%
+in another direction, and so on?
+
+00:29:57.580 --> 00:30:00.790 align:middle line:84%
+But it's not useful for
+us because we're not
+
+00:30:00.790 --> 00:30:02.695 align:middle line:90%
+intercepting all of this.
+
+00:30:02.695 --> 00:30:08.170 align:middle line:84%
+We're over here, intercepting
+a tiny part of that.
+
+00:30:08.170 --> 00:30:13.030 align:middle line:84%
+And therefore, it matters
+that this radiation is not
+
+00:30:13.030 --> 00:30:13.810 align:middle line:90%
+isotropic.
+
+00:30:13.810 --> 00:30:19.530 align:middle line:84%
+It's not going in all
+directions equally.
+
+00:30:19.530 --> 00:30:21.900 align:middle line:90%
+So we don't want that.
+
+00:30:21.900 --> 00:30:26.010 align:middle line:90%
+
+
+00:30:26.010 --> 00:30:31.790 align:middle line:84%
+So then many textbooks will
+use this term "intensity."
+
+00:30:31.790 --> 00:30:33.440 align:middle line:90%
+And we often talk about--
+
+00:30:33.440 --> 00:30:36.380 align:middle line:84%
+well, I try not to talk about
+"image intensity," because it's
+
+00:30:36.380 --> 00:30:38.570 align:middle line:90%
+really wrong.
+
+00:30:38.570 --> 00:30:40.520 align:middle line:90%
+Intensity has a technical--
+
+00:30:40.520 --> 00:30:42.620 align:middle line:84%
+it's a technical term
+that has a meaning.
+
+00:30:42.620 --> 00:30:43.730 align:middle line:90%
+And what is it?
+
+00:30:43.730 --> 00:30:46.670 align:middle line:84%
+Well, it's useful
+for a point source
+
+00:30:46.670 --> 00:30:49.790 align:middle line:84%
+to talk about how much
+radiation is going off
+
+00:30:49.790 --> 00:30:51.750 align:middle line:90%
+into a certain direction.
+
+00:30:51.750 --> 00:30:53.730 align:middle line:90%
+So here's a point source--
+
+00:30:53.730 --> 00:30:56.120 align:middle line:84%
+I don't know, a
+star, a light bulb.
+
+00:30:56.120 --> 00:31:00.110 align:middle line:84%
+And we're measuring
+how much power is
+
+00:31:00.110 --> 00:31:04.000 align:middle line:90%
+going in a certain direction.
+
+00:31:04.000 --> 00:31:07.920 align:middle line:84%
+And, well, we need to
+normalize that, right?
+
+00:31:07.920 --> 00:31:11.760 align:middle line:84%
+We need to take this cone
+of possible directions
+
+00:31:11.760 --> 00:31:13.860 align:middle line:84%
+and somehow measure
+how big it is.
+
+00:31:13.860 --> 00:31:20.240 align:middle line:90%
+
+
+00:31:20.240 --> 00:31:24.140 align:middle line:84%
+So we have to define
+this measure, which
+
+00:31:24.140 --> 00:31:27.260 align:middle line:84%
+is called the solid angle,
+and the units of which
+
+00:31:27.260 --> 00:31:30.140 align:middle line:90%
+are steradians.
+
+00:31:30.140 --> 00:31:32.300 align:middle line:84%
+And in case you
+haven't come across it
+
+00:31:32.300 --> 00:31:35.550 align:middle line:90%
+before, it's very simple.
+
+00:31:35.550 --> 00:31:40.490 align:middle line:84%
+So in the plane in
+2D, the preferred way
+
+00:31:40.490 --> 00:31:43.970 align:middle line:84%
+of talking about angles
+is in terms of radians.
+
+00:31:43.970 --> 00:31:52.460 align:middle line:90%
+
+
+00:31:52.460 --> 00:32:00.650 align:middle line:84%
+And it's what you get by cutting
+that circle with that angle
+
+00:32:00.650 --> 00:32:05.240 align:middle line:84%
+and looking at the length
+of the arc of the circle
+
+00:32:05.240 --> 00:32:06.540 align:middle line:90%
+and dividing by the radius.
+
+00:32:06.540 --> 00:32:08.750 align:middle line:90%
+So we all know how to do that.
+
+00:32:08.750 --> 00:32:24.960 align:middle line:84%
+Well, this is very
+similar in that we
+
+00:32:24.960 --> 00:32:27.810 align:middle line:84%
+take this cone of possible
+directions in three space
+
+00:32:27.810 --> 00:32:32.770 align:middle line:84%
+now instead of in two space,
+and we cut it with a circle.
+
+00:32:32.770 --> 00:32:35.943 align:middle line:84%
+And we imagine we're at
+the center of a sphere.
+
+00:32:35.943 --> 00:32:37.360 align:middle line:84%
+We're at the center
+of the sphere.
+
+00:32:37.360 --> 00:32:40.600 align:middle line:84%
+We're cutting it, and
+we get a certain area.
+
+00:32:40.600 --> 00:32:43.720 align:middle line:84%
+And now to normalize
+it, we need to divide
+
+00:32:43.720 --> 00:32:49.750 align:middle line:84%
+by r squared, because this area
+will grow with radius squared
+
+00:32:49.750 --> 00:32:50.830 align:middle line:90%
+rather than radius.
+
+00:32:50.830 --> 00:32:54.190 align:middle line:84%
+And so that's the
+definition of solid angle.
+
+00:32:54.190 --> 00:32:58.100 align:middle line:84%
+So this allows us to talk
+about a set of direction.
+
+00:32:58.100 --> 00:33:00.210 align:middle line:84%
+Doesn't have to be a
+right circular cone.
+
+00:33:00.210 --> 00:33:01.600 align:middle line:90%
+Could be any shape.
+
+00:33:01.600 --> 00:33:05.510 align:middle line:84%
+I could have
+something like this.
+
+00:33:05.510 --> 00:33:08.140 align:middle line:84%
+All that matters is what
+this area is on the sphere.
+
+00:33:08.140 --> 00:33:11.020 align:middle line:90%
+
+
+00:33:11.020 --> 00:33:15.860 align:middle line:84%
+So radians-- we
+go from 0 to 2 pi.
+
+00:33:15.860 --> 00:33:19.570 align:middle line:84%
+So what's the corresponding
+thing for steradians?
+
+00:33:19.570 --> 00:33:23.220 align:middle line:90%
+
+
+00:33:23.220 --> 00:33:27.520 align:middle line:84%
+So if I want to talk about all
+possible directions around me,
+
+00:33:27.520 --> 00:33:29.350 align:middle line:90%
+how many steradians is that?
+
+00:33:29.350 --> 00:33:33.860 align:middle line:90%
+
+
+00:33:33.860 --> 00:33:36.020 align:middle line:84%
+What's the surface
+area of a sphere?
+
+00:33:36.020 --> 00:33:41.090 align:middle line:90%
+
+
+00:33:41.090 --> 00:33:41.590 align:middle line:90%
+Yeah?
+
+00:33:41.590 --> 00:33:42.590 align:middle line:90%
+STUDENT: 4 pi r squared.
+
+00:33:42.590 --> 00:33:45.050 align:middle line:90%
+BERTHOLD HORN: 4 pi r squared.
+
+00:33:45.050 --> 00:33:45.590 align:middle line:90%
+Thank you.
+
+00:33:45.590 --> 00:33:49.820 align:middle line:90%
+And so it's 4 pi, right?
+
+00:33:49.820 --> 00:33:51.590 align:middle line:90%
+Here, we go 0 to 2 pi.
+
+00:33:51.590 --> 00:33:53.060 align:middle line:90%
+And this goes up to 4 pi.
+
+00:33:53.060 --> 00:33:57.000 align:middle line:84%
+So the set of all possible
+directions around me--
+
+00:33:57.000 --> 00:33:59.270 align:middle line:84%
+so if I'm radiating
+energy, it could
+
+00:33:59.270 --> 00:34:02.720 align:middle line:90%
+go into a solid angle of 4 pi.
+
+00:34:02.720 --> 00:34:04.820 align:middle line:84%
+If I'm, for example,
+only worrying
+
+00:34:04.820 --> 00:34:08.360 align:middle line:84%
+about light coming from the
+sky, that's a hemisphere.
+
+00:34:08.360 --> 00:34:10.530 align:middle line:84%
+So that's obviously
+2 pi steradians.
+
+00:34:10.530 --> 00:34:13.340 align:middle line:84%
+So there's just one
+more little subtle thing
+
+00:34:13.340 --> 00:34:19.639 align:middle line:84%
+that's kind of handy, which
+is if that surface area is
+
+00:34:19.639 --> 00:34:22.730 align:middle line:84%
+inclined relative
+to the direction
+
+00:34:22.730 --> 00:34:25.834 align:middle line:84%
+to the center of the
+sphere, in that case--
+
+00:34:25.834 --> 00:34:29.760 align:middle line:90%
+
+
+00:34:29.760 --> 00:34:31.969 align:middle line:84%
+so this is just
+another manifestation
+
+00:34:31.969 --> 00:34:35.630 align:middle line:84%
+of that foreshortening
+phenomenon.
+
+00:34:35.630 --> 00:34:39.380 align:middle line:84%
+And this is sometimes handy
+because we will have cases
+
+00:34:39.380 --> 00:34:41.060 align:middle line:90%
+where there is an inclination.
+
+00:34:41.060 --> 00:34:43.880 align:middle line:84%
+For example, now we're going
+to be talking about cameras.
+
+00:34:43.880 --> 00:34:45.949 align:middle line:84%
+And the lens is
+going to be tilted
+
+00:34:45.949 --> 00:34:49.190 align:middle line:84%
+relative to a subject
+that's off-center.
+
+00:34:49.190 --> 00:34:51.570 align:middle line:84%
+And so we'll need
+to account for that.
+
+00:34:51.570 --> 00:34:54.179 align:middle line:84%
+And that's obviously--
+and why is that?
+
+00:34:54.179 --> 00:34:56.989 align:middle line:84%
+Well, because this
+area at an angle
+
+00:34:56.989 --> 00:35:02.060 align:middle line:84%
+is equivalent to an area that's
+at right angle to the axis.
+
+00:35:02.060 --> 00:35:07.470 align:middle line:84%
+And the ratio of these two lines
+to each other is cosine theta.
+
+00:35:07.470 --> 00:35:12.570 align:middle line:84%
+And that also is the
+ratio of the two areas.
+
+00:35:12.570 --> 00:35:16.910 align:middle line:84%
+So now we know how to
+calculate solid angles--
+
+00:35:16.910 --> 00:35:18.110 align:middle line:90%
+very handy concept.
+
+00:35:18.110 --> 00:35:19.790 align:middle line:90%
+We go back to the intensity.
+
+00:35:19.790 --> 00:35:27.570 align:middle line:84%
+And intensity, I, is defined
+as the power per solid angle.
+
+00:35:27.570 --> 00:35:30.000 align:middle line:84%
+And you can see that it's
+independent of distance.
+
+00:35:30.000 --> 00:35:33.620 align:middle line:84%
+So if I go further out, it
+will cover a larger area.
+
+00:35:33.620 --> 00:35:36.420 align:middle line:84%
+But we're assuming
+that there's no loss.
+
+00:35:36.420 --> 00:35:38.840 align:middle line:84%
+So the power going
+into that cone
+
+00:35:38.840 --> 00:35:41.900 align:middle line:84%
+is the same the
+further out I go.
+
+00:35:41.900 --> 00:35:45.080 align:middle line:90%
+And so that's a useful quantity.
+
+00:35:45.080 --> 00:35:49.790 align:middle line:84%
+And it's a way of describing
+how a distant point
+
+00:35:49.790 --> 00:35:51.950 align:middle line:90%
+source might act.
+
+00:35:51.950 --> 00:35:55.178 align:middle line:84%
+And usually in machine
+vision, that's not the case
+
+00:35:55.178 --> 00:35:55.970 align:middle line:90%
+we're dealing with.
+
+00:35:55.970 --> 00:35:59.660 align:middle line:84%
+We're dealing mostly
+with continuous surfaces.
+
+00:35:59.660 --> 00:36:02.180 align:middle line:84%
+And we could imagine
+breaking them up
+
+00:36:02.180 --> 00:36:06.950 align:middle line:84%
+into an array of point sources,
+but that isn't usually done,
+
+00:36:06.950 --> 00:36:09.670 align:middle line:90%
+and it's not very helpful.
+
+00:36:09.670 --> 00:36:14.440 align:middle line:84%
+So, intensity-- so if you use
+that word in your homework
+
+00:36:14.440 --> 00:36:17.470 align:middle line:84%
+problems, you will
+flunk the course.
+
+00:36:17.470 --> 00:36:20.020 align:middle line:90%
+No, just kidding.
+
+00:36:20.020 --> 00:36:22.210 align:middle line:84%
+Since all the textbooks
+use intensities,
+
+00:36:22.210 --> 00:36:26.260 align:middle line:84%
+unfortunately, we have
+to accept that that
+
+00:36:26.260 --> 00:36:28.480 align:middle line:84%
+is an alternate term for
+something else, which
+
+00:36:28.480 --> 00:36:29.930 align:middle line:90%
+we'll talk about next.
+
+00:36:29.930 --> 00:36:33.460 align:middle line:84%
+So the true meaning
+of intensity is this.
+
+00:36:33.460 --> 00:36:36.700 align:middle line:84%
+And it's never something
+that people in machine vision
+
+00:36:36.700 --> 00:36:38.530 align:middle line:84%
+consider, unless
+they're doing things
+
+00:36:38.530 --> 00:36:42.040 align:middle line:84%
+like trying to reconstruct
+the center of our galaxy
+
+00:36:42.040 --> 00:36:47.300 align:middle line:84%
+and finding what that
+black hole looks like.
+
+00:36:47.300 --> 00:36:49.260 align:middle line:90%
+So what is it that we want?
+
+00:36:49.260 --> 00:36:53.170 align:middle line:90%
+Well, we kind of had it here.
+
+00:36:53.170 --> 00:36:57.350 align:middle line:84%
+We don't want to know the whole
+power coming off the surface.
+
+00:36:57.350 --> 00:36:59.630 align:middle line:84%
+We're only interested
+in what reaches
+
+00:36:59.630 --> 00:37:01.460 align:middle line:90%
+the observer or the camera.
+
+00:37:01.460 --> 00:37:08.800 align:middle line:84%
+And so we introduced
+this idea of radiance,
+
+00:37:08.800 --> 00:37:15.460 align:middle line:84%
+which is power per unit
+area per unit solid angle.
+
+00:37:15.460 --> 00:37:21.720 align:middle line:84%
+So we have a little part of the
+surface here with an area A.
+
+00:37:21.720 --> 00:37:26.500 align:middle line:84%
+And we have a person
+or a camera over here.
+
+00:37:26.500 --> 00:37:30.430 align:middle line:84%
+And this is a solid
+angle delta omega.
+
+00:37:30.430 --> 00:37:34.210 align:middle line:84%
+And there's some power
+delta p going that way.
+
+00:37:34.210 --> 00:37:37.240 align:middle line:84%
+And that's obviously
+much more what
+
+00:37:37.240 --> 00:37:41.860 align:middle line:84%
+we want because that's
+what we're measuring.
+
+00:37:41.860 --> 00:37:46.570 align:middle line:84%
+In the image, this power will be
+projected onto a certain area.
+
+00:37:46.570 --> 00:37:53.920 align:middle line:84%
+And our sensors are measuring
+power, basically, which,
+
+00:37:53.920 --> 00:37:56.290 align:middle line:90%
+by the way, is unfortunate.
+
+00:37:56.290 --> 00:37:59.480 align:middle line:84%
+It would be great if they
+measured the electric field.
+
+00:37:59.480 --> 00:38:02.500 align:middle line:84%
+But they're instead
+measuring the absolute value
+
+00:38:02.500 --> 00:38:05.150 align:middle line:90%
+squared of the electric field.
+
+00:38:05.150 --> 00:38:08.500 align:middle line:84%
+And so amongst other things,
+we know that quantity can never
+
+00:38:08.500 --> 00:38:10.040 align:middle line:90%
+be negative.
+
+00:38:10.040 --> 00:38:16.090 align:middle line:84%
+And so we can't do any phase
+imaging with our usual cameras.
+
+00:38:16.090 --> 00:38:18.250 align:middle line:84%
+There would be some
+real advantages to that,
+
+00:38:18.250 --> 00:38:21.820 align:middle line:90%
+but we can't do that.
+
+00:38:21.820 --> 00:38:23.650 align:middle line:90%
+So that's radiance.
+
+00:38:23.650 --> 00:38:27.730 align:middle line:84%
+And it's power per unit
+area per unit solid angle.
+
+00:38:27.730 --> 00:38:33.670 align:middle line:84%
+Or in terms of units, it's
+watts per square meter
+
+00:38:33.670 --> 00:38:35.830 align:middle line:90%
+per solid angle--
+
+00:38:35.830 --> 00:38:37.750 align:middle line:90%
+steradian.
+
+00:38:37.750 --> 00:38:39.700 align:middle line:84%
+Now if you're a
+mechanical engineer,
+
+00:38:39.700 --> 00:38:43.900 align:middle line:84%
+and you do dimensional analysis,
+that's kind of a nuisance,
+
+00:38:43.900 --> 00:38:46.720 align:middle line:84%
+because steradians,
+like radians,
+
+00:38:46.720 --> 00:38:50.740 align:middle line:84%
+doesn't have units,
+like meters per kilogram
+
+00:38:50.740 --> 00:38:52.050 align:middle line:90%
+per second or something.
+
+00:38:52.050 --> 00:38:53.560 align:middle line:90%
+They're just ratios.
+
+00:38:53.560 --> 00:38:56.530 align:middle line:84%
+And so the clever trick
+mechanical engineers
+
+00:38:56.530 --> 00:38:59.990 align:middle line:84%
+use to guess at the answer
+by just matching dimensions--
+
+00:38:59.990 --> 00:39:04.720 align:middle line:84%
+it doesn't quite work, because
+you have these quantities that
+
+00:39:04.720 --> 00:39:05.890 align:middle line:90%
+are dimensionless.
+
+00:39:05.890 --> 00:39:09.460 align:middle line:90%
+
+
+00:39:09.460 --> 00:39:11.230 align:middle line:90%
+So what to do next?
+
+00:39:11.230 --> 00:39:17.470 align:middle line:84%
+Well, what I want to do next is
+to relate brightness out there
+
+00:39:17.470 --> 00:39:19.690 align:middle line:90%
+to brightness in the camera.
+
+00:39:19.690 --> 00:39:21.430 align:middle line:84%
+And so I'm using this
+term "brightness"
+
+00:39:21.430 --> 00:39:22.930 align:middle line:90%
+in a very loose way.
+
+00:39:22.930 --> 00:39:27.650 align:middle line:84%
+And we'll justify in a little
+while why that's acceptable.
+
+00:39:27.650 --> 00:39:34.040 align:middle line:84%
+So in a way, we can talk about
+a brightness of a surface
+
+00:39:34.040 --> 00:39:35.780 align:middle line:90%
+in terms of radiance.
+
+00:39:35.780 --> 00:39:38.030 align:middle line:84%
+This is how bright
+it's going to appear.
+
+00:39:38.030 --> 00:39:42.410 align:middle line:84%
+Then in the image plane, we
+can talk about the brightness
+
+00:39:42.410 --> 00:39:44.810 align:middle line:90%
+we measure as irradiance.
+
+00:39:44.810 --> 00:39:48.110 align:middle line:84%
+So notice that before, I
+talked about light falling
+
+00:39:48.110 --> 00:39:49.760 align:middle line:90%
+on an object in the world.
+
+00:39:49.760 --> 00:39:52.910 align:middle line:84%
+But the same concept, of course,
+applies in the image plane.
+
+00:39:52.910 --> 00:39:56.150 align:middle line:84%
+I've got these little areas
+that are light-sensitive.
+
+00:39:56.150 --> 00:39:57.800 align:middle line:90%
+And what are they measuring?
+
+00:39:57.800 --> 00:40:01.810 align:middle line:90%
+They're measuring irradiance.
+
+00:40:01.810 --> 00:40:04.790 align:middle line:84%
+Well, they're actually measuring
+energy of a certain time.
+
+00:40:04.790 --> 00:40:06.580 align:middle line:84%
+But of course, energy
+of a certain time
+
+00:40:06.580 --> 00:40:10.450 align:middle line:84%
+is the same as power, so
+they are measuring power.
+
+00:40:10.450 --> 00:40:12.280 align:middle line:90%
+So I want to relate those two.
+
+00:40:12.280 --> 00:40:13.870 align:middle line:84%
+And what we're going
+to end up showing
+
+00:40:13.870 --> 00:40:16.640 align:middle line:84%
+is that they're
+proportional to each other.
+
+00:40:16.640 --> 00:40:18.310 align:middle line:90%
+And therefore, we can be sloppy.
+
+00:40:18.310 --> 00:40:20.290 align:middle line:84%
+We can call both of
+them "brightness,"
+
+00:40:20.290 --> 00:40:22.430 align:middle line:90%
+as people actually usually do.
+
+00:40:22.430 --> 00:40:25.660 align:middle line:90%
+And so once we've defined the--
+
+00:40:25.660 --> 00:40:28.570 align:middle line:84%
+being careful about
+the terminology--
+
+00:40:28.570 --> 00:40:33.550 align:middle line:84%
+we can justify being sloppy
+about the terminology.
+
+00:40:33.550 --> 00:40:38.680 align:middle line:84%
+So for this to be meaningful,
+we need a finite aperture.
+
+00:40:38.680 --> 00:40:41.050 align:middle line:84%
+So, so far, we've talked
+about pinhole model.
+
+00:40:41.050 --> 00:40:45.640 align:middle line:84%
+And the pinhole model gives
+us perspective projection,
+
+00:40:45.640 --> 00:40:47.770 align:middle line:90%
+and it's very useful for that.
+
+00:40:47.770 --> 00:40:53.170 align:middle line:84%
+But we know that in terms
+of image measurement
+
+00:40:53.170 --> 00:40:54.066 align:middle line:90%
+is problematic.
+
+00:40:54.066 --> 00:40:56.980 align:middle line:84%
+And if we make the
+pinhole too large,
+
+00:40:56.980 --> 00:40:59.830 align:middle line:84%
+the image is going
+to be blurred.
+
+00:40:59.830 --> 00:41:01.960 align:middle line:84%
+And if we make the
+pinhole too small,
+
+00:41:01.960 --> 00:41:04.120 align:middle line:84%
+we don't have enough
+photons to count.
+
+00:41:04.120 --> 00:41:05.840 align:middle line:84%
+And also, there'll
+be diffraction.
+
+00:41:05.840 --> 00:41:07.420 align:middle line:84%
+So if you make it
+small enough, it'll
+
+00:41:07.420 --> 00:41:10.270 align:middle line:84%
+appear just like a
+isotropic source that's
+
+00:41:10.270 --> 00:41:13.450 align:middle line:90%
+radiating into 2 pi steradians.
+
+00:41:13.450 --> 00:41:16.150 align:middle line:84%
+So I don't know if anyone
+else thought about this.
+
+00:41:16.150 --> 00:41:20.530 align:middle line:84%
+But in notation
+of infinitesimals,
+
+00:41:20.530 --> 00:41:24.340 align:middle line:84%
+it is customary to do
+that, because you're
+
+00:41:24.340 --> 00:41:26.180 align:middle line:90%
+dividing by two infinitesimal.
+
+00:41:26.180 --> 00:41:29.890 align:middle line:84%
+So this should be, I don't
+know, two infinitesimals--
+
+00:41:29.890 --> 00:41:32.140 align:middle line:90%
+product of two infinitesimals.
+
+00:41:32.140 --> 00:41:36.940 align:middle line:84%
+Now fortunately, we're not going
+to get too perturbed by that,
+
+00:41:36.940 --> 00:41:40.280 align:middle line:90%
+but that's a good observation.
+
+00:41:40.280 --> 00:41:47.030 align:middle line:84%
+And I guess in textbooks,
+that'll be the notation.
+
+00:41:47.030 --> 00:41:50.240 align:middle line:84%
+And then you have someone else
+saying, oh, what do you mean?
+
+00:41:50.240 --> 00:41:51.372 align:middle line:90%
+It's del squared p.
+
+00:41:51.372 --> 00:41:52.580 align:middle line:90%
+That's the power going there.
+
+00:41:52.580 --> 00:41:53.150 align:middle line:90%
+What is that?
+
+00:41:53.150 --> 00:41:54.090 align:middle line:90%
+Why is it squared?
+
+00:41:54.090 --> 00:41:56.030 align:middle line:90%
+So I didn't want to go there.
+
+00:41:56.030 --> 00:41:59.930 align:middle line:90%
+
+
+00:41:59.930 --> 00:42:02.660 align:middle line:84%
+Lenses-- so what
+we're going to do
+
+00:42:02.660 --> 00:42:08.000 align:middle line:84%
+is invent this device that has
+the property that it provides
+
+00:42:08.000 --> 00:42:10.310 align:middle line:84%
+the same projection
+as the pinhole,
+
+00:42:10.310 --> 00:42:13.130 align:middle line:84%
+but has the huge advantage
+that it actually gives you
+
+00:42:13.130 --> 00:42:15.350 align:middle line:90%
+a finite number of photons.
+
+00:42:15.350 --> 00:42:20.150 align:middle line:84%
+And there'll be a penalty,
+which is it only works
+
+00:42:20.150 --> 00:42:21.890 align:middle line:90%
+at a certain focal length.
+
+00:42:21.890 --> 00:42:25.490 align:middle line:84%
+It only works at a
+certain distance.
+
+00:42:25.490 --> 00:42:26.810 align:middle line:90%
+So let's talk about lenses--
+
+00:42:26.810 --> 00:42:28.685 align:middle line:90%
+ideal thin lenses.
+
+00:42:28.685 --> 00:42:35.280 align:middle line:90%
+
+
+00:42:35.280 --> 00:42:40.080 align:middle line:84%
+So Gauss already showed
+that there's no such thing.
+
+00:42:40.080 --> 00:42:47.400 align:middle line:84%
+You cannot make a perfect lens,
+but you can come incredibly
+
+00:42:47.400 --> 00:42:50.500 align:middle line:84%
+close to making
+this ideal object.
+
+00:42:50.500 --> 00:42:53.865 align:middle line:84%
+So let me-- there
+are three rules.
+
+00:42:53.865 --> 00:42:57.350 align:middle line:90%
+
+
+00:42:57.350 --> 00:43:00.655 align:middle line:84%
+So of course, you know that
+lenses are made of glass
+
+00:43:00.655 --> 00:43:02.510 align:middle line:90%
+or transparent material.
+
+00:43:02.510 --> 00:43:05.410 align:middle line:84%
+They have a refractive index
+that's different from air.
+
+00:43:05.410 --> 00:43:09.550 align:middle line:84%
+And so light rays are deflected
+when they hit the surface.
+
+00:43:09.550 --> 00:43:14.260 align:middle line:84%
+And simple lenses are made
+with spherical surfaces.
+
+00:43:14.260 --> 00:43:16.840 align:middle line:84%
+They're particularly
+easy to grind.
+
+00:43:16.840 --> 00:43:19.940 align:middle line:90%
+You can plunk epoxy--
+
+00:43:19.940 --> 00:43:23.410 align:middle line:84%
+100 of them onto a sphere
+and grind them all at once,
+
+00:43:23.410 --> 00:43:26.380 align:middle line:84%
+because they all have
+spherical surfaces.
+
+00:43:26.380 --> 00:43:29.380 align:middle line:84%
+Fancier lenses are aspherical,
+and they're obviously
+
+00:43:29.380 --> 00:43:31.270 align:middle line:84%
+much harder to make
+and more expensive.
+
+00:43:31.270 --> 00:43:33.190 align:middle line:90%
+But the simple ones are--
+
+00:43:33.190 --> 00:43:39.070 align:middle line:84%
+but for us, what's
+important is the following.
+
+00:43:39.070 --> 00:43:45.350 align:middle line:84%
+So rule number one is a
+central ray undeflected--
+
+00:43:45.350 --> 00:43:45.850 align:middle line:90%
+un.
+
+00:43:45.850 --> 00:43:48.610 align:middle line:90%
+
+
+00:43:48.610 --> 00:43:50.120 align:middle line:90%
+So what does that mean?
+
+00:43:50.120 --> 00:43:53.680 align:middle line:84%
+It means that if you
+have a ray of light going
+
+00:43:53.680 --> 00:43:55.990 align:middle line:84%
+through the center of
+the lens, it comes out
+
+00:43:55.990 --> 00:43:59.990 align:middle line:84%
+traveling in the same
+direction on the other side,
+
+00:43:59.990 --> 00:44:02.930 align:middle line:84%
+and not just that
+ray, but any ray that
+
+00:44:02.930 --> 00:44:08.270 align:middle line:84%
+goes through the center, and
+since time is reversible,
+
+00:44:08.270 --> 00:44:09.860 align:middle line:84%
+it works the other
+way around as well.
+
+00:44:09.860 --> 00:44:14.178 align:middle line:84%
+So we'll just show rays
+going in one direction.
+
+00:44:14.178 --> 00:44:15.970 align:middle line:84%
+And so that's a pretty
+remarkable property.
+
+00:44:15.970 --> 00:44:17.070 align:middle line:90%
+And why is that important?
+
+00:44:17.070 --> 00:44:19.360 align:middle line:84%
+Well, because that gives
+us perspective projection.
+
+00:44:19.360 --> 00:44:21.700 align:middle line:84%
+That means that in
+terms of projection,
+
+00:44:21.700 --> 00:44:23.845 align:middle line:84%
+this is acting just
+like our pinhole.
+
+00:44:23.845 --> 00:44:26.640 align:middle line:90%
+
+
+00:44:26.640 --> 00:44:42.940 align:middle line:84%
+Then number two is a ray from
+focal center emerges parallel
+
+00:44:42.940 --> 00:44:44.365 align:middle line:90%
+to optical access.
+
+00:44:44.365 --> 00:44:47.050 align:middle line:90%
+
+
+00:44:47.050 --> 00:44:48.790 align:middle line:90%
+So what is that?
+
+00:44:48.790 --> 00:44:52.270 align:middle line:84%
+Well, lenses have
+a focal length.
+
+00:44:52.270 --> 00:44:55.800 align:middle line:90%
+And let's call that f0.
+
+00:44:55.800 --> 00:44:59.460 align:middle line:84%
+So I can define a point here
+that's 1 focal length away
+
+00:44:59.460 --> 00:45:00.390 align:middle line:90%
+from the lens.
+
+00:45:00.390 --> 00:45:05.940 align:middle line:84%
+And what this rule is saying--
+that if I take any ray coming
+
+00:45:05.940 --> 00:45:11.400 align:middle line:84%
+from that focal center, and I
+see what it does after it comes
+
+00:45:11.400 --> 00:45:13.950 align:middle line:84%
+through the lens is
+going to be parallel
+
+00:45:13.950 --> 00:45:16.830 align:middle line:84%
+to the optical axis-- and again,
+of course, not just that ray,
+
+00:45:16.830 --> 00:45:19.590 align:middle line:90%
+but any ray.
+
+00:45:19.590 --> 00:45:23.800 align:middle line:90%
+
+
+00:45:23.800 --> 00:45:27.070 align:middle line:90%
+And then rule number 3 is--
+
+00:45:27.070 --> 00:45:29.830 align:middle line:84%
+well, it's really
+the same thing.
+
+00:45:29.830 --> 00:45:40.130 align:middle line:84%
+Parallel ray goes
+through focal center.
+
+00:45:40.130 --> 00:45:44.120 align:middle line:84%
+So if I have a parallel
+coming in from the right,
+
+00:45:44.120 --> 00:45:45.830 align:middle line:90%
+it's going to go through--
+
+00:45:45.830 --> 00:45:50.220 align:middle line:90%
+
+
+00:45:50.220 --> 00:45:52.490 align:middle line:84%
+that's starting to
+look a bit messy.
+
+00:45:52.490 --> 00:45:55.370 align:middle line:84%
+So you can see that if you
+have a bundle of parallel rays
+
+00:45:55.370 --> 00:45:57.110 align:middle line:84%
+coming in from the
+right, they're all
+
+00:45:57.110 --> 00:45:59.510 align:middle line:90%
+going to go through that point.
+
+00:45:59.510 --> 00:46:01.685 align:middle line:90%
+That's where they are in focus.
+
+00:46:01.685 --> 00:46:05.630 align:middle line:90%
+
+
+00:46:05.630 --> 00:46:19.080 align:middle line:84%
+And from that diagram, we
+can use similar triangles
+
+00:46:19.080 --> 00:46:22.570 align:middle line:90%
+to get the lens formula.
+
+00:46:22.570 --> 00:46:24.750 align:middle line:84%
+And I'm not going
+to go through--
+
+00:46:24.750 --> 00:46:29.610 align:middle line:84%
+it's kind of boring algebra,
+again, possibly suitable
+
+00:46:29.610 --> 00:46:31.270 align:middle line:90%
+for a homework problem.
+
+00:46:31.270 --> 00:46:34.970 align:middle line:84%
+But at least I'll
+draw the diagram.
+
+00:46:34.970 --> 00:46:38.190 align:middle line:84%
+So we have these two
+special points, one of which
+
+00:46:38.190 --> 00:46:39.510 align:middle line:90%
+is 1 focal length ahead.
+
+00:46:39.510 --> 00:46:41.940 align:middle line:84%
+And one is 1 focal
+length behind.
+
+00:46:41.940 --> 00:46:45.950 align:middle line:90%
+And we have a central ray.
+
+00:46:45.950 --> 00:46:47.370 align:middle line:90%
+And let's see.
+
+00:46:47.370 --> 00:46:54.830 align:middle line:84%
+So then that's parallel, and
+it's going to go through here.
+
+00:46:54.830 --> 00:47:00.100 align:middle line:84%
+And notice how that
+didn't hit the lens.
+
+00:47:00.100 --> 00:47:02.230 align:middle line:84%
+That's because this
+simple model doesn't
+
+00:47:02.230 --> 00:47:04.510 align:middle line:84%
+have an idea of the
+diameter of the lens.
+
+00:47:04.510 --> 00:47:06.940 align:middle line:90%
+It's what happens in this plane.
+
+00:47:06.940 --> 00:47:11.500 align:middle line:84%
+It doesn't-- I can get a larger
+lens to do that if I want to.
+
+00:47:11.500 --> 00:47:28.680 align:middle line:90%
+
+
+00:47:28.680 --> 00:47:35.680 align:middle line:84%
+And so what this lens does
+is kind of remarkable.
+
+00:47:35.680 --> 00:47:39.670 align:middle line:84%
+Namely, it takes all of the
+rays that come from this point
+
+00:47:39.670 --> 00:47:40.630 align:middle line:90%
+up here.
+
+00:47:40.630 --> 00:47:46.900 align:middle line:84%
+And it magically brings them
+back together again over here.
+
+00:47:46.900 --> 00:47:48.380 align:middle line:90%
+So that's the good news.
+
+00:47:48.380 --> 00:47:52.030 align:middle line:84%
+The bad news is that if
+I move this in depth,
+
+00:47:52.030 --> 00:47:54.430 align:middle line:84%
+if I go over here,
+it will no longer
+
+00:47:54.430 --> 00:47:55.780 align:middle line:90%
+be focused in this plane.
+
+00:47:55.780 --> 00:47:57.520 align:middle line:84%
+It'll be focused in
+a different plane.
+
+00:47:57.520 --> 00:47:59.020 align:middle line:84%
+We didn't have that
+with a pinhole.
+
+00:47:59.020 --> 00:48:02.860 align:middle line:84%
+We didn't say anything about
+focus or length or whatever.
+
+00:48:02.860 --> 00:48:08.020 align:middle line:84%
+So the upside is that we are now
+bringing a significant number
+
+00:48:08.020 --> 00:48:13.420 align:middle line:84%
+of photons together in order
+to make a good measurement.
+
+00:48:13.420 --> 00:48:16.960 align:middle line:84%
+The downside is we have
+this penalty that things
+
+00:48:16.960 --> 00:48:18.115 align:middle line:90%
+can be in and out of focus.
+
+00:48:18.115 --> 00:48:20.920 align:middle line:90%
+
+
+00:48:20.920 --> 00:48:27.230 align:middle line:84%
+Then what you can do with this
+is draw similar triangles.
+
+00:48:27.230 --> 00:48:29.800 align:middle line:90%
+And you get three equations.
+
+00:48:29.800 --> 00:48:32.380 align:middle line:84%
+And if you put them together
+just the right way--
+
+00:48:32.380 --> 00:48:37.530 align:middle line:90%
+
+
+00:48:37.530 --> 00:48:43.410 align:middle line:84%
+and again, it's a page
+of fairly boring algebra.
+
+00:48:43.410 --> 00:48:45.930 align:middle line:90%
+I don't really want to do that.
+
+00:48:45.930 --> 00:48:48.560 align:middle line:84%
+And also, you should
+know that from physics.
+
+00:48:48.560 --> 00:48:51.950 align:middle line:90%
+
+
+00:48:51.950 --> 00:48:53.720 align:middle line:90%
+What else?
+
+00:48:53.720 --> 00:48:57.030 align:middle line:84%
+So as I think I
+mentioned before,
+
+00:48:57.030 --> 00:49:00.620 align:middle line:84%
+we can think of the lens as
+this amazing analog computer,
+
+00:49:00.620 --> 00:49:03.020 align:middle line:84%
+because rays come
+in from the side,
+
+00:49:03.020 --> 00:49:05.150 align:middle line:90%
+going in every which direction.
+
+00:49:05.150 --> 00:49:09.850 align:middle line:84%
+And it magically figures
+out where to send them to.
+
+00:49:09.850 --> 00:49:11.710 align:middle line:84%
+I don't think we
+really appreciate
+
+00:49:11.710 --> 00:49:14.770 align:middle line:84%
+how amazing this is
+because we all use lenses
+
+00:49:14.770 --> 00:49:16.420 align:middle line:90%
+since we were very small.
+
+00:49:16.420 --> 00:49:21.130 align:middle line:84%
+And we just accept that you
+can do things with them that
+
+00:49:21.130 --> 00:49:23.390 align:middle line:90%
+depend on this property.
+
+00:49:23.390 --> 00:49:27.940 align:middle line:84%
+Now this is a planar diagram,
+but this applies in 3D
+
+00:49:27.940 --> 00:49:30.490 align:middle line:84%
+as well, which makes
+it even more amazing,
+
+00:49:30.490 --> 00:49:34.090 align:middle line:84%
+because now the rays
+coming from this point
+
+00:49:34.090 --> 00:49:36.030 align:middle line:90%
+occupy a whole solid angle.
+
+00:49:36.030 --> 00:49:38.170 align:middle line:84%
+One of them is going to
+come out of the board,
+
+00:49:38.170 --> 00:49:40.000 align:middle line:84%
+and it's going to hit
+the lens over here.
+
+00:49:40.000 --> 00:49:41.980 align:middle line:84%
+And magically, that
+part of the lens
+
+00:49:41.980 --> 00:49:45.190 align:middle line:84%
+will redirect it
+to be over there.
+
+00:49:45.190 --> 00:49:48.700 align:middle line:84%
+And I mentioned that
+actually, you can't
+
+00:49:48.700 --> 00:49:51.400 align:middle line:90%
+make a perfect ideal lens.
+
+00:49:51.400 --> 00:49:54.700 align:middle line:84%
+And that's connected
+to this property--
+
+00:49:54.700 --> 00:50:00.600 align:middle line:84%
+that each part of the
+surface of the lens
+
+00:50:00.600 --> 00:50:05.160 align:middle line:84%
+has to somehow deal with rays
+coming from a whole solid angle
+
+00:50:05.160 --> 00:50:06.610 align:middle line:90%
+of possible directions.
+
+00:50:06.610 --> 00:50:11.190 align:middle line:84%
+And so you can't optimize it
+for one particular direction.
+
+00:50:11.190 --> 00:50:14.730 align:middle line:84%
+Nevertheless, by combining
+different lenses,
+
+00:50:14.730 --> 00:50:17.730 align:middle line:84%
+you can get very
+good performance,
+
+00:50:17.730 --> 00:50:20.790 align:middle line:90%
+very accurate performance.
+
+00:50:20.790 --> 00:50:25.120 align:middle line:84%
+And there are trade-offs between
+different kinds of defects, one
+
+00:50:25.120 --> 00:50:27.440 align:middle line:90%
+of which is radial distortion.
+
+00:50:27.440 --> 00:50:34.780 align:middle line:84%
+So if you think of an
+image and particularly
+
+00:50:34.780 --> 00:50:39.460 align:middle line:84%
+think of a fisheye
+lens image, where
+
+00:50:39.460 --> 00:50:41.560 align:middle line:84%
+more than 90
+degrees of the world
+
+00:50:41.560 --> 00:50:44.270 align:middle line:84%
+is image-- perhaps as
+much as 180 degrees.
+
+00:50:44.270 --> 00:50:46.570 align:middle line:84%
+Well, in order to bring
+that into the plane,
+
+00:50:46.570 --> 00:50:49.270 align:middle line:84%
+you have to squash
+the outer parts.
+
+00:50:49.270 --> 00:50:51.640 align:middle line:84%
+And so in terms of the
+image, what's happening
+
+00:50:51.640 --> 00:50:54.430 align:middle line:84%
+is that the distance from
+the center of the image
+
+00:50:54.430 --> 00:50:57.940 align:middle line:84%
+is distorted and is made
+smaller than it would
+
+00:50:57.940 --> 00:51:00.010 align:middle line:90%
+be with perspective projection.
+
+00:51:00.010 --> 00:51:02.350 align:middle line:84%
+And that's the only
+way you can get
+
+00:51:02.350 --> 00:51:07.120 align:middle line:84%
+a large angle in a wide-angle
+lens or fisheye lens.
+
+00:51:07.120 --> 00:51:12.680 align:middle line:84%
+And that type of distortion is
+actually inherent in lenses.
+
+00:51:12.680 --> 00:51:16.970 align:middle line:84%
+And we're not very sensitive
+to it if it's relatively small.
+
+00:51:16.970 --> 00:51:20.650 align:middle line:84%
+And so oftentimes,
+lenses are designed such
+
+00:51:20.650 --> 00:51:23.710 align:middle line:84%
+that they will suppress
+certain defects
+
+00:51:23.710 --> 00:51:27.140 align:middle line:84%
+at the cost of increasing
+radial distortion.
+
+00:51:27.140 --> 00:51:31.480 align:middle line:84%
+And that's why when we
+talked about calibration,
+
+00:51:31.480 --> 00:51:34.720 align:middle line:84%
+I mentioned that,
+unfortunately, with real lenses,
+
+00:51:34.720 --> 00:51:38.770 align:middle line:84%
+we need to not just find
+the principal distance
+
+00:51:38.770 --> 00:51:40.900 align:middle line:84%
+and the principal
+point, but we may also
+
+00:51:40.900 --> 00:51:45.760 align:middle line:84%
+need to talk about
+radial distortion.
+
+00:51:45.760 --> 00:51:49.030 align:middle line:84%
+So now we're ready
+to put it together
+
+00:51:49.030 --> 00:51:55.720 align:middle line:84%
+to see what the
+irradiance in the image
+
+00:51:55.720 --> 00:52:01.720 align:middle line:84%
+is, given a object
+radiance out in the world.
+
+00:52:01.720 --> 00:52:04.680 align:middle line:84%
+So I'll draw a diagram
+of a simple imaging
+
+00:52:04.680 --> 00:52:07.155 align:middle line:90%
+system that includes a lens.
+
+00:52:07.155 --> 00:52:11.940 align:middle line:90%
+
+
+00:52:11.940 --> 00:52:17.040 align:middle line:84%
+Now biological vision systems
+don't have flat image planes.
+
+00:52:17.040 --> 00:52:21.060 align:middle line:90%
+But all of our cameras do.
+
+00:52:21.060 --> 00:52:26.100 align:middle line:84%
+People have built cameras with
+curved retinas, but it's hard.
+
+00:52:26.100 --> 00:52:29.140 align:middle line:84%
+And it doesn't seem to serve
+any particular purpose.
+
+00:52:29.140 --> 00:52:37.150 align:middle line:84%
+So let's assume as usual that
+we have a planar image plane.
+
+00:52:37.150 --> 00:52:48.010 align:middle line:84%
+So then there's a lens,
+and there's an object.
+
+00:52:48.010 --> 00:52:49.150 align:middle line:90%
+Let's pick some.
+
+00:52:49.150 --> 00:53:11.250 align:middle line:90%
+
+
+00:53:11.250 --> 00:53:15.210 align:middle line:84%
+So I'm calling the
+distance from the lens
+
+00:53:15.210 --> 00:53:20.580 align:middle line:84%
+to the image plane
+f as opposed to f0.
+
+00:53:20.580 --> 00:53:21.240 align:middle line:90%
+Why is that?
+
+00:53:21.240 --> 00:53:25.080 align:middle line:84%
+Well, I'm using f0 to denote
+the focal length, which is
+
+00:53:25.080 --> 00:53:26.610 align:middle line:90%
+a fixed property of the lens.
+
+00:53:26.610 --> 00:53:29.250 align:middle line:84%
+And because of this
+formula over here,
+
+00:53:29.250 --> 00:53:31.560 align:middle line:84%
+we know that for
+things to be in focus,
+
+00:53:31.560 --> 00:53:35.210 align:middle line:84%
+they have to actually be further
+away from the lens than f.
+
+00:53:35.210 --> 00:53:37.800 align:middle line:90%
+And so-- than f0.
+
+00:53:37.800 --> 00:53:42.420 align:middle line:84%
+And so this is going to be
+a little bit larger than f0,
+
+00:53:42.420 --> 00:53:43.897 align:middle line:90%
+depending on the magnification.
+
+00:53:43.897 --> 00:53:45.480 align:middle line:84%
+Well, the way I've
+drawn it, actually,
+
+00:53:45.480 --> 00:53:47.100 align:middle line:84%
+it's going to be a
+lot larger than f0.
+
+00:53:47.100 --> 00:53:49.620 align:middle line:90%
+
+
+00:53:49.620 --> 00:53:54.780 align:middle line:84%
+So then we said that the
+central rays are undeflected.
+
+00:53:54.780 --> 00:53:57.510 align:middle line:84%
+So the rays going
+into the lens here
+
+00:53:57.510 --> 00:53:59.580 align:middle line:90%
+come out in the same direction.
+
+00:53:59.580 --> 00:54:02.230 align:middle line:84%
+And therefore, a
+couple of things.
+
+00:54:02.230 --> 00:54:04.830 align:middle line:84%
+One of them is that
+suppose there-- it's
+
+00:54:04.830 --> 00:54:07.350 align:middle line:84%
+a very narrow cone
+of directions.
+
+00:54:07.350 --> 00:54:11.580 align:middle line:84%
+I can assign an angle to this
+that it makes with respect
+
+00:54:11.580 --> 00:54:13.950 align:middle line:90%
+to the optical axis.
+
+00:54:13.950 --> 00:54:18.100 align:middle line:84%
+And that angle is going to
+be the same on the two sides.
+
+00:54:18.100 --> 00:54:22.690 align:middle line:84%
+And the other thing I can say is
+that these cones of directions
+
+00:54:22.690 --> 00:54:25.750 align:middle line:84%
+have the same solid angle,
+because they're the same rays,
+
+00:54:25.750 --> 00:54:26.545 align:middle line:90%
+just turned around.
+
+00:54:26.545 --> 00:54:31.660 align:middle line:90%
+
+
+00:54:31.660 --> 00:54:34.660 align:middle line:84%
+There's a small patch in the
+image that's being illuminated.
+
+00:54:34.660 --> 00:54:37.360 align:middle line:84%
+I'll call that
+delta I. And there's
+
+00:54:37.360 --> 00:54:40.000 align:middle line:84%
+a small patch on the object
+that's being illuminated.
+
+00:54:40.000 --> 00:54:44.830 align:middle line:84%
+And we're going to see how much
+power coming off that patch
+
+00:54:44.830 --> 00:54:46.350 align:middle line:90%
+ends up in this patch.
+
+00:54:46.350 --> 00:54:49.210 align:middle line:84%
+That's the kind of thing
+we'll be looking at.
+
+00:54:49.210 --> 00:54:53.590 align:middle line:90%
+
+
+00:54:53.590 --> 00:55:01.300 align:middle line:84%
+But first, let's equate
+those two solid angles.
+
+00:55:01.300 --> 00:55:04.140 align:middle line:84%
+I'm trying to relate
+these two areas.
+
+00:55:04.140 --> 00:55:06.880 align:middle line:84%
+Then in order to do that,
+I need to take into account
+
+00:55:06.880 --> 00:55:09.720 align:middle line:90%
+the foreshortening.
+
+00:55:09.720 --> 00:55:13.830 align:middle line:84%
+So there's a unit vector on
+the surface of the object.
+
+00:55:13.830 --> 00:55:19.290 align:middle line:84%
+And, well, this also is
+not immune to that effect,
+
+00:55:19.290 --> 00:55:23.050 align:middle line:84%
+because the light is not coming
+in perpendicular to the image
+
+00:55:23.050 --> 00:55:23.550 align:middle line:90%
+sensor.
+
+00:55:23.550 --> 00:55:25.950 align:middle line:84%
+The light is coming
+in at an angle, right?
+
+00:55:25.950 --> 00:55:29.640 align:middle line:84%
+If I draw a surface
+normal to the image plane,
+
+00:55:29.640 --> 00:55:35.770 align:middle line:84%
+then it's not the center
+of this cone of rays.
+
+00:55:35.770 --> 00:55:39.070 align:middle line:84%
+And what is the angle
+between the surface
+
+00:55:39.070 --> 00:55:43.440 align:middle line:84%
+normal to the image plane
+and the incoming rays here?
+
+00:55:43.440 --> 00:55:49.110 align:middle line:90%
+
+
+00:55:49.110 --> 00:55:59.880 align:middle line:84%
+So remember that diagram, where
+these angles are the same,
+
+00:55:59.880 --> 00:56:01.130 align:middle line:90%
+and these angles are the same?
+
+00:56:01.130 --> 00:56:03.950 align:middle line:84%
+So over here, this
+angle and that angle
+
+00:56:03.950 --> 00:56:10.150 align:middle line:84%
+are the same so that alpha
+affects the incident light
+
+00:56:10.150 --> 00:56:13.030 align:middle line:90%
+onto the image sensor as well.
+
+00:56:13.030 --> 00:56:15.010 align:middle line:90%
+So now I can write down--
+
+00:56:15.010 --> 00:56:17.350 align:middle line:84%
+I can use that formula
+I had for a solid angle.
+
+00:56:17.350 --> 00:56:25.550 align:middle line:90%
+
+
+00:56:25.550 --> 00:56:29.410 align:middle line:84%
+So on this side,
+the area is delta I.
+
+00:56:29.410 --> 00:56:31.720 align:middle line:84%
+And then there's a
+foreshortening effect,
+
+00:56:31.720 --> 00:56:34.310 align:middle line:90%
+cosine alpha.
+
+00:56:34.310 --> 00:56:38.100 align:middle line:84%
+And then I have to divide
+by the distance squared.
+
+00:56:38.100 --> 00:56:44.590 align:middle line:84%
+So that's f squared
+or maybe not.
+
+00:56:44.590 --> 00:56:46.630 align:middle line:84%
+It's bigger than
+f squared, right?
+
+00:56:46.630 --> 00:56:50.650 align:middle line:90%
+So it's f secant alpha squared.
+
+00:56:50.650 --> 00:56:54.730 align:middle line:90%
+
+
+00:56:54.730 --> 00:56:56.920 align:middle line:90%
+So this part is f.
+
+00:56:56.920 --> 00:56:57.760 align:middle line:90%
+This is alpha.
+
+00:56:57.760 --> 00:57:00.095 align:middle line:90%
+And I'm measuring this length.
+
+00:57:00.095 --> 00:57:04.390 align:middle line:90%
+
+
+00:57:04.390 --> 00:57:07.790 align:middle line:84%
+So you can imagine, if
+I draw this further out,
+
+00:57:07.790 --> 00:57:11.140 align:middle line:84%
+then that's going to
+become even more obvious.
+
+00:57:11.140 --> 00:57:14.740 align:middle line:84%
+And now that, since we said
+that the central rays are
+
+00:57:14.740 --> 00:57:16.870 align:middle line:84%
+undeflected, this
+cone of directions
+
+00:57:16.870 --> 00:57:18.720 align:middle line:84%
+is the same as that
+cone of directions.
+
+00:57:18.720 --> 00:57:20.110 align:middle line:90%
+So I can just equate that to--
+
+00:57:20.110 --> 00:57:27.080 align:middle line:90%
+
+
+00:57:27.080 --> 00:57:29.045 align:middle line:84%
+and it's the same thing
+on the other side.
+
+00:57:29.045 --> 00:57:38.560 align:middle line:90%
+
+
+00:57:38.560 --> 00:57:42.350 align:middle line:84%
+And fortunately, those
+secants cancel out.
+
+00:57:42.350 --> 00:57:43.720 align:middle line:90%
+So let's see.
+
+00:57:43.720 --> 00:57:46.357 align:middle line:84%
+Do I want delta o
+over delta I, or do I
+
+00:57:46.357 --> 00:57:47.440 align:middle line:90%
+want the other way around?
+
+00:57:47.440 --> 00:58:09.290 align:middle line:90%
+
+
+00:58:09.290 --> 00:58:11.810 align:middle line:90%
+So that's half of the story.
+
+00:58:11.810 --> 00:58:14.090 align:middle line:90%
+We're making good progress here.
+
+00:58:14.090 --> 00:58:16.650 align:middle line:90%
+
+
+00:58:16.650 --> 00:58:20.540 align:middle line:84%
+And that's important
+because the total energy
+
+00:58:20.540 --> 00:58:24.050 align:middle line:84%
+coming off that patch
+depends on how big it is.
+
+00:58:24.050 --> 00:58:27.500 align:middle line:84%
+And then that energy gets
+concentrated into that smaller
+
+00:58:27.500 --> 00:58:28.620 align:middle line:90%
+patch in the image.
+
+00:58:28.620 --> 00:58:30.860 align:middle line:84%
+And so the irradiance
+in the image
+
+00:58:30.860 --> 00:58:34.430 align:middle line:84%
+is going to be whatever
+power ends up here divided
+
+00:58:34.430 --> 00:58:37.910 align:middle line:84%
+by this area, delta
+I. And so we'll
+
+00:58:37.910 --> 00:58:41.330 align:middle line:84%
+be able to relate the
+radiance over there
+
+00:58:41.330 --> 00:58:43.280 align:middle line:90%
+to the irradiance over here.
+
+00:58:43.280 --> 00:58:45.850 align:middle line:90%
+And this is what we measure.
+
+00:58:45.850 --> 00:58:47.290 align:middle line:90%
+It's the irradiant state.
+
+00:58:47.290 --> 00:58:52.420 align:middle line:84%
+So now we have to think
+about how much of the light
+
+00:58:52.420 --> 00:58:56.370 align:middle line:84%
+from that patch on
+the surface actually
+
+00:58:56.370 --> 00:59:02.210 align:middle line:84%
+is going to be concentrated
+into that image.
+
+00:59:02.210 --> 00:59:06.530 align:middle line:90%
+
+
+00:59:06.530 --> 00:59:13.520 align:middle line:84%
+So the good news is that because
+the lens focuses the rays,
+
+00:59:13.520 --> 00:59:17.330 align:middle line:84%
+all I need to know
+really is the solid angle
+
+00:59:17.330 --> 00:59:20.950 align:middle line:84%
+that the lens occupies when
+viewed from the object.
+
+00:59:20.950 --> 00:59:24.110 align:middle line:84%
+And so I need to know
+what the solid angle is
+
+00:59:24.110 --> 00:59:28.640 align:middle line:84%
+because the rays that come
+out the other side all
+
+00:59:28.640 --> 00:59:33.320 align:middle line:84%
+get concentrated into
+the corresponding patch.
+
+00:59:33.320 --> 00:59:37.970 align:middle line:84%
+If things are in focus, the
+light that comes off this patch
+
+00:59:37.970 --> 00:59:40.670 align:middle line:84%
+and goes through the
+lens is all concentrated
+
+00:59:40.670 --> 00:59:43.310 align:middle line:90%
+into this area in the image.
+
+00:59:43.310 --> 00:59:48.140 align:middle line:84%
+And conversely, light
+coming from anywhere else
+
+00:59:48.140 --> 00:59:50.240 align:middle line:90%
+has no effect on this.
+
+00:59:50.240 --> 00:59:51.690 align:middle line:90%
+It's imaged somewhere else.
+
+00:59:51.690 --> 00:59:56.990 align:middle line:84%
+So there's a direct match
+between the power coming off
+
+00:59:56.990 --> 01:00:00.740 align:middle line:84%
+here that makes it through
+the lens and the power that's
+
+01:00:00.740 --> 01:00:05.090 align:middle line:84%
+delivered to that small
+area in the image.
+
+01:00:05.090 --> 01:00:06.080 align:middle line:90%
+So what is this?
+
+01:00:06.080 --> 01:00:08.840 align:middle line:90%
+Well, it's the area of the lens.
+
+01:00:08.840 --> 01:00:12.080 align:middle line:84%
+Let's suppose the
+lens has a diameter d.
+
+01:00:12.080 --> 01:00:14.220 align:middle line:90%
+So it's 4 pi squared.
+
+01:00:14.220 --> 01:00:16.230 align:middle line:84%
+And then there's a
+foreshortening effect.
+
+01:00:16.230 --> 01:00:19.930 align:middle line:84%
+There's an angle which
+we drew as alpha.
+
+01:00:19.930 --> 01:00:22.670 align:middle line:90%
+
+
+01:00:22.670 --> 01:00:25.790 align:middle line:84%
+And then we have to divide
+by the distance squared.
+
+01:00:25.790 --> 01:00:31.240 align:middle line:84%
+And that, again, is f
+secant alpha squared.
+
+01:00:31.240 --> 01:00:35.340 align:middle line:90%
+
+
+01:00:35.340 --> 01:00:36.705 align:middle line:90%
+So that's the solid angle.
+
+01:00:36.705 --> 01:00:39.430 align:middle line:90%
+
+
+01:00:39.430 --> 01:00:43.450 align:middle line:84%
+And typically, that's
+actually quite small.
+
+01:00:43.450 --> 01:00:49.230 align:middle line:84%
+And so we typically only gather
+up a relatively small fraction
+
+01:00:49.230 --> 01:00:52.290 align:middle line:90%
+of the--
+
+01:00:52.290 --> 01:00:54.000 align:middle line:90%
+oh, sorry, not f, z.
+
+01:00:54.000 --> 01:01:04.870 align:middle line:90%
+
+
+01:01:04.870 --> 01:01:07.120 align:middle line:84%
+And now this time, the
+cosines and secants
+
+01:01:07.120 --> 01:01:09.500 align:middle line:90%
+don't cancel out, unfortunately.
+
+01:01:09.500 --> 01:01:11.650 align:middle line:90%
+And we get that.
+
+01:01:11.650 --> 01:01:14.230 align:middle line:90%
+So we're almost done.
+
+01:01:14.230 --> 01:01:19.300 align:middle line:84%
+So the power delivered to
+that small area in the image
+
+01:01:19.300 --> 01:01:23.320 align:middle line:84%
+is the radiance of the
+surface times its area
+
+01:01:23.320 --> 01:01:28.430 align:middle line:84%
+times the solid angle
+times cosine theta.
+
+01:01:28.430 --> 01:01:35.950 align:middle line:84%
+And that's going to be L delta
+o pi over 4 d over z squared.
+
+01:01:35.950 --> 01:01:41.000 align:middle line:90%
+
+
+01:01:41.000 --> 01:01:43.630 align:middle line:84%
+So that's the total
+power we're delivering.
+
+01:01:43.630 --> 01:01:46.480 align:middle line:84%
+And it's concentrated
+into an area of delta I.
+
+01:01:46.480 --> 01:01:49.900 align:middle line:84%
+So the power per unit area
+is we just divided through
+
+01:01:49.900 --> 01:01:54.325 align:middle line:84%
+by delta I. And that's
+what we actually measure.
+
+01:01:54.325 --> 01:02:17.230 align:middle line:90%
+
+
+01:02:17.230 --> 01:02:21.176 align:middle line:84%
+So that's the
+conclusion of that.
+
+01:02:21.176 --> 01:02:24.430 align:middle line:84%
+So let's study that a
+little bit carefully.
+
+01:02:24.430 --> 01:02:26.960 align:middle line:90%
+
+
+01:02:26.960 --> 01:02:30.100 align:middle line:90%
+Let's look at this d over f.
+
+01:02:30.100 --> 01:02:31.150 align:middle line:90%
+What is that?
+
+01:02:31.150 --> 01:02:37.260 align:middle line:90%
+
+
+01:02:37.260 --> 01:02:40.710 align:middle line:84%
+Or maybe f over d
+looks more familiar.
+
+01:02:40.710 --> 01:02:44.270 align:middle line:90%
+
+
+01:02:44.270 --> 01:02:48.710 align:middle line:84%
+I guess there are no
+amateur photographers here.
+
+01:02:48.710 --> 01:02:50.430 align:middle line:90%
+That's the F stop.
+
+01:02:50.430 --> 01:02:58.610 align:middle line:84%
+That tells you how open your
+aperture is, is f over d.
+
+01:02:58.610 --> 01:03:06.770 align:middle line:84%
+And so typically, SLRs will
+have a maximum opening of maybe,
+
+01:03:06.770 --> 01:03:09.620 align:middle line:84%
+I don't know, 1.8
+for that ratio.
+
+01:03:09.620 --> 01:03:13.640 align:middle line:84%
+And you can stop it down to,
+I don't know, 22, let's say.
+
+01:03:13.640 --> 01:03:15.740 align:middle line:84%
+And so obviously,
+the square of that
+
+01:03:15.740 --> 01:03:17.630 align:middle line:90%
+controls how much light you get.
+
+01:03:17.630 --> 01:03:19.970 align:middle line:84%
+And that's one way of
+controlling the exposure.
+
+01:03:19.970 --> 01:03:22.350 align:middle line:90%
+The other one is time.
+
+01:03:22.350 --> 01:03:24.230 align:middle line:84%
+And so often, there
+are trade-offs
+
+01:03:24.230 --> 01:03:30.590 align:middle line:84%
+between using the aperture
+opening versus using time.
+
+01:03:30.590 --> 01:03:35.030 align:middle line:84%
+For example, if you want
+a lot of depth of field,
+
+01:03:35.030 --> 01:03:39.620 align:middle line:84%
+then you can achieve that by
+making the aperture very small,
+
+01:03:39.620 --> 01:03:42.000 align:middle line:90%
+approaching a pinhole.
+
+01:03:42.000 --> 01:03:44.417 align:middle line:84%
+But the cost is you
+need a longer exposure.
+
+01:03:44.417 --> 01:03:46.500 align:middle line:84%
+So if things are moving,
+that's not going to work.
+
+01:03:46.500 --> 01:03:50.820 align:middle line:84%
+Conversely, if you want
+to have a great portrait,
+
+01:03:50.820 --> 01:03:54.060 align:middle line:84%
+and you want to wash out
+the background out of focus,
+
+01:03:54.060 --> 01:03:56.130 align:middle line:90%
+then you go the other direction.
+
+01:03:56.130 --> 01:04:00.480 align:middle line:84%
+You open the lens
+very wide so that it
+
+01:04:00.480 --> 01:04:05.880 align:middle line:84%
+only has a narrow field
+of depth and then use
+
+01:04:05.880 --> 01:04:08.010 align:middle line:90%
+a very short exposure.
+
+01:04:08.010 --> 01:04:10.830 align:middle line:84%
+So anyway, that
+quantity is one that's
+
+01:04:10.830 --> 01:04:13.380 align:middle line:84%
+well-known to people
+working with cameras.
+
+01:04:13.380 --> 01:04:18.930 align:middle line:84%
+And it's intuitive that
+the image irradiance
+
+01:04:18.930 --> 01:04:21.540 align:middle line:84%
+goes as the inverse
+square of the F stop.
+
+01:04:21.540 --> 01:04:23.490 align:middle line:84%
+And that's why the
+F stops are usually
+
+01:04:23.490 --> 01:04:24.960 align:middle line:90%
+done in square roots of 2.
+
+01:04:24.960 --> 01:04:36.030 align:middle line:84%
+So it goes 1, 1.4, 2, 2.8,
+4, 5.6, 8, 11, 16, 22, 32.
+
+01:04:36.030 --> 01:04:38.220 align:middle line:84%
+And those are the steps
+of square root of 2
+
+01:04:38.220 --> 01:04:41.010 align:middle line:84%
+in size of the
+aperture, which give you
+
+01:04:41.010 --> 01:04:44.950 align:middle line:90%
+steps of 2 in exposure.
+
+01:04:44.950 --> 01:04:45.640 align:middle line:90%
+So that's that.
+
+01:04:45.640 --> 01:04:49.690 align:middle line:84%
+So that's kind of intuitive and
+not particularly interesting.
+
+01:04:49.690 --> 01:04:51.160 align:middle line:90%
+The pi over 4--
+
+01:04:51.160 --> 01:04:51.830 align:middle line:90%
+who cares?
+
+01:04:51.830 --> 01:04:52.720 align:middle line:90%
+It's just a constant.
+
+01:04:52.720 --> 01:04:55.780 align:middle line:84%
+We're not too
+excited about that.
+
+01:04:55.780 --> 01:04:58.180 align:middle line:84%
+What's really
+exciting, though, is
+
+01:04:58.180 --> 01:05:03.130 align:middle line:84%
+that the thing we measure,
+E, our image irradiance,
+
+01:05:03.130 --> 01:05:06.580 align:middle line:84%
+is proportional to L, the
+thing we're interested in out
+
+01:05:06.580 --> 01:05:07.390 align:middle line:90%
+in the world--
+
+01:05:07.390 --> 01:05:08.680 align:middle line:90%
+the radiance.
+
+01:05:08.680 --> 01:05:11.980 align:middle line:84%
+So that's why we can be sloppy
+about talking about brightness,
+
+01:05:11.980 --> 01:05:15.340 align:middle line:84%
+because the brightness
+of the surface, radiance,
+
+01:05:15.340 --> 01:05:17.590 align:middle line:84%
+is proportional
+to the brightness
+
+01:05:17.590 --> 01:05:19.240 align:middle line:90%
+in the image, irradiance.
+
+01:05:19.240 --> 01:05:22.210 align:middle line:84%
+So we're measuring
+brightness in the image.
+
+01:05:22.210 --> 01:05:25.990 align:middle line:84%
+And that has a meaning beyond
+just power per unit area
+
+01:05:25.990 --> 01:05:27.070 align:middle line:90%
+in the image plane.
+
+01:05:27.070 --> 01:05:29.440 align:middle line:84%
+But it has a meaning
+out there in terms
+
+01:05:29.440 --> 01:05:34.670 align:middle line:84%
+of how much that
+object is radiating.
+
+01:05:34.670 --> 01:05:39.830 align:middle line:84%
+And the remaining part is
+this annoying thing here,
+
+01:05:39.830 --> 01:05:42.530 align:middle line:90%
+cosine to the 4th of alpha.
+
+01:05:42.530 --> 01:05:43.530 align:middle line:90%
+What does that do?
+
+01:05:43.530 --> 01:05:46.820 align:middle line:84%
+Well, it means that the
+brightness is dropping off
+
+01:05:46.820 --> 01:05:48.750 align:middle line:90%
+as we go off-axis.
+
+01:05:48.750 --> 01:05:53.420 align:middle line:84%
+So if you have a part
+of the image that's
+
+01:05:53.420 --> 01:05:56.600 align:middle line:84%
+way out in the corner
+here, it's going
+
+01:05:56.600 --> 01:06:00.800 align:middle line:84%
+to receive less
+power per unit area
+
+01:06:00.800 --> 01:06:03.260 align:middle line:84%
+than something in the
+middle of the image.
+
+01:06:03.260 --> 01:06:08.250 align:middle line:84%
+And that means that you need
+to take that into account.
+
+01:06:08.250 --> 01:06:11.660 align:middle line:84%
+Now fortunately, for a small
+alpha, cosine to the 4th alpha
+
+01:06:11.660 --> 01:06:13.640 align:middle line:90%
+is as close to 1 as you can get.
+
+01:06:13.640 --> 01:06:17.030 align:middle line:84%
+And so as long as
+alpha is small,
+
+01:06:17.030 --> 01:06:19.460 align:middle line:90%
+you can completely ignore this.
+
+01:06:19.460 --> 01:06:21.260 align:middle line:90%
+So when does alpha get big?
+
+01:06:21.260 --> 01:06:24.200 align:middle line:84%
+Well, it only really gets big
+when you have a wide-angle
+
+01:06:24.200 --> 01:06:24.830 align:middle line:90%
+lens--
+
+01:06:24.830 --> 01:06:29.810 align:middle line:84%
+when you're taking in a large,
+solid angle of the world.
+
+01:06:29.810 --> 01:06:34.850 align:middle line:84%
+And then alpha may be
+20, 30, 40 degrees.
+
+01:06:34.850 --> 01:06:40.310 align:middle line:84%
+And then it starts to matter
+because cosine of 40 degrees
+
+01:06:40.310 --> 01:06:44.030 align:middle line:90%
+is not any more close to 1.
+
+01:06:44.030 --> 01:06:48.270 align:middle line:84%
+Fortunately, it's a fixed thing,
+so you can compensate for it.
+
+01:06:48.270 --> 01:06:54.350 align:middle line:84%
+And in fact, if you
+buy a DSLR, part
+
+01:06:54.350 --> 01:06:56.600 align:middle line:84%
+of the magic that
+happens that you're not
+
+01:06:56.600 --> 01:07:00.510 align:middle line:84%
+allowed to see or understand
+is to compensate for this.
+
+01:07:00.510 --> 01:07:05.257 align:middle line:90%
+
+
+01:07:05.257 --> 01:07:07.710 align:middle line:84%
+Also, we're not very
+sensitive to this effect.
+
+01:07:07.710 --> 01:07:11.000 align:middle line:84%
+So if you have an
+image that slowly
+
+01:07:11.000 --> 01:07:15.890 align:middle line:84%
+gets darker towards the edge,
+you really have to focus on it
+
+01:07:15.890 --> 01:07:17.400 align:middle line:90%
+to notice it.
+
+01:07:17.400 --> 01:07:22.310 align:middle line:84%
+So when I was much
+younger, I was very
+
+01:07:22.310 --> 01:07:23.780 align:middle line:90%
+keen to have a telephoto lens.
+
+01:07:23.780 --> 01:07:26.210 align:middle line:84%
+But I couldn't afford
+a telephoto lens.
+
+01:07:26.210 --> 01:07:32.330 align:middle line:84%
+And then I saw an advertisement
+for a Russian catadioptric
+
+01:07:32.330 --> 01:07:33.800 align:middle line:90%
+telephoto lens.
+
+01:07:33.800 --> 01:07:38.180 align:middle line:84%
+And having worked in
+telescopes, that rang a bell.
+
+01:07:38.180 --> 01:07:40.190 align:middle line:84%
+And I could afford
+that one, so I got it.
+
+01:07:40.190 --> 01:07:42.050 align:middle line:90%
+And it was quite nice.
+
+01:07:42.050 --> 01:07:43.510 align:middle line:90%
+And then I looked at--
+
+01:07:43.510 --> 01:07:46.580 align:middle line:84%
+in those days, we used slides
+and projected them on the wall.
+
+01:07:46.580 --> 01:07:50.420 align:middle line:84%
+So I'm looking at this
+slide of a predatory bird
+
+01:07:50.420 --> 01:07:53.690 align:middle line:84%
+that I took looking up in the
+tree and the sky background
+
+01:07:53.690 --> 01:07:54.260 align:middle line:90%
+behind it.
+
+01:07:54.260 --> 01:07:56.390 align:middle line:84%
+And the sky behind
+the bird is white.
+
+01:07:56.390 --> 01:07:58.760 align:middle line:90%
+And I'm like, OK, this is odd.
+
+01:07:58.760 --> 01:08:03.440 align:middle line:84%
+And strangely, in the
+corners, the sky is blue.
+
+01:08:03.440 --> 01:08:04.650 align:middle line:90%
+So what's going on there?
+
+01:08:04.650 --> 01:08:08.990 align:middle line:84%
+Well, what's going on is that
+this lens was cheap in part
+
+01:08:08.990 --> 01:08:15.080 align:middle line:84%
+because it had a rapid drop-off
+in brightness with the angle,
+
+01:08:15.080 --> 01:08:17.370 align:middle line:90%
+perhaps even worse than this.
+
+01:08:17.370 --> 01:08:21.109 align:middle line:84%
+And so the corners were
+not illuminated as well
+
+01:08:21.109 --> 01:08:22.370 align:middle line:90%
+as the center.
+
+01:08:22.370 --> 01:08:26.449 align:middle line:84%
+And in the center, there was
+enough light so that these--
+
+01:08:26.449 --> 01:08:29.090 align:middle line:90%
+the colors were oversaturated.
+
+01:08:29.090 --> 01:08:35.630 align:middle line:84%
+So not only did I get the
+green and the red channels
+
+01:08:35.630 --> 01:08:39.090 align:middle line:84%
+overexposed, but I even got
+the blue channel overexposed.
+
+01:08:39.090 --> 01:08:41.100 align:middle line:90%
+So it just looked white.
+
+01:08:41.100 --> 01:08:43.939 align:middle line:84%
+It had more than the
+maximum intensity
+
+01:08:43.939 --> 01:08:47.960 align:middle line:84%
+that the film could handle
+in all three channels.
+
+01:08:47.960 --> 01:08:53.569 align:middle line:84%
+Anyway, so this comes up
+a lot in other situations.
+
+01:08:53.569 --> 01:08:56.600 align:middle line:84%
+In X-ray imaging, it's
+slightly different.
+
+01:08:56.600 --> 01:08:58.370 align:middle line:90%
+It's cosine cubed.
+
+01:08:58.370 --> 01:09:01.680 align:middle line:84%
+But it's something that
+people often forget about.
+
+01:09:01.680 --> 01:09:03.979 align:middle line:84%
+And as I said, you can
+kind of forget about it,
+
+01:09:03.979 --> 01:09:07.460 align:middle line:84%
+because it's something you
+can compensate for just
+
+01:09:07.460 --> 01:09:09.109 align:middle line:90%
+in your image-processing chain.
+
+01:09:09.109 --> 01:09:11.210 align:middle line:84%
+It doesn't change
+from image to image
+
+01:09:11.210 --> 01:09:15.200 align:middle line:84%
+unless you change
+the lens and the--
+
+01:09:15.200 --> 01:09:18.470 align:middle line:90%
+yeah, OK.
+
+01:09:18.470 --> 01:09:23.479 align:middle line:84%
+So this formula is
+central, not because we're
+
+01:09:23.479 --> 01:09:27.800 align:middle line:84%
+going to play a lot with it,
+but just because it justifies
+
+01:09:27.800 --> 01:09:30.560 align:middle line:84%
+this whole idea of
+talking about brightness
+
+01:09:30.560 --> 01:09:34.130 align:middle line:84%
+and measuring it using
+gray levels in the image
+
+01:09:34.130 --> 01:09:38.330 align:middle line:84%
+and thinking that that has
+something to do with what's
+
+01:09:38.330 --> 01:09:39.274 align:middle line:90%
+out in the real world.
+
+01:09:39.274 --> 01:09:44.240 align:middle line:90%
+
+
+01:09:44.240 --> 01:09:47.689 align:middle line:84%
+That's our description
+of what the camera does
+
+01:09:47.689 --> 01:09:49.160 align:middle line:90%
+in terms of brightness.
+
+01:09:49.160 --> 01:09:52.130 align:middle line:84%
+So this is the
+counterpart to what
+
+01:09:52.130 --> 01:09:55.010 align:middle line:84%
+it does in terms of position,
+which was the perspective
+
+01:09:55.010 --> 01:09:56.990 align:middle line:84%
+projection equation,
+which, of course, was
+
+01:09:56.990 --> 01:09:58.550 align:middle line:90%
+trivial in comparison.
+
+01:09:58.550 --> 01:10:03.530 align:middle line:84%
+But those are the
+two key cornerstones
+
+01:10:03.530 --> 01:10:07.890 align:middle line:90%
+of understanding of cameras.
+
+01:10:07.890 --> 01:10:12.630 align:middle line:84%
+So now that we know what
+it is we're measuring--
+
+01:10:12.630 --> 01:10:15.480 align:middle line:84%
+well, we already knew it
+was the power per unit area
+
+01:10:15.480 --> 01:10:16.260 align:middle line:90%
+we're measuring.
+
+01:10:16.260 --> 01:10:18.930 align:middle line:84%
+But now we also know
+that that corresponds
+
+01:10:18.930 --> 01:10:23.610 align:middle line:90%
+to radiance in the world.
+
+01:10:23.610 --> 01:10:26.340 align:middle line:84%
+We need to try and
+understand what determines
+
+01:10:26.340 --> 01:10:27.930 align:middle line:90%
+the radiance in the world.
+
+01:10:27.930 --> 01:10:30.870 align:middle line:84%
+And we already mentioned it
+depends on the illumination.
+
+01:10:30.870 --> 01:10:32.430 align:middle line:90%
+It depends on the material.
+
+01:10:32.430 --> 01:10:34.450 align:middle line:90%
+It depends on orientation.
+
+01:10:34.450 --> 01:10:38.460 align:middle line:84%
+So let's try and make
+that a little bit clearer
+
+01:10:38.460 --> 01:10:50.820 align:middle line:84%
+and talk about the bidirectional
+reflectance distribution
+
+01:10:50.820 --> 01:10:52.150 align:middle line:90%
+function.
+
+01:10:52.150 --> 01:10:55.860 align:middle line:84%
+So let me tell you that
+until, I don't know,
+
+01:10:55.860 --> 01:10:59.580 align:middle line:84%
+the '80s, this field
+was a complete mess.
+
+01:10:59.580 --> 01:11:01.870 align:middle line:84%
+And there were dozens
+of different terms,
+
+01:11:01.870 --> 01:11:05.010 align:middle line:84%
+all competing for attention,
+some of whom had famous
+
+01:11:05.010 --> 01:11:07.836 align:middle line:84%
+people's names on
+them, and some didn't.
+
+01:11:07.836 --> 01:11:12.060 align:middle line:84%
+And then the National Bureau
+of Standards stepped in.
+
+01:11:12.060 --> 01:11:17.820 align:middle line:84%
+And a brilliant man named
+Nicodemus cleaned it up.
+
+01:11:17.820 --> 01:11:19.392 align:middle line:90%
+And who knows?
+
+01:11:19.392 --> 01:11:21.600 align:middle line:84%
+Maybe the last thing the
+National Bureau of Standards
+
+01:11:21.600 --> 01:11:23.070 align:middle line:90%
+did that was very interesting.
+
+01:11:23.070 --> 01:11:25.290 align:middle line:84%
+But it was a very
+powerful effect
+
+01:11:25.290 --> 01:11:30.960 align:middle line:84%
+on imaging, not just
+optical, but X-ray as well.
+
+01:11:30.960 --> 01:11:32.140 align:middle line:90%
+So what is this?
+
+01:11:32.140 --> 01:11:36.570 align:middle line:84%
+Well, the idea is that
+we have light coming in,
+
+01:11:36.570 --> 01:11:38.310 align:middle line:90%
+and we have light going out.
+
+01:11:38.310 --> 01:11:43.530 align:middle line:84%
+And crudely speaking, when
+we talk about reflectance,
+
+01:11:43.530 --> 01:11:46.560 align:middle line:84%
+the ratio of those two
+things is reflectance, right?
+
+01:11:46.560 --> 01:11:49.620 align:middle line:84%
+So crudely speaking,
+something that's white
+
+01:11:49.620 --> 01:11:51.210 align:middle line:84%
+reflects all of the
+light coming in.
+
+01:11:51.210 --> 01:11:54.270 align:middle line:84%
+Something that's black
+reflects none of it.
+
+01:11:54.270 --> 01:11:56.400 align:middle line:90%
+But where's that light going?
+
+01:11:56.400 --> 01:12:01.080 align:middle line:84%
+So it's not as simple as just
+saying, oh, reflectance is 0.3.
+
+01:12:01.080 --> 01:12:02.230 align:middle line:90%
+It's more nuanced.
+
+01:12:02.230 --> 01:12:04.150 align:middle line:90%
+And that's what this is about.
+
+01:12:04.150 --> 01:12:10.470 align:middle line:84%
+So this basically
+is a quantity that
+
+01:12:10.470 --> 01:12:13.350 align:middle line:84%
+depends on the incident
+and the emitted direction.
+
+01:12:13.350 --> 01:12:17.590 align:middle line:84%
+And it tells you how bright
+the surface will appear.
+
+01:12:17.590 --> 01:12:19.660 align:middle line:90%
+So let's look at it.
+
+01:12:19.660 --> 01:12:21.330 align:middle line:84%
+So we have a patch
+of the surface.
+
+01:12:21.330 --> 01:12:23.670 align:middle line:90%
+I'll use a little diagram--
+
+01:12:23.670 --> 01:12:25.990 align:middle line:84%
+should have a rubber
+stamp for that.
+
+01:12:25.990 --> 01:12:33.220 align:middle line:84%
+And we have light coming in,
+and we have light going out.
+
+01:12:33.220 --> 01:12:37.250 align:middle line:90%
+
+
+01:12:37.250 --> 01:12:43.130 align:middle line:84%
+And how bright the surface
+will appear, its radiance,
+
+01:12:43.130 --> 01:12:49.430 align:middle line:84%
+will depend on those angles,
+but more, because this is in 3D.
+
+01:12:49.430 --> 01:12:52.550 align:middle line:84%
+I've drawn it on a plane, but
+it's, of course, really in 3D.
+
+01:12:52.550 --> 01:12:55.640 align:middle line:84%
+So I really needed to talk about
+the directions of these two
+
+01:12:55.640 --> 01:12:58.730 align:middle line:84%
+rays in more detail
+than just saying
+
+01:12:58.730 --> 01:13:02.120 align:middle line:84%
+they make an angle with
+the surface normal.
+
+01:13:02.120 --> 01:13:05.930 align:middle line:84%
+And so how do I talk
+about directions?
+
+01:13:05.930 --> 01:13:09.800 align:middle line:84%
+Well, we've already been through
+this-- unit vectors, points
+
+01:13:09.800 --> 01:13:14.260 align:middle line:84%
+on a sphere,
+latitude, longitude.
+
+01:13:14.260 --> 01:13:17.080 align:middle line:90%
+
+
+01:13:17.080 --> 01:13:23.610 align:middle line:84%
+So in this field, it's
+customary to use these angles.
+
+01:13:23.610 --> 01:13:27.050 align:middle line:84%
+So let's suppose
+that this line--
+
+01:13:27.050 --> 01:13:30.080 align:middle line:84%
+this curve down here
+is in the surface.
+
+01:13:30.080 --> 01:13:32.940 align:middle line:84%
+And I've constructed
+the hemisphere above it.
+
+01:13:32.940 --> 01:13:42.220 align:middle line:84%
+And this is called the polar
+angle, also called colatitude.
+
+01:13:42.220 --> 01:13:42.730 align:middle line:90%
+Why?
+
+01:13:42.730 --> 01:13:46.730 align:middle line:84%
+Because it's 90
+degrees minus latitude.
+
+01:13:46.730 --> 01:13:49.940 align:middle line:90%
+And this is called azimuth--
+
+01:13:49.940 --> 01:13:51.230 align:middle line:90%
+azimuth angle.
+
+01:13:51.230 --> 01:13:54.770 align:middle line:84%
+So to specify the direction
+of light coming in
+
+01:13:54.770 --> 01:13:59.420 align:middle line:84%
+or light going out, I need
+two angles, polar angle
+
+01:13:59.420 --> 01:14:02.060 align:middle line:90%
+and azimuth.
+
+01:14:02.060 --> 01:14:06.770 align:middle line:84%
+And so here, I've only
+shown the polar angle.
+
+01:14:06.770 --> 01:14:08.660 align:middle line:84%
+And to draw the
+azimuth, I'd have
+
+01:14:08.660 --> 01:14:14.200 align:middle line:84%
+to project this down into
+the plane of the surface
+
+01:14:14.200 --> 01:14:17.395 align:middle line:84%
+and then look at the
+direction of those lines.
+
+01:14:17.395 --> 01:14:20.130 align:middle line:90%
+
+
+01:14:20.130 --> 01:14:24.800 align:middle line:84%
+And then since the
+brightness is going
+
+01:14:24.800 --> 01:14:28.730 align:middle line:84%
+to depend on all of
+those, I can write it
+
+01:14:28.730 --> 01:14:30.210 align:middle line:90%
+as some function like this.
+
+01:14:30.210 --> 01:14:32.780 align:middle line:84%
+And the official
+terminology is that's
+
+01:14:32.780 --> 01:14:37.104 align:middle line:84%
+the bidirectional reflectance
+distribution function--
+
+01:14:37.104 --> 01:14:40.492 align:middle line:90%
+
+
+01:14:40.492 --> 01:14:48.730 align:middle line:84%
+theta E. And as we
+said, reflectance
+
+01:14:48.730 --> 01:14:54.000 align:middle line:84%
+should be power going out
+divided by power going in.
+
+01:14:54.000 --> 01:14:58.320 align:middle line:84%
+And so that's what this
+is, clean and formalized.
+
+01:14:58.320 --> 01:15:02.910 align:middle line:84%
+So what we've got is it's the
+radiance, how bright the object
+
+01:15:02.910 --> 01:15:06.480 align:middle line:84%
+will appear when viewed
+from this position, divided
+
+01:15:06.480 --> 01:15:11.220 align:middle line:84%
+by how much energy I'm putting
+in from the source direction.
+
+01:15:11.220 --> 01:15:17.120 align:middle line:84%
+So this is finally a definition
+of reflectance that actually
+
+01:15:17.120 --> 01:15:21.980 align:middle line:84%
+works, because the other
+definition of just saying, oh,
+
+01:15:21.980 --> 01:15:23.960 align:middle line:90%
+it's 0.3 or something, doesn't.
+
+01:15:23.960 --> 01:15:26.900 align:middle line:84%
+Unfortunately, this is
+much more complicated.
+
+01:15:26.900 --> 01:15:29.030 align:middle line:84%
+But any other definition
+of reflectance
+
+01:15:29.030 --> 01:15:30.170 align:middle line:90%
+can be based on this.
+
+01:15:30.170 --> 01:15:31.670 align:middle line:84%
+Basically, it's an
+integral of this.
+
+01:15:31.670 --> 01:15:35.065 align:middle line:90%
+
+
+01:15:35.065 --> 01:15:36.440 align:middle line:84%
+Well, there are
+lots of questions
+
+01:15:36.440 --> 01:15:38.520 align:middle line:90%
+that immediately come up.
+
+01:15:38.520 --> 01:15:42.530 align:middle line:84%
+One of them is, how on Earth
+do you measure this thing?
+
+01:15:42.530 --> 01:15:47.210 align:middle line:84%
+Well, one way you can do
+it is put the light source
+
+01:15:47.210 --> 01:15:48.350 align:middle line:90%
+in a certain position.
+
+01:15:48.350 --> 01:15:50.750 align:middle line:84%
+Put your camera in
+a certain position.
+
+01:15:50.750 --> 01:15:52.190 align:middle line:90%
+Take a measurement.
+
+01:15:52.190 --> 01:15:55.280 align:middle line:84%
+Then move your camera,
+blah, blah, blah.
+
+01:15:55.280 --> 01:15:57.140 align:middle line:90%
+Move your light source.
+
+01:15:57.140 --> 01:15:59.610 align:middle line:84%
+But you're exploring a
+four-dimensional space,
+
+01:15:59.610 --> 01:16:02.930 align:middle line:90%
+so that's pretty expensive.
+
+01:16:02.930 --> 01:16:04.580 align:middle line:90%
+Nevertheless, it's done.
+
+01:16:04.580 --> 01:16:09.170 align:middle line:84%
+And one method is
+using goniometers.
+
+01:16:09.170 --> 01:16:12.345 align:middle line:84%
+That's just a fancy way of
+saying angle measurement
+
+01:16:12.345 --> 01:16:12.845 align:middle line:90%
+devices.
+
+01:16:12.845 --> 01:16:29.770 align:middle line:90%
+
+
+01:16:29.770 --> 01:16:32.740 align:middle line:84%
+So what I'm trying
+to draw here is
+
+01:16:32.740 --> 01:16:36.140 align:middle line:84%
+something that will rotate
+about this vertical axis
+
+01:16:36.140 --> 01:16:41.680 align:middle line:84%
+and then has an arc along
+which the apparatus can move.
+
+01:16:41.680 --> 01:16:44.240 align:middle line:90%
+
+
+01:16:44.240 --> 01:16:47.330 align:middle line:84%
+So the first
+rotation corresponds
+
+01:16:47.330 --> 01:16:50.840 align:middle line:84%
+to the azimuth angle,
+and the second movement
+
+01:16:50.840 --> 01:16:52.610 align:middle line:90%
+corresponds to the polar angle.
+
+01:16:52.610 --> 01:16:55.820 align:middle line:90%
+So the pole would be up here.
+
+01:16:55.820 --> 01:17:01.210 align:middle line:84%
+And so we can mount the
+light sensor on one of these.
+
+01:17:01.210 --> 01:17:04.120 align:middle line:84%
+Then we get a second one, and
+we mount the light source on it
+
+01:17:04.120 --> 01:17:05.360 align:middle line:90%
+as well.
+
+01:17:05.360 --> 01:17:09.900 align:middle line:90%
+And then we make measurements.
+
+01:17:09.900 --> 01:17:12.900 align:middle line:84%
+Well, you'll get tired
+of it pretty soon,
+
+01:17:12.900 --> 01:17:15.540 align:middle line:84%
+because you're exploring
+this four-dimensional space.
+
+01:17:15.540 --> 01:17:19.110 align:middle line:84%
+And even if you sample it
+pretty coarsely, like 1 in 10,
+
+01:17:19.110 --> 01:17:21.720 align:middle line:84%
+you're not talking about
+10,000 measurements.
+
+01:17:21.720 --> 01:17:23.550 align:middle line:84%
+But of course, you
+can automate it.
+
+01:17:23.550 --> 01:17:28.980 align:middle line:84%
+You can build a robotic device
+that mechanically moves this
+
+01:17:28.980 --> 01:17:31.050 align:middle line:84%
+and go away for the
+weekend, and it'll
+
+01:17:31.050 --> 01:17:34.750 align:middle line:90%
+do these measurements for you.
+
+01:17:34.750 --> 01:17:42.460 align:middle line:84%
+If you're in a hurry, as
+people in movie-making are,
+
+01:17:42.460 --> 01:17:46.550 align:middle line:84%
+you can have many light sources
+that you can turn on and off.
+
+01:17:46.550 --> 01:17:50.260 align:middle line:84%
+So you could construct maybe
+a whole sphere or maybe
+
+01:17:50.260 --> 01:17:51.370 align:middle line:90%
+a hemisphere.
+
+01:17:51.370 --> 01:17:58.270 align:middle line:84%
+And you distribute light sources
+all over the surface that
+
+01:17:58.270 --> 01:18:00.550 align:middle line:90%
+can be individually controlled.
+
+01:18:00.550 --> 01:18:02.590 align:middle line:90%
+And then, if you want--
+
+01:18:02.590 --> 01:18:05.590 align:middle line:84%
+so that takes care
+of two of the angles.
+
+01:18:05.590 --> 01:18:08.650 align:middle line:84%
+So by picking-- by turning on
+one of these light sources,
+
+01:18:08.650 --> 01:18:10.510 align:middle line:84%
+you've controlled one
+of the goniometers
+
+01:18:10.510 --> 01:18:12.220 align:middle line:90%
+to position the light source.
+
+01:18:12.220 --> 01:18:16.390 align:middle line:84%
+And then you can have light
+sensors or perhaps even cameras
+
+01:18:16.390 --> 01:18:17.500 align:middle line:90%
+interspersed.
+
+01:18:17.500 --> 01:18:21.580 align:middle line:90%
+
+
+01:18:21.580 --> 01:18:23.770 align:middle line:84%
+And now you can do all
+of your measurements
+
+01:18:23.770 --> 01:18:30.460 align:middle line:84%
+very quickly because you just
+flash one source at a time
+
+01:18:30.460 --> 01:18:37.093 align:middle line:84%
+and take pictures and then
+process the images you get to--
+
+01:18:37.093 --> 01:18:38.510 align:middle line:84%
+and why would you
+want to do this?
+
+01:18:38.510 --> 01:18:42.310 align:middle line:84%
+Well, suppose you want to
+realistically model how
+
+01:18:42.310 --> 01:18:44.560 align:middle line:90%
+someone's skin reflects light.
+
+01:18:44.560 --> 01:18:47.420 align:middle line:84%
+Well, you could try and build
+some mathematical model.
+
+01:18:47.420 --> 01:18:49.790 align:middle line:90%
+But who knows how good that is?
+
+01:18:49.790 --> 01:18:52.010 align:middle line:84%
+The better way is
+just to measure it.
+
+01:18:52.010 --> 01:18:55.713 align:middle line:84%
+And so that's
+something people do.
+
+01:18:55.713 --> 01:18:57.880 align:middle line:84%
+You don't want to approximate
+it with, I don't know,
+
+01:18:57.880 --> 01:19:00.580 align:middle line:84%
+Lambertian or some
+other well-known model.
+
+01:19:00.580 --> 01:19:02.210 align:middle line:90%
+You want the real thing.
+
+01:19:02.210 --> 01:19:06.730 align:middle line:90%
+And so you can do this.
+
+01:19:06.730 --> 01:19:10.110 align:middle line:84%
+So that's part of the story of
+this four-dimensional space.
+
+01:19:10.110 --> 01:19:13.230 align:middle line:84%
+The next part is that,
+well, in most cases,
+
+01:19:13.230 --> 01:19:15.670 align:middle line:90%
+it's not four-dimensional.
+
+01:19:15.670 --> 01:19:19.390 align:middle line:84%
+And I think if you
+look at this diagram,
+
+01:19:19.390 --> 01:19:21.720 align:middle line:84%
+you can see that
+what really matters
+
+01:19:21.720 --> 01:19:27.520 align:middle line:84%
+is the angle between
+these two azimuth lines.
+
+01:19:27.520 --> 01:19:28.558 align:middle line:90%
+[INAUDIBLE]
+
+01:19:28.558 --> 01:19:32.680 align:middle line:90%
+
+
+01:19:32.680 --> 01:19:37.150 align:middle line:84%
+So this is a general formula
+that applies to any surface.
+
+01:19:37.150 --> 01:19:40.150 align:middle line:84%
+But for many surfaces,
+what really only matters
+
+01:19:40.150 --> 01:19:42.610 align:middle line:84%
+is the difference
+between these two angles.
+
+01:19:42.610 --> 01:19:44.240 align:middle line:84%
+And what type of
+surfaces are those?
+
+01:19:44.240 --> 01:19:47.230 align:middle line:84%
+Well, those are surfaces
+where if you rotate them
+
+01:19:47.230 --> 01:19:52.150 align:middle line:84%
+in the plane, if you rotate
+them about their surface normal,
+
+01:19:52.150 --> 01:19:54.790 align:middle line:90%
+they don't change brightness.
+
+01:19:54.790 --> 01:19:58.900 align:middle line:84%
+So it's pretty much
+true of this thing.
+
+01:19:58.900 --> 01:20:00.670 align:middle line:84%
+And it's pretty
+much true of lots
+
+01:20:00.670 --> 01:20:05.180 align:middle line:84%
+of things like wood and
+this floor and so on.
+
+01:20:05.180 --> 01:20:07.540 align:middle line:84%
+So that's a dramatic
+improvement because now you've
+
+01:20:07.540 --> 01:20:11.200 align:middle line:84%
+got a 3D lookup table to
+fill in instead of 4D.
+
+01:20:11.200 --> 01:20:18.790 align:middle line:84%
+So what kind of materials are
+there that do not satisfy this?
+
+01:20:18.790 --> 01:20:24.070 align:middle line:84%
+What materials require
+that we take the full four
+
+01:20:24.070 --> 01:20:25.240 align:middle line:90%
+dimensions into account?
+
+01:20:25.240 --> 01:20:28.050 align:middle line:90%
+
+
+01:20:28.050 --> 01:20:29.230 align:middle line:90%
+And think about it.
+
+01:20:29.230 --> 01:20:31.900 align:middle line:84%
+Is there surface where,
+if you look at it,
+
+01:20:31.900 --> 01:20:34.990 align:middle line:84%
+and you rotate it in the
+plane of the surface,
+
+01:20:34.990 --> 01:20:36.440 align:middle line:90%
+it changes appearance?
+
+01:20:36.440 --> 01:20:38.080 align:middle line:84%
+Can you think of
+something like that?
+
+01:20:38.080 --> 01:20:41.265 align:middle line:90%
+
+
+01:20:41.265 --> 01:20:43.090 align:middle line:90%
+STUDENT: [INAUDIBLE] iridescent?
+
+01:20:43.090 --> 01:20:45.020 align:middle line:84%
+BERTHOLD HORN: Something
+that's iridescent.
+
+01:20:45.020 --> 01:20:45.520 align:middle line:90%
+Why?
+
+01:20:45.520 --> 01:20:48.520 align:middle line:84%
+Because an iridescent material
+has microstructure that's
+
+01:20:48.520 --> 01:20:52.720 align:middle line:84%
+oriented, and like a
+hummingbird's neck,
+
+01:20:52.720 --> 01:20:55.510 align:middle line:90%
+the feathers are lined up.
+
+01:20:55.510 --> 01:21:00.250 align:middle line:84%
+It produces the color not by
+pigment but by interference.
+
+01:21:00.250 --> 01:21:03.670 align:middle line:84%
+And so if the microstructure
+is my fingers,
+
+01:21:03.670 --> 01:21:05.470 align:middle line:84%
+and then I rotate
+that microstructure,
+
+01:21:05.470 --> 01:21:09.230 align:middle line:84%
+it'll diffract
+light differently.
+
+01:21:09.230 --> 01:21:12.310 align:middle line:84%
+Our ruby hummingbirds, if you
+look at the neck of the male
+
+01:21:12.310 --> 01:21:14.390 align:middle line:84%
+from the wrong angle,
+it looks black.
+
+01:21:14.390 --> 01:21:14.890 align:middle line:90%
+Why?
+
+01:21:14.890 --> 01:21:18.040 align:middle line:84%
+Because it's reflecting all
+of the light in one direction,
+
+01:21:18.040 --> 01:21:20.160 align:middle line:90%
+and it's only the red.
+
+01:21:20.160 --> 01:21:23.020 align:middle line:84%
+So that's an example of
+something where unfortunately,
+
+01:21:23.020 --> 01:21:25.420 align:middle line:90%
+you need the full model.
+
+01:21:25.420 --> 01:21:29.230 align:middle line:90%
+You can't reduce and use this.
+
+01:21:29.230 --> 01:21:33.100 align:middle line:84%
+And the other examples, like
+the semi-precious stones
+
+01:21:33.100 --> 01:21:36.220 align:middle line:84%
+called tiger eye or
+various other things--
+
+01:21:36.220 --> 01:21:40.000 align:middle line:84%
+they're basically very
+fancy forms of asbestos.
+
+01:21:40.000 --> 01:21:43.810 align:middle line:84%
+And people don't call
+them that, because as soon
+
+01:21:43.810 --> 01:21:47.180 align:middle line:84%
+as you say "asbestos,"
+lawyers come and so on.
+
+01:21:47.180 --> 01:21:50.260 align:middle line:84%
+But it's basically--
+just as asbestos,
+
+01:21:50.260 --> 01:21:53.620 align:middle line:84%
+it has a microstructure that's
+very linear and very tightly
+
+01:21:53.620 --> 01:21:57.290 align:middle line:84%
+packed on the scale of
+the wavelength of light.
+
+01:21:57.290 --> 01:21:59.380 align:middle line:84%
+And so it has a very
+different appearance
+
+01:21:59.380 --> 01:22:01.930 align:middle line:84%
+as you rotate it which
+gives it its appeal
+
+01:22:01.930 --> 01:22:04.840 align:middle line:90%
+as a piece of jewelry.
+
+01:22:04.840 --> 01:22:09.790 align:middle line:84%
+Then some people have
+very straight black hair
+
+01:22:09.790 --> 01:22:11.320 align:middle line:90%
+that's very parallel.
+
+01:22:11.320 --> 01:22:13.210 align:middle line:84%
+And that will have
+the same effect,
+
+01:22:13.210 --> 01:22:15.280 align:middle line:84%
+where because
+they're all parallel,
+
+01:22:15.280 --> 01:22:17.330 align:middle line:84%
+they'll reflect light
+in a certain way.
+
+01:22:17.330 --> 01:22:23.000 align:middle line:84%
+And so as the head rotates, the
+sheen on that hair will move.
+
+01:22:23.000 --> 01:22:26.950 align:middle line:84%
+And so you need the full
+four-dimensional model
+
+01:22:26.950 --> 01:22:28.780 align:middle line:84%
+for that, whereas
+for a lot of things,
+
+01:22:28.780 --> 01:22:33.520 align:middle line:84%
+like paper and snow
+and strawberries,
+
+01:22:33.520 --> 01:22:37.650 align:middle line:90%
+the three-dimensional model is--
+
+01:22:37.650 --> 01:22:41.520 align:middle line:84%
+so what else do we know about
+this bidirectional reflectance
+
+01:22:41.520 --> 01:22:42.120 align:middle line:90%
+function?
+
+01:22:42.120 --> 01:22:44.880 align:middle line:84%
+Well, there's an
+important property
+
+01:22:44.880 --> 01:22:52.500 align:middle line:84%
+due to Helmholtz called
+the Helmholtz reciprocity.
+
+01:22:52.500 --> 01:22:56.040 align:middle line:84%
+Now Helmholtz, of course,
+lived a long, long time ago,
+
+01:22:56.040 --> 01:23:00.030 align:middle line:84%
+long before Nicodemus of the
+National Bureau of Standards.
+
+01:23:00.030 --> 01:23:02.940 align:middle line:84%
+So how could he have
+come up with a property
+
+01:23:02.940 --> 01:23:06.090 align:middle line:84%
+of the bidirectional reflectance
+distribution function?
+
+01:23:06.090 --> 01:23:08.190 align:middle line:84%
+Well, he didn't
+call it that, but he
+
+01:23:08.190 --> 01:23:11.170 align:middle line:84%
+had the basic idea,
+which was basically
+
+01:23:11.170 --> 01:23:14.960 align:middle line:84%
+the second law of
+thermodynamics.
+
+01:23:14.960 --> 01:23:18.220 align:middle line:84%
+So suppose we have two objects
+at different temperatures.
+
+01:23:18.220 --> 01:23:21.670 align:middle line:84%
+And there's an object
+patch down here.
+
+01:23:21.670 --> 01:23:25.270 align:middle line:84%
+And so there's radiation
+coming from one
+
+01:23:25.270 --> 01:23:27.220 align:middle line:90%
+and going to the other.
+
+01:23:27.220 --> 01:23:29.980 align:middle line:84%
+And reciprocally,
+there'll be radiation
+
+01:23:29.980 --> 01:23:33.250 align:middle line:84%
+coming from the object
+at temperature T2
+
+01:23:33.250 --> 01:23:37.880 align:middle line:90%
+and arriving at T1.
+
+01:23:37.880 --> 01:23:40.640 align:middle line:84%
+And it takes a little
+bit of handwaving,
+
+01:23:40.640 --> 01:23:46.250 align:middle line:84%
+but basically what it's saying
+is if it's not a reciprocal,
+
+01:23:46.250 --> 01:23:49.580 align:middle line:84%
+then there will be energy
+transfer from the colder
+
+01:23:49.580 --> 01:23:52.775 align:middle line:84%
+object to the hotter object,
+which we know doesn't happen.
+
+01:23:52.775 --> 01:24:01.380 align:middle line:90%
+
+
+01:24:01.380 --> 01:24:03.260 align:middle line:90%
+So what this is saying--
+
+01:24:03.260 --> 01:24:08.510 align:middle line:90%
+
+
+01:24:08.510 --> 01:24:11.930 align:middle line:84%
+if you interchange
+incident and emitted,
+
+01:24:11.930 --> 01:24:15.530 align:middle line:84%
+you should get the same value
+for your bidirectional--
+
+01:24:15.530 --> 01:24:17.870 align:middle line:84%
+so there's a symmetry,
+which, in a way,
+
+01:24:17.870 --> 01:24:19.790 align:middle line:84%
+helps you in the
+data collection,
+
+01:24:19.790 --> 01:24:24.370 align:middle line:84%
+because there's half of the
+data you don't have to collect.
+
+01:24:24.370 --> 01:24:28.840 align:middle line:84%
+By the way, it reminds me of
+when I was a student here,
+
+01:24:28.840 --> 01:24:30.910 align:middle line:84%
+there was a famous
+professor called Lettvin.
+
+01:24:30.910 --> 01:24:36.130 align:middle line:84%
+And he, Jerome Lettvin,
+came up with a paper
+
+01:24:36.130 --> 01:24:39.880 align:middle line:84%
+called, "What the Frog's Eye
+Tells the Frog's Brain," which
+
+01:24:39.880 --> 01:24:42.460 align:middle line:84%
+was one of the early attempts
+to try and understand
+
+01:24:42.460 --> 01:24:46.720 align:middle line:84%
+how neurons work and how image
+processing might work and so
+
+01:24:46.720 --> 01:24:48.070 align:middle line:90%
+on.
+
+01:24:48.070 --> 01:24:50.770 align:middle line:84%
+And everyone wanted
+to hear his talk.
+
+01:24:50.770 --> 01:24:52.270 align:middle line:90%
+And he was talking about color.
+
+01:24:52.270 --> 01:24:53.770 align:middle line:90%
+And I was way back in the room.
+
+01:24:53.770 --> 01:24:57.950 align:middle line:84%
+And as a student, I was really
+intimidated by these people.
+
+01:24:57.950 --> 01:24:59.510 align:middle line:90%
+But I just had to ask.
+
+01:24:59.510 --> 01:25:02.590 align:middle line:84%
+And so I stuck up my hand,
+and I asked him some question.
+
+01:25:02.590 --> 01:25:05.500 align:middle line:84%
+I at this point don't
+even remember what it was.
+
+01:25:05.500 --> 01:25:08.060 align:middle line:84%
+And he stared at me
+for about five seconds.
+
+01:25:08.060 --> 01:25:12.250 align:middle line:84%
+And then he said, well, if
+you had read the original book
+
+01:25:12.250 --> 01:25:13.600 align:middle line:90%
+by Helmholtz--
+
+01:25:13.600 --> 01:25:16.990 align:middle line:84%
+the book by Helmholtz in the
+original German version-- you
+
+01:25:16.990 --> 01:25:18.550 align:middle line:90%
+would know blah, blah, blah.
+
+01:25:18.550 --> 01:25:23.260 align:middle line:84%
+And I'm like, oh, my god, I
+really killed my career here,
+
+01:25:23.260 --> 01:25:24.010 align:middle line:90%
+because--
+
+01:25:24.010 --> 01:25:26.200 align:middle line:84%
+and then years
+later, I was thinking
+
+01:25:26.200 --> 01:25:27.790 align:middle line:90%
+about that same problem.
+
+01:25:27.790 --> 01:25:29.590 align:middle line:84%
+And I realized that
+he was just using
+
+01:25:29.590 --> 01:25:32.380 align:middle line:84%
+a wonderful debating
+technique because he had
+
+01:25:32.380 --> 01:25:34.120 align:middle line:90%
+no idea what the answer was.
+
+01:25:34.120 --> 01:25:37.510 align:middle line:84%
+But he certainly
+put me in my place.
+
+01:25:37.510 --> 01:25:39.400 align:middle line:84%
+And some of these
+people went to schools
+
+01:25:39.400 --> 01:25:41.020 align:middle line:84%
+where they taught
+you how to debate.
+
+01:25:41.020 --> 01:25:41.570 align:middle line:90%
+I didn't.
+
+01:25:41.570 --> 01:25:45.580 align:middle line:84%
+So I was just flabbergasted--
+anyway, Helmholtz.
+
+01:25:45.580 --> 01:25:46.990 align:middle line:90%
+So that was Helmholtz there.
+
+01:25:46.990 --> 01:25:50.520 align:middle line:90%
+
+
+01:25:50.520 --> 01:25:52.500 align:middle line:84%
+So next time what
+we're going to do
+
+01:25:52.500 --> 01:25:59.710 align:middle line:84%
+is apply this to look at
+different types of surface
+
+01:25:59.710 --> 01:26:02.530 align:middle line:84%
+material models, of
+course, using Lambertian
+
+01:26:02.530 --> 01:26:05.740 align:middle line:84%
+again, and also
+some new ones that
+
+01:26:05.740 --> 01:26:11.350 align:middle line:84%
+apply to the moon and rocky
+planets in our solar system
+
+01:26:11.350 --> 01:26:17.620 align:middle line:84%
+and that enable us to
+determine their surface shape.
+
+01:26:17.620 --> 01:26:20.220 align:middle line:84%
+And I guess there was
+an extension, right?
+
+01:26:20.220 --> 01:26:21.750 align:middle line:90%
+STUDENT: Yeah, till tomorrow.
+
+01:26:21.750 --> 01:26:24.060 align:middle line:84%
+BERTHOLD HORN: So make
+sure you keep up to date
+
+01:26:24.060 --> 01:26:26.100 align:middle line:84%
+on what's on Piazza
+because there
+
+01:26:26.100 --> 01:26:28.050 align:middle line:84%
+was an extension on
+the homework problem.
+
+01:26:28.050 --> 01:26:31.830 align:middle line:84%
+And other good stuff
+is happening there, so.
+
+01:26:31.830 --> 01:26:34.467 align:middle line:90%

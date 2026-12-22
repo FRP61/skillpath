@@ -1,0 +1,5832 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.190 align:middle line:90%
+
+
+00:00:15.190 --> 00:00:21.350 align:middle line:84%
+BERTHOLD HORN: So welcome to
+Machine Vision 6.801, 6.866.
+
+00:00:21.350 --> 00:00:23.510 align:middle line:84%
+And I'm not sure
+how we got so lucky,
+
+00:00:23.510 --> 00:00:27.650 align:middle line:84%
+but we have the classroom that's
+the furthest from my office.
+
+00:00:27.650 --> 00:00:30.080 align:middle line:84%
+So I guess I'm going to
+get a lot of exercise.
+
+00:00:30.080 --> 00:00:35.360 align:middle line:84%
+And I think we're going to have
+a lot of stragglers coming in.
+
+00:00:35.360 --> 00:00:36.890 align:middle line:90%
+What's there to know?
+
+00:00:36.890 --> 00:00:38.900 align:middle line:84%
+Just about everything's
+on the website.
+
+00:00:38.900 --> 00:00:43.520 align:middle line:84%
+So I can probably eliminate
+a lot of the administrivia.
+
+00:00:43.520 --> 00:00:47.330 align:middle line:84%
+Please make sure
+that you're actually
+
+00:00:47.330 --> 00:00:50.150 align:middle line:84%
+registered for the
+course on the website
+
+00:00:50.150 --> 00:00:54.620 align:middle line:84%
+and take a look at
+the assignments.
+
+00:00:54.620 --> 00:00:59.330 align:middle line:84%
+And hopefully you've
+either had a chance
+
+00:00:59.330 --> 00:01:02.690 align:middle line:84%
+to look at chapters 1 and
+2, or you're about to.
+
+00:01:02.690 --> 00:01:05.220 align:middle line:84%
+That's the assignment
+for this week.
+
+00:01:05.220 --> 00:01:07.550 align:middle line:90%
+And there's a homework problem.
+
+00:01:07.550 --> 00:01:11.400 align:middle line:84%
+And you're probably saying,
+God, I just arrived here.
+
+00:01:11.400 --> 00:01:13.220 align:middle line:84%
+How can there be a
+homework problem?
+
+00:01:13.220 --> 00:01:14.210 align:middle line:90%
+Well, I'm sorry.
+
+00:01:14.210 --> 00:01:18.170 align:middle line:84%
+But the term is getting
+shorter and shorter.
+
+00:01:18.170 --> 00:01:21.710 align:middle line:84%
+And if I work backwards
+from when the faculty
+
+00:01:21.710 --> 00:01:25.790 align:middle line:84%
+rules say the last
+assignment can be due,
+
+00:01:25.790 --> 00:01:27.200 align:middle line:90%
+we have to start now.
+
+00:01:27.200 --> 00:01:30.980 align:middle line:84%
+Now the good news in
+return is there's no final.
+
+00:01:30.980 --> 00:01:33.980 align:middle line:84%
+So, yes, there is a homework
+problem starting right away,
+
+00:01:33.980 --> 00:01:35.600 align:middle line:90%
+but there's no final.
+
+00:01:35.600 --> 00:01:39.230 align:middle line:84%
+And there's a homework problem
+only every second week,
+
+00:01:39.230 --> 00:01:41.210 align:middle line:90%
+so it's not a huge burden.
+
+00:01:41.210 --> 00:01:45.670 align:middle line:84%
+And there are some
+take-home quizzes.
+
+00:01:45.670 --> 00:01:50.530 align:middle line:84%
+So two of the times where
+you'd normally have a homework
+
+00:01:50.530 --> 00:01:54.640 align:middle line:84%
+are going to be glorified
+homeworks that count more
+
+00:01:54.640 --> 00:01:55.730 align:middle line:90%
+than the others.
+
+00:01:55.730 --> 00:01:58.600 align:middle line:90%
+And they are called quizzes.
+
+00:01:58.600 --> 00:02:01.760 align:middle line:84%
+So total, I think, there
+are five homework problems
+
+00:02:01.760 --> 00:02:04.450 align:middle line:90%
+and two quizzes.
+
+00:02:04.450 --> 00:02:09.910 align:middle line:84%
+Collaboration-- collaboration's
+OK on the homework problems,
+
+00:02:09.910 --> 00:02:12.850 align:middle line:84%
+but please make a note
+of who you worked with.
+
+00:02:12.850 --> 00:02:16.860 align:middle line:84%
+It's not OK on the
+take-home quizzes.
+
+00:02:16.860 --> 00:02:21.240 align:middle line:84%
+6.866-- so those
+of you in 6.866,
+
+00:02:21.240 --> 00:02:25.330 align:middle line:84%
+the difference is that
+there's a term project.
+
+00:02:25.330 --> 00:02:29.220 align:middle line:84%
+So you will be implementing
+some machine vision
+
+00:02:29.220 --> 00:02:33.750 align:middle line:84%
+method, preferably one that
+we cover in the course.
+
+00:02:33.750 --> 00:02:38.370 align:middle line:84%
+And there'll be a proposal
+due about a month from now--
+
+00:02:38.370 --> 00:02:41.760 align:middle line:90%
+I'll let as we go along--
+
+00:02:41.760 --> 00:02:43.890 align:middle line:84%
+telling me what
+you're planning to do.
+
+00:02:43.890 --> 00:02:47.310 align:middle line:84%
+And preference is
+going to be given
+
+00:02:47.310 --> 00:02:51.750 align:middle line:84%
+to dynamic problems
+rather than single image
+
+00:02:51.750 --> 00:02:56.350 align:middle line:84%
+static analysis, image
+motion, that kind of thing.
+
+00:02:56.350 --> 00:03:01.140 align:middle line:84%
+And if there's enough
+interest, we'll
+
+00:03:01.140 --> 00:03:05.040 align:middle line:84%
+have a session on how to do
+this on an Android phone.
+
+00:03:05.040 --> 00:03:08.100 align:middle line:84%
+And I'm a little reluctant to
+do that because some of you
+
+00:03:08.100 --> 00:03:10.020 align:middle line:90%
+don't have an Android phone.
+
+00:03:10.020 --> 00:03:12.600 align:middle line:90%
+And I have some loaners.
+
+00:03:12.600 --> 00:03:14.220 align:middle line:90%
+But you know what it's like--
+
+00:03:14.220 --> 00:03:18.210 align:middle line:84%
+these darn things go out
+of fashion in two years.
+
+00:03:18.210 --> 00:03:22.440 align:middle line:84%
+And so all of the
+interesting new stuff having
+
+00:03:22.440 --> 00:03:25.560 align:middle line:84%
+to do with a camera
+on Android is not
+
+00:03:25.560 --> 00:03:29.610 align:middle line:84%
+in some of the box full
+of old smartphones I have.
+
+00:03:29.610 --> 00:03:32.380 align:middle line:90%
+But that is an option.
+
+00:03:32.380 --> 00:03:34.680 align:middle line:84%
+So one of the ways of
+doing your term project
+
+00:03:34.680 --> 00:03:37.290 align:middle line:84%
+is to do an Android
+studio project.
+
+00:03:37.290 --> 00:03:40.170 align:middle line:84%
+And to help you
+with that, we have
+
+00:03:40.170 --> 00:03:43.980 align:middle line:84%
+a canned ready-made project
+that you can modify rather
+
+00:03:43.980 --> 00:03:46.440 align:middle line:90%
+than starting from scratch.
+
+00:03:46.440 --> 00:03:49.500 align:middle line:90%
+OK, what else?
+
+00:03:49.500 --> 00:03:54.240 align:middle line:84%
+Grades-- so for
+6.801, it's a split--
+
+00:03:54.240 --> 00:03:56.610 align:middle line:84%
+half for your homework
+problems and half
+
+00:03:56.610 --> 00:03:57.870 align:middle line:90%
+for your take-home quizzes.
+
+00:03:57.870 --> 00:04:01.110 align:middle line:84%
+So clearly, the take-home
+quizzes count more.
+
+00:04:01.110 --> 00:04:04.200 align:middle line:84%
+For 6.866, it's
+split three ways--
+
+00:04:04.200 --> 00:04:09.180 align:middle line:84%
+a third for take-home homework
+problems, a third for quizzes,
+
+00:04:09.180 --> 00:04:12.170 align:middle line:90%
+and a third for the project.
+
+00:04:12.170 --> 00:04:16.910 align:middle line:84%
+And again, collaboration on
+the projects I actually favor,
+
+00:04:16.910 --> 00:04:20.240 align:middle line:84%
+because there's just a finite
+length of time in the term.
+
+00:04:20.240 --> 00:04:22.610 align:middle line:84%
+You've got other
+courses to deal with.
+
+00:04:22.610 --> 00:04:25.800 align:middle line:84%
+Oftentimes, people end up
+postponing it near the end.
+
+00:04:25.800 --> 00:04:27.950 align:middle line:84%
+So if you're working
+with someone else,
+
+00:04:27.950 --> 00:04:32.990 align:middle line:84%
+that can often encourage
+you to start early and also
+
+00:04:32.990 --> 00:04:36.470 align:middle line:84%
+make sure that you're
+making some progress.
+
+00:04:36.470 --> 00:04:41.330 align:middle line:84%
+Textbook-- there's no
+textbook, as you saw.
+
+00:04:41.330 --> 00:04:45.150 align:middle line:84%
+If you have Robot Vision,
+that could be useful.
+
+00:04:45.150 --> 00:04:48.710 align:middle line:84%
+We're not going to cover
+all of Robot Vision,
+
+00:04:48.710 --> 00:04:51.620 align:middle line:84%
+we cover maybe a
+third to a half.
+
+00:04:51.620 --> 00:04:55.190 align:middle line:84%
+And quite a lot of
+the material we cover
+
+00:04:55.190 --> 00:04:58.970 align:middle line:84%
+is referenced through
+papers, which we will put up
+
+00:04:58.970 --> 00:05:00.690 align:middle line:90%
+on the Stellar website.
+
+00:05:00.690 --> 00:05:02.970 align:middle line:84%
+So in fact, if you
+look at the website,
+
+00:05:02.970 --> 00:05:06.560 align:middle line:84%
+you'll see there's
+a lot of material.
+
+00:05:06.560 --> 00:05:08.298 align:middle line:90%
+And don't be scared.
+
+00:05:08.298 --> 00:05:10.340 align:middle line:84%
+I mean, a lot of that is
+just for your reference.
+
+00:05:10.340 --> 00:05:11.930 align:middle line:84%
+Like, if you're working
+on your project,
+
+00:05:11.930 --> 00:05:13.370 align:middle line:84%
+then you need to
+know how to do--
+
+00:05:13.370 --> 00:05:16.880 align:middle line:84%
+I don't know-- SIFT,
+then it's there.
+
+00:05:16.880 --> 00:05:19.040 align:middle line:84%
+So you're not expected
+to read all of that.
+
+00:05:19.040 --> 00:05:21.140 align:middle line:90%
+So it's the Robot Vision book.
+
+00:05:21.140 --> 00:05:22.610 align:middle line:90%
+It should be on the website.
+
+00:05:22.610 --> 00:05:25.820 align:middle line:84%
+If it is not on
+the materials, so
+
+00:05:25.820 --> 00:05:28.500 align:middle line:84%
+when you get to the Stellar
+website, there's a tab--
+
+00:05:28.500 --> 00:05:29.930 align:middle line:90%
+there's two tabs.
+
+00:05:29.930 --> 00:05:32.300 align:middle line:90%
+And the second one is--
+
+00:05:32.300 --> 00:05:33.740 align:middle line:84%
+I forget what,
+but that's the one
+
+00:05:33.740 --> 00:05:35.370 align:middle line:90%
+where all the good stuff is.
+
+00:05:35.370 --> 00:05:39.240 align:middle line:84%
+And then when you get to
+that page, one of the windows
+
+00:05:39.240 --> 00:05:40.677 align:middle line:90%
+says, Material.
+
+00:05:40.677 --> 00:05:43.010 align:middle line:84%
+And unfortunately, it only
+shows you a little bit of it.
+
+00:05:43.010 --> 00:05:45.710 align:middle line:84%
+You have to click on it
+to see all the materials.
+
+00:05:45.710 --> 00:05:47.030 align:middle line:90%
+So it should be there.
+
+00:05:47.030 --> 00:05:50.630 align:middle line:84%
+And we'll be doing this with
+some of the other chapters
+
+00:05:50.630 --> 00:05:54.230 align:middle line:84%
+and some of the
+papers, as I mentioned.
+
+00:05:54.230 --> 00:05:58.620 align:middle line:84%
+OK, also, of course, there
+are errors in the textbook.
+
+00:05:58.620 --> 00:06:03.390 align:middle line:84%
+And so the errata for
+the textbook are online.
+
+00:06:03.390 --> 00:06:05.810 align:middle line:84%
+So if you have the book,
+you could go through
+
+00:06:05.810 --> 00:06:09.890 align:middle line:84%
+and red mark all
+of the bad spots.
+
+00:06:09.890 --> 00:06:13.160 align:middle line:84%
+So reading, read
+chapters 1 and 2.
+
+00:06:13.160 --> 00:06:15.530 align:middle line:84%
+Don't worry about all
+the reference material.
+
+00:06:15.530 --> 00:06:17.750 align:middle line:90%
+You won't be reading all of it.
+
+00:06:17.750 --> 00:06:19.880 align:middle line:90%
+So what are we doing today?
+
+00:06:19.880 --> 00:06:22.670 align:middle line:84%
+Well, mostly I need to
+tell you enough so you
+
+00:06:22.670 --> 00:06:24.680 align:middle line:90%
+can do the homework problem.
+
+00:06:24.680 --> 00:06:25.830 align:middle line:90%
+That's one function.
+
+00:06:25.830 --> 00:06:28.850 align:middle line:84%
+And the other one is
+to give you an idea
+
+00:06:28.850 --> 00:06:30.020 align:middle line:90%
+of what the course is about.
+
+00:06:30.020 --> 00:06:32.540 align:middle line:84%
+And these two things
+kind of conflict.
+
+00:06:32.540 --> 00:06:35.390 align:middle line:90%
+So I'll try and do both.
+
+00:06:35.390 --> 00:06:38.270 align:middle line:84%
+In terms of the course,
+I am supposed to tell you
+
+00:06:38.270 --> 00:06:39.540 align:middle line:90%
+what the objectives are.
+
+00:06:39.540 --> 00:06:42.200 align:middle line:90%
+So I made up something.
+
+00:06:42.200 --> 00:06:44.900 align:middle line:84%
+Learn how to recover
+information about environment
+
+00:06:44.900 --> 00:06:46.340 align:middle line:90%
+from the images.
+
+00:06:46.340 --> 00:06:50.720 align:middle line:84%
+And so we're going to take this
+inverse graphics view where
+
+00:06:50.720 --> 00:06:54.590 align:middle line:84%
+there's a 3D world out
+there, we get 2D images,
+
+00:06:54.590 --> 00:06:58.400 align:middle line:84%
+and we're trying to interpret
+what's happening in the world.
+
+00:06:58.400 --> 00:07:03.320 align:middle line:84%
+Vision is an amazing sense
+because it's non-contact
+
+00:07:03.320 --> 00:07:05.840 align:middle line:84%
+and it provides so
+much information.
+
+00:07:05.840 --> 00:07:07.910 align:middle line:84%
+But it's in a kind
+of coded form,
+
+00:07:07.910 --> 00:07:10.860 align:middle line:84%
+because we're not getting
+all the information that's
+
+00:07:10.860 --> 00:07:11.360 align:middle line:90%
+possible.
+
+00:07:11.360 --> 00:07:13.290 align:middle line:90%
+We don't get 3D, for example.
+
+00:07:13.290 --> 00:07:17.330 align:middle line:84%
+So that's the topic that
+we're going to discuss.
+
+00:07:17.330 --> 00:07:21.680 align:middle line:84%
+And hopefully, you will then
+understand image formation
+
+00:07:21.680 --> 00:07:25.970 align:middle line:84%
+and understand how to
+reverse that to try and get
+
+00:07:25.970 --> 00:07:29.570 align:middle line:84%
+a description of the
+environment from the images.
+
+00:07:29.570 --> 00:07:33.560 align:middle line:84%
+Outcomes-- well,
+you'll understand
+
+00:07:33.560 --> 00:07:36.740 align:middle line:84%
+what's now called
+physics-based machine vision.
+
+00:07:36.740 --> 00:07:39.620 align:middle line:84%
+So the approach we're going
+to take is pretty much--
+
+00:07:39.620 --> 00:07:42.470 align:middle line:84%
+they're light rays, they
+bounce off surfaces,
+
+00:07:42.470 --> 00:07:43.910 align:middle line:90%
+they form an image.
+
+00:07:43.910 --> 00:07:49.610 align:middle line:84%
+And that's physics-- rays,
+lenses, power per unit area,
+
+00:07:49.610 --> 00:07:50.720 align:middle line:90%
+that kind of stuff.
+
+00:07:50.720 --> 00:07:53.030 align:middle line:84%
+And from that, we can
+write down equations.
+
+00:07:53.030 --> 00:07:58.070 align:middle line:84%
+We can see how much energy gets
+into this pixel in the camera
+
+00:07:58.070 --> 00:08:01.220 align:middle line:90%
+based on the object out there.
+
+00:08:01.220 --> 00:08:04.830 align:middle line:84%
+How it's illuminated, how it
+reflects light, and so on.
+
+00:08:04.830 --> 00:08:08.810 align:middle line:84%
+And from the equations, we
+then try to invert this.
+
+00:08:08.810 --> 00:08:10.550 align:middle line:84%
+So the equations
+depend on parameters
+
+00:08:10.550 --> 00:08:13.580 align:middle line:84%
+we're interested
+in, like speed, time
+
+00:08:13.580 --> 00:08:18.350 align:middle line:84%
+until we run into a wall,
+the type of surface cover,
+
+00:08:18.350 --> 00:08:19.100 align:middle line:90%
+and so on.
+
+00:08:19.100 --> 00:08:23.300 align:middle line:84%
+So that's physics-based
+machine vision.
+
+00:08:23.300 --> 00:08:26.570 align:middle line:84%
+And it's the preparation for
+more advanced machine vision
+
+00:08:26.570 --> 00:08:27.080 align:middle line:90%
+courses.
+
+00:08:27.080 --> 00:08:30.470 align:middle line:84%
+So there's some basic material
+that everyone should know
+
+00:08:30.470 --> 00:08:32.240 align:middle line:90%
+about how images are formed.
+
+00:08:32.240 --> 00:08:35.480 align:middle line:84%
+That's going to be
+useful for other courses.
+
+00:08:35.480 --> 00:08:38.750 align:middle line:84%
+And if you're going into
+learning approaches,
+
+00:08:38.750 --> 00:08:41.390 align:middle line:84%
+one of the advantages
+of taking this course
+
+00:08:41.390 --> 00:08:44.300 align:middle line:84%
+is it'll teach you how to
+extract useful features.
+
+00:08:44.300 --> 00:08:48.500 align:middle line:84%
+So you can learn with raw
+data, like just the gray levels
+
+00:08:48.500 --> 00:08:49.800 align:middle line:90%
+at every pixel.
+
+00:08:49.800 --> 00:08:53.210 align:middle line:84%
+And that's not a
+particularly good approach.
+
+00:08:53.210 --> 00:08:55.760 align:middle line:84%
+It's much better
+if you can already
+
+00:08:55.760 --> 00:08:59.910 align:middle line:84%
+extract information, like
+texture, distance, shape, size,
+
+00:08:59.910 --> 00:09:00.500 align:middle line:90%
+and so on.
+
+00:09:00.500 --> 00:09:04.970 align:middle line:84%
+And do the more
+advanced work on that.
+
+00:09:04.970 --> 00:09:10.160 align:middle line:84%
+And, well, also, one of the
+things some people enjoy
+
+00:09:10.160 --> 00:09:16.220 align:middle line:84%
+is to see real applications of
+some interesting but relatively
+
+00:09:16.220 --> 00:09:19.550 align:middle line:90%
+simple math and physics.
+
+00:09:19.550 --> 00:09:22.490 align:middle line:84%
+It's like, sometimes
+we forget about this
+
+00:09:22.490 --> 00:09:24.410 align:middle line:84%
+when we're so immersed
+in programming
+
+00:09:24.410 --> 00:09:25.700 align:middle line:90%
+in Java or something.
+
+00:09:25.700 --> 00:09:30.710 align:middle line:84%
+But there's a lot of math we
+learned, and sometimes resent
+
+00:09:30.710 --> 00:09:33.740 align:middle line:84%
+the learning because, like,
+why am I learning this.
+
+00:09:33.740 --> 00:09:37.560 align:middle line:84%
+Well, it's neat to find out that
+it's actually really useful.
+
+00:09:37.560 --> 00:09:40.860 align:middle line:84%
+And so that brings
+me to the next topic,
+
+00:09:40.860 --> 00:09:44.960 align:middle line:84%
+which is that, yes, there
+will be math, but nothing
+
+00:09:44.960 --> 00:09:45.770 align:middle line:90%
+sophisticated.
+
+00:09:45.770 --> 00:09:50.930 align:middle line:84%
+It's engineering math--
+calculus, that kind of thing,
+
+00:09:50.930 --> 00:09:55.070 align:middle line:84%
+derivatives, vectors,
+matrices, maybe a little bit
+
+00:09:55.070 --> 00:10:00.860 align:middle line:84%
+of linear algebra, maybe some
+ordinary differential equation,
+
+00:10:00.860 --> 00:10:03.410 align:middle line:84%
+that kind of stuff,
+nothing too advanced,
+
+00:10:03.410 --> 00:10:06.560 align:middle line:84%
+no number theory or
+anything like that.
+
+00:10:06.560 --> 00:10:11.210 align:middle line:84%
+And there'll be some
+geometry and a little bit
+
+00:10:11.210 --> 00:10:12.120 align:middle line:90%
+of linear system.
+
+00:10:12.120 --> 00:10:15.200 align:middle line:84%
+So you saw the
+prerequisite was 6.003.
+
+00:10:15.200 --> 00:10:19.640 align:middle line:84%
+And that's because we'll talk
+a little bit about convolution
+
+00:10:19.640 --> 00:10:21.650 align:middle line:84%
+when we talk about
+image formation.
+
+00:10:21.650 --> 00:10:25.640 align:middle line:84%
+But we're not going to go
+very deep into any of that.
+
+00:10:25.640 --> 00:10:28.220 align:middle line:84%
+First of all, of course,
+it's covered in 6.003
+
+00:10:28.220 --> 00:10:33.240 align:middle line:84%
+now, since they changed the
+material to include images.
+
+00:10:33.240 --> 00:10:36.760 align:middle line:84%
+And then we have other
+things to worry about.
+
+00:10:36.760 --> 00:10:38.770 align:middle line:84%
+So that's what the
+course is about.
+
+00:10:38.770 --> 00:10:41.290 align:middle line:84%
+I should also tell
+you what it's not.
+
+00:10:41.290 --> 00:10:43.610 align:middle line:90%
+So it's not image processing.
+
+00:10:43.610 --> 00:10:45.290 align:middle line:90%
+So what's the difference?
+
+00:10:45.290 --> 00:10:48.820 align:middle line:84%
+Well, image processing is
+where you take an image,
+
+00:10:48.820 --> 00:10:50.380 align:middle line:84%
+you do something
+to it, and you have
+
+00:10:50.380 --> 00:10:55.630 align:middle line:84%
+a new image, perhaps improved
+in some way, enhanced edges,
+
+00:10:55.630 --> 00:10:58.870 align:middle line:84%
+reduce the noise, smooth
+things out, or whatever.
+
+00:10:58.870 --> 00:11:03.070 align:middle line:84%
+And that's that provides useful
+tools for some of the things
+
+00:11:03.070 --> 00:11:03.770 align:middle line:90%
+we're doing.
+
+00:11:03.770 --> 00:11:06.080 align:middle line:84%
+But that's not the
+focus of the course.
+
+00:11:06.080 --> 00:11:08.350 align:middle line:90%
+There are courses that do that.
+
+00:11:08.350 --> 00:11:11.170 align:middle line:84%
+I mean, 6.003 does
+some of it already.
+
+00:11:11.170 --> 00:11:15.850 align:middle line:84%
+6.344 or 6.341, they
+used to be 6.342.
+
+00:11:15.850 --> 00:11:19.060 align:middle line:84%
+So there's a slew of
+image processing courses
+
+00:11:19.060 --> 00:11:21.700 align:middle line:84%
+that tell you how
+to program your DSP
+
+00:11:21.700 --> 00:11:23.770 align:middle line:84%
+to do some transformation
+on an image.
+
+00:11:23.770 --> 00:11:26.200 align:middle line:90%
+And that's not what we're doing.
+
+00:11:26.200 --> 00:11:28.370 align:middle line:84%
+This is not about
+pattern recognition.
+
+00:11:28.370 --> 00:11:30.190 align:middle line:84%
+So I think of
+pattern recognition
+
+00:11:30.190 --> 00:11:33.160 align:middle line:84%
+as you give me an
+image and I'll tell you
+
+00:11:33.160 --> 00:11:35.590 align:middle line:90%
+whether it's a poodle or a cat.
+
+00:11:35.590 --> 00:11:37.210 align:middle line:84%
+We're not going
+to be doing that.
+
+00:11:37.210 --> 00:11:41.110 align:middle line:84%
+And, of course, there
+are some courses
+
+00:11:41.110 --> 00:11:44.440 align:middle line:84%
+on that touch on
+that in Course 9,
+
+00:11:44.440 --> 00:11:46.750 align:middle line:84%
+particularly with
+respect to human vision
+
+00:11:46.750 --> 00:11:51.890 align:middle line:84%
+and how you might implement
+those capabilities in hardware.
+
+00:11:51.890 --> 00:11:54.860 align:middle line:84%
+And of course, machine
+learning is into that.
+
+00:11:54.860 --> 00:11:56.530 align:middle line:84%
+And that brings me
+to machine learning.
+
+00:11:56.530 --> 00:11:58.990 align:middle line:84%
+This is not a machine
+learning course.
+
+00:11:58.990 --> 00:12:05.320 align:middle line:84%
+And there are 6.036, 6.869,
+6.862, 6.867, et cetera,
+
+00:12:05.320 --> 00:12:05.820 align:middle line:90%
+et cetera.
+
+00:12:05.820 --> 00:12:07.820 align:middle line:84%
+So there are plenty of
+machine learning courses.
+
+00:12:07.820 --> 00:12:10.720 align:middle line:84%
+And we don't have to
+touch on that here.
+
+00:12:10.720 --> 00:12:17.320 align:middle line:84%
+And also, I want to show how far
+you can get just understanding
+
+00:12:17.320 --> 00:12:20.050 align:middle line:84%
+the physics of the
+situation and modeling it
+
+00:12:20.050 --> 00:12:23.650 align:middle line:84%
+without any black box that
+you feed examples into.
+
+00:12:23.650 --> 00:12:25.450 align:middle line:84%
+In other words,
+we're going to be
+
+00:12:25.450 --> 00:12:28.570 align:middle line:84%
+very interested in so-called
+direct computations, where
+
+00:12:28.570 --> 00:12:31.150 align:middle line:84%
+there's some simple
+computation that you perform
+
+00:12:31.150 --> 00:12:32.890 align:middle line:84%
+all over the image
+and it gives you
+
+00:12:32.890 --> 00:12:35.680 align:middle line:84%
+some result, like,
+OK, my optical mouse
+
+00:12:35.680 --> 00:12:39.760 align:middle line:84%
+is moving to the right
+by 0.1 centimeter,
+
+00:12:39.760 --> 00:12:42.130 align:middle line:90%
+or something like that.
+
+00:12:42.130 --> 00:12:44.920 align:middle line:84%
+It's also not about
+computational imaging.
+
+00:12:44.920 --> 00:12:46.610 align:middle line:90%
+And what is that about?
+
+00:12:46.610 --> 00:12:51.040 align:middle line:84%
+So computational imaging is
+where image formation is not
+
+00:12:51.040 --> 00:12:54.090 align:middle line:84%
+through a physical apparatus,
+but through computing.
+
+00:12:54.090 --> 00:12:56.050 align:middle line:90%
+So it sounds obvious.
+
+00:12:56.050 --> 00:12:57.790 align:middle line:90%
+Well, we have lenses.
+
+00:12:57.790 --> 00:12:59.380 align:middle line:90%
+Lenses are incredible.
+
+00:12:59.380 --> 00:13:03.640 align:middle line:84%
+Lenses are analog computers that
+take light rays that come in
+
+00:13:03.640 --> 00:13:06.610 align:middle line:84%
+and reprogram them to go
+in different directions
+
+00:13:06.610 --> 00:13:07.840 align:middle line:90%
+to form an image.
+
+00:13:07.840 --> 00:13:10.000 align:middle line:84%
+And they've been around
+a few hundred years.
+
+00:13:10.000 --> 00:13:12.010 align:middle line:84%
+And we don't really
+appreciate them,
+
+00:13:12.010 --> 00:13:14.330 align:middle line:84%
+because they do it at
+the speed of light.
+
+00:13:14.330 --> 00:13:17.680 align:middle line:84%
+I mean, if you try to do
+that in a digital computer,
+
+00:13:17.680 --> 00:13:19.240 align:middle line:90%
+it would be very, very hard.
+
+00:13:19.240 --> 00:13:22.810 align:middle line:84%
+And we perfected
+them to where I just
+
+00:13:22.810 --> 00:13:28.480 align:middle line:84%
+saw an ad for a camera that
+had a 125-to-1 zoom ratio.
+
+00:13:28.480 --> 00:13:30.100 align:middle line:84%
+I mean, if the
+people that started
+
+00:13:30.100 --> 00:13:36.520 align:middle line:84%
+using lenses like Galileo and
+people in the Netherlands,
+
+00:13:36.520 --> 00:13:38.800 align:middle line:84%
+they'd be just amazed at
+what we can do with lenses.
+
+00:13:38.800 --> 00:13:41.650 align:middle line:90%
+
+
+00:13:41.650 --> 00:13:44.140 align:middle line:84%
+So we have this
+physical apparatus
+
+00:13:44.140 --> 00:13:46.480 align:middle line:84%
+that will do this
+kind of computation,
+
+00:13:46.480 --> 00:13:49.210 align:middle line:84%
+but there are certain cases
+where we can't use that.
+
+00:13:49.210 --> 00:13:52.120 align:middle line:84%
+So for example, in
+computed tomography,
+
+00:13:52.120 --> 00:13:55.300 align:middle line:84%
+we're shooting X-rays through
+a body, we get an image,
+
+00:13:55.300 --> 00:13:57.100 align:middle line:90%
+but it's hard to interpret.
+
+00:13:57.100 --> 00:14:02.110 align:middle line:84%
+I mean, you can sometimes see
+tissue with very high contrast,
+
+00:14:02.110 --> 00:14:03.800 align:middle line:90%
+like bones will stand out.
+
+00:14:03.800 --> 00:14:06.430 align:middle line:84%
+But if you want the 3D
+picture of what's inside,
+
+00:14:06.430 --> 00:14:08.140 align:middle line:84%
+you have to take lots
+of these pictures
+
+00:14:08.140 --> 00:14:10.090 align:middle line:84%
+and combine them
+computationally.
+
+00:14:10.090 --> 00:14:13.630 align:middle line:84%
+We don't have a physical
+apparatus like an X-ray lens
+
+00:14:13.630 --> 00:14:19.270 align:middle line:84%
+mirror gadget interferometer
+that final result is the image.
+
+00:14:19.270 --> 00:14:21.160 align:middle line:84%
+Here, the final
+result is computed.
+
+00:14:21.160 --> 00:14:22.900 align:middle line:90%
+Even more, so an MRI--
+
+00:14:22.900 --> 00:14:26.050 align:middle line:84%
+we have a big magnet
+with a gradient field,
+
+00:14:26.050 --> 00:14:28.120 align:middle line:84%
+we have little magnets,
+that modulate it.
+
+00:14:28.120 --> 00:14:31.870 align:middle line:84%
+We have RF, some signal
+comes out, it gets processed.
+
+00:14:31.870 --> 00:14:35.180 align:middle line:84%
+And ta-da, we have an image of
+a cross-section of the body.
+
+00:14:35.180 --> 00:14:36.760 align:middle line:90%
+So that's computational imaging.
+
+00:14:36.760 --> 00:14:38.770 align:middle line:90%
+And we won't be doing that.
+
+00:14:38.770 --> 00:14:42.850 align:middle line:84%
+There is a course, 6.870,
+which is not offered this term,
+
+00:14:42.850 --> 00:14:45.160 align:middle line:90%
+but it goes into that.
+
+00:14:45.160 --> 00:14:47.800 align:middle line:84%
+And we're also not going to
+say much about human vision.
+
+00:14:47.800 --> 00:14:51.100 align:middle line:90%
+Again, Course 9 will do that.
+
+00:14:51.100 --> 00:14:54.220 align:middle line:84%
+Now in the interest
+of getting far enough
+
+00:14:54.220 --> 00:14:55.930 align:middle line:84%
+to do the homework
+problem, I was
+
+00:14:55.930 --> 00:14:57.910 align:middle line:90%
+going to not do a slideshow.
+
+00:14:57.910 --> 00:15:02.020 align:middle line:84%
+But I think it's just
+traditional to do a slide.
+
+00:15:02.020 --> 00:15:06.130 align:middle line:84%
+Show so I will try
+and get this to work.
+
+00:15:06.130 --> 00:15:11.020 align:middle line:84%
+It's not always successful
+because my computer
+
+00:15:11.020 --> 00:15:13.750 align:middle line:90%
+has some interface problems.
+
+00:15:13.750 --> 00:15:15.670 align:middle line:90%
+But let's see what we can do.
+
+00:15:15.670 --> 00:15:22.030 align:middle line:84%
+OK, so let's talk about machine
+vision and some of the examples
+
+00:15:22.030 --> 00:15:25.990 align:middle line:84%
+you'll see in this
+set of slides.
+
+00:15:25.990 --> 00:15:29.480 align:middle line:84%
+Not all of it will be clear
+with my brief introduction.
+
+00:15:29.480 --> 00:15:32.630 align:middle line:84%
+But we'll go back to this
+later on in the term.
+
+00:15:32.630 --> 00:15:34.390 align:middle line:84%
+So what are the
+sorts of things we
+
+00:15:34.390 --> 00:15:36.460 align:middle line:90%
+might be interested in doing?
+
+00:15:36.460 --> 00:15:40.570 align:middle line:84%
+Well, one is to
+recover image motion.
+
+00:15:40.570 --> 00:15:43.480 align:middle line:84%
+And you can imagine
+various applications
+
+00:15:43.480 --> 00:15:47.480 align:middle line:84%
+in, say, autonomous
+vehicles and what have you.
+
+00:15:47.480 --> 00:15:50.230 align:middle line:84%
+Another thing we might want to
+do is estimate surface shape.
+
+00:15:50.230 --> 00:15:54.520 align:middle line:84%
+As we said, we don't get
+3D from our cameras--
+
+00:15:54.520 --> 00:15:55.930 align:middle line:90%
+well, not most cameras.
+
+00:15:55.930 --> 00:15:59.680 align:middle line:84%
+And if we do get 3D, then it's
+usually not very great quality.
+
+00:15:59.680 --> 00:16:03.610 align:middle line:84%
+But we know that humans find
+it pretty straightforward
+
+00:16:03.610 --> 00:16:08.320 align:middle line:84%
+to see three-dimensional shapes
+that are depicted in photos,
+
+00:16:08.320 --> 00:16:09.460 align:middle line:90%
+and photos are flat.
+
+00:16:09.460 --> 00:16:11.210 align:middle line:90%
+So where's the 3D come from?
+
+00:16:11.210 --> 00:16:13.355 align:middle line:84%
+So that's something
+we'll look at.
+
+00:16:13.355 --> 00:16:14.980 align:middle line:84%
+Then there are really
+simple questions,
+
+00:16:14.980 --> 00:16:18.790 align:middle line:90%
+like, forgot my optical mouse.
+
+00:16:18.790 --> 00:16:20.260 align:middle line:90%
+How do optical mice work?
+
+00:16:20.260 --> 00:16:22.230 align:middle line:84%
+Well, it's a motion
+vision problem.
+
+00:16:22.230 --> 00:16:23.980 align:middle line:84%
+It's a very simple
+motion vision problem,
+
+00:16:23.980 --> 00:16:26.860 align:middle line:84%
+but it's a good place to start
+talking about motion vision.
+
+00:16:26.860 --> 00:16:31.160 align:middle line:90%
+
+
+00:16:31.160 --> 00:16:35.560 align:middle line:84%
+So as I mentioned, we will
+take a physics-based approach
+
+00:16:35.560 --> 00:16:36.520 align:middle line:90%
+to the problem.
+
+00:16:36.520 --> 00:16:41.140 align:middle line:84%
+And we'll do things like
+recover observer motion
+
+00:16:41.140 --> 00:16:42.850 align:middle line:90%
+from time varying images.
+
+00:16:42.850 --> 00:16:46.480 align:middle line:84%
+Again, we can think
+of autonomous cars.
+
+00:16:46.480 --> 00:16:49.540 align:middle line:84%
+We can recover the time to
+collision from a monocular
+
+00:16:49.540 --> 00:16:51.250 align:middle line:90%
+image sequence.
+
+00:16:51.250 --> 00:16:55.210 align:middle line:84%
+That's interesting because
+think that to get depth
+
+00:16:55.210 --> 00:16:58.840 align:middle line:84%
+we might use two cameras
+and binocular vision,
+
+00:16:58.840 --> 00:17:02.170 align:middle line:84%
+like we have two eyes
+and a certain baseline
+
+00:17:02.170 --> 00:17:04.540 align:middle line:84%
+and we can triangulate
+and figure out
+
+00:17:04.540 --> 00:17:06.579 align:middle line:90%
+how far things are away.
+
+00:17:06.579 --> 00:17:10.790 align:middle line:84%
+And so it's kind of
+surprising that it's
+
+00:17:10.790 --> 00:17:14.530 align:middle line:84%
+relatively straightforward
+to figure out
+
+00:17:14.530 --> 00:17:18.760 align:middle line:84%
+the time to contact,
+which is the ratio
+
+00:17:18.760 --> 00:17:22.900 align:middle line:90%
+of the speed to the distance.
+
+00:17:22.900 --> 00:17:25.312 align:middle line:84%
+So if I've got 10
+meters to that wall
+
+00:17:25.312 --> 00:17:26.770 align:middle line:84%
+and I'm going 10
+meters per second,
+
+00:17:26.770 --> 00:17:28.190 align:middle line:90%
+I'll hit it in a second.
+
+00:17:28.190 --> 00:17:29.570 align:middle line:90%
+So I need to do two things.
+
+00:17:29.570 --> 00:17:31.720 align:middle line:84%
+I need to estimate
+the distance and I
+
+00:17:31.720 --> 00:17:32.990 align:middle line:90%
+need to estimate the speed.
+
+00:17:32.990 --> 00:17:35.050 align:middle line:84%
+And both of these are
+machine vision problems
+
+00:17:35.050 --> 00:17:37.240 align:middle line:90%
+that we can attack.
+
+00:17:37.240 --> 00:17:42.070 align:middle line:84%
+And it turns out that there's
+a very direct method that
+
+00:17:42.070 --> 00:17:44.890 align:middle line:84%
+doesn't involve any higher
+level reasoning that
+
+00:17:44.890 --> 00:17:46.210 align:middle line:90%
+gives us that ratio.
+
+00:17:46.210 --> 00:17:48.670 align:middle line:90%
+And it's very useful.
+
+00:17:48.670 --> 00:17:53.470 align:middle line:84%
+And it's also suggestive
+of biological mechanisms,
+
+00:17:53.470 --> 00:17:57.610 align:middle line:84%
+because animals use time to
+contact for various purposes,
+
+00:17:57.610 --> 00:18:01.510 align:middle line:84%
+like not running
+into each other.
+
+00:18:01.510 --> 00:18:04.630 align:middle line:84%
+Flies, pretty small
+nervous system,
+
+00:18:04.630 --> 00:18:07.450 align:middle line:90%
+use time to contact to land.
+
+00:18:07.450 --> 00:18:10.000 align:middle line:84%
+So they know what
+to do when they get
+
+00:18:10.000 --> 00:18:11.720 align:middle line:90%
+close enough to the surface.
+
+00:18:11.720 --> 00:18:15.760 align:middle line:84%
+And so it's
+interesting that we can
+
+00:18:15.760 --> 00:18:19.030 align:middle line:84%
+have some idea about how
+a biological system might
+
+00:18:19.030 --> 00:18:21.430 align:middle line:90%
+do that.
+
+00:18:21.430 --> 00:18:23.350 align:middle line:84%
+Contour maps from
+aerial photographs--
+
+00:18:23.350 --> 00:18:25.820 align:middle line:84%
+that's how old maps
+are made these days.
+
+00:18:25.820 --> 00:18:31.750 align:middle line:84%
+And we'll talk about some
+industrial machine vision work.
+
+00:18:31.750 --> 00:18:36.430 align:middle line:84%
+And that's partly because
+actually those machines
+
+00:18:36.430 --> 00:18:39.640 align:middle line:84%
+those systems really have
+to work very, very well,
+
+00:18:39.640 --> 00:18:43.160 align:middle line:90%
+not like 99% of the time.
+
+00:18:43.160 --> 00:18:46.420 align:middle line:84%
+And so they actually
+pooh-pooh some of the things
+
+00:18:46.420 --> 00:18:49.030 align:middle line:84%
+as academics talk about,
+because they're just
+
+00:18:49.030 --> 00:18:52.090 align:middle line:84%
+not ready for that
+kind of environment.
+
+00:18:52.090 --> 00:18:56.030 align:middle line:84%
+And they've come up with some
+very good methods of their own.
+
+00:18:56.030 --> 00:19:00.150 align:middle line:84%
+And so it'll be interesting
+to talk about that.
+
+00:19:00.150 --> 00:19:03.500 align:middle line:84%
+So at a higher level,
+we want to develop
+
+00:19:03.500 --> 00:19:08.750 align:middle line:84%
+a description of the environment
+just based on images.
+
+00:19:08.750 --> 00:19:10.820 align:middle line:84%
+After we've done
+some preliminary work
+
+00:19:10.820 --> 00:19:13.730 align:middle line:84%
+and put together
+some methods, we'll
+
+00:19:13.730 --> 00:19:16.730 align:middle line:84%
+use them to solve
+what was at one point
+
+00:19:16.730 --> 00:19:19.280 align:middle line:84%
+thought to be an
+important problem, which
+
+00:19:19.280 --> 00:19:22.200 align:middle line:84%
+is picking an object out
+of a pile of objects.
+
+00:19:22.200 --> 00:19:29.420 align:middle line:84%
+So in manufacturing, often parts
+are palletized or arranged.
+
+00:19:29.420 --> 00:19:31.250 align:middle line:90%
+Resistors come on a tape.
+
+00:19:31.250 --> 00:19:33.920 align:middle line:84%
+And so by the time they
+get to the machine that's
+
+00:19:33.920 --> 00:19:36.085 align:middle line:84%
+supposed to insert them
+in the circuit board,
+
+00:19:36.085 --> 00:19:38.180 align:middle line:90%
+you know its orientation.
+
+00:19:38.180 --> 00:19:43.400 align:middle line:84%
+And so it makes it very simple
+to build advanced automation
+
+00:19:43.400 --> 00:19:44.190 align:middle line:90%
+systems.
+
+00:19:44.190 --> 00:19:47.720 align:middle line:84%
+But when you look at
+humans building things,
+
+00:19:47.720 --> 00:19:50.300 align:middle line:84%
+there's a box of this
+and there's a box of that
+
+00:19:50.300 --> 00:19:52.520 align:middle line:84%
+and there's a box of these
+other types of parts.
+
+00:19:52.520 --> 00:19:53.720 align:middle line:90%
+And they're all jumbled.
+
+00:19:53.720 --> 00:19:57.200 align:middle line:84%
+And they don't lie in
+a fixed orientation
+
+00:19:57.200 --> 00:20:03.530 align:middle line:84%
+so that you can just grab them
+using fixed robotic motions.
+
+00:20:03.530 --> 00:20:08.030 align:middle line:84%
+And so we will put together
+some machine vision methods
+
+00:20:08.030 --> 00:20:11.300 align:middle line:84%
+that allow us to find
+out where a part is
+
+00:20:11.300 --> 00:20:15.620 align:middle line:84%
+and how to control the
+manipulator to pick it up.
+
+00:20:15.620 --> 00:20:18.260 align:middle line:84%
+We'll talk a lot about
+ill-posed problems.
+
+00:20:18.260 --> 00:20:21.200 align:middle line:84%
+So according to Hadamard,
+ill-posed problems
+
+00:20:21.200 --> 00:20:26.300 align:middle line:84%
+are problems that either do
+not have a solution, have
+
+00:20:26.300 --> 00:20:30.360 align:middle line:84%
+an infinite number of solutions,
+or, from our point of view,
+
+00:20:30.360 --> 00:20:33.950 align:middle line:84%
+most importantly, have solutions
+that depend sensitively
+
+00:20:33.950 --> 00:20:35.670 align:middle line:90%
+on the initial conditions.
+
+00:20:35.670 --> 00:20:39.980 align:middle line:84%
+So if you have a machine vision
+method that, say, determines
+
+00:20:39.980 --> 00:20:42.680 align:middle line:84%
+the position and
+orientation of your camera,
+
+00:20:42.680 --> 00:20:47.390 align:middle line:84%
+and it works with perfect
+measurements, that's great.
+
+00:20:47.390 --> 00:20:49.220 align:middle line:84%
+But in the real world,
+there are always
+
+00:20:49.220 --> 00:20:52.170 align:middle line:90%
+small errors in measurements.
+
+00:20:52.170 --> 00:20:54.170 align:middle line:84%
+Sometimes you're lucky
+to get things accurate to
+
+00:20:54.170 --> 00:20:55.260 align:middle line:90%
+within a pixel.
+
+00:20:55.260 --> 00:20:58.610 align:middle line:84%
+And what you want is
+not to have a method
+
+00:20:58.610 --> 00:21:01.580 align:middle line:84%
+where a small change
+in the measurement
+
+00:21:01.580 --> 00:21:04.520 align:middle line:84%
+is going to produce a
+huge error in the result.
+
+00:21:04.520 --> 00:21:08.300 align:middle line:84%
+And unfortunately, the field
+has quite a few of those.
+
+00:21:08.300 --> 00:21:09.920 align:middle line:90%
+And we'll discuss some of them.
+
+00:21:09.920 --> 00:21:12.127 align:middle line:84%
+A very famous one is the
+so-called eight-point
+
+00:21:12.127 --> 00:21:15.770 align:middle line:84%
+algorithm, which works
+beautifully on perfect data,
+
+00:21:15.770 --> 00:21:18.200 align:middle line:84%
+like your double
+precision numbers.
+
+00:21:18.200 --> 00:21:21.650 align:middle line:84%
+And even if you put in
+a small amount of error,
+
+00:21:21.650 --> 00:21:23.780 align:middle line:90%
+it gives you absurd results.
+
+00:21:23.780 --> 00:21:28.250 align:middle line:84%
+And yet many papers have
+been published on it.
+
+00:21:28.250 --> 00:21:29.240 align:middle line:90%
+OK.
+
+00:21:29.240 --> 00:21:32.700 align:middle line:84%
+We can recover surface
+shape from monocular images.
+
+00:21:32.700 --> 00:21:35.100 align:middle line:90%
+Let's look at that a little bit.
+
+00:21:35.100 --> 00:21:36.720 align:middle line:90%
+So what do you see there?
+
+00:21:36.720 --> 00:21:39.260 align:middle line:90%
+Think about what that could be.
+
+00:21:39.260 --> 00:21:41.780 align:middle line:84%
+So if you don't know
+what it is, do you
+
+00:21:41.780 --> 00:21:43.610 align:middle line:90%
+see it as a flat surface?
+
+00:21:43.610 --> 00:21:46.210 align:middle line:90%
+Let's start there.
+
+00:21:46.210 --> 00:21:48.160 align:middle line:84%
+So no, you don't see
+it as a flat surface.
+
+00:21:48.160 --> 00:21:50.260 align:middle line:84%
+So that's where I was
+really going with this.
+
+00:21:50.260 --> 00:21:53.680 align:middle line:84%
+I promise you this
+scheme is perfectly flat.
+
+00:21:53.680 --> 00:21:55.270 align:middle line:90%
+There's no trickery here.
+
+00:21:55.270 --> 00:21:58.510 align:middle line:84%
+But you are able to perceive
+some three-dimensional shape,
+
+00:21:58.510 --> 00:22:02.200 align:middle line:84%
+even though you're
+unfamiliar with this surface,
+
+00:22:02.200 --> 00:22:02.950 align:middle line:90%
+with this picture.
+
+00:22:02.950 --> 00:22:09.040 align:middle line:84%
+And it happens to be
+gravel braids in a river
+
+00:22:09.040 --> 00:22:12.790 align:middle line:84%
+north of Denali in
+Alaska in winter,
+
+00:22:12.790 --> 00:22:14.870 align:middle line:90%
+covered in snow, and so on.
+
+00:22:14.870 --> 00:22:17.470 align:middle line:84%
+But the important thing
+is that we can all agree
+
+00:22:17.470 --> 00:22:19.450 align:middle line:90%
+that there's some groove here.
+
+00:22:19.450 --> 00:22:22.510 align:middle line:84%
+And there's a downward slope
+on this side, and so on.
+
+00:22:22.510 --> 00:22:26.530 align:middle line:84%
+So that shows that even
+though images provide
+
+00:22:26.530 --> 00:22:28.930 align:middle line:84%
+only two-dimensional
+information directly,
+
+00:22:28.930 --> 00:22:31.300 align:middle line:84%
+we can infer a
+three-dimensional information.
+
+00:22:31.300 --> 00:22:33.950 align:middle line:84%
+And that's one of the things
+we're going to explore.
+
+00:22:33.950 --> 00:22:38.470 align:middle line:84%
+So how is it that even
+though the image is flat,
+
+00:22:38.470 --> 00:22:40.040 align:middle line:84%
+we see a
+three-dimensional shape.
+
+00:22:40.040 --> 00:22:42.280 align:middle line:84%
+And of course, it's very
+common and very important.
+
+00:22:42.280 --> 00:22:46.270 align:middle line:84%
+You look at a picture of some
+politician in the newspaper,
+
+00:22:46.270 --> 00:22:49.540 align:middle line:84%
+well, the paper is flat,
+but you can see that face
+
+00:22:49.540 --> 00:22:52.270 align:middle line:84%
+as some sort of
+shape in 3D, probably
+
+00:22:52.270 --> 00:22:55.420 align:middle line:84%
+not with very precise
+metric precision.
+
+00:22:55.420 --> 00:22:58.300 align:middle line:84%
+But you can recognize
+that person based not just
+
+00:22:58.300 --> 00:23:01.570 align:middle line:84%
+on whether they have
+a mustache or they're
+
+00:23:01.570 --> 00:23:03.020 align:middle line:90%
+wearing earrings or something.
+
+00:23:03.020 --> 00:23:06.070 align:middle line:84%
+But you have some idea of
+what the shape of their nose
+
+00:23:06.070 --> 00:23:06.910 align:middle line:90%
+is and so on.
+
+00:23:06.910 --> 00:23:09.530 align:middle line:90%
+
+
+00:23:09.530 --> 00:23:13.720 align:middle line:84%
+So here, for example, is
+Richard Feynman's nose.
+
+00:23:13.720 --> 00:23:16.780 align:middle line:84%
+And on the right is
+an algorithm exploring
+
+00:23:16.780 --> 00:23:19.130 align:middle line:90%
+it to determine its shape.
+
+00:23:19.130 --> 00:23:22.810 align:middle line:84%
+So you can see that, even though
+presumably he washed his face
+
+00:23:22.810 --> 00:23:24.730 align:middle line:84%
+and it's pretty much
+uniform in properties
+
+00:23:24.730 --> 00:23:28.570 align:middle line:84%
+all over, where it's
+curved down it's darker.
+
+00:23:28.570 --> 00:23:31.250 align:middle line:84%
+Where it's facing the light
+source, which, in this case,
+
+00:23:31.250 --> 00:23:33.730 align:middle line:90%
+is near the camera, it's bright.
+
+00:23:33.730 --> 00:23:37.720 align:middle line:84%
+And so you have
+some idea of slope,
+
+00:23:37.720 --> 00:23:41.200 align:middle line:84%
+that the brightness is
+somehow related to slope.
+
+00:23:41.200 --> 00:23:45.220 align:middle line:84%
+What makes it interesting
+is that while slope is not
+
+00:23:45.220 --> 00:23:49.120 align:middle line:84%
+a simple thing, it's
+not one number--
+
+00:23:49.120 --> 00:23:51.700 align:middle line:84%
+it's two, right, because
+we can have a slope in x
+
+00:23:51.700 --> 00:23:53.590 align:middle line:90%
+and we can have a slope in y.
+
+00:23:53.590 --> 00:23:55.540 align:middle line:90%
+But we only get one constraint.
+
+00:23:55.540 --> 00:23:57.710 align:middle line:84%
+We only get one
+brightness measurement.
+
+00:23:57.710 --> 00:23:59.440 align:middle line:84%
+So that's the kind
+of problem we're
+
+00:23:59.440 --> 00:24:02.980 align:middle line:84%
+going to be faced with all
+the time where we're counting
+
+00:24:02.980 --> 00:24:05.290 align:middle line:90%
+constraints versus unknowns.
+
+00:24:05.290 --> 00:24:08.710 align:middle line:84%
+How much information do we need
+to solve for these variables?
+
+00:24:08.710 --> 00:24:11.680 align:middle line:84%
+And how sensitive
+is it going to be
+
+00:24:11.680 --> 00:24:16.690 align:middle line:84%
+to errors in those
+measurements, as we mentioned?
+
+00:24:16.690 --> 00:24:18.910 align:middle line:84%
+And there's a contour
+map of these nose.
+
+00:24:18.910 --> 00:24:20.710 align:middle line:84%
+And I mean, once you've
+got the 3D shape,
+
+00:24:20.710 --> 00:24:22.002 align:middle line:90%
+you can do all sorts of things.
+
+00:24:22.002 --> 00:24:24.730 align:middle line:84%
+You can put it in a 3D
+printer and give it to him
+
+00:24:24.730 --> 00:24:27.040 align:middle line:84%
+as a birthday
+present and whatnot.
+
+00:24:27.040 --> 00:24:31.180 align:middle line:84%
+And he has a
+somewhat later result
+
+00:24:31.180 --> 00:24:35.860 align:middle line:84%
+where we're looking at an
+image of a hemisphere--
+
+00:24:35.860 --> 00:24:38.770 align:middle line:84%
+well, actually an
+oblate ellipsoid.
+
+00:24:38.770 --> 00:24:42.070 align:middle line:84%
+And we're asked to
+recover its shape.
+
+00:24:42.070 --> 00:24:46.420 align:middle line:84%
+And these are iterations of an
+algorithm that works on a grid
+
+00:24:46.420 --> 00:24:49.780 align:middle line:84%
+and finally achieves
+the correct shape.
+
+00:24:49.780 --> 00:24:53.590 align:middle line:84%
+And we'll talk about the
+interesting intermediate cases
+
+00:24:53.590 --> 00:24:59.620 align:middle line:84%
+where there's ridges where
+the solution is not satisfied.
+
+00:24:59.620 --> 00:25:02.680 align:middle line:84%
+And the isolated points
+that are conical.
+
+00:25:02.680 --> 00:25:05.080 align:middle line:84%
+And it's interesting
+in this case
+
+00:25:05.080 --> 00:25:10.590 align:middle line:84%
+to look at just how
+the solution evolves.
+
+00:25:10.590 --> 00:25:17.340 align:middle line:84%
+So here's a overall picture of
+a machine vision in context.
+
+00:25:17.340 --> 00:25:20.480 align:middle line:84%
+So first we have a scene,
+where world out there.
+
+00:25:20.480 --> 00:25:23.940 align:middle line:84%
+And the illumination of
+that scene is important.
+
+00:25:23.940 --> 00:25:25.850 align:middle line:84%
+That's why that's
+shown, although it's
+
+00:25:25.850 --> 00:25:28.370 align:middle line:84%
+shown with dotted marks
+because we're not putting
+
+00:25:28.370 --> 00:25:29.900 align:middle line:90%
+that much emphasis on it.
+
+00:25:29.900 --> 00:25:33.080 align:middle line:84%
+There's an imaging device,
+typically with a lens
+
+00:25:33.080 --> 00:25:35.030 align:middle line:90%
+or mirrors or something.
+
+00:25:35.030 --> 00:25:37.040 align:middle line:90%
+And we get an image.
+
+00:25:37.040 --> 00:25:39.410 align:middle line:84%
+And then the job of the
+machine vision system
+
+00:25:39.410 --> 00:25:41.570 align:middle line:90%
+is to build a description.
+
+00:25:41.570 --> 00:25:44.330 align:middle line:84%
+And when it becomes
+interesting is when you then
+
+00:25:44.330 --> 00:25:48.390 align:middle line:84%
+use that description to go back
+and do something in that world.
+
+00:25:48.390 --> 00:25:52.190 align:middle line:84%
+And so in my view, some of
+the more interesting things
+
+00:25:52.190 --> 00:25:57.770 align:middle line:84%
+are robotics applications
+where the proof of the pudding
+
+00:25:57.770 --> 00:26:00.770 align:middle line:84%
+is when you actually go out
+and the robot grabs something
+
+00:26:00.770 --> 00:26:03.830 align:middle line:84%
+and it's grabbing
+it the correct way.
+
+00:26:03.830 --> 00:26:05.840 align:middle line:90%
+That's one way you can know.
+
+00:26:05.840 --> 00:26:08.150 align:middle line:84%
+That's one constraint on
+your machine vision program.
+
+00:26:08.150 --> 00:26:10.610 align:middle line:84%
+If your machine vision
+program is not working,
+
+00:26:10.610 --> 00:26:12.780 align:middle line:90%
+that probably won't happen.
+
+00:26:12.780 --> 00:26:16.130 align:middle line:84%
+So in many other cases,
+if the final output
+
+00:26:16.130 --> 00:26:19.550 align:middle line:84%
+is a description of
+the environment, who's
+
+00:26:19.550 --> 00:26:22.220 align:middle line:90%
+to say whether it's correct.
+
+00:26:22.220 --> 00:26:23.660 align:middle line:90%
+It depends on the application.
+
+00:26:23.660 --> 00:26:25.130 align:middle line:84%
+I mean, if it's
+there for purposes
+
+00:26:25.130 --> 00:26:28.670 align:middle line:84%
+of writing a poem about the
+environment, that's one thing.
+
+00:26:28.670 --> 00:26:32.750 align:middle line:84%
+If its purpose is to
+assemble an engine,
+
+00:26:32.750 --> 00:26:38.150 align:middle line:84%
+then it's this type of situation
+where we have some feedback.
+
+00:26:38.150 --> 00:26:41.360 align:middle line:84%
+If it works, then probably
+the machine vision part
+
+00:26:41.360 --> 00:26:43.260 align:middle line:90%
+work correctly.
+
+00:26:43.260 --> 00:26:45.000 align:middle line:84%
+Here's the time
+to contact problem
+
+00:26:45.000 --> 00:26:46.350 align:middle line:90%
+that I was talking about.
+
+00:26:46.350 --> 00:26:49.080 align:middle line:84%
+And as you can
+imagine, of course,
+
+00:26:49.080 --> 00:26:54.180 align:middle line:84%
+as you move towards the surface,
+the image seems to expand.
+
+00:26:54.180 --> 00:26:56.430 align:middle line:90%
+And that's the cue.
+
+00:26:56.430 --> 00:26:59.430 align:middle line:84%
+But how do you measure
+that expansion?
+
+00:26:59.430 --> 00:27:01.750 align:middle line:84%
+Because all you've got
+are these gray levels,
+
+00:27:01.750 --> 00:27:03.420 align:middle line:90%
+this array of numbers.
+
+00:27:03.420 --> 00:27:04.620 align:middle line:90%
+How do you measure that?
+
+00:27:04.620 --> 00:27:07.200 align:middle line:84%
+And how do you do it
+accurately and fast?
+
+00:27:07.200 --> 00:27:10.050 align:middle line:90%
+
+
+00:27:10.050 --> 00:27:15.000 align:middle line:84%
+And also we've noted
+that somehow there
+
+00:27:15.000 --> 00:27:17.880 align:middle line:84%
+are interesting aspects
+like one camera--
+
+00:27:17.880 --> 00:27:19.140 align:middle line:90%
+don't need two.
+
+00:27:19.140 --> 00:27:21.570 align:middle line:84%
+The other one is that for
+many of the things we do,
+
+00:27:21.570 --> 00:27:25.440 align:middle line:84%
+we need to know things about the
+camera, like the focal length.
+
+00:27:25.440 --> 00:27:29.060 align:middle line:84%
+And we need to know where the
+optical axis strikes the image
+
+00:27:29.060 --> 00:27:29.560 align:middle line:90%
+plane.
+
+00:27:29.560 --> 00:27:31.650 align:middle line:84%
+So we've got this
+array of pixels.
+
+00:27:31.650 --> 00:27:33.240 align:middle line:90%
+But where's the center?
+
+00:27:33.240 --> 00:27:35.340 align:middle line:84%
+Well, you can just divide
+the number of columns
+
+00:27:35.340 --> 00:27:36.840 align:middle line:90%
+and the number of rows by 2.
+
+00:27:36.840 --> 00:27:39.750 align:middle line:90%
+But that's totally arbitrary.
+
+00:27:39.750 --> 00:27:41.940 align:middle line:84%
+What you really want
+to know is, if you
+
+00:27:41.940 --> 00:27:44.880 align:middle line:84%
+put the axis through
+the lens, where
+
+00:27:44.880 --> 00:27:46.570 align:middle line:90%
+does it hit that image plane.
+
+00:27:46.570 --> 00:27:48.900 align:middle line:84%
+And of course the
+manufacturer typically tries
+
+00:27:48.900 --> 00:27:52.360 align:middle line:84%
+to make that be exactly the
+center of your image sensor.
+
+00:27:52.360 --> 00:27:56.220 align:middle line:84%
+But it's always going
+to be a little bit off.
+
+00:27:56.220 --> 00:27:59.520 align:middle line:84%
+And in fact, in many cases,
+they don't particularly care.
+
+00:27:59.520 --> 00:28:04.290 align:middle line:84%
+Because if my camera puts
+the center of the image 100
+
+00:28:04.290 --> 00:28:08.460 align:middle line:84%
+pixels to the right I probably
+won't notice in normal use.
+
+00:28:08.460 --> 00:28:09.930 align:middle line:84%
+If I'm going to
+post on Facebook,
+
+00:28:09.930 --> 00:28:11.790 align:middle line:84%
+it doesn't really
+make any difference.
+
+00:28:11.790 --> 00:28:14.640 align:middle line:84%
+If I'm going to use it in
+industrial machine vision,
+
+00:28:14.640 --> 00:28:15.850 align:middle line:90%
+it does make a difference.
+
+00:28:15.850 --> 00:28:18.270 align:middle line:84%
+And so that kind of
+calibration is something
+
+00:28:18.270 --> 00:28:20.080 align:middle line:90%
+we'll talk about as well.
+
+00:28:20.080 --> 00:28:22.490 align:middle line:84%
+And what's interesting is
+that in this particular case,
+
+00:28:22.490 --> 00:28:23.490 align:middle line:90%
+we don't even need that.
+
+00:28:23.490 --> 00:28:25.950 align:middle line:84%
+We don't even need to know
+the focal length, which
+
+00:28:25.950 --> 00:28:26.940 align:middle line:90%
+seems really strange.
+
+00:28:26.940 --> 00:28:29.740 align:middle line:84%
+Because if you have a
+longer focal length,
+
+00:28:29.740 --> 00:28:32.020 align:middle line:84%
+that means the image is
+going to be expanded.
+
+00:28:32.020 --> 00:28:34.980 align:middle line:84%
+So it would seem that
+would affect this process.
+
+00:28:34.980 --> 00:28:37.260 align:middle line:84%
+But what's interesting
+is that at the same time
+
+00:28:37.260 --> 00:28:40.650 align:middle line:84%
+as the image is expanded,
+the image motion is expanded.
+
+00:28:40.650 --> 00:28:43.680 align:middle line:84%
+And so the ratio of
+the two is maintained.
+
+00:28:43.680 --> 00:28:47.940 align:middle line:84%
+So from that point of view,
+it's a very interesting problem.
+
+00:28:47.940 --> 00:28:51.640 align:middle line:84%
+Because unlike many others, we
+don't need that information.
+
+00:28:51.640 --> 00:28:55.290 align:middle line:84%
+So here's an example of
+approaching this truck.
+
+00:28:55.290 --> 00:28:57.150 align:middle line:90%
+And over here's a plot--
+
+00:28:57.150 --> 00:28:58.680 align:middle line:90%
+time, horizontal.
+
+00:28:58.680 --> 00:29:02.250 align:middle line:84%
+And vertical is the
+computed time to contact.
+
+00:29:02.250 --> 00:29:04.440 align:middle line:90%
+The red curve is the computed.
+
+00:29:04.440 --> 00:29:10.190 align:middle line:84%
+And the barely visible green
+dotted line is the true value.
+
+00:29:10.190 --> 00:29:14.330 align:middle line:84%
+In the process, by the way, we
+expose another concept, which
+
+00:29:14.330 --> 00:29:15.870 align:middle line:90%
+is the focus of expansion.
+
+00:29:15.870 --> 00:29:19.280 align:middle line:84%
+So as we approach
+this truck, you'll
+
+00:29:19.280 --> 00:29:23.840 align:middle line:84%
+notice that we end up on
+the door, which is not
+
+00:29:23.840 --> 00:29:25.920 align:middle line:90%
+the center of the first image.
+
+00:29:25.920 --> 00:29:28.250 align:middle line:84%
+So we're actually
+moving at an angle.
+
+00:29:28.250 --> 00:29:31.520 align:middle line:84%
+We're not moving straight along
+the optical axis of the camera,
+
+00:29:31.520 --> 00:29:33.110 align:middle line:90%
+but we're moving at an angle.
+
+00:29:33.110 --> 00:29:37.670 align:middle line:84%
+And the focus of expansion
+is very important,
+
+00:29:37.670 --> 00:29:42.260 align:middle line:84%
+because it tells us in 3D
+what the motion vector is.
+
+00:29:42.260 --> 00:29:44.690 align:middle line:84%
+So in addition to finding
+the time to contact,
+
+00:29:44.690 --> 00:29:48.980 align:middle line:84%
+we want to find the
+focus of the expansion.
+
+00:29:48.980 --> 00:29:50.070 align:middle line:90%
+And there's another one.
+
+00:29:50.070 --> 00:29:52.820 align:middle line:84%
+This one was done
+using time lapse,
+
+00:29:52.820 --> 00:29:56.330 align:middle line:84%
+moving the car a
+little bit every time.
+
+00:29:56.330 --> 00:29:59.870 align:middle line:84%
+And, well, I'm not very
+good at moving things
+
+00:29:59.870 --> 00:30:01.560 align:middle line:90%
+exactly 10 millimeters.
+
+00:30:01.560 --> 00:30:07.040 align:middle line:84%
+So it's a bit more noisy
+than the previous one.
+
+00:30:07.040 --> 00:30:08.680 align:middle line:84%
+So, yeah, we'll be
+talking a little bit
+
+00:30:08.680 --> 00:30:11.440 align:middle line:84%
+about coordinate systems
+and transformations
+
+00:30:11.440 --> 00:30:13.270 align:middle line:90%
+between coordinate systems.
+
+00:30:13.270 --> 00:30:16.210 align:middle line:84%
+For example, in the case
+of the robot applications,
+
+00:30:16.210 --> 00:30:20.800 align:middle line:84%
+we want to have a transformation
+between a coordinate system
+
+00:30:20.800 --> 00:30:24.940 align:middle line:90%
+that's native to the camera.
+
+00:30:24.940 --> 00:30:28.780 align:middle line:84%
+When you get the robot, it has
+kinematics programmed into it
+
+00:30:28.780 --> 00:30:33.460 align:middle line:84%
+so that you can tell it in x, y,
+z where to go, and in angle how
+
+00:30:33.460 --> 00:30:35.440 align:middle line:90%
+to orient the gripper.
+
+00:30:35.440 --> 00:30:38.870 align:middle line:84%
+But that's in terms of its
+defined coordinate system,
+
+00:30:38.870 --> 00:30:41.245 align:middle line:84%
+which is probably the
+origin's in the base where
+
+00:30:41.245 --> 00:30:43.060 align:middle line:90%
+it's bolted in the ground.
+
+00:30:43.060 --> 00:30:45.460 align:middle line:84%
+Whereas your camera
+up here, it probably
+
+00:30:45.460 --> 00:30:49.750 align:middle line:84%
+likes a coordinate system
+where its center of projection
+
+00:30:49.750 --> 00:30:51.020 align:middle line:90%
+is the origin.
+
+00:30:51.020 --> 00:30:54.860 align:middle line:84%
+So we'll have to talk about
+those kinds of things.
+
+00:30:54.860 --> 00:30:56.950 align:middle line:90%
+And I won't go into that.
+
+00:30:56.950 --> 00:30:58.930 align:middle line:90%
+We'll talk about this later.
+
+00:30:58.930 --> 00:31:02.680 align:middle line:90%
+So I mentioned analog computing.
+
+00:31:02.680 --> 00:31:07.520 align:middle line:84%
+And now we just automatically--
+everything is digital.
+
+00:31:07.520 --> 00:31:10.330 align:middle line:84%
+But there are some things
+that are kind of tedious.
+
+00:31:10.330 --> 00:31:13.330 align:middle line:84%
+If you have to process
+10 million pixels
+
+00:31:13.330 --> 00:31:16.480 align:middle line:84%
+and do complicated
+things with them,
+
+00:31:16.480 --> 00:31:19.870 align:middle line:84%
+since a digital computing
+isn't getting any faster,
+
+00:31:19.870 --> 00:31:21.620 align:middle line:90%
+that can be a problem.
+
+00:31:21.620 --> 00:31:22.120 align:middle line:90%
+OK.
+
+00:31:22.120 --> 00:31:25.830 align:middle line:90%
+So you can use parallelism.
+
+00:31:25.830 --> 00:31:27.760 align:middle line:84%
+So there's still an
+interest in analog.
+
+00:31:27.760 --> 00:31:31.600 align:middle line:84%
+And so here, this is
+the output of a chip
+
+00:31:31.600 --> 00:31:35.470 align:middle line:84%
+that we built to find
+the focus of expansion.
+
+00:31:35.470 --> 00:31:37.750 align:middle line:84%
+And it's basically
+instantaneous,
+
+00:31:37.750 --> 00:31:40.450 align:middle line:90%
+unlike the digital calculation.
+
+00:31:40.450 --> 00:31:42.580 align:middle line:84%
+And the plot is a
+little hard to see.
+
+00:31:42.580 --> 00:31:49.520 align:middle line:84%
+But let's see, the
+circle, they're determined
+
+00:31:49.520 --> 00:31:51.710 align:middle line:90%
+by two different algorithms.
+
+00:31:51.710 --> 00:31:54.440 align:middle line:84%
+And you can see that
+there's some error.
+
+00:31:54.440 --> 00:31:56.960 align:middle line:90%
+But overall, the cross--
+
+00:31:56.960 --> 00:32:03.080 align:middle line:84%
+the x and the old are sort
+of on top of each other.
+
+00:32:03.080 --> 00:32:08.240 align:middle line:84%
+This was a fun project because
+to have a chip fabricated
+
+00:32:08.240 --> 00:32:09.450 align:middle line:90%
+is expensive.
+
+00:32:09.450 --> 00:32:13.070 align:middle line:84%
+And so you can't afford to
+screw up too many times.
+
+00:32:13.070 --> 00:32:16.010 align:middle line:84%
+And of course, with an
+algorithm this complicated,
+
+00:32:16.010 --> 00:32:18.350 align:middle line:84%
+what's the chance you'll
+get it right the first time?
+
+00:32:18.350 --> 00:32:21.830 align:middle line:84%
+So the student finally
+reached the point
+
+00:32:21.830 --> 00:32:24.920 align:middle line:84%
+where OPA wouldn't
+pay for any more fabs.
+
+00:32:24.920 --> 00:32:27.110 align:middle line:84%
+And the last problem
+was there was
+
+00:32:27.110 --> 00:32:30.290 align:middle line:84%
+a large current to
+the substrate, which
+
+00:32:30.290 --> 00:32:32.180 align:middle line:90%
+caused it to get warm.
+
+00:32:32.180 --> 00:32:35.010 align:middle line:84%
+And of course, once it gets
+hot, it doesn't work anymore.
+
+00:32:35.010 --> 00:32:40.310 align:middle line:84%
+So he'd come in every morning
+with a cooler full of ice
+
+00:32:40.310 --> 00:32:43.730 align:middle line:84%
+cubes and a little
+aquarium pump and cooled
+
+00:32:43.730 --> 00:32:46.340 align:middle line:84%
+his focus of expansion
+chip to make sure
+
+00:32:46.340 --> 00:32:49.790 align:middle line:90%
+that it wouldn't overheat.
+
+00:32:49.790 --> 00:32:55.220 align:middle line:84%
+So we talked a little bit
+about projection and motion.
+
+00:32:55.220 --> 00:32:56.420 align:middle line:90%
+Let's talk about brightness.
+
+00:32:56.420 --> 00:33:01.340 align:middle line:84%
+So as you'll see,
+you can split down
+
+00:33:01.340 --> 00:33:05.300 align:middle line:84%
+the middle what we'll have
+to say about image formation.
+
+00:33:05.300 --> 00:33:06.980 align:middle line:84%
+So the first half
+is the one that's
+
+00:33:06.980 --> 00:33:11.240 align:middle line:90%
+covered in physics projection.
+
+00:33:11.240 --> 00:33:14.480 align:middle line:84%
+It answers the
+question where so what
+
+00:33:14.480 --> 00:33:17.060 align:middle line:84%
+is the relationship between
+points in the environment
+
+00:33:17.060 --> 00:33:18.530 align:middle line:90%
+and points in the image?
+
+00:33:18.530 --> 00:33:21.200 align:middle line:84%
+Well, raised-- you connect
+it with a straight line
+
+00:33:21.200 --> 00:33:22.763 align:middle line:84%
+through the center
+of projection,
+
+00:33:22.763 --> 00:33:23.930 align:middle line:90%
+and you're pretty much done.
+
+00:33:23.930 --> 00:33:25.880 align:middle line:84%
+That's called
+perspective projection.
+
+00:33:25.880 --> 00:33:27.330 align:middle line:90%
+And we'll talk about that.
+
+00:33:27.330 --> 00:33:31.490 align:middle line:84%
+But then the other half of
+the question is, how bright.
+
+00:33:31.490 --> 00:33:35.900 align:middle line:84%
+What is the gray level at
+a point in color terms, RGB
+
+00:33:35.900 --> 00:33:37.310 align:middle line:90%
+values, at a point?
+
+00:33:37.310 --> 00:33:40.310 align:middle line:84%
+And so that's less
+often addressed
+
+00:33:40.310 --> 00:33:42.260 align:middle line:90%
+in some other courses.
+
+00:33:42.260 --> 00:33:44.105 align:middle line:84%
+And we'll spend
+some time on that.
+
+00:33:44.105 --> 00:33:45.980 align:middle line:84%
+And obviously, we'll
+need to do that if we're
+
+00:33:45.980 --> 00:33:49.710 align:middle line:84%
+going to solve that shape from
+shading problem, for example.
+
+00:33:49.710 --> 00:33:51.200 align:middle line:90%
+So what is this?
+
+00:33:51.200 --> 00:33:53.600 align:middle line:84%
+So we've got three
+pictures here taken
+
+00:33:53.600 --> 00:33:57.230 align:middle line:84%
+from pretty much the same
+camera orientation and position
+
+00:33:57.230 --> 00:33:58.910 align:middle line:90%
+of downtown Montreal.
+
+00:33:58.910 --> 00:34:02.720 align:middle line:84%
+And obviously if you go to a
+particular pixel in the three
+
+00:34:02.720 --> 00:34:05.240 align:middle line:84%
+images, they're going to
+have different values.
+
+00:34:05.240 --> 00:34:06.990 align:middle line:84%
+Of course, the
+lighting has changed.
+
+00:34:06.990 --> 00:34:09.110 align:middle line:84%
+So what this
+illustrates right away
+
+00:34:09.110 --> 00:34:12.290 align:middle line:84%
+is that illumination
+plays an important role.
+
+00:34:12.290 --> 00:34:16.310 align:middle line:84%
+And obviously we'd like
+to be insensitive to that.
+
+00:34:16.310 --> 00:34:20.960 align:middle line:84%
+And in fact, if you showed
+anyone one of these three
+
+00:34:20.960 --> 00:34:22.610 align:middle line:84%
+pictures separately,
+they'd say, oh,
+
+00:34:22.610 --> 00:34:25.460 align:middle line:84%
+yeah, OK, that's plus
+Sainte Ville Marie.
+
+00:34:25.460 --> 00:34:28.520 align:middle line:84%
+And they wouldn't even
+think about the fact
+
+00:34:28.520 --> 00:34:30.710 align:middle line:84%
+that the gray levels
+are totally different,
+
+00:34:30.710 --> 00:34:36.210 align:middle line:84%
+because we automatically
+accommodate that difference.
+
+00:34:36.210 --> 00:34:38.719 align:middle line:84%
+So we'll be looking
+at diagrams like this
+
+00:34:38.719 --> 00:34:42.620 align:middle line:84%
+where we have a light
+source shown as the sun,
+
+00:34:42.620 --> 00:34:46.489 align:middle line:84%
+and an image device
+shown as an eye,
+
+00:34:46.489 --> 00:34:50.389 align:middle line:90%
+and a tiny piece of the surface.
+
+00:34:50.389 --> 00:34:53.239 align:middle line:84%
+And the three angles that
+control the reflection.
+
+00:34:53.239 --> 00:34:57.350 align:middle line:84%
+And so what we see
+from that direction
+
+00:34:57.350 --> 00:35:01.430 align:middle line:84%
+is a function of where
+that light comes from,
+
+00:35:01.430 --> 00:35:04.760 align:middle line:84%
+what type of a material it
+is, and how it's oriented.
+
+00:35:04.760 --> 00:35:08.900 align:middle line:84%
+And we'll particularly focus
+on that orientation question.
+
+00:35:08.900 --> 00:35:12.980 align:middle line:84%
+Because if we can figure out
+what the surface orientation is
+
+00:35:12.980 --> 00:35:17.900 align:middle line:84%
+at lots of points, we can try
+and reconstruct the surface.
+
+00:35:17.900 --> 00:35:21.620 align:middle line:84%
+And there's that business
+of counting constraints,
+
+00:35:21.620 --> 00:35:25.490 align:middle line:84%
+again, because what's
+the surface orientation?
+
+00:35:25.490 --> 00:35:27.470 align:middle line:90%
+It's two variables.
+
+00:35:27.470 --> 00:35:29.990 align:middle line:84%
+Because you can tilt it in
+x and you can tilt it y.
+
+00:35:29.990 --> 00:35:32.600 align:middle line:84%
+That's the crude way
+to see why that is.
+
+00:35:32.600 --> 00:35:34.250 align:middle line:90%
+And what are we getting?
+
+00:35:34.250 --> 00:35:36.030 align:middle line:84%
+We're getting one
+brightness measurement.
+
+00:35:36.030 --> 00:35:39.290 align:middle line:84%
+So we kind of it's not
+clear you can do it.
+
+00:35:39.290 --> 00:35:42.930 align:middle line:90%
+It might be under constraint.
+
+00:35:42.930 --> 00:35:45.900 align:middle line:84%
+And the image you
+get of an object
+
+00:35:45.900 --> 00:35:48.180 align:middle line:90%
+depends on its orientation.
+
+00:35:48.180 --> 00:35:49.920 align:middle line:84%
+And the way I've
+shown it here is
+
+00:35:49.920 --> 00:35:52.050 align:middle line:84%
+to show the same
+object basically
+
+00:35:52.050 --> 00:35:53.850 align:middle line:90%
+in many different orientations.
+
+00:35:53.850 --> 00:35:55.830 align:middle line:84%
+And not only does
+it outline change,
+
+00:35:55.830 --> 00:35:59.910 align:middle line:84%
+but you can see the brightness
+within the outline depends
+
+00:35:59.910 --> 00:36:02.450 align:middle line:90%
+a lot on that as well.
+
+00:36:02.450 --> 00:36:06.080 align:middle line:84%
+And things depend a lot on the
+surface reflecting properties.
+
+00:36:06.080 --> 00:36:09.380 align:middle line:84%
+So on the left, we
+have a matte surface--
+
+00:36:09.380 --> 00:36:11.900 align:middle line:84%
+white matte paint
+out of a spray can.
+
+00:36:11.900 --> 00:36:14.610 align:middle line:84%
+And on the right we
+have a metallic surface.
+
+00:36:14.610 --> 00:36:16.670 align:middle line:84%
+And so even though
+it's the same shape,
+
+00:36:16.670 --> 00:36:18.860 align:middle line:84%
+we have a very
+different appearance.
+
+00:36:18.860 --> 00:36:21.530 align:middle line:84%
+And so we'll have to
+take that into account
+
+00:36:21.530 --> 00:36:25.160 align:middle line:84%
+and try and understand
+how do you describe that.
+
+00:36:25.160 --> 00:36:32.090 align:middle line:84%
+What equation or
+what terminology
+
+00:36:32.090 --> 00:36:34.320 align:middle line:90%
+shall we use for that?
+
+00:36:34.320 --> 00:36:37.730 align:middle line:84%
+So we'll jump ahead
+here to one approach
+
+00:36:37.730 --> 00:36:41.240 align:middle line:84%
+to this question,
+which is, suppose
+
+00:36:41.240 --> 00:36:43.400 align:middle line:84%
+we lived in a solar system
+with three suns that
+
+00:36:43.400 --> 00:36:45.830 align:middle line:90%
+have different colors.
+
+00:36:45.830 --> 00:36:47.990 align:middle line:84%
+This is what we
+get there's a cube.
+
+00:36:47.990 --> 00:36:50.240 align:middle line:84%
+And it would make
+things very easy,
+
+00:36:50.240 --> 00:36:53.960 align:middle line:84%
+right, because there's a
+relationship between the color
+
+00:36:53.960 --> 00:36:55.470 align:middle line:90%
+and the orientation.
+
+00:36:55.470 --> 00:36:58.730 align:middle line:84%
+So if I have that particular
+type of blue out there,
+
+00:36:58.730 --> 00:37:00.980 align:middle line:84%
+I know that the
+surface is oriented
+
+00:37:00.980 --> 00:37:02.550 align:middle line:90%
+in that particular way.
+
+00:37:02.550 --> 00:37:05.040 align:middle line:84%
+So that would make
+the problem very easy.
+
+00:37:05.040 --> 00:37:10.680 align:middle line:84%
+And so that leads us to an idea
+of how to solve this problem.
+
+00:37:10.680 --> 00:37:13.655 align:middle line:84%
+So as I mentioned,
+there's this so-called bin
+
+00:37:13.655 --> 00:37:16.790 align:middle line:84%
+of parts problems, which
+we were foolish enough
+
+00:37:16.790 --> 00:37:21.350 align:middle line:84%
+to believe what the
+mechanical engineers wrote
+
+00:37:21.350 --> 00:37:22.680 align:middle line:90%
+in their annual report.
+
+00:37:22.680 --> 00:37:25.280 align:middle line:84%
+So what they said was, here are
+the 10 most important problem
+
+00:37:25.280 --> 00:37:27.170 align:middle line:84%
+to solve in mechanical
+engineering.
+
+00:37:27.170 --> 00:37:29.870 align:middle line:84%
+And this was, I
+forget, number 2--
+
+00:37:29.870 --> 00:37:33.110 align:middle line:84%
+how to pick parts when
+they're not palletized, when
+
+00:37:33.110 --> 00:37:34.730 align:middle line:90%
+they're not perfectly arranged.
+
+00:37:34.730 --> 00:37:38.120 align:middle line:84%
+And so here the
+task is to take one
+
+00:37:38.120 --> 00:37:41.120 align:middle line:84%
+after another of these
+rings off the pile of rings.
+
+00:37:41.120 --> 00:37:44.360 align:middle line:84%
+And of course, if they were
+just lying on the surface,
+
+00:37:44.360 --> 00:37:46.880 align:middle line:84%
+it would be easy,
+because there are only
+
+00:37:46.880 --> 00:37:48.380 align:middle line:90%
+that many stable positions.
+
+00:37:48.380 --> 00:37:50.990 align:middle line:90%
+Well, for this object only two.
+
+00:37:50.990 --> 00:37:53.120 align:middle line:84%
+And so it would be
+pretty straightforward.
+
+00:37:53.120 --> 00:37:55.250 align:middle line:84%
+But since they can lie
+on top of each other,
+
+00:37:55.250 --> 00:37:58.280 align:middle line:84%
+they can take on any
+orientation in space.
+
+00:37:58.280 --> 00:38:00.830 align:middle line:84%
+And also, they
+obscure each other.
+
+00:38:00.830 --> 00:38:04.080 align:middle line:84%
+And also shadows of
+one fall on the other.
+
+00:38:04.080 --> 00:38:06.710 align:middle line:90%
+So it gets more interesting.
+
+00:38:06.710 --> 00:38:08.810 align:middle line:84%
+And you can see that it
+took many experiments
+
+00:38:08.810 --> 00:38:09.680 align:middle line:90%
+to get this right.
+
+00:38:09.680 --> 00:38:12.290 align:middle line:84%
+So these objects got
+a little bit hammered.
+
+00:38:12.290 --> 00:38:17.290 align:middle line:84%
+So you have to be insensitive
+to the noise due to that.
+
+00:38:17.290 --> 00:38:19.790 align:middle line:90%
+And we need a calibration.
+
+00:38:19.790 --> 00:38:22.420 align:middle line:84%
+So we need to know the
+relationship between surface
+
+00:38:22.420 --> 00:38:25.250 align:middle line:84%
+orientation and what
+we get in the image.
+
+00:38:25.250 --> 00:38:27.460 align:middle line:90%
+And so how best to calibrate?
+
+00:38:27.460 --> 00:38:29.800 align:middle line:84%
+Well, you want an
+object of known shape.
+
+00:38:29.800 --> 00:38:33.990 align:middle line:84%
+And nothing better
+than a sphere for that.
+
+00:38:33.990 --> 00:38:35.020 align:middle line:90%
+It's very cheap.
+
+00:38:35.020 --> 00:38:37.070 align:middle line:84%
+You just go to the
+store and buy one.
+
+00:38:37.070 --> 00:38:41.920 align:middle line:84%
+You don't have to manufacture
+a paraboloid or something.
+
+00:38:41.920 --> 00:38:44.170 align:middle line:84%
+And this may be a
+little odd picture,
+
+00:38:44.170 --> 00:38:46.400 align:middle line:84%
+but now this is looking
+up into the ceiling.
+
+00:38:46.400 --> 00:38:48.490 align:middle line:84%
+So in the ceiling,
+there are three sets
+
+00:38:48.490 --> 00:38:49.630 align:middle line:90%
+of fluorescent lights.
+
+00:38:49.630 --> 00:38:52.550 align:middle line:84%
+And in this case, they're
+all three turned on.
+
+00:38:52.550 --> 00:38:55.280 align:middle line:84%
+But in the experiment,
+they're used one at a time.
+
+00:38:55.280 --> 00:38:58.090 align:middle line:84%
+So we have three different
+illuminating conditions.
+
+00:38:58.090 --> 00:39:01.990 align:middle line:84%
+And we get a constraint at
+each pixel out of each one.
+
+00:39:01.990 --> 00:39:05.470 align:middle line:84%
+So ta-da-- we have
+enough constraints.
+
+00:39:05.470 --> 00:39:07.960 align:middle line:84%
+We've got the three
+constraints at every pixel.
+
+00:39:07.960 --> 00:39:10.810 align:middle line:84%
+We need two for
+surface orientation.
+
+00:39:10.810 --> 00:39:12.580 align:middle line:90%
+And we have an extra one.
+
+00:39:12.580 --> 00:39:16.090 align:middle line:84%
+Well, the extra one allows
+us to cope with albedo,
+
+00:39:16.090 --> 00:39:17.930 align:middle line:90%
+changes in reflectance.
+
+00:39:17.930 --> 00:39:21.430 align:middle line:84%
+So we can actually recover
+both the surface orientation
+
+00:39:21.430 --> 00:39:23.800 align:middle line:84%
+and the reflectance
+of the surface,
+
+00:39:23.800 --> 00:39:26.470 align:middle line:90%
+if we do this with three lights.
+
+00:39:26.470 --> 00:39:29.020 align:middle line:84%
+So here's our calibration
+object illuminated
+
+00:39:29.020 --> 00:39:30.520 align:middle line:90%
+by one of those lights.
+
+00:39:30.520 --> 00:39:33.310 align:middle line:84%
+And now we repeat it
+with the other two.
+
+00:39:33.310 --> 00:39:35.650 align:middle line:84%
+And just for human
+consumption, we
+
+00:39:35.650 --> 00:39:38.960 align:middle line:84%
+can combine the results
+into an RGB picture.
+
+00:39:38.960 --> 00:39:41.140 align:middle line:84%
+So this is actually
+three separate pictures.
+
+00:39:41.140 --> 00:39:45.400 align:middle line:84%
+And we've used them as the
+red, green, and blue planes
+
+00:39:45.400 --> 00:39:47.060 align:middle line:90%
+of a color picture.
+
+00:39:47.060 --> 00:39:51.700 align:middle line:84%
+And you can see that different
+surface orientations produce
+
+00:39:51.700 --> 00:39:52.690 align:middle line:90%
+different colors.
+
+00:39:52.690 --> 00:39:55.300 align:middle line:84%
+Meaning, different results
+under the three illuminating
+
+00:39:55.300 --> 00:39:56.380 align:middle line:90%
+conditions.
+
+00:39:56.380 --> 00:39:59.590 align:middle line:84%
+And so conversely, if I
+have the three images,
+
+00:39:59.590 --> 00:40:02.200 align:middle line:84%
+I can go to a pixel, read
+off the three values,
+
+00:40:02.200 --> 00:40:05.590 align:middle line:84%
+and figure out what
+the orientation is.
+
+00:40:05.590 --> 00:40:07.242 align:middle line:90%
+And you might see a few things.
+
+00:40:07.242 --> 00:40:09.700 align:middle line:84%
+One of them is that there are
+certain areas where the color
+
+00:40:09.700 --> 00:40:11.720 align:middle line:90%
+is not changing very rapidly.
+
+00:40:11.720 --> 00:40:12.940 align:middle line:90%
+Well, that's bad, right.
+
+00:40:12.940 --> 00:40:14.380 align:middle line:84%
+Because that means
+that if there's
+
+00:40:14.380 --> 00:40:16.120 align:middle line:84%
+some small error in
+your measurement,
+
+00:40:16.120 --> 00:40:18.560 align:middle line:84%
+you can't be sure
+exactly where you are.
+
+00:40:18.560 --> 00:40:20.410 align:middle line:84%
+And the other area's
+where the color is
+
+00:40:20.410 --> 00:40:21.760 align:middle line:90%
+changing pretty dramatically.
+
+00:40:21.760 --> 00:40:24.160 align:middle line:84%
+And that's great
+because any tiny change
+
+00:40:24.160 --> 00:40:27.132 align:middle line:84%
+in surface orientation
+will have an effect.
+
+00:40:27.132 --> 00:40:28.840 align:middle line:84%
+And so one of the
+things we'll talk about
+
+00:40:28.840 --> 00:40:31.540 align:middle line:84%
+is that kind of noise
+gain, that sensitivity
+
+00:40:31.540 --> 00:40:33.640 align:middle line:90%
+to measurement error.
+
+00:40:33.640 --> 00:40:35.080 align:middle line:90%
+Why worry about it?
+
+00:40:35.080 --> 00:40:37.840 align:middle line:90%
+Well, images are noisy.
+
+00:40:37.840 --> 00:40:40.570 align:middle line:84%
+So first of all,
+one of the images--
+
+00:40:40.570 --> 00:40:42.520 align:middle line:84%
+you're looking at
+the 8-bit images.
+
+00:40:42.520 --> 00:40:44.620 align:middle line:90%
+There's one part in 256.
+
+00:40:44.620 --> 00:40:47.170 align:middle line:84%
+That's really
+crude quantization.
+
+00:40:47.170 --> 00:40:49.780 align:middle line:84%
+And you can't even trust
+the bottom one or two
+
+00:40:49.780 --> 00:40:51.670 align:middle line:90%
+bits of those.
+
+00:40:51.670 --> 00:40:56.980 align:middle line:84%
+If you're lucky and you get
+raw images out of a fancy DSLR,
+
+00:40:56.980 --> 00:41:00.050 align:middle line:90%
+you might have 10 bits or 12.
+
+00:41:00.050 --> 00:41:04.070 align:middle line:84%
+Another way to look at it
+is that a pixel is small.
+
+00:41:04.070 --> 00:41:06.835 align:middle line:84%
+How big is a pixel
+in a typical camera?
+
+00:41:06.835 --> 00:41:11.440 align:middle line:90%
+
+
+00:41:11.440 --> 00:41:12.950 align:middle line:90%
+So we can figure it out.
+
+00:41:12.950 --> 00:41:16.180 align:middle line:84%
+So the chip is a few millimeters
+by a few millimeters.
+
+00:41:16.180 --> 00:41:23.770 align:middle line:84%
+And we got a few thousand by a
+few thousand columns and rows.
+
+00:41:23.770 --> 00:41:25.960 align:middle line:90%
+So it's a few microns.
+
+00:41:25.960 --> 00:41:27.670 align:middle line:90%
+And they're huge trade-offs.
+
+00:41:27.670 --> 00:41:31.030 align:middle line:84%
+Like the one in you in your
+phone has smaller pixels.
+
+00:41:31.030 --> 00:41:35.350 align:middle line:84%
+The one in a DSLR
+has larger pixels.
+
+00:41:35.350 --> 00:41:36.850 align:middle line:90%
+But in any case, they're tiny.
+
+00:41:36.850 --> 00:41:39.730 align:middle line:84%
+Now imagine light
+bouncing around the room.
+
+00:41:39.730 --> 00:41:42.580 align:middle line:84%
+A little bit of that light
+goes through the lens.
+
+00:41:42.580 --> 00:41:46.310 align:middle line:84%
+And a tiny, tiny part of that
+gets onto that one pixel.
+
+00:41:46.310 --> 00:41:49.360 align:middle line:84%
+So the number of photons
+that actually hit a pixel
+
+00:41:49.360 --> 00:41:51.460 align:middle line:90%
+is relatively small.
+
+00:41:51.460 --> 00:41:53.930 align:middle line:90%
+It's like a million or less.
+
+00:41:53.930 --> 00:41:57.130 align:middle line:84%
+And so that means that
+now we have to worry
+
+00:41:57.130 --> 00:41:58.720 align:middle line:90%
+about statistics of counting.
+
+00:41:58.720 --> 00:42:03.850 align:middle line:84%
+As you can imagine, if you
+have 10 photons, is it nine?
+
+00:42:03.850 --> 00:42:04.450 align:middle line:90%
+Is it 10?
+
+00:42:04.450 --> 00:42:05.410 align:middle line:90%
+Is it 11?
+
+00:42:05.410 --> 00:42:06.697 align:middle line:90%
+That's a huge error.
+
+00:42:06.697 --> 00:42:08.530 align:middle line:84%
+So if you're a million,
+it's already better.
+
+00:42:08.530 --> 00:42:09.800 align:middle line:90%
+It's like one in the 1,000.
+
+00:42:09.800 --> 00:42:16.630 align:middle line:84%
+But so the number of photons
+that can go into a single pixel
+
+00:42:16.630 --> 00:42:17.350 align:middle line:90%
+is small.
+
+00:42:17.350 --> 00:42:19.570 align:middle line:84%
+But not only is there a
+little light coming in,
+
+00:42:19.570 --> 00:42:22.420 align:middle line:84%
+but actually the pixel
+itself can't store that much.
+
+00:42:22.420 --> 00:42:24.250 align:middle line:84%
+The photons are
+converted to electrons.
+
+00:42:24.250 --> 00:42:26.590 align:middle line:84%
+Each pixel is like
+a tiny capacitor
+
+00:42:26.590 --> 00:42:29.080 align:middle line:84%
+that can take a certain
+charge before it's full.
+
+00:42:29.080 --> 00:42:31.120 align:middle line:90%
+So anyway, images are noisy.
+
+00:42:31.120 --> 00:42:34.610 align:middle line:84%
+So we have to be
+cognizant of that.
+
+00:42:34.610 --> 00:42:36.700 align:middle line:90%
+So that was the calibration.
+
+00:42:36.700 --> 00:42:38.630 align:middle line:90%
+Now we go to the real object.
+
+00:42:38.630 --> 00:42:40.870 align:middle line:84%
+And again, different
+surface orientations
+
+00:42:40.870 --> 00:42:43.090 align:middle line:90%
+produce different colors.
+
+00:42:43.090 --> 00:42:46.710 align:middle line:84%
+From that, we can construct
+this so-called needle diagram.
+
+00:42:46.710 --> 00:42:49.690 align:middle line:84%
+So imagine that we divide the
+surface up into little patches.
+
+00:42:49.690 --> 00:42:53.410 align:middle line:84%
+And at each point, we
+erect the surface normal.
+
+00:42:53.410 --> 00:42:55.750 align:middle line:90%
+And then these tiny little--
+
+00:42:55.750 --> 00:42:57.080 align:middle line:90%
+may be hard to see--
+
+00:42:57.080 --> 00:42:59.920 align:middle line:84%
+but they're tiny,
+little bluish spikes
+
+00:42:59.920 --> 00:43:02.830 align:middle line:84%
+that are the projections
+of those surface normals.
+
+00:43:02.830 --> 00:43:06.010 align:middle line:84%
+So in some areas, like
+here, they're pretty much
+
+00:43:06.010 --> 00:43:07.310 align:middle line:90%
+pointing straight out at you.
+
+00:43:07.310 --> 00:43:10.210 align:middle line:84%
+So here you're you looking
+perpendicular onto the surface.
+
+00:43:10.210 --> 00:43:13.120 align:middle line:84%
+Whereas over here, the
+surface is curving down
+
+00:43:13.120 --> 00:43:14.860 align:middle line:90%
+and you're looking sideways.
+
+00:43:14.860 --> 00:43:17.080 align:middle line:84%
+So that's a description
+of the surface
+
+00:43:17.080 --> 00:43:21.050 align:middle line:84%
+and we could use that to
+reconstruct the shape.
+
+00:43:21.050 --> 00:43:24.530 align:middle line:84%
+But if we're doing recognition
+and finding out orientation,
+
+00:43:24.530 --> 00:43:27.290 align:middle line:90%
+we might do something else.
+
+00:43:27.290 --> 00:43:29.950 align:middle line:84%
+So here, you see it's actually
+slightly more complicated,
+
+00:43:29.950 --> 00:43:31.510 align:middle line:90%
+because you've got shadows.
+
+00:43:31.510 --> 00:43:34.690 align:middle line:84%
+And it's harder to see, but
+there's also interflection.
+
+00:43:34.690 --> 00:43:37.300 align:middle line:84%
+That is, with these
+white objects,
+
+00:43:37.300 --> 00:43:41.800 align:middle line:84%
+light bounces off each of them
+in a mat way, goes everywhere.
+
+00:43:41.800 --> 00:43:44.420 align:middle line:84%
+And it spills onto
+the other surfaces.
+
+00:43:44.420 --> 00:43:47.740 align:middle line:84%
+So it's not quite as
+simple as I explained.
+
+00:43:47.740 --> 00:43:49.780 align:middle line:84%
+So what do we do with
+our surface normals?
+
+00:43:49.780 --> 00:43:53.740 align:middle line:84%
+Well, we want a compact
+convenient description
+
+00:43:53.740 --> 00:43:54.910 align:middle line:90%
+of shape.
+
+00:43:54.910 --> 00:43:57.580 align:middle line:84%
+And for this purpose,
+one such description
+
+00:43:57.580 --> 00:44:00.520 align:middle line:84%
+is something called an
+extended Gaussian image, which
+
+00:44:00.520 --> 00:44:03.550 align:middle line:84%
+we'll discuss in class where
+you take all of those needles
+
+00:44:03.550 --> 00:44:06.860 align:middle line:84%
+and you throw them
+out onto a sphere.
+
+00:44:06.860 --> 00:44:10.000 align:middle line:84%
+And so for example,
+for this object,
+
+00:44:10.000 --> 00:44:12.580 align:middle line:84%
+we have a flat
+surface at the top.
+
+00:44:12.580 --> 00:44:14.650 align:middle line:84%
+All of those patches
+of that surface
+
+00:44:14.650 --> 00:44:16.070 align:middle line:90%
+have the same orientation.
+
+00:44:16.070 --> 00:44:19.360 align:middle line:84%
+So they're going to contribute
+that big pile of dots
+
+00:44:19.360 --> 00:44:20.380 align:middle line:90%
+at the North Pole.
+
+00:44:20.380 --> 00:44:23.620 align:middle line:90%
+So just cut that short.
+
+00:44:23.620 --> 00:44:25.930 align:middle line:84%
+It's a representation
+in 3D that's
+
+00:44:25.930 --> 00:44:28.330 align:middle line:84%
+very convenient
+if we need to know
+
+00:44:28.330 --> 00:44:30.670 align:middle line:84%
+the orientation of the
+object, because if we
+
+00:44:30.670 --> 00:44:34.100 align:middle line:84%
+rotate this object, that
+representation just rotates.
+
+00:44:34.100 --> 00:44:36.160 align:middle line:84%
+You can think of many
+other representations
+
+00:44:36.160 --> 00:44:39.130 align:middle line:90%
+that don't have that property.
+
+00:44:39.130 --> 00:44:42.400 align:middle line:90%
+OK, so here it is.
+
+00:44:42.400 --> 00:44:45.010 align:middle line:84%
+You could imagine that
+it wasn't easy to get
+
+00:44:45.010 --> 00:44:50.080 align:middle line:84%
+the sponsor of the project
+to pay for these parts here.
+
+00:44:50.080 --> 00:44:52.540 align:middle line:84%
+I think they were
+concerned they were not
+
+00:44:52.540 --> 00:44:54.800 align:middle line:90%
+for experimental purposes.
+
+00:44:54.800 --> 00:44:59.060 align:middle line:84%
+So this is a single camera
+system, so there's no depth.
+
+00:44:59.060 --> 00:45:02.810 align:middle line:84%
+So the way this works is
+that you do all this image
+
+00:45:02.810 --> 00:45:03.310 align:middle line:90%
+processing.
+
+00:45:03.310 --> 00:45:06.310 align:middle line:84%
+You figure out which object to
+pick up and how it's oriented.
+
+00:45:06.310 --> 00:45:09.190 align:middle line:84%
+And then you reach
+down with a hand
+
+00:45:09.190 --> 00:45:13.870 align:middle line:84%
+until a beam is interrupted,
+then you know the depth.
+
+00:45:13.870 --> 00:45:15.640 align:middle line:90%
+So here the beam is interrupted.
+
+00:45:15.640 --> 00:45:17.290 align:middle line:90%
+And now the robot backs up.
+
+00:45:17.290 --> 00:45:20.750 align:middle line:84%
+And here it orients
+the hand for grasping.
+
+00:45:20.750 --> 00:45:26.650 align:middle line:84%
+And then it comes back and
+grasps that object, and so on.
+
+00:45:26.650 --> 00:45:29.670 align:middle line:90%
+
+
+00:45:29.670 --> 00:45:34.640 align:middle line:84%
+And I show this because
+another calibration I left out
+
+00:45:34.640 --> 00:45:37.100 align:middle line:84%
+was what I previously
+mentioned--
+
+00:45:37.100 --> 00:45:39.950 align:middle line:84%
+the relationship
+between the robot
+
+00:45:39.950 --> 00:45:43.320 align:middle line:84%
+coordinate system and the
+vision system coordinate system.
+
+00:45:43.320 --> 00:45:47.660 align:middle line:84%
+And one way of dealing with
+that is to have a robot
+
+00:45:47.660 --> 00:45:51.440 align:middle line:84%
+carry around something that's
+easy to see and accurately
+
+00:45:51.440 --> 00:45:52.550 align:middle line:90%
+locatable.
+
+00:45:52.550 --> 00:45:54.470 align:middle line:84%
+This is something called
+a surveyor's mark,
+
+00:45:54.470 --> 00:45:59.130 align:middle line:84%
+because surveyors have used
+that trick for a very long time.
+
+00:45:59.130 --> 00:46:01.580 align:middle line:90%
+It's easy to process the image.
+
+00:46:01.580 --> 00:46:05.060 align:middle line:84%
+And you can find the location
+of the intersection of these two
+
+00:46:05.060 --> 00:46:08.610 align:middle line:84%
+lines very accurately
+with sub-pixel accuracy.
+
+00:46:08.610 --> 00:46:10.890 align:middle line:84%
+So you move that
+around in the workspace
+
+00:46:10.890 --> 00:46:14.180 align:middle line:84%
+and then fit the
+transformation to it.
+
+00:46:14.180 --> 00:46:16.040 align:middle line:90%
+And then you can use that to--
+
+00:46:16.040 --> 00:46:18.910 align:middle line:90%
+
+
+00:46:18.910 --> 00:46:22.735 align:middle line:90%
+OK, back to more serious stuff.
+
+00:46:22.735 --> 00:46:43.590 align:middle line:90%
+
+
+00:46:43.590 --> 00:46:47.400 align:middle line:84%
+So that should give you a
+taste of the kind of thing
+
+00:46:47.400 --> 00:46:50.220 align:middle line:90%
+that we'll be doing.
+
+00:46:50.220 --> 00:46:55.560 align:middle line:84%
+And what I'm going
+to do now is work
+
+00:46:55.560 --> 00:47:01.020 align:middle line:84%
+towards what you need
+for the homework problem.
+
+00:47:01.020 --> 00:47:05.408 align:middle line:84%
+So first, are there any
+questions about what you saw?
+
+00:47:05.408 --> 00:47:07.200 align:middle line:84%
+I mean, a lot of that's
+going to get filled
+
+00:47:07.200 --> 00:47:11.300 align:middle line:90%
+in as we go through the term.
+
+00:47:11.300 --> 00:47:16.310 align:middle line:84%
+So I mentioned this idea
+of inverse graphics.
+
+00:47:16.310 --> 00:47:25.335 align:middle line:84%
+So if we have a world
+model, we can make an image.
+
+00:47:25.335 --> 00:47:32.840 align:middle line:90%
+
+
+00:47:32.840 --> 00:47:36.890 align:middle line:84%
+People who are into graphics
+will hate me saying that.
+
+00:47:36.890 --> 00:47:38.150 align:middle line:90%
+But that's the easy part.
+
+00:47:38.150 --> 00:47:40.040 align:middle line:90%
+That's the forward problem.
+
+00:47:40.040 --> 00:47:41.300 align:middle line:90%
+It's well-defined.
+
+00:47:41.300 --> 00:47:43.940 align:middle line:84%
+And the interesting part
+is, how do you do it well?
+
+00:47:43.940 --> 00:47:45.340 align:middle line:90%
+How do you do it fast?
+
+00:47:45.340 --> 00:47:48.860 align:middle line:84%
+How do you do it when the
+scene has only changed slightly
+
+00:47:48.860 --> 00:47:51.900 align:middle line:84%
+and you don't want to have to
+recompute everything and so on.
+
+00:47:51.900 --> 00:47:55.970 align:middle line:84%
+But what we're trying to
+do is invert that process.
+
+00:47:55.970 --> 00:48:01.600 align:middle line:90%
+
+
+00:48:01.600 --> 00:48:03.090 align:middle line:90%
+So we take the image.
+
+00:48:03.090 --> 00:48:05.890 align:middle line:84%
+And we're trying to learn
+something about the world.
+
+00:48:05.890 --> 00:48:09.070 align:middle line:84%
+Now we can't actually
+reconstruct the world.
+
+00:48:09.070 --> 00:48:14.730 align:middle line:84%
+We typically don't end up
+with a 3D printer doing that.
+
+00:48:14.730 --> 00:48:18.210 align:middle line:84%
+Usually, this ends as
+a kind of description.
+
+00:48:18.210 --> 00:48:22.380 align:middle line:84%
+It might be a shape or
+identity of some object
+
+00:48:22.380 --> 00:48:27.030 align:middle line:84%
+or its orientation in
+space, whatever is required
+
+00:48:27.030 --> 00:48:28.530 align:middle line:90%
+for the task that we have.
+
+00:48:28.530 --> 00:48:31.350 align:middle line:84%
+It might be some
+industrial assembly task,
+
+00:48:31.350 --> 00:48:35.820 align:middle line:84%
+or it might be reading the
+print on a pharmaceutical bottle
+
+00:48:35.820 --> 00:48:39.030 align:middle line:84%
+to make sure that it's
+readable, and so on.
+
+00:48:39.030 --> 00:48:40.140 align:middle line:90%
+But that's the loop.
+
+00:48:40.140 --> 00:48:46.510 align:middle line:84%
+And that's why we like to talk
+about it as inverse graphics.
+
+00:48:46.510 --> 00:48:52.300 align:middle line:84%
+Now to do that, we need to
+understand the image formation.
+
+00:48:52.300 --> 00:48:56.630 align:middle line:90%
+
+
+00:48:56.630 --> 00:48:59.400 align:middle line:84%
+And that sounds pretty
+straightforward,
+
+00:48:59.400 --> 00:49:10.000 align:middle line:84%
+but it has two
+parts, both of which
+
+00:49:10.000 --> 00:49:20.490 align:middle line:84%
+we'll explore in
+detail as we go along.
+
+00:49:20.490 --> 00:49:24.060 align:middle line:90%
+
+
+00:49:24.060 --> 00:49:28.020 align:middle line:84%
+Then with inverse
+problems, like here
+
+00:49:28.020 --> 00:49:30.960 align:middle line:84%
+we're trying to
+invert that, we often
+
+00:49:30.960 --> 00:49:32.850 align:middle line:90%
+find that they're ill-posed.
+
+00:49:32.850 --> 00:49:39.970 align:middle line:90%
+
+
+00:49:39.970 --> 00:49:43.440 align:middle line:84%
+And as I mentioned,
+that means that they
+
+00:49:43.440 --> 00:49:46.510 align:middle line:84%
+don't have a solution, have an
+infinite number of solutions,
+
+00:49:46.510 --> 00:49:49.940 align:middle line:84%
+or have solutions that depend
+sensitively on the data.
+
+00:49:49.940 --> 00:49:52.150 align:middle line:84%
+And that doesn't
+mean it's hopeless,
+
+00:49:52.150 --> 00:49:54.460 align:middle line:84%
+but it does mean
+that we need methods
+
+00:49:54.460 --> 00:49:55.600 align:middle line:90%
+that can deal with that.
+
+00:49:55.600 --> 00:49:59.155 align:middle line:84%
+And often we'll end up with
+some optimization method.
+
+00:49:59.155 --> 00:50:03.390 align:middle line:90%
+
+
+00:50:03.390 --> 00:50:08.810 align:middle line:84%
+And in this course, the
+optimization method of choice
+
+00:50:08.810 --> 00:50:11.120 align:middle line:90%
+is least squares.
+
+00:50:11.120 --> 00:50:11.930 align:middle line:90%
+Why is that?
+
+00:50:11.930 --> 00:50:16.220 align:middle line:84%
+Well, the fancy
+probability people
+
+00:50:16.220 --> 00:50:18.710 align:middle line:84%
+will tell you that this
+is not a robust method.
+
+00:50:18.710 --> 00:50:21.200 align:middle line:84%
+If you have outliers,
+it won't work very well.
+
+00:50:21.200 --> 00:50:22.460 align:middle line:90%
+And that's great.
+
+00:50:22.460 --> 00:50:25.490 align:middle line:84%
+But in many practical
+cases, least squares
+
+00:50:25.490 --> 00:50:29.390 align:middle line:84%
+is easy to implement and leads
+to a closed form solution.
+
+00:50:29.390 --> 00:50:31.440 align:middle line:84%
+Wherever we can get a
+closed form solution,
+
+00:50:31.440 --> 00:50:33.560 align:middle line:84%
+we're happy, because we
+don't have iteration.
+
+00:50:33.560 --> 00:50:35.030 align:middle line:84%
+We don't have the
+chance of getting
+
+00:50:35.030 --> 00:50:37.520 align:middle line:84%
+stuck in a local
+minimum or something.
+
+00:50:37.520 --> 00:50:40.500 align:middle line:84%
+So we'll be doing a
+lot of least squares.
+
+00:50:40.500 --> 00:50:42.110 align:middle line:90%
+But we have to be aware of--
+
+00:50:42.110 --> 00:50:45.215 align:middle line:84%
+I already mentioned--
+noise gain.
+
+00:50:45.215 --> 00:50:48.170 align:middle line:90%
+
+
+00:50:48.170 --> 00:50:53.930 align:middle line:84%
+So not only do we want to have a
+method for solving the problem,
+
+00:50:53.930 --> 00:50:57.860 align:middle line:84%
+but we'd like to be able
+to say how robust it is.
+
+00:50:57.860 --> 00:51:01.220 align:middle line:84%
+If my image measurements
+are off by 1%,
+
+00:51:01.220 --> 00:51:03.920 align:middle line:84%
+does that mean that the answers
+are completely meaningless?
+
+00:51:03.920 --> 00:51:06.260 align:middle line:84%
+Or does it mean that
+they're just off by 1%.
+
+00:51:06.260 --> 00:51:10.300 align:middle line:90%
+So that kind of thing.
+
+00:51:10.300 --> 00:51:16.120 align:middle line:84%
+Diving right in, we're going
+to address this problem.
+
+00:51:16.120 --> 00:51:18.213 align:middle line:90%
+And it's straightforward.
+
+00:51:18.213 --> 00:51:19.630 align:middle line:84%
+And we'll start
+off with something
+
+00:51:19.630 --> 00:51:21.025 align:middle line:90%
+called the pinhole model.
+
+00:51:21.025 --> 00:51:23.920 align:middle line:90%
+
+
+00:51:23.920 --> 00:51:27.700 align:middle line:84%
+Now we know that real
+cameras use lenses,
+
+00:51:27.700 --> 00:51:30.850 align:middle line:90%
+or in some cases mirrors.
+
+00:51:30.850 --> 00:51:31.810 align:middle line:90%
+Why pinholes?
+
+00:51:31.810 --> 00:51:35.380 align:middle line:84%
+Well, that's because the
+projection in the camera
+
+00:51:35.380 --> 00:51:37.180 align:middle line:90%
+with a lens is the same--
+
+00:51:37.180 --> 00:51:41.560 align:middle line:84%
+it's trying to be exactly
+the same as a pinhole camera.
+
+00:51:41.560 --> 00:51:45.220 align:middle line:84%
+By the way, there's a great
+example of a pinhole camera
+
+00:51:45.220 --> 00:51:46.720 align:middle line:90%
+in Santa Monica.
+
+00:51:46.720 --> 00:51:49.600 align:middle line:90%
+It's a camera obscura.
+
+00:51:49.600 --> 00:51:52.300 align:middle line:84%
+You walk into this
+small building
+
+00:51:52.300 --> 00:51:54.010 align:middle line:90%
+that's completely windowless.
+
+00:51:54.010 --> 00:51:56.050 align:middle line:90%
+It's dark inside.
+
+00:51:56.050 --> 00:51:58.330 align:middle line:84%
+And there's a single
+hole in the wall.
+
+00:51:58.330 --> 00:52:02.680 align:middle line:84%
+And on the other side on the
+other wall painted white,
+
+00:52:02.680 --> 00:52:05.650 align:middle line:84%
+you see an inverted
+image of the world.
+
+00:52:05.650 --> 00:52:07.820 align:middle line:84%
+And you see people
+walking by and so on.
+
+00:52:07.820 --> 00:52:11.830 align:middle line:84%
+So that's a nice example
+of a pinhole camera.
+
+00:52:11.830 --> 00:52:15.670 align:middle line:84%
+So here's a box to
+keep the light out.
+
+00:52:15.670 --> 00:52:17.920 align:middle line:90%
+And then we have a hole in it.
+
+00:52:17.920 --> 00:52:21.650 align:middle line:84%
+And on the opposite
+side of the box,
+
+00:52:21.650 --> 00:52:24.830 align:middle line:84%
+we see projected a
+view of the world.
+
+00:52:24.830 --> 00:52:30.630 align:middle line:84%
+So let's just try and figure
+out what that prediction is.
+
+00:52:30.630 --> 00:52:36.090 align:middle line:84%
+So there's a point in
+the world, uppercase P.
+
+00:52:36.090 --> 00:52:39.390 align:middle line:84%
+And there's a little p
+point in the image plane.
+
+00:52:39.390 --> 00:52:42.960 align:middle line:84%
+So the back of the box is
+going to be our image plane.
+
+00:52:42.960 --> 00:52:46.390 align:middle line:90%
+And our retina is not flat.
+
+00:52:46.390 --> 00:52:49.080 align:middle line:84%
+We're just going to deal
+with flat image sensors
+
+00:52:49.080 --> 00:52:52.330 align:middle line:84%
+because all the semiconductor
+sensors are flat.
+
+00:52:52.330 --> 00:52:56.550 align:middle line:84%
+And if it's not flat,
+we can transform.
+
+00:52:56.550 --> 00:52:59.130 align:middle line:90%
+But we'll just work with that.
+
+00:52:59.130 --> 00:53:00.570 align:middle line:84%
+So what we want
+to know is what's
+
+00:53:00.570 --> 00:53:03.250 align:middle line:84%
+the relationship
+between these two.
+
+00:53:03.250 --> 00:53:05.580 align:middle line:90%
+And so this is a 3D picture.
+
+00:53:05.580 --> 00:53:07.410 align:middle line:84%
+And now let me
+draw a 2D picture.
+
+00:53:07.410 --> 00:53:20.330 align:middle line:90%
+
+
+00:53:20.330 --> 00:53:23.840 align:middle line:84%
+OK, so we're going
+to call this f.
+
+00:53:23.840 --> 00:53:27.590 align:middle line:84%
+And f is alluding
+to focal length.
+
+00:53:27.590 --> 00:53:30.220 align:middle line:84%
+Although in this
+case, there's no lens.
+
+00:53:30.220 --> 00:53:31.220 align:middle line:90%
+There's no focal length.
+
+00:53:31.220 --> 00:53:33.260 align:middle line:84%
+But we'll just call
+that distance f.
+
+00:53:33.260 --> 00:53:36.590 align:middle line:84%
+And we'll call this
+distance little x.
+
+00:53:36.590 --> 00:53:39.380 align:middle line:84%
+And we'll call this
+distance big X,
+
+00:53:39.380 --> 00:53:44.810 align:middle line:84%
+and this distance big
+Z. So in the real world,
+
+00:53:44.810 --> 00:53:48.740 align:middle line:84%
+we have a big X, big Y, big
+Z. And in the image plane,
+
+00:53:48.740 --> 00:53:49.790 align:middle line:90%
+we have little x.
+
+00:53:49.790 --> 00:53:53.210 align:middle line:84%
+And we're going to
+have little y and f.
+
+00:53:53.210 --> 00:53:57.540 align:middle line:84%
+And, well, there's
+similar triangles.
+
+00:53:57.540 --> 00:53:59.270 align:middle line:90%
+So we can immediately write.
+
+00:53:59.270 --> 00:54:04.300 align:middle line:90%
+
+
+00:54:04.300 --> 00:54:10.630 align:middle line:84%
+OK And although this
+isn't completely kosher,
+
+00:54:10.630 --> 00:54:13.510 align:middle line:84%
+I can do the same
+thing in the y plane.
+
+00:54:13.510 --> 00:54:16.600 align:middle line:84%
+So I can draw the same
+diagram, just slice
+
+00:54:16.600 --> 00:54:19.915 align:middle line:84%
+the world in a different way and
+I get the companion equation.
+
+00:54:19.915 --> 00:54:24.500 align:middle line:90%
+
+
+00:54:24.500 --> 00:54:25.490 align:middle line:90%
+And that's it.
+
+00:54:25.490 --> 00:54:27.650 align:middle line:90%
+That's perspective projection.
+
+00:54:27.650 --> 00:54:31.930 align:middle line:90%
+
+
+00:54:31.930 --> 00:54:34.350 align:middle line:90%
+Now why is it so simple?
+
+00:54:34.350 --> 00:54:39.550 align:middle line:84%
+Well, it's because we picked a
+particular coordinate system.
+
+00:54:39.550 --> 00:54:44.310 align:middle line:84%
+So we didn't just have an
+arbitrary coordinate system
+
+00:54:44.310 --> 00:54:45.090 align:middle line:90%
+in the world.
+
+00:54:45.090 --> 00:54:47.730 align:middle line:84%
+We picked a camera-centric
+coordinate system.
+
+00:54:47.730 --> 00:54:50.440 align:middle line:84%
+And that's made the
+equation just about trivial.
+
+00:54:50.440 --> 00:54:51.790 align:middle line:90%
+So what did we do?
+
+00:54:51.790 --> 00:54:56.400 align:middle line:84%
+Well, this point here is called
+the center of projection.
+
+00:54:56.400 --> 00:54:58.095 align:middle line:90%
+And we put that at the origin.
+
+00:54:58.095 --> 00:55:02.400 align:middle line:90%
+
+
+00:55:02.400 --> 00:55:05.890 align:middle line:84%
+We just made that 0, 0, 0
+in the coordinate system.
+
+00:55:05.890 --> 00:55:10.220 align:middle line:90%
+And so this is also COP.
+
+00:55:10.220 --> 00:55:14.660 align:middle line:84%
+And then he has the image
+plane, IP, Image Plane.
+
+00:55:14.660 --> 00:55:16.040 align:middle line:90%
+OK, so we did two things.
+
+00:55:16.040 --> 00:55:18.920 align:middle line:84%
+The one was we put the origin
+at the center of projection.
+
+00:55:18.920 --> 00:55:23.510 align:middle line:84%
+And the other one is we lined up
+the axes with the optical axes.
+
+00:55:23.510 --> 00:55:25.190 align:middle line:90%
+So what's the optical axis?
+
+00:55:25.190 --> 00:55:29.000 align:middle line:84%
+Well, in a lens, a lens
+has a cylindrical symmetry.
+
+00:55:29.000 --> 00:55:31.470 align:middle line:84%
+So it has the
+cylinder has an axis.
+
+00:55:31.470 --> 00:55:32.910 align:middle line:90%
+But there's no lens here.
+
+00:55:32.910 --> 00:55:35.150 align:middle line:84%
+But what we can
+do is we can look
+
+00:55:35.150 --> 00:55:40.040 align:middle line:84%
+at where a perpendicular dropped
+from the center of projection
+
+00:55:40.040 --> 00:55:45.770 align:middle line:84%
+onto the image plane
+strikes the image plane.
+
+00:55:45.770 --> 00:55:48.580 align:middle line:84%
+So we've used that
+as a reference.
+
+00:55:48.580 --> 00:55:51.870 align:middle line:84%
+And so that's going to
+be our optical axis.
+
+00:55:51.870 --> 00:55:54.850 align:middle line:84%
+It's the perpendicular from
+the center of projection
+
+00:55:54.850 --> 00:55:56.800 align:middle line:90%
+onto the image plane.
+
+00:55:56.800 --> 00:55:59.530 align:middle line:84%
+And we line up the
+z-axis with that.
+
+00:55:59.530 --> 00:56:01.610 align:middle line:90%
+That's going to be our z-axis.
+
+00:56:01.610 --> 00:56:03.640 align:middle line:84%
+So it's a very special
+coordinate system,
+
+00:56:03.640 --> 00:56:05.620 align:middle line:84%
+but it makes the
+whole thing very easy.
+
+00:56:05.620 --> 00:56:08.290 align:middle line:84%
+And then if we do have a
+different coordinate system
+
+00:56:08.290 --> 00:56:10.810 align:middle line:84%
+on our robot or
+whatever, we just
+
+00:56:10.810 --> 00:56:12.340 align:middle line:84%
+need to deal with
+the transformation
+
+00:56:12.340 --> 00:56:14.680 align:middle line:84%
+between this special
+camera-centric coordinate
+
+00:56:14.680 --> 00:56:18.470 align:middle line:84%
+system and that
+coordinate system.
+
+00:56:18.470 --> 00:56:22.990 align:middle line:84%
+Now one of the things
+that's very convenient--
+
+00:56:22.990 --> 00:56:26.920 align:middle line:84%
+well, not only are they going
+to make me walk across campus,
+
+00:56:26.920 --> 00:56:29.360 align:middle line:84%
+but I'm going to get upper
+body strength as well.
+
+00:56:29.360 --> 00:56:30.880 align:middle line:90%
+This is great.
+
+00:56:30.880 --> 00:56:35.350 align:middle line:84%
+OK, so what we do is we flip
+the image plane forward.
+
+00:56:35.350 --> 00:56:38.950 align:middle line:84%
+So the image on your
+retina is upside down.
+
+00:56:38.950 --> 00:56:42.100 align:middle line:84%
+And in many cases,
+that's inconvenience.
+
+00:56:42.100 --> 00:56:51.760 align:middle line:84%
+So what we can do is we can just
+pretend that the world actually
+
+00:56:51.760 --> 00:56:52.495 align:middle line:90%
+looks like this.
+
+00:56:52.495 --> 00:56:55.390 align:middle line:90%
+
+
+00:56:55.390 --> 00:56:57.370 align:middle line:84%
+That's pretty much
+the same diagram.
+
+00:56:57.370 --> 00:57:01.100 align:middle line:84%
+We've just flipped 180 degrees
+what was behind the camera
+
+00:57:01.100 --> 00:57:01.900 align:middle line:90%
+and in front.
+
+00:57:01.900 --> 00:57:05.200 align:middle line:84%
+And it makes the equations
+even more obvious.
+
+00:57:05.200 --> 00:57:08.360 align:middle line:84%
+The ratio of this to that is
+the ratio of this to that.
+
+00:57:08.360 --> 00:57:11.400 align:middle line:90%
+
+
+00:57:11.400 --> 00:57:16.740 align:middle line:84%
+Now that sounds straightforward
+and somewhat boring.
+
+00:57:16.740 --> 00:57:18.280 align:middle line:84%
+But it has a number
+of implications.
+
+00:57:18.280 --> 00:57:20.460 align:middle line:84%
+The first one is
+it's non-linear.
+
+00:57:20.460 --> 00:57:23.770 align:middle line:84%
+So we know that
+things are linear,
+
+00:57:23.770 --> 00:57:26.280 align:middle line:84%
+our math becomes
+easier and so on.
+
+00:57:26.280 --> 00:57:28.680 align:middle line:90%
+But here we're dividing by z.
+
+00:57:28.680 --> 00:57:34.380 align:middle line:84%
+So on the one hand, that's
+an inconvenience, because,
+
+00:57:34.380 --> 00:57:37.560 align:middle line:84%
+like you take derivatives
+and stuff or the ratio.
+
+00:57:37.560 --> 00:57:39.270 align:middle line:90%
+That's not so nice.
+
+00:57:39.270 --> 00:57:41.520 align:middle line:84%
+But on the other hand,
+it gives us some hope.
+
+00:57:41.520 --> 00:57:46.200 align:middle line:84%
+Because if the result depends on
+z, we can turn that on its head
+
+00:57:46.200 --> 00:57:48.900 align:middle line:84%
+and say, oh, maybe
+then we can find z.
+
+00:57:48.900 --> 00:57:53.940 align:middle line:84%
+So we can get an
+advantage out of what
+
+00:57:53.940 --> 00:57:56.540 align:middle line:90%
+seems like a disadvantage.
+
+00:57:56.540 --> 00:58:00.590 align:middle line:90%
+And then the next thing is--
+
+00:58:00.590 --> 00:58:03.560 align:middle line:84%
+we won't to do it today,
+but we'll be doing it soon--
+
+00:58:03.560 --> 00:58:05.030 align:middle line:90%
+is to talk about motion.
+
+00:58:05.030 --> 00:58:06.020 align:middle line:90%
+So what happens?
+
+00:58:06.020 --> 00:58:11.255 align:middle line:84%
+Well, we just differentiate that
+equation with respect to time.
+
+00:58:11.255 --> 00:58:12.380 align:middle line:90%
+And what will that give us?
+
+00:58:12.380 --> 00:58:13.755 align:middle line:84%
+Right now, we have
+a relationship
+
+00:58:13.755 --> 00:58:17.040 align:middle line:84%
+between points in 3D
+and points in the image.
+
+00:58:17.040 --> 00:58:18.590 align:middle line:84%
+And when we
+differentiate, we can
+
+00:58:18.590 --> 00:58:21.680 align:middle line:84%
+get a relationship
+between motion in 3D
+
+00:58:21.680 --> 00:58:23.450 align:middle line:90%
+and motion in the image.
+
+00:58:23.450 --> 00:58:25.830 align:middle line:90%
+And why is that interesting?
+
+00:58:25.830 --> 00:58:27.950 align:middle line:84%
+Well, it means that if
+I can measure motion
+
+00:58:27.950 --> 00:58:31.610 align:middle line:84%
+in the image, which I
+can, I can try and guess
+
+00:58:31.610 --> 00:58:34.400 align:middle line:90%
+what the motion is in 3D.
+
+00:58:34.400 --> 00:58:36.810 align:middle line:84%
+Now the relationship
+is not that simple.
+
+00:58:36.810 --> 00:58:40.430 align:middle line:84%
+For example, if the motion
+in 3D is straight towards me,
+
+00:58:40.430 --> 00:58:43.070 align:middle line:84%
+the baseball bat is going
+to hit me in the head,
+
+00:58:43.070 --> 00:58:46.830 align:middle line:84%
+then the motion in the
+image is very, very small.
+
+00:58:46.830 --> 00:58:50.300 align:middle line:84%
+So you'll have to take into
+account that transformation.
+
+00:58:50.300 --> 00:58:54.710 align:middle line:84%
+But I do want to know that the
+relationship between motion
+
+00:58:54.710 --> 00:58:55.970 align:middle line:90%
+in 3D and motion in 2D.
+
+00:58:55.970 --> 00:58:57.890 align:middle line:84%
+And I get it just by
+differentiating that.
+
+00:58:57.890 --> 00:59:00.640 align:middle line:90%
+
+
+00:59:00.640 --> 00:59:04.030 align:middle line:84%
+Then, I want to introduce
+several things that we
+
+00:59:04.030 --> 00:59:05.660 align:middle line:90%
+use a lot in the course.
+
+00:59:05.660 --> 00:59:08.700 align:middle line:90%
+The next one is vectors.
+
+00:59:08.700 --> 00:59:09.770 align:middle line:90%
+So we're in 3D.
+
+00:59:09.770 --> 00:59:11.390 align:middle line:84%
+Why am I talking
+about components?
+
+00:59:11.390 --> 00:59:13.470 align:middle line:90%
+I should be just using vectors.
+
+00:59:13.470 --> 00:59:14.735 align:middle line:90%
+So first of all, notation.
+
+00:59:14.735 --> 00:59:17.530 align:middle line:90%
+
+
+00:59:17.530 --> 00:59:23.360 align:middle line:84%
+In publications, in
+engineering publication, not
+
+00:59:23.360 --> 00:59:25.670 align:middle line:84%
+math publication,
+vectors are usually
+
+00:59:25.670 --> 00:59:27.900 align:middle line:90%
+denoted with bold letters.
+
+00:59:27.900 --> 00:59:30.830 align:middle line:84%
+And so if you look at
+Robot Vision or some paper
+
+00:59:30.830 --> 00:59:33.870 align:middle line:84%
+on the subject, you'll
+see vectors in bold.
+
+00:59:33.870 --> 00:59:35.780 align:middle line:84%
+Now I can't do both
+on the blackboard.
+
+00:59:35.780 --> 00:59:39.170 align:middle line:90%
+And so we use underline.
+
+00:59:39.170 --> 00:59:42.770 align:middle line:84%
+And actually, there was a
+time where you didn't type
+
+00:59:42.770 --> 00:59:44.120 align:middle line:90%
+set your own papers--
+
+00:59:44.120 --> 00:59:45.380 align:middle line:90%
+just a second.
+
+00:59:45.380 --> 00:59:49.380 align:middle line:84%
+But somebody at the publisher
+type set your paper.
+
+00:59:49.380 --> 00:59:51.380 align:middle line:84%
+So how did you tell them
+to type set in bold?
+
+00:59:51.380 --> 00:59:52.970 align:middle line:90%
+You underlined it.
+
+00:59:52.970 --> 00:59:55.400 align:middle line:84%
+I mean, the camera
+actually works the way that
+
+00:59:55.400 --> 00:59:57.630 align:middle line:90%
+works up there in most cases.
+
+00:59:57.630 --> 01:00:01.070 align:middle line:84%
+Some of them will have mirrors
+to fold the optical path.
+
+01:00:01.070 --> 01:00:03.200 align:middle line:84%
+This is like a
+conceptual convenience,
+
+01:00:03.200 --> 01:00:06.710 align:middle line:84%
+just to make it
+easier, not to have to.
+
+01:00:06.710 --> 01:00:08.210 align:middle line:84%
+I mean, maybe some
+people don't have
+
+01:00:08.210 --> 01:00:09.410 align:middle line:90%
+a problem with minus signs.
+
+01:00:09.410 --> 01:00:13.100 align:middle line:84%
+But to me, it's confusing
+having that one upside down.
+
+01:00:13.100 --> 01:00:14.960 align:middle line:90%
+So I prefer to do it this way.
+
+01:00:14.960 --> 01:00:20.120 align:middle line:84%
+But the actual apparatus
+that works that way.
+
+01:00:20.120 --> 01:00:21.980 align:middle line:84%
+So the other bit of
+notation that we need
+
+01:00:21.980 --> 01:00:27.680 align:middle line:84%
+is a hat for unit vector,
+because we'll be dealing
+
+01:00:27.680 --> 01:00:29.070 align:middle line:90%
+with unit vectors quite a bit.
+
+01:00:29.070 --> 01:00:31.850 align:middle line:84%
+For example, you saw that
+we talked about the surface
+
+01:00:31.850 --> 01:00:35.330 align:middle line:84%
+orientation on that donut
+in terms of unit vectors.
+
+01:00:35.330 --> 01:00:36.870 align:middle line:90%
+It's a direction.
+
+01:00:36.870 --> 01:00:39.650 align:middle line:84%
+So we use a hat on
+top of a vector.
+
+01:00:39.650 --> 01:00:46.100 align:middle line:84%
+And so let's turn that
+into vector notation.
+
+01:00:46.100 --> 01:00:49.615 align:middle line:90%
+Well, I love this.
+
+01:00:49.615 --> 01:00:57.430 align:middle line:90%
+
+
+01:00:57.430 --> 01:01:01.360 align:middle line:84%
+So I claim that this is
+basically the same as that
+
+01:01:01.360 --> 01:01:03.130 align:middle line:90%
+up there, right.
+
+01:01:03.130 --> 01:01:05.260 align:middle line:84%
+Because if you go
+component by component,
+
+01:01:05.260 --> 01:01:11.470 align:middle line:84%
+the first component is little
+x over f is big X over big Z.
+
+01:01:11.470 --> 01:01:16.180 align:middle line:84%
+The second component is letter
+y over f is big Y over big Z.
+
+01:01:16.180 --> 01:01:19.585 align:middle line:84%
+And the third component
+is f over f is z over z.
+
+01:01:19.585 --> 01:01:22.180 align:middle line:84%
+So that doesn't
+do anything to us.
+
+01:01:22.180 --> 01:01:24.820 align:middle line:90%
+So that's the equivalent.
+
+01:01:24.820 --> 01:01:30.490 align:middle line:84%
+And now I can just
+define a vector r.
+
+01:01:30.490 --> 01:01:32.350 align:middle line:90%
+So this is little r.
+
+01:01:32.350 --> 01:01:43.040 align:middle line:90%
+
+
+01:01:43.040 --> 01:01:45.080 align:middle line:84%
+Now I've got a mixed
+notation, right,
+
+01:01:45.080 --> 01:01:47.810 align:middle line:84%
+because I've got
+a big Z in here.
+
+01:01:47.810 --> 01:01:51.710 align:middle line:84%
+Well, that's the third
+component of big R vector.
+
+01:01:51.710 --> 01:01:57.887 align:middle line:84%
+So I just dot product
+with unit vector z.
+
+01:01:57.887 --> 01:02:02.270 align:middle line:90%
+
+
+01:02:02.270 --> 01:02:04.040 align:middle line:84%
+So let me write
+that out in full.
+
+01:02:04.040 --> 01:02:06.690 align:middle line:84%
+So that's x, y,
+z, transpose dot.
+
+01:02:06.690 --> 01:02:11.090 align:middle line:90%
+
+
+01:02:11.090 --> 01:02:13.660 align:middle line:84%
+So the unit vector
+in the z direction
+
+01:02:13.660 --> 01:02:17.530 align:middle line:84%
+along the optical
+axis is just 0, 0, 1.
+
+01:02:17.530 --> 01:02:26.830 align:middle line:84%
+And so I finally have the
+equivalent of the equations
+
+01:02:26.830 --> 01:02:29.080 align:middle line:90%
+up there in component form.
+
+01:02:29.080 --> 01:02:32.660 align:middle line:90%
+I have it here in vector form.
+
+01:02:32.660 --> 01:02:35.830 align:middle line:84%
+So that's perspective
+projection in vector form.
+
+01:02:35.830 --> 01:02:38.770 align:middle line:84%
+Now usually at this
+point, you say, look,
+
+01:02:38.770 --> 01:02:42.100 align:middle line:84%
+how easy it got by
+using vector notation.
+
+01:02:42.100 --> 01:02:44.860 align:middle line:84%
+Well, it isn't really
+any easier looking.
+
+01:02:44.860 --> 01:02:48.220 align:middle line:84%
+This is one of those rare
+cases where it didn't buy you
+
+01:02:48.220 --> 01:02:50.770 align:middle line:84%
+a whole lot in terms of
+number of symbols you
+
+01:02:50.770 --> 01:02:52.330 align:middle line:90%
+have to write down, and so on.
+
+01:02:52.330 --> 01:02:55.930 align:middle line:84%
+Nevertheless, the
+compactness of that notation
+
+01:02:55.930 --> 01:02:58.180 align:middle line:84%
+comes out when we
+start manipulating it.
+
+01:02:58.180 --> 01:03:01.510 align:middle line:84%
+If you have to carry around all
+these individual components all
+
+01:03:01.510 --> 01:03:03.670 align:middle line:84%
+the time, that can
+get pretty tedious.
+
+01:03:03.670 --> 01:03:08.410 align:middle line:84%
+Whereas if you use the
+vector, it's more interesting.
+
+01:03:08.410 --> 01:03:10.445 align:middle line:84%
+And as I've mentioned,
+one of the things
+
+01:03:10.445 --> 01:03:12.820 align:middle line:84%
+we're going to do soon is
+differentiate that with respect
+
+01:03:12.820 --> 01:03:13.690 align:middle line:90%
+to time.
+
+01:03:13.690 --> 01:03:16.180 align:middle line:84%
+And then on the left,
+we'll have image motion.
+
+01:03:16.180 --> 01:03:18.670 align:middle line:84%
+And on the right, we'll
+have real world motion.
+
+01:03:18.670 --> 01:03:21.460 align:middle line:84%
+And the equation we get
+will give the relationship
+
+01:03:21.460 --> 01:03:22.330 align:middle line:90%
+between the two.
+
+01:03:22.330 --> 01:03:28.990 align:middle line:90%
+
+
+01:03:28.990 --> 01:03:34.570 align:middle line:84%
+So this may sound a little
+bit haphazard and chopped up,
+
+01:03:34.570 --> 01:03:35.800 align:middle line:90%
+the way we're doing today.
+
+01:03:35.800 --> 01:03:40.900 align:middle line:84%
+And that's only because I want
+to cover stuff in chapter 1
+
+01:03:40.900 --> 01:03:46.910 align:middle line:84%
+and 2 and the material you
+need for the homework problem.
+
+01:03:46.910 --> 01:03:49.750 align:middle line:84%
+So rather than pursue
+perspective projection,
+
+01:03:49.750 --> 01:03:53.320 align:middle line:84%
+well we're going to jump
+to brightness in a second.
+
+01:03:53.320 --> 01:03:55.870 align:middle line:84%
+But first, let me say
+something else, which
+
+01:03:55.870 --> 01:04:01.420 align:middle line:84%
+is that I'm thinking of these
+vectors as column vectors.
+
+01:04:01.420 --> 01:04:04.510 align:middle line:90%
+
+
+01:04:04.510 --> 01:04:08.110 align:middle line:84%
+And that's arbitrary
+because we can establish
+
+01:04:08.110 --> 01:04:10.780 align:middle line:84%
+a relationship between
+skinny matrices
+
+01:04:10.780 --> 01:04:12.520 align:middle line:90%
+and vectors, either way.
+
+01:04:12.520 --> 01:04:15.760 align:middle line:84%
+I can think of x, y, and
+z stacked up vertically
+
+01:04:15.760 --> 01:04:18.850 align:middle line:84%
+above each other
+as a 3-by-1 matrix.
+
+01:04:18.850 --> 01:04:21.040 align:middle line:84%
+Or I can write them
+horizontally, x, y, z,
+
+01:04:21.040 --> 01:04:23.350 align:middle line:90%
+and it's a 1-by-3 matrix.
+
+01:04:23.350 --> 01:04:26.440 align:middle line:84%
+And just for
+consistency, I'm always
+
+01:04:26.440 --> 01:04:29.000 align:middle line:84%
+going to think of them
+as column vectors.
+
+01:04:29.000 --> 01:04:32.720 align:middle line:84%
+And that's why sometimes
+I need a transpose.
+
+01:04:32.720 --> 01:04:35.020 align:middle line:84%
+And that's what the
+symbol T is for.
+
+01:04:35.020 --> 01:04:38.480 align:middle line:84%
+So I didn't say it here, but
+we can now go back to this.
+
+01:04:38.480 --> 01:04:40.810 align:middle line:84%
+So if I write it this
+way, it's a row vector.
+
+01:04:40.810 --> 01:04:43.700 align:middle line:84%
+But actually all my vectors are
+supposed to be column vectors.
+
+01:04:43.700 --> 01:04:46.600 align:middle line:90%
+So it's stuck in the transpose.
+
+01:04:46.600 --> 01:04:48.250 align:middle line:90%
+So another bit of notation.
+
+01:04:48.250 --> 01:04:51.190 align:middle line:84%
+So all pretty
+straightforward, though.
+
+01:04:51.190 --> 01:04:53.560 align:middle line:90%
+OK, let's talk about brightness.
+
+01:04:53.560 --> 01:04:59.160 align:middle line:90%
+
+
+01:04:59.160 --> 01:05:02.920 align:middle line:84%
+So brightness depends on a
+bunch of different things.
+
+01:05:02.920 --> 01:05:10.890 align:middle line:84%
+It depends on illumination,
+and in a linear way.
+
+01:05:10.890 --> 01:05:15.190 align:middle line:84%
+In that you throw more
+illumination on an object,
+
+01:05:15.190 --> 01:05:17.460 align:middle line:90%
+it's going to be brighter.
+
+01:05:17.460 --> 01:05:22.810 align:middle line:84%
+And there are few laws that
+are really, really linear.
+
+01:05:22.810 --> 01:05:26.280 align:middle line:84%
+This is linear over many,
+many, many orders of magnitude.
+
+01:05:26.280 --> 01:05:28.440 align:middle line:84%
+I mean, when does it
+stop being linear?
+
+01:05:28.440 --> 01:05:30.960 align:middle line:84%
+Well, when you put so
+much energy on the surface
+
+01:05:30.960 --> 01:05:32.670 align:middle line:90%
+that you're melting it.
+
+01:05:32.670 --> 01:05:36.368 align:middle line:84%
+You have to actually have
+enough energy to fry it.
+
+01:05:36.368 --> 01:05:38.160 align:middle line:84%
+And it's a little bit
+like Ohm's law, which
+
+01:05:38.160 --> 01:05:40.410 align:middle line:84%
+is also one of those
+remarkable things
+
+01:05:40.410 --> 01:05:44.040 align:middle line:84%
+that for some materials is
+linear over many, many orders
+
+01:05:44.040 --> 01:05:44.670 align:middle line:90%
+of magnitude.
+
+01:05:44.670 --> 01:05:47.460 align:middle line:84%
+Anyway, but this depends
+on the illumination.
+
+01:05:47.460 --> 01:05:51.360 align:middle line:84%
+And then it depends on how
+the surface reflects light.
+
+01:05:51.360 --> 01:05:54.810 align:middle line:90%
+
+
+01:05:54.810 --> 01:05:58.800 align:middle line:84%
+And so we'll have
+to talk about that.
+
+01:05:58.800 --> 01:06:01.980 align:middle line:84%
+Now, obviously, there's a
+difference in terms of amount.
+
+01:06:01.980 --> 01:06:07.080 align:middle line:84%
+So my laptop reflects
+relatively little light.
+
+01:06:07.080 --> 01:06:10.380 align:middle line:84%
+Whereas, my shirt
+reflects more light.
+
+01:06:10.380 --> 01:06:12.950 align:middle line:90%
+
+
+01:06:12.950 --> 01:06:17.490 align:middle line:84%
+Anyone want to guess what
+the percentage of incident
+
+01:06:17.490 --> 01:06:20.690 align:middle line:84%
+solar radiation that
+the moon reflects?
+
+01:06:20.690 --> 01:06:24.110 align:middle line:90%
+
+
+01:06:24.110 --> 01:06:28.250 align:middle line:84%
+It's a trick / Do
+you happen to know?
+
+01:06:28.250 --> 01:06:30.770 align:middle line:84%
+It sort of looks
+white in the sky.
+
+01:06:30.770 --> 01:06:34.400 align:middle line:84%
+So it's got to be
+90% or something?
+
+01:06:34.400 --> 01:06:35.930 align:middle line:90%
+It's 11%.
+
+01:06:35.930 --> 01:06:38.060 align:middle line:90%
+It's as black as coal.
+
+01:06:38.060 --> 01:06:39.740 align:middle line:90%
+And so why don't you know that?
+
+01:06:39.740 --> 01:06:41.660 align:middle line:84%
+Well, because you
+have no comparison.
+
+01:06:41.660 --> 01:06:44.102 align:middle line:84%
+Now if I went up there
+with a sheet of white paper
+
+01:06:44.102 --> 01:06:45.560 align:middle line:84%
+and held it next
+to the moon, you'd
+
+01:06:45.560 --> 01:06:47.690 align:middle line:84%
+say oh, yeah, God,
+it's really dark.
+
+01:06:47.690 --> 01:06:49.970 align:middle line:84%
+But no one does that,
+it just hangs up there
+
+01:06:49.970 --> 01:06:51.290 align:middle line:90%
+and you have no reference.
+
+01:06:51.290 --> 01:06:54.350 align:middle line:84%
+So this business about
+brightness is tricky.
+
+01:06:54.350 --> 01:06:57.320 align:middle line:84%
+You got to be
+careful about that.
+
+01:06:57.320 --> 01:07:00.320 align:middle line:84%
+And by the way, why
+is it as dark as coal?
+
+01:07:00.320 --> 01:07:06.500 align:middle line:84%
+It's because of solar wind
+impinging on the surface.
+
+01:07:06.500 --> 01:07:09.350 align:middle line:84%
+And you also probably
+know that where they were,
+
+01:07:09.350 --> 01:07:11.060 align:middle line:84%
+quote, "recent"
+craters like only
+
+01:07:11.060 --> 01:07:13.100 align:middle line:90%
+in the last few million years.
+
+01:07:13.100 --> 01:07:14.900 align:middle line:90%
+They have bright streaks.
+
+01:07:14.900 --> 01:07:17.900 align:middle line:84%
+That's because where the
+underlying material is exposed
+
+01:07:17.900 --> 01:07:21.530 align:middle line:84%
+and the sun hasn't yet
+done its work on them.
+
+01:07:21.530 --> 01:07:24.320 align:middle line:84%
+Anyway, so brightness
+depends on reflectance.
+
+01:07:24.320 --> 01:07:26.210 align:middle line:90%
+How about distance?
+
+01:07:26.210 --> 01:07:31.190 align:middle line:84%
+If I have a light
+bulb, it's less intense
+
+01:07:31.190 --> 01:07:32.600 align:middle line:90%
+when I go further away.
+
+01:07:32.600 --> 01:07:36.040 align:middle line:84%
+So there's an
+inverse square law.
+
+01:07:36.040 --> 01:07:41.330 align:middle line:84%
+So does that apply
+to image formation.
+
+01:07:41.330 --> 01:07:46.020 align:middle line:84%
+In the more normal sense, if
+I walk away from that wall,
+
+01:07:46.020 --> 01:07:49.110 align:middle line:84%
+if I stand on this
+side of the room,
+
+01:07:49.110 --> 01:07:53.970 align:middle line:84%
+that wall is only a
+quarter as bright as when
+
+01:07:53.970 --> 01:07:58.110 align:middle line:90%
+I stand over here, right.
+
+01:07:58.110 --> 01:08:01.140 align:middle line:90%
+Do you believe that?
+
+01:08:01.140 --> 01:08:04.170 align:middle line:84%
+I can sell you a bridge
+in Brooklyn, then.
+
+01:08:04.170 --> 01:08:05.880 align:middle line:84%
+No, of course, it's
+the same politeness.
+
+01:08:05.880 --> 01:08:07.410 align:middle line:90%
+And you know that.
+
+01:08:07.410 --> 01:08:08.400 align:middle line:90%
+So what's going on?
+
+01:08:08.400 --> 01:08:11.790 align:middle line:84%
+Why is it not follow
+the inverse square law?
+
+01:08:11.790 --> 01:08:15.390 align:middle line:84%
+Well, the reason is
+that at the same time
+
+01:08:15.390 --> 01:08:18.029 align:middle line:84%
+as I'm getting
+closer to, the area
+
+01:08:18.029 --> 01:08:20.939 align:middle line:84%
+that's imaged on
+one of my receptors
+
+01:08:20.939 --> 01:08:22.963 align:middle line:90%
+is larger on the wall.
+
+01:08:22.963 --> 01:08:25.630 align:middle line:84%
+Or if you want to think of it in
+terms of the little light bulb,
+
+01:08:25.630 --> 01:08:28.620 align:middle line:84%
+so the LED, imagine
+that the wall
+
+01:08:28.620 --> 01:08:31.310 align:middle line:90%
+is covered with lots of LEDs.
+
+01:08:31.310 --> 01:08:33.130 align:middle line:84%
+And each of them
+does, in fact, follow
+
+01:08:33.130 --> 01:08:35.420 align:middle line:90%
+the 1 over r squared law.
+
+01:08:35.420 --> 01:08:38.120 align:middle line:84%
+But if you think
+about how many LEDs
+
+01:08:38.120 --> 01:08:41.330 align:middle line:84%
+are imaged on one
+of my pixels, that
+
+01:08:41.330 --> 01:08:43.529 align:middle line:84%
+goes as a square
+of the distance.
+
+01:08:43.529 --> 01:08:45.319 align:middle line:90%
+So the two exactly cancel out.
+
+01:08:45.319 --> 01:08:51.950 align:middle line:84%
+And so in fact, we
+can ask that one out.
+
+01:08:51.950 --> 01:08:55.029 align:middle line:90%
+
+
+01:08:55.029 --> 01:09:02.220 align:middle line:84%
+And so what else
+does it depend on?
+
+01:09:02.220 --> 01:09:04.310 align:middle line:84%
+Well, it doesn't depend
+on the distance itself,
+
+01:09:04.310 --> 01:09:06.050 align:middle line:84%
+but it depends on
+the rate of change
+
+01:09:06.050 --> 01:09:08.450 align:middle line:90%
+of distance or orientation.
+
+01:09:08.450 --> 01:09:11.090 align:middle line:90%
+
+
+01:09:11.090 --> 01:09:13.550 align:middle line:84%
+And not in a
+terribly simple way,
+
+01:09:13.550 --> 01:09:16.140 align:middle line:84%
+but we can start with
+a simple example.
+
+01:09:16.140 --> 01:09:20.630 align:middle line:84%
+So here's a surface element,
+some little patch of a surface.
+
+01:09:20.630 --> 01:09:23.609 align:middle line:90%
+And here's a light source.
+
+01:09:23.609 --> 01:09:34.180 align:middle line:84%
+And what we find is that
+it is foreshortening.
+
+01:09:34.180 --> 01:09:41.000 align:middle line:84%
+That is the power
+that hits the surface.
+
+01:09:41.000 --> 01:09:42.859 align:middle line:90%
+Per unit area is less.
+
+01:09:42.859 --> 01:09:47.800 align:middle line:84%
+So I can measure the power
+in this plane, so many watts
+
+01:09:47.800 --> 01:09:51.850 align:middle line:84%
+per square meter, which
+in the case of the sun
+
+01:09:51.850 --> 01:09:54.700 align:middle line:84%
+is about a kilowatt
+per square meter.
+
+01:09:54.700 --> 01:09:57.580 align:middle line:84%
+But obviously that same
+energy is spread out
+
+01:09:57.580 --> 01:09:59.410 align:middle line:90%
+over a larger area.
+
+01:09:59.410 --> 01:10:03.350 align:middle line:84%
+This length is bigger
+than that length.
+
+01:10:03.350 --> 01:10:07.855 align:middle line:84%
+And so the illumination
+of this surface is less.
+
+01:10:07.855 --> 01:10:11.720 align:middle line:90%
+
+
+01:10:11.720 --> 01:10:14.060 align:middle line:90%
+And how much?
+
+01:10:14.060 --> 01:10:17.390 align:middle line:84%
+Well, we can express it in
+terms of this angle, which is
+
+01:10:17.390 --> 01:10:20.120 align:middle line:90%
+the incident angle, theta of i.
+
+01:10:20.120 --> 01:10:26.720 align:middle line:84%
+And that is the same angle
+as that angle, I think.
+
+01:10:26.720 --> 01:10:31.870 align:middle line:84%
+And there's a
+co-signed relationship
+
+01:10:31.870 --> 01:10:36.445 align:middle line:84%
+between this red
+length and this length.
+
+01:10:36.445 --> 01:10:39.510 align:middle line:90%
+
+
+01:10:39.510 --> 01:10:44.170 align:middle line:84%
+So we find out
+that, in this case,
+
+01:10:44.170 --> 01:10:45.840 align:middle line:84%
+the illumination on
+the surface varies
+
+01:10:45.840 --> 01:10:47.380 align:middle line:90%
+as the cosine of the angle.
+
+01:10:47.380 --> 01:10:51.000 align:middle line:84%
+And this is something that
+we'll see again and again.
+
+01:10:51.000 --> 01:10:54.810 align:middle line:84%
+Now it doesn't necessarily mean
+that its brightness, the amount
+
+01:10:54.810 --> 01:10:57.810 align:middle line:84%
+of light it reflects, goes
+as the cosine of the incident
+
+01:10:57.810 --> 01:10:58.440 align:middle line:90%
+angle.
+
+01:10:58.440 --> 01:11:00.430 align:middle line:90%
+That is the simplest case.
+
+01:11:00.430 --> 01:11:03.630 align:middle line:84%
+And so here's an
+example where we
+
+01:11:03.630 --> 01:11:06.960 align:middle line:84%
+could use an image brightness
+measurement to learn something
+
+01:11:06.960 --> 01:11:11.525 align:middle line:84%
+about the surface,
+because we can
+
+01:11:11.525 --> 01:11:13.150 align:middle line:84%
+look at different
+parts of the surface.
+
+01:11:13.150 --> 01:11:14.817 align:middle line:84%
+And they'll have
+different brightnesses,
+
+01:11:14.817 --> 01:11:16.420 align:middle line:90%
+depending on this angle.
+
+01:11:16.420 --> 01:11:18.730 align:middle line:84%
+Now, does it tell
+us the orientation
+
+01:11:18.730 --> 01:11:22.870 align:middle line:84%
+of every little
+facet of the object?
+
+01:11:22.870 --> 01:11:24.880 align:middle line:84%
+Some people are
+shaking their heads.
+
+01:11:24.880 --> 01:11:30.520 align:middle line:84%
+No, right, because, again, it's
+one measurement two unknowns.
+
+01:11:30.520 --> 01:11:32.540 align:middle line:90%
+Why are there two unknowns?
+
+01:11:32.540 --> 01:11:38.120 align:middle line:84%
+Well, one way to
+see it is to think
+
+01:11:38.120 --> 01:11:40.910 align:middle line:84%
+of a surface normal,
+a vector that's
+
+01:11:40.910 --> 01:11:43.050 align:middle line:90%
+perpendicular to the surface.
+
+01:11:43.050 --> 01:11:45.740 align:middle line:84%
+And the way I can talk about
+the orientation of the surface
+
+01:11:45.740 --> 01:11:49.070 align:middle line:84%
+is just to tell you what
+that unit normal is.
+
+01:11:49.070 --> 01:11:51.230 align:middle line:84%
+So how many degrees
+of freedom are there?
+
+01:11:51.230 --> 01:11:52.490 align:middle line:90%
+How many numbers?
+
+01:11:52.490 --> 01:11:55.460 align:middle line:84%
+Well, I need three numbers
+to define a vector.
+
+01:11:55.460 --> 01:12:02.030 align:middle line:84%
+So it sounds like three,
+except I have a constraint--
+
+01:12:02.030 --> 01:12:03.200 align:middle line:90%
+three components.
+
+01:12:03.200 --> 01:12:05.710 align:middle line:90%
+
+
+01:12:05.710 --> 01:12:08.590 align:middle line:84%
+This isn't just any old
+vector-- this is a unit vector.
+
+01:12:08.590 --> 01:12:11.350 align:middle line:84%
+So x squared plus y squared
+plus z squared equals to 1.
+
+01:12:11.350 --> 01:12:12.820 align:middle line:90%
+So I have one constraint.
+
+01:12:12.820 --> 01:12:20.070 align:middle line:90%
+
+
+01:12:20.070 --> 01:12:24.570 align:middle line:84%
+So actually surface orientation
+has two degrees of freedom.
+
+01:12:24.570 --> 01:12:26.650 align:middle line:84%
+And since this is such
+an important point,
+
+01:12:26.650 --> 01:12:28.030 align:middle line:90%
+let's look at it another way.
+
+01:12:28.030 --> 01:12:32.190 align:middle line:84%
+So another way of specifying
+surface orientation
+
+01:12:32.190 --> 01:12:36.300 align:middle line:84%
+is to take this unit
+normal and put its tail
+
+01:12:36.300 --> 01:12:39.240 align:middle line:84%
+at the center of a
+unit sphere and see
+
+01:12:39.240 --> 01:12:41.760 align:middle line:90%
+where it hits the sphere.
+
+01:12:41.760 --> 01:12:45.240 align:middle line:84%
+And so every surface
+orientation then
+
+01:12:45.240 --> 01:12:48.260 align:middle line:84%
+corresponds to a
+point on the sphere.
+
+01:12:48.260 --> 01:12:52.730 align:middle line:84%
+And I can talk about points on
+the sphere using various ways,
+
+01:12:52.730 --> 01:12:55.730 align:middle line:84%
+but one is latitude
+and longitude.
+
+01:12:55.730 --> 01:12:58.620 align:middle line:90%
+
+
+01:12:58.620 --> 01:13:01.390 align:middle line:90%
+And that's two variables.
+
+01:13:01.390 --> 01:13:05.700 align:middle line:84%
+So that tells us, again, in
+another way that a unit normal
+
+01:13:05.700 --> 01:13:07.180 align:middle line:90%
+has two degrees of freedom.
+
+01:13:07.180 --> 01:13:10.270 align:middle line:84%
+And if I want to pin it down,
+I better have two constraints.
+
+01:13:10.270 --> 01:13:13.730 align:middle line:84%
+So that's the way
+that was going.
+
+01:13:13.730 --> 01:13:15.410 align:middle line:90%
+And that makes it interesting.
+
+01:13:15.410 --> 01:13:18.680 align:middle line:84%
+I mean, if we could just say,
+OK, I'll measure the brightness
+
+01:13:18.680 --> 01:13:22.610 align:middle line:84%
+and it's 0.6 and the
+orientation is such and such,
+
+01:13:22.610 --> 01:13:23.660 align:middle line:90%
+the course would be over.
+
+01:13:23.660 --> 01:13:24.770 align:middle line:90%
+It'd be pretty boring.
+
+01:13:24.770 --> 01:13:26.510 align:middle line:90%
+But it isn't.
+
+01:13:26.510 --> 01:13:27.990 align:middle line:90%
+It's not easy.
+
+01:13:27.990 --> 01:13:29.330 align:middle line:90%
+We need more constraint.
+
+01:13:29.330 --> 01:13:32.820 align:middle line:84%
+And we'll see different ways
+of solving this problem.
+
+01:13:32.820 --> 01:13:36.830 align:middle line:84%
+One of them you saw in the
+slides was a brute force
+
+01:13:36.830 --> 01:13:39.410 align:middle line:84%
+one saying, well, we just
+get more constrained.
+
+01:13:39.410 --> 01:13:41.600 align:middle line:84%
+We illuminated with a
+different light source.
+
+01:13:41.600 --> 01:13:44.450 align:middle line:84%
+We get a different constraint
+because the other light source
+
+01:13:44.450 --> 01:13:46.260 align:middle line:90%
+would have a different angle.
+
+01:13:46.260 --> 01:13:49.500 align:middle line:84%
+And then I can solve
+at every point.
+
+01:13:49.500 --> 01:13:53.598 align:middle line:84%
+So from an industrial
+implementation point of view,
+
+01:13:53.598 --> 01:13:54.140 align:middle line:90%
+that's great.
+
+01:13:54.140 --> 01:13:54.807 align:middle line:90%
+You can do that.
+
+01:13:54.807 --> 01:13:59.180 align:middle line:84%
+You can either use multiple
+light sources, put on
+
+01:13:59.180 --> 01:14:01.730 align:middle line:84%
+at different times, or you
+can use colored light sources,
+
+01:14:01.730 --> 01:14:02.810 align:middle line:90%
+and so on.
+
+01:14:02.810 --> 01:14:05.600 align:middle line:84%
+But suppose you
+were interested in,
+
+01:14:05.600 --> 01:14:07.430 align:middle line:90%
+how come people can do this.
+
+01:14:07.430 --> 01:14:09.830 align:middle line:84%
+They don't play tricks
+with light sources.
+
+01:14:09.830 --> 01:14:11.810 align:middle line:84%
+And they don't live
+in a world with three
+
+01:14:11.810 --> 01:14:13.760 align:middle line:90%
+suns of different colors.
+
+01:14:13.760 --> 01:14:17.150 align:middle line:84%
+Then we'll have to do
+something more sophisticated.
+
+01:14:17.150 --> 01:14:20.400 align:middle line:90%
+And we'll study that.
+
+01:14:20.400 --> 01:14:21.240 align:middle line:90%
+How are we doing?
+
+01:14:21.240 --> 01:14:23.030 align:middle line:90%
+Are we getting there?
+
+01:14:23.030 --> 01:14:27.290 align:middle line:84%
+OK, so the foreshortening
+comes up in two places.
+
+01:14:27.290 --> 01:14:32.450 align:middle line:84%
+The one is here where we're
+talking about incident life.
+
+01:14:32.450 --> 01:14:34.610 align:middle line:84%
+But actually
+foreshortening also plays
+
+01:14:34.610 --> 01:14:45.920 align:middle line:90%
+a role in the other direction.
+
+01:14:45.920 --> 01:14:48.173 align:middle line:90%
+Whoa, high friction blackboard.
+
+01:14:48.173 --> 01:14:51.350 align:middle line:90%
+
+
+01:14:51.350 --> 01:14:52.370 align:middle line:90%
+Also, hard to erase.
+
+01:14:52.370 --> 01:15:03.870 align:middle line:90%
+
+
+01:15:03.870 --> 01:15:09.520 align:middle line:84%
+So it's really
+the same geometry,
+
+01:15:09.520 --> 01:15:12.950 align:middle line:84%
+except now the rays are
+going in the other direction.
+
+01:15:12.950 --> 01:15:15.640 align:middle line:90%
+and like so.
+
+01:15:15.640 --> 01:15:19.980 align:middle line:90%
+
+
+01:15:19.980 --> 01:15:23.610 align:middle line:84%
+And I have a foreshortening
+on the receiving end as well.
+
+01:15:23.610 --> 01:15:26.650 align:middle line:90%
+
+
+01:15:26.650 --> 01:15:29.400 align:middle line:84%
+So in a real emerging
+situation in 3D,
+
+01:15:29.400 --> 01:15:31.230 align:middle line:84%
+we'll see both of
+these phenomena.
+
+01:15:31.230 --> 01:15:34.590 align:middle line:84%
+There's the foreshortening
+that affects the incident
+
+01:15:34.590 --> 01:15:36.270 align:middle line:90%
+of illumination as up there.
+
+01:15:36.270 --> 01:15:38.070 align:middle line:90%
+And then there's this effect.
+
+01:15:38.070 --> 01:15:42.030 align:middle line:84%
+And for example, I
+can illustrate to you
+
+01:15:42.030 --> 01:15:44.550 align:middle line:84%
+right away the stupidity
+of some textbooks.
+
+01:15:44.550 --> 01:15:46.350 align:middle line:84%
+So some textbooks
+say that there's
+
+01:15:46.350 --> 01:15:50.490 align:middle line:84%
+a type of surface called
+inversion which emits energy
+
+01:15:50.490 --> 01:15:52.630 align:middle line:90%
+equally in all directions.
+
+01:15:52.630 --> 01:15:54.520 align:middle line:90%
+That's what they literally say.
+
+01:15:54.520 --> 01:15:58.620 align:middle line:84%
+Well, if that's true,
+then that energy
+
+01:15:58.620 --> 01:16:03.690 align:middle line:84%
+is imaged in a certain
+area that changes as I
+
+01:16:03.690 --> 01:16:05.980 align:middle line:90%
+change the tilt of the surface.
+
+01:16:05.980 --> 01:16:08.400 align:middle line:84%
+And as I tilt the surface
+more and more and more,
+
+01:16:08.400 --> 01:16:11.490 align:middle line:84%
+that image area becomes
+smaller and smaller.
+
+01:16:11.490 --> 01:16:13.960 align:middle line:84%
+But it's receiving the
+same power, supposedly,
+
+01:16:13.960 --> 01:16:15.480 align:middle line:90%
+according to these guys.
+
+01:16:15.480 --> 01:16:16.580 align:middle line:90%
+And what does that mean?
+
+01:16:16.580 --> 01:16:18.330 align:middle line:84%
+That means you're going
+to fry your retina
+
+01:16:18.330 --> 01:16:23.010 align:middle line:84%
+right at the occluding boundary,
+because all that energy is now
+
+01:16:23.010 --> 01:16:25.360 align:middle line:90%
+focusing on a tiny, tiny area.
+
+01:16:25.360 --> 01:16:28.350 align:middle line:90%
+So this is an important idea.
+
+01:16:28.350 --> 01:16:32.040 align:middle line:84%
+And it comes in when we
+talk about the reflectance
+
+01:16:32.040 --> 01:16:33.060 align:middle line:90%
+of surfaces.
+
+01:16:33.060 --> 01:16:36.520 align:middle line:90%
+And we need to be aware of it.
+
+01:16:36.520 --> 01:16:43.150 align:middle line:84%
+So now something I
+want to end up on
+
+01:16:43.150 --> 01:16:47.510 align:middle line:84%
+is, we're solving
+a tough problem.
+
+01:16:47.510 --> 01:16:51.620 align:middle line:90%
+With 3D, we only got 2D images.
+
+01:16:51.620 --> 01:16:53.690 align:middle line:84%
+So maybe we're lucky
+and we have several.
+
+01:16:53.690 --> 01:16:57.200 align:middle line:84%
+But you've got a function
+of three variables that's
+
+01:16:57.200 --> 01:17:02.090 align:middle line:84%
+got so much more flexibility
+than a few functions of two
+
+01:17:02.090 --> 01:17:03.000 align:middle line:90%
+variables.
+
+01:17:03.000 --> 01:17:05.340 align:middle line:90%
+So why does this work at all?
+
+01:17:05.340 --> 01:17:07.520 align:middle line:84%
+Well, the reason it
+works is that we are not
+
+01:17:07.520 --> 01:17:10.100 align:middle line:84%
+living in a world
+of colored Jell-O.
+
+01:17:10.100 --> 01:17:13.100 align:middle line:84%
+So we're living in a very
+special visual world.
+
+01:17:13.100 --> 01:17:17.720 align:middle line:84%
+So if I'm looking at
+some person back there,
+
+01:17:17.720 --> 01:17:22.640 align:middle line:84%
+the ray coming from the
+surface of his skin to my pupil
+
+01:17:22.640 --> 01:17:25.950 align:middle line:84%
+is not interrupted, and
+it's a straight line.
+
+01:17:25.950 --> 01:17:26.450 align:middle line:90%
+Why?
+
+01:17:26.450 --> 01:17:28.320 align:middle line:84%
+Well, because we're
+going through air.
+
+01:17:28.320 --> 01:17:32.630 align:middle line:84%
+And air is a refractive
+index, almost exactly 1.
+
+01:17:32.630 --> 01:17:36.560 align:middle line:84%
+And at least it doesn't vary
+from that position to here.
+
+01:17:36.560 --> 01:17:38.370 align:middle line:90%
+And there's nothing in between.
+
+01:17:38.370 --> 01:17:40.100 align:middle line:84%
+There's no smoking
+allowed in this room,
+
+01:17:40.100 --> 01:17:42.440 align:middle line:90%
+so it can't be absorbed.
+
+01:17:42.440 --> 01:17:46.190 align:middle line:90%
+And that's very unusual.
+
+01:17:46.190 --> 01:17:49.710 align:middle line:84%
+And the other thing is that
+person has a solid surface.
+
+01:17:49.710 --> 01:17:54.950 align:middle line:84%
+I'm not looking into some
+semi-translucent complicated
+
+01:17:54.950 --> 01:17:55.920 align:middle line:90%
+thing.
+
+01:17:55.920 --> 01:17:59.760 align:middle line:84%
+So they're straight line rays
+and there's a solid surface.
+
+01:17:59.760 --> 01:18:03.110 align:middle line:84%
+Therefore, there's a
+2D-to-2D correspondence.
+
+01:18:03.110 --> 01:18:04.748 align:middle line:84%
+The surface of that
+person-- sorry,
+
+01:18:04.748 --> 01:18:06.290 align:middle line:84%
+I keep on looking
+at the same person.
+
+01:18:06.290 --> 01:18:07.400 align:middle line:90%
+He's getting embarrassed.
+
+01:18:07.400 --> 01:18:12.620 align:middle line:84%
+But 2D, we can talk about points
+on the cheek of this person
+
+01:18:12.620 --> 01:18:15.710 align:middle line:84%
+using two vectors,
+u and v. And that's
+
+01:18:15.710 --> 01:18:19.590 align:middle line:84%
+mapped in some curvilinear
+way into the 2D in my image.
+
+01:18:19.590 --> 01:18:22.430 align:middle line:84%
+And that's one reason
+why this works.
+
+01:18:22.430 --> 01:18:24.710 align:middle line:90%
+It's not really 3D to 2D.
+
+01:18:24.710 --> 01:18:28.670 align:middle line:90%
+It's a curvilinear 2D to 2D.
+
+01:18:28.670 --> 01:18:29.990 align:middle line:90%
+And what's the contrast?
+
+01:18:29.990 --> 01:18:34.040 align:middle line:84%
+Well, suppose I fill the room up
+with Jell-O. And then somebody
+
+01:18:34.040 --> 01:18:37.010 align:middle line:84%
+goes in with the
+hypodermic, injects colored
+
+01:18:37.010 --> 01:18:38.690 align:middle line:90%
+dye all over the show.
+
+01:18:38.690 --> 01:18:41.630 align:middle line:84%
+And then I come in the door and
+I'm not allowed to move around.
+
+01:18:41.630 --> 01:18:44.060 align:middle line:84%
+I can just stand at the door
+and I can look in the room.
+
+01:18:44.060 --> 01:18:47.120 align:middle line:84%
+Can I figure out the
+distribution of color dye?
+
+01:18:47.120 --> 01:18:47.780 align:middle line:90%
+No.
+
+01:18:47.780 --> 01:18:50.390 align:middle line:84%
+Because in every
+direction, everything
+
+01:18:50.390 --> 01:18:53.820 align:middle line:84%
+is superimposed from the back
+of the room to the front.
+
+01:18:53.820 --> 01:18:59.210 align:middle line:84%
+And so you can't disentangle
+it from one view.
+
+01:18:59.210 --> 01:19:00.050 align:middle line:90%
+Can you do it?
+
+01:19:00.050 --> 01:19:01.820 align:middle line:90%
+Yeah, if you have lots of views.
+
+01:19:01.820 --> 01:19:03.380 align:middle line:90%
+And that's tomography.
+
+01:19:03.380 --> 01:19:07.250 align:middle line:84%
+So we're in an
+interesting world.
+
+01:19:07.250 --> 01:19:09.350 align:middle line:84%
+Tomography in a way
+is more complicated,
+
+01:19:09.350 --> 01:19:11.840 align:middle line:84%
+but it's also in a
+way much simpler.
+
+01:19:11.840 --> 01:19:13.820 align:middle line:90%
+The math is very simple.
+
+01:19:13.820 --> 01:19:17.720 align:middle line:84%
+And we have a world where
+there's a match of dimensions.
+
+01:19:17.720 --> 01:19:19.670 align:middle line:84%
+But the equations
+are complicated.
+
+01:19:19.670 --> 01:19:22.460 align:middle line:84%
+So it's not so easy
+to do that inversion.
+
+01:19:22.460 --> 01:19:25.790 align:middle line:90%
+
+
+01:19:25.790 --> 01:19:27.530 align:middle line:90%
+I think we need to stop.
+
+01:19:27.530 --> 01:19:31.100 align:middle line:90%
+OK, any questions?
+
+01:19:31.100 --> 01:19:33.260 align:middle line:84%
+So about the
+homework problem, you
+
+01:19:33.260 --> 01:19:37.400 align:middle line:84%
+should be able to do at
+least the first three or five
+
+01:19:37.400 --> 01:19:39.410 align:middle line:90%
+questions, probably the fourth.
+
+01:19:39.410 --> 01:19:41.630 align:middle line:84%
+And then on Tuesday,
+we'll cover what
+
+01:19:41.630 --> 01:19:44.740 align:middle line:90%
+you need to do the last one.
+
+01:19:44.740 --> 01:19:52.000 align:middle line:90%

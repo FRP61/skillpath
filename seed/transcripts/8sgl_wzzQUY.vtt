@@ -1,0 +1,3802 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.952 align:middle line:90%
+[SQUEAKING]
+
+00:00:01.952 --> 00:00:03.416 align:middle line:90%
+[RUSTLING]
+
+00:00:03.416 --> 00:00:05.368 align:middle line:90%
+[CLICKING]
+
+00:00:05.368 --> 00:00:10.250 align:middle line:90%
+
+
+00:00:10.250 --> 00:00:13.200 align:middle line:84%
+JONATHAN GRUBER: Today
+and next lecture,
+
+00:00:13.200 --> 00:00:16.190 align:middle line:84%
+we are going to turn
+to a topic that's,
+
+00:00:16.190 --> 00:00:21.650 align:middle line:84%
+as I've highlighted previously,
+woefully missing from this class
+
+00:00:21.650 --> 00:00:24.890 align:middle line:84%
+and from a lot of basic
+economics, which is we're going
+
+00:00:24.890 --> 00:00:26.550 align:middle line:90%
+to start talking about equity.
+
+00:00:26.550 --> 00:00:29.850 align:middle line:84%
+This class has been totally
+focused on efficiency.
+
+00:00:29.850 --> 00:00:32.479 align:middle line:84%
+We've come back and
+back again to ever
+
+00:00:32.479 --> 00:00:37.200 align:middle line:84%
+since we did the lecture on
+consumer and producer surplus,
+
+00:00:37.200 --> 00:00:41.120 align:middle line:84%
+we've talked about a particular
+normative perspective, which
+
+00:00:41.120 --> 00:00:44.510 align:middle line:84%
+is the goal of society
+is to basically maximize
+
+00:00:44.510 --> 00:00:46.560 align:middle line:90%
+total social surplus.
+
+00:00:46.560 --> 00:00:49.260 align:middle line:84%
+The goal of society is
+really to maximize the pie,
+
+00:00:49.260 --> 00:00:51.680 align:middle line:84%
+and we don't really care
+how it's distributed.
+
+00:00:51.680 --> 00:00:54.590 align:middle line:84%
+And this is illustrated, as I
+mentioned before, nowhere more
+
+00:00:54.590 --> 00:00:58.010 align:middle line:84%
+starkly than the fact
+that two different market
+
+00:00:58.010 --> 00:01:03.170 align:middle line:84%
+outcomes have the exact
+same welfare consequences.
+
+00:01:03.170 --> 00:01:06.340 align:middle line:84%
+One is a perfectly
+competitive market
+
+00:01:06.340 --> 00:01:10.840 align:middle line:84%
+and one is a perfectly price
+discriminating monopolist.
+
+00:01:10.840 --> 00:01:16.330 align:middle line:84%
+Both of those market outcomes
+yield maximum social surplus,
+
+00:01:16.330 --> 00:01:18.890 align:middle line:90%
+yet they feel very different.
+
+00:01:18.890 --> 00:01:20.620 align:middle line:84%
+An outcome where
+consumers and producers
+
+00:01:20.620 --> 00:01:24.760 align:middle line:84%
+split the pie feels to us
+innately very different
+
+00:01:24.760 --> 00:01:27.730 align:middle line:84%
+than an outcome where
+producers get to keep it all.
+
+00:01:27.730 --> 00:01:30.850 align:middle line:84%
+And that's because
+innately, we as humans
+
+00:01:30.850 --> 00:01:35.890 align:middle line:84%
+care not just about efficiency,
+but fairness, about equity.
+
+00:01:35.890 --> 00:01:39.370 align:middle line:84%
+And we actually
+care about not just
+
+00:01:39.370 --> 00:01:43.210 align:middle line:84%
+how much stuff gets
+produced, but who gets it.
+
+00:01:43.210 --> 00:01:46.750 align:middle line:84%
+Now, in that
+particular example, you
+
+00:01:46.750 --> 00:01:49.720 align:middle line:84%
+get two very different
+distributional outcomes
+
+00:01:49.720 --> 00:01:52.220 align:middle line:84%
+with the same level
+of efficiency.
+
+00:01:52.220 --> 00:01:54.860 align:middle line:84%
+But that's actually
+pretty unique.
+
+00:01:54.860 --> 00:01:59.020 align:middle line:84%
+It turns out generally that
+different distributional
+
+00:01:59.020 --> 00:02:01.180 align:middle line:84%
+outcomes, different
+levels of fairness
+
+00:02:01.180 --> 00:02:04.130 align:middle line:84%
+come at different
+levels of efficiency.
+
+00:02:04.130 --> 00:02:07.720 align:middle line:84%
+And that leads to what we
+fundamentally call the equity
+
+00:02:07.720 --> 00:02:09.850 align:middle line:90%
+efficiency trade off.
+
+00:02:09.850 --> 00:02:12.040 align:middle line:84%
+That basically to
+get more equitable
+
+00:02:12.040 --> 00:02:16.960 align:middle line:84%
+outcomes often requires
+less efficient outcomes.
+
+00:02:16.960 --> 00:02:21.730 align:middle line:84%
+And our goal as economists
+is to decide, is it worth it?
+
+00:02:21.730 --> 00:02:25.810 align:middle line:84%
+How do we think about
+whether a potential sacrifice
+
+00:02:25.810 --> 00:02:31.360 align:middle line:84%
+in efficiency is worth a
+gain in equity or fairness?
+
+00:02:31.360 --> 00:02:33.040 align:middle line:84%
+And the best way
+to think about this
+
+00:02:33.040 --> 00:02:36.490 align:middle line:84%
+was posed by the
+economist Arthur Okun
+
+00:02:36.490 --> 00:02:38.690 align:middle line:90%
+about 40 or 50 years ago.
+
+00:02:38.690 --> 00:02:42.160 align:middle line:84%
+God, it must be
+50 years ago now.
+
+00:02:42.160 --> 00:02:47.870 align:middle line:84%
+Arthur Okun, O-K-U-N, posed the
+example of the leaky bucket,
+
+00:02:47.870 --> 00:02:51.320 align:middle line:84%
+which is the best way to
+think about redistribution.
+
+00:02:51.320 --> 00:02:56.150 align:middle line:84%
+He said, imagine a society with
+rich people and poor people.
+
+00:02:56.150 --> 00:02:59.512 align:middle line:84%
+And imagine the way we
+redistributed from rich people
+
+00:02:59.512 --> 00:03:01.470 align:middle line:84%
+to poor people was by
+literally the rich people
+
+00:03:01.470 --> 00:03:03.270 align:middle line:90%
+putting money in a bucket.
+
+00:03:03.270 --> 00:03:05.820 align:middle line:84%
+Then someone carries that
+bucket and dumps it out
+
+00:03:05.820 --> 00:03:07.380 align:middle line:90%
+in front of the poor people.
+
+00:03:07.380 --> 00:03:11.200 align:middle line:84%
+The simplest possible
+view of redistribution.
+
+00:03:11.200 --> 00:03:13.630 align:middle line:84%
+And so Arthur
+Okun's question was,
+
+00:03:13.630 --> 00:03:17.958 align:middle line:84%
+imagine a simple world where
+a rich person puts in $1.00,
+
+00:03:17.958 --> 00:03:20.250 align:middle line:84%
+someone carries it over and
+gives that dollar to a poor
+
+00:03:20.250 --> 00:03:21.540 align:middle line:90%
+person.
+
+00:03:21.540 --> 00:03:23.830 align:middle line:90%
+How many of us would favor that?
+
+00:03:23.830 --> 00:03:25.600 align:middle line:90%
+Probably most of us.
+
+00:03:25.600 --> 00:03:29.040 align:middle line:84%
+Probably most of us would think
+that the rich person would
+
+00:03:29.040 --> 00:03:32.130 align:middle line:84%
+miss the dollar less than
+the poor person would
+
+00:03:32.130 --> 00:03:33.535 align:middle line:90%
+value the dollar.
+
+00:03:33.535 --> 00:03:35.910 align:middle line:84%
+So probably most of us would
+think that if you could take
+
+00:03:35.910 --> 00:03:38.880 align:middle line:84%
+$1.00 from the rich and
+give it to the poor,
+
+00:03:38.880 --> 00:03:41.190 align:middle line:90%
+that's a good thing to do.
+
+00:03:41.190 --> 00:03:45.120 align:middle line:84%
+Now Okun asked, but what
+if the bucket was leaky?
+
+00:03:45.120 --> 00:03:49.780 align:middle line:84%
+What if along the way, some
+of the money leaked out?
+
+00:03:49.780 --> 00:03:53.700 align:middle line:84%
+So the dollar you took from
+the rich became less than $1.00
+
+00:03:53.700 --> 00:03:55.940 align:middle line:90%
+by the time it got to the poor.
+
+00:03:55.940 --> 00:04:01.700 align:middle line:84%
+What if it was $0.90, $0.70,
+$0.50, $0.30, $0.10, or nothing?
+
+00:04:01.700 --> 00:04:06.230 align:middle line:84%
+At what point do you stop
+wanting to make that transfer?
+
+00:04:06.230 --> 00:04:09.480 align:middle line:84%
+Like I said, for most
+of us, if I said to you,
+
+00:04:09.480 --> 00:04:11.370 align:middle line:84%
+you could take $1.00
+from a very rich person,
+
+00:04:11.370 --> 00:04:13.830 align:middle line:84%
+give it to a very poor
+person, you'd say, well,
+
+00:04:13.830 --> 00:04:15.180 align:middle line:90%
+that seems like a good deal.
+
+00:04:15.180 --> 00:04:17.810 align:middle line:84%
+What if I say you get a dollar
+for a very rich person and give
+
+00:04:17.810 --> 00:04:19.950 align:middle line:90%
+$0.50 to a very poor person?
+
+00:04:19.950 --> 00:04:21.480 align:middle line:90%
+Is that a good deal?
+
+00:04:21.480 --> 00:04:22.800 align:middle line:90%
+That depends.
+
+00:04:22.800 --> 00:04:25.040 align:middle line:84%
+That depends on how you feel
+about the relative value
+
+00:04:25.040 --> 00:04:26.998 align:middle line:84%
+of money in the hands of
+the rich and the poor.
+
+00:04:26.998 --> 00:04:29.330 align:middle line:90%
+It becomes a harder question.
+
+00:04:29.330 --> 00:04:32.400 align:middle line:84%
+And that is the equity
+efficiency tradeoff.
+
+00:04:32.400 --> 00:04:34.580 align:middle line:84%
+If you can redistribute
+shares of the pie
+
+00:04:34.580 --> 00:04:36.830 align:middle line:84%
+without shrinking
+the pie, we probably
+
+00:04:36.830 --> 00:04:38.400 align:middle line:90%
+would be in favor of that.
+
+00:04:38.400 --> 00:04:41.570 align:middle line:84%
+But once it involves
+shrinking the pie,
+
+00:04:41.570 --> 00:04:44.640 align:middle line:90%
+maybe it's not such a good idea.
+
+00:04:44.640 --> 00:04:45.930 align:middle line:90%
+Or maybe it is.
+
+00:04:45.930 --> 00:04:48.380 align:middle line:84%
+Maybe even if the
+dollar from the rich
+
+00:04:48.380 --> 00:04:50.240 align:middle line:84%
+becomes nothing
+to the poor, you'd
+
+00:04:50.240 --> 00:04:53.990 align:middle line:84%
+still favor it because you
+think inherently there's
+
+00:04:53.990 --> 00:04:56.240 align:middle line:90%
+a problem with inequality.
+
+00:04:56.240 --> 00:04:58.550 align:middle line:84%
+So ultimately, the question
+we want to think about
+
+00:04:58.550 --> 00:05:01.325 align:middle line:84%
+is, what's the leak that
+you accept in your bucket?
+
+00:05:01.325 --> 00:05:03.200 align:middle line:84%
+What's the leak that
+you're willing to accept
+
+00:05:03.200 --> 00:05:04.500 align:middle line:90%
+to transfer money?
+
+00:05:04.500 --> 00:05:07.040 align:middle line:84%
+And we're going to
+discuss that issue in four
+
+00:05:07.040 --> 00:05:10.490 align:middle line:90%
+steps in the next two lectures.
+
+00:05:10.490 --> 00:05:18.290 align:middle line:84%
+The first step is we're going
+to ask about social valuation
+
+00:05:18.290 --> 00:05:20.720 align:middle line:90%
+of transfers.
+
+00:05:20.720 --> 00:05:25.610 align:middle line:84%
+How do we think the
+issue we've avoided
+
+00:05:25.610 --> 00:05:27.290 align:middle line:84%
+through this whole
+course, how do
+
+00:05:27.290 --> 00:05:30.260 align:middle line:84%
+we think within our basic
+economic framework about how
+
+00:05:30.260 --> 00:05:36.860 align:middle line:84%
+society feels about taking
+money from A and giving it to B?
+
+00:05:36.860 --> 00:05:38.870 align:middle line:84%
+The second step
+we're going to ask
+
+00:05:38.870 --> 00:05:45.950 align:middle line:84%
+is what is the actual inequality
+that exists in society?
+
+00:05:45.950 --> 00:05:49.250 align:middle line:84%
+What are the facts on
+who has the dollars?
+
+00:05:49.250 --> 00:05:52.190 align:middle line:84%
+What are the motivations
+for potentially addressing
+
+00:05:52.190 --> 00:05:54.800 align:middle line:90%
+these distributional issues?
+
+00:05:54.800 --> 00:05:58.620 align:middle line:84%
+The third thing we're to ask
+is where does the leakage--
+
+00:05:58.620 --> 00:06:01.250 align:middle line:90%
+what are the sources of leakage?
+
+00:06:01.250 --> 00:06:04.880 align:middle line:84%
+Where does the
+leakage come from?
+
+00:06:04.880 --> 00:06:08.460 align:middle line:84%
+Where do the leaks in that
+leaky bucket come from?
+
+00:06:08.460 --> 00:06:09.980 align:middle line:90%
+Why is it leaky?
+
+00:06:09.980 --> 00:06:14.643 align:middle line:84%
+And then finally, we're going
+to ask about transfer policy.
+
+00:06:14.643 --> 00:06:17.870 align:middle line:90%
+
+
+00:06:17.870 --> 00:06:22.070 align:middle line:84%
+How does government actually
+go about taking money
+
+00:06:22.070 --> 00:06:25.115 align:middle line:84%
+from some people and
+giving it to others?
+
+00:06:25.115 --> 00:06:27.240 align:middle line:84%
+Those are the four steps
+we're going to go through.
+
+00:06:27.240 --> 00:06:29.000 align:middle line:84%
+We'll get through
+the first three today
+
+00:06:29.000 --> 00:06:32.840 align:middle line:84%
+and focus on the
+last one on Monday.
+
+00:06:32.840 --> 00:06:35.090 align:middle line:84%
+So let's start
+with the first one,
+
+00:06:35.090 --> 00:06:48.950 align:middle line:84%
+which is how do we think about
+social welfare of allocation?
+
+00:06:48.950 --> 00:06:51.680 align:middle line:84%
+So far we've just thought
+about the social welfare
+
+00:06:51.680 --> 00:06:54.980 align:middle line:90%
+of total efficiency.
+
+00:06:54.980 --> 00:06:58.360 align:middle line:84%
+We haven't thought
+about allocation.
+
+00:06:58.360 --> 00:07:02.230 align:middle line:84%
+Imagine a world with
+many different outcomes,
+
+00:07:02.230 --> 00:07:04.060 align:middle line:84%
+different levels of
+efficiency, but also
+
+00:07:04.060 --> 00:07:05.300 align:middle line:90%
+different levels of equity.
+
+00:07:05.300 --> 00:07:08.230 align:middle line:84%
+A world with buckets
+that are different
+
+00:07:08.230 --> 00:07:10.060 align:middle line:84%
+leakages and different
+amounts of money
+
+00:07:10.060 --> 00:07:11.390 align:middle line:90%
+going to different people.
+
+00:07:11.390 --> 00:07:13.720 align:middle line:90%
+How would we compare them?
+
+00:07:13.720 --> 00:07:17.530 align:middle line:84%
+Well, here we're going
+to use the same tool
+
+00:07:17.530 --> 00:07:20.740 align:middle line:90%
+we started with in lecture two.
+
+00:07:20.740 --> 00:07:24.610 align:middle line:84%
+How do we think about valuing
+any combination of goods
+
+00:07:24.610 --> 00:07:25.990 align:middle line:90%
+from a consumer?
+
+00:07:25.990 --> 00:07:28.400 align:middle line:84%
+Well, we say they
+have utility function.
+
+00:07:28.400 --> 00:07:30.850 align:middle line:84%
+And we say how do those
+different combinations of good
+
+00:07:30.850 --> 00:07:32.560 align:middle line:90%
+enter the utility?
+
+00:07:32.560 --> 00:07:35.890 align:middle line:84%
+Well, the thing about
+socially optimal allocation,
+
+00:07:35.890 --> 00:07:38.650 align:middle line:84%
+we're going to think about
+a social utility function
+
+00:07:38.650 --> 00:07:42.310 align:middle line:84%
+or what we're going to call
+a social welfare function.
+
+00:07:42.310 --> 00:07:44.363 align:middle line:84%
+We're going to say,
+look, if we want
+
+00:07:44.363 --> 00:07:46.780 align:middle line:84%
+to think about the value of
+goods in the hands of person A
+
+00:07:46.780 --> 00:07:51.480 align:middle line:84%
+versus B, we have to write down
+a mathematical function for how
+
+00:07:51.480 --> 00:07:54.870 align:middle line:84%
+society feels about the value of
+goods in the hands of person A
+
+00:07:54.870 --> 00:07:55.410 align:middle line:90%
+or B.
+
+00:07:55.410 --> 00:07:59.710 align:middle line:84%
+That is loosely a utility
+function for society,
+
+00:07:59.710 --> 00:08:04.150 align:middle line:84%
+essentially an aggregation
+of each individual's utility.
+
+00:08:04.150 --> 00:08:06.360 align:middle line:84%
+So the function per
+utility one, utility two,
+
+00:08:06.360 --> 00:08:10.020 align:middle line:84%
+all the way up to
+utility 350 million.
+
+00:08:10.020 --> 00:08:11.850 align:middle line:84%
+So this is the social
+welfare function
+
+00:08:11.850 --> 00:08:13.560 align:middle line:84%
+for the United
+States is literally
+
+00:08:13.560 --> 00:08:16.950 align:middle line:84%
+some aggregation, some
+mathematical function
+
+00:08:16.950 --> 00:08:19.920 align:middle line:90%
+of everyone's utility.
+
+00:08:19.920 --> 00:08:22.260 align:middle line:84%
+And you should be able
+to see for a given
+
+00:08:22.260 --> 00:08:25.050 align:middle line:84%
+mathematical
+function, I can then
+
+00:08:25.050 --> 00:08:28.700 align:middle line:84%
+evaluate how I feel
+about transfers.
+
+00:08:28.700 --> 00:08:30.450 align:middle line:84%
+Because I can look at
+what those transfers
+
+00:08:30.450 --> 00:08:32.460 align:middle line:90%
+do to each person's utility.
+
+00:08:32.460 --> 00:08:34.470 align:middle line:84%
+I can use this
+function to translate
+
+00:08:34.470 --> 00:08:37.350 align:middle line:90%
+into a new social allocation.
+
+00:08:37.350 --> 00:08:42.690 align:middle line:84%
+So to see that, let's
+look at figure 23-1.
+
+00:08:42.690 --> 00:08:46.170 align:middle line:84%
+These draw what we call
+iso-welfare curves.
+
+00:08:46.170 --> 00:08:48.180 align:middle line:84%
+Now in our two
+dimensional graph,
+
+00:08:48.180 --> 00:08:52.110 align:middle line:84%
+the trade off is between goods
+to two people, Homer and Ned.
+
+00:08:52.110 --> 00:08:53.460 align:middle line:90%
+We have Homer and Ned.
+
+00:08:53.460 --> 00:08:55.740 align:middle line:84%
+Society consists of
+these two people.
+
+00:08:55.740 --> 00:08:57.440 align:middle line:84%
+And we want to think
+about how do we
+
+00:08:57.440 --> 00:09:01.070 align:middle line:84%
+feel about resources in the
+hand of Homer versus Ned?
+
+00:09:01.070 --> 00:09:03.800 align:middle line:84%
+And we could say, for
+example, that we're
+
+00:09:03.800 --> 00:09:08.930 align:middle line:84%
+indifferent between the
+allocations U1H, U1N,
+
+00:09:08.930 --> 00:09:10.460 align:middle line:90%
+and U2H, U2N.
+
+00:09:10.460 --> 00:09:12.620 align:middle line:84%
+Say we're indifferent
+between Ned
+
+00:09:12.620 --> 00:09:15.230 align:middle line:84%
+having a lot and Homer having
+a little or Homer having
+
+00:09:15.230 --> 00:09:16.640 align:middle line:90%
+a lot and Ned having a little.
+
+00:09:16.640 --> 00:09:20.210 align:middle line:84%
+Then they'd be on the
+same iso-welfare curve.
+
+00:09:20.210 --> 00:09:22.230 align:middle line:84%
+But by the more's
+better principle,
+
+00:09:22.230 --> 00:09:27.290 align:middle line:84%
+we're certainly happy as a
+society with both having more.
+
+00:09:27.290 --> 00:09:30.330 align:middle line:84%
+Just like any indifference
+curve, the iso-welfare curves,
+
+00:09:30.330 --> 00:09:34.830 align:middle line:84%
+the further out, the
+better off we are.
+
+00:09:34.830 --> 00:09:40.370 align:middle line:84%
+So basically this is
+essentially a mapping
+
+00:09:40.370 --> 00:09:44.100 align:middle line:84%
+of a social welfare curve,
+of a social welfare function.
+
+00:09:44.100 --> 00:09:47.570 align:middle line:84%
+Just like utility function
+gives us an indifference curve
+
+00:09:47.570 --> 00:09:51.500 align:middle line:84%
+mapping, a social
+welfare function
+
+00:09:51.500 --> 00:09:55.340 align:middle line:84%
+gives us an iso-welfare
+curve mapping.
+
+00:09:55.340 --> 00:09:57.903 align:middle line:84%
+So then we just
+simply have to ask,
+
+00:09:57.903 --> 00:09:59.820 align:middle line:84%
+what does a social welfare
+function look like?
+
+00:09:59.820 --> 00:10:03.030 align:middle line:84%
+We talked about what
+utility functions look like.
+
+00:10:03.030 --> 00:10:05.460 align:middle line:84%
+We talked about their
+general properties.
+
+00:10:05.460 --> 00:10:08.590 align:middle line:84%
+And that common example we
+used is the square root utility
+
+00:10:08.590 --> 00:10:09.090 align:middle line:90%
+function.
+
+00:10:09.090 --> 00:10:11.810 align:middle line:84%
+But we said basically, we can
+use a broad class of functions
+
+00:10:11.810 --> 00:10:14.990 align:middle line:84%
+you've seen on problem sets and
+exams, broad class of utility
+
+00:10:14.990 --> 00:10:16.610 align:middle line:90%
+functions.
+
+00:10:16.610 --> 00:10:18.110 align:middle line:84%
+What about social
+welfare function?
+
+00:10:18.110 --> 00:10:19.560 align:middle line:90%
+Social welfare functions.
+
+00:10:19.560 --> 00:10:25.490 align:middle line:84%
+Typically we work in economics
+with a couple of different forms
+
+00:10:25.490 --> 00:10:27.500 align:middle line:90%
+of social welfare functions.
+
+00:10:27.500 --> 00:10:29.960 align:middle line:84%
+The most common form of
+social welfare function
+
+00:10:29.960 --> 00:10:37.730 align:middle line:84%
+is what we call utilitarian
+social welfare function.
+
+00:10:37.730 --> 00:10:40.430 align:middle line:84%
+The utilitarian social
+welfare function simply
+
+00:10:40.430 --> 00:10:46.010 align:middle line:84%
+poses that social
+welfare is simply
+
+00:10:46.010 --> 00:10:51.710 align:middle line:84%
+the linear sum of utilities
+U1 plus U2 plus da,
+
+00:10:51.710 --> 00:10:56.020 align:middle line:90%
+da, da, plus U 350 million.
+
+00:10:56.020 --> 00:10:58.400 align:middle line:90%
+That is utilitarian.
+
+00:10:58.400 --> 00:11:00.970 align:middle line:84%
+It's literally I
+don't know, I have
+
+00:11:00.970 --> 00:11:03.360 align:middle line:84%
+no basis for caring any more
+about one person than anyone
+
+00:11:03.360 --> 00:11:03.860 align:middle line:90%
+else.
+
+00:11:03.860 --> 00:11:06.130 align:middle line:84%
+I'm just going to
+add the utilities.
+
+00:11:06.130 --> 00:11:07.630 align:middle line:84%
+The person who came
+up with this was
+
+00:11:07.630 --> 00:11:11.070 align:middle line:84%
+a guy named Jeremy Bentham,
+a famous British philosopher.
+
+00:11:11.070 --> 00:11:13.070 align:middle line:84%
+A couple of things to
+note about Jeremy Bentham.
+
+00:11:13.070 --> 00:11:17.825 align:middle line:84%
+First of all, he also invented
+a modern design of prisons,
+
+00:11:17.825 --> 00:11:18.950 align:middle line:90%
+which is quite interesting.
+
+00:11:18.950 --> 00:11:20.480 align:middle line:84%
+He was a broad
+thinking philosopher.
+
+00:11:20.480 --> 00:11:24.370 align:middle line:84%
+He also, when he
+died, his stuffed
+
+00:11:24.370 --> 00:11:27.220 align:middle line:84%
+body with the head separated was
+on display at University College
+
+00:11:27.220 --> 00:11:30.370 align:middle line:84%
+London until it turned out
+students would take the head out
+
+00:11:30.370 --> 00:11:31.730 align:middle line:90%
+and play soccer with it.
+
+00:11:31.730 --> 00:11:33.550 align:middle line:90%
+So they no longer do that.
+
+00:11:33.550 --> 00:11:36.038 align:middle line:84%
+So he's a famous
+philosopher who came up
+
+00:11:36.038 --> 00:11:37.580 align:middle line:84%
+with the utilitarian
+social function.
+
+00:11:37.580 --> 00:11:39.940 align:middle line:90%
+It's a natural starting point.
+
+00:11:39.940 --> 00:11:43.540 align:middle line:84%
+And if you think about
+it, it's not really--
+
+00:11:43.540 --> 00:11:46.530 align:middle line:84%
+you wouldn't look at this
+as conservative or liberal.
+
+00:11:46.530 --> 00:11:49.140 align:middle line:84%
+You wouldn't say, oh,
+that's a lefty or right.
+
+00:11:49.140 --> 00:11:49.750 align:middle line:90%
+It's neutral.
+
+00:11:49.750 --> 00:11:52.140 align:middle line:84%
+It's just saying, look, I
+care about everyone equally.
+
+00:11:52.140 --> 00:11:54.150 align:middle line:90%
+That seems pretty neutral.
+
+00:11:54.150 --> 00:11:58.230 align:middle line:84%
+And yet, this neutral
+social utility function
+
+00:11:58.230 --> 00:12:03.930 align:middle line:84%
+has radical implications
+for distribution.
+
+00:12:03.930 --> 00:12:10.860 align:middle line:84%
+In particular, it says we should
+always transfer between any two
+
+00:12:10.860 --> 00:12:17.370 align:middle line:84%
+people if the transfer makes
+person two happier than it
+
+00:12:17.370 --> 00:12:20.220 align:middle line:90%
+makes person one sad.
+
+00:12:20.220 --> 00:12:23.580 align:middle line:84%
+That means we're
+indifferent between one
+
+00:12:23.580 --> 00:12:28.410 align:middle line:90%
+util to you and to Bill Gates.
+
+00:12:28.410 --> 00:12:31.150 align:middle line:84%
+Now, that sounds
+kind of conservative.
+
+00:12:31.150 --> 00:12:32.000 align:middle line:90%
+We're indifferent.
+
+00:12:32.000 --> 00:12:33.250 align:middle line:90%
+You're poorer than Bill Gates.
+
+00:12:33.250 --> 00:12:34.500 align:middle line:90%
+We should care more about you.
+
+00:12:34.500 --> 00:12:37.200 align:middle line:84%
+But remember, I said, we're
+indifferent between one util
+
+00:12:37.200 --> 00:12:38.860 align:middle line:90%
+between you and Bill Gates.
+
+00:12:38.860 --> 00:12:41.730 align:middle line:84%
+That doesn't mean we're
+different between $1.00 between
+
+00:12:41.730 --> 00:12:44.460 align:middle line:90%
+you and Bill Gates.
+
+00:12:44.460 --> 00:12:46.740 align:middle line:90%
+Indeed, who would we rather--
+
+00:12:46.740 --> 00:12:49.990 align:middle line:84%
+with this social function, who
+would we rather have the dollar?
+
+00:12:49.990 --> 00:12:51.780 align:middle line:90%
+You or Bill Gates and why?
+
+00:12:51.780 --> 00:12:54.150 align:middle line:84%
+Let's say there's
+a up for grabs.
+
+00:12:54.150 --> 00:12:56.238 align:middle line:84%
+With the utilitarian
+social welfare function,
+
+00:12:56.238 --> 00:12:57.780 align:middle line:84%
+would social welfare
+be higher if you
+
+00:12:57.780 --> 00:13:01.800 align:middle line:84%
+got the dollar or Bill Gates
+got the dollar and why?
+
+00:13:01.800 --> 00:13:02.300 align:middle line:90%
+Yeah.
+
+00:13:02.300 --> 00:13:04.717 align:middle line:84%
+STUDENT: That's because the
+marginal utility of the dollar
+
+00:13:04.717 --> 00:13:05.490 align:middle line:90%
+is less to Bill?
+
+00:13:05.490 --> 00:13:08.140 align:middle line:84%
+JONATHAN GRUBER: The marginal
+dollar's higher to you
+
+00:13:08.140 --> 00:13:09.370 align:middle line:90%
+and less to Bill Gates.
+
+00:13:09.370 --> 00:13:11.890 align:middle line:84%
+What this says is if
+you maximize this,
+
+00:13:11.890 --> 00:13:13.770 align:middle line:84%
+if you maximize
+this, this implies
+
+00:13:13.770 --> 00:13:17.175 align:middle line:84%
+that you should set the marginal
+utility of all individuals
+
+00:13:17.175 --> 00:13:17.675 align:middle line:90%
+equal.
+
+00:13:17.675 --> 00:13:20.395 align:middle line:90%
+
+
+00:13:20.395 --> 00:13:22.020 align:middle line:84%
+I'm putting 350
+million because there's
+
+00:13:22.020 --> 00:13:23.673 align:middle line:90%
+350 million people in America.
+
+00:13:23.673 --> 00:13:26.340 align:middle line:84%
+This implies you should put the
+marginal utility of every person
+
+00:13:26.340 --> 00:13:27.180 align:middle line:90%
+equal.
+
+00:13:27.180 --> 00:13:29.550 align:middle line:84%
+That's a pretty
+radical implication.
+
+00:13:29.550 --> 00:13:32.460 align:middle line:84%
+That says literally, you
+should redistribute money
+
+00:13:32.460 --> 00:13:36.270 align:middle line:84%
+until everybody values
+the next dollar the same.
+
+00:13:36.270 --> 00:13:38.970 align:middle line:84%
+That says you should massively
+redistribute from the rich
+
+00:13:38.970 --> 00:13:41.580 align:middle line:90%
+to the poor.
+
+00:13:41.580 --> 00:13:44.370 align:middle line:84%
+Because the rich value the next
+dollar way less than the poor.
+
+00:13:44.370 --> 00:13:46.620 align:middle line:84%
+Bill Gates couldn't give a
+shit about the next dollar.
+
+00:13:46.620 --> 00:13:48.560 align:middle line:84%
+Whereas some poor
+homeless guy, could
+
+00:13:48.560 --> 00:13:50.143 align:middle line:84%
+mean the difference
+between a hot meal
+
+00:13:50.143 --> 00:13:52.970 align:middle line:84%
+and not having a hot
+meal today on a cold day.
+
+00:13:52.970 --> 00:13:55.650 align:middle line:90%
+So clearly, this is fairly--
+
+00:13:55.650 --> 00:14:00.800 align:middle line:84%
+this suggests that we diminish--
+as long as there's diminishing
+
+00:14:00.800 --> 00:14:04.040 align:middle line:84%
+marginal utility,
+you should have
+
+00:14:04.040 --> 00:14:07.670 align:middle line:84%
+fairly strong preferences to
+redistribute from the rich
+
+00:14:07.670 --> 00:14:08.533 align:middle line:90%
+to the poor.
+
+00:14:08.533 --> 00:14:09.950 align:middle line:84%
+Despite the fact
+that when I wrote
+
+00:14:09.950 --> 00:14:11.658 align:middle line:84%
+this, you didn't look
+at it and say, wow,
+
+00:14:11.658 --> 00:14:14.040 align:middle line:84%
+this is some lefty
+crazy utility function,
+
+00:14:14.040 --> 00:14:16.050 align:middle line:90%
+it has lefty implications.
+
+00:14:16.050 --> 00:14:19.550 align:middle line:84%
+It says we should redistribute
+strongly from the rich
+
+00:14:19.550 --> 00:14:21.360 align:middle line:90%
+to the poor, and it makes sense.
+
+00:14:21.360 --> 00:14:22.880 align:middle line:84%
+The rich care about the
+money less than the poor care
+
+00:14:22.880 --> 00:14:23.380 align:middle line:90%
+about it.
+
+00:14:23.380 --> 00:14:25.105 align:middle line:84%
+And that's your
+underlying intuition,
+
+00:14:25.105 --> 00:14:26.480 align:middle line:84%
+why we all start
+with this notion
+
+00:14:26.480 --> 00:14:28.230 align:middle line:90%
+that redistribution makes sense.
+
+00:14:28.230 --> 00:14:30.600 align:middle line:90%
+Indeed, this goes further.
+
+00:14:30.600 --> 00:14:35.030 align:middle line:84%
+If individuals
+are all identical,
+
+00:14:35.030 --> 00:14:36.290 align:middle line:90%
+if individuals are all--
+
+00:14:36.290 --> 00:14:39.060 align:middle line:84%
+this suggests we should have an
+equal distribution of income.
+
+00:14:39.060 --> 00:14:40.700 align:middle line:84%
+A pretty radical
+concept that's never
+
+00:14:40.700 --> 00:14:43.560 align:middle line:84%
+been achieved anywhere in
+history by any society.
+
+00:14:43.560 --> 00:14:45.640 align:middle line:84%
+If individuals
+are all identical,
+
+00:14:45.640 --> 00:14:48.490 align:middle line:84%
+this says we should have an
+equal distribution of income.
+
+00:14:48.490 --> 00:14:53.100 align:middle line:84%
+Pretty radical for a pretty
+straightforward concept.
+
+00:14:53.100 --> 00:14:56.790 align:middle line:84%
+Now, in fact, to
+many people, this
+
+00:14:56.790 --> 00:14:58.830 align:middle line:84%
+is actually a very
+conservative approach
+
+00:14:58.830 --> 00:15:00.413 align:middle line:84%
+to thinking about
+income distribution.
+
+00:15:00.413 --> 00:15:03.520 align:middle line:84%
+Indeed, typically conservatives
+often start with this point.
+
+00:15:03.520 --> 00:15:07.560 align:middle line:84%
+Many people on the left start
+with an alternative approach,
+
+00:15:07.560 --> 00:15:12.180 align:middle line:84%
+what's called a
+Rawlsian, R-A-W-L,
+
+00:15:12.180 --> 00:15:15.150 align:middle line:84%
+Rawlsian social
+welfare function,
+
+00:15:15.150 --> 00:15:17.320 align:middle line:84%
+named after
+philosopher John Rawls,
+
+00:15:17.320 --> 00:15:19.650 align:middle line:90%
+famous philosopher at Harvard.
+
+00:15:19.650 --> 00:15:26.010 align:middle line:84%
+Rawls said that the
+social welfare of society
+
+00:15:26.010 --> 00:15:31.650 align:middle line:84%
+should be measured as the
+min of everyone's utility.
+
+00:15:31.650 --> 00:15:35.820 align:middle line:84%
+That is, society should be
+measured by the living standards
+
+00:15:35.820 --> 00:15:38.910 align:middle line:90%
+of its worst off member.
+
+00:15:38.910 --> 00:15:40.320 align:middle line:84%
+That as a society,
+we should care
+
+00:15:40.320 --> 00:15:42.560 align:middle line:90%
+about those who are poorly off.
+
+00:15:42.560 --> 00:15:45.640 align:middle line:84%
+And society should be
+measured by the utility
+
+00:15:45.640 --> 00:15:47.150 align:middle line:90%
+of the worst off member.
+
+00:15:47.150 --> 00:15:50.210 align:middle line:90%
+That has some appeal.
+
+00:15:50.210 --> 00:15:52.030 align:middle line:84%
+We should care
+about these people.
+
+00:15:52.030 --> 00:15:56.390 align:middle line:84%
+But it's incredibly extreme
+in its implications.
+
+00:15:56.390 --> 00:15:58.270 align:middle line:90%
+Think about it for a second.
+
+00:15:58.270 --> 00:16:00.550 align:middle line:84%
+Let's say there's
+a society consists
+
+00:16:00.550 --> 00:16:02.060 align:middle line:90%
+of everyone in the world.
+
+00:16:02.060 --> 00:16:07.040 align:middle line:84%
+Everyone in the US has $40,000,
+except one guy has $1.00
+
+00:16:07.040 --> 00:16:11.950 align:middle line:84%
+billion, and one
+guy has $39,000.
+
+00:16:11.950 --> 00:16:15.940 align:middle line:84%
+This says that we should be
+willing to take the billionaire
+
+00:16:15.940 --> 00:16:20.410 align:middle line:84%
+all the way down to 40,000,
+just to get the 39,000 guy up
+
+00:16:20.410 --> 00:16:23.140 align:middle line:90%
+to 40,000.
+
+00:16:23.140 --> 00:16:24.920 align:middle line:90%
+That's pretty radical.
+
+00:16:24.920 --> 00:16:27.940 align:middle line:84%
+It says that basically we don't
+care about anything people have
+
+00:16:27.940 --> 00:16:28.910 align:middle line:90%
+above the minimum.
+
+00:16:28.910 --> 00:16:32.230 align:middle line:84%
+We just care about making sure
+everybody gets to that minimum.
+
+00:16:32.230 --> 00:16:33.430 align:middle line:90%
+So that is very--
+
+00:16:33.430 --> 00:16:35.870 align:middle line:84%
+that makes this look like
+a conservative fantasy.
+
+00:16:35.870 --> 00:16:38.170 align:middle line:84%
+This is an incredibly
+radical approach,
+
+00:16:38.170 --> 00:16:39.670 align:middle line:84%
+which says we should
+take everything
+
+00:16:39.670 --> 00:16:42.075 align:middle line:84%
+from the rich just to make
+sure the poor have enough.
+
+00:16:42.075 --> 00:16:47.170 align:middle line:90%
+
+
+00:16:47.170 --> 00:16:49.210 align:middle line:84%
+Clearly under utilitarian
+social functions,
+
+00:16:49.210 --> 00:16:51.190 align:middle line:90%
+that makes us bad off.
+
+00:16:51.190 --> 00:16:55.455 align:middle line:84%
+Clearly the guy who goes from 1
+billion to 40,000 is made sadder
+
+00:16:55.455 --> 00:16:58.100 align:middle line:84%
+than the guy goes from 39
+to 40,000 is made happier.
+
+00:16:58.100 --> 00:17:00.010 align:middle line:84%
+So clearly that would
+not be a proper thing
+
+00:17:00.010 --> 00:17:02.060 align:middle line:84%
+to do under utilitarian
+social welfare function,
+
+00:17:02.060 --> 00:17:05.650 align:middle line:90%
+but it would under Rawlsian.
+
+00:17:05.650 --> 00:17:11.869 align:middle line:84%
+Now, of course, on the right,
+the conservative right,
+
+00:17:11.869 --> 00:17:14.770 align:middle line:84%
+there's a criticism of
+both of these approaches.
+
+00:17:14.770 --> 00:17:21.940 align:middle line:84%
+And that view, there's
+a criticism which
+
+00:17:21.940 --> 00:17:36.940 align:middle line:84%
+is that basically the
+conservative criticism says
+
+00:17:36.940 --> 00:17:42.510 align:middle line:84%
+that basically, look, this
+whole discussion is misguided.
+
+00:17:42.510 --> 00:17:45.420 align:middle line:84%
+It says, look, let's say
+we started in society
+
+00:17:45.420 --> 00:17:48.720 align:middle line:84%
+with everyone having the
+same amount of money.
+
+00:17:48.720 --> 00:17:51.430 align:middle line:84%
+Let's say everyone, you and I
+have the same amount of money.
+
+00:17:51.430 --> 00:17:53.770 align:middle line:84%
+And let's say that
+you were willing,
+
+00:17:53.770 --> 00:17:58.167 align:middle line:84%
+as you should be willing, to
+pay $100 to hear me lecture.
+
+00:17:58.167 --> 00:18:00.000 align:middle line:84%
+And so you come in every
+day and you give me
+
+00:18:00.000 --> 00:18:01.690 align:middle line:90%
+$100 to hear me lecture.
+
+00:18:01.690 --> 00:18:03.900 align:middle line:90%
+A bargain.
+
+00:18:03.900 --> 00:18:07.480 align:middle line:84%
+At the end of the semester, I
+am richer or you are poorer.
+
+00:18:07.480 --> 00:18:10.140 align:middle line:90%
+Is that unfair?
+
+00:18:10.140 --> 00:18:11.710 align:middle line:90%
+What's unfair about that?
+
+00:18:11.710 --> 00:18:14.430 align:middle line:84%
+You paid for
+something you wanted.
+
+00:18:14.430 --> 00:18:17.880 align:middle line:84%
+I had something you wanted,
+and I ended up richer.
+
+00:18:17.880 --> 00:18:20.020 align:middle line:84%
+Yet under utilitarian
+social welfare function,
+
+00:18:20.020 --> 00:18:21.960 align:middle line:90%
+we'd call that bad.
+
+00:18:21.960 --> 00:18:23.215 align:middle line:90%
+We'd say, wait a second.
+
+00:18:23.215 --> 00:18:24.340 align:middle line:90%
+John's richer, you're poor.
+
+00:18:24.340 --> 00:18:25.540 align:middle line:84%
+John should give that
+money back to you.
+
+00:18:25.540 --> 00:18:26.380 align:middle line:90%
+But why?
+
+00:18:26.380 --> 00:18:29.340 align:middle line:84%
+You gave that money
+to me voluntarily.
+
+00:18:29.340 --> 00:18:33.480 align:middle line:84%
+So conservative criticism
+says that, look,
+
+00:18:33.480 --> 00:18:38.990 align:middle line:84%
+as long as everyone
+has equal opportunity,
+
+00:18:38.990 --> 00:18:41.480 align:middle line:84%
+we shouldn't care
+about outcomes.
+
+00:18:41.480 --> 00:18:45.780 align:middle line:84%
+That what matters is
+opportunities, not outcomes.
+
+00:18:45.780 --> 00:18:47.460 align:middle line:84%
+As long as there is
+equal opportunities,
+
+00:18:47.460 --> 00:18:48.860 align:middle line:84%
+then let people
+spend their money
+
+00:18:48.860 --> 00:18:50.762 align:middle line:84%
+as they want and
+let people end up--
+
+00:18:50.762 --> 00:18:52.470 align:middle line:84%
+and whatever income
+distribution results.
+
+00:18:52.470 --> 00:18:54.262 align:middle line:84%
+If Michael Jordan ends
+up rich because he's
+
+00:18:54.262 --> 00:18:56.030 align:middle line:84%
+the best at
+basketball, so be it.
+
+00:18:56.030 --> 00:18:57.900 align:middle line:84%
+As long as everyone has
+equal opportunities.
+
+00:18:57.900 --> 00:19:04.850 align:middle line:84%
+This is a theory which says
+worry about opportunities, not
+
+00:19:04.850 --> 00:19:06.800 align:middle line:90%
+outcomes.
+
+00:19:06.800 --> 00:19:12.512 align:middle line:84%
+Now this approach has
+two fundamental flaws.
+
+00:19:12.512 --> 00:19:13.470 align:middle line:90%
+It's pretty compelling.
+
+00:19:13.470 --> 00:19:15.120 align:middle line:84%
+The story I told is
+pretty compelling,
+
+00:19:15.120 --> 00:19:18.960 align:middle line:84%
+except for two
+fundamental problems.
+
+00:19:18.960 --> 00:19:21.800 align:middle line:84%
+The first problem
+with this approach
+
+00:19:21.800 --> 00:19:25.280 align:middle line:90%
+is what does opportunities mean?
+
+00:19:25.280 --> 00:19:30.170 align:middle line:84%
+By definition, my kids
+have better opportunities
+
+00:19:30.170 --> 00:19:33.890 align:middle line:84%
+than the kids born to a
+poor single mother living
+
+00:19:33.890 --> 00:19:35.960 align:middle line:90%
+in a poor part of Boston.
+
+00:19:35.960 --> 00:19:37.930 align:middle line:84%
+They have more
+resources, they're
+
+00:19:37.930 --> 00:19:40.580 align:middle line:84%
+at better schools,
+things like that.
+
+00:19:40.580 --> 00:19:43.210 align:middle line:84%
+So in some sense,
+equalizing opportunities
+
+00:19:43.210 --> 00:19:45.140 align:middle line:84%
+is actually by itself
+pretty radical.
+
+00:19:45.140 --> 00:19:49.302 align:middle line:84%
+That would involve a large
+social structural change.
+
+00:19:49.302 --> 00:19:51.010 align:middle line:84%
+So first of all,
+equalizing opportunities
+
+00:19:51.010 --> 00:19:52.248 align:middle line:90%
+is not as easy as it sounds.
+
+00:19:52.248 --> 00:19:53.290 align:middle line:90%
+We don't all start equal.
+
+00:19:53.290 --> 00:19:55.123 align:middle line:84%
+And it would require a
+large social upheaval
+
+00:19:55.123 --> 00:19:58.420 align:middle line:84%
+to get us to that
+point we started equal.
+
+00:19:58.420 --> 00:20:01.390 align:middle line:84%
+The second problem with
+it is, it turns out
+
+00:20:01.390 --> 00:20:05.080 align:middle line:84%
+that much of what accounts
+for success in life
+
+00:20:05.080 --> 00:20:09.430 align:middle line:84%
+is not skill or
+hard work, but luck.
+
+00:20:09.430 --> 00:20:13.867 align:middle line:84%
+And in that case, it's not
+true that rich people are
+
+00:20:13.867 --> 00:20:15.700 align:middle line:84%
+rich because they deserve
+it or because they
+
+00:20:15.700 --> 00:20:16.908 align:middle line:90%
+have skills or worked harder.
+
+00:20:16.908 --> 00:20:17.810 align:middle line:90%
+They're just lucky.
+
+00:20:17.810 --> 00:20:20.780 align:middle line:84%
+And why do we necessarily
+want to reward luck?
+
+00:20:20.780 --> 00:20:24.160 align:middle line:84%
+Indeed, can't we think
+of redistribution
+
+00:20:24.160 --> 00:20:26.740 align:middle line:90%
+as kind of luck insurance?
+
+00:20:26.740 --> 00:20:30.050 align:middle line:84%
+Imagine a world where a random
+event is going to happen to you.
+
+00:20:30.050 --> 00:20:31.310 align:middle line:90%
+You get hit by a car.
+
+00:20:31.310 --> 00:20:33.005 align:middle line:84%
+We talked about why
+you want insurance.
+
+00:20:33.005 --> 00:20:35.380 align:middle line:84%
+Want insurance to make sure
+that if we get hit by the car
+
+00:20:35.380 --> 00:20:37.040 align:middle line:84%
+or don't get hit by the
+car, we're in the same off.
+
+00:20:37.040 --> 00:20:38.050 align:middle line:90%
+Well, same thing.
+
+00:20:38.050 --> 00:20:41.120 align:middle line:84%
+Rawls talked about behind
+the veil of ignorance.
+
+00:20:41.120 --> 00:20:43.270 align:middle line:84%
+Imagine before you're
+born, you don't
+
+00:20:43.270 --> 00:20:45.130 align:middle line:84%
+know if you're going
+to be rich or poor.
+
+00:20:45.130 --> 00:20:47.440 align:middle line:84%
+You would choose a system
+which would insure you
+
+00:20:47.440 --> 00:20:49.390 align:middle line:90%
+against being poor.
+
+00:20:49.390 --> 00:20:52.780 align:middle line:84%
+And that system, which
+would involve transfers.
+
+00:20:52.780 --> 00:20:55.300 align:middle line:84%
+So if much of success
+is due to luck,
+
+00:20:55.300 --> 00:20:57.550 align:middle line:84%
+we're going to want a system
+that distributes the rich
+
+00:20:57.550 --> 00:20:59.925 align:middle line:84%
+to the poor, because the rich
+got lucky, the poor didn't.
+
+00:20:59.925 --> 00:21:03.970 align:middle line:84%
+That's uncertainty we
+want to insure against.
+
+00:21:03.970 --> 00:21:05.690 align:middle line:90%
+Fascinating fact.
+
+00:21:05.690 --> 00:21:10.150 align:middle line:84%
+If you interview people
+around the world and ask them,
+
+00:21:10.150 --> 00:21:14.240 align:middle line:84%
+is success mostly due
+to hard work or to luck?
+
+00:21:14.240 --> 00:21:16.700 align:middle line:90%
+In the US, people say hard work.
+
+00:21:16.700 --> 00:21:18.910 align:middle line:90%
+In Europe, people say luck.
+
+00:21:18.910 --> 00:21:21.010 align:middle line:84%
+In Europe, they have much
+higher redistribution
+
+00:21:21.010 --> 00:21:24.280 align:middle line:84%
+than we do in the US,
+because they have a view
+
+00:21:24.280 --> 00:21:26.090 align:middle line:84%
+that much more success
+comes from luck.
+
+00:21:26.090 --> 00:21:29.030 align:middle line:84%
+Now, the answer is it's
+both in every case.
+
+00:21:29.030 --> 00:21:32.320 align:middle line:84%
+But it's an interesting two
+ways to think about the world.
+
+00:21:32.320 --> 00:21:36.280 align:middle line:84%
+And then finally, there's a
+totally different alternative,
+
+00:21:36.280 --> 00:21:39.000 align:middle line:84%
+which has a lot of
+appeal, which is called
+
+00:21:39.000 --> 00:21:41.300 align:middle line:90%
+commodity egalitarianism.
+
+00:21:41.300 --> 00:21:47.880 align:middle line:90%
+
+
+00:21:47.880 --> 00:21:49.930 align:middle line:90%
+Commodity egalitarianism.
+
+00:21:49.930 --> 00:21:52.360 align:middle line:84%
+This view has a lot
+of appeal as well.
+
+00:21:52.360 --> 00:21:58.980 align:middle line:84%
+It simply says, look, let's
+get rid of this focus on me
+
+00:21:58.980 --> 00:21:59.710 align:middle line:90%
+versus you.
+
+00:21:59.710 --> 00:22:01.620 align:middle line:90%
+That's just destructive.
+
+00:22:01.620 --> 00:22:03.960 align:middle line:84%
+Let's take a page
+from Rawls' book
+
+00:22:03.960 --> 00:22:08.370 align:middle line:84%
+and say, look, let's just make
+sure that the poor have enough
+
+00:22:08.370 --> 00:22:09.490 align:middle line:90%
+to live.
+
+00:22:09.490 --> 00:22:12.330 align:middle line:90%
+And beyond that, let it rip.
+
+00:22:12.330 --> 00:22:15.370 align:middle line:84%
+So commodity egalitarianism
+view is, much like Rawls,
+
+00:22:15.370 --> 00:22:17.620 align:middle line:84%
+we want to make sure the
+poor are at a decent level,
+
+00:22:17.620 --> 00:22:20.560 align:middle line:84%
+but we don't care then how
+much more the rich have.
+
+00:22:20.560 --> 00:22:21.990 align:middle line:84%
+As long as the
+poor have achieved
+
+00:22:21.990 --> 00:22:25.480 align:middle line:84%
+a standard of living where they
+can survive, then let it rip.
+
+00:22:25.480 --> 00:22:28.650 align:middle line:84%
+I don't care how rich Bill
+Gates is, as long as each of you
+
+00:22:28.650 --> 00:22:31.740 align:middle line:84%
+can have shelter and food
+and basic health care
+
+00:22:31.740 --> 00:22:33.080 align:middle line:90%
+and other basic needs met.
+
+00:22:33.080 --> 00:22:37.330 align:middle line:90%
+
+
+00:22:37.330 --> 00:22:41.530 align:middle line:84%
+It's kind of a compelling
+argument, right?
+
+00:22:41.530 --> 00:22:43.290 align:middle line:84%
+That basically,
+why should I care
+
+00:22:43.290 --> 00:22:45.750 align:middle line:84%
+about a guy who has a
+billion versus the guy who
+
+00:22:45.750 --> 00:22:46.442 align:middle line:90%
+was a million?
+
+00:22:46.442 --> 00:22:48.150 align:middle line:84%
+All I care about is
+making sure everybody
+
+00:22:48.150 --> 00:22:50.400 align:middle line:90%
+can lead a decent life.
+
+00:22:50.400 --> 00:22:52.230 align:middle line:84%
+It's in some sense
+a nice compromise
+
+00:22:52.230 --> 00:22:55.600 align:middle line:84%
+between a lot of these
+different views in many ways.
+
+00:22:55.600 --> 00:22:57.450 align:middle line:84%
+And it speaks to
+a key issue we'll
+
+00:22:57.450 --> 00:22:59.790 align:middle line:84%
+talk about later, which
+is should we really
+
+00:22:59.790 --> 00:23:02.310 align:middle line:84%
+be giving people money, or
+should we be giving people
+
+00:23:02.310 --> 00:23:05.020 align:middle line:84%
+the goods, like housing
+and health care,
+
+00:23:05.020 --> 00:23:08.130 align:middle line:84%
+that make up a decent
+standard of living?
+
+00:23:08.130 --> 00:23:10.022 align:middle line:84%
+So these are four
+different views.
+
+00:23:10.022 --> 00:23:12.730 align:middle line:84%
+Only two of them could have been
+easily expressed mathematically.
+
+00:23:12.730 --> 00:23:14.480 align:middle line:84%
+These obviously you
+can write down models,
+
+00:23:14.480 --> 00:23:16.020 align:middle line:90%
+but they're more complicated.
+
+00:23:16.020 --> 00:23:22.360 align:middle line:84%
+But the bottom line is with all
+these views, given those views,
+
+00:23:22.360 --> 00:23:24.360 align:middle line:84%
+you can figure out
+whether a given
+
+00:23:24.360 --> 00:23:28.350 align:middle line:84%
+policy that transfers person
+A to person B makes sense.
+
+00:23:28.350 --> 00:23:31.220 align:middle line:84%
+These are different ways of
+providing a social welfare
+
+00:23:31.220 --> 00:23:33.170 align:middle line:90%
+framework.
+
+00:23:33.170 --> 00:23:36.530 align:middle line:90%
+OK, questions about that.
+
+00:23:36.530 --> 00:23:38.990 align:middle line:90%
+Yeah.
+
+00:23:38.990 --> 00:23:46.473 align:middle line:90%
+STUDENT: [INAUDIBLE]
+
+00:23:46.473 --> 00:23:47.640 align:middle line:90%
+JONATHAN GRUBER: Sure, yeah.
+
+00:23:47.640 --> 00:23:48.330 align:middle line:90%
+They're related.
+
+00:23:48.330 --> 00:23:49.500 align:middle line:90%
+So here's the difference.
+
+00:23:49.500 --> 00:23:53.330 align:middle line:84%
+Let's say we all decide that
+everyone needs $50,000 to lead
+
+00:23:53.330 --> 00:23:55.310 align:middle line:90%
+a decent life in America.
+
+00:23:55.310 --> 00:23:59.190 align:middle line:84%
+What commodity egalitarians say
+is once everyone has $50,000,
+
+00:23:59.190 --> 00:24:01.260 align:middle line:84%
+I don't care how rich
+people are above that.
+
+00:24:01.260 --> 00:24:04.520 align:middle line:90%
+Rawls would say, I do.
+
+00:24:04.520 --> 00:24:07.860 align:middle line:84%
+If everyone has $50,000
+but one guy has 40--
+
+00:24:07.860 --> 00:24:12.230 align:middle line:84%
+if everyone has $50,000 and
+someone else has $1.00 billion,
+
+00:24:12.230 --> 00:24:16.460 align:middle line:84%
+we'd rather make everyone else
+have $50,003 and that guy come
+
+00:24:16.460 --> 00:24:18.180 align:middle line:90%
+down to 50,003.
+
+00:24:18.180 --> 00:24:19.847 align:middle line:84%
+We don't want anybody
+above the minimum.
+
+00:24:19.847 --> 00:24:22.263 align:middle line:84%
+We want to make sure the minimum
+is as high as it possibly
+
+00:24:22.263 --> 00:24:22.890 align:middle line:90%
+can be.
+
+00:24:22.890 --> 00:24:24.140 align:middle line:84%
+Whereas commodity
+egalitarianism says
+
+00:24:24.140 --> 00:24:25.890 align:middle line:84%
+as long as the minimum is
+the decent state of living,
+
+00:24:25.890 --> 00:24:28.070 align:middle line:84%
+let the rich guy have
+as much as he wants.
+
+00:24:28.070 --> 00:24:30.870 align:middle line:84%
+Rawls cares about
+inequality as a concept.
+
+00:24:30.870 --> 00:24:33.340 align:middle line:84%
+Commodity
+egalitarianism doesn't.
+
+00:24:33.340 --> 00:24:34.600 align:middle line:90%
+Good question.
+
+00:24:34.600 --> 00:24:37.120 align:middle line:90%
+Other questions?
+
+00:24:37.120 --> 00:24:41.660 align:middle line:84%
+OK, so armed with these views,
+let's talk about the facts.
+
+00:24:41.660 --> 00:24:46.480 align:middle line:84%
+What do we know
+about inequality?
+
+00:24:46.480 --> 00:24:48.940 align:middle line:84%
+And here I'm just going
+to run through some facts
+
+00:24:48.940 --> 00:24:52.630 align:middle line:84%
+from my textbook
+that I used in 1441.
+
+00:24:52.630 --> 00:24:56.530 align:middle line:90%
+So let's start with figure 23-2.
+
+00:24:56.530 --> 00:25:01.580 align:middle line:84%
+This shows relative income
+inequality in the United States.
+
+00:25:01.580 --> 00:25:02.480 align:middle line:90%
+How do we do that?
+
+00:25:02.480 --> 00:25:04.600 align:middle line:84%
+We divide the population
+into quintiles.
+
+00:25:04.600 --> 00:25:06.710 align:middle line:90%
+That is fifths of the people.
+
+00:25:06.710 --> 00:25:10.360 align:middle line:84%
+So each of these rows
+is 20% of the people.
+
+00:25:10.360 --> 00:25:14.170 align:middle line:84%
+Each number shows
+the percent of income
+
+00:25:14.170 --> 00:25:16.610 align:middle line:90%
+earned by that share of people.
+
+00:25:16.610 --> 00:25:19.730 align:middle line:84%
+In other words, in a
+perfectly equal society,
+
+00:25:19.730 --> 00:25:22.660 align:middle line:84%
+every number in this
+table would be 20.
+
+00:25:22.660 --> 00:25:26.590 align:middle line:84%
+In a perfectly equal society,
+every fifth of people
+
+00:25:26.590 --> 00:25:29.020 align:middle line:90%
+would get a fifth of the money.
+
+00:25:29.020 --> 00:25:31.580 align:middle line:84%
+But in fact, that's
+never true anywhere.
+
+00:25:31.580 --> 00:25:35.530 align:middle line:84%
+You see, always the
+higher quintiles
+
+00:25:35.530 --> 00:25:37.610 align:middle line:84%
+control a larger
+share of income.
+
+00:25:37.610 --> 00:25:39.280 align:middle line:90%
+That's always true.
+
+00:25:39.280 --> 00:25:42.820 align:middle line:84%
+What's more notable is how
+it's changed over time.
+
+00:25:42.820 --> 00:25:46.790 align:middle line:84%
+From 1967 to 1980, it
+stayed relatively flat.
+
+00:25:46.790 --> 00:25:49.540 align:middle line:90%
+But look, from 1980 to 2019.
+
+00:25:49.540 --> 00:25:54.350 align:middle line:84%
+The share held by the poorest
+has fallen by about 25%.
+
+00:25:54.350 --> 00:25:59.210 align:middle line:84%
+The poorest 20% of people used
+to earn 4.2% of the income.
+
+00:25:59.210 --> 00:26:02.110 align:middle line:90%
+Now they get 3.1% of the income.
+
+00:26:02.110 --> 00:26:07.400 align:middle line:84%
+The richest 20% of people in
+1980 had 44% of the income.
+
+00:26:07.400 --> 00:26:10.510 align:middle line:90%
+Now they have 52% of the income.
+
+00:26:10.510 --> 00:26:15.250 align:middle line:84%
+Society has gotten
+much more unequal.
+
+00:26:15.250 --> 00:26:18.040 align:middle line:84%
+This has been driven not
+just by the richest 20%.
+
+00:26:18.040 --> 00:26:20.480 align:middle line:84%
+To be clear, the richest,
+just to fix ideas here,
+
+00:26:20.480 --> 00:26:23.360 align:middle line:84%
+the richest 20% of people would
+be people with incomes above,
+
+00:26:23.360 --> 00:26:28.540 align:middle line:84%
+say, nationally, people with
+incomes above, say $85,000.
+
+00:26:28.540 --> 00:26:30.660 align:middle line:90%
+So it's not mega rich.
+
+00:26:30.660 --> 00:26:31.947 align:middle line:90%
+Maybe $100,000.
+
+00:26:31.947 --> 00:26:32.530 align:middle line:90%
+Not mega rich.
+
+00:26:32.530 --> 00:26:34.030 align:middle line:84%
+It's well off,
+but not mega rich.
+
+00:26:34.030 --> 00:26:38.100 align:middle line:84%
+But this trend has been
+driven by the very wealthy.
+
+00:26:38.100 --> 00:26:41.910 align:middle line:84%
+Figure 23-3 shows the share
+of income going to the top 1%
+
+00:26:41.910 --> 00:26:43.090 align:middle line:90%
+of income holders.
+
+00:26:43.090 --> 00:26:45.803 align:middle line:84%
+This people's income
+above about $500,000.
+
+00:26:45.803 --> 00:26:46.595 align:middle line:90%
+These are the rich.
+
+00:26:46.595 --> 00:26:50.670 align:middle line:90%
+
+
+00:26:50.670 --> 00:26:54.960 align:middle line:84%
+At the turn of the 20th century
+1913 and peaking right before
+
+00:26:54.960 --> 00:26:58.690 align:middle line:84%
+the Great Depression, the rich
+held about 25% of all income.
+
+00:26:58.690 --> 00:27:02.800 align:middle line:84%
+That is, 1% of people
+got 25% of the income.
+
+00:27:02.800 --> 00:27:05.970 align:middle line:84%
+That fell, then fell
+precipitously till in the early
+
+00:27:05.970 --> 00:27:08.980 align:middle line:84%
+1970s, 1% of people only
+had about 10% of income.
+
+00:27:08.980 --> 00:27:10.680 align:middle line:84%
+And it's risen
+dramatically since.
+
+00:27:10.680 --> 00:27:15.000 align:middle line:84%
+So we're back at the level
+actually above where we were
+
+00:27:15.000 --> 00:27:19.140 align:middle line:84%
+at the peak of the 20th century
+with the top 1% earning more
+
+00:27:19.140 --> 00:27:22.890 align:middle line:84%
+than 1/4 of all the
+resources in the society.
+
+00:27:22.890 --> 00:27:26.930 align:middle line:90%
+So it's a very unequal society.
+
+00:27:26.930 --> 00:27:29.250 align:middle line:84%
+Now, you might say, well,
+how do I know it's unequal?
+
+00:27:29.250 --> 00:27:30.600 align:middle line:90%
+What's the natural state?
+
+00:27:30.600 --> 00:27:32.600 align:middle line:84%
+Well, what we want to
+do is compare countries.
+
+00:27:32.600 --> 00:27:36.380 align:middle line:90%
+Figure 23-4 compares countries.
+
+00:27:36.380 --> 00:27:41.000 align:middle line:84%
+This is just a small
+comparison of some countries
+
+00:27:41.000 --> 00:27:45.140 align:middle line:90%
+that are in the OECD.
+
+00:27:45.140 --> 00:27:48.050 align:middle line:84%
+Just a subset alphabetically of
+countries that are what we call
+
+00:27:48.050 --> 00:27:49.290 align:middle line:90%
+developed countries.
+
+00:27:49.290 --> 00:27:51.740 align:middle line:84%
+From countries that we
+consider our peers, like the UK
+
+00:27:51.740 --> 00:27:54.270 align:middle line:84%
+or Sweden, to countries
+that are poorer,
+
+00:27:54.270 --> 00:27:56.600 align:middle line:90%
+like Czechoslovakia or Turkey.
+
+00:27:56.600 --> 00:27:59.300 align:middle line:84%
+What you show here is
+the share of income
+
+00:27:59.300 --> 00:28:04.770 align:middle line:84%
+held by the bottom 10%, the
+bottom 20%, and the bottom 40%,
+
+00:28:04.770 --> 00:28:08.360 align:middle line:84%
+as well as the top 40%, the
+top 20%, and the top 10%.
+
+00:28:08.360 --> 00:28:10.740 align:middle line:84%
+Just compare the
+bottom two rows.
+
+00:28:10.740 --> 00:28:14.510 align:middle line:84%
+The bottom row is the average
+for all developed countries.
+
+00:28:14.510 --> 00:28:16.680 align:middle line:84%
+So on average, across
+all developed countries,
+
+00:28:16.680 --> 00:28:20.580 align:middle line:84%
+the bottom 10% of people
+have 3% of the income,
+
+00:28:20.580 --> 00:28:24.410 align:middle line:84%
+and the top 10% of people
+have 25% of the income.
+
+00:28:24.410 --> 00:28:29.130 align:middle line:84%
+In the US, the bottom 10%
+have only 1.6% of the income,
+
+00:28:29.130 --> 00:28:34.010 align:middle line:84%
+and the top 10% have
+almost 30% of the income.
+
+00:28:34.010 --> 00:28:35.672 align:middle line:90%
+So the US is unequal.
+
+00:28:35.672 --> 00:28:36.630 align:middle line:90%
+It's much more unequal.
+
+00:28:36.630 --> 00:28:38.790 align:middle line:90%
+Indeed, we are the most unequal.
+
+00:28:38.790 --> 00:28:42.282 align:middle line:84%
+what's considered developed
+country except for Mexico.
+
+00:28:42.282 --> 00:28:44.240 align:middle line:84%
+We're not equal to any
+other country considered
+
+00:28:44.240 --> 00:28:45.330 align:middle line:90%
+a developed country.
+
+00:28:45.330 --> 00:28:48.420 align:middle line:84%
+We're the most unequal except
+for Mexico and maybe Turkey.
+
+00:28:48.420 --> 00:28:51.150 align:middle line:90%
+There's some debate there.
+
+00:28:51.150 --> 00:28:53.840 align:middle line:90%
+So we're very unequal.
+
+00:28:53.840 --> 00:28:59.160 align:middle line:84%
+Now, many people, particularly
+people in these camps,
+
+00:28:59.160 --> 00:29:01.827 align:middle line:84%
+three and four, would say, well,
+look, that's all well and good,
+
+00:29:01.827 --> 00:29:03.660 align:middle line:84%
+but why are you so
+worried about inequality?
+
+00:29:03.660 --> 00:29:07.230 align:middle line:84%
+Sure, we got some rich guys,
+but we don't care about that.
+
+00:29:07.230 --> 00:29:09.830 align:middle line:84%
+We just care that poor
+people have enough to live.
+
+00:29:09.830 --> 00:29:11.280 align:middle line:90%
+That's what matters.
+
+00:29:11.280 --> 00:29:16.700 align:middle line:84%
+We want to focus on what is the
+standard of living of the poor.
+
+00:29:16.700 --> 00:29:20.840 align:middle line:84%
+Well, in other words, they
+want to shift their focus
+
+00:29:20.840 --> 00:29:35.714 align:middle line:84%
+from relative inequality
+versus absolute deprivation.
+
+00:29:35.714 --> 00:29:40.120 align:middle line:90%
+
+
+00:29:40.120 --> 00:29:43.340 align:middle line:84%
+That is, what are people
+actually living on?
+
+00:29:43.340 --> 00:29:45.858 align:middle line:84%
+Well, to do that,
+the problem with that
+
+00:29:45.858 --> 00:29:47.900 align:middle line:84%
+is relative income inequality
+is easy to measure.
+
+00:29:47.900 --> 00:29:49.900 align:middle line:84%
+Just look at what group
+has relative to another.
+
+00:29:49.900 --> 00:29:51.130 align:middle line:90%
+It's unit free.
+
+00:29:51.130 --> 00:29:53.270 align:middle line:84%
+Once you want to measure
+absolute deprivation,
+
+00:29:53.270 --> 00:29:57.640 align:middle line:84%
+you have to make a stand on
+what it means to be deprived.
+
+00:29:57.640 --> 00:30:00.910 align:middle line:84%
+The US has taken such
+a stand and we've
+
+00:30:00.910 --> 00:30:03.435 align:middle line:84%
+created something
+called the poverty line.
+
+00:30:03.435 --> 00:30:06.640 align:middle line:90%
+
+
+00:30:06.640 --> 00:30:09.820 align:middle line:84%
+The poverty line
+is the US measure
+
+00:30:09.820 --> 00:30:14.080 align:middle line:84%
+of what you need to lead a
+minimally acceptable life
+
+00:30:14.080 --> 00:30:19.450 align:middle line:84%
+in the US, below which what
+does it mean to be in poverty.
+
+00:30:19.450 --> 00:30:24.770 align:middle line:84%
+Now, this is a pretty
+foundational concept,
+
+00:30:24.770 --> 00:30:26.115 align:middle line:90%
+yet its origins are very modest.
+
+00:30:26.115 --> 00:30:28.490 align:middle line:84%
+For those of you who think
+that working in the government
+
+00:30:28.490 --> 00:30:29.420 align:middle line:90%
+doesn't involve--
+
+00:30:29.420 --> 00:30:31.753 align:middle line:84%
+for those of you who think
+being a government bureaucrat
+
+00:30:31.753 --> 00:30:33.810 align:middle line:84%
+doesn't have much
+power, in the mid 1960s,
+
+00:30:33.810 --> 00:30:37.440 align:middle line:84%
+a mid-level government
+bureaucrat made this number up.
+
+00:30:37.440 --> 00:30:40.350 align:middle line:84%
+She said, well, look, her
+name was Mollie Orshansky.
+
+00:30:40.350 --> 00:30:42.590 align:middle line:84%
+she said, look, poor
+people spend about a third
+
+00:30:42.590 --> 00:30:44.330 align:middle line:90%
+of their budget on food.
+
+00:30:44.330 --> 00:30:47.180 align:middle line:84%
+Let me just price out what a
+nutritionally adequate diet
+
+00:30:47.180 --> 00:30:49.850 align:middle line:84%
+costs, multiply it
+by three, and we'll
+
+00:30:49.850 --> 00:30:51.530 align:middle line:90%
+call that the poverty line.
+
+00:30:51.530 --> 00:30:55.050 align:middle line:84%
+That exercise,
+updated by inflation,
+
+00:30:55.050 --> 00:30:58.460 align:middle line:84%
+is literally the way today we
+transfer trillions of dollars
+
+00:30:58.460 --> 00:31:00.620 align:middle line:90%
+in the United States.
+
+00:31:00.620 --> 00:31:05.300 align:middle line:84%
+So that has remained our
+standard for what is poor.
+
+00:31:05.300 --> 00:31:09.740 align:middle line:84%
+The poverty line itself
+is shown in figure 23-5.
+
+00:31:09.740 --> 00:31:13.220 align:middle line:84%
+So the poverty line for a family
+of one is considered to be about
+
+00:31:13.220 --> 00:31:15.950 align:middle line:90%
+$13,000.
+
+00:31:15.950 --> 00:31:19.040 align:middle line:84%
+It then doesn't
+double per person,
+
+00:31:19.040 --> 00:31:24.310 align:middle line:84%
+because we view that living
+together has economies of scale.
+
+00:31:24.310 --> 00:31:27.060 align:middle line:84%
+We don't think you need twice
+as much money for two people
+
+00:31:27.060 --> 00:31:30.790 align:middle line:84%
+to live together as you do for
+one person to live together,
+
+00:31:30.790 --> 00:31:33.280 align:middle line:84%
+because for two
+bedroom apartment,
+
+00:31:33.280 --> 00:31:36.300 align:middle line:84%
+it's typically not twice a one
+bedroom apartment, certainly.
+
+00:31:36.300 --> 00:31:38.650 align:middle line:84%
+So basically, there's
+economies of scale.
+
+00:31:38.650 --> 00:31:41.020 align:middle line:84%
+So it doesn't double, but
+it goes up thereafter.
+
+00:31:41.020 --> 00:31:43.080 align:middle line:84%
+So a family of four we
+think is a poverty line
+
+00:31:43.080 --> 00:31:45.990 align:middle line:84%
+of about twice the poverty
+line for an individual.
+
+00:31:45.990 --> 00:31:49.720 align:middle line:90%
+Now, is that a fair number?
+
+00:31:49.720 --> 00:31:50.470 align:middle line:90%
+Is that correct?
+
+00:31:50.470 --> 00:31:52.240 align:middle line:84%
+Well that's a debate
+for another day.
+
+00:31:52.240 --> 00:31:53.260 align:middle line:90%
+You can come to 1441.
+
+00:31:53.260 --> 00:31:55.077 align:middle line:84%
+We spent a lot of
+time talking about it.
+
+00:31:55.077 --> 00:31:57.160 align:middle line:84%
+It's a very controversial
+number for many reasons.
+
+00:31:57.160 --> 00:31:58.870 align:middle line:84%
+But let's take that
+as a given for now.
+
+00:31:58.870 --> 00:32:00.620 align:middle line:84%
+What does it imply has
+happened over time?
+
+00:32:00.620 --> 00:32:04.570 align:middle line:84%
+Well, look at figure 23-6, which
+shows poverty rates over time.
+
+00:32:04.570 --> 00:32:09.870 align:middle line:84%
+What you see, if you look at the
+blue line, that's all people.
+
+00:32:09.870 --> 00:32:11.880 align:middle line:84%
+You see for all
+people, poverty rates
+
+00:32:11.880 --> 00:32:16.230 align:middle line:84%
+fell dramatically
+until about 1979,
+
+00:32:16.230 --> 00:32:20.160 align:middle line:84%
+and then have been
+pretty flat since.
+
+00:32:20.160 --> 00:32:21.800 align:middle line:84%
+That's a combination
+of a dramatic fall
+
+00:32:21.800 --> 00:32:23.070 align:middle line:90%
+in poverty for those--
+
+00:32:23.070 --> 00:32:24.570 align:middle line:84%
+I'm sorry, that's
+not the blue line.
+
+00:32:24.570 --> 00:32:25.220 align:middle line:90%
+Yeah.
+
+00:32:25.220 --> 00:32:25.895 align:middle line:90%
+Let's see.
+
+00:32:25.895 --> 00:32:27.270 align:middle line:84%
+No, I'm sorry,
+the blue line is--
+
+00:32:27.270 --> 00:32:27.780 align:middle line:90%
+I'm sorry.
+
+00:32:27.780 --> 00:32:28.905 align:middle line:90%
+The red line is all people.
+
+00:32:28.905 --> 00:32:29.550 align:middle line:90%
+My bad.
+
+00:32:29.550 --> 00:32:32.490 align:middle line:84%
+It fell dramatically
+until about 1970,
+
+00:32:32.490 --> 00:32:33.750 align:middle line:90%
+and then it's been flat since.
+
+00:32:33.750 --> 00:32:35.540 align:middle line:84%
+That's a combination
+of a dramatic fall
+
+00:32:35.540 --> 00:32:38.790 align:middle line:84%
+in poverty for the elderly,
+which is the blue line.
+
+00:32:38.790 --> 00:32:42.800 align:middle line:84%
+And actually, poverty kind of
+has been risen a bit for youth.
+
+00:32:42.800 --> 00:32:44.270 align:middle line:90%
+That's under 18.
+
+00:32:44.270 --> 00:32:46.790 align:middle line:84%
+But the bottom line is you look
+at this line from about 1980
+
+00:32:46.790 --> 00:32:49.670 align:middle line:84%
+onward and it all
+looks pretty flat.
+
+00:32:49.670 --> 00:32:57.140 align:middle line:84%
+Contrast that to I'll go all
+the way back to table 23-2.
+
+00:32:57.140 --> 00:33:00.260 align:middle line:84%
+Table 23-2 seemed to show that
+inequality has gotten a ton
+
+00:33:00.260 --> 00:33:02.600 align:middle line:90%
+worse since 1980.
+
+00:33:02.600 --> 00:33:05.600 align:middle line:84%
+So how you feel about what's
+happened to American society
+
+00:33:05.600 --> 00:33:09.510 align:middle line:84%
+depends very much on how
+you feel about table 23-2,
+
+00:33:09.510 --> 00:33:13.310 align:middle line:90%
+figure 23-2 versus figure 23-6.
+
+00:33:13.310 --> 00:33:16.190 align:middle line:84%
+Do we care about what's
+happened relatively,
+
+00:33:16.190 --> 00:33:19.070 align:middle line:84%
+which is the rich relative
+to the poor, which
+
+00:33:19.070 --> 00:33:22.580 align:middle line:84%
+approach one and two would
+say we should care about.
+
+00:33:22.580 --> 00:33:25.310 align:middle line:84%
+Or do we care what just
+happened absolutely,
+
+00:33:25.310 --> 00:33:27.050 align:middle line:84%
+which is what the
+poor have, which
+
+00:33:27.050 --> 00:33:29.750 align:middle line:84%
+is what approach four says
+we should worry about?
+
+00:33:29.750 --> 00:33:32.510 align:middle line:90%
+And there's no right answer.
+
+00:33:32.510 --> 00:33:35.060 align:middle line:84%
+But how you think
+about it determines
+
+00:33:35.060 --> 00:33:42.950 align:middle line:84%
+how you're going to end up
+thinking about the problem.
+
+00:33:42.950 --> 00:33:46.940 align:middle line:84%
+To my mind, I think
+you want some of both.
+
+00:33:46.940 --> 00:33:49.730 align:middle line:84%
+But to my mind, the
+simplest and most
+
+00:33:49.730 --> 00:33:53.610 align:middle line:84%
+striking way to think about
+this is the following example,
+
+00:33:53.610 --> 00:33:55.880 align:middle line:90%
+which is just stunning.
+
+00:33:55.880 --> 00:33:59.127 align:middle line:84%
+Many of you may remember
+about 10 years ago
+
+00:33:59.127 --> 00:34:01.460 align:middle line:84%
+there were the-- maybe less--
+there was the Freddie Gray
+
+00:34:01.460 --> 00:34:02.370 align:middle line:90%
+riots.
+
+00:34:02.370 --> 00:34:05.600 align:middle line:84%
+Freddie Gray was a prisoner
+arrested in a poor neighborhood
+
+00:34:05.600 --> 00:34:06.420 align:middle line:90%
+of Baltimore.
+
+00:34:06.420 --> 00:34:08.170 align:middle line:84%
+He was killed in the
+police car on the way
+
+00:34:08.170 --> 00:34:09.860 align:middle line:90%
+to the police station.
+
+00:34:09.860 --> 00:34:12.960 align:middle line:84%
+It was one of the founding
+events of Black Lives Matter
+
+00:34:12.960 --> 00:34:13.460 align:middle line:90%
+movement.
+
+00:34:13.460 --> 00:34:17.210 align:middle line:84%
+Led to a lot of riots and
+things like that in Baltimore.
+
+00:34:17.210 --> 00:34:20.590 align:middle line:84%
+Those riots highlighted
+how much inequality
+
+00:34:20.590 --> 00:34:22.300 align:middle line:90%
+there is in Baltimore.
+
+00:34:22.300 --> 00:34:24.255 align:middle line:90%
+Go to figure--
+
+00:34:24.255 --> 00:34:26.630 align:middle line:84%
+I think, one of the most
+stunning figures I've ever seen.
+
+00:34:26.630 --> 00:34:28.900 align:middle line:90%
+Figure 23-7.
+
+00:34:28.900 --> 00:34:33.040 align:middle line:84%
+This figure, this is just
+a graph of Baltimore.
+
+00:34:33.040 --> 00:34:36.610 align:middle line:84%
+This shows neighborhoods
+in Baltimore
+
+00:34:36.610 --> 00:34:39.500 align:middle line:84%
+and the life expectancy
+in each neighborhood.
+
+00:34:39.500 --> 00:34:40.880 align:middle line:90%
+How long you expect to live.
+
+00:34:40.880 --> 00:34:43.120 align:middle line:84%
+And I'm going to highlight
+two neighborhoods.
+
+00:34:43.120 --> 00:34:47.650 align:middle line:84%
+Sandtown-WInchester, which is
+where Freddie Gray was from,
+
+00:34:47.650 --> 00:34:53.800 align:middle line:84%
+and Roland Park, which
+is three miles away.
+
+00:34:53.800 --> 00:34:57.550 align:middle line:84%
+Where Freddie Gray was from,
+the average life expectancy--
+
+00:34:57.550 --> 00:34:58.580 align:middle line:90%
+let's do Roland Park.
+
+00:34:58.580 --> 00:35:01.210 align:middle line:84%
+Roland Park is a wealthy
+neighborhood, typical wealthy
+
+00:35:01.210 --> 00:35:02.120 align:middle line:90%
+suburb.
+
+00:35:02.120 --> 00:35:04.700 align:middle line:84%
+The average life
+expectancy there is 84.
+
+00:35:04.700 --> 00:35:06.970 align:middle line:90%
+That's above the US average.
+
+00:35:06.970 --> 00:35:10.100 align:middle line:84%
+Three miles away, where
+Freddie Gray is from,
+
+00:35:10.100 --> 00:35:12.790 align:middle line:84%
+the average life
+expectancy was 67.
+
+00:35:12.790 --> 00:35:17.460 align:middle line:84%
+That is below the life
+expectancy of North Korea.
+
+00:35:17.460 --> 00:35:22.260 align:middle line:84%
+Three miles and a 17 year
+difference in how long you can
+
+00:35:22.260 --> 00:35:24.630 align:middle line:90%
+expect to live.
+
+00:35:24.630 --> 00:35:26.310 align:middle line:84%
+I don't see how anyone
+can look at that
+
+00:35:26.310 --> 00:35:28.260 align:middle line:90%
+and not care about inequality.
+
+00:35:28.260 --> 00:35:30.330 align:middle line:84%
+How can you not
+care about a world
+
+00:35:30.330 --> 00:35:32.400 align:middle line:84%
+where people living
+three miles apart
+
+00:35:32.400 --> 00:35:36.540 align:middle line:84%
+have a 17 year difference in
+how long they expect to live?
+
+00:35:36.540 --> 00:35:37.950 align:middle line:90%
+What's going on?
+
+00:35:37.950 --> 00:35:40.800 align:middle line:84%
+Three miles away, the
+average income in Sandtown
+
+00:35:40.800 --> 00:35:43.815 align:middle line:84%
+is four times the average--
+the average income, sorry,
+
+00:35:43.815 --> 00:35:47.140 align:middle line:84%
+in Roland Park is 4 times the
+average income in Sandtown.
+
+00:35:47.140 --> 00:35:50.290 align:middle line:84%
+In Roland Park, 2.5% of
+kids live in poverty.
+
+00:35:50.290 --> 00:35:55.560 align:middle line:84%
+In Sandtown, 55% of
+kids live in poverty.
+
+00:35:55.560 --> 00:35:57.300 align:middle line:90%
+Three miles.
+
+00:35:57.300 --> 00:36:02.010 align:middle line:84%
+And the odds a kid lives in
+poverty is 20 times different.
+
+00:36:02.010 --> 00:36:04.140 align:middle line:84%
+These are the reasons
+why many of us
+
+00:36:04.140 --> 00:36:06.730 align:middle line:84%
+feel very strongly we need
+to address inequality,
+
+00:36:06.730 --> 00:36:09.420 align:middle line:84%
+as well as simply
+absolute deprivation.
+
+00:36:09.420 --> 00:36:12.720 align:middle line:90%
+OK, questions about that?
+
+00:36:12.720 --> 00:36:15.630 align:middle line:84%
+Now, with that in
+mind, let's talk
+
+00:36:15.630 --> 00:36:20.290 align:middle line:90%
+about what do we do about it?
+
+00:36:20.290 --> 00:36:23.493 align:middle line:84%
+So let's say I've got
+you at least motivated.
+
+00:36:23.493 --> 00:36:25.410 align:middle line:84%
+Let's say you came in
+this not really thinking
+
+00:36:25.410 --> 00:36:26.290 align:middle line:90%
+about rich versus poor.
+
+00:36:26.290 --> 00:36:27.330 align:middle line:84%
+Hopefully this has
+motivated you to think
+
+00:36:27.330 --> 00:36:29.730 align:middle line:84%
+it's an interesting problem
+and think about maybe
+
+00:36:29.730 --> 00:36:32.940 align:middle line:84%
+it's something we might
+want to do something about.
+
+00:36:32.940 --> 00:36:38.490 align:middle line:84%
+Well, to do so, we run
+into an important problem.
+
+00:36:38.490 --> 00:36:40.480 align:middle line:84%
+Because remember, we're
+the dismal science.
+
+00:36:40.480 --> 00:36:42.420 align:middle line:90%
+Nothing's easy.
+
+00:36:42.420 --> 00:36:51.100 align:middle line:84%
+The problem is the efficiency
+costs of redistribution.
+
+00:36:51.100 --> 00:36:54.120 align:middle line:84%
+Remember, I said
+life isn't typically
+
+00:36:54.120 --> 00:36:56.700 align:middle line:84%
+like our example of
+perfect competition
+
+00:36:56.700 --> 00:36:58.840 align:middle line:84%
+versus perfectly price
+discriminating monopolist.
+
+00:36:58.840 --> 00:37:03.000 align:middle line:84%
+Typically, in life, if we want
+to take money from one group
+
+00:37:03.000 --> 00:37:06.060 align:middle line:84%
+and give it to another,
+there's a leak in the bucket.
+
+00:37:06.060 --> 00:37:08.790 align:middle line:90%
+What is that leak in the bucket?
+
+00:37:08.790 --> 00:37:11.650 align:middle line:84%
+OK, well, there's
+fundamentally two leaks.
+
+00:37:11.650 --> 00:37:14.700 align:middle line:84%
+So let's say the way we do
+redistribution in reality
+
+00:37:14.700 --> 00:37:18.805 align:middle line:84%
+is we tax the rich and
+give money to the poor.
+
+00:37:18.805 --> 00:37:21.660 align:middle line:90%
+
+
+00:37:21.660 --> 00:37:25.580 align:middle line:84%
+Well, that leads to
+two sources of leakage.
+
+00:37:25.580 --> 00:37:33.783 align:middle line:84%
+The first source of leakage is
+the deadweight loss of taxation.
+
+00:37:33.783 --> 00:37:36.740 align:middle line:90%
+
+
+00:37:36.740 --> 00:37:42.150 align:middle line:84%
+When you tax an activity,
+you create less of it.
+
+00:37:42.150 --> 00:37:45.170 align:middle line:84%
+And that has a deadweight
+loss, because there
+
+00:37:45.170 --> 00:37:49.610 align:middle line:84%
+are socially optimal trades
+that no longer get made.
+
+00:37:49.610 --> 00:37:52.070 align:middle line:84%
+That's the first
+source of leakage.
+
+00:37:52.070 --> 00:37:57.410 align:middle line:84%
+The second source of leakage
+is the deadweight loss
+
+00:37:57.410 --> 00:38:00.920 align:middle line:84%
+of transfers, which is
+a little more subtle,
+
+00:38:00.920 --> 00:38:03.650 align:middle line:90%
+but actually works the same way.
+
+00:38:03.650 --> 00:38:08.400 align:middle line:84%
+When you subsidize a lack
+of economic activity,
+
+00:38:08.400 --> 00:38:09.960 align:middle line:90%
+you create more of it.
+
+00:38:09.960 --> 00:38:13.400 align:middle line:84%
+That's the moral hazard problem
+we talked about last time.
+
+00:38:13.400 --> 00:38:17.040 align:middle line:84%
+So to tax something activity,
+you create less of it.
+
+00:38:17.040 --> 00:38:21.680 align:middle line:84%
+When you subsidize a lack of
+activity, you create more of it.
+
+00:38:21.680 --> 00:38:25.770 align:middle line:84%
+Transferring from rich to poor
+involves both ends of that.
+
+00:38:25.770 --> 00:38:29.570 align:middle line:84%
+So there's double
+deadweight loss you create.
+
+00:38:29.570 --> 00:38:33.590 align:middle line:84%
+So to see that, we're going
+to go through a fairly large
+
+00:38:33.590 --> 00:38:34.320 align:middle line:90%
+example here.
+
+00:38:34.320 --> 00:38:37.070 align:middle line:84%
+We're going to end the lecture
+with a strong example, which
+
+00:38:37.070 --> 00:38:38.900 align:middle line:90%
+illustrates this point.
+
+00:38:38.900 --> 00:38:45.240 align:middle line:84%
+In this example, we're going to
+say everyone earns $20 an hour.
+
+00:38:45.240 --> 00:38:47.000 align:middle line:84%
+So our example, the
+wage for everyone
+
+00:38:47.000 --> 00:38:48.840 align:middle line:90%
+is decided to be $20 an hour.
+
+00:38:48.840 --> 00:38:53.330 align:middle line:84%
+So everyone has the same
+underlying marginal product
+
+00:38:53.330 --> 00:38:54.680 align:middle line:90%
+of labor.
+
+00:38:54.680 --> 00:38:58.970 align:middle line:84%
+Everyone is $20 an hour marginal
+revenue product of labor.
+
+00:38:58.970 --> 00:39:02.760 align:middle line:84%
+But different people earn
+different amounts of income.
+
+00:39:02.760 --> 00:39:04.530 align:middle line:90%
+And society's utilitarian.
+
+00:39:04.530 --> 00:39:07.310 align:middle line:84%
+The government is utilitarian,
+so it cares about that.
+
+00:39:07.310 --> 00:39:09.440 align:middle line:84%
+There are different
+amounts of income.
+
+00:39:09.440 --> 00:39:13.660 align:middle line:84%
+So let's say that the government
+wants to make sure that there's
+
+00:39:13.660 --> 00:39:15.590 align:middle line:90%
+a minimum guarantee.
+
+00:39:15.590 --> 00:39:18.092 align:middle line:84%
+The government is a
+commodity egalitarian.
+
+00:39:18.092 --> 00:39:19.550 align:middle line:84%
+The government
+says, you know what?
+
+00:39:19.550 --> 00:39:24.220 align:middle line:84%
+I want to make sure there's a
+minimum guarantee of $5,000.
+
+00:39:24.220 --> 00:39:27.520 align:middle line:84%
+I want to make sure that
+everyone in society has at least
+
+00:39:27.520 --> 00:39:31.330 align:middle line:84%
+$5,000, because I feel like you
+can't survive with less than
+
+00:39:31.330 --> 00:39:33.700 align:middle line:90%
+$5,000.
+
+00:39:33.700 --> 00:39:35.710 align:middle line:90%
+But I have to pay for that.
+
+00:39:35.710 --> 00:39:39.520 align:middle line:84%
+So the way I'm going to pay for
+that, I'm going to have a tax.
+
+00:39:39.520 --> 00:39:45.083 align:middle line:84%
+And the tax is going to be
+that anyone with income--
+
+00:39:45.083 --> 00:39:49.210 align:middle line:90%
+
+
+00:39:49.210 --> 00:39:49.880 align:middle line:90%
+oh, I'm sorry.
+
+00:39:49.880 --> 00:39:50.510 align:middle line:90%
+Let me go back.
+
+00:39:50.510 --> 00:39:51.328 align:middle line:90%
+So let me go back.
+
+00:39:51.328 --> 00:39:52.370 align:middle line:90%
+Let me finish this first.
+
+00:39:52.370 --> 00:39:53.630 align:middle line:90%
+There's a guarantee of $5,000.
+
+00:39:53.630 --> 00:39:54.800 align:middle line:90%
+But here's the thing.
+
+00:39:54.800 --> 00:39:56.540 align:middle line:84%
+I'm not going to
+give everyone $5,000.
+
+00:39:56.540 --> 00:39:58.760 align:middle line:84%
+I'll make sure
+everybody has $5,000.
+
+00:39:58.760 --> 00:40:00.850 align:middle line:84%
+But if you have
+some money already,
+
+00:40:00.850 --> 00:40:02.600 align:middle line:84%
+I don't want to guarantee
+you have $7,000.
+
+00:40:02.600 --> 00:40:03.770 align:middle line:84%
+I want to make sure
+you have $5,000.
+
+00:40:03.770 --> 00:40:05.353 align:middle line:84%
+So what I'm going
+to do is I'll set up
+
+00:40:05.353 --> 00:40:08.210 align:middle line:84%
+a transfer program that's what
+we call a negative income tax.
+
+00:40:08.210 --> 00:40:12.330 align:middle line:84%
+The way it works is if you
+have 0, I give you $5,000.
+
+00:40:12.330 --> 00:40:15.280 align:middle line:90%
+You have 100, I give you 4,900.
+
+00:40:15.280 --> 00:40:17.380 align:middle line:84%
+If you have 1,000,
+I give you 4,000.
+
+00:40:17.380 --> 00:40:20.740 align:middle line:84%
+That is, I top up your
+income to get you to 5,000.
+
+00:40:20.740 --> 00:40:23.190 align:middle line:84%
+In particular, I
+give you a transfer.
+
+00:40:23.190 --> 00:40:32.760 align:middle line:84%
+I give you a transfer, which
+is equal to the max of 0 comma
+
+00:40:32.760 --> 00:40:36.270 align:middle line:90%
+5,000 minus y.
+
+00:40:36.270 --> 00:40:39.390 align:middle line:90%
+That's the transfer I give you.
+
+00:40:39.390 --> 00:40:42.190 align:middle line:84%
+If your income is above
+5,000, I give you nothing.
+
+00:40:42.190 --> 00:40:44.670 align:middle line:84%
+If your income's below 5,000,
+I give you enough to get up
+
+00:40:44.670 --> 00:40:45.700 align:middle line:90%
+to 5,000.
+
+00:40:45.700 --> 00:40:48.120 align:middle line:84%
+That's how I implement my
+commodity egalitarianism
+
+00:40:48.120 --> 00:40:49.320 align:middle line:90%
+solution.
+
+00:40:49.320 --> 00:40:51.090 align:middle line:90%
+I get everyone up to 5,000.
+
+00:40:51.090 --> 00:40:52.890 align:middle line:90%
+People clear on that?
+
+00:40:52.890 --> 00:40:55.980 align:middle line:90%
+I get everyone up to 5,000.
+
+00:40:55.980 --> 00:40:59.490 align:middle line:84%
+And to finance this,
+I'm going to have a tax.
+
+00:40:59.490 --> 00:41:03.660 align:middle line:84%
+The tax is going to
+be only on the rich.
+
+00:41:03.660 --> 00:41:07.290 align:middle line:84%
+So what I'm going to do is
+I'm going to say anyone whose
+
+00:41:07.290 --> 00:41:15.960 align:middle line:84%
+earnings is above $20,000 is
+going to pay a 50% tax rate
+
+00:41:15.960 --> 00:41:19.170 align:middle line:90%
+above 20K.
+
+00:41:19.170 --> 00:41:20.920 align:middle line:90%
+Just on your earnings above 20K.
+
+00:41:20.920 --> 00:41:24.370 align:middle line:84%
+So all earnings below
+20k I don't touch.
+
+00:41:24.370 --> 00:41:27.570 align:middle line:84%
+But on any earnings above 20K,
+I'm going to take back half
+
+00:41:27.570 --> 00:41:29.750 align:middle line:90%
+of it to finance this program.
+
+00:41:29.750 --> 00:41:32.400 align:middle line:90%
+
+
+00:41:32.400 --> 00:41:35.790 align:middle line:84%
+That's the way the
+program is going to work.
+
+00:41:35.790 --> 00:41:40.080 align:middle line:84%
+Well, let's see how that affects
+people's budget constraint.
+
+00:41:40.080 --> 00:41:42.840 align:middle line:90%
+Let's go to figure 23-8.
+
+00:41:42.840 --> 00:41:45.680 align:middle line:84%
+This is a standard leisure
+consumption trade off.
+
+00:41:45.680 --> 00:41:48.240 align:middle line:90%
+
+
+00:41:48.240 --> 00:41:50.380 align:middle line:84%
+People, remember, I
+said earn $20 an hour.
+
+00:41:50.380 --> 00:41:52.380 align:middle line:84%
+So without the government,
+the budget constraint
+
+00:41:52.380 --> 00:41:53.250 align:middle line:90%
+is the black line.
+
+00:41:53.250 --> 00:42:00.280 align:middle line:84%
+They can work up to 2,000 hours
+a year and have no consumption.
+
+00:42:00.280 --> 00:42:02.280 align:middle line:84%
+I'm sorry, they take 2,000
+hours a year leisure.
+
+00:42:02.280 --> 00:42:03.040 align:middle line:90%
+My bad.
+
+00:42:03.040 --> 00:42:04.380 align:middle line:90%
+Leisure is on the x-axis.
+
+00:42:04.380 --> 00:42:08.700 align:middle line:84%
+2,000 hours of leisure and have
+no consumption or take 0 leisure
+
+00:42:08.700 --> 00:42:10.910 align:middle line:84%
+and have a 40,000
+in consumption.
+
+00:42:10.910 --> 00:42:13.460 align:middle line:84%
+And let's assume we're going
+to measure price of goods
+
+00:42:13.460 --> 00:42:14.070 align:middle line:90%
+is all one.
+
+00:42:14.070 --> 00:42:16.290 align:middle line:84%
+So consumption is just
+this consumption bundle.
+
+00:42:16.290 --> 00:42:18.170 align:middle line:84%
+Like we talked
+about this numeraire
+
+00:42:18.170 --> 00:42:20.480 align:middle line:84%
+good idea, that basically we
+think of dollars and units
+
+00:42:20.480 --> 00:42:22.310 align:middle line:90%
+of consumption interchangeably.
+
+00:42:22.310 --> 00:42:24.840 align:middle line:84%
+So basically,
+consumption costs $1.00.
+
+00:42:24.840 --> 00:42:26.670 align:middle line:84%
+The price of
+consumption is $1.00.
+
+00:42:26.670 --> 00:42:28.580 align:middle line:84%
+So basically, the
+trade off is simply
+
+00:42:28.580 --> 00:42:30.680 align:middle line:84%
+for every hour I
+take of leisure,
+
+00:42:30.680 --> 00:42:34.130 align:middle line:90%
+I give up $20 of consumption.
+
+00:42:34.130 --> 00:42:37.130 align:middle line:84%
+And that leads to
+that black line.
+
+00:42:37.130 --> 00:42:40.350 align:middle line:84%
+The program I just described
+changes that line as follows.
+
+00:42:40.350 --> 00:42:49.433 align:middle line:84%
+First of all, on the left hand
+side, if you take, first of all,
+
+00:42:49.433 --> 00:42:50.850 align:middle line:84%
+I'm sorry, on the
+right hand side.
+
+00:42:50.850 --> 00:42:51.350 align:middle line:90%
+My bad.
+
+00:42:51.350 --> 00:42:58.220 align:middle line:84%
+On the right hand side, if
+you take more than 1,750 hours
+
+00:42:58.220 --> 00:43:02.400 align:middle line:84%
+of leisure, we're going
+to give you money.
+
+00:43:02.400 --> 00:43:03.140 align:middle line:90%
+Why?
+
+00:43:03.140 --> 00:43:06.840 align:middle line:84%
+Because if you take less
+than $750 of leisure,
+
+00:43:06.840 --> 00:43:09.240 align:middle line:84%
+you're going to have
+more than $5,000 already.
+
+00:43:09.240 --> 00:43:10.470 align:middle line:90%
+Look at the x.
+
+00:43:10.470 --> 00:43:11.850 align:middle line:90%
+Look at the y-axis.
+
+00:43:11.850 --> 00:43:15.320 align:middle line:84%
+750 hours of leisure
+at a $20 wage
+
+00:43:15.320 --> 00:43:16.915 align:middle line:90%
+means you're working 250 hours.
+
+00:43:16.915 --> 00:43:19.790 align:middle line:84%
+It means you got
+$5,000 in income.
+
+00:43:19.790 --> 00:43:22.610 align:middle line:90%
+So your income's below $5,000.
+
+00:43:22.610 --> 00:43:27.080 align:middle line:84%
+That means you must be
+taking more than 1,750 hours
+
+00:43:27.080 --> 00:43:28.220 align:middle line:90%
+of leisure.
+
+00:43:28.220 --> 00:43:30.510 align:middle line:84%
+For those people who are
+simply going to say, look,
+
+00:43:30.510 --> 00:43:33.628 align:middle line:84%
+we're going to make sure
+you have at least $5,000.
+
+00:43:33.628 --> 00:43:35.420 align:middle line:84%
+What does that do to
+the budget constraint?
+
+00:43:35.420 --> 00:43:40.610 align:middle line:84%
+That says it becomes flat from
+the point of 1,750 all the way
+
+00:43:40.610 --> 00:43:43.490 align:middle line:84%
+to the point of 2,000
+and then drops back down.
+
+00:43:43.490 --> 00:43:45.960 align:middle line:84%
+The new budget constraint on
+the right is the red segment.
+
+00:43:45.960 --> 00:43:46.650 align:middle line:90%
+It's the flat segment.
+
+00:43:46.650 --> 00:43:49.233 align:middle line:84%
+Because we're saying no matter
+how much leisure you take above
+
+00:43:49.233 --> 00:43:53.120 align:middle line:84%
+1,750, you always
+get $5,000 in income.
+
+00:43:53.120 --> 00:43:56.720 align:middle line:84%
+We just send you a
+check for the rest.
+
+00:43:56.720 --> 00:44:02.210 align:middle line:84%
+Likewise, we're going to pay for
+that by a tax on those who earn
+
+00:44:02.210 --> 00:44:05.160 align:middle line:90%
+above $20,000.
+
+00:44:05.160 --> 00:44:08.710 align:middle line:84%
+Well, at $20 an hour, that means
+people who take less than 1,000
+
+00:44:08.710 --> 00:44:12.920 align:middle line:84%
+hours of leisure are the ones
+who earn more than $20,000.
+
+00:44:12.920 --> 00:44:15.530 align:middle line:84%
+So on those people,
+we're taxing them 50%.
+
+00:44:15.530 --> 00:44:18.380 align:middle line:84%
+So that lowers the slope
+of the budget constraint.
+
+00:44:18.380 --> 00:44:23.380 align:middle line:84%
+Now for every hour
+you work above 1,000,
+
+00:44:23.380 --> 00:44:26.770 align:middle line:90%
+you take home only $10 an hour.
+
+00:44:26.770 --> 00:44:29.900 align:middle line:84%
+So that lowers the
+opportunity cost of work,
+
+00:44:29.900 --> 00:44:33.360 align:middle line:84%
+lowers the budget constraint
+to the upper left right side.
+
+00:44:33.360 --> 00:44:35.890 align:middle line:90%
+
+
+00:44:35.890 --> 00:44:38.500 align:middle line:90%
+Questions about that?
+
+00:44:38.500 --> 00:44:46.450 align:middle line:84%
+Now, let's assume that there's
+three people in this world.
+
+00:44:46.450 --> 00:44:52.150 align:middle line:84%
+Person A and B have the
+same utility function.
+
+00:44:52.150 --> 00:45:00.040 align:middle line:84%
+Their utility function is U
+equals C to the 3/4 times L
+
+00:45:00.040 --> 00:45:00.910 align:middle line:90%
+to the 1/4.
+
+00:45:00.910 --> 00:45:05.220 align:middle line:90%
+
+
+00:45:05.220 --> 00:45:08.590 align:middle line:84%
+Person C has a
+differentiable function.
+
+00:45:08.590 --> 00:45:15.033 align:middle line:84%
+They have C to the
+1/9 L to the 8/9.
+
+00:45:15.033 --> 00:45:19.450 align:middle line:90%
+
+
+00:45:19.450 --> 00:45:24.580 align:middle line:84%
+So person C really likes leisure
+relative to person A and B.
+
+00:45:24.580 --> 00:45:27.870 align:middle line:84%
+Person A and B have a 3/4
+wait on consumption versus 1/4
+
+00:45:27.870 --> 00:45:28.630 align:middle line:90%
+on leisure.
+
+00:45:28.630 --> 00:45:30.880 align:middle line:84%
+Person C has a 1/8 ninth
+weighted consumption relative
+
+00:45:30.880 --> 00:45:31.690 align:middle line:90%
+to 8/9 on leisure.
+
+00:45:31.690 --> 00:45:34.508 align:middle line:90%
+Person C likes leisure.
+
+00:45:34.508 --> 00:45:35.675 align:middle line:90%
+That's the utility function.
+
+00:45:35.675 --> 00:45:39.910 align:middle line:90%
+
+
+00:45:39.910 --> 00:45:45.270 align:middle line:84%
+Now, in the optimal
+choice set, people
+
+00:45:45.270 --> 00:45:52.050 align:middle line:84%
+are going to set their
+MRS equal to their MRT.
+
+00:45:52.050 --> 00:45:54.300 align:middle line:84%
+That's going to be the choice
+people are going to make
+
+00:45:54.300 --> 00:45:55.440 align:middle line:90%
+in the optimal choice set.
+
+00:45:55.440 --> 00:45:58.470 align:middle line:90%
+
+
+00:45:58.470 --> 00:46:02.500 align:middle line:84%
+So basically, what they're going
+to do is they're going to find,
+
+00:46:02.500 --> 00:46:05.200 align:middle line:84%
+given this budget constraint,
+the one I depicted in figure
+
+00:46:05.200 --> 00:46:09.100 align:middle line:84%
+23-8, what is their
+optimal choice?
+
+00:46:09.100 --> 00:46:17.320 align:middle line:84%
+And what we're going to see
+is that without the government
+
+00:46:17.320 --> 00:46:19.400 align:middle line:84%
+scheme, we'll see
+that in figure 23-9,
+
+00:46:19.400 --> 00:46:23.390 align:middle line:84%
+and we'll solve the math
+in section of this example.
+
+00:46:23.390 --> 00:46:25.815 align:middle line:84%
+We'll solve the math in section
+So you can go through it.
+
+00:46:25.815 --> 00:46:27.440 align:middle line:84%
+But I'm showing you
+what the answer is.
+
+00:46:27.440 --> 00:46:29.273 align:middle line:84%
+So we'll go through the
+math in the section.
+
+00:46:29.273 --> 00:46:32.650 align:middle line:84%
+You'll see person
+A and B will choose
+
+00:46:32.650 --> 00:46:36.290 align:middle line:84%
+to be at that intersection on
+the left on the black line, A1,
+
+00:46:36.290 --> 00:46:37.270 align:middle line:90%
+B1.
+
+00:46:37.270 --> 00:46:38.740 align:middle line:90%
+That is the choice they'll make.
+
+00:46:38.740 --> 00:46:41.620 align:middle line:84%
+Given this budget constraint
+and given these preferences,
+
+00:46:41.620 --> 00:46:46.510 align:middle line:84%
+they will choose and figure 23-9
+to be the A1 B1 intersection.
+
+00:46:46.510 --> 00:46:49.480 align:middle line:84%
+Unsurprisingly,
+person C will choose
+
+00:46:49.480 --> 00:46:52.190 align:middle line:84%
+to be way down on the right
+at the C1 intersection.
+
+00:46:52.190 --> 00:46:52.690 align:middle line:90%
+Why?
+
+00:46:52.690 --> 00:46:54.370 align:middle line:90%
+Because they love leisure.
+
+00:46:54.370 --> 00:46:56.900 align:middle line:84%
+Person C cares way more
+about leisure consumption.
+
+00:46:56.900 --> 00:46:59.290 align:middle line:90%
+So way down on the right.
+
+00:46:59.290 --> 00:47:00.410 align:middle line:90%
+We'll work out the math.
+
+00:47:00.410 --> 00:47:01.910 align:middle line:90%
+Just take my word.
+
+00:47:01.910 --> 00:47:04.220 align:middle line:90%
+That's what the math delivers.
+
+00:47:04.220 --> 00:47:07.100 align:middle line:84%
+Now we put in the tax
+and transfer scheme.
+
+00:47:07.100 --> 00:47:08.760 align:middle line:90%
+What happens to person C?
+
+00:47:08.760 --> 00:47:10.113 align:middle line:90%
+Why do they move to C2?
+
+00:47:10.113 --> 00:47:12.830 align:middle line:90%
+
+
+00:47:12.830 --> 00:47:15.020 align:middle line:90%
+Why do they move to C2?
+
+00:47:15.020 --> 00:47:16.700 align:middle line:84%
+Well, if you think
+about it, think
+
+00:47:16.700 --> 00:47:19.280 align:middle line:84%
+about income and substitution
+effects for person
+
+00:47:19.280 --> 00:47:24.650 align:middle line:84%
+C. The substitution effect
+is when you're at person C,
+
+00:47:24.650 --> 00:47:29.570 align:middle line:84%
+there is a 100% tax
+on your earnings.
+
+00:47:29.570 --> 00:47:30.260 align:middle line:90%
+Look at this.
+
+00:47:30.260 --> 00:47:31.350 align:middle line:90%
+100% tax.
+
+00:47:31.350 --> 00:47:35.720 align:middle line:84%
+Because every dollar you earn,
+you get less in transfer.
+
+00:47:35.720 --> 00:47:39.470 align:middle line:84%
+Substitution effect
+says don't work.
+
+00:47:39.470 --> 00:47:42.560 align:middle line:84%
+Because if you work,
+you get nothing.
+
+00:47:42.560 --> 00:47:45.450 align:middle line:84%
+The income effect
+is you're richer.
+
+00:47:45.450 --> 00:47:46.890 align:middle line:90%
+You're getting a transfer.
+
+00:47:46.890 --> 00:47:49.250 align:middle line:84%
+Single effect also
+says don't work.
+
+00:47:49.250 --> 00:47:50.513 align:middle line:90%
+So they don't work.
+
+00:47:50.513 --> 00:47:52.680 align:middle line:84%
+Turns out if you pay people
+not to work, they won't.
+
+00:47:52.680 --> 00:47:54.830 align:middle line:84%
+We learned that in the
+Netherlands last time.
+
+00:47:54.830 --> 00:47:58.260 align:middle line:84%
+So all the people who
+were at C1 go to C2.
+
+00:47:58.260 --> 00:48:00.500 align:middle line:90%
+They stop working.
+
+00:48:00.500 --> 00:48:02.490 align:middle line:90%
+What about A1 and B1?
+
+00:48:02.490 --> 00:48:05.420 align:middle line:90%
+Well, here it's unclear.
+
+00:48:05.420 --> 00:48:09.250 align:middle line:84%
+They now face a lower
+wage effective wage of $10
+
+00:48:09.250 --> 00:48:11.750 align:middle line:84%
+to / Whether they
+work more or less
+
+00:48:11.750 --> 00:48:14.720 align:middle line:84%
+depends on income versus
+substitution effects.
+
+00:48:14.720 --> 00:48:19.040 align:middle line:84%
+Here I am going to assume
+substitution effects dominate.
+
+00:48:19.040 --> 00:48:21.440 align:middle line:90%
+So they work less.
+
+00:48:21.440 --> 00:48:28.550 align:middle line:84%
+So the new equilibrium is that
+person C works less and person A
+
+00:48:28.550 --> 00:48:30.770 align:middle line:90%
+and B work less.
+
+00:48:30.770 --> 00:48:32.040 align:middle line:90%
+What have we found?
+
+00:48:32.040 --> 00:48:35.240 align:middle line:90%
+Leaks in the bucket.
+
+00:48:35.240 --> 00:48:38.990 align:middle line:84%
+We thought we could
+raise a bunch of money
+
+00:48:38.990 --> 00:48:42.690 align:middle line:84%
+from taxing A and B and give it
+to C, but we missed two things.
+
+00:48:42.690 --> 00:48:45.770 align:middle line:84%
+First of all, A and
+B don't work as hard.
+
+00:48:45.770 --> 00:48:48.860 align:middle line:84%
+So we can't raise as
+much money from them.
+
+00:48:48.860 --> 00:48:51.510 align:middle line:84%
+Second of all, C
+doesn't work so hard.
+
+00:48:51.510 --> 00:48:53.660 align:middle line:84%
+So we need to give
+more money to C.
+
+00:48:53.660 --> 00:48:59.185 align:middle line:84%
+So if you started with
+point one, A1, B1, and C1,
+
+00:48:59.185 --> 00:49:00.560 align:middle line:84%
+you would have a
+certain estimate
+
+00:49:00.560 --> 00:49:02.660 align:middle line:84%
+of how much money
+you have to take
+
+00:49:02.660 --> 00:49:05.240 align:middle line:90%
+to get person C1 to transfer.
+
+00:49:05.240 --> 00:49:07.410 align:middle line:90%
+Your estimate would be too low.
+
+00:49:07.410 --> 00:49:09.480 align:middle line:84%
+Why would your
+estimate be too low?
+
+00:49:09.480 --> 00:49:11.190 align:middle line:90%
+Because you'd miss the leakage.
+
+00:49:11.190 --> 00:49:13.830 align:middle line:84%
+You missed the fact that
+A1 and B1 are work less,
+
+00:49:13.830 --> 00:49:15.410 align:middle line:84%
+so you raise less
+money from them.
+
+00:49:15.410 --> 00:49:18.680 align:middle line:84%
+And C1 is going to work less, so
+you need give more money to C1.
+
+00:49:18.680 --> 00:49:20.040 align:middle line:90%
+Those are the leaks.
+
+00:49:20.040 --> 00:49:23.850 align:middle line:84%
+That's a graphical illustration
+of the leaks in the bucket.
+
+00:49:23.850 --> 00:49:26.370 align:middle line:84%
+That is how the
+leaky bucket works.
+
+00:49:26.370 --> 00:49:30.440 align:middle line:84%
+It causes taxation
+causes assuming
+
+00:49:30.440 --> 00:49:32.450 align:middle line:90%
+substitution effects dominate.
+
+00:49:32.450 --> 00:49:36.330 align:middle line:84%
+Taxation causes the
+rich to work less hard,
+
+00:49:36.330 --> 00:49:38.330 align:middle line:84%
+which means you
+raise less money.
+
+00:49:38.330 --> 00:49:41.580 align:middle line:84%
+And it causes the poor
+to work less hard,
+
+00:49:41.580 --> 00:49:43.530 align:middle line:84%
+which means you have
+to spend more money.
+
+00:49:43.530 --> 00:49:45.170 align:middle line:84%
+And those are the
+two sources of leaks.
+
+00:49:45.170 --> 00:49:46.980 align:middle line:84%
+That was very fast
+and graphical.
+
+00:49:46.980 --> 00:49:48.480 align:middle line:84%
+In section, you go
+through the math.
+
+00:49:48.480 --> 00:49:51.000 align:middle line:84%
+But that just gives you a
+sense of how the leakages work.
+
+00:49:51.000 --> 00:49:53.470 align:middle line:90%
+We'll follow up on Monday.
+
+00:49:53.470 --> 00:50:01.000 align:middle line:90%

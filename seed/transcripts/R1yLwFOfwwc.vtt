@@ -1,0 +1,5570 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.892 align:middle line:90%
+[SQUEAKING]
+
+00:00:02.892 --> 00:00:04.338 align:middle line:90%
+[RUSTLING]
+
+00:00:04.338 --> 00:00:06.266 align:middle line:90%
+[CLICKING]
+
+00:00:06.266 --> 00:00:12.060 align:middle line:90%
+
+
+00:00:12.060 --> 00:00:17.340 align:middle line:84%
+BERTHOLD HORN: So we've
+talked about edge detection.
+
+00:00:17.340 --> 00:00:22.800 align:middle line:84%
+And we've talked
+about finding objects
+
+00:00:22.800 --> 00:00:25.860 align:middle line:90%
+in two dimensional images.
+
+00:00:25.860 --> 00:00:30.510 align:middle line:84%
+And, in particular, we
+discussed the Pad Quick patent,
+
+00:00:30.510 --> 00:00:34.590 align:middle line:84%
+which provides an
+efficient way of doing that
+
+00:00:34.590 --> 00:00:39.030 align:middle line:84%
+by building a model based
+on some training image
+
+00:00:39.030 --> 00:00:45.090 align:middle line:84%
+and then using probes to
+collect evidence about a match
+
+00:00:45.090 --> 00:00:48.000 align:middle line:84%
+and building a score
+and then looking
+
+00:00:48.000 --> 00:00:54.480 align:middle line:84%
+for extrema in that
+multidimensional score surface,
+
+00:00:54.480 --> 00:00:57.450 align:middle line:84%
+where the multiple
+dimensions were the pose--
+
+00:00:57.450 --> 00:01:01.410 align:middle line:84%
+translation, and rotation,
+scaling, et cetera.
+
+00:01:01.410 --> 00:01:07.230 align:middle line:84%
+And it was a great
+improvement over what
+
+00:01:07.230 --> 00:01:11.640 align:middle line:84%
+came before, which
+was blob analysis,
+
+00:01:11.640 --> 00:01:17.880 align:middle line:84%
+binary template matching,
+normalized correlation,
+
+00:01:17.880 --> 00:01:20.110 align:middle line:90%
+half transform.
+
+00:01:20.110 --> 00:01:24.040 align:middle line:84%
+Well, now we're going to
+talk about another patent
+
+00:01:24.040 --> 00:01:28.570 align:middle line:84%
+in that category of
+finding things in images.
+
+00:01:28.570 --> 00:01:32.230 align:middle line:84%
+And also, here the emphasis
+is more on inspection.
+
+00:01:32.230 --> 00:01:35.230 align:middle line:84%
+That is-- if you
+read the abstract,
+
+00:01:35.230 --> 00:01:36.490 align:middle line:90%
+it's all about inspection.
+
+00:01:36.490 --> 00:01:38.950 align:middle line:84%
+But, actually, the
+patent also deals
+
+00:01:38.950 --> 00:01:41.680 align:middle line:90%
+with position and orientation.
+
+00:01:41.680 --> 00:01:44.380 align:middle line:84%
+And what's different
+from the previous one
+
+00:01:44.380 --> 00:01:49.570 align:middle line:84%
+is that the previous one
+quantized the pose space
+
+00:01:49.570 --> 00:01:52.210 align:middle line:84%
+in order to do a
+complete search.
+
+00:01:52.210 --> 00:01:54.220 align:middle line:84%
+And this one assumes
+you've already
+
+00:01:54.220 --> 00:01:57.040 align:middle line:84%
+got a rough idea of
+where things are.
+
+00:01:57.040 --> 00:01:58.750 align:middle line:84%
+And it's just going
+to improve them.
+
+00:01:58.750 --> 00:02:01.510 align:middle line:84%
+So there's an
+incremental adjustment
+
+00:02:01.510 --> 00:02:05.170 align:middle line:84%
+that will give you a
+very accurate position.
+
+00:02:05.170 --> 00:02:07.690 align:middle line:84%
+And you'll be happy
+to know we're not
+
+00:02:07.690 --> 00:02:10.270 align:middle line:84%
+going to go through
+this in as much detail,
+
+00:02:10.270 --> 00:02:13.090 align:middle line:84%
+particularly because
+quite a bit of it
+
+00:02:13.090 --> 00:02:16.540 align:middle line:84%
+is based on what
+we've already done.
+
+00:02:16.540 --> 00:02:18.370 align:middle line:90%
+So there it is.
+
+00:02:18.370 --> 00:02:21.100 align:middle line:90%
+This one's called PatMax.
+
+00:02:21.100 --> 00:02:27.070 align:middle line:84%
+And Bill Silver says that
+was motivated by two ideas.
+
+00:02:27.070 --> 00:02:31.150 align:middle line:84%
+The one was that we're
+maximizing some kind of energy.
+
+00:02:31.150 --> 00:02:32.920 align:middle line:90%
+It's an iterative approach.
+
+00:02:32.920 --> 00:02:37.870 align:middle line:84%
+It's a least squares
+approach in a way.
+
+00:02:37.870 --> 00:02:41.500 align:middle line:84%
+And each step, which
+is called an attraction
+
+00:02:41.500 --> 00:02:44.740 align:middle line:84%
+step in the patent,
+improves the fit.
+
+00:02:44.740 --> 00:02:47.800 align:middle line:84%
+And then you stop when
+the fit is good enough.
+
+00:02:47.800 --> 00:02:52.960 align:middle line:84%
+Or in the preferred embodiment,
+you stop after four steps.
+
+00:02:52.960 --> 00:02:56.230 align:middle line:90%
+So that's the idea here.
+
+00:02:56.230 --> 00:03:02.350 align:middle line:84%
+And the other motivation for
+using that Max was Maxwell.
+
+00:03:02.350 --> 00:03:07.300 align:middle line:84%
+So he knew about
+electromagnetics.
+
+00:03:07.300 --> 00:03:12.910 align:middle line:84%
+And his intuition
+for this approach
+
+00:03:12.910 --> 00:03:19.420 align:middle line:84%
+was based on forces
+between magnetics--
+
+00:03:19.420 --> 00:03:27.400 align:middle line:84%
+well electrostatic components
+and, in particular, dipoles.
+
+00:03:27.400 --> 00:03:32.780 align:middle line:84%
+And, well, it turns out that
+intuition is completely wrong
+
+00:03:32.780 --> 00:03:38.520 align:middle line:84%
+because those do not have the
+properties he wants in here.
+
+00:03:38.520 --> 00:03:43.220 align:middle line:84%
+And, in fact, a much better
+analogy would be springs--
+
+00:03:43.220 --> 00:03:44.570 align:middle line:90%
+mechanical analog.
+
+00:03:44.570 --> 00:03:47.700 align:middle line:84%
+So the idea is if you're trying
+to fit two things together
+
+00:03:47.700 --> 00:03:50.330 align:middle line:84%
+and you can identify
+corresponding parts,
+
+00:03:50.330 --> 00:03:52.190 align:middle line:84%
+imagine connecting
+them with a spring,
+
+00:03:52.190 --> 00:03:53.990 align:middle line:90%
+that they'll attract each other.
+
+00:03:53.990 --> 00:03:57.230 align:middle line:84%
+And what the system
+will do after a while
+
+00:03:57.230 --> 00:03:58.910 align:middle line:90%
+is minimize the energy.
+
+00:03:58.910 --> 00:04:01.550 align:middle line:84%
+It'll rotate and
+translate and do
+
+00:04:01.550 --> 00:04:06.500 align:middle line:84%
+whatever so that the springs
+are as least extended
+
+00:04:06.500 --> 00:04:08.030 align:middle line:90%
+from their rest position.
+
+00:04:08.030 --> 00:04:10.530 align:middle line:84%
+And we'll explore that
+a little bit further.
+
+00:04:10.530 --> 00:04:14.030 align:middle line:84%
+But in the patent, it's
+all about fields and stuff
+
+00:04:14.030 --> 00:04:16.160 align:middle line:90%
+like that.
+
+00:04:16.160 --> 00:04:17.980 align:middle line:90%
+So the usual stuff--
+
+00:04:17.980 --> 00:04:22.580 align:middle line:84%
+application, dates,
+and prior patents,
+
+00:04:22.580 --> 00:04:30.200 align:middle line:84%
+and the inventors, and the
+signee, and references.
+
+00:04:30.200 --> 00:04:33.050 align:middle line:84%
+And you'll see here the
+first reference is Hough.
+
+00:04:33.050 --> 00:04:35.970 align:middle line:84%
+That's the one we
+talked about last time.
+
+00:04:35.970 --> 00:04:39.500 align:middle line:84%
+And then there's a
+whole abstract, which
+
+00:04:39.500 --> 00:04:42.020 align:middle line:90%
+is mostly about inspection.
+
+00:04:42.020 --> 00:04:51.060 align:middle line:84%
+But, really, the patent is a
+large part about alignment.
+
+00:04:51.060 --> 00:04:54.630 align:middle line:84%
+And here are more patterns
+and other publications.
+
+00:04:54.630 --> 00:04:58.020 align:middle line:84%
+And if you read through them,
+you'll see that some of them
+
+00:04:58.020 --> 00:05:02.460 align:middle line:90%
+are from the old AI Lab.
+
+00:05:02.460 --> 00:05:04.470 align:middle line:90%
+And here's figure one.
+
+00:05:04.470 --> 00:05:06.540 align:middle line:84%
+So figure one looks a
+little bit like a figure
+
+00:05:06.540 --> 00:05:07.840 align:middle line:90%
+we've seen before.
+
+00:05:07.840 --> 00:05:09.480 align:middle line:90%
+There's a training image.
+
+00:05:09.480 --> 00:05:11.610 align:middle line:84%
+And there's some
+training process,
+
+00:05:11.610 --> 00:05:13.770 align:middle line:90%
+which generates a pattern.
+
+00:05:13.770 --> 00:05:15.690 align:middle line:90%
+We called that a model before.
+
+00:05:15.690 --> 00:05:20.800 align:middle line:84%
+So they purposefully changed the
+terminology to avoid confusion.
+
+00:05:20.800 --> 00:05:26.660 align:middle line:84%
+So what we call probes before
+are now called dipoles.
+
+00:05:26.660 --> 00:05:28.040 align:middle line:90%
+But they are the same thing.
+
+00:05:28.040 --> 00:05:31.430 align:middle line:84%
+They're a position and a
+direction and a weight.
+
+00:05:31.430 --> 00:05:35.120 align:middle line:84%
+So training in the
+previous patent
+
+00:05:35.120 --> 00:05:37.530 align:middle line:90%
+meant that we created a model.
+
+00:05:37.530 --> 00:05:39.890 align:middle line:84%
+And the model
+consists of probes.
+
+00:05:39.890 --> 00:05:43.500 align:middle line:84%
+And the probes are
+created by each detection.
+
+00:05:43.500 --> 00:05:45.620 align:middle line:90%
+So that's training.
+
+00:05:45.620 --> 00:05:48.620 align:middle line:84%
+And similarly,
+here, training here
+
+00:05:48.620 --> 00:05:51.380 align:middle line:84%
+is going to be an edge
+detection process that
+
+00:05:51.380 --> 00:05:57.200 align:middle line:84%
+produces edge dipoles and a
+field, a two-dimensional vector
+
+00:05:57.200 --> 00:05:58.760 align:middle line:90%
+field.
+
+00:05:58.760 --> 00:06:00.770 align:middle line:90%
+And that's training.
+
+00:06:00.770 --> 00:06:03.750 align:middle line:90%
+
+
+00:06:03.750 --> 00:06:06.060 align:middle line:90%
+Then you have a runtime image.
+
+00:06:06.060 --> 00:06:12.870 align:middle line:84%
+And at runtime, you're
+performing a attraction process
+
+00:06:12.870 --> 00:06:18.630 align:middle line:84%
+that iteratively finds
+a good pose, assuming
+
+00:06:18.630 --> 00:06:20.430 align:middle line:90%
+that you have a starting pose.
+
+00:06:20.430 --> 00:06:24.750 align:middle line:84%
+So this one assumes that you
+already have done something
+
+00:06:24.750 --> 00:06:26.070 align:middle line:90%
+to get an approximation.
+
+00:06:26.070 --> 00:06:29.510 align:middle line:84%
+For example, you
+could run Pad Quick.
+
+00:06:29.510 --> 00:06:35.480 align:middle line:90%
+And why iterative?
+
+00:06:35.480 --> 00:06:41.630 align:middle line:84%
+Well, because it's formulated
+as a least squares problem.
+
+00:06:41.630 --> 00:06:43.790 align:middle line:84%
+And if we're lucky, the
+least squares problem
+
+00:06:43.790 --> 00:06:45.480 align:middle line:90%
+has a closed form solution.
+
+00:06:45.480 --> 00:06:48.270 align:middle line:84%
+And in this course, we try
+and set things up that way.
+
+00:06:48.270 --> 00:06:51.120 align:middle line:84%
+But in the real world, that's
+typically not the case.
+
+00:06:51.120 --> 00:06:53.630 align:middle line:84%
+And then you solve
+it iteratively.
+
+00:06:53.630 --> 00:06:57.620 align:middle line:84%
+And so you stop
+iterations when you think
+
+00:06:57.620 --> 00:07:00.320 align:middle line:90%
+you have a good enough answer.
+
+00:07:00.320 --> 00:07:05.360 align:middle line:84%
+So you have a starting pose
+and you have the final pose.
+
+00:07:05.360 --> 00:07:07.280 align:middle line:84%
+There's also a thing
+called a client map.
+
+00:07:07.280 --> 00:07:12.680 align:middle line:84%
+So little detail--
+if you want to work
+
+00:07:12.680 --> 00:07:17.360 align:middle line:84%
+in a Cartesian
+coordinate system,
+
+00:07:17.360 --> 00:07:24.570 align:middle line:84%
+well, your pixel positions
+may not be on a square grid.
+
+00:07:24.570 --> 00:07:28.380 align:middle line:84%
+So the client map basically
+maps whatever you've
+
+00:07:28.380 --> 00:07:31.620 align:middle line:90%
+got onto a nice square grid.
+
+00:07:31.620 --> 00:07:34.950 align:middle line:84%
+And that's important
+because a lot of cameras
+
+00:07:34.950 --> 00:07:39.350 align:middle line:84%
+do not have equal
+spacing in x and y.
+
+00:07:39.350 --> 00:07:42.050 align:middle line:84%
+And then there's
+an RMS error, which
+
+00:07:42.050 --> 00:07:44.730 align:middle line:84%
+you can use to decide whether
+it's a good fit or not.
+
+00:07:44.730 --> 00:07:48.020 align:middle line:84%
+And since this is
+about inspection,
+
+00:07:48.020 --> 00:07:51.350 align:middle line:84%
+there are two more
+measures which
+
+00:07:51.350 --> 00:07:56.480 align:middle line:84%
+you can use to decide
+whether or not the object is
+
+00:07:56.480 --> 00:07:58.670 align:middle line:90%
+in good shape or not.
+
+00:07:58.670 --> 00:08:01.880 align:middle line:84%
+And we get out
+evaluated things, which
+
+00:08:01.880 --> 00:08:05.030 align:middle line:84%
+are used in inspection
+in this diagram.
+
+00:08:05.030 --> 00:08:07.280 align:middle line:90%
+OK, let's go on to the next one.
+
+00:08:07.280 --> 00:08:09.350 align:middle line:84%
+So when I first saw
+this figure I thought,
+
+00:08:09.350 --> 00:08:14.000 align:middle line:84%
+oh, OK, they forgot to actually
+put anything into this figure.
+
+00:08:14.000 --> 00:08:16.430 align:middle line:84%
+But that's to illustrate
+the client map.
+
+00:08:16.430 --> 00:08:20.750 align:middle line:84%
+So suppose your camera has
+pixels that are rectangular.
+
+00:08:20.750 --> 00:08:25.620 align:middle line:84%
+Then you need to map from
+that to a square pixel array.
+
+00:08:25.620 --> 00:08:28.780 align:middle line:90%
+So just minor detail.
+
+00:08:28.780 --> 00:08:32.260 align:middle line:90%
+OK, so this is the training.
+
+00:08:32.260 --> 00:08:33.460 align:middle line:90%
+We have a training image.
+
+00:08:33.460 --> 00:08:36.190 align:middle line:84%
+We do the feature
+detection, edge detection.
+
+00:08:36.190 --> 00:08:37.690 align:middle line:84%
+There are a bunch
+of parameters that
+
+00:08:37.690 --> 00:08:40.600 align:middle line:84%
+control that, such as the
+resolution you're working at,
+
+00:08:40.600 --> 00:08:43.630 align:middle line:84%
+how far are you
+going to downsample?
+
+00:08:43.630 --> 00:08:46.390 align:middle line:84%
+And it produces a
+field dipole list,
+
+00:08:46.390 --> 00:08:49.360 align:middle line:84%
+which are basically the
+probes that we talked about
+
+00:08:49.360 --> 00:08:51.160 align:middle line:90%
+in the other patent--
+
+00:08:51.160 --> 00:08:55.600 align:middle line:84%
+position, direction, and
+a weight, and maybe more.
+
+00:08:55.600 --> 00:08:58.360 align:middle line:84%
+But more importantly,
+it produces a field.
+
+00:08:58.360 --> 00:09:03.190 align:middle line:84%
+So the idea is going to
+be that when you put down
+
+00:09:03.190 --> 00:09:08.440 align:middle line:84%
+the runtime image, it's
+going to have features
+
+00:09:08.440 --> 00:09:12.880 align:middle line:84%
+that you would like to align
+with features of the training
+
+00:09:12.880 --> 00:09:14.410 align:middle line:90%
+image.
+
+00:09:14.410 --> 00:09:18.010 align:middle line:84%
+And they are going to
+be attracted by features
+
+00:09:18.010 --> 00:09:19.000 align:middle line:90%
+of the training image.
+
+00:09:19.000 --> 00:09:21.490 align:middle line:84%
+So you're going to have
+this vector field, which
+
+00:09:21.490 --> 00:09:26.530 align:middle line:84%
+basically tells you how hard to
+pull to try and get alignment.
+
+00:09:26.530 --> 00:09:29.590 align:middle line:84%
+And this is going to happen
+for all of the features.
+
+00:09:29.590 --> 00:09:32.890 align:middle line:84%
+So there are going to be a
+lot of competing pools, which
+
+00:09:32.890 --> 00:09:37.060 align:middle line:84%
+hopefully overall produce
+some coherent result.
+
+00:09:37.060 --> 00:09:40.240 align:middle line:84%
+If your image is
+over to the right,
+
+00:09:40.240 --> 00:09:43.990 align:middle line:84%
+those field values
+will be negative
+
+00:09:43.990 --> 00:09:46.780 align:middle line:84%
+and will pull
+things to the left--
+
+00:09:46.780 --> 00:09:48.460 align:middle line:90%
+some kind of translation.
+
+00:09:48.460 --> 00:09:51.670 align:middle line:84%
+If your image is
+rotated, then they're
+
+00:09:51.670 --> 00:09:55.030 align:middle line:84%
+going to be field
+values that have
+
+00:09:55.030 --> 00:09:57.640 align:middle line:84%
+directions that are different
+in different quadrants.
+
+00:09:57.640 --> 00:10:00.220 align:middle line:84%
+And overall, will
+have a talk that
+
+00:10:00.220 --> 00:10:03.280 align:middle line:90%
+will improve the alignment.
+
+00:10:03.280 --> 00:10:05.380 align:middle line:84%
+So that's the
+purpose of the field.
+
+00:10:05.380 --> 00:10:09.730 align:middle line:84%
+And that's going to be something
+that's on the pixel grid.
+
+00:10:09.730 --> 00:10:11.230 align:middle line:90%
+That is going to be--
+
+00:10:11.230 --> 00:10:11.830 align:middle line:90%
+that's new.
+
+00:10:11.830 --> 00:10:13.930 align:middle line:90%
+That wasn't in the previous one.
+
+00:10:13.930 --> 00:10:17.210 align:middle line:84%
+And that also brings
+up another point,
+
+00:10:17.210 --> 00:10:20.140 align:middle line:84%
+which is that the pose
+in the previous patent
+
+00:10:20.140 --> 00:10:23.770 align:middle line:84%
+was a mapping from
+the model to the image
+
+00:10:23.770 --> 00:10:26.110 align:middle line:84%
+because the model
+had the probes in it
+
+00:10:26.110 --> 00:10:29.260 align:middle line:84%
+and you plonk the probes
+down on the runtime image.
+
+00:10:29.260 --> 00:10:31.390 align:middle line:84%
+Here, we're going to go
+the other way around.
+
+00:10:31.390 --> 00:10:34.480 align:middle line:84%
+We're going to run feature
+detection on the runtime image
+
+00:10:34.480 --> 00:10:37.150 align:middle line:90%
+and map it back to the field.
+
+00:10:37.150 --> 00:10:37.840 align:middle line:90%
+Why?
+
+00:10:37.840 --> 00:10:42.940 align:middle line:84%
+Well, because mapping a
+discrete number of things
+
+00:10:42.940 --> 00:10:46.190 align:middle line:84%
+is much cheaper than
+transforming a whole image.
+
+00:10:46.190 --> 00:10:48.640 align:middle line:84%
+So in the previous
+case, we didn't want
+
+00:10:48.640 --> 00:10:51.100 align:middle line:90%
+to take the runtime image--
+
+00:10:51.100 --> 00:10:54.130 align:middle line:84%
+and you can rotate
+it and translate it
+
+00:10:54.130 --> 00:10:55.090 align:middle line:90%
+and make a new image.
+
+00:10:55.090 --> 00:10:57.530 align:middle line:84%
+But, of course, that's a
+very expensive process.
+
+00:10:57.530 --> 00:11:01.060 align:middle line:84%
+So instead, we took the
+discrete thing, the model,
+
+00:11:01.060 --> 00:11:02.860 align:middle line:90%
+and we mapped it on top of that.
+
+00:11:02.860 --> 00:11:04.420 align:middle line:90%
+Here, we're going the other way.
+
+00:11:04.420 --> 00:11:10.450 align:middle line:84%
+We're having discrete result
+edges from the runtime image.
+
+00:11:10.450 --> 00:11:13.480 align:middle line:84%
+And we're going to map
+it on top of this field.
+
+00:11:13.480 --> 00:11:16.720 align:middle line:84%
+Now we could, of course, rotate,
+translate, scale the field.
+
+00:11:16.720 --> 00:11:19.130 align:middle line:84%
+But again, that would
+be very expensive.
+
+00:11:19.130 --> 00:11:24.610 align:middle line:84%
+So the pose here is the other
+way around but the same idea--
+
+00:11:24.610 --> 00:11:27.700 align:middle line:84%
+mostly translation,
+rotation, and scaling,
+
+00:11:27.700 --> 00:11:31.150 align:middle line:84%
+although they allow for
+other things as well.
+
+00:11:31.150 --> 00:11:34.240 align:middle line:84%
+OK, the part that's
+new and interesting
+
+00:11:34.240 --> 00:11:37.360 align:middle line:90%
+is how the field is generated.
+
+00:11:37.360 --> 00:11:40.240 align:middle line:84%
+And we'll go into
+that in some detail.
+
+00:11:40.240 --> 00:11:41.710 align:middle line:90%
+There are many steps.
+
+00:11:41.710 --> 00:11:47.810 align:middle line:84%
+And, essentially, the idea
+is to produce something
+
+00:11:47.810 --> 00:11:52.580 align:middle line:84%
+that will draw you
+towards the alignment
+
+00:11:52.580 --> 00:11:55.310 align:middle line:84%
+where things in
+the runtime image
+
+00:11:55.310 --> 00:11:59.960 align:middle line:84%
+match up with things
+in the training image.
+
+00:11:59.960 --> 00:12:02.000 align:middle line:90%
+This should look very familiar.
+
+00:12:02.000 --> 00:12:03.830 align:middle line:90%
+That's low level.
+
+00:12:03.830 --> 00:12:08.780 align:middle line:84%
+That's our edge detection
+stuff with some small changes--
+
+00:12:08.780 --> 00:12:10.790 align:middle line:84%
+left out the
+[INAUDIBLE] thing here.
+
+00:12:10.790 --> 00:12:14.900 align:middle line:84%
+Just assume that you have some
+Cartesian to polar conversion--
+
+00:12:14.900 --> 00:12:19.400 align:middle line:84%
+and then added
+parameters that control
+
+00:12:19.400 --> 00:12:21.230 align:middle line:84%
+the process, because
+in different steps
+
+00:12:21.230 --> 00:12:24.920 align:middle line:84%
+of the computation, you
+might want to change things,
+
+00:12:24.920 --> 00:12:27.840 align:middle line:84%
+like how much you
+subsample the image,
+
+00:12:27.840 --> 00:12:29.870 align:middle line:84%
+what kind of low-pass
+filter you use,
+
+00:12:29.870 --> 00:12:33.800 align:middle line:84%
+what method you use for peak
+detection and interpolation.
+
+00:12:33.800 --> 00:12:37.310 align:middle line:84%
+But other than that, that's
+just the same old story.
+
+00:12:37.310 --> 00:12:40.700 align:middle line:90%
+
+
+00:12:40.700 --> 00:12:45.410 align:middle line:84%
+So in the training image,
+we compute these dipoles--
+
+00:12:45.410 --> 00:12:47.330 align:middle line:90%
+field dipoles they're called.
+
+00:12:47.330 --> 00:12:51.110 align:middle line:84%
+And as I said, they're
+just really edge fragments.
+
+00:12:51.110 --> 00:12:57.050 align:middle line:84%
+And this is the data
+structure for them.
+
+00:12:57.050 --> 00:13:02.810 align:middle line:84%
+And there are flags that
+tell you whether you're
+
+00:13:02.810 --> 00:13:04.610 align:middle line:90%
+near a corner of the object.
+
+00:13:04.610 --> 00:13:08.630 align:middle line:84%
+There are flags
+where the contrast
+
+00:13:08.630 --> 00:13:11.160 align:middle line:90%
+is positive or negative.
+
+00:13:11.160 --> 00:13:13.400 align:middle line:84%
+And there's a
+gradient direction.
+
+00:13:13.400 --> 00:13:20.250 align:middle line:84%
+And, optionally, there's a
+link to the next field dipole.
+
+00:13:20.250 --> 00:13:25.340 align:middle line:84%
+So this has to do with
+the initialization.
+
+00:13:25.340 --> 00:13:27.880 align:middle line:84%
+So what you do is you have
+this array, which is going
+
+00:13:27.880 --> 00:13:29.530 align:middle line:90%
+to contain the vector field.
+
+00:13:29.530 --> 00:13:35.140 align:middle line:84%
+And the vectors don't
+cover the whole array.
+
+00:13:35.140 --> 00:13:39.790 align:middle line:84%
+And the reason is that when you
+get very far away from an edge,
+
+00:13:39.790 --> 00:13:41.890 align:middle line:84%
+it's very unlikely
+that it really
+
+00:13:41.890 --> 00:13:44.170 align:middle line:90%
+has anything to do with--
+
+00:13:44.170 --> 00:13:46.280 align:middle line:84%
+so here you've got an
+edge in the runtime image.
+
+00:13:46.280 --> 00:13:51.400 align:middle line:84%
+And there's a edge in the
+training image that's far away.
+
+00:13:51.400 --> 00:13:55.000 align:middle line:84%
+Your belief that those
+two belong together
+
+00:13:55.000 --> 00:13:56.920 align:middle line:84%
+is reduced when
+they're far away.
+
+00:13:56.920 --> 00:14:00.260 align:middle line:84%
+So at some point, you just
+cut off and say, forget it.
+
+00:14:00.260 --> 00:14:05.180 align:middle line:84%
+And so there's a part
+of the vector field
+
+00:14:05.180 --> 00:14:09.040 align:middle line:84%
+which is going to contain
+these special markers saying
+
+00:14:09.040 --> 00:14:12.110 align:middle line:84%
+terra incognita-- we don't
+know what's going on here.
+
+00:14:12.110 --> 00:14:17.620 align:middle line:84%
+So don't have that contribute
+as evidence to the score.
+
+00:14:17.620 --> 00:14:21.460 align:middle line:84%
+And so you start off, basically,
+by wiping out the whole array
+
+00:14:21.460 --> 00:14:23.930 align:middle line:84%
+and setting that special
+value everywhere.
+
+00:14:23.930 --> 00:14:27.590 align:middle line:84%
+So if you don't get
+to impose a value,
+
+00:14:27.590 --> 00:14:30.310 align:middle line:84%
+that's because you were
+too far away from an edge.
+
+00:14:30.310 --> 00:14:33.140 align:middle line:90%
+
+
+00:14:33.140 --> 00:14:39.060 align:middle line:84%
+And a lot of this low
+level stuff is the same.
+
+00:14:39.060 --> 00:14:41.220 align:middle line:84%
+This, you may remember,
+is all about linking them
+
+00:14:41.220 --> 00:14:45.300 align:middle line:84%
+up into chains and then
+removing the weak chains--
+
+00:14:45.300 --> 00:14:48.790 align:middle line:90%
+short weak chains.
+
+00:14:48.790 --> 00:14:57.070 align:middle line:84%
+And so here we have the starting
+values imposed on that field.
+
+00:14:57.070 --> 00:15:02.410 align:middle line:84%
+So we've now taken the pixels
+in the field that directly
+
+00:15:02.410 --> 00:15:07.420 align:middle line:84%
+correspond to edge points that
+we know about, field dipoles.
+
+00:15:07.420 --> 00:15:09.790 align:middle line:90%
+And we've given them a value.
+
+00:15:09.790 --> 00:15:12.580 align:middle line:84%
+And the value corresponds
+to the distance
+
+00:15:12.580 --> 00:15:15.622 align:middle line:90%
+from the edge and the direction.
+
+00:15:15.622 --> 00:15:18.540 align:middle line:90%
+
+
+00:15:18.540 --> 00:15:20.460 align:middle line:84%
+So it's not just an
+array of numbers.
+
+00:15:20.460 --> 00:15:23.430 align:middle line:84%
+There's a direction
+to them and a length.
+
+00:15:23.430 --> 00:15:26.640 align:middle line:84%
+So each of them is
+a little two vector.
+
+00:15:26.640 --> 00:15:31.620 align:middle line:84%
+And so each of these squares
+that's been filled in
+
+00:15:31.620 --> 00:15:36.060 align:middle line:84%
+has associated with it
+one of these field values
+
+00:15:36.060 --> 00:15:41.050 align:middle line:84%
+that tells you how far
+away you are from the edge.
+
+00:15:41.050 --> 00:15:42.600 align:middle line:90%
+So that's initialization.
+
+00:15:42.600 --> 00:15:44.910 align:middle line:84%
+And now you have to
+fill in the rest of it.
+
+00:15:44.910 --> 00:15:48.630 align:middle line:84%
+So for squares that are
+anywhere near an edge,
+
+00:15:48.630 --> 00:15:51.600 align:middle line:84%
+like within four pixels or
+whatever the threshold is
+
+00:15:51.600 --> 00:15:55.470 align:middle line:84%
+that you pick, you have to
+somehow figure out how far
+
+00:15:55.470 --> 00:15:56.970 align:middle line:90%
+away they are from the edge.
+
+00:15:56.970 --> 00:15:58.770 align:middle line:84%
+This is very
+similar to something
+
+00:15:58.770 --> 00:16:01.440 align:middle line:84%
+that's used often in machine
+vision called the distance
+
+00:16:01.440 --> 00:16:03.490 align:middle line:90%
+map, which is a little simpler.
+
+00:16:03.490 --> 00:16:06.690 align:middle line:84%
+So a distance map
+is just an array
+
+00:16:06.690 --> 00:16:09.900 align:middle line:84%
+that tells you for
+every pixel how far
+
+00:16:09.900 --> 00:16:12.620 align:middle line:90%
+away it is from an edge.
+
+00:16:12.620 --> 00:16:15.740 align:middle line:84%
+This is different because
+you actually give not just
+
+00:16:15.740 --> 00:16:17.660 align:middle line:90%
+the distance but the direction.
+
+00:16:17.660 --> 00:16:20.430 align:middle line:84%
+But the way you fill
+it in is very similar.
+
+00:16:20.430 --> 00:16:22.110 align:middle line:90%
+So it's an iterative process.
+
+00:16:22.110 --> 00:16:23.360 align:middle line:90%
+You seed it.
+
+00:16:23.360 --> 00:16:26.120 align:middle line:84%
+You put in the
+actual edge points.
+
+00:16:26.120 --> 00:16:29.510 align:middle line:90%
+And then you go one pixel away--
+
+00:16:29.510 --> 00:16:31.970 align:middle line:84%
+all the pixels
+that touch a pixel
+
+00:16:31.970 --> 00:16:34.010 align:middle line:90%
+that's already been filled in.
+
+00:16:34.010 --> 00:16:38.300 align:middle line:84%
+And the question then is, well,
+what value do you put there?
+
+00:16:38.300 --> 00:16:41.790 align:middle line:84%
+Now, if we were using Manhattan
+distance, where it's just
+
+00:16:41.790 --> 00:16:45.530 align:middle line:84%
+the sum of x and y
+distances, then you
+
+00:16:45.530 --> 00:16:48.900 align:middle line:90%
+could do this accurately.
+
+00:16:48.900 --> 00:16:53.510 align:middle line:84%
+You can always accurately
+compute incrementally how far
+
+00:16:53.510 --> 00:16:56.090 align:middle line:90%
+something is away from an edge.
+
+00:16:56.090 --> 00:16:58.580 align:middle line:84%
+But since we're using
+Euclidean distance, which
+
+00:16:58.580 --> 00:17:02.180 align:middle line:84%
+makes more sense here,
+that's actually not trivial.
+
+00:17:02.180 --> 00:17:06.109 align:middle line:84%
+And since in addition,
+we're using direction, that
+
+00:17:06.109 --> 00:17:08.069 align:middle line:90%
+makes it more complicated also.
+
+00:17:08.069 --> 00:17:12.030 align:middle line:84%
+So here are examples that
+explain how you compute it.
+
+00:17:12.030 --> 00:17:17.150 align:middle line:84%
+So up there, there's
+an edge, 906.
+
+00:17:17.150 --> 00:17:21.980 align:middle line:84%
+And we've already
+filled in 901--
+
+00:17:21.980 --> 00:17:22.819 align:middle line:90%
+that square.
+
+00:17:22.819 --> 00:17:26.900 align:middle line:84%
+We know the vector
+that goes over to 906.
+
+00:17:26.900 --> 00:17:31.380 align:middle line:84%
+And now we're looking at the
+block 900 and saying, OK,
+
+00:17:31.380 --> 00:17:33.470 align:middle line:90%
+what do we fill in here?
+
+00:17:33.470 --> 00:17:35.960 align:middle line:84%
+And we should fill in
+something because we're
+
+00:17:35.960 --> 00:17:40.100 align:middle line:84%
+touching a pixel that
+has been filled in--
+
+00:17:40.100 --> 00:17:41.600 align:middle line:90%
+namely 902.
+
+00:17:41.600 --> 00:17:47.750 align:middle line:84%
+And so we can start off with
+the value of 902 and adjust it.
+
+00:17:47.750 --> 00:17:51.560 align:middle line:84%
+And you can see there's
+a bit of geometry there.
+
+00:17:51.560 --> 00:17:54.980 align:middle line:84%
+We can actually figure out
+what that distance, 912,
+
+00:17:54.980 --> 00:17:59.840 align:middle line:84%
+is if we know what the distance
+904 is and that angle and so
+
+00:17:59.840 --> 00:18:00.380 align:middle line:90%
+on.
+
+00:18:00.380 --> 00:18:01.970 align:middle line:90%
+I'll bore you the trigonometry.
+
+00:18:01.970 --> 00:18:03.800 align:middle line:90%
+But it's pretty straightforward.
+
+00:18:03.800 --> 00:18:10.190 align:middle line:84%
+Same over there-- we have that
+pixel now touching on a corner.
+
+00:18:10.190 --> 00:18:12.410 align:middle line:84%
+But that's still
+considered connected.
+
+00:18:12.410 --> 00:18:15.050 align:middle line:84%
+So one of them has
+been filled in,
+
+00:18:15.050 --> 00:18:21.800 align:middle line:84%
+namely the pixel 932
+has a vector, 934,
+
+00:18:21.800 --> 00:18:23.100 align:middle line:90%
+that goes to the edge.
+
+00:18:23.100 --> 00:18:26.360 align:middle line:84%
+And now we're filling
+in the pixel 930
+
+00:18:26.360 --> 00:18:32.900 align:middle line:84%
+by extending the distance that
+we have from the other pixel
+
+00:18:32.900 --> 00:18:34.250 align:middle line:90%
+and so on.
+
+00:18:34.250 --> 00:18:37.960 align:middle line:90%
+And so that's the process.
+
+00:18:37.960 --> 00:18:44.350 align:middle line:84%
+And we iterate a number of times
+until we decide that now we're
+
+00:18:44.350 --> 00:18:48.370 align:middle line:84%
+so far from the edge that
+it's probably not a good idea
+
+00:18:48.370 --> 00:18:51.700 align:middle line:84%
+to consider these
+edges to match.
+
+00:18:51.700 --> 00:18:53.320 align:middle line:90%
+So we're sort of building--
+
+00:18:53.320 --> 00:18:56.020 align:middle line:84%
+one way of visualizing
+it, if we forget
+
+00:18:56.020 --> 00:18:59.140 align:middle line:84%
+about the fact that the
+vectors, is as a kind
+
+00:18:59.140 --> 00:19:03.820 align:middle line:90%
+of groove along each edge.
+
+00:19:03.820 --> 00:19:05.860 align:middle line:84%
+So it goes up as you
+go away from the edge.
+
+00:19:05.860 --> 00:19:07.390 align:middle line:90%
+That's the distance map.
+
+00:19:07.390 --> 00:19:11.530 align:middle line:84%
+So the distance map is this
+terrain, which at any place
+
+00:19:11.530 --> 00:19:14.330 align:middle line:84%
+tells you how far you
+are from the edge.
+
+00:19:14.330 --> 00:19:18.430 align:middle line:84%
+And now when you plunk down an
+edge from the runtime image,
+
+00:19:18.430 --> 00:19:22.240 align:middle line:84%
+you want it to, by
+gravity, get pushed down,
+
+00:19:22.240 --> 00:19:24.220 align:middle line:90%
+to run down the slope.
+
+00:19:24.220 --> 00:19:26.260 align:middle line:84%
+Now, with one edge,
+of course, it'll
+
+00:19:26.260 --> 00:19:27.490 align:middle line:90%
+just run through the bottom.
+
+00:19:27.490 --> 00:19:29.170 align:middle line:84%
+But with lots of
+edges, they're all
+
+00:19:29.170 --> 00:19:32.080 align:middle line:84%
+going to have their own
+local influence of where
+
+00:19:32.080 --> 00:19:33.160 align:middle line:90%
+they should go.
+
+00:19:33.160 --> 00:19:37.780 align:middle line:84%
+And hopefully, it'll
+be somewhat connected
+
+00:19:37.780 --> 00:19:41.500 align:middle line:84%
+so that you end up with
+the whole system settling
+
+00:19:41.500 --> 00:19:43.120 align:middle line:90%
+into a lower energy state.
+
+00:19:43.120 --> 00:19:46.720 align:middle line:84%
+And this is just slightly
+more sophisticated
+
+00:19:46.720 --> 00:19:49.615 align:middle line:84%
+because we actually have a
+direction not just a height.
+
+00:19:49.615 --> 00:19:52.120 align:middle line:90%
+
+
+00:19:52.120 --> 00:19:54.190 align:middle line:84%
+And then it gets
+more interesting
+
+00:19:54.190 --> 00:19:58.150 align:middle line:84%
+when we get to
+places where there's
+
+00:19:58.150 --> 00:20:02.080 align:middle line:84%
+a collision, where we
+have information from more
+
+00:20:02.080 --> 00:20:03.910 align:middle line:90%
+than one neighboring pixel.
+
+00:20:03.910 --> 00:20:08.380 align:middle line:84%
+And if they are
+similar enough, then
+
+00:20:08.380 --> 00:20:12.310 align:middle line:84%
+you can take some kind
+of weighted average,
+
+00:20:12.310 --> 00:20:17.590 align:middle line:84%
+try and improve the
+result. It's always noisy.
+
+00:20:17.590 --> 00:20:20.260 align:middle line:84%
+So if you get more
+than one answer,
+
+00:20:20.260 --> 00:20:22.930 align:middle line:84%
+you can improve things
+by combining them.
+
+00:20:22.930 --> 00:20:25.250 align:middle line:84%
+But when the angles
+get too large,
+
+00:20:25.250 --> 00:20:29.590 align:middle line:84%
+then you have to say,
+well, that's not--
+
+00:20:29.590 --> 00:20:30.400 align:middle line:90%
+there's a problem.
+
+00:20:30.400 --> 00:20:32.000 align:middle line:90%
+We're at a corner.
+
+00:20:32.000 --> 00:20:36.370 align:middle line:84%
+So here's an example of the
+first step after seeding.
+
+00:20:36.370 --> 00:20:39.460 align:middle line:84%
+So we've seeded it with the
+edges that are in there.
+
+00:20:39.460 --> 00:20:42.700 align:middle line:84%
+And now we've extended it
+by going one pixel away
+
+00:20:42.700 --> 00:20:43.960 align:middle line:90%
+from those seeds.
+
+00:20:43.960 --> 00:20:47.560 align:middle line:84%
+And each of those
+vectors is the force.
+
+00:20:47.560 --> 00:20:53.760 align:middle line:84%
+And it tells you how far you are
+from the edge and the direction
+
+00:20:53.760 --> 00:20:54.690 align:middle line:90%
+to the edge.
+
+00:20:54.690 --> 00:21:00.810 align:middle line:84%
+And in the process,
+we'll end up looking
+
+00:21:00.810 --> 00:21:02.940 align:middle line:84%
+at points on the
+edge that are not
+
+00:21:02.940 --> 00:21:05.820 align:middle line:84%
+the original points
+from edge detection,
+
+00:21:05.820 --> 00:21:08.460 align:middle line:84%
+just as in the other
+case, we started off
+
+00:21:08.460 --> 00:21:12.910 align:middle line:84%
+with points on a grid that were
+produced by that edge detection
+
+00:21:12.910 --> 00:21:13.410 align:middle line:90%
+step.
+
+00:21:13.410 --> 00:21:16.620 align:middle line:84%
+But then we interpolated
+our own points
+
+00:21:16.620 --> 00:21:18.510 align:middle line:84%
+because we wanted
+a certain number
+
+00:21:18.510 --> 00:21:20.040 align:middle line:90%
+of points per unit distance.
+
+00:21:20.040 --> 00:21:23.280 align:middle line:84%
+They're not necessarily
+based on the pixel spacing.
+
+00:21:23.280 --> 00:21:26.160 align:middle line:84%
+Similarly here, the
+tips of these arrows
+
+00:21:26.160 --> 00:21:29.820 align:middle line:84%
+don't point at the
+original edge pixels.
+
+00:21:29.820 --> 00:21:31.050 align:middle line:90%
+They point somewhere else.
+
+00:21:31.050 --> 00:21:32.200 align:middle line:90%
+And we record that.
+
+00:21:32.200 --> 00:21:36.270 align:middle line:84%
+Now, for some purposes,
+the vector field
+
+00:21:36.270 --> 00:21:38.970 align:middle line:90%
+is the force, is all you use.
+
+00:21:38.970 --> 00:21:42.210 align:middle line:84%
+But they also
+optionally allow you
+
+00:21:42.210 --> 00:21:48.240 align:middle line:84%
+to record more information, such
+as what is the closest field
+
+00:21:48.240 --> 00:21:49.500 align:middle line:90%
+dipole.
+
+00:21:49.500 --> 00:21:55.370 align:middle line:84%
+So then you have
+options on matching.
+
+00:21:55.370 --> 00:21:59.210 align:middle line:84%
+Now, here there are
+no conflicts yet.
+
+00:21:59.210 --> 00:22:03.020 align:middle line:84%
+And now we've taken
+the next step.
+
+00:22:03.020 --> 00:22:06.680 align:middle line:84%
+We've moved outwards-- again,
+one pixel from where we were.
+
+00:22:06.680 --> 00:22:09.470 align:middle line:84%
+And we filled in
+another bunch of pixels
+
+00:22:09.470 --> 00:22:12.020 align:middle line:84%
+now with longer
+vectors, larger force.
+
+00:22:12.020 --> 00:22:15.620 align:middle line:84%
+Because we are further
+away from the destination,
+
+00:22:15.620 --> 00:22:17.070 align:middle line:90%
+there should be a larger pull.
+
+00:22:17.070 --> 00:22:18.410 align:middle line:90%
+It's a little bit like a spring.
+
+00:22:18.410 --> 00:22:25.040 align:middle line:84%
+We're pulling more when the
+match is over a bigger gap.
+
+00:22:25.040 --> 00:22:28.970 align:middle line:84%
+And the x marks the first
+place where there's a conflict,
+
+00:22:28.970 --> 00:22:34.700 align:middle line:84%
+because we could have
+extended this vector here
+
+00:22:34.700 --> 00:22:37.610 align:middle line:90%
+to fill in this pixel.
+
+00:22:37.610 --> 00:22:39.680 align:middle line:84%
+Or we could have
+extended this one.
+
+00:22:39.680 --> 00:22:42.530 align:middle line:84%
+And they obviously have
+very different ideas
+
+00:22:42.530 --> 00:22:44.250 align:middle line:90%
+about where the edges.
+
+00:22:44.250 --> 00:22:47.400 align:middle line:84%
+And so we mark that
+as a corner position,
+
+00:22:47.400 --> 00:22:49.820 align:middle line:84%
+which will then be
+not contributing
+
+00:22:49.820 --> 00:22:52.760 align:middle line:90%
+to the process later.
+
+00:22:52.760 --> 00:22:56.930 align:middle line:84%
+So you don't want to just
+blindly use this map.
+
+00:22:56.930 --> 00:22:59.000 align:middle line:90%
+You want additional information.
+
+00:22:59.000 --> 00:23:03.960 align:middle line:84%
+And that additional information
+could be a contrast direction.
+
+00:23:03.960 --> 00:23:05.420 align:middle line:90%
+So that's the simplest one.
+
+00:23:05.420 --> 00:23:09.840 align:middle line:84%
+Or you might actually look at
+the directions of the vectors.
+
+00:23:09.840 --> 00:23:13.860 align:middle line:84%
+How close is the
+runtime gradient
+
+00:23:13.860 --> 00:23:17.940 align:middle line:84%
+match up with the direction
+of the vector in the field?
+
+00:23:17.940 --> 00:23:21.690 align:middle line:84%
+Or how close is the
+direction of the
+
+00:23:21.690 --> 00:23:25.230 align:middle line:84%
+gradient in the runtime
+image with the nearest field
+
+00:23:25.230 --> 00:23:28.560 align:middle line:84%
+dipole gradient, because
+when you get over here,
+
+00:23:28.560 --> 00:23:31.030 align:middle line:84%
+that direction may be
+different from this one.
+
+00:23:31.030 --> 00:23:36.360 align:middle line:84%
+So they leave open
+all of these options.
+
+00:23:36.360 --> 00:23:38.740 align:middle line:84%
+And the process is
+going to be the same.
+
+00:23:38.740 --> 00:23:41.470 align:middle line:84%
+You're trying to minimize
+the energy in the system.
+
+00:23:41.470 --> 00:23:42.960 align:middle line:84%
+And you can see
+how this is better
+
+00:23:42.960 --> 00:23:47.270 align:middle line:84%
+model with the mechanical
+system where you have springs.
+
+00:23:47.270 --> 00:23:53.510 align:middle line:84%
+So suppose you know that
+there's a runtime typo here
+
+00:23:53.510 --> 00:23:59.690 align:middle line:90%
+that matches this model dipole.
+
+00:23:59.690 --> 00:24:02.940 align:middle line:84%
+Then you can think of as
+being a spring between the two
+
+00:24:02.940 --> 00:24:06.230 align:middle line:90%
+with zero rest length.
+
+00:24:06.230 --> 00:24:11.390 align:middle line:84%
+So that when you pull it
+out, it'll want to shorten.
+
+00:24:11.390 --> 00:24:17.450 align:middle line:84%
+And so the minimum energy
+state is the solution.
+
+00:24:17.450 --> 00:24:20.660 align:middle line:84%
+The one thing to keep
+in mind is that as we've
+
+00:24:20.660 --> 00:24:22.190 align:middle line:90%
+mentioned many, many times.
+
+00:24:22.190 --> 00:24:25.370 align:middle line:84%
+With an edge, often,
+we know accurately
+
+00:24:25.370 --> 00:24:28.440 align:middle line:84%
+how things work in one
+direction and not the other.
+
+00:24:28.440 --> 00:24:33.770 align:middle line:84%
+So over here when we're talking
+about a match with an edge,
+
+00:24:33.770 --> 00:24:38.150 align:middle line:84%
+we can't really say that we
+are matching a particular point
+
+00:24:38.150 --> 00:24:39.350 align:middle line:90%
+on the edge.
+
+00:24:39.350 --> 00:24:41.880 align:middle line:84%
+We just know that it's
+matching that edge.
+
+00:24:41.880 --> 00:24:48.870 align:middle line:84%
+And so the idea of the spring
+isn't also completely accurate.
+
+00:24:48.870 --> 00:24:51.650 align:middle line:84%
+What we'd really want is a
+slightly more sophisticated
+
+00:24:51.650 --> 00:24:56.360 align:middle line:84%
+model that has a little carriage
+that can run along the edge.
+
+00:24:56.360 --> 00:24:58.640 align:middle line:90%
+So there's a spring, yes.
+
+00:24:58.640 --> 00:25:03.200 align:middle line:84%
+But we don't really care where
+the other end of it goes.
+
+00:25:03.200 --> 00:25:06.170 align:middle line:84%
+So we could have a
+little mechanical device
+
+00:25:06.170 --> 00:25:08.060 align:middle line:90%
+that can slide along the edge.
+
+00:25:08.060 --> 00:25:12.170 align:middle line:84%
+And so that mechanical
+analog is basically
+
+00:25:12.170 --> 00:25:16.250 align:middle line:84%
+the actual algorithm,
+not dipoles
+
+00:25:16.250 --> 00:25:20.360 align:middle line:84%
+and electrostatic fields
+and stuff like that,
+
+00:25:20.360 --> 00:25:25.320 align:middle line:84%
+even though that's the
+language used in the patent.
+
+00:25:25.320 --> 00:25:28.140 align:middle line:84%
+OK, so we talked about how
+to get the training image.
+
+00:25:28.140 --> 00:25:29.670 align:middle line:90%
+Now we use it.
+
+00:25:29.670 --> 00:25:31.530 align:middle line:90%
+We have the runtime image.
+
+00:25:31.530 --> 00:25:35.580 align:middle line:84%
+We do the feature detection
+on the runtime image.
+
+00:25:35.580 --> 00:25:38.520 align:middle line:84%
+That produces an
+image dipole list.
+
+00:25:38.520 --> 00:25:41.880 align:middle line:84%
+We plunk it down on
+top of the field.
+
+00:25:41.880 --> 00:25:47.280 align:middle line:84%
+And that creates many,
+many little forces--
+
+00:25:47.280 --> 00:25:50.430 align:middle line:84%
+one for every feature
+that we detected.
+
+00:25:50.430 --> 00:25:55.020 align:middle line:84%
+And they are going
+to adjust the pose.
+
+00:25:55.020 --> 00:25:58.320 align:middle line:84%
+Now, in the simplest case,
+if we only have translation,
+
+00:25:58.320 --> 00:26:01.320 align:middle line:90%
+it's easy to visualize this.
+
+00:26:01.320 --> 00:26:05.850 align:middle line:84%
+If the runtime image is off to
+the right of the model image,
+
+00:26:05.850 --> 00:26:07.980 align:middle line:84%
+it's going to get
+pulled back to the left
+
+00:26:07.980 --> 00:26:10.440 align:middle line:84%
+because all of the springs
+are extend it to the right.
+
+00:26:10.440 --> 00:26:13.080 align:middle line:84%
+So that's very
+easy to visualize.
+
+00:26:13.080 --> 00:26:15.570 align:middle line:84%
+If it's rotated, it's a little
+bit harder to visualize.
+
+00:26:15.570 --> 00:26:19.470 align:middle line:84%
+But again, you're stretching
+the springs out now
+
+00:26:19.470 --> 00:26:22.320 align:middle line:84%
+tangent to a circle
+rather than radially.
+
+00:26:22.320 --> 00:26:25.600 align:middle line:84%
+And they're all pulling
+in the same direction,
+
+00:26:25.600 --> 00:26:27.570 align:middle line:84%
+either clockwise
+or anti-clockwise.
+
+00:26:27.570 --> 00:26:30.600 align:middle line:84%
+And so the equilibrium
+position is
+
+00:26:30.600 --> 00:26:37.500 align:middle line:84%
+when you've let it that
+mechanical system go and adjust
+
+00:26:37.500 --> 00:26:39.060 align:middle line:90%
+itself.
+
+00:26:39.060 --> 00:26:42.750 align:middle line:84%
+We can think of size
+in a similar way, where
+
+00:26:42.750 --> 00:26:45.900 align:middle line:84%
+if the size is wrong-- suppose
+that the runtime image is
+
+00:26:45.900 --> 00:26:47.940 align:middle line:90%
+bigger than the model image.
+
+00:26:47.940 --> 00:26:49.650 align:middle line:84%
+Well, all of the
+springs are going
+
+00:26:49.650 --> 00:26:52.590 align:middle line:84%
+to be stretched outwards
+and by an amount that
+
+00:26:52.590 --> 00:26:55.050 align:middle line:90%
+increases with radius.
+
+00:26:55.050 --> 00:26:59.100 align:middle line:84%
+And, again, that system
+will adjust itself
+
+00:26:59.100 --> 00:27:04.410 align:middle line:84%
+by scaling the transformation
+until those springs are
+
+00:27:04.410 --> 00:27:07.080 align:middle line:90%
+relaxed.
+
+00:27:07.080 --> 00:27:09.330 align:middle line:84%
+And I guess in this
+patent, the emphasis
+
+00:27:09.330 --> 00:27:11.460 align:middle line:90%
+is on what do you do then.
+
+00:27:11.460 --> 00:27:13.570 align:middle line:84%
+And you compute
+clutter and coverage,
+
+00:27:13.570 --> 00:27:17.430 align:middle line:84%
+which are measures of how
+good the runtime image matches
+
+00:27:17.430 --> 00:27:21.420 align:middle line:84%
+the model and how good the
+model matches the runtime image.
+
+00:27:21.420 --> 00:27:27.450 align:middle line:84%
+And there are various ways
+of evaluating the result.
+
+00:27:27.450 --> 00:27:31.950 align:middle line:84%
+Ideally, the coverage will be
+100% and the clutter will be 0.
+
+00:27:31.950 --> 00:27:35.240 align:middle line:90%
+
+
+00:27:35.240 --> 00:27:39.800 align:middle line:84%
+OK, this is more about how the
+image dipole gets attracted
+
+00:27:39.800 --> 00:27:41.855 align:middle line:90%
+to the pattern boundary.
+
+00:27:41.855 --> 00:27:51.750 align:middle line:90%
+
+
+00:27:51.750 --> 00:27:58.110 align:middle line:84%
+So, overall, we're setting up
+a large least square system.
+
+00:27:58.110 --> 00:28:03.900 align:middle line:84%
+So we're saying that
+each runtime dipole
+
+00:28:03.900 --> 00:28:08.250 align:middle line:84%
+has a certain force exerted
+on it in a certain direction.
+
+00:28:08.250 --> 00:28:13.410 align:middle line:84%
+And we are going to move all
+of them in a systematic way
+
+00:28:13.410 --> 00:28:16.620 align:middle line:84%
+to try and reduce the
+tension, to reduce
+
+00:28:16.620 --> 00:28:18.220 align:middle line:90%
+the energy in the system.
+
+00:28:18.220 --> 00:28:21.600 align:middle line:84%
+And, typically, the
+movement allowed
+
+00:28:21.600 --> 00:28:24.820 align:middle line:84%
+will be translation, rotation,
+and scaling in this case.
+
+00:28:24.820 --> 00:28:31.620 align:middle line:84%
+So if you write it all out,
+it's a huge least square system.
+
+00:28:31.620 --> 00:28:35.350 align:middle line:84%
+And there's no
+closed form solution.
+
+00:28:35.350 --> 00:28:39.090 align:middle line:84%
+But there's a natural
+way of computing it
+
+00:28:39.090 --> 00:28:42.000 align:middle line:84%
+which involves a
+bunch of accumulators.
+
+00:28:42.000 --> 00:28:47.030 align:middle line:90%
+So let's see if we get there.
+
+00:28:47.030 --> 00:28:50.810 align:middle line:84%
+This goes on and
+on for a long time.
+
+00:28:50.810 --> 00:28:56.270 align:middle line:84%
+So this is the
+accumulator array,
+
+00:28:56.270 --> 00:29:03.110 align:middle line:84%
+which is basically the upper
+triangle of a symmetric matrix.
+
+00:29:03.110 --> 00:29:05.150 align:middle line:84%
+So with a symmetric
+matrix, we only
+
+00:29:05.150 --> 00:29:08.480 align:middle line:84%
+need to keep the diagonal
+and everything to one side.
+
+00:29:08.480 --> 00:29:11.180 align:middle line:90%
+And these are sums of--
+
+00:29:11.180 --> 00:29:12.740 align:middle line:90%
+so W is the weight.
+
+00:29:12.740 --> 00:29:15.050 align:middle line:84%
+We already talked
+about assigning weights
+
+00:29:15.050 --> 00:29:18.800 align:middle line:84%
+based on various
+properties that might
+
+00:29:18.800 --> 00:29:21.980 align:middle line:84%
+indicate whether a match is
+particularly good or not.
+
+00:29:21.980 --> 00:29:25.530 align:middle line:84%
+And then positions
+in the image--
+
+00:29:25.530 --> 00:29:29.180 align:middle line:84%
+and so these are all what
+we call moments, things
+
+00:29:29.180 --> 00:29:32.870 align:middle line:84%
+like the integral of something
+times x to the i times
+
+00:29:32.870 --> 00:29:34.340 align:middle line:90%
+y to the j.
+
+00:29:34.340 --> 00:29:38.920 align:middle line:84%
+So you can see that we
+need quite a bunch of them.
+
+00:29:38.920 --> 00:29:39.500 align:middle line:90%
+I forget.
+
+00:29:39.500 --> 00:29:41.180 align:middle line:90%
+I think the matrix is 6 by 6.
+
+00:29:41.180 --> 00:29:43.790 align:middle line:84%
+It depends on how many
+degrees of freedom you allow.
+
+00:29:43.790 --> 00:29:46.910 align:middle line:84%
+If you allow translation,
+rotation, and scaling,
+
+00:29:46.910 --> 00:29:49.820 align:middle line:90%
+it's, I guess, 4.
+
+00:29:49.820 --> 00:29:53.840 align:middle line:84%
+But if you allow for all 6
+of the general affine linear
+
+00:29:53.840 --> 00:29:55.685 align:middle line:90%
+transformation, then it'll be 6.
+
+00:29:55.685 --> 00:29:58.510 align:middle line:90%
+
+
+00:29:58.510 --> 00:30:01.665 align:middle line:84%
+And so you run
+through the image.
+
+00:30:01.665 --> 00:30:03.790 align:middle line:84%
+And, of course, you can
+actually do it in parallel,
+
+00:30:03.790 --> 00:30:06.280 align:middle line:84%
+if you're so inclined
+because they don't interact.
+
+00:30:06.280 --> 00:30:09.610 align:middle line:84%
+You're just collecting evidence
+everywhere and adding it up.
+
+00:30:09.610 --> 00:30:12.400 align:middle line:84%
+And it produces
+an overall force.
+
+00:30:12.400 --> 00:30:15.070 align:middle line:90%
+And then you adjust.
+
+00:30:15.070 --> 00:30:18.580 align:middle line:84%
+So, again, as I
+mentioned, I'm not
+
+00:30:18.580 --> 00:30:23.230 align:middle line:84%
+going to go into as much detail
+here as in the other patent.
+
+00:30:23.230 --> 00:30:25.250 align:middle line:90%
+So these are simple cases.
+
+00:30:25.250 --> 00:30:29.620 align:middle line:84%
+So the top one here
+is translation only.
+
+00:30:29.620 --> 00:30:34.210 align:middle line:84%
+And this one is
+translation and rotation.
+
+00:30:34.210 --> 00:30:37.300 align:middle line:90%
+Don't be scared by tensor.
+
+00:30:37.300 --> 00:30:39.820 align:middle line:84%
+As far as the
+patent is concerned,
+
+00:30:39.820 --> 00:30:42.190 align:middle line:84%
+the tensor is just a
+multidimensional array,
+
+00:30:42.190 --> 00:30:48.320 align:middle line:84%
+including array with one
+dimension or two dimensions
+
+00:30:48.320 --> 00:30:49.430 align:middle line:90%
+and so on.
+
+00:30:49.430 --> 00:30:59.170 align:middle line:84%
+So it builds up to allow more
+and more degrees of freedom
+
+00:30:59.170 --> 00:31:00.580 align:middle line:90%
+and emotional results.
+
+00:31:00.580 --> 00:31:03.430 align:middle line:84%
+And that's not the end
+of it, because it's
+
+00:31:03.430 --> 00:31:05.950 align:middle line:84%
+assuming-- it's locally
+linearized about
+
+00:31:05.950 --> 00:31:07.580 align:middle line:90%
+the current operating point.
+
+00:31:07.580 --> 00:31:10.810 align:middle line:84%
+So you don't get
+the final solution
+
+00:31:10.810 --> 00:31:12.100 align:middle line:90%
+to the least squares problem.
+
+00:31:12.100 --> 00:31:14.170 align:middle line:90%
+But you get a large improvement.
+
+00:31:14.170 --> 00:31:18.160 align:middle line:84%
+And in the preferred
+embodiment, after four steps,
+
+00:31:18.160 --> 00:31:19.210 align:middle line:90%
+it's good enough.
+
+00:31:19.210 --> 00:31:22.150 align:middle line:84%
+But of course, you
+can use any criteria
+
+00:31:22.150 --> 00:31:23.920 align:middle line:90%
+you like for termination.
+
+00:31:23.920 --> 00:31:27.640 align:middle line:90%
+
+
+00:31:27.640 --> 00:31:30.140 align:middle line:84%
+Let's see if there are
+any others here that--
+
+00:31:30.140 --> 00:31:31.570 align:middle line:90%
+here's an interesting detail.
+
+00:31:31.570 --> 00:31:33.220 align:middle line:90%
+There's a doubly linked list.
+
+00:31:33.220 --> 00:31:37.810 align:middle line:84%
+So the field dipoles
+make it easy to move
+
+00:31:37.810 --> 00:31:39.760 align:middle line:84%
+in either direction
+along the edge
+
+00:31:39.760 --> 00:31:42.955 align:middle line:84%
+because they are represented
+in the W linked list.
+
+00:31:42.955 --> 00:31:45.530 align:middle line:90%
+
+
+00:31:45.530 --> 00:31:48.200 align:middle line:90%
+So here's multiscale.
+
+00:31:48.200 --> 00:31:55.910 align:middle line:84%
+So for speed, it's good to work
+at low resolution and get an--
+
+00:31:55.910 --> 00:31:57.650 align:middle line:90%
+so you have a starting pose.
+
+00:31:57.650 --> 00:32:03.710 align:middle line:84%
+And then you get a low
+resolution pose at high speed
+
+00:32:03.710 --> 00:32:06.800 align:middle line:84%
+using a low resolution
+trained patent.
+
+00:32:06.800 --> 00:32:09.170 align:middle line:84%
+And then you use that
+as a starting pose
+
+00:32:09.170 --> 00:32:12.320 align:middle line:90%
+for the high resolution stage.
+
+00:32:12.320 --> 00:32:16.670 align:middle line:84%
+So they only show
+two stages of this.
+
+00:32:16.670 --> 00:32:18.500 align:middle line:90%
+You could do more.
+
+00:32:18.500 --> 00:32:22.700 align:middle line:84%
+And also in this
+case, you don't need
+
+00:32:22.700 --> 00:32:26.600 align:middle line:84%
+as high quality starting
+pose as you do if you just
+
+00:32:26.600 --> 00:32:28.040 align:middle line:90%
+have one stage of this process.
+
+00:32:28.040 --> 00:32:33.850 align:middle line:90%
+
+
+00:32:33.850 --> 00:32:36.640 align:middle line:90%
+Lots of flow charts.
+
+00:32:36.640 --> 00:32:37.390 align:middle line:90%
+Let's see.
+
+00:32:37.390 --> 00:32:40.690 align:middle line:84%
+Was there anything in here
+I wanted to point out?
+
+00:32:40.690 --> 00:32:43.000 align:middle line:84%
+This is fun to
+read because you're
+
+00:32:43.000 --> 00:32:44.720 align:middle line:84%
+thinking of an image
+of, I don't know,
+
+00:32:44.720 --> 00:32:47.320 align:middle line:84%
+a printed circuit
+board or something.
+
+00:32:47.320 --> 00:32:49.330 align:middle line:84%
+"Digital images are
+formed by many devices
+
+00:32:49.330 --> 00:32:51.190 align:middle line:84%
+and used for many
+practical purposes.
+
+00:32:51.190 --> 00:32:53.650 align:middle line:84%
+Devices include TV
+cameras operating on
+
+00:32:53.650 --> 00:32:57.040 align:middle line:84%
+visible or infrared light,
+line scan sensors, flying spot
+
+00:32:57.040 --> 00:33:00.010 align:middle line:84%
+scanners, electron microscope,
+X-ray devices, including
+
+00:33:00.010 --> 00:33:02.740 align:middle line:84%
+CT scanners, magnetic
+resonance images,
+
+00:33:02.740 --> 00:33:06.520 align:middle line:84%
+and others are found in
+industrial automation,
+
+00:33:06.520 --> 00:33:09.380 align:middle line:84%
+medical diagnosis, satellite
+imaging," blah, blah, blah.
+
+00:33:09.380 --> 00:33:12.970 align:middle line:84%
+So that's just the lawyer trying
+to generalize this as much
+
+00:33:12.970 --> 00:33:13.850 align:middle line:90%
+as possible.
+
+00:33:13.850 --> 00:33:15.550 align:middle line:84%
+So if afterwards
+you say, oh, but I
+
+00:33:15.550 --> 00:33:19.160 align:middle line:84%
+didn't use it for looking at
+a conveyor belt, they can say,
+
+00:33:19.160 --> 00:33:24.070 align:middle line:84%
+well, it doesn't say you
+need to restrict it to that.
+
+00:33:24.070 --> 00:33:28.750 align:middle line:84%
+And it explains the problems
+with previous methods
+
+00:33:28.750 --> 00:33:32.530 align:middle line:84%
+and why this is the best
+thing since sliced bread.
+
+00:33:32.530 --> 00:33:34.865 align:middle line:84%
+And then it gives
+all the details.
+
+00:33:34.865 --> 00:33:36.490 align:middle line:84%
+And then finally you
+get to the claims.
+
+00:33:36.490 --> 00:33:38.470 align:middle line:84%
+Let's just take a quick
+look of the claims.
+
+00:33:38.470 --> 00:33:41.380 align:middle line:90%
+
+
+00:33:41.380 --> 00:33:42.820 align:middle line:90%
+Oh, here we go.
+
+00:33:42.820 --> 00:33:45.940 align:middle line:84%
+What is claimed is geometric
+pattern matching method
+
+00:33:45.940 --> 00:33:48.520 align:middle line:84%
+for refining an estimate
+of a true pose of an object
+
+00:33:48.520 --> 00:33:51.070 align:middle line:84%
+in a runtime image,
+the method comprising--
+
+00:33:51.070 --> 00:33:53.950 align:middle line:90%
+and then it has these parts--
+
+00:33:53.950 --> 00:33:57.400 align:middle line:84%
+generating a low-resolution
+model pattern and so on.
+
+00:33:57.400 --> 00:34:00.700 align:middle line:84%
+It's interesting how this
+first claim doesn't actually
+
+00:34:00.700 --> 00:34:03.320 align:middle line:84%
+say much at all
+about the method.
+
+00:34:03.320 --> 00:34:04.930 align:middle line:90%
+So it doesn't give details.
+
+00:34:04.930 --> 00:34:06.310 align:middle line:90%
+So it's very broad.
+
+00:34:06.310 --> 00:34:09.760 align:middle line:84%
+And it's likely to be
+knocked down if there ever
+
+00:34:09.760 --> 00:34:16.000 align:middle line:84%
+was a dispute because receiving
+a runtime image-- well, just
+
+00:34:16.000 --> 00:34:19.120 align:middle line:84%
+about anything is going to
+receive a runtime image.
+
+00:34:19.120 --> 00:34:21.219 align:middle line:84%
+Using a low-resolution
+model pattern,
+
+00:34:21.219 --> 00:34:23.050 align:middle line:84%
+blah, blah, blah--
+well, multiscale.
+
+00:34:23.050 --> 00:34:26.230 align:middle line:84%
+Everyone does
+multiscale-- and so on.
+
+00:34:26.230 --> 00:34:29.469 align:middle line:84%
+So this is very, very general,
+trying to cover everything.
+
+00:34:29.469 --> 00:34:34.030 align:middle line:84%
+And the downside of it is that
+if someone ever challenges it,
+
+00:34:34.030 --> 00:34:36.920 align:middle line:84%
+it's probably going to
+be covered by prior art.
+
+00:34:36.920 --> 00:34:39.350 align:middle line:84%
+And that's why you have
+all the dependent claims.
+
+00:34:39.350 --> 00:34:41.350 align:middle line:90%
+So claim one is very general.
+
+00:34:41.350 --> 00:34:43.300 align:middle line:84%
+If you're lucky, it'll
+cover everything.
+
+00:34:43.300 --> 00:34:45.820 align:middle line:84%
+But there's a good chance
+of being knocked down.
+
+00:34:45.820 --> 00:34:47.770 align:middle line:84%
+So then you have
+claim two, which
+
+00:34:47.770 --> 00:34:50.260 align:middle line:84%
+is dependent on
+claim one, and also
+
+00:34:50.260 --> 00:34:52.989 align:middle line:84%
+includes producing a
+low-resolution error value,
+
+00:34:52.989 --> 00:34:55.929 align:middle line:84%
+producing a low-resolution
+aggregate clutter value,
+
+00:34:55.929 --> 00:34:58.860 align:middle line:84%
+and producing a low-resolution
+aggregate coverage value.
+
+00:34:58.860 --> 00:35:01.360 align:middle line:84%
+So those are all the
+values used in inspection.
+
+00:35:01.360 --> 00:35:05.590 align:middle line:84%
+And then three is
+dependent on one
+
+00:35:05.590 --> 00:35:07.660 align:middle line:84%
+wherein the
+low-resolution error value
+
+00:35:07.660 --> 00:35:10.820 align:middle line:84%
+is a low-resolution
+root-mean-square error value.
+
+00:35:10.820 --> 00:35:13.970 align:middle line:84%
+So you could use sum of
+absolute values instead.
+
+00:35:13.970 --> 00:35:17.080 align:middle line:84%
+But this one specifically
+says root-mean-square.
+
+00:35:17.080 --> 00:35:19.580 align:middle line:84%
+And then four depends
+on two and so on.
+
+00:35:19.580 --> 00:35:23.020 align:middle line:84%
+And this one has an
+inordinate number of claims.
+
+00:35:23.020 --> 00:35:26.590 align:middle line:90%
+It' goes all the way down to 55.
+
+00:35:26.590 --> 00:35:32.550 align:middle line:84%
+But that's probably all we
+want to know about that,
+
+00:35:32.550 --> 00:35:34.680 align:middle line:90%
+unlike the Pad Quick--
+
+00:35:34.680 --> 00:35:39.540 align:middle line:84%
+so Pad Quick, it searched
+a complete polar space,
+
+00:35:39.540 --> 00:35:43.300 align:middle line:90%
+admittedly at low resolution.
+
+00:35:43.300 --> 00:35:45.270 align:middle line:84%
+So it didn't need to
+have a first guess.
+
+00:35:45.270 --> 00:35:47.980 align:middle line:84%
+This one does require
+a first guess.
+
+00:35:47.980 --> 00:35:49.410 align:middle line:90%
+And it has a capture range.
+
+00:35:49.410 --> 00:35:52.530 align:middle line:84%
+That is there's a
+region in polar space
+
+00:35:52.530 --> 00:35:55.830 align:middle line:84%
+where, if you plunk down the
+initial value of somewhere
+
+00:35:55.830 --> 00:36:02.400 align:middle line:84%
+in that region, it will end up
+giving you the result you want.
+
+00:36:02.400 --> 00:36:07.150 align:middle line:84%
+Then we mentioned that the pose
+here is the other way around.
+
+00:36:07.150 --> 00:36:09.150 align:middle line:84%
+And that's for
+computational reasons.
+
+00:36:09.150 --> 00:36:11.700 align:middle line:84%
+We don't want to
+transform a whole array
+
+00:36:11.700 --> 00:36:17.220 align:middle line:84%
+of either gray values, edge
+values, or whatever, or fields.
+
+00:36:17.220 --> 00:36:22.950 align:middle line:84%
+So it's the other way
+around from Pad Quick.
+
+00:36:22.950 --> 00:36:29.610 align:middle line:84%
+And if you read it,
+there's a repeated emphasis
+
+00:36:29.610 --> 00:36:34.575 align:middle line:84%
+on how they're trying
+to avoid thresholding.
+
+00:36:34.575 --> 00:36:37.110 align:middle line:84%
+They're trying to
+avoid quantization
+
+00:36:37.110 --> 00:36:38.310 align:middle line:90%
+at the pixel level.
+
+00:36:38.310 --> 00:36:40.560 align:middle line:90%
+So everything is subpixel.
+
+00:36:40.560 --> 00:36:44.880 align:middle line:84%
+And I think part of
+that is to illustrate
+
+00:36:44.880 --> 00:36:46.890 align:middle line:84%
+the quality of the
+result you can expect
+
+00:36:46.890 --> 00:36:52.200 align:middle line:84%
+and partly to avoid prior art
+because the prior art was all
+
+00:36:52.200 --> 00:36:55.020 align:middle line:84%
+pretty much pixel
+based and wasn't
+
+00:36:55.020 --> 00:36:58.420 align:middle line:90%
+accurate to subpixel accuracy.
+
+00:36:58.420 --> 00:37:01.150 align:middle line:84%
+Then there's a
+physical analog, which,
+
+00:37:01.150 --> 00:37:05.260 align:middle line:84%
+as I mentioned, calling these
+things dipoles is misguided.
+
+00:37:05.260 --> 00:37:09.340 align:middle line:84%
+I mean, do you know what the
+law is between two dipoles?
+
+00:37:09.340 --> 00:37:13.060 align:middle line:84%
+I mean, it's a mess
+because it depends on
+
+00:37:13.060 --> 00:37:15.110 align:middle line:84%
+not just the
+separation between them
+
+00:37:15.110 --> 00:37:19.030 align:middle line:84%
+but the angle and
+orientation in free space.
+
+00:37:19.030 --> 00:37:21.010 align:middle line:90%
+Plus, forget dipoles.
+
+00:37:21.010 --> 00:37:23.140 align:middle line:84%
+Think of just
+electrostatic charges.
+
+00:37:23.140 --> 00:37:25.310 align:middle line:84%
+Well, if you bring
+them together,
+
+00:37:25.310 --> 00:37:27.490 align:middle line:84%
+you have an infinite
+amount of energy.
+
+00:37:27.490 --> 00:37:28.930 align:middle line:90%
+There's a singularity.
+
+00:37:28.930 --> 00:37:31.780 align:middle line:84%
+And so, wait, we're bringing
+these things together,
+
+00:37:31.780 --> 00:37:34.450 align:middle line:84%
+the runtime edges on top
+of the training edges?
+
+00:37:34.450 --> 00:37:36.160 align:middle line:90%
+So there's a singularity.
+
+00:37:36.160 --> 00:37:37.180 align:middle line:90%
+So that doesn't work.
+
+00:37:37.180 --> 00:37:40.450 align:middle line:84%
+But the mechanical
+analog works very well.
+
+00:37:40.450 --> 00:37:43.360 align:middle line:84%
+It's exactly what
+they implemented.
+
+00:37:43.360 --> 00:37:47.500 align:middle line:84%
+And it involves springs
+with that one little change
+
+00:37:47.500 --> 00:37:50.140 align:middle line:84%
+that the springs have to be--
+one end of the spring has to be
+
+00:37:50.140 --> 00:37:53.800 align:middle line:90%
+able to slide on the edge.
+
+00:37:53.800 --> 00:37:55.460 align:middle line:90%
+So let's see.
+
+00:37:55.460 --> 00:37:59.180 align:middle line:84%
+Description not tied
+to the pixel grid.
+
+00:37:59.180 --> 00:38:05.690 align:middle line:84%
+And I guess we've been over
+what exactly the field is
+
+00:38:05.690 --> 00:38:10.020 align:middle line:84%
+and the optional
+additional items.
+
+00:38:10.020 --> 00:38:13.080 align:middle line:84%
+OK, then how it use
+starting evidence--
+
+00:38:13.080 --> 00:38:17.190 align:middle line:84%
+so we collect evidence, as
+before, about whether this
+
+00:38:17.190 --> 00:38:20.830 align:middle line:90%
+is a good alignment or not.
+
+00:38:20.830 --> 00:38:24.340 align:middle line:84%
+And they have different
+ways of assigning weights
+
+00:38:24.340 --> 00:38:27.700 align:middle line:84%
+and that there's this
+kind of threshold.
+
+00:38:27.700 --> 00:38:29.590 align:middle line:84%
+If you're too far
+away from the edge,
+
+00:38:29.590 --> 00:38:33.310 align:middle line:84%
+then you don't know
+what's going on.
+
+00:38:33.310 --> 00:38:38.580 align:middle line:84%
+And there's a kind of
+unpleasant discontinuity
+
+00:38:38.580 --> 00:38:42.030 align:middle line:84%
+there, where you
+pull the spring out.
+
+00:38:42.030 --> 00:38:43.973 align:middle line:84%
+And up to a certain
+separation, it
+
+00:38:43.973 --> 00:38:45.640 align:middle line:84%
+gets stronger and
+stronger and stronger.
+
+00:38:45.640 --> 00:38:48.390 align:middle line:90%
+And then suddenly, it breaks.
+
+00:38:48.390 --> 00:38:54.090 align:middle line:84%
+So that is one reason that
+you can't find a closed form
+
+00:38:54.090 --> 00:38:57.000 align:middle line:84%
+solution, because it's
+a nonlinear problem.
+
+00:38:57.000 --> 00:38:59.500 align:middle line:84%
+It's not a simple linear
+least squares problem.
+
+00:38:59.500 --> 00:39:03.960 align:middle line:84%
+And so they don't
+really address that.
+
+00:39:03.960 --> 00:39:10.450 align:middle line:84%
+There's some argument about
+some kind of fuzzy logic thing,
+
+00:39:10.450 --> 00:39:12.480 align:middle line:90%
+but it's not really pursued.
+
+00:39:12.480 --> 00:39:17.590 align:middle line:84%
+And apparently, in practice,
+it's not a big issue.
+
+00:39:17.590 --> 00:39:27.190 align:middle line:84%
+Now, this maximum distance that
+you allow for the separation
+
+00:39:27.190 --> 00:39:30.530 align:middle line:84%
+should depend on how close
+you are to the answer.
+
+00:39:30.530 --> 00:39:33.330 align:middle line:84%
+And so it should depend on
+what stage of the iteration
+
+00:39:33.330 --> 00:39:33.830 align:middle line:90%
+you're at.
+
+00:39:33.830 --> 00:39:36.340 align:middle line:84%
+So as you iterate, you
+get closer and closer
+
+00:39:36.340 --> 00:39:40.000 align:middle line:84%
+to having the runtime image
+aligned with the model image.
+
+00:39:40.000 --> 00:39:46.670 align:middle line:84%
+And so at some point, it just
+should be pretty well aligned.
+
+00:39:46.670 --> 00:39:49.460 align:middle line:84%
+And so you can cut
+off at a lower value.
+
+00:39:49.460 --> 00:39:51.640 align:middle line:90%
+So the field is a fixed thing.
+
+00:39:51.640 --> 00:39:53.110 align:middle line:90%
+And it has a cut off.
+
+00:39:53.110 --> 00:39:55.000 align:middle line:84%
+But then during
+the iteration, you
+
+00:39:55.000 --> 00:39:58.180 align:middle line:84%
+can additionally
+throw out matches
+
+00:39:58.180 --> 00:40:04.840 align:middle line:84%
+that have too large a distance
+between the runtime edge.
+
+00:40:04.840 --> 00:40:10.000 align:middle line:90%
+the
+
+00:40:10.000 --> 00:40:12.790 align:middle line:90%
+Talks lead to rotation.
+
+00:40:12.790 --> 00:40:15.740 align:middle line:90%
+Forces lead to translation.
+
+00:40:15.740 --> 00:40:18.010 align:middle line:84%
+So the matching,
+the inspection--
+
+00:40:18.010 --> 00:40:21.760 align:middle line:84%
+it's kind of a weird pattern
+in that the abstract is
+
+00:40:21.760 --> 00:40:23.170 align:middle line:90%
+all about inspection.
+
+00:40:23.170 --> 00:40:25.090 align:middle line:84%
+But then you read
+the specification,
+
+00:40:25.090 --> 00:40:27.910 align:middle line:84%
+it's all about figuring out
+what the transformation is.
+
+00:40:27.910 --> 00:40:33.250 align:middle line:84%
+So the inspection part, sort
+of tagged on at the end,
+
+00:40:33.250 --> 00:40:34.990 align:middle line:90%
+is based on two things.
+
+00:40:34.990 --> 00:40:36.580 align:middle line:90%
+The one missing features.
+
+00:40:36.580 --> 00:40:39.490 align:middle line:84%
+There are things that are in
+the trained image that have
+
+00:40:39.490 --> 00:40:41.780 align:middle line:90%
+no match in the runtime image--
+
+00:40:41.780 --> 00:40:45.280 align:middle line:84%
+and on extra features, things
+that are in the runtime image
+
+00:40:45.280 --> 00:40:46.900 align:middle line:90%
+that are not in the pattern.
+
+00:40:46.900 --> 00:40:49.450 align:middle line:84%
+And depending on
+what you are doing,
+
+00:40:49.450 --> 00:40:52.300 align:middle line:84%
+one of those two
+measures will help
+
+00:40:52.300 --> 00:40:57.040 align:middle line:84%
+you decide whether the object
+passes the inspection or not.
+
+00:40:57.040 --> 00:40:58.900 align:middle line:84%
+There's also the
+notion of clutter,
+
+00:40:58.900 --> 00:41:02.140 align:middle line:84%
+which are image dipoles
+with low weight,
+
+00:41:02.140 --> 00:41:05.740 align:middle line:84%
+presumably things due to the
+background texture and so on.
+
+00:41:05.740 --> 00:41:09.690 align:middle line:90%
+
+
+00:41:09.690 --> 00:41:11.753 align:middle line:90%
+Multiscale-- blah, blah, blah.
+
+00:41:11.753 --> 00:41:12.420 align:middle line:90%
+We've seen that.
+
+00:41:12.420 --> 00:41:14.550 align:middle line:84%
+OK, the only part
+we really haven't--
+
+00:41:14.550 --> 00:41:16.290 align:middle line:84%
+well, we have sort
+of gone through it
+
+00:41:16.290 --> 00:41:21.040 align:middle line:84%
+in the diagrams, which is
+the generation of the field.
+
+00:41:21.040 --> 00:41:22.530 align:middle line:84%
+Let's talk a little
+bit about that.
+
+00:41:22.530 --> 00:41:29.130 align:middle line:84%
+And let me start off by talking
+about the simplified version,
+
+00:41:29.130 --> 00:41:31.740 align:middle line:90%
+where we just have distance.
+
+00:41:31.740 --> 00:41:40.850 align:middle line:90%
+So what does that look like?
+
+00:41:40.850 --> 00:41:45.450 align:middle line:90%
+
+
+00:41:45.450 --> 00:41:47.870 align:middle line:84%
+So suppose that I
+have a single point.
+
+00:41:47.870 --> 00:41:49.970 align:middle line:84%
+And there's no
+directionality to it.
+
+00:41:49.970 --> 00:41:53.030 align:middle line:84%
+Then distance field,
+of course, is just
+
+00:41:53.030 --> 00:41:55.235 align:middle line:90%
+a set of concentric circles.
+
+00:41:55.235 --> 00:42:00.370 align:middle line:90%
+
+
+00:42:00.370 --> 00:42:03.860 align:middle line:84%
+And then suppose
+that I have a circle.
+
+00:42:03.860 --> 00:42:07.510 align:middle line:84%
+So I have some edge that
+goes around in a circle.
+
+00:42:07.510 --> 00:42:10.090 align:middle line:84%
+Well, then, of course,
+the distance field
+
+00:42:10.090 --> 00:42:14.200 align:middle line:84%
+is just a bunch of
+circles, except now we're
+
+00:42:14.200 --> 00:42:15.355 align:middle line:90%
+going inwards as well.
+
+00:42:15.355 --> 00:42:18.330 align:middle line:90%
+
+
+00:42:18.330 --> 00:42:28.000 align:middle line:84%
+And then if I have an edge,
+it's going to look like that.
+
+00:42:28.000 --> 00:42:30.820 align:middle line:84%
+And it gets interesting
+when I have a corner.
+
+00:42:30.820 --> 00:42:32.070 align:middle line:90%
+So if I have a corner--
+
+00:42:32.070 --> 00:42:47.160 align:middle line:90%
+
+
+00:42:47.160 --> 00:42:49.170 align:middle line:90%
+and then on the interior--
+
+00:42:49.170 --> 00:42:54.080 align:middle line:90%
+
+
+00:42:54.080 --> 00:43:01.670 align:middle line:84%
+so in computing this, everything
+is nice and cozy, except right
+
+00:43:01.670 --> 00:43:03.380 align:middle line:90%
+in the corner.
+
+00:43:03.380 --> 00:43:05.070 align:middle line:90%
+Different things happen there.
+
+00:43:05.070 --> 00:43:08.240 align:middle line:84%
+And so that's a
+potential problem
+
+00:43:08.240 --> 00:43:13.650 align:middle line:84%
+with straightforward simple
+methods of filling this in.
+
+00:43:13.650 --> 00:43:16.530 align:middle line:84%
+Now, we are not working
+in the continuous world.
+
+00:43:16.530 --> 00:43:18.180 align:middle line:84%
+So we're working in
+a discrete world.
+
+00:43:18.180 --> 00:43:21.260 align:middle line:90%
+
+
+00:43:21.260 --> 00:43:26.410 align:middle line:84%
+And so we have to figure out
+how to propagate these values.
+
+00:43:26.410 --> 00:43:28.990 align:middle line:84%
+And, as I mentioned, if we
+were working with Manhattan
+
+00:43:28.990 --> 00:43:31.030 align:middle line:84%
+distance, it would
+be simple because we
+
+00:43:31.030 --> 00:43:34.720 align:middle line:84%
+can add up the changes in
+x and the changes in y.
+
+00:43:34.720 --> 00:43:38.270 align:middle line:84%
+And we'd always have
+an accurate result.
+
+00:43:38.270 --> 00:43:42.040 align:middle line:84%
+So if this one is
+one of the features,
+
+00:43:42.040 --> 00:43:43.240 align:middle line:90%
+then this is one away.
+
+00:43:43.240 --> 00:43:44.020 align:middle line:90%
+That's one away.
+
+00:43:44.020 --> 00:43:44.845 align:middle line:90%
+That's two away.
+
+00:43:44.845 --> 00:43:55.350 align:middle line:90%
+
+
+00:43:55.350 --> 00:43:59.010 align:middle line:84%
+So Manhattan distance
+is very easy.
+
+00:43:59.010 --> 00:44:00.510 align:middle line:90%
+Euclidean is not.
+
+00:44:00.510 --> 00:44:02.100 align:middle line:84%
+And there's actually
+a whole bunch
+
+00:44:02.100 --> 00:44:10.560 align:middle line:84%
+of papers on how to do Euclidean
+in an approximate way that's
+
+00:44:10.560 --> 00:44:13.770 align:middle line:84%
+still good enough and
+is also very fast.
+
+00:44:13.770 --> 00:44:20.860 align:middle line:84%
+I mean, you can always do it
+the slow way by, basically--
+
+00:44:20.860 --> 00:44:24.480 align:middle line:84%
+if you add a pixel, look
+at all of the other pixels
+
+00:44:24.480 --> 00:44:27.240 align:middle line:84%
+and see which one is the
+closest and calculate
+
+00:44:27.240 --> 00:44:30.787 align:middle line:84%
+the square root of the delta x
+squared plus delta y squared.
+
+00:44:30.787 --> 00:44:32.370 align:middle line:84%
+But, of course,
+that's very expensive.
+
+00:44:32.370 --> 00:44:34.200 align:middle line:84%
+What you want to do
+is incrementally,
+
+00:44:34.200 --> 00:44:37.860 align:middle line:84%
+as you fill in this
+distance field,
+
+00:44:37.860 --> 00:44:40.500 align:middle line:84%
+just add another
+layer of pixels to it.
+
+00:44:40.500 --> 00:44:44.190 align:middle line:90%
+So we won't talk about those.
+
+00:44:44.190 --> 00:44:48.420 align:middle line:84%
+But just to know that that's
+one of those problems,
+
+00:44:48.420 --> 00:44:51.030 align:middle line:84%
+like, what's a good
+way of sorting?
+
+00:44:51.030 --> 00:44:53.910 align:middle line:84%
+There's this problem of
+what's a good way of computing
+
+00:44:53.910 --> 00:44:55.560 align:middle line:90%
+the distance transform.
+
+00:44:55.560 --> 00:44:58.990 align:middle line:90%
+
+
+00:44:58.990 --> 00:45:03.790 align:middle line:84%
+And, as I mentioned, in our
+case, we actually have vectors.
+
+00:45:03.790 --> 00:45:08.540 align:middle line:84%
+And the figures in the
+patent make it pretty clear
+
+00:45:08.540 --> 00:45:09.260 align:middle line:90%
+what to do.
+
+00:45:09.260 --> 00:45:12.050 align:middle line:90%
+I mean, the equations are messy.
+
+00:45:12.050 --> 00:45:15.360 align:middle line:84%
+But the figures pretty
+clearly tell you what to do.
+
+00:45:15.360 --> 00:45:15.860 align:middle line:90%
+OK.
+
+00:45:15.860 --> 00:45:19.580 align:middle line:84%
+Then we have all of these
+little local forces.
+
+00:45:19.580 --> 00:45:22.110 align:middle line:84%
+And we talked about
+adding them up.
+
+00:45:22.110 --> 00:45:25.130 align:middle line:90%
+So one thing we can do is--
+
+00:45:25.130 --> 00:45:34.200 align:middle line:90%
+
+
+00:45:34.200 --> 00:45:40.770 align:middle line:84%
+so the Fi's are forces
+at individual dipoles
+
+00:45:40.770 --> 00:45:42.330 align:middle line:90%
+in the runtime image.
+
+00:45:42.330 --> 00:45:44.370 align:middle line:90%
+And the Wi's are weights.
+
+00:45:44.370 --> 00:45:47.090 align:middle line:84%
+And the weights can
+be all sorts of things
+
+00:45:47.090 --> 00:45:48.090 align:middle line:90%
+according to the patent.
+
+00:45:48.090 --> 00:45:50.340 align:middle line:90%
+They can be predefined.
+
+00:45:50.340 --> 00:45:53.110 align:middle line:84%
+They can depend on the
+magnitude of the gradient.
+
+00:45:53.110 --> 00:45:55.710 align:middle line:84%
+So you believe things that
+have a strong gradient more
+
+00:45:55.710 --> 00:45:57.900 align:middle line:84%
+than things that
+don't and so on.
+
+00:45:57.900 --> 00:46:03.990 align:middle line:84%
+They can depend on how well
+the runtime gradient lines up
+
+00:46:03.990 --> 00:46:06.630 align:middle line:90%
+with the field vector.
+
+00:46:06.630 --> 00:46:10.050 align:middle line:84%
+They can depend on how well
+the runtime gradient lines
+
+00:46:10.050 --> 00:46:14.830 align:middle line:84%
+up with the nearest
+field dipole and so on.
+
+00:46:14.830 --> 00:46:16.230 align:middle line:90%
+So lots of versions.
+
+00:46:16.230 --> 00:46:18.880 align:middle line:84%
+But in general, you want
+to do something like this.
+
+00:46:18.880 --> 00:46:20.820 align:middle line:90%
+And so that's pretty obvious.
+
+00:46:20.820 --> 00:46:24.600 align:middle line:84%
+We're basically just taking a
+weighted sum of these forces.
+
+00:46:24.600 --> 00:46:28.900 align:middle line:84%
+And this is going to
+provide the translation.
+
+00:46:28.900 --> 00:46:35.710 align:middle line:84%
+So we move the
+alignment based on that.
+
+00:46:35.710 --> 00:46:39.160 align:middle line:90%
+And then what about rotation?
+
+00:46:39.160 --> 00:46:40.500 align:middle line:90%
+Well, very similar.
+
+00:46:40.500 --> 00:46:44.470 align:middle line:84%
+We just take a torque
+around some center.
+
+00:46:44.470 --> 00:46:56.210 align:middle line:90%
+
+
+00:46:56.210 --> 00:46:59.365 align:middle line:84%
+So that's going to
+give us a rotation.
+
+00:46:59.365 --> 00:47:02.070 align:middle line:90%
+
+
+00:47:02.070 --> 00:47:06.900 align:middle line:84%
+And so I can just
+conveniently take
+
+00:47:06.900 --> 00:47:10.890 align:middle line:84%
+the cross product of the
+vector from some center--
+
+00:47:10.890 --> 00:47:13.110 align:middle line:84%
+the rotation is going
+to be about some center.
+
+00:47:13.110 --> 00:47:16.050 align:middle line:84%
+Most conveniently, it's
+the center of the image.
+
+00:47:16.050 --> 00:47:18.090 align:middle line:90%
+So ri is measured from there.
+
+00:47:18.090 --> 00:47:20.970 align:middle line:84%
+And this is the
+torque that's exerted
+
+00:47:20.970 --> 00:47:22.440 align:middle line:90%
+by all of those springs.
+
+00:47:22.440 --> 00:47:28.170 align:middle line:84%
+And that will tend to make
+the runtime image move.
+
+00:47:28.170 --> 00:47:30.795 align:middle line:84%
+So this is a little
+bit funny because--
+
+00:47:30.795 --> 00:47:34.260 align:middle line:90%
+
+
+00:47:34.260 --> 00:47:36.450 align:middle line:90%
+no, it shouldn't be--
+
+00:47:36.450 --> 00:47:37.360 align:middle line:90%
+it's not a vector.
+
+00:47:37.360 --> 00:47:39.660 align:middle line:84%
+So torque is a scalar,
+which is rotating.
+
+00:47:39.660 --> 00:47:41.550 align:middle line:90%
+It's one degree of freedom.
+
+00:47:41.550 --> 00:47:45.250 align:middle line:84%
+But over here, we've got the
+cross product of two vectors.
+
+00:47:45.250 --> 00:47:47.440 align:middle line:90%
+So what's going on there?
+
+00:47:47.440 --> 00:47:51.480 align:middle line:84%
+Well, being a little
+sloppy with a notation,
+
+00:47:51.480 --> 00:47:53.580 align:middle line:84%
+but the cross product
+of those two--
+
+00:47:53.580 --> 00:47:55.330 align:middle line:90%
+they're both in the plane.
+
+00:47:55.330 --> 00:47:57.630 align:middle line:84%
+And so their cross product
+is going to be sticking out
+
+00:47:57.630 --> 00:47:58.630 align:middle line:90%
+of the plane.
+
+00:47:58.630 --> 00:48:04.200 align:middle line:84%
+So if I want it to be
+pedantic, I could say that.
+
+00:48:04.200 --> 00:48:07.920 align:middle line:90%
+Take the z component--
+
+00:48:07.920 --> 00:48:09.420 align:middle line:90%
+there's only a z component.
+
+00:48:09.420 --> 00:48:12.600 align:middle line:84%
+But make it into a
+scalar, basically.
+
+00:48:12.600 --> 00:48:16.710 align:middle line:84%
+And then we can have
+scaling, I suppose,
+
+00:48:16.710 --> 00:48:17.910 align:middle line:90%
+although that's less common.
+
+00:48:17.910 --> 00:48:34.870 align:middle line:90%
+
+
+00:48:34.870 --> 00:48:38.350 align:middle line:84%
+So that's-- if you want
+to reference the patent,
+
+00:48:38.350 --> 00:48:43.060 align:middle line:90%
+I guess that's figure 21 and 22.
+
+00:48:43.060 --> 00:48:46.690 align:middle line:90%
+And may the force be with you.
+
+00:48:46.690 --> 00:48:49.660 align:middle line:90%
+Sorry, I couldn't resist that.
+
+00:48:49.660 --> 00:48:52.120 align:middle line:84%
+OK, nearest boundary
+point, alignment,
+
+00:48:52.120 --> 00:48:54.280 align:middle line:90%
+energy minimization--
+
+00:48:54.280 --> 00:48:56.940 align:middle line:90%
+yeah.
+
+00:48:56.940 --> 00:48:59.230 align:middle line:90%
+OK.
+
+00:48:59.230 --> 00:49:02.090 align:middle line:84%
+So we'll have a couple
+of little sidebars here.
+
+00:49:02.090 --> 00:49:04.990 align:middle line:84%
+One of them is
+distance to a line.
+
+00:49:04.990 --> 00:49:06.340 align:middle line:90%
+And we already mentioned that.
+
+00:49:06.340 --> 00:49:11.470 align:middle line:84%
+But since it comes up so much,
+I want to go over that again.
+
+00:49:11.470 --> 00:49:14.880 align:middle line:90%
+
+
+00:49:14.880 --> 00:49:18.790 align:middle line:84%
+It depends, of course, on
+your notation for a line.
+
+00:49:18.790 --> 00:49:24.060 align:middle line:84%
+So, once again, let me
+propagandize my favorite.
+
+00:49:24.060 --> 00:49:34.640 align:middle line:90%
+
+
+00:49:34.640 --> 00:49:41.280 align:middle line:84%
+OK, so first of all, we can
+rotate into a coordinate system
+
+00:49:41.280 --> 00:49:42.810 align:middle line:90%
+that's lined up with the line.
+
+00:49:42.810 --> 00:49:49.260 align:middle line:84%
+So we get x prime is x plus
+theta plus y sine theta.
+
+00:49:49.260 --> 00:49:50.865 align:middle line:90%
+And then y prime is--
+
+00:49:50.865 --> 00:49:55.940 align:middle line:90%
+
+
+00:49:55.940 --> 00:49:56.960 align:middle line:90%
+so that's step one.
+
+00:49:56.960 --> 00:50:01.130 align:middle line:84%
+And then step two is let's
+move the origin to there.
+
+00:50:01.130 --> 00:50:06.250 align:middle line:84%
+So we'll call this x double
+prime and y double prime.
+
+00:50:06.250 --> 00:50:08.920 align:middle line:84%
+So x double prime
+is just x prime.
+
+00:50:08.920 --> 00:50:15.750 align:middle line:84%
+And y double prime
+is y prime minus rho.
+
+00:50:15.750 --> 00:50:22.860 align:middle line:84%
+So y double prime is
+minus x sine theta plus y
+
+00:50:22.860 --> 00:50:26.750 align:middle line:90%
+plus theta minus rho.
+
+00:50:26.750 --> 00:50:33.800 align:middle line:84%
+And the line is the locus
+of y double prime equals 0.
+
+00:50:33.800 --> 00:50:37.840 align:middle line:90%
+That's by construction.
+
+00:50:37.840 --> 00:50:40.420 align:middle line:84%
+And so we can write the
+equation of the line
+
+00:50:40.420 --> 00:50:46.180 align:middle line:84%
+as x sine theta minus y
+cos theta plus rho is 0.
+
+00:50:46.180 --> 00:50:49.720 align:middle line:90%
+
+
+00:50:49.720 --> 00:50:55.370 align:middle line:84%
+And that parameterization
+doesn't have any singularities.
+
+00:50:55.370 --> 00:50:56.930 align:middle line:84%
+It doesn't blow up
+when the line is
+
+00:50:56.930 --> 00:51:00.900 align:middle line:84%
+going straight up or
+straight across or anything.
+
+00:51:00.900 --> 00:51:02.250 align:middle line:90%
+It's not redundant.
+
+00:51:02.250 --> 00:51:05.790 align:middle line:84%
+It has two parameters,
+rho and theta,
+
+00:51:05.790 --> 00:51:09.830 align:middle line:84%
+which is what you need
+because the family of lines
+
+00:51:09.830 --> 00:51:14.550 align:middle line:84%
+in the plane is a
+two parameter family.
+
+00:51:14.550 --> 00:51:17.140 align:middle line:90%
+And it's pretty handy.
+
+00:51:17.140 --> 00:51:21.180 align:middle line:84%
+For example, suppose that we
+want to do some line fitting.
+
+00:51:21.180 --> 00:51:28.110 align:middle line:84%
+So suppose in our image we
+have a bunch of edge points.
+
+00:51:28.110 --> 00:51:32.220 align:middle line:84%
+And we're trying to
+find with high accuracy
+
+00:51:32.220 --> 00:51:35.230 align:middle line:90%
+a line that fits them very well.
+
+00:51:35.230 --> 00:51:40.690 align:middle line:84%
+So what we could do is minimize
+sigma of the distance squared.
+
+00:51:40.690 --> 00:51:47.289 align:middle line:84%
+So what are our parameters
+for our rho and theta?
+
+00:51:47.289 --> 00:51:51.030 align:middle line:90%
+
+
+00:51:51.030 --> 00:51:58.140 align:middle line:84%
+Because by using this
+notation, this is the distance.
+
+00:51:58.140 --> 00:51:59.940 align:middle line:90%
+Well, or maybe negative.
+
+00:51:59.940 --> 00:52:01.210 align:middle line:90%
+But we're taking the square.
+
+00:52:01.210 --> 00:52:02.385 align:middle line:90%
+So who cares?
+
+00:52:02.385 --> 00:52:13.250 align:middle line:90%
+
+
+00:52:13.250 --> 00:52:16.080 align:middle line:84%
+And, of course, it's
+a calculus problem.
+
+00:52:16.080 --> 00:52:19.880 align:middle line:84%
+So we take the derivative
+and set it equal to 0.
+
+00:52:19.880 --> 00:52:24.270 align:middle line:90%
+And let's start with d rho.
+
+00:52:24.270 --> 00:52:27.230 align:middle line:84%
+Then we're going
+to get 2 times--
+
+00:52:27.230 --> 00:52:34.730 align:middle line:90%
+
+
+00:52:34.730 --> 00:52:38.020 align:middle line:90%
+so forget the 2.
+
+00:52:38.020 --> 00:52:43.030 align:middle line:84%
+And now the sine theta we can
+bring outside the summation.
+
+00:52:43.030 --> 00:52:53.380 align:middle line:84%
+Sine theta sigma x minus cos
+theta sigma yi plus rho sigma
+
+00:52:53.380 --> 00:52:55.610 align:middle line:90%
+1.
+
+00:52:55.610 --> 00:53:00.140 align:middle line:84%
+And if we have n points,
+we can divide through by n.
+
+00:53:00.140 --> 00:53:01.190 align:middle line:90%
+And then we get--
+
+00:53:01.190 --> 00:53:11.860 align:middle line:90%
+
+
+00:53:11.860 --> 00:53:12.360 align:middle line:90%
+right?
+
+00:53:12.360 --> 00:53:15.660 align:middle line:90%
+Because the stigma of 1 is n.
+
+00:53:15.660 --> 00:53:18.570 align:middle line:84%
+And so if you divide
+by n, we just get 1.
+
+00:53:18.570 --> 00:53:20.010 align:middle line:90%
+And so what does this say?
+
+00:53:20.010 --> 00:53:23.100 align:middle line:90%
+So x-bar is the average, is 1/n.
+
+00:53:23.100 --> 00:53:26.300 align:middle line:90%
+
+
+00:53:26.300 --> 00:53:29.120 align:middle line:84%
+And, of course, y-bar
+correspondingly.
+
+00:53:29.120 --> 00:53:31.930 align:middle line:90%
+
+
+00:53:31.930 --> 00:53:38.470 align:middle line:84%
+And so this says that there's
+a relationship between--
+
+00:53:38.470 --> 00:53:40.300 align:middle line:90%
+so it doesn't give us rho yet.
+
+00:53:40.300 --> 00:53:41.770 align:middle line:90%
+It doesn't give us theta.
+
+00:53:41.770 --> 00:53:44.840 align:middle line:84%
+But there's a strong
+relationship between them.
+
+00:53:44.840 --> 00:53:51.730 align:middle line:84%
+And this is that the line has
+to go through the centroid,
+
+00:53:51.730 --> 00:53:53.530 align:middle line:90%
+because if I plug in--
+
+00:53:53.530 --> 00:53:59.790 align:middle line:90%
+
+
+00:53:59.790 --> 00:54:04.500 align:middle line:84%
+if I plug in the coordinates
+of the centroid, x-bar, y-bar,
+
+00:54:04.500 --> 00:54:05.340 align:middle line:90%
+I get 0.
+
+00:54:05.340 --> 00:54:08.320 align:middle line:84%
+And that's the definition
+of points on the line--
+
+00:54:08.320 --> 00:54:11.850 align:middle line:90%
+so the centroid is on the line.
+
+00:54:11.850 --> 00:54:16.970 align:middle line:84%
+So at that point, I
+might do a sensible thing
+
+00:54:16.970 --> 00:54:21.800 align:middle line:84%
+of moving all my
+coordinates to the centroid.
+
+00:54:21.800 --> 00:54:25.990 align:middle line:90%
+
+
+00:54:25.990 --> 00:54:29.450 align:middle line:84%
+So I know that's going
+to be important point.
+
+00:54:29.450 --> 00:54:32.850 align:middle line:90%
+So I can subtract that out.
+
+00:54:32.850 --> 00:54:35.300 align:middle line:90%
+And then if I--
+
+00:54:35.300 --> 00:54:38.210 align:middle line:84%
+so I'm still trying to
+minimize this thing here.
+
+00:54:38.210 --> 00:54:53.110 align:middle line:90%
+
+
+00:54:53.110 --> 00:54:55.120 align:middle line:90%
+And if you plug in--
+
+00:54:55.120 --> 00:54:58.410 align:middle line:90%
+
+
+00:54:58.410 --> 00:55:01.680 align:middle line:84%
+so turn this the
+other way around.
+
+00:55:01.680 --> 00:55:09.170 align:middle line:90%
+
+
+00:55:09.170 --> 00:55:11.420 align:middle line:84%
+OK, so now I go
+into this equation.
+
+00:55:11.420 --> 00:55:12.710 align:middle line:90%
+And I plug in--
+
+00:55:12.710 --> 00:55:17.660 align:middle line:84%
+for xi and yi, I plug
+in these expressions.
+
+00:55:17.660 --> 00:55:21.350 align:middle line:84%
+Then it turns out that
+the centroid cancels out
+
+00:55:21.350 --> 00:55:23.390 align:middle line:90%
+because we have this property.
+
+00:55:23.390 --> 00:55:29.240 align:middle line:84%
+We're going to get x-bar
+sine theta minus y-bar cosine
+
+00:55:29.240 --> 00:55:30.620 align:middle line:90%
+theta plus rho.
+
+00:55:30.620 --> 00:55:31.760 align:middle line:90%
+And we know that's 0.
+
+00:55:31.760 --> 00:55:34.490 align:middle line:90%
+So we can get rid of that.
+
+00:55:34.490 --> 00:55:37.550 align:middle line:84%
+OK, so now we're ready to
+do the final step, which
+
+00:55:37.550 --> 00:55:41.510 align:middle line:84%
+is to take the derivative
+with respect to theta
+
+00:55:41.510 --> 00:55:43.880 align:middle line:90%
+and set that equal to 0.
+
+00:55:43.880 --> 00:55:47.440 align:middle line:90%
+And let's see.
+
+00:55:47.440 --> 00:55:49.510 align:middle line:90%
+After we gather terms--
+
+00:55:49.510 --> 00:56:06.460 align:middle line:90%
+
+
+00:56:06.460 --> 00:56:11.700 align:middle line:84%
+so that's-- what we're going to
+get is 2 times this expression
+
+00:56:11.700 --> 00:56:13.440 align:middle line:90%
+times it's derivative.
+
+00:56:13.440 --> 00:56:17.790 align:middle line:84%
+And if you multiply all
+that out, you get this.
+
+00:56:17.790 --> 00:56:22.080 align:middle line:90%
+And, well, that's going to--
+
+00:56:22.080 --> 00:56:23.190 align:middle line:90%
+so what's this?
+
+00:56:23.190 --> 00:56:26.760 align:middle line:90%
+This is one half sine 2 theta.
+
+00:56:26.760 --> 00:56:30.680 align:middle line:84%
+And this, of course,
+is cos 2 theta.
+
+00:56:30.680 --> 00:56:33.610 align:middle line:84%
+So I have an expression
+that involves
+
+00:56:33.610 --> 00:56:36.670 align:middle line:84%
+sine of twice the angle and
+cosine of twice the angle.
+
+00:56:36.670 --> 00:56:40.720 align:middle line:90%
+So I basically can do an atan2--
+
+00:56:40.720 --> 00:56:50.130 align:middle line:90%
+atan2-- of--
+
+00:56:50.130 --> 00:56:53.220 align:middle line:90%
+
+
+00:56:53.220 --> 00:56:54.630 align:middle line:90%
+OK, so that's the sine.
+
+00:56:54.630 --> 00:56:56.220 align:middle line:90%
+So that's going to be this one.
+
+00:56:56.220 --> 00:57:02.240 align:middle line:90%
+2 times sigma xi yi comma sigma.
+
+00:57:02.240 --> 00:57:09.160 align:middle line:90%
+
+
+00:57:09.160 --> 00:57:14.130 align:middle line:84%
+So we use atan2 so we don't
+have the ambiguity about which
+
+00:57:14.130 --> 00:57:15.240 align:middle line:90%
+quadrant we're in.
+
+00:57:15.240 --> 00:57:18.710 align:middle line:84%
+And we don't have
+things blowing up--
+
+00:57:18.710 --> 00:57:19.220 align:middle line:90%
+no, sorry.
+
+00:57:19.220 --> 00:57:20.450 align:middle line:90%
+That looks kind of a mess.
+
+00:57:20.450 --> 00:57:25.160 align:middle line:84%
+But, obviously, this is
+the sine part, if you like.
+
+00:57:25.160 --> 00:57:27.320 align:middle line:84%
+And this is the cosine
+part of the tangent.
+
+00:57:27.320 --> 00:57:31.320 align:middle line:84%
+So we just take
+those two quantities.
+
+00:57:31.320 --> 00:57:35.700 align:middle line:84%
+And the E square
+solution has the benefit
+
+00:57:35.700 --> 00:57:39.150 align:middle line:84%
+that it's independent of
+coordinate system choice.
+
+00:57:39.150 --> 00:57:40.420 align:middle line:90%
+What do I mean by that?
+
+00:57:40.420 --> 00:57:42.690 align:middle line:84%
+It means if I have a
+different coordinate system,
+
+00:57:42.690 --> 00:57:44.820 align:middle line:84%
+different position, different
+rotations, of course
+
+00:57:44.820 --> 00:57:46.780 align:middle line:84%
+I'm going to get a
+different answer.
+
+00:57:46.780 --> 00:57:51.190 align:middle line:84%
+But in that coordinate system,
+that will be the same line.
+
+00:57:51.190 --> 00:57:54.100 align:middle line:90%
+
+
+00:57:54.100 --> 00:57:55.610 align:middle line:90%
+Why do I make a fuss of that?
+
+00:57:55.610 --> 00:58:00.820 align:middle line:84%
+Well, because that's not true
+if you fit y equals mx plus c.
+
+00:58:00.820 --> 00:58:03.100 align:middle line:84%
+Now, there are circumstances
+where fitting y equals
+
+00:58:03.100 --> 00:58:07.540 align:middle line:84%
+mx plus c makes sense
+if you happen to not
+
+00:58:07.540 --> 00:58:10.960 align:middle line:84%
+have an error in x,
+if you assume that all
+
+00:58:10.960 --> 00:58:12.970 align:middle line:90%
+the error in fitting is in y.
+
+00:58:12.970 --> 00:58:16.990 align:middle line:84%
+So x is some quantity you
+have complete control over.
+
+00:58:16.990 --> 00:58:18.430 align:middle line:90%
+Y is something you measure.
+
+00:58:18.430 --> 00:58:20.882 align:middle line:84%
+Then fitting y equals
+mx plus c makes sense.
+
+00:58:20.882 --> 00:58:22.840 align:middle line:84%
+But here we're talking
+about image coordinates.
+
+00:58:22.840 --> 00:58:26.950 align:middle line:84%
+There's nothing different about
+x and y or different rotations
+
+00:58:26.950 --> 00:58:29.830 align:middle line:90%
+and so on.
+
+00:58:29.830 --> 00:58:34.490 align:middle line:84%
+So that's a method that
+could be used, for example,
+
+00:58:34.490 --> 00:58:38.680 align:middle line:84%
+in some of the patent
+work we've talked
+
+00:58:38.680 --> 00:58:40.810 align:middle line:84%
+about where we're
+dealing with edges
+
+00:58:40.810 --> 00:58:44.350 align:middle line:84%
+and we're trying to combine
+short edge fragments
+
+00:58:44.350 --> 00:58:47.170 align:middle line:90%
+into longer edge fragments.
+
+00:58:47.170 --> 00:58:50.040 align:middle line:90%
+
+
+00:58:50.040 --> 00:58:52.790 align:middle line:90%
+So let's look at--
+
+00:58:52.790 --> 00:58:54.510 align:middle line:84%
+why don't we look
+at another patent?
+
+00:58:54.510 --> 00:58:59.970 align:middle line:84%
+So the last one in
+this series is, again,
+
+00:58:59.970 --> 00:59:01.645 align:middle line:90%
+kind of a subsidiary deal.
+
+00:59:01.645 --> 00:59:04.580 align:middle line:90%
+
+
+00:59:04.580 --> 00:59:12.630 align:middle line:84%
+it has to do with the
+multiscale business,
+
+00:59:12.630 --> 00:59:14.910 align:middle line:90%
+namely, how do we efficiently--
+
+00:59:14.910 --> 00:59:22.810 align:middle line:90%
+
+
+00:59:22.810 --> 00:59:26.250 align:middle line:84%
+so we keep on talking
+about the multiple scales.
+
+00:59:26.250 --> 00:59:32.200 align:middle line:90%
+
+
+00:59:32.200 --> 00:59:36.770 align:middle line:84%
+But how do we
+efficiently do that?
+
+00:59:36.770 --> 00:59:42.770 align:middle line:84%
+Because, potentially, the
+computation is very expensive.
+
+00:59:42.770 --> 00:59:44.225 align:middle line:90%
+OK, so let's--
+
+00:59:44.225 --> 00:59:57.190 align:middle line:90%
+
+
+00:59:57.190 --> 01:00:01.910 align:middle line:84%
+OK, right, because
+convolution is expensive.
+
+01:00:01.910 --> 01:00:04.810 align:middle line:84%
+If we have a picture
+with n pixels
+
+01:00:04.810 --> 01:00:07.600 align:middle line:84%
+and we have a kernel
+with m pixels,
+
+01:00:07.600 --> 01:00:10.120 align:middle line:84%
+then computing the
+convolution is something
+
+01:00:10.120 --> 01:00:12.370 align:middle line:90%
+the order of n times m.
+
+01:00:12.370 --> 01:00:17.050 align:middle line:84%
+So with 10 million pixels
+or whatever, if you kernel
+
+01:00:17.050 --> 01:00:20.690 align:middle line:84%
+is reasonably large, it's
+going to take a very long time.
+
+01:00:20.690 --> 01:00:25.030 align:middle line:84%
+So there's a lot of interest
+in finding shortcuts,
+
+01:00:25.030 --> 01:00:28.660 align:middle line:84%
+finding tricks that
+make that job easier.
+
+01:00:28.660 --> 01:00:30.820 align:middle line:90%
+And here's one.
+
+01:00:30.820 --> 01:00:34.450 align:middle line:84%
+So, again, the last
+one we're going
+
+01:00:34.450 --> 01:00:38.050 align:middle line:84%
+to look at from Bill
+Silver at Cognex.
+
+01:00:38.050 --> 01:00:44.260 align:middle line:84%
+And this is about, basically,
+efficiently computing filters
+
+01:00:44.260 --> 01:00:46.210 align:middle line:90%
+for doing multiscale.
+
+01:00:46.210 --> 01:00:48.265 align:middle line:90%
+And so the picture here is--
+
+01:00:48.265 --> 01:00:50.950 align:middle line:90%
+
+
+01:00:50.950 --> 01:00:53.600 align:middle line:84%
+nth order piecewise
+polynomial kernel.
+
+01:00:53.600 --> 01:00:57.250 align:middle line:84%
+So the trick here is we're
+going to approximate whatever
+
+01:00:57.250 --> 01:01:00.340 align:middle line:84%
+kernel you like with
+something that's a spline--
+
+01:01:00.340 --> 01:01:02.770 align:middle line:90%
+piecewise polynomial.
+
+01:01:02.770 --> 01:01:06.430 align:middle line:90%
+And it's an nth order spline.
+
+01:01:06.430 --> 01:01:09.920 align:middle line:84%
+And we then take the n
+plus first difference.
+
+01:01:09.920 --> 01:01:12.730 align:middle line:84%
+So if you think about
+it, each of those pieces
+
+01:01:12.730 --> 01:01:15.650 align:middle line:90%
+is nth order polynomial.
+
+01:01:15.650 --> 01:01:18.790 align:middle line:84%
+And if you take the n plus
+first derivative, you get what?
+
+01:01:18.790 --> 01:01:22.690 align:middle line:90%
+
+
+01:01:22.690 --> 01:01:24.580 align:middle line:84%
+Take a second--
+order polynomial,
+
+01:01:24.580 --> 01:01:26.560 align:middle line:84%
+take the second
+derivative-- you get--
+
+01:01:26.560 --> 01:01:33.650 align:middle line:90%
+
+
+01:01:33.650 --> 01:01:34.610 align:middle line:90%
+0.
+
+01:01:34.610 --> 01:01:37.490 align:middle line:90%
+OK.
+
+01:01:37.490 --> 01:01:39.320 align:middle line:90%
+And why is that good?
+
+01:01:39.320 --> 01:01:42.760 align:middle line:84%
+Well, it's easy to
+convolve with 0.
+
+01:01:42.760 --> 01:01:44.260 align:middle line:90%
+So what's the trick?
+
+01:01:44.260 --> 01:01:49.630 align:middle line:84%
+Well, the thing is that
+we you splice together
+
+01:01:49.630 --> 01:01:56.440 align:middle line:84%
+the polynomials, you may have
+a discontinuity, not perhaps
+
+01:01:56.440 --> 01:02:00.340 align:middle line:84%
+in the value but perhaps in
+the derivative, or maybe not
+
+01:02:00.340 --> 01:02:03.080 align:middle line:84%
+in the value and the derivative
+but in the second derivative
+
+01:02:03.080 --> 01:02:05.560 align:middle line:90%
+and so on.
+
+01:02:05.560 --> 01:02:08.890 align:middle line:90%
+The result is that it's sparse.
+
+01:02:08.890 --> 01:02:13.390 align:middle line:84%
+No matter what you do, maybe
+a little complicated at those
+
+01:02:13.390 --> 01:02:14.270 align:middle line:90%
+transitions.
+
+01:02:14.270 --> 01:02:16.630 align:middle line:90%
+But large parts of it are 0.
+
+01:02:16.630 --> 01:02:20.050 align:middle line:84%
+So if you do the
+convolution, your kernel
+
+01:02:20.050 --> 01:02:21.850 align:middle line:90%
+has very small support.
+
+01:02:21.850 --> 01:02:23.840 align:middle line:90%
+And so it's very efficient.
+
+01:02:23.840 --> 01:02:25.450 align:middle line:90%
+It's very cheap to compute.
+
+01:02:25.450 --> 01:02:26.835 align:middle line:90%
+So let's see.
+
+01:02:26.835 --> 01:02:27.460 align:middle line:90%
+What do we got?
+
+01:02:27.460 --> 01:02:31.660 align:middle line:84%
+Filter parameters-- so you
+can pick different filters
+
+01:02:31.660 --> 01:02:33.340 align:middle line:90%
+based on this.
+
+01:02:33.340 --> 01:02:35.380 align:middle line:90%
+Then you get your signal.
+
+01:02:35.380 --> 01:02:37.600 align:middle line:90%
+And this is the 1D version.
+
+01:02:37.600 --> 01:02:38.410 align:middle line:90%
+You sample it.
+
+01:02:38.410 --> 01:02:42.580 align:middle line:84%
+You convolve it with
+that now sparse function.
+
+01:02:42.580 --> 01:02:44.540 align:middle line:90%
+But then you have to undo that.
+
+01:02:44.540 --> 01:02:47.620 align:middle line:84%
+And so you do the
+n plus first sum,
+
+01:02:47.620 --> 01:02:52.300 align:middle line:84%
+which is the inverse of the
+n plus first difference.
+
+01:02:52.300 --> 01:02:54.400 align:middle line:90%
+And finally you normalize.
+
+01:02:54.400 --> 01:02:56.250 align:middle line:84%
+And there's your
+filtered signal.
+
+01:02:56.250 --> 01:02:59.330 align:middle line:90%
+So that's the basic idea.
+
+01:02:59.330 --> 01:03:01.060 align:middle line:84%
+Now, there's some
+things hidden in there
+
+01:03:01.060 --> 01:03:03.220 align:middle line:84%
+that are pretty
+important-- first
+
+01:03:03.220 --> 01:03:05.350 align:middle line:84%
+of all, that the
+n plus first sum
+
+01:03:05.350 --> 01:03:08.000 align:middle line:84%
+is the inverse of the n
+plus first difference.
+
+01:03:08.000 --> 01:03:12.470 align:middle line:84%
+But that sort of makes
+sense because one--
+
+01:03:12.470 --> 01:03:14.150 align:middle line:90%
+if you keep on--
+
+01:03:14.150 --> 01:03:16.790 align:middle line:84%
+left to right--
+adding things up,
+
+01:03:16.790 --> 01:03:19.490 align:middle line:84%
+that's the exact inverse
+of stepping through
+
+01:03:19.490 --> 01:03:24.050 align:middle line:84%
+and subtracting neighbors
+in either order.
+
+01:03:24.050 --> 01:03:27.553 align:middle line:84%
+So it makes sense
+on one difference.
+
+01:03:27.553 --> 01:03:28.970 align:middle line:84%
+And then you can
+convince yourself
+
+01:03:28.970 --> 01:03:32.960 align:middle line:84%
+that, well, these
+operations commute.
+
+01:03:32.960 --> 01:03:35.410 align:middle line:90%
+So if I have--
+
+01:03:35.410 --> 01:03:39.490 align:middle line:84%
+let's call them D and
+S. So let's suppose
+
+01:03:39.490 --> 01:03:41.710 align:middle line:90%
+that this is the identity.
+
+01:03:41.710 --> 01:03:44.620 align:middle line:84%
+And then what we want
+to convince ourselves
+
+01:03:44.620 --> 01:03:46.870 align:middle line:90%
+that this is also the identity--
+
+01:03:46.870 --> 01:03:48.640 align:middle line:90%
+D times D, S times S.
+
+01:03:48.640 --> 01:03:49.930 align:middle line:90%
+So we take two differences.
+
+01:03:49.930 --> 01:03:51.610 align:middle line:90%
+And then we take two sums.
+
+01:03:51.610 --> 01:03:55.180 align:middle line:84%
+Well, because these
+operations commute,
+
+01:03:55.180 --> 01:03:57.700 align:middle line:90%
+I can write this as DS DS.
+
+01:03:57.700 --> 01:03:59.020 align:middle line:90%
+I switch these around.
+
+01:03:59.020 --> 01:04:01.380 align:middle line:84%
+And, of course, I know
+that this is the identity.
+
+01:04:01.380 --> 01:04:02.380 align:middle line:90%
+And that's the identity.
+
+01:04:02.380 --> 01:04:03.070 align:middle line:90%
+And I'm done.
+
+01:04:03.070 --> 01:04:11.700 align:middle line:84%
+And that generalizes to n plus
+1 differences and n plus 1 sums.
+
+01:04:11.700 --> 01:04:18.080 align:middle line:84%
+So that's one idea in there that
+we can sparsify a convolution
+
+01:04:18.080 --> 01:04:22.460 align:middle line:84%
+and make it cheaper and that
+we can undo that sparsification
+
+01:04:22.460 --> 01:04:24.290 align:middle line:90%
+by taking sums.
+
+01:04:24.290 --> 01:04:26.850 align:middle line:84%
+And if you go
+through the algebra
+
+01:04:26.850 --> 01:04:29.060 align:middle line:84%
+of figuring out how
+many operations,
+
+01:04:29.060 --> 01:04:31.640 align:middle line:84%
+you always come out--
+well, pretty much always
+
+01:04:31.640 --> 01:04:33.380 align:middle line:90%
+come out ahead.
+
+01:04:33.380 --> 01:04:34.320 align:middle line:90%
+That's one idea.
+
+01:04:34.320 --> 01:04:38.720 align:middle line:84%
+The other idea is that we're
+kind of mixing up convolutions
+
+01:04:38.720 --> 01:04:41.150 align:middle line:90%
+and differentiation.
+
+01:04:41.150 --> 01:04:45.260 align:middle line:84%
+And that's a slightly
+more subtle point.
+
+01:04:45.260 --> 01:04:48.920 align:middle line:84%
+But we can think of
+integration and differentiation
+
+01:04:48.920 --> 01:04:50.330 align:middle line:90%
+as convolutions.
+
+01:04:50.330 --> 01:04:54.960 align:middle line:84%
+So let's think
+about integration.
+
+01:04:54.960 --> 01:04:59.360 align:middle line:84%
+So what would you convolve
+with to get an integral?
+
+01:04:59.360 --> 01:05:07.800 align:middle line:90%
+
+
+01:05:07.800 --> 01:05:09.300 align:middle line:90%
+Instead of ones, right?
+
+01:05:09.300 --> 01:05:12.765 align:middle line:84%
+But all the way from minus
+infinity to plus infinity or--
+
+01:05:12.765 --> 01:05:17.320 align:middle line:90%
+
+
+01:05:17.320 --> 01:05:20.960 align:middle line:84%
+so when we compute
+the integral--
+
+01:05:20.960 --> 01:05:22.330 align:middle line:90%
+so we have f of x.
+
+01:05:22.330 --> 01:05:26.170 align:middle line:84%
+And we want the integral of f
+of x at some particular place--
+
+01:05:26.170 --> 01:05:28.750 align:middle line:90%
+let's say x prime.
+
+01:05:28.750 --> 01:05:33.360 align:middle line:84%
+Then we're integrating from
+minus infinity up to x prime.
+
+01:05:33.360 --> 01:05:36.490 align:middle line:84%
+And we're ignoring
+the rest of f of x.
+
+01:05:36.490 --> 01:05:41.360 align:middle line:84%
+So that's a little bit like
+taking a step function,
+
+01:05:41.360 --> 01:05:43.340 align:middle line:90%
+multiplying by a step function--
+
+01:05:43.340 --> 01:05:44.270 align:middle line:90%
+well, flipped, right?
+
+01:05:44.270 --> 01:05:53.190 align:middle line:84%
+Because we're
+multiplying by this
+
+01:05:53.190 --> 01:05:54.670 align:middle line:90%
+and then adding the result.
+
+01:05:54.670 --> 01:05:56.740 align:middle line:84%
+So we'll talk about
+that a little bit more.
+
+01:05:56.740 --> 01:05:59.500 align:middle line:84%
+So without that being
+mentioned in the patent,
+
+01:05:59.500 --> 01:06:01.320 align:middle line:84%
+it's depending
+critically on the fact
+
+01:06:01.320 --> 01:06:08.680 align:middle line:84%
+that derivative operators can
+be treated as convolutions--
+
+01:06:08.680 --> 01:06:10.990 align:middle line:84%
+not convolutions
+with real functions
+
+01:06:10.990 --> 01:06:14.740 align:middle line:84%
+because we need
+impulses and stuff.
+
+01:06:14.740 --> 01:06:19.990 align:middle line:84%
+But if we allow impulses
+and distributions instead
+
+01:06:19.990 --> 01:06:21.620 align:middle line:84%
+of functions, then
+we can treat them.
+
+01:06:21.620 --> 01:06:25.900 align:middle line:84%
+And once we do that, we have
+all of the power of convolution
+
+01:06:25.900 --> 01:06:28.180 align:middle line:84%
+and all of the nice
+properties of convolution.
+
+01:06:28.180 --> 01:06:31.000 align:middle line:84%
+So, for example,
+convolutions commute.
+
+01:06:31.000 --> 01:06:32.000 align:middle line:90%
+Why is that?
+
+01:06:32.000 --> 01:06:35.830 align:middle line:84%
+Well, because the Fourier
+transform of convolution,
+
+01:06:35.830 --> 01:06:36.880 align:middle line:90%
+as you may remember--
+
+01:06:36.880 --> 01:06:41.230 align:middle line:84%
+603-- is the product in
+the transform space, right?
+
+01:06:41.230 --> 01:06:43.420 align:middle line:90%
+And products commute.
+
+01:06:43.420 --> 01:06:48.250 align:middle line:84%
+So if convolution converts
+into a product and the product
+
+01:06:48.250 --> 01:06:53.680 align:middle line:84%
+commutes, that must mean that
+that deconvolution commutes.
+
+01:06:53.680 --> 01:06:59.500 align:middle line:84%
+Similarly, associativity-- if
+I've got A times B times C,
+
+01:06:59.500 --> 01:07:02.890 align:middle line:84%
+I can think of that either as
+multiplying A times B first
+
+01:07:02.890 --> 01:07:05.230 align:middle line:84%
+and then taking the result
+and multiplying by C.
+
+01:07:05.230 --> 01:07:07.960 align:middle line:84%
+Or I can think of it as
+multiplying B by C first
+
+01:07:07.960 --> 01:07:10.520 align:middle line:90%
+and then multiplying A by that.
+
+01:07:10.520 --> 01:07:14.950 align:middle line:84%
+Well, since, again, the
+transform of convolution
+
+01:07:14.950 --> 01:07:18.880 align:middle line:84%
+is multiplication, the same
+must apply to convolution.
+
+01:07:18.880 --> 01:07:23.270 align:middle line:84%
+So we can switch things around,
+which is what I did over here.
+
+01:07:23.270 --> 01:07:23.770 align:middle line:90%
+Well, no.
+
+01:07:23.770 --> 01:07:25.420 align:middle line:90%
+Here, I used commutivity.
+
+01:07:25.420 --> 01:07:28.040 align:middle line:84%
+But we're are also going
+to need associativity.
+
+01:07:28.040 --> 01:07:32.020 align:middle line:84%
+So we can associate
+in convolution,
+
+01:07:32.020 --> 01:07:34.840 align:middle line:84%
+which is going to
+be very powerful,
+
+01:07:34.840 --> 01:07:39.040 align:middle line:84%
+and allow us to switch things
+around between the signal
+
+01:07:39.040 --> 01:07:40.990 align:middle line:90%
+and the filter and so on.
+
+01:07:40.990 --> 01:07:43.460 align:middle line:90%
+OK, so let's continue with this.
+
+01:07:43.460 --> 01:07:45.070 align:middle line:90%
+So that's the same picture.
+
+01:07:45.070 --> 01:07:47.380 align:middle line:84%
+The patent examiner
+just liked that
+
+01:07:47.380 --> 01:07:49.330 align:middle line:90%
+and put it on the first page.
+
+01:07:49.330 --> 01:07:53.170 align:middle line:84%
+And let's look at
+what we have here.
+
+01:07:53.170 --> 01:07:59.950 align:middle line:84%
+So the sort of
+smooth curve up here
+
+01:07:59.950 --> 01:08:03.190 align:middle line:84%
+could be a kernel for some
+sort of smoothing filter,
+
+01:08:03.190 --> 01:08:08.740 align:middle line:84%
+perhaps an attempt to roughly
+low-pass filter a signal
+
+01:08:08.740 --> 01:08:12.790 align:middle line:84%
+or approximate a
+Gaussian or something.
+
+01:08:12.790 --> 01:08:17.529 align:middle line:84%
+But it turns out that this
+is composed of segments
+
+01:08:17.529 --> 01:08:20.380 align:middle line:90%
+that are each quadratic.
+
+01:08:20.380 --> 01:08:23.680 align:middle line:84%
+And so now we take
+a difference--
+
+01:08:23.680 --> 01:08:26.740 align:middle line:84%
+or in the continuous
+word, derivative.
+
+01:08:26.740 --> 01:08:28.998 align:middle line:90%
+And what do we get?
+
+01:08:28.998 --> 01:08:30.040 align:middle line:90%
+Are these straight lines?
+
+01:08:30.040 --> 01:08:31.207 align:middle line:90%
+Why are they straight lines?
+
+01:08:31.207 --> 01:08:32.560 align:middle line:90%
+Because this was second order.
+
+01:08:32.560 --> 01:08:37.479 align:middle line:84%
+So if we take a derivative,
+it'll be first order.
+
+01:08:37.479 --> 01:08:38.620 align:middle line:90%
+But it's not sparse.
+
+01:08:38.620 --> 01:08:40.750 align:middle line:90%
+We're not done.
+
+01:08:40.750 --> 01:08:42.520 align:middle line:90%
+So now I repeat that.
+
+01:08:42.520 --> 01:08:44.050 align:middle line:90%
+We take another derivative.
+
+01:08:44.050 --> 01:08:48.350 align:middle line:84%
+And because this is just a
+ramp, we get a constant value.
+
+01:08:48.350 --> 01:08:50.600 align:middle line:84%
+And then this is
+a ramp going down.
+
+01:08:50.600 --> 01:08:53.930 align:middle line:84%
+So we get a constant value
+on second derivative.
+
+01:08:53.930 --> 01:08:55.787 align:middle line:84%
+And that's a ramp--
+get a constant value
+
+01:08:55.787 --> 01:08:56.620 align:middle line:90%
+on third derivative.
+
+01:08:56.620 --> 01:08:59.229 align:middle line:90%
+We're not done yet.
+
+01:08:59.229 --> 01:09:00.700 align:middle line:90%
+Remember n plus first.
+
+01:09:00.700 --> 01:09:02.890 align:middle line:84%
+So we have to do
+one more derivative.
+
+01:09:02.890 --> 01:09:05.560 align:middle line:84%
+Well, what's the
+derivative of a constant?
+
+01:09:05.560 --> 01:09:07.090 align:middle line:90%
+It's 0.
+
+01:09:07.090 --> 01:09:10.060 align:middle line:84%
+So all along these long
+stretches, potentially--
+
+01:09:10.060 --> 01:09:11.439 align:middle line:90%
+I mean, this is--
+
+01:09:11.439 --> 01:09:13.540 align:middle line:84%
+in order to fit into
+the figure, they've
+
+01:09:13.540 --> 01:09:15.520 align:middle line:90%
+made it relatively compact.
+
+01:09:15.520 --> 01:09:20.680 align:middle line:84%
+But you could imagine we could
+do this over a longer extent.
+
+01:09:20.680 --> 01:09:22.609 align:middle line:84%
+All of these areas,
+we get nothing.
+
+01:09:22.609 --> 01:09:24.770 align:middle line:90%
+We get 0, which is what we want.
+
+01:09:24.770 --> 01:09:26.350 align:middle line:90%
+It makes it sparse.
+
+01:09:26.350 --> 01:09:29.290 align:middle line:84%
+But at the transitions,
+at the places
+
+01:09:29.290 --> 01:09:32.410 align:middle line:84%
+where these quadratic things
+were spliced together,
+
+01:09:32.410 --> 01:09:38.500 align:middle line:84%
+we do get a result.
+And, amazingly,
+
+01:09:38.500 --> 01:09:40.750 align:middle line:84%
+there are only two
+non-zero values.
+
+01:09:40.750 --> 01:09:43.010 align:middle line:84%
+There's only that
+value in that value.
+
+01:09:43.010 --> 01:09:45.399 align:middle line:84%
+So instead of having to
+convolve with something
+
+01:09:45.399 --> 01:09:53.380 align:middle line:84%
+that 20 non-zero values,
+we convolve involved
+
+01:09:53.380 --> 01:09:55.330 align:middle line:90%
+with 2, which is really cheap.
+
+01:09:55.330 --> 01:09:56.793 align:middle line:84%
+Plus, they're the
+same magnitude.
+
+01:09:56.793 --> 01:09:58.210 align:middle line:84%
+So we don't even
+have to multiply.
+
+01:09:58.210 --> 01:10:01.390 align:middle line:90%
+We just subtract.
+
+01:10:01.390 --> 01:10:04.090 align:middle line:84%
+But then we don't get
+the answer we want.
+
+01:10:04.090 --> 01:10:07.370 align:middle line:84%
+We get the third difference
+of the answer we want.
+
+01:10:07.370 --> 01:10:09.760 align:middle line:84%
+So now we take the
+result. And we just
+
+01:10:09.760 --> 01:10:12.400 align:middle line:90%
+left to right sum it up--
+
+01:10:12.400 --> 01:10:16.990 align:middle line:90%
+once, twice, three times.
+
+01:10:16.990 --> 01:10:20.410 align:middle line:84%
+Just like first difference
+is such a simple operation,
+
+01:10:20.410 --> 01:10:21.880 align:middle line:90%
+this is also a simple operation.
+
+01:10:21.880 --> 01:10:24.010 align:middle line:90%
+We start with 0 at the left.
+
+01:10:24.010 --> 01:10:26.170 align:middle line:84%
+And we just keep on
+adding the values
+
+01:10:26.170 --> 01:10:28.390 align:middle line:90%
+and writing them into an array.
+
+01:10:28.390 --> 01:10:32.000 align:middle line:84%
+And then we do that with
+that new array-- same thing.
+
+01:10:32.000 --> 01:10:33.940 align:middle line:84%
+And then we do with
+the results of that.
+
+01:10:33.940 --> 01:10:37.360 align:middle line:84%
+And if we've done it
+three times, we're done.
+
+01:10:37.360 --> 01:10:40.090 align:middle line:84%
+So there's a certain
+cost to that.
+
+01:10:40.090 --> 01:10:43.720 align:middle line:84%
+But it's nothing compared to the
+cost of doing the convolution
+
+01:10:43.720 --> 01:10:48.760 align:middle line:84%
+with the original function
+that had large support, had
+
+01:10:48.760 --> 01:10:51.410 align:middle line:90%
+non-zero values for many points.
+
+01:10:51.410 --> 01:10:54.850 align:middle line:84%
+So this is kind of a textbook
+example of this method
+
+01:10:54.850 --> 01:10:59.800 align:middle line:84%
+because it's giving us
+a very high compression.
+
+01:10:59.800 --> 01:11:05.920 align:middle line:84%
+The result after taking the
+third difference is very small.
+
+01:11:05.920 --> 01:11:08.361 align:middle line:84%
+Let's see-- first,
+second, third.
+
+01:11:08.361 --> 01:11:10.420 align:middle line:90%
+Yeah, third difference.
+
+01:11:10.420 --> 01:11:14.380 align:middle line:90%
+OK, so that's the basic idea.
+
+01:11:14.380 --> 01:11:17.560 align:middle line:90%
+And here's another one.
+
+01:11:17.560 --> 01:11:19.120 align:middle line:90%
+Oh, wait is that the same one?
+
+01:11:19.120 --> 01:11:22.570 align:middle line:90%
+Yes, that's the same one.
+
+01:11:22.570 --> 01:11:25.580 align:middle line:84%
+And so here's the
+circuit for doing that.
+
+01:11:25.580 --> 01:11:30.100 align:middle line:84%
+So here's the
+one-dimensional function.
+
+01:11:30.100 --> 01:11:32.720 align:middle line:84%
+Think of it as a
+row in the image.
+
+01:11:32.720 --> 01:11:35.500 align:middle line:84%
+And there's a sampling
+operator, which
+
+01:11:35.500 --> 01:11:38.770 align:middle line:90%
+picks out every fifth value--
+
+01:11:38.770 --> 01:11:40.480 align:middle line:90%
+four of them.
+
+01:11:40.480 --> 01:11:46.990 align:middle line:84%
+And those are the results
+of that third difference
+
+01:11:46.990 --> 01:11:49.600 align:middle line:90%
+of the convolution function.
+
+01:11:49.600 --> 01:11:51.850 align:middle line:90%
+And then we convolve--
+
+01:11:51.850 --> 01:11:55.540 align:middle line:84%
+sorry, I think I screwed up here
+because there's non-zero values
+
+01:11:55.540 --> 01:11:57.430 align:middle line:90%
+at the end as well.
+
+01:11:57.430 --> 01:12:00.650 align:middle line:84%
+So there's this value
+here and that value.
+
+01:12:00.650 --> 01:12:03.100 align:middle line:84%
+So there are actually
+four non-zero values
+
+01:12:03.100 --> 01:12:04.270 align:middle line:90%
+in this example.
+
+01:12:04.270 --> 01:12:08.920 align:middle line:84%
+And two of them are magnitude
+three, and two of them
+
+01:12:08.920 --> 01:12:10.930 align:middle line:90%
+are magnitude one.
+
+01:12:10.930 --> 01:12:13.120 align:middle line:84%
+So that's why we're
+reading our four values.
+
+01:12:13.120 --> 01:12:16.060 align:middle line:84%
+And the outer ones are
+multiplied by plus n minus 1.
+
+01:12:16.060 --> 01:12:18.910 align:middle line:84%
+The inner ones are multiplied
+by plus or minus 3.
+
+01:12:18.910 --> 01:12:20.470 align:middle line:90%
+And we add them up.
+
+01:12:20.470 --> 01:12:23.950 align:middle line:84%
+And that produces a new
+one-dimensional stream
+
+01:12:23.950 --> 01:12:24.700 align:middle line:90%
+of numbers.
+
+01:12:24.700 --> 01:12:27.790 align:middle line:84%
+And then we push it
+through three accumulators.
+
+01:12:27.790 --> 01:12:32.280 align:middle line:84%
+And out comes the
+result. Let's see.
+
+01:12:32.280 --> 01:12:35.820 align:middle line:84%
+And so that's just a picture
+of a accumulator, where
+
+01:12:35.820 --> 01:12:39.240 align:middle line:84%
+we keep the old value and
+we add in the new value.
+
+01:12:39.240 --> 01:12:42.830 align:middle line:84%
+I'm not sure why we
+need a diagram for that.
+
+01:12:42.830 --> 01:12:47.250 align:middle line:84%
+And that's the actual
+convolution operation.
+
+01:12:47.250 --> 01:12:49.940 align:middle line:90%
+And then we can--
+
+01:12:49.940 --> 01:12:52.040 align:middle line:84%
+often we want to
+control the bandwidth.
+
+01:12:52.040 --> 01:12:56.600 align:middle line:84%
+We want to control
+how much we reduce
+
+01:12:56.600 --> 01:12:58.370 align:middle line:90%
+the resolution of the image.
+
+01:12:58.370 --> 01:13:01.610 align:middle line:84%
+Well, here we can do that
+very simply by changing
+
+01:13:01.610 --> 01:13:04.740 align:middle line:84%
+the spacing between those
+four non-zero values.
+
+01:13:04.740 --> 01:13:08.060 align:middle line:84%
+So we can stretch out
+that spline horizontally
+
+01:13:08.060 --> 01:13:13.100 align:middle line:84%
+or compress it just by
+changing S. And so here we're
+
+01:13:13.100 --> 01:13:19.070 align:middle line:84%
+looking at the ith
+pixel and the i minus S
+
+01:13:19.070 --> 01:13:23.180 align:middle line:84%
+plus 1 pixel and the i
+minus twice S plus 1 pixel
+
+01:13:23.180 --> 01:13:25.860 align:middle line:84%
+and the i minus 3
+times S plus 1 pixel.
+
+01:13:25.860 --> 01:13:30.650 align:middle line:84%
+So we can change the
+scale very easily.
+
+01:13:30.650 --> 01:13:34.250 align:middle line:84%
+And notice there's no change
+in the amount of computation,
+
+01:13:34.250 --> 01:13:38.990 align:middle line:84%
+whereas if you were using
+the full original spline,
+
+01:13:38.990 --> 01:13:40.850 align:middle line:84%
+or whatever it's
+an approximation
+
+01:13:40.850 --> 01:13:45.650 align:middle line:84%
+of, like a Gaussian, then as
+you increase the size, of course
+
+01:13:45.650 --> 01:13:47.300 align:middle line:90%
+the computation goes up.
+
+01:13:47.300 --> 01:13:51.800 align:middle line:84%
+So here, since we're
+only doing any work where
+
+01:13:51.800 --> 01:13:56.880 align:middle line:84%
+the parts of the spine spliced
+together, that doesn't change.
+
+01:13:56.880 --> 01:14:02.300 align:middle line:84%
+So we can easily control
+the filter parameter.
+
+01:14:02.300 --> 01:14:04.310 align:middle line:90%
+Here's another one.
+
+01:14:04.310 --> 01:14:05.570 align:middle line:90%
+Let's goes through this one.
+
+01:14:05.570 --> 01:14:10.700 align:middle line:84%
+So this one-- we have
+this curve up here
+
+01:14:10.700 --> 01:14:14.600 align:middle line:84%
+that's, I think, a
+parabola upside down.
+
+01:14:14.600 --> 01:14:16.910 align:middle line:90%
+We take the first difference--
+
+01:14:16.910 --> 01:14:19.520 align:middle line:84%
+so the second order is first
+difference is first order.
+
+01:14:19.520 --> 01:14:22.320 align:middle line:90%
+And we get this line.
+
+01:14:22.320 --> 01:14:25.130 align:middle line:84%
+And then we take the
+second difference,
+
+01:14:25.130 --> 01:14:28.140 align:middle line:84%
+and because this has a
+constant slope, of course,
+
+01:14:28.140 --> 01:14:31.130 align:middle line:84%
+we get a constant value
+for the second difference.
+
+01:14:31.130 --> 01:14:33.800 align:middle line:84%
+We're still not done because
+it's still not sparse.
+
+01:14:33.800 --> 01:14:35.120 align:middle line:90%
+We take the third difference.
+
+01:14:35.120 --> 01:14:38.670 align:middle line:84%
+And, of course, we get
+0 all the way in here.
+
+01:14:38.670 --> 01:14:40.350 align:middle line:84%
+Now, this time,
+the ends are more
+
+01:14:40.350 --> 01:14:44.130 align:middle line:84%
+complicated because
+the discontinuity--
+
+01:14:44.130 --> 01:14:47.110 align:middle line:84%
+there's a discontinuity not
+just in higher derivative
+
+01:14:47.110 --> 01:14:49.080 align:middle line:90%
+but in the first derivative.
+
+01:14:49.080 --> 01:14:53.010 align:middle line:84%
+It's continuous in the
+function itself at the ends.
+
+01:14:53.010 --> 01:14:55.890 align:middle line:84%
+But the first derivative
+has a discontinuity.
+
+01:14:55.890 --> 01:14:58.710 align:middle line:84%
+And that means that the second
+and third derivative are
+
+01:14:58.710 --> 01:15:00.370 align:middle line:90%
+going to be more complicated.
+
+01:15:00.370 --> 01:15:04.540 align:middle line:84%
+So we have these
+spikes at the end.
+
+01:15:04.540 --> 01:15:06.910 align:middle line:84%
+And there are two
+non-zero values
+
+01:15:06.910 --> 01:15:09.480 align:middle line:84%
+in each of these
+spikes at the two ends.
+
+01:15:09.480 --> 01:15:14.010 align:middle line:84%
+So it's just
+another example of--
+
+01:15:14.010 --> 01:15:17.670 align:middle line:84%
+so if, for example, you
+decide that the Gaussian is
+
+01:15:17.670 --> 01:15:20.760 align:middle line:84%
+a good filter for
+you to use because
+
+01:15:20.760 --> 01:15:23.550 align:middle line:84%
+of its whatever
+transformed properties,
+
+01:15:23.550 --> 01:15:26.250 align:middle line:90%
+then you can fit a spine to it.
+
+01:15:26.250 --> 01:15:29.940 align:middle line:84%
+And instead of doing the
+expensive computation--
+
+01:15:29.940 --> 01:15:33.390 align:middle line:84%
+or suppose that
+you say, OK, I know
+
+01:15:33.390 --> 01:15:38.280 align:middle line:84%
+that the ideal low-pass
+filter has a sync
+
+01:15:38.280 --> 01:15:41.050 align:middle line:90%
+function in the spatial domain.
+
+01:15:41.050 --> 01:15:43.390 align:middle line:84%
+Well, the sync function, for
+a start, goes on forever.
+
+01:15:43.390 --> 01:15:44.850 align:middle line:90%
+So that's going to be a problem.
+
+01:15:44.850 --> 01:15:48.360 align:middle line:84%
+But also, it doesn't have
+a [INAUDIBLE] support.
+
+01:15:48.360 --> 01:15:50.290 align:middle line:90%
+It's non-zero almost everywhere.
+
+01:15:50.290 --> 01:15:52.640 align:middle line:90%
+So I can fit a spline to it.
+
+01:15:52.640 --> 01:15:54.730 align:middle line:90%
+And we'll be doing that.
+
+01:15:54.730 --> 01:15:58.800 align:middle line:84%
+And that's a particular--
+of importance for us
+
+01:15:58.800 --> 01:16:02.740 align:middle line:84%
+because we want to
+work multiple scales.
+
+01:16:02.740 --> 01:16:05.040 align:middle line:90%
+So we have to subsample.
+
+01:16:05.040 --> 01:16:07.260 align:middle line:84%
+Nyquist tells us--
+as does Shannon
+
+01:16:07.260 --> 01:16:09.390 align:middle line:90%
+and whoever invented it first.
+
+01:16:09.390 --> 01:16:13.650 align:middle line:84%
+It wasn't Nyquist-- that
+we have to be careful
+
+01:16:13.650 --> 01:16:17.880 align:middle line:84%
+that the sampling produces
+aliasing artifacts
+
+01:16:17.880 --> 01:16:21.990 align:middle line:84%
+unless we've cut out the high
+frequency content before we
+
+01:16:21.990 --> 01:16:22.840 align:middle line:90%
+sampled.
+
+01:16:22.840 --> 01:16:26.580 align:middle line:84%
+And so we have to be able
+to at least approximately
+
+01:16:26.580 --> 01:16:28.720 align:middle line:90%
+low-pass filter our images.
+
+01:16:28.720 --> 01:16:30.910 align:middle line:90%
+And so, how do you do that?
+
+01:16:30.910 --> 01:16:33.210 align:middle line:84%
+Well, you can convolve
+with the sync function.
+
+01:16:33.210 --> 01:16:37.680 align:middle line:84%
+But that's very expensive to
+even approximate directly.
+
+01:16:37.680 --> 01:16:39.870 align:middle line:84%
+If we can approximate
+the sync function
+
+01:16:39.870 --> 01:16:43.110 align:middle line:84%
+with one of these
+splines, then we
+
+01:16:43.110 --> 01:16:48.300 align:middle line:84%
+can make that
+reasonable premise.
+
+01:16:48.300 --> 01:16:49.920 align:middle line:90%
+I'm not sure there's--
+
+01:16:49.920 --> 01:16:53.340 align:middle line:90%
+OK, there are more examples.
+
+01:16:53.340 --> 01:16:55.110 align:middle line:84%
+It doesn't have
+to be just a lump.
+
+01:16:55.110 --> 01:16:57.810 align:middle line:84%
+So here we have a
+function that has
+
+01:16:57.810 --> 01:16:59.700 align:middle line:90%
+a positive and a negative peak.
+
+01:16:59.700 --> 01:17:04.740 align:middle line:84%
+Maybe that's an approximation
+to a first derivative operator.
+
+01:17:04.740 --> 01:17:07.620 align:middle line:84%
+And again, we take
+the first derivative.
+
+01:17:07.620 --> 01:17:10.530 align:middle line:84%
+We get the ramps,
+second derivative.
+
+01:17:10.530 --> 01:17:12.340 align:middle line:84%
+We get constant,
+third derivative.
+
+01:17:12.340 --> 01:17:16.830 align:middle line:84%
+We get zeros and with something
+at each of the transitions
+
+01:17:16.830 --> 01:17:19.500 align:middle line:84%
+where the spines
+are stuck together.
+
+01:17:19.500 --> 01:17:25.440 align:middle line:84%
+And we reduce the
+computation dramatically
+
+01:17:25.440 --> 01:17:28.050 align:middle line:84%
+because, in this
+case, we have one,
+
+01:17:28.050 --> 01:17:32.017 align:middle line:90%
+two, three non-zero values.
+
+01:17:32.017 --> 01:17:32.850 align:middle line:90%
+Oh, and there's is--
+
+01:17:32.850 --> 01:17:33.660 align:middle line:90%
+OK, five.
+
+01:17:33.660 --> 01:17:34.825 align:middle line:90%
+Five non-zero values.
+
+01:17:34.825 --> 01:17:39.860 align:middle line:90%
+
+
+01:17:39.860 --> 01:17:42.320 align:middle line:84%
+And this is just
+about clever details
+
+01:17:42.320 --> 01:17:46.040 align:middle line:84%
+on how to do the
+sampling efficiently.
+
+01:17:46.040 --> 01:17:47.640 align:middle line:90%
+And that's in the y direction.
+
+01:17:47.640 --> 01:17:49.710 align:middle line:84%
+Now, we can do the same
+in the x direction.
+
+01:17:49.710 --> 01:17:51.710 align:middle line:84%
+We can do the same
+in the y direction.
+
+01:17:51.710 --> 01:17:56.450 align:middle line:84%
+And the idea would be that
+we run the convolution
+
+01:17:56.450 --> 01:17:57.950 align:middle line:90%
+in the x direction.
+
+01:17:57.950 --> 01:18:01.430 align:middle line:90%
+And then we produce a new image.
+
+01:18:01.430 --> 01:18:04.130 align:middle line:84%
+And then we run the
+convolution in the y direction
+
+01:18:04.130 --> 01:18:06.590 align:middle line:90%
+and produce the final result.
+
+01:18:06.590 --> 01:18:09.170 align:middle line:90%
+And that's one way to proceed.
+
+01:18:09.170 --> 01:18:11.570 align:middle line:84%
+What this diagram
+shows is that you
+
+01:18:11.570 --> 01:18:17.780 align:middle line:84%
+can do better by combining
+those two operations.
+
+01:18:17.780 --> 01:18:20.480 align:middle line:84%
+So you do still need
+some intermediate memory.
+
+01:18:20.480 --> 01:18:23.780 align:middle line:84%
+But you don't need enough
+memory for a whole image.
+
+01:18:23.780 --> 01:18:25.700 align:middle line:84%
+You only need a
+memory large enough
+
+01:18:25.700 --> 01:18:28.800 align:middle line:84%
+for the convolution in
+the other direction.
+
+01:18:28.800 --> 01:18:31.520 align:middle line:84%
+So here we go through
+the y convolution using
+
+01:18:31.520 --> 01:18:33.390 align:middle line:90%
+the methods we just described.
+
+01:18:33.390 --> 01:18:35.210 align:middle line:90%
+And we keep a few rows.
+
+01:18:35.210 --> 01:18:40.160 align:middle line:84%
+And then we run
+the x convolution
+
+01:18:40.160 --> 01:18:43.730 align:middle line:90%
+on that, each of these rows.
+
+01:18:43.730 --> 01:18:50.370 align:middle line:84%
+And so that kind of brings
+up another issue, which is it
+
+01:18:50.370 --> 01:18:53.580 align:middle line:84%
+seems very efficient
+to do 1D convolutions.
+
+01:18:53.580 --> 01:18:56.290 align:middle line:84%
+But to 2D convolutions
+are expensive.
+
+01:18:56.290 --> 01:19:00.540 align:middle line:84%
+And so there's an
+open problem, which
+
+01:19:00.540 --> 01:19:03.780 align:middle line:84%
+is can you use this
+clever idea of sparsifying
+
+01:19:03.780 --> 01:19:06.300 align:middle line:90%
+the convolution in 2D.
+
+01:19:06.300 --> 01:19:09.240 align:middle line:84%
+And I don't know-- might
+be a thesis topic in there.
+
+01:19:09.240 --> 01:19:15.030 align:middle line:84%
+But what you can do, meantime,
+is say, in some cases, maybe
+
+01:19:15.030 --> 01:19:17.190 align:middle line:84%
+we can approximate
+a 2D convolution
+
+01:19:17.190 --> 01:19:23.100 align:middle line:84%
+by a cascade of a 1D convolution
+in x and a 1D convolution in y.
+
+01:19:23.100 --> 01:19:24.735 align:middle line:90%
+And we look at that as well.
+
+01:19:24.735 --> 01:19:30.370 align:middle line:90%
+
+
+01:19:30.370 --> 01:19:34.600 align:middle line:84%
+And it goes into why
+this is important.
+
+01:19:34.600 --> 01:19:37.620 align:middle line:84%
+It talks about the Canny
+edge operator and other edge
+
+01:19:37.620 --> 01:19:42.430 align:middle line:84%
+operators and multiscale
+and blah, blah, blah.
+
+01:19:42.430 --> 01:19:45.370 align:middle line:84%
+This is much shorter
+than the other patents.
+
+01:19:45.370 --> 01:19:50.740 align:middle line:84%
+But it's pretty much just
+using what I describe.
+
+01:19:50.740 --> 01:19:52.900 align:middle line:84%
+Just for fun, let's
+look at the claims.
+
+01:19:52.900 --> 01:19:54.850 align:middle line:84%
+A method for
+digitally processing
+
+01:19:54.850 --> 01:19:58.078 align:middle line:84%
+a one-dimensional
+signal, the method
+
+01:19:58.078 --> 01:19:59.620 align:middle line:84%
+convolving the
+one-dimensional signal
+
+01:19:59.620 --> 01:20:02.770 align:middle line:84%
+with the function that is the n
+plus first difference of an nth
+
+01:20:02.770 --> 01:20:06.040 align:middle line:84%
+order discrete piecewise
+polynomial kernel so as
+
+01:20:06.040 --> 01:20:08.890 align:middle line:84%
+to provide a second one
+dimensional digital signal,
+
+01:20:08.890 --> 01:20:11.510 align:middle line:90%
+n being at least two and so on.
+
+01:20:11.510 --> 01:20:14.980 align:middle line:84%
+And then perform discrete
+integration n plus 1 times
+
+01:20:14.980 --> 01:20:18.010 align:middle line:90%
+to produce the final result.
+
+01:20:18.010 --> 01:20:18.670 align:middle line:90%
+OK.
+
+01:20:18.670 --> 01:20:21.430 align:middle line:84%
+So there's some
+sort of things we
+
+01:20:21.430 --> 01:20:23.890 align:middle line:84%
+need to fill in there that
+we haven't talked about.
+
+01:20:23.890 --> 01:20:26.860 align:middle line:90%
+
+
+01:20:26.860 --> 01:20:29.860 align:middle line:84%
+You may be wondering
+why I brought this.
+
+01:20:29.860 --> 01:20:34.240 align:middle line:90%
+So this is a calcite crystal--
+
+01:20:34.240 --> 01:20:38.800 align:middle line:84%
+please don't drop-- which
+is almost optical quality.
+
+01:20:38.800 --> 01:20:42.340 align:middle line:84%
+And I got this in one
+of those crystal shops.
+
+01:20:42.340 --> 01:20:44.950 align:middle line:84%
+You know how crystals
+work on your mind.
+
+01:20:44.950 --> 01:20:48.970 align:middle line:84%
+You buy this and you become
+famous or rich or something.
+
+01:20:48.970 --> 01:20:50.890 align:middle line:90%
+But this is used in optics.
+
+01:20:50.890 --> 01:20:54.190 align:middle line:84%
+And the reason is that
+it's birefringent.
+
+01:20:54.190 --> 01:20:58.210 align:middle line:84%
+If you look through
+it at some surface,
+
+01:20:58.210 --> 01:21:00.610 align:middle line:84%
+you will see two
+copies of the picture.
+
+01:21:00.610 --> 01:21:04.540 align:middle line:90%
+And why are the two copies?
+
+01:21:04.540 --> 01:21:07.990 align:middle line:84%
+Well, as you know, materials
+have refractive index,
+
+01:21:07.990 --> 01:21:11.380 align:middle line:84%
+which causes light rays to
+be deflected by Snell's law.
+
+01:21:11.380 --> 01:21:14.200 align:middle line:84%
+Well, this material
+is unusual in that it
+
+01:21:14.200 --> 01:21:17.800 align:middle line:84%
+has two refractive indices
+depending on the polarization.
+
+01:21:17.800 --> 01:21:22.240 align:middle line:84%
+So since light in the room is
+sort of randomly polarized--
+
+01:21:22.240 --> 01:21:25.420 align:middle line:90%
+there are both types around.
+
+01:21:25.420 --> 01:21:28.430 align:middle line:84%
+Both are deflected but
+by different degrees.
+
+01:21:28.430 --> 01:21:30.340 align:middle line:84%
+So you get two
+copies of everything
+
+01:21:30.340 --> 01:21:32.330 align:middle line:90%
+as you move the crystal.
+
+01:21:32.330 --> 01:21:33.800 align:middle line:90%
+So why is that relevant?
+
+01:21:33.800 --> 01:21:37.870 align:middle line:84%
+Well that's a trick
+that's used in cameras.
+
+01:21:37.870 --> 01:21:42.670 align:middle line:84%
+So in cameras, we have a problem
+with aliasing because we're
+
+01:21:42.670 --> 01:21:48.400 align:middle line:84%
+sampling and we can't
+guarantee that the image has
+
+01:21:48.400 --> 01:21:50.420 align:middle line:90%
+been low-pass filtered.
+
+01:21:50.420 --> 01:21:53.230 align:middle line:84%
+And so one of the
+tricks that's used
+
+01:21:53.230 --> 01:21:57.430 align:middle line:84%
+is to have a very, very thin
+layer of this material, which
+
+01:21:57.430 --> 01:22:01.330 align:middle line:84%
+causes two copies of the image
+to appear very close together,
+
+01:22:01.330 --> 01:22:03.040 align:middle line:90%
+a few microns apart.
+
+01:22:03.040 --> 01:22:07.000 align:middle line:84%
+And that's not a
+perfect low-pass filter.
+
+01:22:07.000 --> 01:22:09.790 align:middle line:84%
+But it suppresses high
+frequency content.
+
+01:22:09.790 --> 01:22:14.170 align:middle line:84%
+And together with
+other items, it overall
+
+01:22:14.170 --> 01:22:15.950 align:middle line:90%
+makes the sampling better.
+
+01:22:15.950 --> 01:22:21.310 align:middle line:84%
+Now, if you are willing
+to pay and take a chance,
+
+01:22:21.310 --> 01:22:25.360 align:middle line:84%
+you can send your fancy
+schmancy digital SLR camera
+
+01:22:25.360 --> 01:22:28.940 align:middle line:84%
+to a place that will remove
+this filter because--
+
+01:22:28.940 --> 01:22:32.050 align:middle line:84%
+geez, it's removing my
+high frequency content.
+
+01:22:32.050 --> 01:22:34.030 align:middle line:90%
+I want higher resolution.
+
+01:22:34.030 --> 01:22:36.520 align:middle line:90%
+And, yes, you do that.
+
+01:22:36.520 --> 01:22:40.220 align:middle line:84%
+And your camera has,
+apparently, higher resolution.
+
+01:22:40.220 --> 01:22:46.630 align:middle line:84%
+But then heaven forbid you look
+at something like your jersey
+
+01:22:46.630 --> 01:22:50.020 align:middle line:84%
+pullover or something
+with a fine pattern on it.
+
+01:22:50.020 --> 01:22:53.560 align:middle line:84%
+And all of a sudden, you'll
+see all this interference,
+
+01:22:53.560 --> 01:22:55.510 align:middle line:90%
+moire patterns.
+
+01:22:55.510 --> 01:22:59.620 align:middle line:84%
+So, yes, it's cutting
+high frequency content.
+
+01:22:59.620 --> 01:23:02.200 align:middle line:84%
+But there's a good reason for
+cutting the high frequency
+
+01:23:02.200 --> 01:23:02.980 align:middle line:90%
+content.
+
+01:23:02.980 --> 01:23:06.340 align:middle line:84%
+And, for example,
+when you're brought
+
+01:23:06.340 --> 01:23:09.040 align:middle line:84%
+in front of a television
+camera, in the old days,
+
+01:23:09.040 --> 01:23:12.190 align:middle line:84%
+they used to tell you
+not to wear a striped tie
+
+01:23:12.190 --> 01:23:16.690 align:middle line:84%
+or to wear a dress that has
+narrow, closely spaced stripes
+
+01:23:16.690 --> 01:23:19.420 align:middle line:84%
+because you're going to end
+up not just with aliasing
+
+01:23:19.420 --> 01:23:21.790 align:middle line:84%
+of the kind we usually
+see, but it's going to mess
+
+01:23:21.790 --> 01:23:23.218 align:middle line:90%
+up with a color as well.
+
+01:23:23.218 --> 01:23:25.510 align:middle line:84%
+So you're going to get funny
+colored stripes and so on.
+
+01:23:25.510 --> 01:23:29.500 align:middle line:84%
+And since then, they've
+improved the low-pass filtering
+
+01:23:29.500 --> 01:23:32.950 align:middle line:84%
+before sampling so that this is
+not such a big issue anymore.
+
+01:23:32.950 --> 01:23:35.830 align:middle line:84%
+But you can find a lot
+of videos of lectures
+
+01:23:35.830 --> 01:23:39.220 align:middle line:84%
+at MIT where someone didn't
+pay attention to this.
+
+01:23:39.220 --> 01:23:42.040 align:middle line:84%
+And instead of watching
+what's going on,
+
+01:23:42.040 --> 01:23:46.750 align:middle line:84%
+you're watching the person's
+shirt change colors and shapes.
+
+01:23:46.750 --> 01:23:50.680 align:middle line:84%
+OK, so anyway, we'll talk
+about that next time,
+
+01:23:50.680 --> 01:23:54.010 align:middle line:84%
+about what has to be
+done in the camera
+
+01:23:54.010 --> 01:23:56.770 align:middle line:84%
+to suppress these
+aliasing effects.
+
+01:23:56.770 --> 01:24:01.800 align:middle line:84%
+And that's the material
+that we use there.
+
+01:24:01.800 --> 01:24:08.000 align:middle line:90%
