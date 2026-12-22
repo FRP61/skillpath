@@ -100,19 +100,14 @@ class VideosRepo:
         video = await self.session.get(Video, video_id)
         await self.session.refresh(video)
 
-    async def list_candidates(self, limit: int) -> list[Candidate]:
-        """Embeddable whitelisted videos: with transcript first, then by title. Stable order.
-
-        shortcut: the same first `limit` videos for every skill. When the whitelist grows past
-        the limit, filter by the skill's words before ranking.
-        """
+    async def list_candidates(self) -> list[Candidate]:
+        """Embeddable whitelisted videos: with transcript first, then by title. Stable order."""
         has_transcript = exists().where(TranscriptSegment.video_id == Video.id)
         query = (
             select(Video, Source, has_transcript)
             .join(Source, Source.id == Video.source_id)
             .where(Video.embeddable.is_(True))
             .order_by(has_transcript.desc(), Video.title, Video.youtube_id)
-            .limit(limit)
         )
         return [Candidate(v, s, bool(t)) for v, s, t in (await self.session.execute(query)).all()]
 

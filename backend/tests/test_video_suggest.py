@@ -91,7 +91,7 @@ async def test_video_text_is_sent_inside_delimiters_and_escaped(
 async def test_suggest_without_candidates_is_409(api, gateway, created_users, monkeypatch):
     gateway()
 
-    async def no_candidates(self, limit):
+    async def no_candidates(self):
         return []
 
     monkeypatch.setattr("app.services.videos.VideosRepo.list_candidates", no_candidates)
