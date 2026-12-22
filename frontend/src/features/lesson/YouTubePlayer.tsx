@@ -5,6 +5,7 @@ import {
   useState,
   type Ref,
 } from "react";
+import { ErrorMessage } from "@/components/ui/message";
 import { loadYouTube } from "@/lib/youtube";
 export interface PlayerHandle {
   seekTo(seconds: number): boolean;
@@ -95,9 +96,9 @@ export function YouTubePlayer({
         className="aspect-video min-h-50 max-w-full scroll-my-4 overflow-hidden rounded-panel bg-surface [&_iframe]:size-full"
       />
       {failed && (
-        <p role="alert">
+        <ErrorMessage>
           This video can't play here. Watch on YouTube or choose another video.
-        </p>
+        </ErrorMessage>
       )}
     </>
   );

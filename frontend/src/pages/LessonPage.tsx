@@ -7,16 +7,22 @@ import { useParams } from "react-router";
 import { api } from "@/api/client";
 import type { components } from "@/api/schema";
 import { Button } from "@/components/ui/button";
+import { ErrorMessage, Loading, NotFound } from "@/components/ui/message";
 import { withSessionRetry } from "@/features/session/useSession";
-import { LessonHeader, backLink } from "@/features/lesson/LessonHeader";
+import {
+  LessonHeader,
+  backLink,
+  type BackLink,
+} from "@/features/lesson/LessonHeader";
 import { VideoChoices } from "@/features/lesson/VideoChoices";
 import { VideoCredit } from "@/features/lesson/VideoCredit";
 import {
   YouTubePlayer,
   type PlayerHandle,
 } from "@/features/lesson/YouTubePlayer";
-import { errorMessage } from "@/features/lesson/errorMessage";
+import { NO_VIDEOS, errorMessage } from "@/features/lesson/errorMessage";
 import { Tutor } from "@/features/tutor/Tutor";
+import { usePageTitle } from "@/lib/usePageTitle";
 
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 type Action = "load" | "suggest" | { video_id: string };
@@ -27,14 +33,20 @@ export function LessonPage() {
       {uuid.test(skillId) ? (
         <Lesson key={skillId} id={skillId} />
       ) : (
-        <>
-          <LessonHeader back={backLink()} />
-          <h1 role="alert" className="mt-8 text-3xl tracking-tight">
-            Skill not found
-          </h1>
-        </>
+        <SkillNotFound back={backLink()} />
       )}
     </main>
+  );
+}
+
+function SkillNotFound({ back }: { back: BackLink }) {
+  return (
+    <>
+      <LessonHeader back={back} />
+      <NotFound title="Skill not found">
+        Check the link. A skill opens only in the browser that created its map.
+      </NotFound>
+    </>
   );
 }
 
@@ -46,6 +58,7 @@ function Lesson({ id }: { id: string }) {
   const [videos, setVideos] = useState<components["schemas"]["VideoDTO"][]>([]);
   const [busy, setBusy] = useState(true);
   const [error, setError] = useState("");
+  const [missing, setMissing] = useState(false);
   const [retry, setRetry] = useState<Action>();
   const pending = useRef<AbortController | null>(null);
   const player = useRef<PlayerHandle>(null);
@@ -60,6 +73,7 @@ function Lesson({ id }: { id: string }) {
     setError("");
     setRetry(undefined);
     function showError(response: Response, detail: unknown) {
+      if (!lesson && [404, 422].includes(response.status)) setMissing(true);
       setError(errorMessage(response, detail));
       if (detail === "no_videos_available") {
         setVideos([]);
@@ -124,7 +138,7 @@ function Lesson({ id }: { id: string }) {
       signal.throwIfAborted();
       if (!result.data) return showError(result.response, result.error?.detail);
       if (!result.data.videos.length) {
-        setError("No videos for this skill yet");
+        setError(NO_VIDEOS);
         setChoosing(false);
         setVideos([]);
         return;
@@ -164,6 +178,8 @@ function Lesson({ id }: { id: string }) {
       .find(([, data]) => data?.skills.some((skill) => skill.id === id));
     return backLink(map && String(map[0][1]));
   });
+  usePageTitle(lesson?.skill_name);
+  if (missing) return <SkillNotFound back={back} />;
   if (lesson?.skill_status === "locked") {
     return (
       <>
@@ -220,8 +236,14 @@ function Lesson({ id }: { id: string }) {
               )}
             </section>
           )}
-          {busy && <p role="status">Loading lesson…</p>}
-          {error && <p role="alert">{error}</p>}
+          {busy && <Loading>Loading lesson…</Loading>}
+          {error === NO_VIDEOS ? (
+            <p role="status" className="text-muted">
+              {error}
+            </p>
+          ) : (
+            error && <ErrorMessage>{error}</ErrorMessage>
+          )}
           {retry && (
             <Button
               variant={lesson ? "secondary" : "primary"}

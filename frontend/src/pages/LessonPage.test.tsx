@@ -206,7 +206,7 @@ it("removes the previous player and tutor after saving even if reload fails", as
 it("handles missing lessons", async () => {
   api.GET.mockResolvedValue(fail("skill_not_found", 404));
   open();
-  await screen.findByText(/Skill not found/);
+  await screen.findByRole("heading", { level: 1, name: "Skill not found" });
   expect(screen.queryByText("Try again")).toBeNull();
   expect(api.POST).not.toHaveBeenCalled();
 });
@@ -222,6 +222,8 @@ it.each(["empty", "no_videos_available", "skill_locked"])(
       code === "skill_locked" ? /locked/i : "No videos for this skill yet",
     );
     expect(screen.queryByText("Try again")).toBeNull();
+    // No videos is an empty state, not a failure.
+    expect(!!screen.queryByRole("alert")).toBe(code === "skill_locked");
   },
 );
 it("rejects malformed video ids before embedding or linking", async () => {

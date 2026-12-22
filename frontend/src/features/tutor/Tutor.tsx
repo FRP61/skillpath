@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type RefObject } from "react";
 import { api } from "@/api/client";
 import type { components } from "@/api/schema";
 import { Button } from "@/components/ui/button";
+import { ErrorMessage, Loading } from "@/components/ui/message";
 import { errorMessage } from "@/features/lesson/errorMessage";
 import type { PlayerHandle } from "@/features/lesson/YouTubePlayer";
 import { withSessionRetry } from "@/features/session/useSession";
@@ -130,7 +131,8 @@ export function Tutor({
             }
           }}
         />
-        {error && <p role="alert">{error.message}</p>}
+        {busy && <Loading>The tutor is writing an answer…</Loading>}
+        {error && <ErrorMessage>{error.message}</ErrorMessage>}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <span id="question-help" className="text-sm text-muted tabular-nums">
             {length} characters (3–500) · Shift+Enter for a new line

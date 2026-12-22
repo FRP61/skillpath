@@ -31,7 +31,7 @@
   - [x] Quiz and XP backend (E8): quiz generation, answers, XP, skill completion and unlocking, retry, progress (level and streak)
   - [ ] First trial deploy (hello deploy with the cookie through the `/api` proxy)
   - [ ] Content: source whitelist and playlists (team decision), YouTube API key, Groq key
-- [ ] Dark redesign from the owner's mockups (`docs/plans/2026-12-22-dark-redesign.md`), 4 slices
+- [x] Dark redesign from the owner's mockups (`docs/plans/2026-12-22-dark-redesign.md`), 4 slices
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission on Jan 16 (Jan 17 is a reserve)
 
@@ -208,3 +208,9 @@
   Found in Chrome, not by tests: the 200px minimum player height widened the page on phones through the aspect ratio; fixed with `max-w-full`.
   Checked with a mock API at 320, 375, 768, 1024 and 1440px.
 - **2026-12-22, Slice 3 reviewed.** Kept the map destination after cache eviction and the tutor live region available before the first reply. All 179 tests passed five times. Checked the build at 375px in Chrome with mocked API and player and reduced motion enabled.
+- **2026-12-22, Dark redesign, slice 4 (reviewed).** One look for all states in `components/ui/message.tsx`: `Loading` (ring and text), `ErrorMessage` (icon and text), `NotFound` (title and explanation). A skill the server does not know now shows the same page as a malformed link. "No videos" and "No skills" are plain text, not red errors.
+  The wake-up notice moved from a floating box to a strip above the page, because the box could cover the main button on a phone. When it appears after three seconds, the page moves down by its height (about 70px on a phone).
+  Added tab titles (goal or skill name), `favicon.svg`, 44px touch areas for the logo and the source links, new primitives in `/dev/ui`, README credits.
+  `demo-path.test.tsx` walks the demo path with an in-memory server: entry, goal, map, lesson, tutor jump, quiz, map with the next skill open. It fails on any request the server does not know.
+  Checked the build in headless Chrome with a mock API and reduced motion at 320, 375, 768 and 1280px: no sideways scroll, no running animations, visible focus on every Tab stop. The only target under 44px is the small React Flow credit on the desktop map.
+  Review fixed a stale tab title on malformed lesson links. The demo test now checks the quiz return link and the full POST sequence. README reflects the guest flow and backend behavior on origin/main.

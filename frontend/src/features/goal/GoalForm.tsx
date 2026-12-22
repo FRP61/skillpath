@@ -4,6 +4,7 @@ import type { components } from "@/api/schema";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { ErrorMessage, Loading } from "@/components/ui/message";
 import { Radio } from "@/components/ui/radio";
 import { useSession, withSessionRetry } from "@/features/session/useSession";
 
@@ -104,11 +105,7 @@ export function GoalForm({ onCreated }: { onCreated(goalId: string): void }) {
           </label>
         ))}
       </fieldset>
-      {error && (
-        <p role="alert" className="text-danger">
-          {error}
-        </p>
-      )}
+      {error && <ErrorMessage>{error}</ErrorMessage>}
       <Button
         type="submit"
         size="large"
@@ -120,11 +117,7 @@ export function GoalForm({ onCreated }: { onCreated(goalId: string): void }) {
           <ArrowRight aria-hidden="true" size={24} strokeWidth={1.75} />
         )}
       </Button>
-      {pending && (
-        <p role="status" className="text-muted">
-          This may take 20 seconds or longer.
-        </p>
-      )}
+      {pending && <Loading>This may take 20 seconds or longer.</Loading>}
     </form>
   );
 }

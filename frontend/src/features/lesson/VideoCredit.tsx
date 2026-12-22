@@ -2,7 +2,7 @@ import { youtubeId } from "@/lib/youtube";
 import type { components } from "@/api/schema";
 
 const link =
-  "underline decoration-field underline-offset-4 transition-colors hover:decoration-text";
+  "inline-flex min-h-11 min-w-11 items-center underline decoration-field underline-offset-4 transition-colors hover:decoration-text";
 
 export function VideoCredit({
   video,
@@ -16,7 +16,7 @@ export function VideoCredit({
     /* Keep the credit as plain text. */
   }
   return (
-    <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+    <p className="flex flex-wrap items-center gap-x-5 text-sm text-muted">
       {source?.protocol === "https:" ? (
         <a
           className={link}

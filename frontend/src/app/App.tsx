@@ -6,8 +6,8 @@ export function App() {
   const { pathname } = useLocation();
   return (
     <>
-      <AppRoutes />
       {!/^\/dev\/ui\/*$/i.test(pathname) && <WakeScreen />}
+      <AppRoutes />
     </>
   );
 }

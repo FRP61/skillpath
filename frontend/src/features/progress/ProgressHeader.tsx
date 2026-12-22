@@ -40,7 +40,10 @@ export function ProgressHeader() {
   return (
     <header className="mx-auto max-w-6xl px-6">
       <div className="flex min-h-18 flex-wrap items-center justify-between gap-x-10 gap-y-3 border-b border-line py-4">
-        <Link to="/start" className="rounded-sm">
+        <Link
+          to="/start"
+          className="inline-flex min-h-11 items-center rounded-sm"
+        >
           <Logo />
         </Link>
         {stats && (

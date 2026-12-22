@@ -2,8 +2,10 @@ import { useNavigate } from "react-router";
 import { Brackets } from "@/components/ui/brackets";
 import { Logo } from "@/components/ui/logo";
 import { GoalForm } from "@/features/goal/GoalForm";
+import { usePageTitle } from "@/lib/usePageTitle";
 
 export function Start() {
+  usePageTitle("Set a goal");
   const navigate = useNavigate();
   return (
     <main className="relative flex min-h-dvh flex-col overflow-hidden px-6 py-8 lg:px-[7vw] lg:py-16">

@@ -3,8 +3,10 @@ import { Link } from "react-router";
 import { Brackets } from "@/components/ui/brackets";
 import { buttonStyles } from "@/components/ui/button";
 import { Logo } from "@/components/ui/logo";
+import { usePageTitle } from "@/lib/usePageTitle";
 
 export function Home() {
+  usePageTitle();
   return (
     <main className="relative flex min-h-dvh flex-col overflow-hidden px-6 pt-8 lg:px-[7vw] lg:py-16">
       <Logo className="self-start lg:text-4xl" />

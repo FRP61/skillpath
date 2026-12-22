@@ -139,6 +139,9 @@ it("retries network errors and shows empty maps", async () => {
   page();
   fireEvent.click(await screen.findByText("Try again"));
   await screen.findByText(/no skills/i);
+  expect(
+    screen.getByRole("link", { name: "Set another goal" }).getAttribute("href"),
+  ).toBe("/start");
 });
 it.each(["open", "done"])("opens %s skill details as text", async (status) => {
   get.mockResolvedValue({

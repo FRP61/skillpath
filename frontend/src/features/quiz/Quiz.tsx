@@ -6,6 +6,7 @@ import { QuizResult } from "./QuizResult";
 import { api } from "@/api/client";
 import type { components } from "@/api/schema";
 import { Button } from "@/components/ui/button";
+import { ErrorMessage, Loading } from "@/components/ui/message";
 import { cn } from "@/components/ui/utils";
 import type { BackLink } from "@/features/lesson/LessonHeader";
 import { errorMessage } from "@/features/lesson/errorMessage";
@@ -222,11 +223,11 @@ export function Quiz({
         </>
       )}
       {busy && (
-        <p role="status">
+        <Loading>
           {quiz && current ? "Checking answer…" : "Loading quiz…"}
-        </p>
+        </Loading>
       )}
-      {error && <p role="alert">{error}</p>}
+      {error && <ErrorMessage>{error}</ErrorMessage>}
     </section>
   );
 }

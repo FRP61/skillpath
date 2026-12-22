@@ -9,7 +9,17 @@ afterEach(cleanup);
 
 it("labels each component group", () => {
   render(<DevUi />);
-  for (const name of ["Buttons", "Fields", "Cards", "Progress", "Badges"]) {
+  for (const name of [
+    "Buttons",
+    "Fields",
+    "Cards",
+    "Progress",
+    "Badges",
+    "Timecode chip",
+    "Map nodes",
+    "Brackets",
+    "States",
+  ]) {
     expect(screen.getByRole("heading", { name, level: 2 })).toBeDefined();
   }
 });
@@ -30,4 +40,21 @@ it("updates and resets the lesson preview at /dev/ui", () => {
   expect(advance.hasAttribute("disabled")).toBe(true);
   fireEvent.click(screen.getByRole("button", { name: "Reset" }));
   expect(bar.getAttribute("aria-valuenow")).toBe("60");
+});
+
+it("shows every map node state and lets one be selected", () => {
+  render(<DevUi />);
+  screen.getByRole("button", { name: "Vectors, completed", pressed: false });
+  screen.getByRole("button", { name: "Image filters, open", pressed: true });
+  fireEvent.click(
+    screen.getByRole("button", { name: "Edge detection, locked" }),
+  );
+  screen.getByRole("button", { name: "Edge detection, locked", pressed: true });
+  screen.getByRole("button", { name: "Image filters, open", pressed: false });
+});
+
+it("reports the moment of a clicked timecode chip", () => {
+  render(<DevUi />);
+  fireEvent.click(screen.getByRole("button", { name: "Jump to 1:28:33" }));
+  screen.getByText("The video plays from 1:28:33");
 });

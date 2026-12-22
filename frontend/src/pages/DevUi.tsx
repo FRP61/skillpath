@@ -3,14 +3,38 @@ import { Check, Flame, RotateCcw, ScanEye, Sparkles, Zap } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { Brackets } from "@/components/ui/brackets";
+import { ErrorMessage, Loading } from "@/components/ui/message";
 import { Input } from "@/components/ui/input";
 import { Logo } from "@/components/ui/logo";
 import { Radio } from "@/components/ui/radio";
 import { Progress } from "@/components/ui/progress";
+import { TimeChip } from "@/features/lesson/TimeChip";
+import { timestamp } from "@/features/lesson/useVideoJump";
+import { SkillButton } from "@/features/roadmap/SkillButton";
+import type { RoadmapSkill } from "@/lib/roadmap-layout";
+import { usePageTitle } from "@/lib/usePageTitle";
+
+const skills: RoadmapSkill[] = (
+  [
+    ["Vectors", "done"],
+    ["Image filters", "open"],
+    ["Edge detection", "locked"],
+  ] as const
+).map(([name, status]) => ({
+  id: name,
+  name,
+  status,
+  description: "",
+  requires: [],
+}));
 
 export function DevUi() {
   const [xp, setXp] = useState(60);
+  const [skillId, setSkillId] = useState("Image filters");
+  const [jumped, setJumped] = useState<number>();
   const done = xp === 100;
+  usePageTitle("Components");
   return (
     <main className="min-h-screen px-5 py-12 sm:py-20">
       <div className="mx-auto max-w-5xl">
@@ -47,7 +71,10 @@ export function DevUi() {
               <Input aria-label="Goal" placeholder="Learn photography" />
               <div className="flex flex-wrap gap-x-8 gap-y-2">
                 {["Beginner", "Some experience"].map((label, i) => (
-                  <label key={label} className="flex items-center gap-3">
+                  <label
+                    key={label}
+                    className="flex min-h-11 items-center gap-3"
+                  >
                     <Radio name="experience" defaultChecked={i === 0} />
                     {label}
                   </label>
@@ -96,6 +123,47 @@ export function DevUi() {
                 <Sparkles size={18} aria-hidden="true" />
                 {done ? "Goal reached" : "Level 3"}
               </Badge>
+            </Card>
+          </section>
+          <section>
+            <h2>Timecode chip</h2>
+            <Card className="flex min-h-36 flex-wrap items-center gap-4">
+              <TimeChip seconds={88} onJump={setJumped} />
+              <TimeChip seconds={5313} onJump={setJumped} />
+              <p className="text-muted" aria-live="polite">
+                {jumped === undefined
+                  ? "Pick a moment of the video"
+                  : "The video plays from " + timestamp(jumped)}
+              </p>
+            </Card>
+          </section>
+          <section>
+            <h2>Map nodes</h2>
+            {/* On the page color, as on the map. */}
+            <div className="grid min-h-36 grid-cols-3 gap-2">
+              {skills.map((skill) => (
+                <SkillButton
+                  key={skill.id}
+                  skill={skill}
+                  selected={skill.id === skillId}
+                  onSelect={setSkillId}
+                  className="flex-col gap-4 pt-3.5 text-center"
+                />
+              ))}
+            </div>
+          </section>
+          <section>
+            <h2>Brackets</h2>
+            <div className="relative grid min-h-36 place-items-center text-muted">
+              Marks what matters on a picture
+              <Brackets className="inset-0" />
+            </div>
+          </section>
+          <section>
+            <h2>States</h2>
+            <Card className="flex min-h-36 flex-col justify-center gap-4">
+              <Loading>Loading lesson…</Loading>
+              <ErrorMessage>Check your connection and try again.</ErrorMessage>
             </Card>
           </section>
         </div>

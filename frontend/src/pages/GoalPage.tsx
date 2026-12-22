@@ -3,12 +3,14 @@ import { ArrowLeft } from "lucide-react";
 import { Link, useParams } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "@/api/client";
-import { Button } from "@/components/ui/button";
+import { Button, buttonStyles } from "@/components/ui/button";
+import { ErrorMessage, Loading, NotFound } from "@/components/ui/message";
 import { SkillDetails } from "@/features/roadmap/SkillDetails";
 import { SkillRoute } from "@/features/roadmap/SkillRoute";
 import { initialSkill } from "@/features/roadmap/requirements";
 import { withSessionRetry } from "@/features/session/useSession";
 import { useMediaQuery } from "@/lib/useMediaQuery";
+import { usePageTitle } from "@/lib/usePageTitle";
 const SkillMap = lazy(() => import("@/features/roadmap/SkillMap"));
 async function loadRoadmap(id: string) {
   const { data, response } = await withSessionRetry(() =>
@@ -55,6 +57,7 @@ export function GoalPage() {
     refetchOnWindowFocus: false,
     retry: false,
   });
+  usePageTitle(data?.goal);
   // Match the layout: only the first occurrence of each id is visible.
   const skills = (data?.skills ?? []).filter(
     (skill, i, all) => all.findIndex((s) => s.id === skill.id) === i,
@@ -104,9 +107,7 @@ export function GoalPage() {
                   onSelect={pick}
                 />
               ) : (
-                <Suspense
-                  fallback={<p role="status">Loading your skill map…</p>}
-                >
+                <Suspense fallback={<Loading>Loading your skill map…</Loading>}>
                   <SkillMap
                     key={id}
                     skills={skills}
@@ -125,20 +126,25 @@ export function GoalPage() {
             </div>
           </>
         ) : (
-          <p className="mt-8">No skills yet for this goal.</p>
+          <div className="mt-8">
+            <p className="text-muted">No skills yet for this goal.</p>
+            <Link to="/start" className={buttonStyles({ className: "mt-6" })}>
+              Set another goal
+            </Link>
+          </div>
         )
+      ) : missing ? (
+        <NotFound title="Goal not found">
+          Check the link. A goal opens only in the browser that created it.
+        </NotFound>
       ) : (
         <div className="mt-8">
-          {missing ? (
-            <h1 role="alert" className="text-3xl tracking-tight">
-              Goal not found
-            </h1>
-          ) : isPending ? (
-            <p role="status">Loading your skill map…</p>
+          {isPending ? (
+            <Loading>Loading your skill map…</Loading>
           ) : (
             <>
-              <p role="alert">{errorMessage(error)}</p>
-              <Button className="mt-4" onClick={() => void refetch()}>
+              <ErrorMessage>{errorMessage(error)}</ErrorMessage>
+              <Button className="mt-6" onClick={() => void refetch()}>
                 Try again
               </Button>
             </>
