@@ -28,6 +28,8 @@ If code and docs disagree, tell the team; do not silently pick one.
   (date, tool, what it was used for). The team must be able to explain every part of the code: prefer simple, readable code.
 - Deliverables to keep alive: public GitHub repo, README (what it does, how to run, what works, credits),
   2–3 minute demo video, Devpost description.
+- When a change is visible to users or changes how to run the app, update `README.md` in the same pull request (features,
+  commands, screenshots in `docs/screenshots/` when a screen changed). List only what is implemented.
 
 ## Team and roles
 
