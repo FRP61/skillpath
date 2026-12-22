@@ -7,12 +7,13 @@ from app.ai.gateway import AIGateway, get_gateway
 from app.db import DbSession
 from app.deps import CurrentUser
 from app.routers.goals import AI_ERRORS, NO_SESSION
+from app.schemas.explain import ExplainRequest, ExplainResponse
 from app.schemas.goals import ErrorResponse
 from app.schemas.lesson import LessonResponse
 from app.schemas.quiz import QuizResponse
 from app.schemas.tutor import AskTutor, TutorResponse
 from app.schemas.videos import ChooseVideo, ChosenVideo, SuggestionsResponse
-from app.services import lesson, quiz, tutor, videos
+from app.services import explain, lesson, quiz, tutor, videos
 from app.slots import ai_slot
 
 router = APIRouter()
@@ -115,6 +116,30 @@ async def create_or_get_quiz(
 ) -> QuizResponse:
     """Creates the quiz of a skill on the first call and returns the same quiz afterwards."""
     result = await quiz.get_or_create_quiz(user, skill_id, db, gateway)
+    if result is None:
+        raise HTTPException(status_code=404, detail="skill_not_found")
+    return result
+
+
+@router.post(
+    "/skills/{skill_id}/explain",
+    dependencies=[Depends(ai_slot)],
+    responses={
+        **NO_SESSION,
+        **NOT_FOUND,
+        409: {"model": ErrorResponse, "description": "no_video_chosen or skill_locked"},
+        **AI_ERRORS,
+    },
+)
+async def explain_back(
+    skill_id: UUID,
+    payload: ExplainRequest,
+    user: CurrentUser,
+    db: DbSession,
+    gateway: Annotated[AIGateway, Depends(get_gateway)],
+) -> ExplainResponse:
+    """The student explains the skill in their own words; the AI shows what is missing."""
+    result = await explain.explain_back(user, skill_id, payload.explanation, db, gateway)
     if result is None:
         raise HTTPException(status_code=404, detail="skill_not_found")
     return result

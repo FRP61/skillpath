@@ -71,7 +71,7 @@ def test_every_endpoint_that_can_call_the_ai_takes_a_slot():
         if get_gateway in calls(route.dependant)
     ]
 
-    assert len(routes) == 7
+    assert len(routes) == 8
     assert all(slots.ai_slot in calls(route.dependant) for route in routes)
 
 

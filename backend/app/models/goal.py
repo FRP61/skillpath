@@ -18,4 +18,6 @@ class Goal(Base):
     user_id: Mapped[UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
     text: Mapped[str] = mapped_column(String(200))
     level: Mapped[str] = mapped_column(String(16))
+    # SHA-256 of the pasted job posting; the posting itself is not stored.
+    posting_hash: Mapped[str | None] = mapped_column(String(64))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
