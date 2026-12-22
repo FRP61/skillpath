@@ -1,6 +1,7 @@
 import hashlib
 import json
 import math
+from datetime import UTC, datetime
 from uuid import UUID
 
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -11,6 +12,7 @@ from app.ai.prompts.quiz_v1 import PROMPT_VERSION, build_messages
 from app.models.quiz import Quiz, QuizAnswer
 from app.models.skill import UserSkill
 from app.models.user import User
+from app.repositories.cards import CardsRepo
 from app.repositories.goals import GoalsRepo
 from app.repositories.quizzes import QuizzesRepo
 from app.repositories.sources import SegmentIn, SkillVideosRepo, VideosRepo
@@ -19,6 +21,7 @@ from app.schemas.progress import AnswerResponse
 from app.schemas.quiz import QuestionView, QuizResponse
 from app.services.errors import SkillLockedError
 from app.services.lesson import NoVideoChosenError
+from app.srs import next_review
 from app.tutor.retrieval import retrieve
 
 XP_CORRECT = 10
@@ -156,6 +159,18 @@ def _answer_response(question: dict, answer: QuizAnswer, **extra: object) -> Ans
     )
 
 
+async def _add_mistake_card(user: User, skill_id: UUID, question: dict, db: AsyncSession) -> bool:
+    cards = CardsRepo(db)
+    right = question["options"][question["correct_index"]]
+    back = f"{right.rstrip('.')}. {question['explanation']}"
+    card = await cards.add_mistake(skill_id, question["prompt"], back[:300])
+    if card is None:
+        return False
+    box, due_at = next_review(None, False, datetime.now(UTC))  # like "don't know": tomorrow
+    await cards.save_review(user.id, card.id, box, due_at)
+    return True
+
+
 async def answer_question(
     user: User, quiz_id: UUID, question_index: int, choice_index: int, db: AsyncSession
 ) -> AnswerResponse | None:
@@ -190,6 +205,7 @@ async def answer_question(
             unlocked_skill_ids=[],
         )
 
+    card_added = not correct and await _add_mistake_card(user, quiz.skill_id, question, db)
     xp_repo = XpRepo(db)
     earned = 0
     # Keyed by skill, not by quiz: a new quiz for the same skill (another video) cannot pay again.
@@ -212,6 +228,7 @@ async def answer_question(
         quiz_complete=complete,
         passed=passed,
         unlocked_skill_ids=unlocked,
+        review_card_added=card_added,
     )
 
 

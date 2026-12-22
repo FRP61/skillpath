@@ -54,6 +54,11 @@
             "title": "Quiz Complete",
             "type": "boolean"
           },
+          "review_card_added": {
+            "default": false,
+            "title": "Review Card Added",
+            "type": "boolean"
+          },
           "start_seconds": {
             "anyOf": [
               {
@@ -270,8 +275,100 @@
         "title": "ErrorResponse",
         "type": "object"
       },
+      "ExplainRequest": {
+        "properties": {
+          "explanation": {
+            "maxLength": 2000,
+            "minLength": 40,
+            "title": "Explanation",
+            "type": "string"
+          }
+        },
+        "required": [
+          "explanation"
+        ],
+        "title": "ExplainRequest",
+        "type": "object"
+      },
+      "ExplainResponse": {
+        "properties": {
+          "gaps": {
+            "items": {
+              "$ref": "#/components/schemas/Gap"
+            },
+            "title": "Gaps",
+            "type": "array"
+          },
+          "got_right": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Got Right",
+            "type": "array"
+          },
+          "next_step": {
+            "title": "Next Step",
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "solid",
+              "partly",
+              "off"
+            ],
+            "title": "Verdict",
+            "type": "string"
+          }
+        },
+        "required": [
+          "verdict",
+          "got_right",
+          "gaps",
+          "next_step"
+        ],
+        "title": "ExplainResponse",
+        "type": "object"
+      },
+      "Gap": {
+        "properties": {
+          "point": {
+            "title": "Point",
+            "type": "string"
+          },
+          "start_seconds": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start Seconds"
+          }
+        },
+        "required": [
+          "point",
+          "start_seconds"
+        ],
+        "title": "Gap",
+        "type": "object"
+      },
       "GoalCreate": {
         "properties": {
+          "job_posting": {
+            "anyOf": [
+              {
+                "maxLength": 4000,
+                "minLength": 40,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Job Posting"
+          },
           "level": {
             "enum": [
               "beginner",
@@ -2135,6 +2232,149 @@
           }
         },
         "summary": "Create Or Get Deck"
+      }
+    },
+    "/skills/{skill_id}/explain": {
+      "post": {
+        "description": "The student explains the skill in their own words; the AI shows what is missing.",
+        "operationId": "explain_back_skills__skill_id__explain_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "skill_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Skill Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "cookie",
+            "name": "sid",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExplainRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExplainResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "session_required"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "skill_not_found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "no_video_chosen or skill_locked"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "rate_limited",
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait",
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "ai_invalid_output"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "ai_unavailable",
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait",
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        },
+        "summary": "Explain Back"
       }
     },
     "/skills/{skill_id}/homework": {

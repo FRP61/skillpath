@@ -319,6 +319,7 @@ def test_every_task_that_a_visitor_can_start_has_its_own_hourly_cap():
         "cards": 40,
         "homework": 40,
         "homework_review": 40,
+        "explain": 40,
         "tutor": 80,  # the tutor is the main use, so it gets double
     }
 

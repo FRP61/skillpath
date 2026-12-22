@@ -32,8 +32,10 @@ class GoalsRepo:
     def __init__(self, session: AsyncSession) -> None:
         self.session = session
 
-    async def create(self, user_id: UUID, text: str, level: str) -> Goal:
-        goal = Goal(user_id=user_id, text=text, level=level)
+    async def create(
+        self, user_id: UUID, text: str, level: str, posting_hash: str | None = None
+    ) -> Goal:
+        goal = Goal(user_id=user_id, text=text, level=level, posting_hash=posting_hash)
         self.session.add(goal)
         await self.session.flush()
         return goal
@@ -67,7 +69,12 @@ class GoalsRepo:
         return (row[0], row[1]) if row else None
 
     async def find_recent(
-        self, user_id: UUID, text: str, level: str, within_seconds: int
+        self,
+        user_id: UUID,
+        text: str,
+        level: str,
+        within_seconds: int,
+        posting_hash: str | None = None,
     ) -> Goal | None:
         query = (
             select(Goal)
@@ -75,6 +82,7 @@ class GoalsRepo:
                 Goal.user_id == user_id,
                 Goal.text == text,
                 Goal.level == level,
+                Goal.posting_hash == posting_hash,  # None compares as IS NULL
                 Goal.created_at >= func.now() - timedelta(seconds=within_seconds),
             )
             .order_by(Goal.created_at.desc())

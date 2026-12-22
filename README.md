@@ -53,6 +53,9 @@ This list contains only what is implemented.
 - Flashcards with spaced repetition (1, 3, 7, 14, 30 days).
 - A practice task for a skill with an AI review against each acceptance criterion.
 - A one-request "today" summary (streak, cards due, next skill).
+- **A map from a job or internship posting:** paste it with your goal and the skills follow what it asks for.
+- **Explain it back:** describe a skill in your own words and see what you got right and what is missing, with the minute of the lecture.
+- **Missed quiz questions become review cards** for the next day.
 
 ### Running it safely
 - One AI gateway with fallback between Gemini and Groq models, validated output, a shared cache, hourly, daily and per-task budgets, and a cap on requests in flight.

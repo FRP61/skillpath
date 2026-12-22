@@ -9,7 +9,7 @@ from app.ai.prompts.cards_v1 import PROMPT_VERSION, build_messages
 from app.models.cards import Flashcard
 from app.models.skill import UserSkill
 from app.models.user import User
-from app.repositories.cards import CardsRepo
+from app.repositories.cards import MISTAKE_POSITION, CardsRepo
 from app.repositories.goals import GoalsRepo
 from app.repositories.sources import SegmentIn, SkillVideosRepo, VideosRepo
 from app.schemas.cards import CardView, DeckResponse, ReviewCard, ReviewQueue, ReviewResult
@@ -38,7 +38,8 @@ async def get_or_create_deck(
         raise SkillLockedError
     cards = CardsRepo(db)
     await cards.lock_skill(skill.id)
-    if existing := await cards.deck(skill.id):
+    existing = await cards.deck(skill.id)
+    if any(card.position < MISTAKE_POSITION for card in existing):  # the AI deck is there
         return _deck_response(skill.id, existing)
 
     chosen = await SkillVideosRepo(db).get(skill.id)

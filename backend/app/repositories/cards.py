@@ -9,6 +9,9 @@ from app.models.cards import CardReview, Flashcard
 from app.models.goal import Goal
 from app.models.skill import Skill
 
+# Positions from here up hold cards made from missed quiz questions; the AI deck sits below.
+MISTAKE_POSITION = 100
+
 
 class CardsRepo:
     def __init__(self, session: AsyncSession) -> None:
@@ -30,6 +33,17 @@ class CardsRepo:
                 Flashcard(skill_id=skill_id, position=position, front=front, back=back)
             )
         await self.session.flush()
+
+    async def add_mistake(self, skill_id: UUID, front: str, back: str) -> Flashcard | None:
+        """One card per missed question of a skill; None when it is there already."""
+        cards = await self.deck(skill_id)
+        if any(card.front == front for card in cards):
+            return None
+        position = max([MISTAKE_POSITION - 1, *(card.position for card in cards)]) + 1
+        card = Flashcard(skill_id=skill_id, position=position, front=front, back=back)
+        self.session.add(card)
+        await self.session.flush()
+        return card
 
     def _due(self, user_id: UUID, now: datetime):
         """Cards of the student's skills that were never reviewed or are due."""

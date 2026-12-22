@@ -222,7 +222,16 @@ def task_caps(per_task: int, hourly: int) -> dict[str, int]:
     the cache, so one task alone must not spend the shared hour. The tutor gets double room.
     shortcut: a script that uses several tasks can still spend the shared cap; sessions are free."""
     caps = dict.fromkeys(
-        ("roadmap", "video_rank", "quiz", "cards", "homework", "homework_review"), per_task
+        (
+            "roadmap",
+            "video_rank",
+            "quiz",
+            "cards",
+            "homework",
+            "homework_review",
+            "explain",
+        ),
+        per_task,
     )
     caps["tutor"] = per_task * 2
     return {task: min(cap, hourly) for task, cap in caps.items()}  # never above the shared cap

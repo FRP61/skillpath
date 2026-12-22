@@ -275,6 +275,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/skills/{skill_id}/explain": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Explain Back
+         * @description The student explains the skill in their own words; the AI shows what is missing.
+         */
+        post: operations["explain_back_skills__skill_id__explain_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/skills/{skill_id}/homework": {
         parameters: {
             query?: never;
@@ -408,6 +428,11 @@ export interface components {
             passed: boolean | null;
             /** Quiz Complete */
             quiz_complete: boolean;
+            /**
+             * Review Card Added
+             * @default false
+             */
+            review_card_added: boolean;
             /** Start Seconds */
             start_seconds: number | null;
             /** Unlocked Skill Ids */
@@ -494,8 +519,36 @@ export interface components {
             /** Detail */
             detail: string;
         };
+        /** ExplainRequest */
+        ExplainRequest: {
+            /** Explanation */
+            explanation: string;
+        };
+        /** ExplainResponse */
+        ExplainResponse: {
+            /** Gaps */
+            gaps: components["schemas"]["Gap"][];
+            /** Got Right */
+            got_right: string[];
+            /** Next Step */
+            next_step: string;
+            /**
+             * Verdict
+             * @enum {string}
+             */
+            verdict: "solid" | "partly" | "off";
+        };
+        /** Gap */
+        Gap: {
+            /** Point */
+            point: string;
+            /** Start Seconds */
+            start_seconds: number | null;
+        };
         /** GoalCreate */
         GoalCreate: {
+            /** Job Posting */
+            job_posting?: string | null;
             /**
              * Level
              * @enum {string}
@@ -1527,6 +1580,101 @@ export interface operations {
                 };
             };
             /** @description skill_locked */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+            /** @description rate_limited */
+            429: {
+                headers: {
+                    /** @description Seconds to wait */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description ai_invalid_output */
+            502: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description ai_unavailable */
+            503: {
+                headers: {
+                    /** @description Seconds to wait */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+        };
+    };
+    explain_back_skills__skill_id__explain_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                skill_id: string;
+            };
+            cookie?: {
+                sid?: string | null;
+            };
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ExplainRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExplainResponse"];
+                };
+            };
+            /** @description session_required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description skill_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description no_video_chosen or skill_locked */
             409: {
                 headers: {
                     [name: string]: unknown;

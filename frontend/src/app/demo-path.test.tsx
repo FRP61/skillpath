@@ -115,6 +115,7 @@ function createServer() {
         start_seconds: 88,
         unlocked_skill_ids: [filtersId],
         xp_earned: 60,
+        review_card_added: false,
       } satisfies Schema["AnswerResponse"];
     },
   };

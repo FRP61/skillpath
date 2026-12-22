@@ -167,3 +167,15 @@ class ReviewOutput(BaseModel):
     criteria: Annotated[list[Verdict], Field(min_length=1, max_length=5)]  # one per criterion
     summary: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=400)]
     next_step: Short
+
+
+class ExplainGap(BaseModel):
+    point: Short
+    source: int | None = None  # number of the transcript excerpt that covers it, if any
+
+
+class ExplainOutput(BaseModel):
+    verdict: Literal["solid", "partly", "off"]
+    got_right: Annotated[list[Short], Field(max_length=5)]
+    gaps: Annotated[list[ExplainGap], Field(max_length=5)]
+    next_step: Short
