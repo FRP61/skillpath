@@ -70,8 +70,13 @@ def tracked_files() -> list[str]:
 
 
 def test_no_environment_file_is_committed():
-    committed = [n for n in tracked_files() if Path(n).name.startswith(".env")]
-    assert committed in ([], [".env.example"])
+    # an example file with names only is fine in any folder; a real environment file never is
+    committed = [
+        n
+        for n in tracked_files()
+        if Path(n).name.startswith(".env") and Path(n).name != ".env.example"
+    ]
+    assert committed == []
 
 
 def test_no_tracked_file_contains_a_secret():
