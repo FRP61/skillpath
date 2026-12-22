@@ -14,6 +14,7 @@ function errorMessage(response: Response) {
       return "Check your goal and experience level, then try again.";
     case 502:
       return "We couldn't build your skill map. Please try again.";
+    case 429:
     case 503: {
       const delay = response.headers.get("Retry-After")?.trim();
       return delay && /^\d+$/.test(delay)

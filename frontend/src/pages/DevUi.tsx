@@ -27,6 +27,7 @@ const skills: RoadmapSkill[] = (
   status,
   description: "",
   requires: [],
+  practice_done: false,
 }));
 
 export function DevUi() {

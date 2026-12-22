@@ -43,6 +43,7 @@ const skill = {
   name: "Vectors",
   description: "<b>Learn</b>",
   requires: [],
+  practice_done: false,
 };
 it.each([
   ["done", "Vectors, completed", "lucide-check"],

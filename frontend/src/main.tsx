@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { App } from "@/app/App";
+import { Footer } from "@/features/account/Footer";
 import "@fontsource-variable/onest/wght.css";
 import "@/styles/index.css";
 
@@ -13,6 +14,7 @@ createRoot(document.getElementById("root")!).render(
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>
         <App />
+        <Footer />
       </BrowserRouter>
     </QueryClientProvider>
   </StrictMode>,

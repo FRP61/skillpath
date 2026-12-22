@@ -35,7 +35,14 @@ function createServer() {
     name: string,
     status: Skill["status"],
     requires: string[] = [],
-  ): Skill => ({ id, name, status, requires, description: "About " + name });
+  ): Skill => ({
+    id,
+    name,
+    status,
+    requires,
+    description: "About " + name,
+    practice_done: false,
+  });
 
   const routes: Record<string, () => unknown> = {
     "POST /goals": () => ({ goal_id: goalId }) satisfies Schema["GoalCreated"],

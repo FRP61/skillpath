@@ -11,7 +11,14 @@ import {
   type RoadmapSkill,
 } from "./roadmap-layout";
 function skill(id: string, ...requires: string[]): RoadmapSkill {
-  return { id, name: id, description: id, status: "open", requires };
+  return {
+    id,
+    name: id,
+    description: id,
+    status: "open",
+    requires,
+    practice_done: false,
+  };
 }
 const graph = [skill("a"), skill("b", "a"), skill("c"), skill("d", "a", "b")];
 it("layoutSkills puts a skill one column right of its deepest requirement", () => {
