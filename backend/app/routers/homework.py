@@ -10,12 +10,14 @@ from app.routers.goals import AI_ERRORS, NO_SESSION
 from app.schemas.goals import ErrorResponse
 from app.schemas.homework import HomeworkView, ReviewResponse, SubmitRequest
 from app.services import homework
+from app.slots import ai_slot
 
 router = APIRouter()
 
 
 @router.post(
     "/skills/{skill_id}/homework",
+    dependencies=[Depends(ai_slot)],
     responses={
         **NO_SESSION,
         404: {"model": ErrorResponse, "description": "skill_not_found"},
@@ -38,10 +40,10 @@ async def create_or_get_homework(
 
 @router.post(
     "/homework/{homework_id}/submit",
+    dependencies=[Depends(ai_slot)],
     responses={
         **NO_SESSION,
         404: {"model": ErrorResponse, "description": "homework_not_found"},
-        429: {"model": ErrorResponse, "description": "rate_limited"},
         **AI_ERRORS,
     },
 )

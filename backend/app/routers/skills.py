@@ -13,6 +13,7 @@ from app.schemas.quiz import QuizResponse
 from app.schemas.tutor import AskTutor, TutorResponse
 from app.schemas.videos import ChooseVideo, ChosenVideo, SuggestionsResponse
 from app.services import lesson, quiz, tutor, videos
+from app.slots import ai_slot
 
 router = APIRouter()
 
@@ -21,6 +22,7 @@ NOT_FOUND = {404: {"model": ErrorResponse, "description": "skill_not_found"}}
 
 @router.post(
     "/skills/{skill_id}/videos/suggest",
+    dependencies=[Depends(ai_slot)],
     responses={
         **NO_SESSION,
         **NOT_FOUND,
@@ -74,17 +76,11 @@ async def get_lesson(skill_id: UUID, user: CurrentUser, db: DbSession) -> Lesson
 
 @router.post(
     "/skills/{skill_id}/tutor",
+    dependencies=[Depends(ai_slot)],
     responses={
         **NO_SESSION,
         **NOT_FOUND,
         409: {"model": ErrorResponse, "description": "no_video_chosen"},
-        429: {
-            "model": ErrorResponse,
-            "description": "rate_limited",
-            "headers": {
-                "Retry-After": {"description": "Seconds to wait", "schema": {"type": "integer"}}
-            },
-        },
         **AI_ERRORS,
     },
 )
@@ -103,6 +99,7 @@ async def ask_tutor(
 
 @router.post(
     "/skills/{skill_id}/quiz",
+    dependencies=[Depends(ai_slot)],
     responses={
         **NO_SESSION,
         **NOT_FOUND,

@@ -14,6 +14,7 @@ from app.repositories.goals import GoalsRepo
 from app.repositories.sources import SegmentIn, SkillVideosRepo, VideosRepo
 from app.repositories.tutor import TutorRepo
 from app.schemas.tutor import LANGUAGES, Citation, Language, TutorResponse
+from app.services.errors import RateLimitedError
 from app.services.lesson import NoVideoChosenError
 from app.tutor.retrieval import retrieve
 
@@ -27,12 +28,6 @@ MARKER = re.compile(r"\s*(?<![A-Za-z0-9_\]])\[([0-9]+)\]")
 def _mostly_latin(text: str) -> bool:
     letters = [c for c in text if c.isalpha()]
     return not letters or sum(c.isascii() for c in letters) * 2 >= len(letters)
-
-
-class RateLimitedError(Exception):
-    def __init__(self, retry_after_seconds: int) -> None:
-        super().__init__(f"rate limited, retry after {retry_after_seconds}s")
-        self.retry_after_seconds = retry_after_seconds
 
 
 async def ask_tutor(

@@ -10,12 +10,14 @@ from app.routers.goals import AI_ERRORS, NO_SESSION
 from app.schemas.cards import DeckResponse, ReviewQueue, ReviewRequest, ReviewResult
 from app.schemas.goals import ErrorResponse
 from app.services import cards
+from app.slots import ai_slot
 
 router = APIRouter()
 
 
 @router.post(
     "/skills/{skill_id}/cards",
+    dependencies=[Depends(ai_slot)],
     responses={
         **NO_SESSION,
         404: {"model": ErrorResponse, "description": "skill_not_found"},
