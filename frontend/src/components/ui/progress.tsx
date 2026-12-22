@@ -14,11 +14,11 @@ export function Progress({
     <Primitive.Root
       data-slot="progress"
       value={percent}
-      className={cn("h-5 overflow-hidden rounded-full bg-lilac", className)}
+      className={cn("h-2 overflow-hidden rounded-full bg-field", className)}
       {...props}
     >
       <Primitive.Indicator
-        className="h-full rounded-full bg-brand motion-safe:transition-transform"
+        className="h-full rounded-full bg-accent motion-safe:transition-transform"
         style={{ transform: "translateX(" + (percent - 100) + "%)" }}
       />
     </Primitive.Root>

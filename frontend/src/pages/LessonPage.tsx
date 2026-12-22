@@ -20,8 +20,8 @@ type Action = "load" | "suggest" | { video_id: string };
 export function LessonPage() {
   const { skillId = "" } = useParams();
   return (
-    <main className="mx-auto max-w-4xl space-y-6 p-6 text-ink wrap-anywhere">
-      <Link to="/" className="font-bold text-brand underline">
+    <main className="mx-auto max-w-4xl space-y-6 p-6 wrap-anywhere">
+      <Link to="/start" className="font-bold text-accent underline">
         Back home
       </Link>
       {uuid.test(skillId) ? (
@@ -208,7 +208,7 @@ function Lesson({ id }: { id: string }) {
           {videos.map((video) => (
             <article
               key={video.id}
-              className="space-y-3 rounded-panel bg-lilac p-6"
+              className="space-y-3 rounded-panel bg-surface p-6"
             >
               <h3 className="text-xl font-bold">{video.title}</h3>
               <VideoCredit video={video} />
@@ -240,7 +240,7 @@ function Lesson({ id }: { id: string }) {
             video={lesson.video}
             player={player}
             disabled={busy || retry === "load"}
-            mapUrl={map ? "/goals/" + map[0][1] : "/"}
+            mapUrl={map ? "/goals/" + map[0][1] : "/start"}
             onPassed={() => void run("load")}
           />
         </>

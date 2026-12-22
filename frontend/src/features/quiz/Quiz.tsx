@@ -151,7 +151,7 @@ export function Quiz({
   }, [quiz, current, passed, done, disabled, client, onPassed]);
   const unlocked = final?.unlocked_skill_ids.length ?? 0;
   return (
-    <section className="space-y-4 border-t border-lilac pt-6">
+    <section className="space-y-4 border-t border-line pt-6">
       <h2 className="text-2xl font-bold">Quiz</h2>
       {!quiz ? (
         <Button disabled={busy || disabled} onClick={() => void run("start")}>
@@ -182,7 +182,7 @@ export function Quiz({
                   q.options.map((option, i) => (
                     <button
                       key={i}
-                      className="block w-full rounded-action border border-lilac px-4 py-3 text-left hover:bg-lilac focus-visible:outline-brand disabled:opacity-60"
+                      className="block w-full rounded-action border border-field px-4 py-3 text-left not-disabled:hover:bg-surface disabled:opacity-60"
                       dir="auto"
                       onClick={() =>
                         void run({ question_index: q.index, choice_index: i })
@@ -214,10 +214,10 @@ export function Quiz({
                     {unlocked} {unlocked === 1 ? "skill" : "skills"} unlocked
                   </p>
                   <Link
-                    className="font-semibold text-brand underline"
+                    className="font-semibold text-accent underline"
                     to={mapUrl}
                   >
-                    {mapUrl === "/" ? "Back home" : "Back to skill map"}
+                    {mapUrl === "/start" ? "Back home" : "Back to skill map"}
                   </Link>
                 </>
               )}

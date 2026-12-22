@@ -86,7 +86,7 @@ export function YouTubePlayer({
       <div
         hidden={failed}
         ref={host}
-        className="aspect-video overflow-hidden rounded-panel bg-ink [&_iframe]:size-full"
+        className="aspect-video overflow-hidden rounded-panel bg-surface [&_iframe]:size-full"
       />
       {failed && (
         <p role="alert">

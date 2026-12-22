@@ -25,7 +25,7 @@ export function useVideoJump(
       {fallback !== undefined &&
         (youtubeId.test(videoId) ? (
           <a
-            className="font-semibold text-brand underline"
+            className="font-semibold text-accent underline"
             target="_blank"
             rel="noopener noreferrer"
             href={

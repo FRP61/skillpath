@@ -43,6 +43,6 @@
 
 `frontend/src/features/quiz/*`, `frontend/src/features/progress/*`. `POST /skills/{id}/quiz`, `POST /quizzes/{id}/answer`, `POST /quizzes/{id}/retry`, `GET /me/progress?tz=`; question timestamps seek the player when the quiz video is the chosen video; XP bar, level and streak in the page header; finishing a skill refreshes the map (dependent skills open). Tests for scoring display, retry only after a failed finished quiz, header refresh, one request per answer. Commit `feat: quiz with XP and progress`.
 
-### Task 16: Demo polish (apply the unslop skill, `.claude/skills/unslop/SKILL.md`)
+### Task 16: Demo polish (replaced by `2026-12-22-dark-redesign.md`; do not build the text below)
 
 Start by reading the unslop skill and writing down its five-line direction (Product, Character, World, Moments, Signature) in PROGRESS.md; the owner confirms it before any edit. Brand violet, radii and shadows from `tokens.css` stay unless the owner agrees. One bright element per screen (the skill map and the lesson player are the candidates), quiet chrome, tinted neutrals, no glow and no emoji labels. Map canvas matches the light theme, mobile layout, keyboard and contrast pass, empty and loading states, a short end-to-end vitest of the demo path with mocked fetch. Commit `feat: demo polish for the lesson flow`.

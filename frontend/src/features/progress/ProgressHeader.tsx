@@ -3,6 +3,9 @@ import { sessionEvents } from "@/features/session/useSession";
 import { refreshProgress } from "./refreshProgress";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { api } from "@/api/client";
+import { Flame } from "lucide-react";
+import { Link } from "react-router";
+import { Logo } from "@/components/ui/logo";
 import { Progress } from "@/components/ui/progress";
 
 export function ProgressHeader() {
@@ -32,19 +35,31 @@ export function ProgressHeader() {
       return result.data ?? null;
     },
   });
-  if (!data || isError) return null;
-  const total = data.xp_into_level + data.xp_for_next_level;
+  const stats = isError ? null : data;
+  const total = stats ? stats.xp_into_level + stats.xp_for_next_level : 0;
   return (
-    <header className="mx-auto flex max-w-4xl flex-wrap items-center gap-x-4 gap-y-2 px-6 pt-5 text-sm text-ink tabular-nums">
-      <strong>Level {data.level}</strong>
-      <span>{data.xp} XP</span>
-      <Progress
-        className="h-2 min-w-24 flex-1"
-        aria-label="Progress to next level"
-        aria-valuetext={data.xp_into_level + " of " + total + " XP"}
-        value={(100 * data.xp_into_level) / total}
-      />
-      <span>{data.streak_days}-day streak</span>
+    <header className="mx-auto max-w-6xl px-6">
+      <div className="flex min-h-18 flex-wrap items-center justify-between gap-x-10 gap-y-3 border-b border-line py-4">
+        <Link to="/start" className="rounded-sm">
+          <Logo />
+        </Link>
+        {stats && (
+          <div className="flex min-w-0 grow flex-wrap items-center gap-3 text-sm whitespace-nowrap tabular-nums sm:max-w-lg sm:gap-5 sm:text-base">
+            <span>Level {stats.level}</span>
+            <Progress
+              className="min-w-8 flex-1"
+              aria-label="Progress to next level"
+              aria-valuetext={stats.xp_into_level + " of " + total + " XP"}
+              value={(100 * stats.xp_into_level) / total}
+            />
+            <span>{stats.xp} XP</span>
+            <span className="flex items-center gap-2 border-l border-field pl-3 sm:pl-5">
+              <Flame aria-hidden="true" size={20} strokeWidth={1.75} />
+              <span>{stats.streak_days}-day streak</span>
+            </span>
+          </div>
+        )}
+      </div>
     </header>
   );
 }

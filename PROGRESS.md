@@ -31,6 +31,7 @@
   - [x] Quiz and XP backend (E8): quiz generation, answers, XP, skill completion and unlocking, retry, progress (level and streak)
   - [ ] First trial deploy (hello deploy with the cookie through the `/api` proxy)
   - [ ] Content: source whitelist and playlists (team decision), YouTube API key, Groq key
+- [ ] Dark redesign from the owner's mockups (`docs/plans/2026-12-22-dark-redesign.md`), 4 slices
 - [ ] Week 3: practice, flashcards, knowledge graph
 - [ ] Week 4: demo content, stability, deploy, demo video, submission on Jan 16 (Jan 17 is a reserve)
 
@@ -188,3 +189,9 @@
 
 - **2026-12-21, Week 2 frontend Task 15.** Added on-demand quizzes, saved answers, video jumps, retries and a level, XP and streak header.
   Session creation replaces pending guest progress reads. Passing or resuming a passed quiz refreshes the map and lesson once the lesson is idle.
+
+- **2026-12-22, Dark redesign, slice 1 (reviewed).** Dark tokens, Onest, capsule buttons, inputs, radios, guest entry at `/`, goal question at `/start`, top bar with logo. Map and lesson only got the new colors; their layout is slices 2 and 3.
+  `/start` shows no progress, so opening it sends no API request except the existing server wake-up check (`/ready`). React Flow 13 follows the system color scheme, so the map forces dark mode.
+  The falcon frames are positioned in percent of the picture: if the art is replaced with a different crop, adjust the percentages in `Home.tsx` and `Start.tsx`.
+  The passed-quiz test waits for map invalidation. The separate resume test passed the suite and four isolated runs. Its earlier failure remains unexplained.
+  Review: long stats wrap on narrow screens. A suggested change to make deep links wait for a manual retry was not kept: the week 1 plan recovers a missing session silently.

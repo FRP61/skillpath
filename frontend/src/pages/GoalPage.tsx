@@ -2,6 +2,7 @@ import { lazy, Suspense, useState } from "react";
 import { Link, useParams } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "@/api/client";
+import { Button, buttonStyles } from "@/components/ui/button";
 import { withSessionRetry } from "@/features/session/useSession";
 const SkillMap = lazy(() => import("@/features/roadmap/SkillMap"));
 async function loadRoadmap(id: string) {
@@ -50,11 +51,8 @@ export function GoalPage() {
   const missing =
     !valid || (error instanceof Response && [404, 422].includes(error.status));
   return (
-    <main className="mx-auto max-w-6xl space-y-6 p-6 text-ink">
-      <Link
-        to="/"
-        className="font-bold text-brand underline focus-visible:outline-2"
-      >
+    <main className="mx-auto max-w-6xl space-y-6 p-6">
+      <Link to="/start" className="font-bold text-accent underline">
         Back home
       </Link>
       {data ? (
@@ -69,12 +67,12 @@ export function GoalPage() {
           )}
           <div aria-live="polite">
             {skill && (
-              <section className="rounded-panel bg-lilac p-6 wrap-anywhere">
+              <section className="rounded-panel bg-surface p-6 wrap-anywhere">
                 <h2 className="text-xl font-bold">{skill.name}</h2>
                 <p>{skill.description}</p>
                 {skill.status !== "locked" && (
                   <Link
-                    className="mt-4 inline-block rounded-action bg-brand px-5 py-3 font-bold text-white"
+                    className={buttonStyles({ className: "mt-4" })}
                     to={`/skills/${skill.id}`}
                   >
                     Open lesson
@@ -89,14 +87,11 @@ export function GoalPage() {
       ) : isPending ? (
         <p role="status">Loading your skill map…</p>
       ) : (
-        <div role="alert">
-          <p>{errorMessage(error)}</p>
-          <button
-            className="mt-4 rounded-action bg-brand px-5 py-3 font-bold text-white focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-ink"
-            onClick={() => void refetch()}
-          >
+        <div>
+          <p role="alert">{errorMessage(error)}</p>
+          <Button className="mt-4" onClick={() => void refetch()}>
             Try again
-          </button>
+          </Button>
         </div>
       )}
     </main>

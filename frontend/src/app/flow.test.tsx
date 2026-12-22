@@ -62,6 +62,7 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
       ? Response.json({ detail: "session_required" }, { status: 401 })
       : Response.json({ goal_id: id }, { status: 201 });
   });
+  history.replaceState(null, "", "/");
   const { App } = await import("./App");
   render(
     <QueryClientProvider client={new QueryClient()}>
@@ -70,13 +71,16 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
       </BrowserRouter>
     </QueryClientProvider>,
   );
+  fireEvent.click(screen.getByRole("link", { name: "Continue as guest" }));
+  expect(location.pathname).toBe("/start");
+  expect(calls).toEqual([]);
   fireEvent.change(screen.getByRole("textbox"), { target: { value: goal } });
   fireEvent.click(screen.getByRole("button"));
   await screen.findByText("Vectors", {}, { timeout: 3000 });
   expect(location.pathname).toBe("/goals/" + id);
   await screen.findByText("Level 1");
   expect(calls.filter((call) => call === "GET /api/me/progress")).toHaveLength(
-    3,
+    1,
   );
   expect(calls.filter((call) => call !== "GET /api/me/progress")).toEqual([
     "POST /api/goals",

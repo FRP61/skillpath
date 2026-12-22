@@ -29,7 +29,7 @@ export function Feedback({
     <div
       ref={block}
       tabIndex={-1}
-      className="space-y-2 rounded-action bg-lilac p-4"
+      className="space-y-2 rounded-action bg-surface p-4"
       aria-live="polite"
     >
       <div className="flex flex-wrap items-center gap-2">
@@ -49,7 +49,7 @@ export function Feedback({
       <p dir="auto">{q.explanation}</p>
       {sameVideo && seconds != null && (
         <button
-          className="block font-semibold text-brand underline"
+          className="block font-semibold text-accent underline"
           onClick={() => jump(seconds)}
         >
           Jump to {timestamp(seconds)}

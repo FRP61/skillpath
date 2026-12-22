@@ -28,7 +28,7 @@ export function VideoCredit({
       <span>{video.licence}</span>
       {youtubeId.test(video.youtube_id) ? (
         <a
-          className="font-bold text-brand underline"
+          className="font-bold text-accent underline"
           href={
             "https://www.youtube.com/watch?v=" +
             encodeURIComponent(video.youtube_id)

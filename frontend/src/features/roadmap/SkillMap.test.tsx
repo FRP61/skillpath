@@ -79,11 +79,11 @@ it("GoalPage shows the retry message with the wait time when the API returns 503
   page();
   expect((await screen.findByRole("alert")).textContent).toMatch(/37 seconds/);
 });
-it.each([404, 422])("links home for %i", async (status) => {
+it.each([404, 422])("links to the goal question for %i", async (status) => {
   get.mockResolvedValue({ response: new Response(null, { status }) });
   page();
   await screen.findByText(/goal not found/i);
-  expect(screen.getByRole("link").getAttribute("href")).toBe("/");
+  expect(screen.getByRole("link").getAttribute("href")).toBe("/start");
 });
 it("retries network errors and shows empty maps", async () => {
   get.mockRejectedValueOnce(new Error()).mockResolvedValue({
@@ -110,7 +110,7 @@ it.each(["open", "done"])("opens %s skill details as text", async (status) => {
 it("rejects malformed goal ids without fetching", () => {
   page("abc");
   screen.getByText("Goal not found");
-  expect(screen.getByRole("link").getAttribute("href")).toBe("/");
+  expect(screen.getByRole("link").getAttribute("href")).toBe("/start");
   expect(get).not.toHaveBeenCalled();
 });
 it.each(["0", "Wed, 21 Oct 2015 07:28:00 GMT", undefined, "1.5", "-1"])(

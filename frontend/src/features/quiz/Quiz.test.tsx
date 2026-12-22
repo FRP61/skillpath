@@ -201,7 +201,10 @@ it("marks previous timestamps and refreshes the map and lesson on pass", async (
     "/goals/map",
   );
   expect(screen.queryByText("Try again")).toBeNull();
-  expect(client.getQueryState(["roadmap", "map"])?.isInvalidated).toBe(true);
+  // The effect that refreshes the map can run just after the text appears.
+  await waitFor(() =>
+    expect(client.getQueryState(["roadmap", "map"])?.isInvalidated).toBe(true),
+  );
   await waitFor(() =>
     expect(requests.filter((r) => r.url.endsWith("/lesson"))).toHaveLength(2),
   );
@@ -226,14 +229,23 @@ it("discards a delayed answer when switching videos", async () => {
   screen.getByText("Start quiz");
   expect(screen.queryByText("Same value")).toBeNull();
 });
-it("leaves guests alone and refreshes after goal creation", async () => {
+it("leaves guests alone and refreshes after session creation", async () => {
   progress.mockImplementationOnce(() =>
     Response.json({ detail: "session_required" }, { status: 401 }),
   );
-  const client = await open("/");
+  const client = await open("/goals/unknown");
   await waitFor(() => expect(client.getQueryData(["progress"])).toBeNull());
   expect(requests.some((r) => r.url.endsWith("/session"))).toBe(false);
   expect(screen.queryByRole("progressbar")).toBeNull();
+  const { sessionEvents } = await import("@/features/session/useSession");
+  act(() => {
+    sessionEvents.dispatchEvent(new Event("created"));
+  });
+  await screen.findByText("120 XP");
+});
+it("shows progress on the skill map after goal creation", async () => {
+  await open("/start");
+  expect(requests).toEqual([]);
   fireEvent.change(screen.getByRole("textbox"), {
     target: { value: "Study math" },
   });
@@ -244,7 +256,7 @@ it("falls back to UTC once", async () => {
   progress.mockImplementationOnce(() =>
     Response.json({ detail: "invalid_time_zone" }, { status: 400 }),
   );
-  await open("/");
+  await open("/goals/unknown");
   expect(
     (await screen.findByRole("progressbar")).getAttribute("aria-valuenow"),
   ).toBe("20");

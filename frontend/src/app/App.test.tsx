@@ -12,7 +12,7 @@ import { App } from "./App";
 vi.mock("@/features/progress/ProgressHeader", () => ({
   ProgressHeader: () => null,
 }));
-function start(path = "/") {
+function start(path = "/start") {
   vi.useFakeTimers();
   const probe = vi
     .fn<typeof fetch>()
@@ -35,7 +35,7 @@ afterEach(() => {
   vi.useRealTimers();
   vi.unstubAllGlobals();
 });
-it("renders home immediately without flashing on fast recovery", async () => {
+it("renders the goal form immediately without flashing on fast recovery", async () => {
   const probe = start();
   expect(screen.getByRole("textbox")).toBeTruthy();
   probe.mockResolvedValue(new Response());

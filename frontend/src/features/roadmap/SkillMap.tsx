@@ -26,12 +26,14 @@ export default function SkillMap({
   return (
     <section
       aria-label="Skill map"
-      className="h-[55vh] min-h-80 overflow-hidden rounded-panel border border-lilac bg-white shadow-panel"
+      className="h-[55vh] min-h-80 overflow-hidden rounded-panel border border-line"
     >
       <SelectionContext.Provider value={onSelect}>
         <ReactFlow
           {...graph}
           nodeTypes={nodeTypes}
+          forceColorMode="dark"
+          className="[--xy-background-color:var(--color-page)]"
           nodesDraggable={false}
           nodesConnectable={false}
           elementsSelectable={false}
@@ -40,7 +42,9 @@ export default function SkillMap({
           fitView
           fitViewOptions={{ maxZoom: 1 }}
           minZoom={0.25}
-          defaultEdgeOptions={{ style: { stroke: "#64748b", strokeWidth: 2 } }}
+          defaultEdgeOptions={{
+            style: { stroke: "var(--color-field)", strokeWidth: 2 },
+          }}
         >
           <Background />
           <Controls showInteractive={false} />

@@ -30,3 +30,7 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Builder | Task 14 review fixes: IME handling, citation parsing and labels, tutor errors, stale video cleanup and regression tests. |
 | 2026-12-21 | Codex with GPT-6.3 Astra (T3 Code), Claude Opus 5.5 (review) | Week 2 Task 15: built quiz and progress UI, shared video jumps, fixed session and retry races, added regression tests. |
 | 2026-12-22 | Claude Sonnet 5.6 | Swapped the model roles in `AGENTS.md`: Claude Opus 5.6 builds, GPT-6.3 Astra reviews and fixes. |
+| 2026-12-22 | AI image generator (used by Artur), Claude Sonnet 5.6 | Artur generated the falcon mockups and art with an AI image generator; Claude trimmed the falcon originals Artur supplied and wrote the redesign spec. |
+| 2026-12-22 | Claude Opus 5.6 (T3 Code), Builder | Dark redesign slice 1: dark theme tokens, Onest font, buttons, fields and radios, entry screen, goal screen, top bar and their tests. |
+| 2026-12-22 | GPT-6.3 Astra (Codex), Reviewer and fixer | Reviewed dark redesign slice 1, fixed mobile stats wrapping and alert colors, and verified tests and browser layouts. |
+| 2026-12-22 | Claude Sonnet 5.6 | Restored silent session recovery on deep links, which the review had changed. |

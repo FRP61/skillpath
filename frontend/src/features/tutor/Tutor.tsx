@@ -81,14 +81,14 @@ export function Tutor({
   }
 
   return (
-    <section className="space-y-4 border-t border-lilac pt-6">
+    <section className="space-y-4 border-t border-line pt-6">
       <h2 className="text-xl font-bold">Ask the tutor</h2>
       <div aria-live="polite" className="space-y-6">
         {history.map(({ question, response }, i) => (
           <article key={i} className="space-y-3">
             <p
               dir="auto"
-              className="w-fit rounded-action bg-lilac px-4 py-3 whitespace-pre-wrap"
+              className="w-fit rounded-action bg-surface px-4 py-3 whitespace-pre-wrap"
             >
               {question}
             </p>
@@ -113,7 +113,7 @@ export function Tutor({
         <textarea
           id="question"
           aria-describedby="question-help"
-          className="block w-full rounded-action border border-ink/40 p-4 focus:outline-brand"
+          className="block w-full rounded-action border border-field bg-surface p-4"
           rows={3}
           value={draft}
           readOnly={busy}

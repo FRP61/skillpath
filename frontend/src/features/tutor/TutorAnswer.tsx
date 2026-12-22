@@ -28,7 +28,7 @@ export function TutorAnswer({
               ) : (
                 <button
                   key={i}
-                  className="px-1 font-semibold text-brand underline"
+                  className="px-1 font-semibold text-accent underline"
                   aria-label={
                     "[" +
                     part.number +
@@ -44,17 +44,17 @@ export function TutorAnswer({
           : answer}
       </p>
       {from_source && (
-        <ul className="divide-y divide-lilac">
+        <ul className="divide-y divide-line">
           {citations.map((c) => (
             <li key={c.number}>
               <button
-                className="flex w-full items-baseline gap-3 py-3 text-left text-sm hover:bg-lilac"
+                className="flex w-full items-baseline gap-3 py-3 text-left text-sm hover:bg-surface"
                 aria-label={
                   "Jump to " + timestamp(c.start_seconds) + ": " + c.quote
                 }
                 onClick={() => jump(c.start_seconds)}
               >
-                <span className="shrink-0 font-semibold text-brand tabular-nums">
+                <span className="shrink-0 font-semibold text-accent tabular-nums">
                   [{c.number}] {timestamp(c.start_seconds)}
                 </span>
                 <span dir="auto" className="line-clamp-2">

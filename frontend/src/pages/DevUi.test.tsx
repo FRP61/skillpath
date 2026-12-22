@@ -9,7 +9,7 @@ afterEach(cleanup);
 
 it("labels each component group", () => {
   render(<DevUi />);
-  for (const name of ["Buttons", "Cards", "Progress", "Badges"]) {
+  for (const name of ["Buttons", "Fields", "Cards", "Progress", "Badges"]) {
     expect(screen.getByRole("heading", { name, level: 2 })).toBeDefined();
   }
 });
