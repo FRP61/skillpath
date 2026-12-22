@@ -74,8 +74,18 @@ def closest_candidates(
     named = set(words(name)) - GENERIC_WORDS
     described = set(words(description)) - GENERIC_WORDS - named
 
+    # Some playlists repeat the course name in every title; such a word must not count twice.
+    titles: dict[str, list[set[str]]] = {}
+    for candidate in candidates:
+        titles.setdefault(candidate.source.name, []).append(set(words(candidate.video.title)))
+    repeated = {
+        source: set.intersection(set(words(source)), *found)
+        for source, found in titles.items()
+        if len(found) > 1
+    }
+
     def score(candidate: Candidate) -> int:
-        title = set(words(candidate.video.title))
+        title = set(words(candidate.video.title)) - repeated.get(candidate.source.name, set())
         course = set(words(candidate.source.name))
         return 4 * len(named & title) + 2 * len(named & course) + len(described & title)
 
