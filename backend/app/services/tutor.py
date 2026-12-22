@@ -24,6 +24,11 @@ EXCERPTS = 5
 MARKER = re.compile(r"\s*(?<![A-Za-z0-9_\]])\[([0-9]+)\]")
 
 
+def _mostly_latin(text: str) -> bool:
+    letters = [c for c in text if c.isalpha()]
+    return not letters or sum(c.isascii() for c in letters) * 2 >= len(letters)
+
+
 class RateLimitedError(Exception):
     def __init__(self, retry_after_seconds: int) -> None:
         super().__init__(f"rate limited, retry after {retry_after_seconds}s")
@@ -58,6 +63,10 @@ async def ask_tutor(
         for s in await VideosRepo(db).get_transcript(video.video.id)
     ]
     excerpts = retrieve(segments, question, EXCERPTS)
+    if not excerpts and not _mostly_latin(question):
+        # The subtitles are English, so a question in another script matches no word. Look for
+        # the skill's own words instead; if even those match nothing, the answer says so.
+        excerpts = retrieve(segments, f"{skill.name} {skill.description}", EXCERPTS)
 
     result = await gateway.generate(
         task="tutor",

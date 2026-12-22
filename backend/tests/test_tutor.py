@@ -69,6 +69,61 @@ async def test_unrelated_question_has_no_excerpts_so_nothing_is_from_the_source(
     assert "No excerpts" in user
 
 
+async def test_a_question_in_another_script_gets_excerpts_that_match_the_skill(
+    api, engine, videos, lesson, gateway
+):
+    # The subtitles are English, so no word of a Ukrainian question matches them. The skill is
+    # "Python", so excerpts that mention Python are used instead.
+    await set_transcript(
+        engine,
+        videos["T1"],
+        [(0, 20, "Today we write Python code."), (20, 40, "A function is a named block.")],
+    )
+    fake = gateway(answer("Функція це іменований блок [1].", 1))
+
+    body = (
+        await api.post(
+            f"/skills/{lesson}/tutor", json={"question": "Що таке функція?", "language": "uk"}
+        )
+    ).json()
+
+    user = next(m["content"] for m in fake.calls[-1]["messages"] if m["role"] == "user")
+    assert "[1] Today we write Python code." in user
+    assert body["from_source"] is True and body["citations"][0]["start_seconds"] == 0
+
+
+async def test_an_off_topic_question_in_another_script_gets_no_excerpts(api, lesson, gateway):
+    # Neither the question nor the skill's words appear in the subtitles: nothing is cited.
+    fake = gateway(answer("Закваска потребує борошна [1].", 1))
+
+    body = (
+        await api.post(
+            f"/skills/{lesson}/tutor", json={"question": "Як спекти хліб?", "language": "uk"}
+        )
+    ).json()
+
+    user = next(m["content"] for m in fake.calls[-1]["messages"] if m["role"] == "user")
+    assert "No excerpts" in user
+    assert body["from_source"] is False and body["citations"] == []
+
+
+@pytest.mark.parametrize(
+    "question, latin",
+    [
+        ("", True),
+        ("12345 ???", True),
+        ("What is a kernel?", True),
+        ("Що таке згортка?", False),
+        ("Що таке CNN?", False),
+        ("¿Qué es un kernel?", True),
+    ],
+)
+def test_the_script_check_only_sends_non_latin_questions_to_the_fallback(question, latin):
+    from app.services.tutor import _mostly_latin
+
+    assert _mostly_latin(question) is latin
+
+
 async def test_no_transcript_means_no_timestamps_and_not_from_source(
     api, videos, gateway, created_users
 ):
