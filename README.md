@@ -4,9 +4,12 @@
 
 **Live:** [skillpath-lyart-beta.vercel.app](https://skillpath-lyart-beta.vercel.app/) (the free server sleeps, so the first request can take about a minute)
 
-SkillPath is a game-like learning app for students who want to get good at something their courses do not teach.
-You type a goal such as *Computer Vision Engineer*, get a map of the skills you need, watch open university lectures,
-ask questions about them, and pass a short quiz to unlock the next skill.
+SkillPath is a game-like learning app for students who want to get good at something their own program does not teach,
+or to get ready for a job they want. You type a goal such as *Computer Vision Engineer*, get a map of the skills you
+need, watch open university lectures, ask questions about them, and pass a short quiz to unlock the next skill.
+
+**Starting from a job or internship:** paste the text of the posting with your goal, and the map follows the skills it
+asks for, with the same lectures and quizzes. This works in the API today; the field on the site is not built yet.
 
 > Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division
 > (team of 2). Work in progress: nobody outside the team has tried it yet.
@@ -28,7 +31,7 @@ ask questions about them, and pass a short quiz to unlock the next skill.
 There are thousands of free videos and courses, but no clear order, no practice tied to what you just watched, and
 usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 
-1. **Set a goal.** Choose a starting level. No account is needed.
+1. **Set a goal.** Choose a starting level, and optionally paste a job posting (API only for now). No account is needed.
 2. **See the map.** AI builds the skills in order, with what depends on what. Locked skills open as you pass quizzes.
 3. **Learn a skill.** A lecture from a whitelist of open courses plays on the page. The AI only picks from that list; it never invents links.
 4. **Ask.** The tutor answers about the lecture. Where the lecture has subtitles it cites them: click a timestamp and the player jumps there.
