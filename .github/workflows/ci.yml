@@ -48,7 +48,6 @@ jobs:
         working-directory: frontend
     steps:
       - uses: actions/checkout@v4
-      # The frontend does not exist yet: every step is skipped until frontend/package.json appears
       - if: hashFiles('frontend/package.json') != ''
         uses: actions/setup-node@v4
         with:
@@ -65,3 +64,13 @@ jobs:
         run: npm run format:check
       - if: hashFiles('frontend/package.json') != ''
         run: npm test
+      # The typed client must match contract/openapi.json
+      - run: npm run gen:api && git diff --exit-code src/api/schema.d.ts
+      - run: npm run build
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The image Render builds; nothing is pushed
+      - run: docker build -f backend/Dockerfile .
