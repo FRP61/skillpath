@@ -90,10 +90,11 @@ class AIGateway:
         messages: list[dict],
         response_model: type[T],
         cache_parts: dict,
+        cache: bool = True,
     ) -> T:
         # The cache is read first, so a cached answer is served even when providers are down.
         key = build_cache_key(task, prompt_version, cache_parts)
-        cached = await self.cache.get(key)
+        cached = await self.cache.get(key) if cache else None
         if cached is not None:
             try:
                 return response_model.model_validate_json(cached)
@@ -120,7 +121,8 @@ class AIGateway:
             except ValidationError as second_error:
                 raise AIInvalidOutputError(_describe(second_error)) from None
 
-        await self.cache.set(key, task, prompt_version, result.model_dump_json())
+        if cache:  # cache=False keeps what a student wrote out of the shared cache
+            await self.cache.set(key, task, prompt_version, result.model_dump_json())
         return result
 
 

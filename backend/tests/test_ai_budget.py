@@ -183,6 +183,31 @@ def test_the_connection_pool_leaves_room_for_requests_that_wait_for_an_ai_call()
     assert pool.size() + pool._max_overflow >= 30
 
 
+async def test_an_answer_with_cache_off_is_neither_read_nor_stored(session):
+    completion = Counting('{"answer": "1"}', '{"answer": "2"}')
+    gw = gateway(session, completion, limit=100)
+
+    first = await gw.generate(
+        task="demo",
+        prompt_version="v1",
+        messages=[{"role": "user", "content": "x"}],
+        response_model=Out,
+        cache_parts={"key": "x"},
+        cache=False,
+    )
+    second = await gw.generate(
+        task="demo",
+        prompt_version="v1",
+        messages=[{"role": "user", "content": "x"}],
+        response_model=Out,
+        cache_parts={"key": "x"},
+        cache=False,
+    )
+
+    assert (first.answer, second.answer) == ("1", "2")  # asked twice: nothing was cached
+    assert (await session.execute(text("select count(*) from ai_cache"))).scalar_one() == 0
+
+
 async def test_one_task_can_have_its_own_hourly_cap_that_leaves_room_for_the_others(session):
     completion = Counting(*[f'{{"answer": "{i}"}}' for i in range(5)])
     gw = AIGateway(completion, AICache(session), AiBudget(100, 1000, {"roadmap": 2}))

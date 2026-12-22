@@ -17,3 +17,8 @@ class UsersRepo:
 
     async def get(self, user_id: UUID) -> User | None:
         return await self.session.get(User, user_id)
+
+    async def delete(self, user: User) -> None:
+        """Everything the student made goes with the row: the foreign keys cascade."""
+        await self.session.delete(user)
+        await self.session.flush()

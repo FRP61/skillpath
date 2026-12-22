@@ -1,13 +1,13 @@
 from typing import Annotated
 
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, Query, Response
 
 from app.db import DbSession
-from app.deps import CurrentUser
+from app.deps import SESSION_COOKIE, CurrentUser
 from app.routers.goals import NO_SESSION
 from app.schemas.goals import ErrorResponse
 from app.schemas.progress import ProgressResponse, TodayResponse
-from app.services import progress
+from app.services import account, progress
 
 router = APIRouter()
 
@@ -38,3 +38,12 @@ async def get_today(
 ) -> TodayResponse:
     """What to do now: progress, flashcards waiting and the next open skill, in one request."""
     return await progress.get_today(user, tz, db)
+
+
+@router.delete("/me", status_code=204, responses={**NO_SESSION})
+async def delete_account(user: CurrentUser, db: DbSession) -> Response:
+    """Erase the student and all their data (goals, progress, answers, cards, practice)."""
+    await account.delete_account(user, db)
+    response = Response(status_code=204)
+    response.delete_cookie(SESSION_COOKIE)
+    return response

@@ -93,6 +93,7 @@ async def submit(
         messages=review_messages(task["task"], task["criteria"], kind, content),
         response_model=_review_model(len(task["criteria"])),
         cache_parts={"homework": str(homework.id), "kind": kind, "submission": content},
+        cache=False,  # the review quotes the student's answer: keep it out of the shared cache
     )
     if len(output.criteria) != len(task["criteria"]):
         raise AIInvalidOutputError("the review has a different number of verdicts than criteria")

@@ -1397,6 +1397,56 @@
         "summary": "Submit Homework"
       }
     },
+    "/me": {
+      "delete": {
+        "description": "Erase the student and all their data (goals, progress, answers, cards, practice).",
+        "operationId": "delete_account_me_delete",
+        "parameters": [
+          {
+            "in": "cookie",
+            "name": "sid",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sid"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "session_required"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Delete Account"
+      }
+    },
     "/me/progress": {
       "get": {
         "description": "XP, level and streak. `tz` is the student's IANA time zone, e.g. Europe/Kyiv.",
