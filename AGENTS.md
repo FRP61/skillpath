@@ -42,10 +42,10 @@ Repo: `https://github.com/FRP61/skillpath` (public). Team: Artur = `skinnymaskbo
 
 | Role | Model | Does | Does not |
 |---|---|---|---|
-| **Builder** | Claude Opus 5.6 (T3 Code, model `claude-opus-5-6`) | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
+| **Builder** | Claude Opus 5.6 (T3 Code, model `claude-opus-5-6`) or Claude Sonnet 5.6 (T3 Code or Claude Code); both write code the same way | Writes code and tests, all complex software work (AI gateway, services, algorithms, data model, frontend logic) | Does not review its own work as final; does not merge |
 | **Reviewer and fixer** | GPT-6.3 Astra (Codex) | Reviews the Builder's diff, runs the checks, **makes the fixes itself**, keeps the code simple enough for a student to explain | Does not start new features or rewrite working code for taste |
 
-If you are Claude Opus 5.6, you are the Builder. If you are GPT-6.3 Astra, you are the Reviewer and fixer.
+If you are Claude Opus 5.6 or Claude Sonnet 5.6, you are a Builder. If you are GPT-6.3 Astra, you are the Reviewer and fixer.
 The user may override this per thread by saying so.
 
 **Flow for every task from the plans:**
@@ -57,7 +57,7 @@ The user may override this per thread by saying so.
    correctness bugs, missing tests for new functions and bug fixes, secrets, layer violations (routers with logic, direct provider calls),
    prompt-injection exposure, contract drift, unclear code. Fix real problems directly in separate commits `fix: review <topic>`.
    Report: what was wrong, what was fixed, what is left for the user to decide.
-3. **Only one model edits a branch at a time.** Do not run Builder and Reviewer on the same files simultaneously.
+3. **Only one model edits a branch at a time** (that includes the two Builders: one finishes before the other starts). Do not run Builder and Reviewer on the same files simultaneously.
    If unsure about a finding that changes behavior or architecture, ask the user instead of fixing.
 4. Each of them appends one line to `AI_USAGE.md` (date, model, role, what it did).
 

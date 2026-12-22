@@ -92,6 +92,6 @@ starting in week 2 (anonymous events, consent, no names) to show one quote and o
 
 ## 8. How the team works with agents
 
-- T3 Code, project "SkillPath (Cosmo Hacks)". Claude Opus 5.6 builds, GPT-6.3 Astra reviews and fixes (swapped by Artur on 2026-12-22; before that it was the other way round). Details: `AGENTS.md`.
+- T3 Code, project "SkillPath (Cosmo Hacks)". Claude Opus 5.6 and Claude Sonnet 5.6 build, GPT-6.3 Astra reviews and fixes (swapped by Artur on 2026-12-22; before that it was the other way round). Details: `AGENTS.md`.
 - One task = one Builder thread, then one Reviewer thread on the same branch.
 - Commit in small steps through the whole month from both accounts: organizers review the commit history for prize eligibility.
