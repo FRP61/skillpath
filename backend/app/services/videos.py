@@ -5,10 +5,12 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.ai.gateway import AIGateway, AIUnavailableError
 from app.ai.outputs import VideoChoice
 from app.ai.prompts.videos_v1 import PROMPT_VERSION, build_messages
+from app.models.skill import UserSkill
 from app.models.user import User
 from app.repositories.goals import GoalsRepo
 from app.repositories.sources import Candidate, SkillVideosRepo, VideosRepo
 from app.schemas.videos import ChosenVideo, SuggestionsResponse, VideoDTO
+from app.services.errors import SkillLockedError
 
 MAX_CANDIDATES = 40
 MAX_SUGGESTIONS = 3
@@ -35,6 +37,13 @@ def _picks(choice: VideoChoice, candidates: list[Candidate]) -> list[tuple[Candi
     return picked[:MAX_SUGGESTIONS]
 
 
+async def _require_unlocked(db: AsyncSession, user: User, skill_id: UUID) -> None:
+    """Prerequisites first: a locked skill has no video suggestion and no video choice."""
+    progress = await db.get(UserSkill, (user.id, skill_id))
+    if progress is None or progress.status == "locked":
+        raise SkillLockedError
+
+
 def video_dto(candidate: Candidate, reason: str) -> VideoDTO:
     video, source = candidate.video, candidate.source
     return VideoDTO(
@@ -57,6 +66,7 @@ async def suggest_videos(
     skill = await GoalsRepo(db).get_skill(skill_id, user.id)
     if skill is None:
         return None
+    await _require_unlocked(db, user, skill.id)
     candidates = await VideosRepo(db).list_candidates(MAX_CANDIDATES)
     if not candidates:
         raise NoVideosAvailableError
@@ -111,6 +121,7 @@ async def choose_video(
     skill = await GoalsRepo(db).get_skill(skill_id, user.id)
     if skill is None:
         return None
+    await _require_unlocked(db, user, skill.id)
     if await VideosRepo(db).get_embeddable(video_id) is None:
         raise VideoNotAvailableError
     await SkillVideosRepo(db).choose(skill.id, video_id, "user")

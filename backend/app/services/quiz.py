@@ -17,6 +17,7 @@ from app.repositories.sources import SegmentIn, SkillVideosRepo, VideosRepo
 from app.repositories.xp import XpRepo
 from app.schemas.progress import AnswerResponse
 from app.schemas.quiz import QuestionView, QuizResponse
+from app.services.errors import SkillLockedError
 from app.services.lesson import NoVideoChosenError
 from app.tutor.retrieval import retrieve
 
@@ -84,11 +85,11 @@ async def get_or_create_quiz(
         if not (video and existing.video_id != video.video.id and not answers):
             return quiz_view(existing, answers)
         await quizzes.delete(existing)
-    if video is None:
-        raise NoVideoChosenError
     progress = await db.get(UserSkill, (user.id, skill.id))
     if progress is None or progress.status == "locked":  # prerequisites first
         raise SkillLockedError
+    if video is None:
+        raise NoVideoChosenError
 
     segments = [
         SegmentIn(s.start_seconds, s.end_seconds, s.text)
@@ -134,10 +135,6 @@ async def get_or_create_quiz(
 
 
 class InvalidAnswerError(Exception):
-    pass
-
-
-class SkillLockedError(Exception):
     pass
 
 

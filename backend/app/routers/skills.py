@@ -24,7 +24,7 @@ NOT_FOUND = {404: {"model": ErrorResponse, "description": "skill_not_found"}}
     responses={
         **NO_SESSION,
         **NOT_FOUND,
-        409: {"model": ErrorResponse, "description": "no_videos_available"},
+        409: {"model": ErrorResponse, "description": "no_videos_available or skill_locked"},
         **AI_ERRORS,
     },
 )
@@ -45,7 +45,7 @@ async def suggest_videos(
     responses={
         **NO_SESSION,
         **NOT_FOUND,
-        409: {"model": ErrorResponse, "description": "video_not_available"},
+        409: {"model": ErrorResponse, "description": "video_not_available or skill_locked"},
     },
 )
 async def choose_video(

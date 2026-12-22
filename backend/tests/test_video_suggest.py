@@ -236,3 +236,47 @@ async def test_suggestion_falls_back_to_the_first_candidates_when_the_ai_is_unav
     assert [v["title"] for v in body["videos"]] == ["T1", "T2", "T3"]
     assert all(v["reason"] == "" for v in body["videos"])
     assert body["chosen_video_id"] == videos["T1"]
+
+
+async def locked_skill_id(engine) -> str:
+    """NumPy needs Python, so it starts locked in the test roadmap."""
+    async with engine.connect() as connection:
+        return (
+            await connection.execute(text("select id::text from skills where name = 'NumPy'"))
+        ).scalar_one()
+
+
+async def test_a_locked_skill_has_no_video_suggestion_and_no_video_choice(
+    api, engine, videos, gateway, created_users
+):
+    fake = gateway()
+    await skill_id_of(api, created_users)
+    numpy = await locked_skill_id(engine)
+
+    suggest = await api.post(f"/skills/{numpy}/videos/suggest")
+    choose = await api.put(f"/skills/{numpy}/video", json={"video_id": videos["T1"]})
+
+    assert (suggest.status_code, suggest.json()) == (409, {"detail": "skill_locked"})
+    assert (choose.status_code, choose.json()) == (409, {"detail": "skill_locked"})
+    assert [c for c in fake.calls if c.get("task") == "video_rank"] == []  # no AI call was made
+
+
+async def test_a_locked_skill_of_another_user_is_404_not_409(
+    api, app, engine, videos, gateway, created_users
+):
+    gateway()
+    await skill_id_of(api, created_users)
+    numpy = await locked_skill_id(engine)
+
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as other:
+        await start_session(other, created_users)
+        assert (await other.post(f"/skills/{numpy}/videos/suggest")).status_code == 404
+        assert (
+            await other.put(f"/skills/{numpy}/video", json={"video_id": videos["T1"]})
+        ).status_code == 404
+
+
+async def test_an_open_skill_is_not_affected_by_the_lock_check(api, videos, gateway, created_users):
+    gateway(choice(1))
+    skill_id = await skill_id_of(api, created_users)  # Python is open
+    assert (await api.post(f"/skills/{skill_id}/videos/suggest")).status_code == 200

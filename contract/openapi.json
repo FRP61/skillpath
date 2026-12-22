@@ -1662,7 +1662,7 @@
                 }
               }
             },
-            "description": "video_not_available"
+            "description": "video_not_available or skill_locked"
           },
           "422": {
             "content": {
@@ -1748,7 +1748,7 @@
                 }
               }
             },
-            "description": "no_videos_available"
+            "description": "no_videos_available or skill_locked"
           },
           "422": {
             "content": {

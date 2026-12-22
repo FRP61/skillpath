@@ -192,13 +192,13 @@ async def test_a_locked_skill_has_no_quiz_until_its_requirements_are_done(
 ):
     gateway(default_quiz(), default_quiz())
     numpy = (await skill_ids(engine))["NumPy"]
-    await api.put(f"/skills/{numpy}/video", json={"video_id": videos["T1"]})
 
     locked = await api.post(f"/skills/{numpy}/quiz")
     assert (locked.status_code, locked.json()) == (409, {"detail": "skill_locked"})
 
     await pass_quiz(api, None, lesson, videos["T1"])  # Python done: NumPy opens
 
+    await api.put(f"/skills/{numpy}/video", json={"video_id": videos["T1"]})
     assert (await api.post(f"/skills/{numpy}/quiz")).status_code == 200
 
 

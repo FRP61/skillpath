@@ -2,9 +2,10 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
 from app.ai.gateway import AIInvalidOutputError, AIUnavailableError
+from app.services.errors import SkillLockedError
 from app.services.lesson import NoVideoChosenError
 from app.services.progress import InvalidTimeZoneError
-from app.services.quiz import InvalidAnswerError, RetryNotAllowedError, SkillLockedError
+from app.services.quiz import InvalidAnswerError, RetryNotAllowedError
 from app.services.tutor import RateLimitedError
 from app.services.videos import NoVideosAvailableError, VideoNotAvailableError
 
