@@ -1,3 +1,4 @@
+import httpx
 import litellm
 import pytest
 from litellm.types.router import RouterRateLimitError
@@ -11,7 +12,7 @@ from app.ai.gateway import (
     build_router,
     litellm_completion,
 )
-from app.config import Settings
+from app.config import Settings, get_settings
 
 
 class Out(BaseModel):
@@ -177,13 +178,21 @@ async def test_every_provider_in_cooldown_is_unavailable_not_a_server_error():
     [
         litellm.AuthenticationError("bad key", "gemini", "m"),
         litellm.NotFoundError("no such model", "gemini", "m"),
+        litellm.BadRequestError("model removed", "groq", "m"),
+        litellm.PermissionDeniedError(
+            "blocked",
+            "gemini",
+            "m",
+            response=httpx.Response(403, request=httpx.Request("POST", "https://example.org")),
+        ),
     ],
 )
 async def test_provider_configuration_errors_are_unavailable_and_hide_the_message(error, caplog):
     with pytest.raises(AIUnavailableError) as raised:
         await litellm_completion(StubRouter(error=error), "m0")(MESSAGES)
     assert raised.value.__cause__ is None  # the original message may contain an API key
-    assert "bad key" not in caplog.text and "no such model" not in caplog.text
+    for secret in ("bad key", "no such model", "model removed", "blocked"):
+        assert secret not in caplog.text
 
 
 async def test_unavailable_on_the_retry_after_invalid_output_propagates(session):
@@ -281,3 +290,54 @@ def test_ai_is_configured_only_with_a_known_provider_and_its_key():
     assert not ai_is_configured(settings(ai_models="gemini/a"))  # no key
     assert not ai_is_configured(settings())  # no models
     assert not ai_is_configured(settings(ai_models="unknown/x", gemini_api_key="k"))
+
+
+def test_one_slow_model_cannot_hold_a_request_for_long():
+    from app.ai.gateway import build_router
+    from app.config import Settings
+
+    router, _ = build_router(
+        Settings(
+            database_url="postgresql+asyncpg://u:p@h/d",
+            cors_origins="http://x.test",
+            session_secret="x" * 20,
+            ai_models="gemini/a,groq/b",
+            gemini_api_key="k",
+            groq_api_key="k",
+        )
+    )
+    assert router.timeout <= 10
+
+
+def test_every_task_that_a_visitor_can_start_has_its_own_hourly_cap():
+    from app.ai.gateway import task_caps
+
+    assert task_caps(40, 150) == {
+        "roadmap": 40,
+        "video_rank": 40,
+        "quiz": 40,
+        "cards": 40,
+        "homework": 40,
+        "homework_review": 40,
+        "tutor": 80,  # the tutor is the main use, so it gets double
+    }
+
+
+def test_a_task_cap_never_exceeds_the_shared_hourly_cap():
+    from app.ai.gateway import task_caps
+
+    assert max(task_caps(100, 60).values()) == 60
+
+
+def test_the_gateway_hands_the_task_caps_to_the_budget(monkeypatch):
+    import app.ai.gateway as gateway_module
+    from app.ai.gateway import get_gateway, task_caps
+
+    settings = get_settings()
+    monkeypatch.setattr(gateway_module, "ai_is_configured", lambda _: True)
+
+    gateway = get_gateway(None)
+
+    assert gateway.budget.task_limits == task_caps(
+        settings.ai_task_hourly_budget, settings.ai_hourly_budget
+    )

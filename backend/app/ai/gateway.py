@@ -34,6 +34,8 @@ UNAVAILABLE_ERRORS = (
     litellm.InternalServerError,
     litellm.AuthenticationError,
     litellm.NotFoundError,  # wrong model name in AI_MODELS
+    litellm.BadRequestError,  # a provider removed the model, or the prompt is too long
+    litellm.PermissionDeniedError,
     RouterRateLimitError,  # every deployment is cooling down
 )
 
@@ -145,7 +147,10 @@ def litellm_completion(router: Router, model: str) -> Completion:
         except UNAVAILABLE_ERRORS as error:
             # Log only the error class: provider messages can contain URLs with API keys,
             # so the original error is not chained either.
-            logger.warning(
+            # A 400 is usually our own bug (prompt too long, bad parameter): make it easy to find.
+            level = logging.ERROR if isinstance(error, litellm.BadRequestError) else logging.WARNING
+            logger.log(
+                level,
                 "AI provider unavailable: %s request_id=%s",
                 type(error).__name__,
                 current_request_id(),
@@ -190,7 +195,7 @@ def build_router(settings: Settings) -> tuple[Router, str]:
         num_retries=0,  # no retry on the same model; the fallback chain does the retrying
         allowed_fails=2,
         cooldown_time=60,
-        timeout=20,
+        timeout=10,  # a slow model delays a request by at most this long before the next one
     )
     return router, names[0]
 
@@ -212,6 +217,17 @@ async def _configured_completion(messages: list[dict]) -> str:
     return await litellm_completion(router, first_model)(messages)
 
 
+def task_caps(per_task: int, hourly: int) -> dict[str, int]:
+    """Hourly cap for each task a visitor can start. New goals, skills and free-text answers miss
+    the cache, so one task alone must not spend the shared hour. The tutor gets double room.
+    shortcut: a script that uses several tasks can still spend the shared cap; sessions are free."""
+    caps = dict.fromkeys(
+        ("roadmap", "video_rank", "quiz", "cards", "homework", "homework_review"), per_task
+    )
+    caps["tutor"] = per_task * 2
+    return {task: min(cap, hourly) for task, cap in caps.items()}  # never above the shared cap
+
+
 def get_gateway(db: DbSession) -> AIGateway:
     settings = get_settings()
     # Without AI there is no provider call to count: only the cache is served.
@@ -220,7 +236,6 @@ def get_gateway(db: DbSession) -> AIGateway:
         budget = AiBudget(
             settings.ai_hourly_budget,
             settings.ai_daily_budget,
-            # Each new goal brings new skills, so these three always miss the cache.
-            dict.fromkeys(("roadmap", "video_rank", "quiz"), settings.ai_task_hourly_budget),
+            task_caps(settings.ai_task_hourly_budget, settings.ai_hourly_budget),
         )
     return AIGateway(_configured_completion, AICache(db), budget)
