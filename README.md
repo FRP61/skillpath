@@ -1,125 +1,176 @@
-# SkillPath (working title)
+# SkillPath
 
-A game-like learning app for students: pick a goal, get a skill map, and learn it one skill at a time.
+**Name a goal, get a skill map, and learn it one skill at a time, with an AI tutor that points to the minute of the lecture it is quoting.**
 
-Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division.
+**Live:** [skillpath-lyart-beta.vercel.app](https://skillpath-lyart-beta.vercel.app/) (the free server sleeps, so the first request can take about a minute)
 
-> **Status (Dec 22, 2026)** — Students can go from a learning goal to a video lesson, a tutor and a quiz, then return to the updated skill map.
-> Flashcards and AI-reviewed practice tasks are built on the backend; their screens are not built yet. See [Progress and what is left](#progress-and-what-is-left).
-> Planning documents were prepared before the event. All code is written during the official build window,
-> Dec 19, 2026 to Jan 18, 2027 (see the git history).
+SkillPath is a game-like learning app for students who want to get good at something their courses do not teach.
+You type a goal such as *Computer Vision Engineer*, get a map of the skills you need, watch open university lectures,
+ask questions about them, and pass a short quiz to unlock the next skill.
 
-## The problem
+> Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division
+> (team of 2). Work in progress: nobody outside the team has tried it yet.
 
-Students often want to get good at something their curriculum does not teach, such as computer vision.
-There are thousands of videos and courses, but no clear order, no practice tied to what they just watched,
-and usually no mentor to ask.
+## Contents
 
-## The idea
+- [Project Overview](#project-overview)
+- [Main Features](#main-features)
+- [Screenshots](#screenshots)
+- [Architecture & Tech Stack](#architecture--tech-stack)
+- [Getting Started](#getting-started)
+- [Development Team & Contributions](#development-team--contributions)
+- [Hackathon](#hackathon)
+- [Progress and Plan](#progress-and-plan)
+- [Further Documentation](#further-documentation)
 
-1. **Set a goal**, for example "become a Computer Vision engineer".
-2. **Get a skill map**: the skills you need, in the order to learn them.
-3. **Learn a skill** from a video picked from a whitelist of trusted sources, with an AI tutor next to it.
-4. **Check yourself** with a short quiz, earn XP and keep a streak.
-5. **Practice right away** on a task for that skill and get an AI review of your answer.
-6. **Remember it** with flashcards and spaced repetition.
+## Project Overview
 
-## Stack
+There are thousands of free videos and courses, but no clear order, no practice tied to what you just watched, and
+usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 
-- **Frontend:** React, Vite, TypeScript, Tailwind CSS, shadcn/ui, React Flow
-- **Backend:** Python, FastAPI, Pydantic v2, SQLAlchemy 2, PostgreSQL
-- **AI:** several providers behind one gateway (LiteLLM) with fallbacks and caching
-- **Video:** YouTube Data API and the official embedded player, nothing is downloaded
+1. **Set a goal.** Choose a starting level. No account is needed.
+2. **See the map.** AI builds the skills in order, with what depends on what. Locked skills open as you pass quizzes.
+3. **Learn a skill.** A lecture from a whitelist of open courses plays on the page. The AI only picks from that list; it never invents links.
+4. **Ask.** The tutor answers about the lecture. Where the lecture has subtitles it cites them: click a timestamp and the player jumps there.
+5. **Check yourself.** A quiz gives XP, a streak, and unlocks the next skills.
 
-## Team
+## Main Features
 
-| Member | Role |
+This list contains only what is implemented.
+
+### Skill map and lessons
+- A skill map generated from your goal, with prerequisites, progress and locked skills.
+- Lectures from 5 open courses (CS50 and MIT OpenCourseWare, 140 videos, 17 with official subtitles), with the author and licence shown.
+- You can pick another video for a skill. The YouTube player is the official one; no video is downloaded.
+
+### AI tutor, quiz and progress
+- **Tutor answers with timestamps** for lectures that have subtitles (17 of the 140 videos so far). The model only names which excerpt it used; the server turns that number into the real time, so a timestamp cannot be invented.
+- **Quiz** with 3-5 questions, explanations and a link to the moment in the lecture; a failed quiz can be retried.
+- **XP, level and a day streak.** Each question pays XP once.
+- The tutor answers in your browser's language (12 supported, otherwise English).
+
+### Built on the backend, screens not built yet
+- Flashcards with spaced repetition (1, 3, 7, 14, 30 days).
+- A practice task for a skill with an AI review against each acceptance criterion.
+- A one-request "today" summary (streak, cards due, next skill).
+
+### Running it safely
+- One AI gateway with fallback between Gemini and Groq models, validated output, a shared cache, hourly, daily and per-task budgets, and a cap on requests in flight.
+- **Demo mode:** the demo path is warmed into the cache, so it works even when the AI providers are down.
+- Anonymous signed-cookie sessions, a **Delete my data** button, [privacy notice](frontend/public/privacy.html) and [terms](frontend/public/terms.html).
+- The app can be added to a phone home screen or the Mac Dock.
+
+## Screenshots
+
+Taken from a local run with real models and the course data. The screens are the current ones; they will be updated as the app changes.
+
+| | |
 |---|---|
-| [@skinnymaskboieshkere](https://github.com/skinnymaskboieshkere) | Frontend, design, game experience |
-| [@SatohyNo](https://github.com/SatohyNo) | Backend, AI, content |
+| ![Home](docs/screenshots/01-home.jpg) <br> **1. Start** as a guest, no account | ![Goal](docs/screenshots/02-goal.jpg) <br> **2. Goal** and starting level |
+| ![Skill map](docs/screenshots/03-map.jpg) <br> **3. Skill map** with prerequisites | ![Lesson](docs/screenshots/04-lesson.jpg) <br> **4. Lesson** from an open course |
+| ![Tutor](docs/screenshots/05-tutor.jpg) <br> **5. Tutor** citing the minute of the lecture | ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and XP |
 
-## Documents
+<p align="center">
+  <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br>
+  <b>7. Mobile layout</b>
+</p>
 
-| File | What is inside |
-|---|---|
-| [docs/CONTEXT.md](docs/CONTEXT.md) | Start here: status, decisions, open questions, day 1 checklist |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Approved technical design (in Russian) |
-| [docs/MASTER_PLAN.md](docs/MASTER_PLAN.md) | All tasks for the 30 days (in Russian) |
-| [docs/plans/](docs/plans/) | Step-by-step implementation plans, week by week |
-| [docs/PLAN.md](docs/PLAN.md) | Product idea, audience, competitors; early draft (in Russian) |
-| [docs/HACKATHON_RULES.md](docs/HACKATHON_RULES.md) | Hackathon rules, dates and submission checklist (in Russian) |
-| [AGENTS.md](AGENTS.md) | Instructions for the coding assistants we use |
-| [AI_USAGE.md](AI_USAGE.md) | Which AI tools we used and for what |
+## Architecture & Tech Stack
 
-## Prior work and disclosure
+```
+browser ──► frontend (React + Vite, Vercel) ──/api──► backend (FastAPI, Render) ──► PostgreSQL (Neon)
+   │                                                     │
+   └──► official YouTube player                          ├──► AI gateway (LiteLLM) ──► Gemini / Groq
+                                                         └──► YouTube Data API (course playlists)
+```
 
-The idea grew out of a personal study app one of us built earlier ([study-hub](https://github.com/skinnymaskboieshkere/study-hub)).
-No code, videos or data from it are used here. AI tools are used for planning and development; see [AI_USAGE.md](AI_USAGE.md).
-
-## Credits
-
-- **Design skill:** [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-  Our coding assistants follow it for UI work; the copy in `.claude/skills/unslop/` leaves out its scripts.
-- **Font:** [Onest](https://github.com/simpals/onest) by The Onest Project Authors, [SIL Open Font License 1.1](https://openfontlicense.org/).
-- **Falcon pictures** (`frontend/public/art/`) were generated with an AI image generator.
-
-## What works now
-
-- **Guest access.** Continue without signing up. The first goal starts a session tied to a browser cookie.
-- **Skill map.** Enter a goal and choose a starting level. AI generates a map showing which skills are open, locked or complete.
-- **Lessons.** Open a skill to watch an embedded YouTube video from a whitelisted course. The lesson shows the source and licence and lets you choose another available video.
-- **Tutor.** Ask a question about the lesson. When the answer cites a transcript excerpt, click its timestamp to jump to that moment. Answers without a source have no timestamps.
-- **Quiz and progress.** Answer questions and read the explanations. Correct answers and passing a skill earn XP. Passing marks the skill complete and opens any skills whose prerequisites are now met. The streak counts consecutive days with XP.
-
-**Built on the backend, no screen yet** — spaced-repetition flashcards (`POST /skills/{id}/cards`, `GET /review/today`, `POST /review/{card_id}`)
-and a practice task with an AI review per criterion (`POST /skills/{id}/homework`, `POST /homework/{id}/submit`).
-
-## Progress and what is left
-
-Day 4 of 30 (build window: Dec 19, 2026 to Jan 18, 2027). Feature freeze Jan 13, video Jan 14-15, submit Jan 16.
-
-### Done
-
-| Area | Who | What |
+| Part | Folder | Stack |
 |---|---|---|
-| Frontend | @skinnymaskboieshkere | Typed API client generated from `contract/openapi.json`, dark design system, guest entry, goal form with session recovery and a waking-up screen, skill map, lesson page with the video player and tutor chat that jumps to cited timestamps, quiz with XP, level and streak |
-| Backend core | @SatohyNo | Anonymous signed-cookie session, one AI gateway (Gemini and Groq with fallback, validated output, shared cache, hourly and daily budget), goals and roadmap API, OpenAPI contract |
-| Content and learning | @SatohyNo | Whitelist of 5 open courses (CS50, MIT OpenCourseWare; 140 videos, 17 official subtitle files), video suggestion where the AI only ranks the list, tutor with keyword retrieval where the server turns excerpt numbers into real timestamps, quiz with XP rules, skill unlocking, locked-skill checks |
-| Reliability | @SatohyNo | Request ids, `/health` and `/ready`, demo mode that runs from the cache without any AI (`python -m app.warm`), secret scan test, runbook, Docker and Render deployment of the API |
-| Extras (backend only) | @SatohyNo | Flashcards with intervals of 1, 3, 7, 14 and 30 days, practice task with a per-criterion AI review, `practice_done` on the map, anonymous usage report (`python -m app.report`) |
-| Quality | both | About 400 backend tests (run with a local Postgres), Ruff, frontend type check, lint and tests, GitHub Actions, AI use logged in [AI_USAGE.md](AI_USAGE.md) |
+| Frontend | `frontend/` | React 19, TypeScript, Vite, Tailwind, React Router, TanStack Query, React Flow, typed client generated from the API contract |
+| Backend | `backend/` | Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2, Alembic, LiteLLM, routers → services → repositories |
+| Contract | `contract/` | `openapi.json`; CI checks that the client matches it |
+| Content | `seed/` | Course whitelist, official subtitles, demo path |
 
-### Left
+Design notes: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) (in Russian). Deployment: [docs/DEPLOY.md](docs/DEPLOY.md), [docs/DEPLOY_FRONTEND.md](docs/DEPLOY_FRONTEND.md).
 
-1. **Merge and deploy.** The backend branches wait in a chain of open pull requests; merge them into `main`, then point Render at `main`.
-   Deploy the frontend to Vercel ([docs/DEPLOY_FRONTEND.md](docs/DEPLOY_FRONTEND.md)) and put its address into `CORS_ORIGINS` on Render. Check the session cookie in Chrome, Firefox and Safari.
-2. **Screens for the two extras** (frontend, optional): review round for flashcards, practice task page with the review. Run `npm run gen:api` first.
-3. **Pilot with 5-10 real students** ([docs/SURVEY.md](docs/SURVEY.md)): one quote and one real number for the video and the Devpost text. Nobody outside the team has used it yet.
-4. **Content:** more computer-vision sources on the whitelist, subtitles for more videos.
-5. **Demo:** fill the AI cache once with `python -m app.warm`, record the 2-3 minute video (it must start with the division statement), finish the Devpost text from [docs/DEVPOST.md](docs/DEVPOST.md), add both teammates to the Devpost project.
-6. **Cut first if time runs out:** knowledge graph, flashcards and practice screens.
+## Getting Started
 
-
-## How to run
-
-Neon shows a URL like `postgresql://...?sslmode=require`. Write it as `postgresql+asyncpg://...?ssl=require`
+You need [uv](https://docs.astral.sh/uv/), Node.js 22 and a PostgreSQL database (a free Neon project works).
+Neon shows a URL like `postgresql://...?sslmode=require`; write it as `postgresql+asyncpg://...?ssl=require`
 (add `+asyncpg`, and `ssl` instead of `sslmode`), otherwise the app cannot connect.
 
-Backend (needs [uv](https://docs.astral.sh/uv/) and a Postgres database, for example a free Neon project):
-
 ```bash
-cp .env.example .env          # fill in DATABASE_URL, CORS_ORIGINS, SESSION_SECRET, AI_MODELS and a provider key
+cp .env.example .env          # DATABASE_URL, CORS_ORIGINS, SESSION_SECRET, AI_MODELS and provider keys
 cd backend
 uv sync
 uv run alembic upgrade head   # create the tables
+uv run python -m app.seed     # load the courses and subtitles (needs YOUTUBE_API_KEY)
 uv run uvicorn app.main:app --reload
 ```
 
-Checks (the tests need `DATABASE_URL_TEST`, a separate database):
+```bash
+cd frontend
+npm ci
+npm run dev                   # http://localhost:5173, forwards /api to the backend
+```
+
+Without AI keys the app serves only cached answers, so fill the cache once with keys first (`uv run python -m app.warm`, see [docs/DEMO.md](docs/DEMO.md)).
+
+Checks (backend tests need `DATABASE_URL_TEST`, a separate local database):
 
 ```bash
 cd backend && uv run ruff check . && uv run ruff format --check . && uv run pytest
+cd frontend && npm run typecheck && npm run lint && npm run format:check && npm test
 ```
 
-After changing the API, regenerate the contract the frontend uses: `cd backend && uv run python scripts/export_openapi.py`.
-The full command list is in [AGENTS.md](AGENTS.md).
+The full command list is in [AGENTS.md](AGENTS.md). Keep real keys in `.env` only and never commit them.
+
+## Development Team & Contributions
+
+The contributions come from the Git history. Both members use AI coding assistants (see [AI_USAGE.md](AI_USAGE.md));
+the commits are counted for the member who made them.
+
+**[@SatohyNo](https://github.com/SatohyNo) — Backend, AI and content**
+- Database, anonymous sessions, the AI gateway with budgets and demo mode, the API contract.
+- Course whitelist, subtitles, video suggestion, the tutor with real timestamps, quiz, XP and unlocking.
+- Flashcards, practice review, account deletion, deployment of the API, CI and audit fixes.
+
+**[@skinnymaskboieshkere](https://github.com/skinnymaskboieshkere) — Frontend, design and game experience**
+- The dark design system and screens: start, goal form with the waking-up screen, skill map, lesson, tutor chat, quiz and progress header.
+- Typed API client, accessibility and mobile layout, frontend tests.
+
+## Hackathon
+
+[Cosmo Hacks 2026](https://cosmohacks.devpost.com/), December 19, 2026 to January 18, 2027. All code is written in this window
+(see the history). Planning documents were prepared before it.
+
+**Prior work:** the idea grew out of a personal study app one of us built earlier
+([study-hub](https://github.com/skinnymaskboieshkere/study-hub)). No code, videos or data from it are used here.
+
+## Progress and Plan
+
+What is done and what is left is tracked in [PROGRESS.md](PROGRESS.md). The plan to the submission is in
+[docs/PLAN_TO_SUBMIT.md](docs/PLAN_TO_SUBMIT.md), and the next steps for each of us in [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) (in Russian).
+
+## Further Documentation
+
+| Document | What it covers |
+|---|---|
+| [docs/CONTEXT.md](docs/CONTEXT.md) | Status, decisions and which document wins (in Russian) |
+| [docs/RUNBOOK.md](docs/RUNBOOK.md) | Symptoms and fixes for the running app |
+| [docs/DEMO.md](docs/DEMO.md) | Demo path and cache-only mode |
+| [docs/LEGAL.md](docs/LEGAL.md) | Data, licences, AI providers and blockers before a pilot (in Russian) |
+| [docs/SURVEY.md](docs/SURVEY.md) | Student pilot: consent and questions |
+| [docs/DEVPOST.md](docs/DEVPOST.md) | Draft of the submission text |
+| [docs/MASTER_PLAN.md](docs/MASTER_PLAN.md) | All tasks of the 30 days (in Russian) |
+| [docs/HACKATHON_RULES.md](docs/HACKATHON_RULES.md) | Rules, dates and checklist (in Russian) |
+| [AGENTS.md](AGENTS.md) | Instructions for the coding assistants |
+
+## Credits
+
+Our own code has no licence file yet. Third-party material:
+
+- Lectures: [CS50](https://cs50.harvard.edu/) and [MIT OpenCourseWare](https://ocw.mit.edu/), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Non-commercial use only.
+- Design skill [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the copy in `.claude/skills/unslop/` leaves out its scripts.
+- Font [Onest](https://github.com/simpals/onest), [SIL Open Font License 1.1](https://openfontlicense.org/).
+- Falcon pictures (`frontend/public/art/`) were generated with an AI image generator.
