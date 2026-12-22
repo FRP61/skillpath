@@ -230,6 +230,7 @@ def task_caps(per_task: int, hourly: int) -> dict[str, int]:
             "homework",
             "homework_review",
             "explain",
+            "placement",
         ),
         per_task,
     )

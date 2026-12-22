@@ -4,12 +4,21 @@ from fastapi.responses import JSONResponse
 from app.ai.gateway import AIInvalidOutputError, AIUnavailableError
 from app.services.errors import RateLimitedError, SkillLockedError
 from app.services.lesson import NoVideoChosenError
+from app.services.placement import AlreadySubmittedError, NothingToPlaceError
 from app.services.progress import InvalidTimeZoneError
 from app.services.quiz import InvalidAnswerError, RetryNotAllowedError
 from app.services.videos import NoVideosAvailableError, VideoNotAvailableError
 
 
 def register_error_handlers(app: FastAPI) -> None:
+    @app.exception_handler(NothingToPlaceError)
+    async def nothing_to_place(request: Request, error: NothingToPlaceError) -> JSONResponse:
+        return JSONResponse(status_code=409, content={"detail": "nothing_to_place"})
+
+    @app.exception_handler(AlreadySubmittedError)
+    async def already_submitted(request: Request, error: AlreadySubmittedError) -> JSONResponse:
+        return JSONResponse(status_code=409, content={"detail": "already_submitted"})
+
     @app.exception_handler(AIUnavailableError)
     async def ai_unavailable(request: Request, error: AIUnavailableError) -> JSONResponse:
         return JSONResponse(

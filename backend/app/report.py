@@ -17,7 +17,9 @@ QUERY = text(
     select
       (select count(*) from users) as students,
       (select count(*) from goals) as goals,
-      (select count(*) from user_skills where status = 'done') as skills_passed,
+      (select count(*) from xp_events where kind = 'skill_passed') as skills_passed,
+      (select count(*) from user_skills where status = 'done')
+        - (select count(*) from xp_events where kind = 'skill_passed') as skills_skipped,
       (select count(*) from quiz_answers) as quiz_answers,
       (select count(*) from tutor_messages) as tutor_questions,
       (select coalesce(sum(amount), 0) from xp_events) as xp_paid,

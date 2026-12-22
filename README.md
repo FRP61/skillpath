@@ -56,6 +56,8 @@ This list contains only what is implemented.
 - **A map from a job or internship posting:** paste it with your goal and the skills follow what it asks for.
 - **Explain it back:** describe a skill in your own words and see what you got right and what is missing, with the minute of the lecture.
 - **Missed quiz questions become review cards** for the next day.
+- **Skill passport:** a private link you can share that shows only the skills you proved with a quiz or practice.
+- **Skip what you know:** two questions per skill; get both right and the skill is marked done, without XP.
 
 ### Running it safely
 - One AI gateway with fallback between Gemini and Groq models, validated output, a shared cache, hourly, daily and per-task budgets, and a cap on requests in flight.

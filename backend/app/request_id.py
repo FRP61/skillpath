@@ -49,13 +49,20 @@ class RequestIdMiddleware:
             logger.info(
                 "%s %s -> %s in %.0f ms request_id=%s",
                 scope["method"],
-                # the path is decoded: escape it so a %0A cannot forge a second log line
-                scope["path"].encode("unicode_escape").decode("ascii"),
+                _loggable(scope["path"]),
                 status,
                 (time.monotonic() - started) * 1000,
                 request_id,
             )
             _request_id.reset(token)
+
+
+def _loggable(path: str) -> str:
+    """The path as it may be written to the log."""
+    if path.startswith("/passports/"):
+        return "/passports/***"  # the token is the only key to a public page
+    # the path is decoded: escape it so a %0A cannot forge a second log line
+    return path.encode("unicode_escape").decode("ascii")
 
 
 class UnhandledErrorMiddleware:

@@ -5,7 +5,7 @@ import pytest
 from app import slots
 from app.ai.gateway import AIUnavailableError, get_gateway
 from app.models.user import User
-from app.routers import cards, goals, homework, me, quizzes, skills
+from app.routers import cards, goals, homework, me, placement, quizzes, skills
 from app.services.errors import RateLimitedError
 from tests.helpers import start_session
 
@@ -66,12 +66,12 @@ def test_every_endpoint_that_can_call_the_ai_takes_a_slot():
 
     routes = [
         route
-        for module in (cards, goals, homework, me, quizzes, skills)
+        for module in (cards, goals, homework, me, placement, quizzes, skills)
         for route in module.router.routes
         if get_gateway in calls(route.dependant)
     ]
 
-    assert len(routes) == 8
+    assert len(routes) == 9
     assert all(slots.ai_slot in calls(route.dependant) for route in routes)
 
 

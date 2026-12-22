@@ -4,7 +4,18 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.config import get_settings
 from app.errors import register_error_handlers
 from app.request_id import RequestIdMiddleware, UnhandledErrorMiddleware
-from app.routers import cards, goals, health, homework, me, quizzes, session, skills
+from app.routers import (
+    cards,
+    goals,
+    health,
+    homework,
+    me,
+    passport,
+    placement,
+    quizzes,
+    session,
+    skills,
+)
 
 
 def create_app() -> FastAPI:
@@ -28,6 +39,8 @@ def create_app() -> FastAPI:
     app.include_router(quizzes.router)
     app.include_router(cards.router)
     app.include_router(homework.router)
+    app.include_router(passport.router)
+    app.include_router(placement.router)
     app.include_router(me.router)
     app.include_router(health.router)
 
