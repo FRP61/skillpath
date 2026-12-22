@@ -1,9 +1,22 @@
 export function errorMessage(
   response: Response,
   detail: unknown,
-  context: "lesson" | "tutor" = "lesson",
+  context: "lesson" | "tutor" | "quiz" = "lesson",
 ) {
   const tutor = context === "tutor";
+  const quiz = context === "quiz";
+  if (quiz) {
+    if (response.status === 404)
+      return detail === "skill_not_found"
+        ? "Skill not found."
+        : "Quiz not found. Start the quiz again.";
+    if (response.status === 400 || response.status === 422)
+      return "Invalid quiz answer. Reload the lesson.";
+    if (response.status === 502)
+      return "We couldn't create a valid quiz. Please try again.";
+    if (response.status === 409 && detail === "no_video_chosen")
+      return "Choose a video before starting the quiz.";
+  }
   switch (response.status) {
     case 401:
       return "We couldn't start a session. Allow cookies and try again.";
@@ -40,7 +53,9 @@ export function errorMessage(
           ? "Too many requests."
           : tutor
             ? "The tutor is temporarily unavailable."
-            : "Suggestions are temporarily unavailable.";
+            : quiz
+              ? "The quiz is temporarily unavailable."
+              : "Suggestions are temporarily unavailable.";
       const minutes = Math.floor(seconds / 60);
       const remaining = seconds % 60;
       const wait = [
@@ -57,6 +72,7 @@ export function errorMessage(
       );
     }
   }
+  if (quiz) return "Could not load the quiz. Please try again.";
   return tutor
     ? "Couldn't get an answer. Please try again."
     : "Couldn't load the lesson. Please try again.";

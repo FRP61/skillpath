@@ -1,3 +1,4 @@
+import { Quiz } from "@/features/quiz/Quiz";
 import { useQueryClient } from "@tanstack/react-query";
 import { youtubeId } from "@/lib/youtube";
 import { useEffect, useRef, useState } from "react";
@@ -149,12 +150,12 @@ function Lesson({ id }: { id: string }) {
     };
   }, [id]);
 
+  const map = client
+    .getQueriesData<components["schemas"]["RoadmapResponse"]>({
+      queryKey: ["roadmap"],
+    })
+    .find(([, data]) => data?.skills.some((skill) => skill.id === id));
   if (lesson?.skill_status === "locked") {
-    const map = client
-      .getQueriesData<components["schemas"]["RoadmapResponse"]>({
-        queryKey: ["roadmap"],
-      })
-      .find(([, data]) => data?.skills.some((skill) => skill.id === id));
     return (
       <section>
         <h1>Finish the earlier skills first</h1>
@@ -224,13 +225,25 @@ function Lesson({ id }: { id: string }) {
         </section>
       )}
       {lesson && (
-        <Tutor
-          key={lesson.video.id}
-          skillId={id}
-          videoId={lesson.video.youtube_id}
-          player={player}
-          disabled={busy || retry === "load"}
-        />
+        <>
+          <Tutor
+            key={lesson.video.id}
+            skillId={id}
+            videoId={lesson.video.youtube_id}
+            player={player}
+            disabled={busy || retry === "load"}
+          />
+          <Quiz
+            done={lesson.skill_status === "done"}
+            key={"quiz-" + lesson.video.id}
+            skillId={id}
+            video={lesson.video}
+            player={player}
+            disabled={busy || retry === "load"}
+            mapUrl={map ? "/goals/" + map[0][1] : "/"}
+            onPassed={() => void run("load")}
+          />
+        </>
       )}
     </>
   );

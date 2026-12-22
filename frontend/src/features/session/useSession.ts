@@ -6,10 +6,14 @@ export function useSession(): { ready: boolean } {
 
 let pending: Promise<boolean> | undefined;
 let generation = 0;
+export const sessionEvents = new EventTarget();
 
 async function createSession() {
   const { response } = await api.POST("/session");
-  if (response.ok) generation++;
+  if (response.ok) {
+    generation++;
+    sessionEvents.dispatchEvent(new Event("created"));
+  }
   return response.ok;
 }
 

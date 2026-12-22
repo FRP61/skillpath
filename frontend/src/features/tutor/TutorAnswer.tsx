@@ -1,19 +1,8 @@
-import { useState, type RefObject } from "react";
+import { type RefObject } from "react";
 import type { components } from "@/api/schema";
 import type { PlayerHandle } from "@/features/lesson/YouTubePlayer";
-import { youtubeId } from "@/lib/youtube";
+import { timestamp, useVideoJump } from "@/features/lesson/useVideoJump";
 import { parseMarkers } from "./markers";
-
-function timestamp(seconds: number) {
-  const hours = Math.floor(seconds / 3600);
-  const minutes = Math.floor(seconds / 60) % 60;
-  return (
-    (hours ? hours + ":" : "") +
-    String(minutes).padStart(2, "0") +
-    ":" +
-    String(seconds % 60).padStart(2, "0")
-  );
-}
 
 export function TutorAnswer({
   response,
@@ -24,11 +13,8 @@ export function TutorAnswer({
   player: RefObject<PlayerHandle | null>;
   videoId: string;
 }) {
-  const [fallback, setFallback] = useState<number>();
+  const { jump, fallbackLink } = useVideoJump(player, videoId);
   const { answer, citations, from_source } = response;
-  function jump(seconds: number) {
-    setFallback(player.current?.seekTo(seconds) ? undefined : seconds);
-  }
   return (
     <>
       {!from_source && (
@@ -79,25 +65,7 @@ export function TutorAnswer({
           ))}
         </ul>
       )}
-      {fallback !== undefined &&
-        (youtubeId.test(videoId) ? (
-          <a
-            className="font-semibold text-brand underline"
-            target="_blank"
-            rel="noopener noreferrer"
-            href={
-              "https://www.youtube.com/watch?v=" +
-              videoId +
-              "&t=" +
-              fallback +
-              "s"
-            }
-          >
-            Watch on YouTube at {timestamp(fallback)}
-          </a>
-        ) : (
-          <p>This video is unavailable. Choose another video.</p>
-        ))}
+      {fallbackLink}
     </>
   );
 }
