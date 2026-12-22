@@ -195,7 +195,8 @@ it("removes the previous player and tutor after saving even if reload fails", as
   );
   await screen.findByText(/connection/);
   expect(screen.queryByRole("textbox")).toBeNull();
-  expect(destroy).toHaveBeenCalledOnce();
+  // The effect cleanup runs after the commit that already shows the error.
+  await waitFor(() => expect(destroy).toHaveBeenCalledOnce());
   expect(screen.queryByText(video.title)).toBeNull();
   fireEvent.click(screen.getByText("Try again"));
   await screen.findByRole("textbox");
