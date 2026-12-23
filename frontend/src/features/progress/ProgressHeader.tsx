@@ -38,7 +38,7 @@ export function ProgressHeader() {
   const stats = isError ? null : data;
   const total = stats ? stats.xp_into_level + stats.xp_for_next_level : 0;
   return (
-    <header className="mx-auto max-w-6xl px-6">
+    <header className="mx-auto w-full max-w-6xl px-6">
       <div className="flex min-h-18 flex-wrap items-center justify-between gap-x-10 gap-y-3 border-b border-line py-4">
         <Link
           to="/start"
@@ -53,7 +53,7 @@ export function ProgressHeader() {
               className="min-w-8 flex-1"
               aria-label="Progress to next level"
               aria-valuetext={stats.xp_into_level + " of " + total + " XP"}
-              value={(100 * stats.xp_into_level) / total}
+              value={total > 0 ? (100 * stats.xp_into_level) / total : 0}
             />
             <span>{stats.xp} XP</span>
             <span className="flex items-center gap-2 border-l border-field pl-3 sm:pl-5">
