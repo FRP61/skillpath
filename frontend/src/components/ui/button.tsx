@@ -4,7 +4,7 @@ import { cn } from "./utils";
 
 /** Also used by links that look like buttons. */
 export const buttonStyles = cva(
-  "inline-flex cursor-pointer items-center justify-center gap-3 rounded-full font-medium transition-colors disabled:cursor-default disabled:bg-surface disabled:text-muted",
+  "inline-flex cursor-pointer items-center justify-center gap-3 rounded-full font-medium transition-colors disabled:cursor-default disabled:bg-surface disabled:text-muted aria-disabled:pointer-events-none aria-disabled:bg-surface aria-disabled:text-muted",
   {
     variants: {
       variant: {

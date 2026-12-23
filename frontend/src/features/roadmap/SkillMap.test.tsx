@@ -13,7 +13,9 @@ import { MemoryRouter } from "react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { AppRoutes } from "@/app/router";
 import { CIRCLE_CENTER_Y } from "@/lib/roadmap-layout";
+import { SkillDetails } from "./SkillDetails";
 import SkillMap from "./SkillMap";
+import { SkillRoute } from "./SkillRoute";
 const get = vi.hoisted(() => vi.fn());
 vi.mock("@/features/progress/ProgressHeader", () => ({
   ProgressHeader: () => null,
@@ -337,4 +339,31 @@ it("reveals details on repeated taps but keeps keyboard focus in view", async ()
     detail: 0,
   });
   expect(scroll).toHaveBeenCalledTimes(2);
+});
+it("marks a passed practice on the map, on the phone route and in the skill panel", () => {
+  const skills = [
+    { ...skill, status: "open" as const, practice_done: true },
+    { ...skill, id: "b", name: "Matrices", status: "done" as const },
+  ];
+  for (const Map of [SkillMap, SkillRoute]) {
+    const { unmount } = render(<Map skills={skills} onSelect={vi.fn()} />);
+    const passed = screen.getByRole("button", {
+      name: "Vectors, open, practice passed",
+    });
+    expect(passed.querySelector('[data-slot="practice"]')).toBeTruthy();
+    const plain = screen.getByRole("button", { name: "Matrices, completed" });
+    expect(plain.querySelector('[data-slot="practice"]')).toBeNull();
+    unmount();
+  }
+  for (const [index, name] of ["Practice passed", "Practice"].entries()) {
+    const { unmount } = render(
+      <MemoryRouter>
+        <SkillDetails skill={skills[index]!} skills={skills} />
+      </MemoryRouter>,
+    );
+    expect(
+      screen.getAllByRole("listitem").map((item) => item.textContent),
+    ).toEqual(["Video", "Ask the tutor", "Quiz", name]);
+    unmount();
+  }
 });

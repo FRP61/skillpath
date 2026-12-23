@@ -224,7 +224,7 @@ it("removes the previous player and tutor after saving even if reload fails", as
   await waitFor(() => expect(destroy).toHaveBeenCalledOnce());
   expect(screen.queryByText(video.title)).toBeNull();
   fireEvent.click(screen.getByText("Try again"));
-  await screen.findByRole("textbox");
+  await screen.findByLabelText("Your question");
   expect(screen.getByText(next.title)).toBeTruthy();
   expect(api.PUT).toHaveBeenCalledOnce();
 });
@@ -281,4 +281,31 @@ it("moves focus to the video list when it opens", async () => {
     name: "Choose a video",
   });
   expect(document.activeElement).toBe(heading);
+});
+it("puts the explanation under the video and keeps its text for another video", async () => {
+  const next = { ...video, id: "c", title: "New video" };
+  api.GET.mockResolvedValueOnce(ok(lesson))
+    .mockResolvedValueOnce(ok(lesson))
+    .mockResolvedValue(ok({ ...lesson, video: next }));
+  api.POST.mockResolvedValue(ok({ videos: [next] }));
+  api.PUT.mockResolvedValue(ok({ video_id: next.id }));
+  open();
+  const field =
+    await screen.findByLabelText<HTMLTextAreaElement>("Your explanation");
+  // The same column as the player, so timecodes are next to it.
+  expect(
+    screen
+      .getByRole("heading", { name: video.title })
+      .closest("div")!
+      .contains(field),
+  ).toBe(true);
+  fireEvent.change(field, { target: { value: "My words" } });
+  fireEvent.click(screen.getByText("Choose another video"));
+  fireEvent.click(
+    await screen.findByRole("button", { name: "Choose New video" }),
+  );
+  await screen.findByRole("heading", { name: next.title });
+  expect(
+    screen.getByLabelText<HTMLTextAreaElement>("Your explanation").value,
+  ).toBe("My words");
 });

@@ -47,11 +47,13 @@ This list contains only what is implemented.
 - Select **Retake level test** on the map. If your result differs from the level of your latest map for that goal, you can create a new map. Your existing map and XP stay. The new map does not reuse the job posting.
 - A skill map generated from your goal, with prerequisites, progress and locked skills.
 - Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the author and licence shown.
-- You can pick another video for a skill. The official YouTube player loads in privacy-enhanced mode only when you select Play or a timestamp in the tutor or quiz. The app never downloads videos.
+- You can pick another video for a skill. The official YouTube player loads in privacy-enhanced mode only when you select Play or a timestamp in the tutor, quiz or explanation review. The app never downloads videos.
 
 ### AI tutor, quiz and progress
 - **Tutor answers with timestamps** for lectures that have subtitles (281 of the 441 videos). The model only names which excerpt it used; the server turns that number into the real time, so a timestamp cannot be invented.
-- **Quiz** with 3-5 questions, explanations and a link to the moment in the lecture; a failed quiz can be retried.
+- **Quiz** with 3-5 questions, explanations and a link to the moment in the lecture; a failed quiz can be retried. Feedback tells you when a mistake was added to your review cards.
+- **Explain it back.** Write what you understood. The AI points out what you got right and what you missed. When a gap has a timestamp, select it to jump to that part of the lecture.
+- **Practice with AI review.** Request a task, reveal a hint if needed, and submit text or code. The AI reviews each criterion and suggests a next step. The first pass earns XP and adds a pencil mark to the skill map.
 - **XP, level and a day streak.** Each question pays XP once.
 - The tutor answers in your browser's language (12 supported, otherwise English).
 
@@ -60,11 +62,8 @@ These work through the API and are tested; the app has no buttons for them yet.
 
 | Feature | What the student gets |
 |---|---|
-| **Explain it back** | Describe a skill in your own words: what you got right, what is missing, and the minute of the lecture that covers it |
-| **Mistake to review card** | The first wrong quiz answer becomes a card that returns the next day |
 | **Skill passport** | A secret link you can share that shows only skills proven by a quiz or practice; revocable at any time |
 | **Skip what you know** | Two questions per skill; get both right and it is marked done, without XP |
-| **Practice with AI review** | A small task for the skill, reviewed against each acceptance criterion |
 | **Flashcards** | Spaced repetition after 1, 3, 7, 14 and 30 days |
 | **Today** | Streak, cards due and the next skill in one request |
 
@@ -93,7 +92,7 @@ map, but no fitting video.
 
 ## Screenshots
 
-The goal, level test and desktop map screenshots show sample data in a local build. The other screenshots come from an earlier run with real models and course data.
+The goal, level test, desktop maps and screenshots 8 through 11 use sample data in a local build. The other screenshots come from an earlier run with real models and course data.
 
 | | |
 |---|---|
@@ -101,6 +100,8 @@ The goal, level test and desktop map screenshots show sample data in a local bui
 | ![Level test question](docs/screenshots/02-test.jpg) <br> **Optional level test** | ![Skill map with Retake level test](docs/screenshots/03-retake.jpg) <br> **3. Skill map** with prerequisites |
 | ![Lesson](docs/screenshots/04-lesson.jpg) <br> **4. Lesson** from an open course | ![Tutor](docs/screenshots/05-tutor.jpg) <br> **5. Tutor** citing the minute of the lecture |
 | ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and XP | <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br> **7. Mobile layout** |
+| ![Explanation and practice feedback](docs/screenshots/08-reviews.jpg) <br> **8. Explain it back** with a link to the lecture | ![Practice task and criteria](docs/screenshots/09-practice.jpg) <br> **9. Practice** with a text or code answer |
+| ![Quiz feedback with a review card notice](docs/screenshots/10-lesson.jpg) <br> **10. Quiz** with a new review card | ![Pencil on the skill and Practice passed in the details](docs/screenshots/11-map.jpg) <br> **11. Practice passed** on the map |
 
 ## Architecture & Tech Stack
 
@@ -163,7 +164,7 @@ the commits are counted for the member who made them.
 - Flashcards, practice review, account deletion, deployment of the API, CI and audit fixes.
 
 **[@skinnymaskboieshkere](https://github.com/skinnymaskboieshkere) — Frontend, design and game experience**
-- The dark design system, guest entry, goal and job posting form, level test, skill map, lesson, tutor chat, quiz and progress header.
+- The dark design system, guest entry, goal and job posting form, level test, skill map, lesson, tutor chat, quiz, practice, Explain it back and progress header.
 - Typed API client, accessibility and mobile layout, frontend tests.
 
 ## Hackathon
