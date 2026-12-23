@@ -61,6 +61,20 @@ async def test_json_wrapped_in_a_code_fence_is_accepted(session):
     assert await generate(gateway(session, fake)) == Out(answer="ok")
 
 
+async def test_entities_copied_from_the_escaped_prompt_are_turned_back(session):
+    # prompts send <, > and & escaped; the screen would show the entities as they are
+    fake = FakeCompletion('{"answer": "List&lt;T&gt; &amp;&amp; &amp;lt; R&region=1"}')
+    out = await generate(gateway(session, fake))
+    assert out == Out(answer="List<T> && &lt; R&region=1")
+
+
+async def test_a_cached_answer_is_not_decoded_twice(session):
+    fake = FakeCompletion('{"answer": "write &amp;lt; for <"}')
+    gw = gateway(session, fake)
+    first = await generate(gw)
+    assert await generate(gw) == first == Out(answer="write &lt; for <")
+
+
 async def test_second_identical_call_hits_cache_and_does_not_call_model(session):
     fake = FakeCompletion('{"answer": "ok"}')
     gw = gateway(session, fake)
