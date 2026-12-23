@@ -9,7 +9,7 @@ or to get ready for a job they want. You type a goal such as *Computer Vision En
 need, watch open university lectures, ask questions about them, and pass a short quiz to unlock the next skill.
 
 **Starting from a job or internship:** paste the text of the posting with your goal, and the map follows the skills it
-asks for, with the same lectures and quizzes. This works in the API today; the field on the site is not built yet.
+asks for, with the same lectures and quizzes. The optional level test uses only your goal.
 
 > Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division
 > (team of 2). Work in progress: nobody outside the team has tried it yet.
@@ -32,7 +32,7 @@ asks for, with the same lectures and quizzes. This works in the API today; the f
 There are thousands of free videos and courses, but no clear order, no practice tied to what you just watched, and
 usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 
-1. **Set a goal.** Choose a starting level, and optionally paste a job posting (API only for now). No account is needed.
+1. **Set a goal.** Select **Continue as guest** and enter your goal on `/start`. You can add a job posting. Choose **Take the level test** or **Skip the test**, confirm or change your starting level, then select **Create my skill map**.
 2. **See the map.** AI builds the skills in order, with what depends on what. Locked skills open as you pass quizzes.
 3. **Learn a skill.** A lecture from a whitelist of open courses plays on the page. The AI only picks from that list; it never invents links.
 4. **Ask.** The tutor answers about the lecture. Where the lecture has subtitles it cites them: click a timestamp and the player jumps there.
@@ -43,6 +43,8 @@ usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 This list contains only what is implemented.
 
 ### Skill map and lessons
+- The optional level test asks eight questions about your goal. You can skip it even while the questions are loading.
+- Select **Retake level test** on the map. If your result differs from the level of your latest map for that goal, you can create a new map. Your existing map and XP stay. The new map does not reuse the job posting.
 - A skill map generated from your goal, with prerequisites, progress and locked skills.
 - Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the author and licence shown.
 - You can pick another video for a skill. The official YouTube player loads in privacy-enhanced mode only when you select Play or a timestamp in the tutor or quiz. The app never downloads videos.
@@ -58,11 +60,9 @@ These work through the API and are tested; the app has no buttons for them yet.
 
 | Feature | What the student gets |
 |---|---|
-| **Map from a job posting** | Paste a job or internship posting with your goal, and the skills follow what it asks for. Only a hash of the posting is stored |
 | **Explain it back** | Describe a skill in your own words: what you got right, what is missing, and the minute of the lecture that covers it |
 | **Mistake to review card** | The first wrong quiz answer becomes a card that returns the next day |
 | **Skill passport** | A secret link you can share that shows only skills proven by a quiz or practice; revocable at any time |
-| **Level test before the map** | Eight questions on your goal measure the starting level instead of asking for it; it can be retaken with new questions |
 | **Skip what you know** | Two questions per skill; get both right and it is marked done, without XP |
 | **Practice with AI review** | A small task for the skill, reviewed against each acceptance criterion |
 | **Flashcards** | Spaced repetition after 1, 3, 7, 14 and 30 days |
@@ -93,18 +93,14 @@ map, but no fitting video.
 
 ## Screenshots
 
-Taken from a local run with real models and the course data. The screens are the current ones; they will be updated as the app changes.
+The goal, level test and desktop map screenshots show sample data in a local build. The other screenshots come from an earlier run with real models and course data.
 
 | | |
 |---|---|
-| ![Home](docs/screenshots/01-home.jpg) <br> **1. Start** as a guest, no account | ![Goal](docs/screenshots/02-goal.jpg) <br> **2. Goal** and starting level |
-| ![Skill map](docs/screenshots/03-map.jpg) <br> **3. Skill map** with prerequisites | ![Lesson](docs/screenshots/04-lesson.jpg) <br> **4. Lesson** from an open course |
-| ![Tutor](docs/screenshots/05-tutor.jpg) <br> **5. Tutor** citing the minute of the lecture | ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and XP |
-
-<p align="center">
-  <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br>
-  <b>7. Mobile layout</b>
-</p>
+| ![Home](docs/screenshots/01-home.jpg) <br> **1. Start** as a guest, no account | ![Goal and optional job posting](docs/screenshots/02-posting.jpg) <br> **2. Goal** and optional job posting |
+| ![Level test question](docs/screenshots/02-test.jpg) <br> **Optional level test** | ![Skill map with Retake level test](docs/screenshots/03-retake.jpg) <br> **3. Skill map** with prerequisites |
+| ![Lesson](docs/screenshots/04-lesson.jpg) <br> **4. Lesson** from an open course | ![Tutor](docs/screenshots/05-tutor.jpg) <br> **5. Tutor** citing the minute of the lecture |
+| ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and XP | <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br> **7. Mobile layout** |
 
 ## Architecture & Tech Stack
 
@@ -167,7 +163,7 @@ the commits are counted for the member who made them.
 - Flashcards, practice review, account deletion, deployment of the API, CI and audit fixes.
 
 **[@skinnymaskboieshkere](https://github.com/skinnymaskboieshkere) — Frontend, design and game experience**
-- The dark design system and screens: start, goal form with the waking-up screen, skill map, lesson, tutor chat, quiz and progress header.
+- The dark design system, guest entry, goal and job posting form, level test, skill map, lesson, tutor chat, quiz and progress header.
 - Typed API client, accessibility and mobile layout, frontend tests.
 
 ## Hackathon
