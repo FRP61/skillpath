@@ -1,12 +1,13 @@
+import asyncio
 import json
 
 import pytest
 from httpx import ASGITransport, AsyncClient
 from sqlalchemy import text
 
-from app.ai.gateway import AIInvalidOutputError, AIUnavailableError
+from app.ai.gateway import AIInvalidOutputError, AIUnavailableError, get_gateway
 from app.ai.outputs import QuizOutput
-from tests.helpers import skill_id_of, start_session
+from tests.helpers import ScriptedGateway, skill_id_of, start_session
 
 MISSING = "00000000-0000-0000-0000-000000000000"
 
@@ -63,6 +64,23 @@ async def test_quiz_is_created_once_and_hides_correct_answers(api, lesson, gatew
         assert q["answered"] is False
         assert "correct_index" not in q or q["correct_index"] is None
         assert q["explanation"] is None and q["start_seconds"] is None
+
+
+class SlowGateway(ScriptedGateway):
+    async def generate(self, **kwargs):
+        await asyncio.sleep(0.3)  # long enough for the second request to arrive
+        return await super().generate(**kwargs)
+
+
+async def test_two_requests_at_once_ask_the_ai_once(app, api, lesson):
+    fake = SlowGateway(default_quiz(), default_quiz())
+    app.dependency_overrides[get_gateway] = lambda: fake
+
+    first, second = await asyncio.gather(make_quiz_for(api, lesson), make_quiz_for(api, lesson))
+
+    assert first.status_code == second.status_code == 200
+    assert first.json() == second.json()
+    assert len(fake.calls) == 1
 
 
 async def test_the_correct_answer_never_appears_in_the_unanswered_quiz_response(
