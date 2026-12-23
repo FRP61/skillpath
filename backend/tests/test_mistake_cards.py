@@ -23,7 +23,7 @@ async def test_a_wrong_answer_makes_a_card_due_tomorrow(api, engine, lesson, gat
     assert body["correct"] is False and body["review_card_added"] is True
     [card] = await mine(engine)
     assert card["front"] == "What does the kernel do?"
-    assert card["back"].startswith("two. Why:") and len(card["back"]) <= 300
+    assert card["back"].startswith("2 two. Why:") and len(card["back"]) <= 300
     assert (card["box"], card["tomorrow"]) == (0, True)
     assert (await today(api))["due_count"] == 0  # tomorrow, not now
 
