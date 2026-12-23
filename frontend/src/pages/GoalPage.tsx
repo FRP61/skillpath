@@ -73,7 +73,7 @@ export function GoalPage() {
       details.current?.scrollIntoView?.({ block: "nearest" });
   }, [picked]);
   return (
-    <main className="mx-auto max-w-6xl px-6 pt-8 pb-12">
+    <main className="mx-auto w-full max-w-6xl grow px-6 pt-8 pb-12">
       <div className="flex flex-wrap items-start gap-x-4 gap-y-2">
         <Link
           to="/start"

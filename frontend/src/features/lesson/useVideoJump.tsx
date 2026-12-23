@@ -13,6 +13,28 @@ export function timestamp(seconds: number) {
   );
 }
 
+/** The way out when the player cannot play: the same second on YouTube. */
+export function WatchAtLink({
+  videoId,
+  seconds,
+}: {
+  videoId: string;
+  seconds: number;
+}) {
+  return (
+    <a
+      className={buttonStyles({ variant: "secondary" })}
+      target="_blank"
+      rel="noopener noreferrer"
+      href={
+        "https://www.youtube.com/watch?v=" + videoId + "&t=" + seconds + "s"
+      }
+    >
+      Watch on YouTube at {timestamp(seconds)}
+    </a>
+  );
+}
+
 export function useVideoJump(
   player: RefObject<PlayerHandle | null>,
   videoId: string,
@@ -25,20 +47,7 @@ export function useVideoJump(
     <>
       {fallback !== undefined &&
         (youtubeId.test(videoId) ? (
-          <a
-            className={buttonStyles({ variant: "secondary" })}
-            target="_blank"
-            rel="noopener noreferrer"
-            href={
-              "https://www.youtube.com/watch?v=" +
-              videoId +
-              "&t=" +
-              fallback +
-              "s"
-            }
-          >
-            Watch on YouTube at {timestamp(fallback)}
-          </a>
+          <WatchAtLink videoId={videoId} seconds={fallback} />
         ) : (
           <p>This video is unavailable. Choose another video.</p>
         ))}

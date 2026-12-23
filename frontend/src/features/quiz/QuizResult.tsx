@@ -10,6 +10,7 @@ export function QuizResult({
   unlocked,
   back,
   disabled,
+  locked,
   onRetry,
 }: {
   questions: Question[];
@@ -18,6 +19,8 @@ export function QuizResult({
   unlocked: number;
   back: BackLink;
   disabled: boolean;
+  /** The server refused a new attempt, so retrying cannot help. */
+  locked: boolean;
   onRetry(): void;
 }) {
   // XP is known only for answers given on this visit, not for a restored quiz.
@@ -41,7 +44,7 @@ export function QuizResult({
         </p>
       )}
       <div className="flex flex-wrap gap-3">
-        {!passed && (
+        {!passed && !locked && (
           <Button disabled={disabled} onClick={onRetry}>
             Try again
           </Button>

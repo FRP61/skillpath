@@ -4,9 +4,10 @@ import { WakeScreen } from "@/features/system/WakeScreen";
 
 export function App() {
   const { pathname } = useLocation();
+  const gallery = import.meta.env.DEV && /^\/dev\/ui\/*$/i.test(pathname);
   return (
     <>
-      {!/^\/dev\/ui\/*$/i.test(pathname) && <WakeScreen />}
+      {!gallery && <WakeScreen />}
       <AppRoutes />
     </>
   );

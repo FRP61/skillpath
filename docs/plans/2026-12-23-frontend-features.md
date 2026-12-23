@@ -12,7 +12,7 @@ to `/dev/ui`. No new packages.
 
 ## Rules that apply to every batch
 
-- Every `POST /session` creates a new student. Nothing calls it on page load. A `401 session_required` on a protected
+- Every `POST /session` creates a new student. Never start a session proactively on page load. A `401 session_required` on a protected
   request is recovered once with `withSessionRetry`, except where a 401 means "new visitor" (see batch 4).
 - AI calls (level test, practice, explain, cards, placement) start from a click, never from an effect. On 429, 502
   or 503 the typed text stays, and `Retry-After` is shown.
@@ -24,7 +24,9 @@ to `/dev/ui`. No new packages.
 
 Each batch is one pull request, merged only after the owner says so.
 
-1. **Blockers and audit fixes.** Player on `youtube-nocookie.com`; AI labels on tutor answers and quiz; a 404 page;
+1. **Blockers and audit fixes.** Load the YouTube API and the `youtube-nocookie.com` player only on Play or a
+   tutor or quiz timestamp. Keep the existing automatic video suggestion on `409 no_video_chosen`.
+   AI labels on tutor answers and quiz; a 404 page;
    `/dev/ui` only in development; no retry on `skill_locked`; no `NaN` in the XP bar; security headers in
    `vercel.json`; `LessonPage` split; legal footer no longer adds a scroll to full-height screens.
 2. **Start of the path.** Level test between the goal and the map (`POST /level-tests`, then submit), always with

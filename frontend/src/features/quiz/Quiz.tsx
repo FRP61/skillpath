@@ -41,6 +41,7 @@ export function Quiz({
   const [quiz, setQuiz] = useState<Attempt>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [locked, setLocked] = useState(false);
   const pending = useRef<AbortController | null>(null);
   useEffect(() => () => pending.current?.abort(), []);
   async function run(action: "start" | "retry" | Schema["AnswerRequest"]) {
@@ -50,9 +51,11 @@ export function Quiz({
     const { signal } = controller;
     setBusy(true);
     setError("");
+    setLocked(false);
     function fail(response: Response, detail: unknown) {
       if (response.status === 404 && detail === "quiz_not_found")
         setQuiz(undefined);
+      setLocked(detail === "skill_locked");
       setError(errorMessage(response, detail, "quiz"));
     }
     try {
@@ -155,7 +158,12 @@ export function Quiz({
   }, [quiz, current, passed, done, disabled, client, onPassed]);
   return (
     <section className="space-y-6 border-t border-line pt-8">
-      <h2 className="text-2xl tracking-tight">Quiz</h2>
+      <div>
+        <h2 className="text-2xl tracking-tight">Quiz</h2>
+        <p className="mt-2 text-sm text-muted">
+          AI-generated quiz. It can contain mistakes.
+        </p>
+      </div>
       {!quiz ? (
         <Button disabled={busy || disabled} onClick={() => void run("start")}>
           Start quiz
@@ -217,6 +225,7 @@ export function Quiz({
               unlocked={final?.unlocked_skill_ids.length ?? 0}
               back={back}
               disabled={busy || disabled}
+              locked={locked}
               onRetry={() => void run("retry")}
             />
           )}

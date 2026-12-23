@@ -178,6 +178,7 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
   vi.stubGlobal("YT", {
     Player: class {
       seekTo = seekTo;
+      playVideo() {}
       destroy() {}
       constructor(_: unknown, options: { events: { onReady(): void } }) {
         // YouTube calls back later, once the constructor has returned.
@@ -234,6 +235,11 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
   expect(location.pathname).toBe("/skills/" + vectorsId);
   expect(document.title).toBe("Vectors · SkillPath");
   screen.getByText("CC BY-NC-SA 4.0");
+  // The player loads only when the student asks for the video.
+  expect(playerReady).not.toHaveBeenCalled();
+  fireEvent.click(
+    screen.getByRole("button", { name: "Play video: Vectors in one lecture" }),
+  );
   await waitFor(() => expect(playerReady).toHaveBeenCalled());
 
   // Tutor: the timecode plays the cited second.

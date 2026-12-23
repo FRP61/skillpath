@@ -27,14 +27,21 @@ const answer = {
 };
 const post = vi.fn<(request: Request) => Promise<Response>>();
 const seek = vi.fn();
-let ready: () => void;
+let ready: (() => void) | undefined;
+let fail: (() => void) | undefined;
 async function open() {
+  ready = fail = undefined;
   vi.stubGlobal("YT", {
     Player: class {
-      constructor(_: unknown, options: { events: { onReady: () => void } }) {
+      constructor(
+        _: unknown,
+        options: { events: { onReady: () => void; onError: () => void } },
+      ) {
         ready = options.events.onReady;
+        fail = options.events.onError;
       }
       seekTo = seek;
+      playVideo = vi.fn();
       destroy = vi.fn();
     },
   });
@@ -84,7 +91,7 @@ afterEach(() => {
   post.mockReset();
   seek.mockClear();
 });
-it("posts once and offers a timed link until ready, then seeks from either control", async () => {
+it("posts once, loads the player on the first jump and seeks from either control", async () => {
   vi.spyOn(navigator, "language", "get").mockReturnValue("UK-UA");
   post.mockResolvedValueOnce(Response.json(answer));
   await open();
@@ -100,14 +107,24 @@ it("posts once and offers a timed link until ready, then seeks from either contr
   expect(buttons).toHaveLength(2);
   expect(buttons[0]!.getAttribute("aria-label")).toBe("[2] Jump to 12:34");
   fireEvent.click(buttons[0]!);
-  expect(screen.getByRole("link", { name: /12:34/ }).getAttribute("href")).toBe(
-    "https://www.youtube.com/watch?v=abcdefghijk&t=754s",
-  );
-  act(() => ready());
+  await waitFor(() => expect(ready).toBeTruthy());
+  expect(seek).not.toHaveBeenCalled();
+  act(() => ready!());
+  expect(seek).toHaveBeenCalledExactlyOnceWith(754, true);
   for (const button of buttons) fireEvent.click(button);
-  expect(seek).toHaveBeenCalledTimes(2);
-  expect(seek).toHaveBeenCalledWith(754, true);
+  expect(seek).toHaveBeenCalledTimes(3);
 });
+it.each([true, false])(
+  "labels an answer as AI-generated when from_source is %s",
+  async (from_source) => {
+    post.mockResolvedValueOnce(Response.json({ ...answer, from_source }));
+    await open();
+    expect(screen.queryByText(/AI tutor/)).toBeNull();
+    ask();
+    const label = await screen.findByText("AI tutor. It can make mistakes.");
+    expect(screen.getByRole("article").contains(label)).toBe(true);
+  },
+);
 it("checks trimmed code points and suppresses unsupported sources", async () => {
   vi.spyOn(navigator, "language", "get").mockReturnValue("ja-JP");
   post.mockResolvedValueOnce(Response.json({ ...answer, from_source: false }));
@@ -147,6 +164,7 @@ it.each([
   [503, "1.5", "ai_unavailable", /moment/, true],
   [502, "", "ai_invalid_output", /answer/i, true],
   [409, "", "no_video_chosen", /choose a video/i, false],
+  [409, "", "skill_locked", /locked/i, false],
   [404, "", "skill_not_found", /not found/i, false],
   [
     422,
@@ -220,7 +238,7 @@ it("clears history and aborts stale answers on video changes and navigation", as
   expect(post.mock.calls[2]![0].signal.aborted).toBe(true);
   await act(async () => finish(Response.json(answer)));
 });
-it("shows the player on a jump, but stays at the link while it cannot play", async () => {
+it("shows the player on a jump, but stays at the link when it cannot play", async () => {
   const scroll = vi.fn();
   Element.prototype.scrollIntoView = scroll;
   try {
@@ -229,14 +247,15 @@ it("shows the player on a jump, but stays at the link while it cannot play", asy
     ask();
     const [chip] = await screen.findAllByRole("button", { name: /12:34/ });
     fireEvent.click(chip!);
-    screen.getByRole("link", { name: /12:34/ });
-    expect(scroll).not.toHaveBeenCalled();
-    act(() => ready());
-    fireEvent.click(chip!);
     expect(scroll).toHaveBeenCalledExactlyOnceWith({ block: "nearest" });
     expect(scroll.mock.contexts[0]).toBe(
       container.querySelector('[data-slot="player"]'),
     );
+    await waitFor(() => expect(fail).toBeTruthy());
+    act(() => fail!());
+    screen.getByRole("link", { name: /12:34/ });
+    fireEvent.click(chip!);
+    expect(scroll).toHaveBeenCalledOnce();
   } finally {
     Reflect.deleteProperty(Element.prototype, "scrollIntoView");
   }

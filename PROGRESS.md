@@ -282,3 +282,12 @@
   Problems found with the real model, not by tests: the right option sat mostly in one place, one answer number pointed at a wrong option, and a retake repeated all 8 questions. All three are fixed by the output shape and a validator.
   Also (PR #22): beginners were offered CS50P lecture 8, because a course that repeats its name in every title crowded lecture 0 out of the candidates.
   Not verified: the screen (not built), the demo warm-up does not take the test.
+
+- **2026-12-23, Frontend batch 1 (branch `feat/frontend-skeleton`, plan `docs/plans/2026-12-23-frontend-features.md`).** Builder: Claude Opus, run as a subagent.
+  Done: player on `youtube-nocookie.com`; "AI tutor" and "AI-generated quiz" labels; 404 page; `/dev/ui` only in development (its code is not in the production build); no "Try again" on `409 skill_locked` in the tutor and in the quiz result; no `NaN` in the XP bar; security headers with a CSP in `vercel.json`; `LessonPage` split into `useLesson`, `Lesson`, `LessonVideo` and `LessonBlocked`; the footer fits the window on `/` and `/start` on a desktop.
+  How it works: the page shell in `main.tsx` is a flex column as high as the window; each page grows and the footer takes the rest. `import.meta.env.DEV` is replaced with `false` in a build, so the bundler drops the gallery import.
+  Checked on the production build with the headers from `vercel.json`, stub API answers and a real video: it plays, a timecode jumps to 12:34, the map draws, no CSP violations.
+  Problem: `www.youtube.com/iframe_api` sets five `.youtube.com` cookies as soon as it loads, even with a nocookie player. So the lesson shows a cover (`PlayerCover`) and loads the API only on Play or on a timecode; the player remembers the requested second until it is ready. The cover has no YouTube thumbnail, so nothing at all goes to Google before that click. Another video starts behind its own cover.
+  Checked in a clean Chrome profile: no foreign requests and no cookies before the click, the video plays with sound after one click. In an automated Chrome YouTube holds back video that starts in the middle (also on a bare page without our code), so check timecodes in a normal browser.
+  Not verified: the headers on Vercel itself, the real backend. An unknown address shows the 404 page but Vercel answers with status 200 because of the rewrite.
+  Review: a late ready event could start playback after an error or timeout. The failed player is now destroyed and ignores late events. Added regression tests and clarified when YouTube can set cookies.

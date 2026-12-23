@@ -8,7 +8,7 @@ import { usePageTitle } from "@/lib/usePageTitle";
 export function Home() {
   usePageTitle();
   return (
-    <main className="relative flex min-h-dvh flex-col overflow-hidden px-6 pt-8 lg:px-[7vw] lg:py-16">
+    <main className="relative flex shrink-0 grow flex-col overflow-hidden px-6 pt-8 lg:px-[7vw] lg:py-[min(4rem,7dvh)]">
       <Logo className="self-start lg:text-4xl" />
       <div className="my-12 w-full max-w-xl lg:my-auto lg:w-[38vw] lg:max-w-2xl">
         <h1 className="text-[clamp(2.25rem,4.2vw,4.5rem)] leading-[1.1] tracking-tight text-balance">

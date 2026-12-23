@@ -1,5 +1,6 @@
 interface Player {
   seekTo(seconds: number, allowSeekAhead: boolean): void;
+  playVideo(): void;
   destroy(): void;
 }
 interface YouTube {
@@ -7,6 +8,7 @@ interface YouTube {
     element: HTMLElement,
     options: {
       videoId: string;
+      host: string;
       playerVars: {
         cc_load_policy: 1;
         cc_lang_pref?: string;
