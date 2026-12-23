@@ -64,6 +64,17 @@ def _strip_code_fence(text: str) -> str:
     return match.group(1) if match else text
 
 
+def _unescape(text: str) -> str:
+    """Prompts send <, > and & as entities, models copy them back and the screen shows them as
+    they are. Only these three: html.unescape would also rewrite "&region" in a URL.
+    shortcut: a lesson about HTML entities loses them; decode per field if such a course comes."""
+    return text.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+
+
+def _clean(output: str) -> str:
+    return _unescape(_strip_code_fence(output))
+
+
 class AIGateway:
     def __init__(
         self, completion: Completion, cache: AICache, budget: AiBudget | None = None
@@ -105,7 +116,7 @@ class AIGateway:
 
         output = await self._complete(task, messages)
         try:
-            result = response_model.model_validate_json(_strip_code_fence(output))
+            result = response_model.model_validate_json(_clean(output))
         except ValidationError as error:
             # One retry: show the model its own answer and the validation error.
             retry = [
@@ -119,7 +130,7 @@ class AIGateway:
             ]
             output = await self._complete(task, retry)
             try:
-                result = response_model.model_validate_json(_strip_code_fence(output))
+                result = response_model.model_validate_json(_clean(output))
             except ValidationError as second_error:
                 raise AIInvalidOutputError(_describe(second_error)) from None
 
