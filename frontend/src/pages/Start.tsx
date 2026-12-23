@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router";
 import { Brackets } from "@/components/ui/brackets";
 import { Logo } from "@/components/ui/logo";
-import { GoalForm } from "@/features/goal/GoalForm";
+import { StartFlow } from "@/features/goal/StartFlow";
 import { usePageTitle } from "@/lib/usePageTitle";
 
 export function Start() {
@@ -10,11 +10,8 @@ export function Start() {
   return (
     <main className="relative flex shrink-0 grow flex-col overflow-hidden px-6 py-8 lg:px-[7vw] lg:py-[min(4rem,7dvh)]">
       <Logo className="self-start lg:text-3xl" />
-      <div className="relative z-10 my-12 w-full max-w-xl lg:my-auto lg:w-[38vw] lg:max-w-2xl lg:py-8">
-        <h1 className="mb-10 text-[clamp(2.25rem,4.2vw,4.5rem)] leading-[1.1] tracking-tight text-balance">
-          What goal are you working toward?
-        </h1>
-        <GoalForm
+      <div className="relative z-10 my-12 w-full max-w-xl lg:my-auto lg:w-[38vw] lg:max-w-2xl lg:py-5">
+        <StartFlow
           onCreated={(id) => {
             void navigate(`/goals/${id}`);
           }}

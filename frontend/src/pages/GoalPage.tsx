@@ -1,10 +1,13 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { ArrowLeft } from "lucide-react";
-import { Link, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "@/api/client";
 import { Button, buttonStyles } from "@/components/ui/button";
 import { ErrorMessage, Loading, NotFound } from "@/components/ui/message";
+import { StepHeading } from "@/components/ui/step-heading";
+import { RetakeTest } from "@/features/level-test/RetakeTest";
+import { useLevelTest } from "@/features/level-test/useLevelTest";
 import { SkillDetails } from "@/features/roadmap/SkillDetails";
 import { SkillRoute } from "@/features/roadmap/SkillRoute";
 import { initialSkill } from "@/features/roadmap/requirements";
@@ -44,6 +47,12 @@ function errorMessage(error: unknown) {
 
 export function GoalPage() {
   const { id = "" } = useParams();
+  // The key drops an unfinished level test when another map opens.
+  return <GoalMap key={id} id={id} />;
+}
+
+function GoalMap({ id }: { id: string }) {
+  const navigate = useNavigate();
   const valid = uuid.test(id);
   const [picked, setPicked] = useState<{ id: string; pointer: boolean }>();
   const pick = (id: string, pointer: boolean) => setPicked({ id, pointer });
@@ -58,6 +67,9 @@ export function GoalPage() {
     retry: false,
   });
   usePageTitle(data?.goal);
+  const retake = useLevelTest(data?.goal ?? "");
+  // Undefined until the first retake, so a freshly opened map does not take the focus.
+  const [retaking, setRetaking] = useState<boolean>();
   // Match the layout: only the first occurrence of each id is visible.
   const skills = (data?.skills ?? []).filter(
     (skill, i, all) => all.findIndex((s) => s.id === skill.id) === i,
@@ -72,6 +84,22 @@ export function GoalPage() {
     if (picked?.pointer)
       details.current?.scrollIntoView?.({ block: "nearest" });
   }, [picked]);
+  if (data && retaking)
+    return (
+      <main className="mx-auto w-full max-w-6xl grow px-6 pt-8 pb-12">
+        <div className="max-w-2xl">
+          <RetakeTest
+            goal={data.goal}
+            test={retake}
+            onClose={() => {
+              retake.cancel();
+              setRetaking(false);
+            }}
+            onCreated={(goalId) => void navigate("/goals/" + goalId)}
+          />
+        </div>
+      </main>
+    );
   return (
     <main className="mx-auto w-full max-w-6xl grow px-6 pt-8 pb-12">
       <div className="flex flex-wrap items-start gap-x-4 gap-y-2">
@@ -85,14 +113,27 @@ export function GoalPage() {
         </Link>
         {data && (
           <>
-            <h1 className="min-w-0 flex-1 text-3xl leading-11 tracking-tight wrap-anywhere sm:text-4xl sm:leading-11">
+            <StepHeading
+              focus={retaking === false}
+              className="min-w-0 flex-1 leading-11 text-wrap sm:leading-11"
+            >
               {data.goal}
-            </h1>
+            </StepHeading>
             {skills.length > 0 && (
               <p className="w-full text-muted tabular-nums sm:w-auto sm:leading-11">
                 {completed} of {skills.length} skills completed
               </p>
             )}
+            <Button
+              variant="secondary"
+              className="min-h-11"
+              onClick={() => {
+                setRetaking(true);
+                retake.start();
+              }}
+            >
+              Retake level test
+            </Button>
           </>
         )}
       </div>

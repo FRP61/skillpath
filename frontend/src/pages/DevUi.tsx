@@ -6,10 +6,12 @@ import { Card } from "@/components/ui/card";
 import { Brackets } from "@/components/ui/brackets";
 import { ErrorMessage, Loading } from "@/components/ui/message";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { Logo } from "@/components/ui/logo";
 import { Radio } from "@/components/ui/radio";
 import { Progress } from "@/components/ui/progress";
 import { TimeChip } from "@/features/lesson/TimeChip";
+import { QuestionForm } from "@/features/level-test/QuestionForm";
 import { timestamp } from "@/features/lesson/useVideoJump";
 import { SkillButton } from "@/features/roadmap/SkillButton";
 import type { RoadmapSkill } from "@/lib/roadmap-layout";
@@ -34,6 +36,7 @@ export function DevUi() {
   const [xp, setXp] = useState(60);
   const [skillId, setSkillId] = useState("Image filters");
   const [jumped, setJumped] = useState<number>();
+  const [choice, setChoice] = useState<number>();
   const done = xp === 100;
   usePageTitle("Components");
   return (
@@ -64,12 +67,17 @@ export function DevUi() {
                 <RotateCcw aria-hidden="true" size={18} />
                 Reset
               </Button>
+              <Button variant="quiet">Skip the test</Button>
             </Card>
           </section>
           <section>
             <h2>Fields</h2>
             <Card className="grid min-h-40 gap-4">
               <Input aria-label="Goal" placeholder="Learn photography" />
+              <Textarea
+                aria-label="Job posting"
+                placeholder="Paste the text of a job or internship"
+              />
               <div className="flex flex-wrap gap-x-8 gap-y-2">
                 {["Beginner", "Some experience"].map((label, i) => (
                   <label
@@ -166,6 +174,26 @@ export function DevUi() {
               <Loading>Loading lesson…</Loading>
               <ErrorMessage>Check your connection and try again.</ErrorMessage>
             </Card>
+          </section>
+          <section>
+            <h2>Level test question</h2>
+            <QuestionForm
+              question={{
+                prompt: "What does the dot product of two unit vectors show?",
+                options: [
+                  "The angle between them",
+                  "Their combined length",
+                  "The area between them",
+                ],
+              }}
+              number={3}
+              total={8}
+              choice={choice}
+              onChoose={setChoice}
+              onNext={() => setChoice(undefined)}
+            >
+              <Button variant="secondary">Back</Button>
+            </QuestionForm>
           </section>
         </div>
       </div>

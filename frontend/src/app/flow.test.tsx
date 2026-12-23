@@ -75,7 +75,8 @@ it("creates a session after 401, retries the goal and opens its skill map", asyn
   expect(location.pathname).toBe("/start");
   expect(calls).toEqual([]);
   fireEvent.change(screen.getByRole("textbox"), { target: { value: goal } });
-  fireEvent.click(screen.getByRole("button"));
+  fireEvent.click(screen.getByRole("button", { name: "Skip the test" }));
+  fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
   await screen.findByRole(
     "button",
     { name: "Vectors, open" },

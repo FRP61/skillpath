@@ -10,6 +10,9 @@ export const buttonStyles = cva(
       variant: {
         primary: "bg-accent text-on-accent not-disabled:hover:bg-accent/90",
         secondary: "border border-field not-disabled:hover:bg-surface",
+        // For the way around the main action, such as "Skip the test".
+        quiet:
+          "text-muted not-disabled:hover:bg-surface not-disabled:hover:text-text disabled:bg-transparent",
       },
       size: {
         default: "min-h-12 px-6 py-2 text-base",
