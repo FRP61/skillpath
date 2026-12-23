@@ -1,4 +1,4 @@
-import { Check, LockKeyhole } from "lucide-react";
+import { Check, LockKeyhole, PencilLine } from "lucide-react";
 import { Brackets } from "@/components/ui/brackets";
 import { cn } from "@/components/ui/utils";
 import type { RoadmapSkill } from "@/lib/roadmap-layout";
@@ -22,11 +22,11 @@ export function SkillButton({
   onSelect(skillId: string, pointer: boolean): void;
   className?: string;
 }) {
-  const { status, name } = skill;
+  const { status, name, practice_done } = skill;
   return (
     <button
       type="button"
-      aria-label={`${name}, ${statusNames[status]}`}
+      aria-label={`${name}, ${statusNames[status]}${practice_done ? ", practice passed" : ""}`}
       aria-pressed={selected}
       title={name}
       onClick={(event) => onSelect(skill.id, event.detail > 0)}
@@ -50,6 +50,14 @@ export function SkillButton({
         )}
         {status === "open" && selected && (
           <span className="size-5 rounded-full bg-accent" />
+        )}
+        {practice_done && (
+          <span
+            data-slot="practice"
+            className="absolute -right-2.5 -bottom-2 grid size-6 place-items-center rounded-full border-2 border-accent bg-page text-accent"
+          >
+            <PencilLine aria-hidden="true" size={12} strokeWidth={2.5} />
+          </span>
         )}
         {selected && (
           <Brackets

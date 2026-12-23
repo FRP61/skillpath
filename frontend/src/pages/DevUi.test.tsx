@@ -20,6 +20,7 @@ it("labels each component group", () => {
     "Brackets",
     "States",
     "Level test question",
+    "Answer and review",
   ]) {
     expect(screen.getByRole("heading", { name, level: 2 })).toBeDefined();
   }
@@ -45,7 +46,10 @@ it("updates and resets the lesson preview at /dev/ui", async () => {
 
 it("shows every map node state and lets one be selected", () => {
   render(<DevUi />);
-  screen.getByRole("button", { name: "Vectors, completed", pressed: false });
+  screen.getByRole("button", {
+    name: "Vectors, completed, practice passed",
+    pressed: false,
+  });
   screen.getByRole("button", { name: "Image filters, open", pressed: true });
   fireEvent.click(
     screen.getByRole("button", { name: "Edge detection, locked" }),
@@ -70,4 +74,15 @@ it("lets the sample question be answered", () => {
   fireEvent.click(option);
   expect(option.checked).toBe(true);
   expect(next.hasAttribute("disabled")).toBe(false);
+});
+
+it("checks the length of the sample answer and shows a review", () => {
+  render(<DevUi />);
+  fireEvent.click(screen.getByRole("button", { name: "Submit for review" }));
+  screen.getByText("Write between 20 and 4,000 characters.");
+  fireEvent.change(screen.getByLabelText("Your answer"), {
+    target: { value: "The angle shows how close they are." },
+  });
+  fireEvent.click(screen.getByRole("button", { name: "Submit for review" }));
+  screen.getByRole("heading", { name: "Not passed yet · 1 of 2 criteria met" });
 });

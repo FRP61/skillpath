@@ -21,6 +21,7 @@ const filtersId = "0b0f7a52-3c51-4a39-8b51-5a1a6d1f0c02";
 const videoId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a03";
 const goal = "Computer Vision Engineer";
 const testId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a04";
+const homeworkId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a05";
 const quote = "A vector is an ordered list of numbers.";
 
 /** A small backend in memory: passing the quiz finishes Vectors and opens Filters. */
@@ -30,6 +31,7 @@ function createServer() {
   const unexpected: string[] = [];
   let session = false;
   let passed = false;
+  let practised = false;
 
   const skill = (
     id: string,
@@ -42,7 +44,7 @@ function createServer() {
     status,
     requires,
     description: "About " + name,
-    practice_done: false,
+    practice_done: practised && id === vectorsId,
   });
 
   const routes: Record<string, () => unknown> = {
@@ -65,9 +67,9 @@ function createServer() {
     "GET /me/progress": () =>
       ({
         level: 1,
-        xp: passed ? 60 : 0,
-        xp_into_level: passed ? 60 : 0,
-        xp_for_next_level: passed ? 40 : 100,
+        xp: (passed ? 60 : 0) + (practised ? 30 : 0),
+        xp_into_level: (passed ? 60 : 0) + (practised ? 30 : 0),
+        xp_for_next_level: 100 - (passed ? 60 : 0) - (practised ? 30 : 0),
         streak_days: passed ? 1 : 0,
       }) satisfies Schema["ProgressResponse"],
     [`GET /goals/${goalId}/roadmap`]: () =>
@@ -133,6 +135,38 @@ function createServer() {
         xp_earned: 60,
         review_card_added: false,
       } satisfies Schema["AnswerResponse"];
+    },
+    [`POST /skills/${vectorsId}/explain`]: () =>
+      ({
+        verdict: "partly",
+        got_right: ["It is a list"],
+        gaps: [{ point: "What the numbers mean", start_seconds: 120 }],
+        next_step: "Watch that minute again.",
+      }) satisfies Schema["ExplainResponse"],
+    [`POST /skills/${vectorsId}/homework`]: () =>
+      ({
+        id: homeworkId,
+        skill_id: vectorsId,
+        title: "Compare two songs",
+        task: "Describe two songs as vectors.",
+        steps: ["Pick two songs", "Write the numbers"],
+        criteria: ["Uses two vectors", "Explains the numbers"],
+        minutes: 15,
+        hint: "Start with tempo.",
+        practice_done: practised,
+        attempts: 0,
+      }) satisfies Schema["HomeworkView"],
+    [`POST /homework/${homeworkId}/submit`]: () => {
+      practised = true;
+      return {
+        passed: true,
+        criteria: ["Uses two vectors", "Explains the numbers"].map(
+          (criterion) => ({ criterion, met: true, comment: "Clear." }),
+        ),
+        summary: "Both songs are described well.",
+        next_step: "Try three songs.",
+        xp_earned: 30,
+      } satisfies Schema["ReviewResponse"];
     },
   };
 
@@ -282,6 +316,19 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
     question: "What is a vector?",
   });
 
+  // Explain it back: the gap leads to its second of the video.
+  const explanation = "A vector is a list of numbers, for example a position.";
+  fireEvent.change(screen.getByLabelText("Your explanation"), {
+    target: { value: explanation },
+  });
+  fireEvent.click(screen.getByRole("button", { name: "Check my explanation" }));
+  await screen.findByRole("heading", { name: "Partly right" });
+  fireEvent.click(screen.getByRole("button", { name: /^Jump to 02:00/ }));
+  expect(seekTo).toHaveBeenLastCalledWith(120, true);
+  expect(server.bodies[`POST /skills/${vectorsId}/explain`]).toEqual({
+    explanation,
+  });
+
   // Quiz.
   fireEvent.click(screen.getByRole("button", { name: "Start quiz" }));
   fireEvent.click(
@@ -296,6 +343,21 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
     choice_index: 0,
   });
 
+  // Practice: a passed task adds XP to the header.
+  fireEvent.click(screen.getByRole("button", { name: "Get a practice task" }));
+  await screen.findByRole("heading", { name: "Compare two songs" });
+  const work = "Song one is (120, 0.8) and song two is (90, 0.3).";
+  fireEvent.change(screen.getByLabelText("Your answer"), {
+    target: { value: work },
+  });
+  fireEvent.click(screen.getByRole("button", { name: "Submit for review" }));
+  await screen.findByRole("heading", { name: "Passed · 2 of 2 criteria met" });
+  await screen.findByText("90 XP");
+  expect(server.bodies[`POST /homework/${homeworkId}/submit`]).toEqual({
+    kind: "text",
+    content: work,
+  });
+
   // Back to the map: the skill is done and the next one is open.
   fireEvent.click(
     within(result.closest("section")!).getByRole("link", {
@@ -304,9 +366,11 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
   );
   await screen.findByText("1 of 2 skills completed");
   expect(location.pathname).toBe("/goals/" + goalId);
-  await screen.findByRole("button", { name: "Vectors, completed" });
+  await screen.findByRole("button", {
+    name: "Vectors, completed, practice passed",
+  });
   await screen.findByRole("button", { name: "Filters, open", pressed: true });
-  await screen.findByText("60 XP");
+  await screen.findByText("90 XP");
   expect(document.title).toBe(goal + " · SkillPath");
   expect(server.unexpected).toEqual([]);
   expect(server.calls.filter((call) => call.startsWith("POST "))).toEqual([
@@ -314,8 +378,11 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
     "POST /session",
     "POST /goals",
     `POST /skills/${vectorsId}/tutor`,
+    `POST /skills/${vectorsId}/explain`,
     `POST /skills/${vectorsId}/quiz`,
     "POST /quizzes/quiz-1/answer",
+    `POST /skills/${vectorsId}/homework`,
+    `POST /homework/${homeworkId}/submit`,
   ]);
 }, 60_000);
 

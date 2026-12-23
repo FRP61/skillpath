@@ -10,9 +10,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { Logo } from "@/components/ui/logo";
 import { Radio } from "@/components/ui/radio";
 import { Progress } from "@/components/ui/progress";
+import { AnswerForm } from "@/features/lesson/AnswerForm";
 import { TimeChip } from "@/features/lesson/TimeChip";
 import { QuestionForm } from "@/features/level-test/QuestionForm";
 import { timestamp } from "@/features/lesson/useVideoJump";
+import { PracticeReview } from "@/features/practice/PracticeReview";
 import { SkillButton } from "@/features/roadmap/SkillButton";
 import type { RoadmapSkill } from "@/lib/roadmap-layout";
 import { usePageTitle } from "@/lib/usePageTitle";
@@ -29,14 +31,26 @@ const skills: RoadmapSkill[] = (
   status,
   description: "",
   requires: [],
-  practice_done: false,
+  practice_done: name === "Vectors",
 }));
+const review = {
+  passed: false,
+  criteria: [
+    { criterion: "Uses two vectors", met: true, comment: "Both are there." },
+    { criterion: "Names the angle", met: false, comment: "No angle yet." },
+  ],
+  summary: "A good start: both songs became vectors.",
+  next_step: "Add the angle between them.",
+  xp_earned: 0,
+};
 
 export function DevUi() {
   const [xp, setXp] = useState(60);
   const [skillId, setSkillId] = useState("Image filters");
   const [jumped, setJumped] = useState<number>();
   const [choice, setChoice] = useState<number>();
+  const [answer, setAnswer] = useState("");
+  const [attempt, setAttempt] = useState(0);
   const done = xp === 100;
   usePageTitle("Components");
   return (
@@ -194,6 +208,24 @@ export function DevUi() {
             >
               <Button variant="secondary">Back</Button>
             </QuestionForm>
+          </section>
+          <section className="space-y-6">
+            <h2>Answer and review</h2>
+            <AnswerForm
+              label="Your answer"
+              min={20}
+              max={4000}
+              value={answer}
+              onValue={setAnswer}
+              onSubmit={() => setAttempt(attempt + 1)}
+              submitLabel="Submit for review"
+              busy={false}
+              busyText="Reviewing your answer…"
+            />
+            <PracticeReview
+              review={attempt ? review : undefined}
+              attempt={attempt}
+            />
           </section>
         </div>
       </div>

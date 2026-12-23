@@ -3,6 +3,7 @@ import {
   ClipboardList,
   LockKeyhole,
   MessageCircle,
+  PencilLine,
   SquarePlay,
 } from "lucide-react";
 import { Link } from "react-router";
@@ -46,6 +47,15 @@ export function SkillDetails({
               {name}
             </li>
           ))}
+          <li className="flex items-center gap-3">
+            <PencilLine
+              aria-hidden="true"
+              size={22}
+              strokeWidth={1.75}
+              className={skill.practice_done ? "text-accent" : undefined}
+            />
+            {skill.practice_done ? "Practice passed" : "Practice"}
+          </li>
         </ul>
       </div>
       {skill.status === "locked" ? (

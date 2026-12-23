@@ -249,9 +249,12 @@ it("leaves guests alone and refreshes after session creation", async () => {
 it("shows progress on the skill map after goal creation", async () => {
   await open("/start");
   expect(requests).toEqual([]);
-  fireEvent.change(screen.getByRole("textbox"), {
-    target: { value: "Study math" },
-  });
+  fireEvent.change(
+    screen.getByRole("textbox", { name: "Your learning goal" }),
+    {
+      target: { value: "Study math" },
+    },
+  );
   fireEvent.click(screen.getByRole("button", { name: "Skip the test" }));
   fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
   await screen.findByText("120 XP");
@@ -293,7 +296,7 @@ it.each([
   await open();
   fireEvent.click(await screen.findByText("Start quiz"));
   await screen.findByText(message);
-  screen.getByRole("textbox");
+  screen.getByRole("textbox", { name: "Your question" });
 });
 it("labels the quiz as AI-generated", async () => {
   await open();
@@ -509,3 +512,19 @@ it("keeps the map destination after the inactive roadmap expires", async () => {
     "/goals/map",
   ]);
 });
+it.each([true, false])(
+  "says whether a missed question became a review card: %s",
+  async (review_card_added) => {
+    start.mockResolvedValue(Response.json(quiz));
+    submit.mockResolvedValue(
+      Response.json({ ...answer, correct: false, review_card_added }),
+    );
+    await open();
+    fireEvent.click(screen.getByText("Start quiz"));
+    fireEvent.click(await screen.findByText("True"));
+    await screen.findByText("Same value");
+    expect(!!screen.queryByText("Added to your review cards")).toBe(
+      review_card_added,
+    );
+  },
+);

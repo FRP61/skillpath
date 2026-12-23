@@ -70,11 +70,11 @@ async function open() {
       </MemoryRouter>
     </QueryClientProvider>,
   );
-  await screen.findByRole("textbox");
+  await screen.findByRole("textbox", { name: "Your question" });
   return view;
 }
 function ask(value = "Why?") {
-  const field = screen.getByRole("textbox");
+  const field = screen.getByRole("textbox", { name: "Your question" });
   fireEvent.change(field, { target: { value } });
   const count = post.mock.calls.length;
   expect(fireEvent.keyDown(field, { key: "Enter", shiftKey: true })).toBe(true);
@@ -143,7 +143,7 @@ it.each([
   { isComposing: false, keyCode: 229 },
 ])("ignores IME confirmation %j", async (event) => {
   await open();
-  const field = screen.getByRole("textbox");
+  const field = screen.getByRole("textbox", { name: "Your question" });
   fireEvent.change(field, { target: { value: "Example" } });
   expect(fireEvent.keyDown(field, { key: "Enter", ...event })).toBe(true);
   expect(post).not.toHaveBeenCalled();

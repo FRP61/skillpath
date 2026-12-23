@@ -1,4 +1,4 @@
-import type { RefObject } from "react";
+import type { ReactNode, RefObject } from "react";
 import { Button } from "@/components/ui/button";
 import { ErrorMessage, Loading } from "@/components/ui/message";
 import { youtubeId } from "@/lib/youtube";
@@ -8,13 +8,18 @@ import { VideoChoices } from "./VideoChoices";
 import { VideoCredit } from "./VideoCredit";
 import { YouTubePlayer, type PlayerHandle } from "./YouTubePlayer";
 
-/** The video column: player, credit, video choice and the lesson's own errors. */
+/**
+ * The video column: player, credit, video choice and the lesson's own errors.
+ * The children come last, close to the player for their timecodes.
+ */
 export function LessonVideo({
   state: { lesson, videos, choosing, setChoosing, busy, error, retry, run },
   player,
+  children,
 }: {
   state: LessonState;
   player: RefObject<PlayerHandle | null>;
+  children?: ReactNode;
 }) {
   // A column taller than the window scrolls inside itself. The negative
   // margin and padding keep focus rings from being cut off.
@@ -69,6 +74,7 @@ export function LessonVideo({
           onChoose={(video_id) => void run({ video_id })}
         />
       )}
+      {children}
     </div>
   );
 }
