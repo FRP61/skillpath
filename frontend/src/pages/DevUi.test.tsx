@@ -19,6 +19,7 @@ it("labels each component group", () => {
     "Map nodes",
     "Brackets",
     "States",
+    "Level test question",
   ]) {
     expect(screen.getByRole("heading", { name, level: 2 })).toBeDefined();
   }
@@ -57,4 +58,16 @@ it("reports the moment of a clicked timecode chip", () => {
   render(<DevUi />);
   fireEvent.click(screen.getByRole("button", { name: "Jump to 1:28:33" }));
   screen.getByText("The video plays from 1:28:33");
+});
+
+it("lets the sample question be answered", () => {
+  render(<DevUi />);
+  const option = screen.getByRole<HTMLInputElement>("radio", {
+    name: "The angle between them",
+  });
+  const next = screen.getByRole("button", { name: "Next" });
+  expect(next.hasAttribute("disabled")).toBe(true);
+  fireEvent.click(option);
+  expect(option.checked).toBe(true);
+  expect(next.hasAttribute("disabled")).toBe(false);
 });

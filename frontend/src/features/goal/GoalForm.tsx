@@ -1,124 +1,145 @@
-import { useRef, useState, type FormEvent } from "react";
-import { api } from "@/api/client";
-import type { components } from "@/api/schema";
-import { ArrowRight } from "lucide-react";
+import { useRef, useState } from "react";
+import { ArrowRight, Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { ErrorMessage, Loading } from "@/components/ui/message";
-import { Radio } from "@/components/ui/radio";
-import { useSession, withSessionRetry } from "@/features/session/useSession";
+import { ErrorMessage } from "@/components/ui/message";
+import { Textarea } from "@/components/ui/textarea";
 
-function errorMessage(response: Response) {
-  switch (response.status) {
-    case 422:
-      return "Check your goal and experience level, then try again.";
-    case 502:
-      return "We couldn't build your skill map. Please try again.";
-    case 429:
-    case 503: {
-      const delay = response.headers.get("Retry-After")?.trim();
-      return delay && /^\d+$/.test(delay)
-        ? `The service is busy. Please try again in ${delay} ${delay === "1" ? "second" : "seconds"}.`
-        : "The service is busy. Please try again later.";
-    }
-    case 401:
-      return "We couldn't start a session. Allow cookies and try again.";
-    default:
-      return "We couldn't save your goal. Please try again.";
+/** Trimmed length in characters, counted as the server does (an emoji is one). */
+const lengthOf = (value: string) => Array.from(value.trim()).length;
+
+/** The first step: the goal and, if there is one, a job posting. Sends nothing itself. */
+export function GoalForm({
+  text,
+  onText,
+  posting,
+  onPosting,
+  onTest,
+  onSkip,
+}: {
+  text: string;
+  onText(value: string): void;
+  posting: string;
+  onPosting(value: string): void;
+  onTest(): void;
+  onSkip(): void;
+}) {
+  const [open, setOpen] = useState(!!posting);
+  // The focus follows a click on Add or Remove, but not the first render.
+  const [toggled, setToggled] = useState(false);
+  const [invalid, setInvalid] = useState<"goal" | "posting">();
+  const goalField = useRef<HTMLInputElement>(null);
+  const postingField = useRef<HTMLTextAreaElement>(null);
+
+  function next(proceed: () => void) {
+    const goal = lengthOf(text);
+    const job = lengthOf(posting);
+    if (goal < 3 || goal > 200) {
+      setInvalid("goal");
+      goalField.current?.focus();
+    } else if (job > 0 && (job < 40 || job > 4000)) {
+      setInvalid("posting");
+      postingField.current?.focus();
+    } else proceed();
   }
-}
-
-export function GoalForm({ onCreated }: { onCreated(goalId: string): void }) {
-  const { ready } = useSession();
-  const [text, setText] = useState("");
-  const [level, setLevel] =
-    useState<components["schemas"]["GoalCreate"]["level"]>("beginner");
-  const submitting = useRef(false);
-  const [pending, setPending] = useState(false);
-  const [error, setError] = useState("");
-  const goal = text.trim();
-  const length = Array.from(goal).length;
-  const invalid = length < 3 || length > 200;
-
-  async function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    if (submitting.current || pending || !ready) return;
-    if (invalid) {
-      setError("Enter a goal between 3 and 200 characters.");
-      return;
-    }
-    setError("");
-    submitting.current = true;
-    setPending(true);
-    try {
-      const result = await withSessionRetry(() =>
-        api.POST("/goals", { body: { text: goal, level } }),
-      );
-      if (result.data) onCreated(result.data.goal_id);
-      else setError(errorMessage(result.response));
-    } catch {
-      setError("Check your internet connection and try again.");
-    } finally {
-      submitting.current = false;
-      setPending(false);
-    }
+  function toggle() {
+    setOpen(!open);
+    setToggled(true);
+    if (open) onPosting("");
+    if (invalid === "posting") setInvalid(undefined);
   }
 
   return (
-    <form onSubmit={submit} className="grid gap-8">
+    <form
+      className="grid gap-6"
+      onSubmit={(event) => {
+        event.preventDefault();
+        next(onTest);
+      }}
+    >
       <div className="grid gap-3">
         <label htmlFor="goal" className="text-muted">
           Your learning goal
         </label>
         <Input
+          ref={goalField}
           id="goal"
           placeholder="Become a computer vision engineer"
           value={text}
-          disabled={pending}
           onChange={(event) => {
-            setText(event.target.value);
-            setError("");
+            onText(event.target.value);
+            setInvalid(undefined);
           }}
-          aria-invalid={!!error && invalid}
+          aria-invalid={invalid === "goal"}
           aria-describedby="goal-help"
         />
         <span id="goal-help" className="text-sm text-muted">
           3 to 200 characters
         </span>
       </div>
-      <fieldset disabled={pending} className="flex flex-wrap gap-x-10 gap-y-1">
-        <legend className="mb-2 text-muted">Your experience</legend>
-        {(["beginner", "some"] as const).map((value) => (
-          <label
-            key={value}
-            className="flex min-h-11 cursor-pointer items-center gap-3"
-          >
-            <Radio
-              name="level"
-              value={value}
-              checked={level === value}
-              onChange={() => {
-                setLevel(value);
-                setError("");
-              }}
-            />
-            {value === "beginner" ? "Beginner" : "Some experience"}
+      {open ? (
+        <div className="grid gap-3">
+          <label htmlFor="posting" className="text-muted">
+            Job posting (optional)
           </label>
-        ))}
-      </fieldset>
-      {error && <ErrorMessage>{error}</ErrorMessage>}
-      <Button
-        type="submit"
-        size="large"
-        className="w-full sm:w-fit"
-        disabled={!ready || pending}
-      >
-        {pending ? "Building your map…" : "Create my skill map"}
-        {!pending && (
-          <ArrowRight aria-hidden="true" size={24} strokeWidth={1.75} />
-        )}
-      </Button>
-      {pending && <Loading>This may take 20 seconds or longer.</Loading>}
+          <Textarea
+            ref={postingField}
+            id="posting"
+            autoFocus={toggled}
+            placeholder="Paste the text of a job or internship"
+            value={posting}
+            onChange={(event) => {
+              onPosting(event.target.value);
+              setInvalid(undefined);
+            }}
+            aria-invalid={invalid === "posting"}
+            aria-describedby="posting-help"
+          />
+          <div className="flex flex-wrap items-center justify-between gap-x-4">
+            <span id="posting-help" className="text-sm text-muted">
+              40 to 4,000 characters
+            </span>
+            <Button variant="quiet" className="-mx-6" onClick={toggle}>
+              Remove job posting
+            </Button>
+          </div>
+        </div>
+      ) : (
+        <Button
+          variant="quiet"
+          className="-ml-6 w-fit"
+          autoFocus={toggled}
+          onClick={toggle}
+        >
+          <Plus aria-hidden="true" size={20} strokeWidth={1.75} />
+          Add a job posting (optional)
+        </Button>
+      )}
+      {invalid && (
+        <ErrorMessage>
+          {invalid === "goal"
+            ? "Enter a goal between 3 and 200 characters."
+            : "Paste between 40 and 4,000 characters of the job posting, or remove it."}
+        </ErrorMessage>
+      )}
+      <div className="grid gap-3">
+        <div className="flex flex-wrap items-center gap-3">
+          <Button type="submit" size="large" className="w-full sm:w-fit">
+            Take the level test
+            <ArrowRight aria-hidden="true" size={24} strokeWidth={1.75} />
+          </Button>
+          <Button
+            variant="quiet"
+            className="w-full sm:w-fit"
+            onClick={() => next(onSkip)}
+          >
+            Skip the test
+          </Button>
+        </div>
+        <p className="text-sm text-muted">
+          8 questions on your goal, so the map starts at your level.
+        </p>
+      </div>
     </form>
   );
 }

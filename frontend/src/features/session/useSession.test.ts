@@ -1,5 +1,5 @@
 import { expect, it, vi, beforeEach } from "vitest";
-import { useSession, withSessionRetry } from "./useSession";
+import { withSessionRetry } from "./useSession";
 const post = vi.hoisted(() => vi.fn());
 vi.mock("@/api/client", () => ({ api: { POST: post } }));
 const required = {
@@ -9,10 +9,6 @@ const required = {
 const ok = { response: new Response(), data: { user_id: "u" } };
 beforeEach(() => {
   post.mockReset().mockResolvedValue(ok);
-});
-it("is ready without creating a session", () => {
-  expect(useSession()).toEqual({ ready: true });
-  expect(post).not.toHaveBeenCalled();
 });
 it("test_with_session_retry_recreates_session_once_on_401", async () => {
   const call = vi.fn().mockResolvedValueOnce(required).mockResolvedValue(ok);

@@ -20,6 +20,7 @@ const vectorsId = "0b0f7a52-3c51-4a39-8b51-5a1a6d1f0c01";
 const filtersId = "0b0f7a52-3c51-4a39-8b51-5a1a6d1f0c02";
 const videoId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a03";
 const goal = "Computer Vision Engineer";
+const testId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a04";
 const quote = "A vector is an ordered list of numbers.";
 
 /** A small backend in memory: passing the quiz finishes Vectors and opens Filters. */
@@ -45,6 +46,21 @@ function createServer() {
   });
 
   const routes: Record<string, () => unknown> = {
+    "POST /level-tests": () =>
+      ({
+        test_id: testId,
+        questions: Array.from({ length: 8 }, (_, i) => ({
+          prompt: "Level question " + (i + 1),
+          options: ["Yes", "No"],
+        })),
+      }) satisfies Schema["LevelTestView"],
+    [`POST /level-tests/${testId}/submit`]: () =>
+      ({
+        correct: 6,
+        total: 8,
+        level: "some",
+        current_level: null,
+      }) satisfies Schema["LevelTestResult"],
     "POST /goals": () => ({ goal_id: goalId }) satisfies Schema["GoalCreated"],
     "GET /me/progress": () =>
       ({
@@ -145,6 +161,9 @@ function createServer() {
   return { fetch, calls, bodies, unexpected };
 }
 
+// The API client keeps the fetch of its first import, so that fetch finds the server here.
+let server: ReturnType<typeof createServer>;
+
 afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
@@ -152,11 +171,12 @@ afterEach(() => {
   history.replaceState(null, "", "/");
 });
 
-it("walks the demo path from the entry screen to a passed quiz and back to the map", async () => {
-  const server = createServer();
+/** Opens the entry screen of the real app on top of the server above. */
+async function openApp() {
+  server = createServer();
   const seekTo = vi.fn();
   vi.stubEnv("VITE_API_URL", "");
-  vi.stubGlobal("fetch", server.fetch);
+  vi.stubGlobal("fetch", (input: Request | string) => server.fetch(input));
   // Node's Request does not accept the relative URLs a browser does.
   vi.stubGlobal(
     "Request",
@@ -200,6 +220,11 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
       </BrowserRouter>
     </QueryClientProvider>,
   );
+  return { seekTo, playerReady };
+}
+
+it("walks the demo path from the entry screen to a passed quiz and back to the map", async () => {
+  const { seekTo, playerReady } = await openApp();
 
   // Entry: no API call before the first goal.
   expect(document.title).toBe("SkillPath");
@@ -211,6 +236,8 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
   fireEvent.change(screen.getByLabelText("Your learning goal"), {
     target: { value: goal },
   });
+  fireEvent.click(screen.getByRole("button", { name: "Skip the test" }));
+  expect(server.calls).toEqual([]);
   fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
 
   // Map.
@@ -289,5 +316,41 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
     `POST /skills/${vectorsId}/tutor`,
     `POST /skills/${vectorsId}/quiz`,
     "POST /quizzes/quiz-1/answer",
+  ]);
+}, 60_000);
+
+it("takes a new visitor through the level test to the map with one session", async () => {
+  await openApp();
+  fireEvent.click(screen.getByRole("link", { name: "Continue as guest" }));
+  fireEvent.change(screen.getByLabelText("Your learning goal"), {
+    target: { value: goal },
+  });
+  expect(server.calls).toEqual([]);
+  fireEvent.click(screen.getByRole("button", { name: "Take the level test" }));
+  for (let n = 1; n <= 8; n++) {
+    await screen.findByRole("heading", { name: "Level question " + n });
+    fireEvent.click(screen.getByRole("radio", { name: n % 2 ? "Yes" : "No" }));
+    fireEvent.click(
+      screen.getByRole("button", { name: n < 8 ? "Next" : "Finish the test" }),
+    );
+  }
+  await screen.findByRole("heading", { name: "6 of 8 correct" });
+  fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
+  await screen.findByRole("heading", { level: 1, name: goal });
+  expect(location.pathname).toBe("/goals/" + goalId);
+  screen.getByRole("button", { name: "Retake level test" });
+
+  expect(server.bodies["POST /level-tests"]).toEqual({ text: goal });
+  expect(server.bodies[`POST /level-tests/${testId}/submit`]).toEqual({
+    answers: [0, 1, 0, 1, 0, 1, 0, 1],
+  });
+  expect(server.bodies["POST /goals"]).toEqual({ text: goal, level: "some" });
+  expect(server.unexpected).toEqual([]);
+  expect(server.calls.filter((call) => call.startsWith("POST "))).toEqual([
+    "POST /level-tests",
+    "POST /session",
+    "POST /level-tests",
+    `POST /level-tests/${testId}/submit`,
+    "POST /goals",
   ]);
 }, 60_000);

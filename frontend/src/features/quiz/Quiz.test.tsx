@@ -252,7 +252,8 @@ it("shows progress on the skill map after goal creation", async () => {
   fireEvent.change(screen.getByRole("textbox"), {
     target: { value: "Study math" },
   });
-  fireEvent.click(screen.getByRole("button"));
+  fireEvent.click(screen.getByRole("button", { name: "Skip the test" }));
+  fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
   await screen.findByText("120 XP");
 });
 it("falls back to UTC once", async () => {

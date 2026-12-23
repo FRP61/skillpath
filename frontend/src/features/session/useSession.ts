@@ -1,9 +1,5 @@
 import { api } from "@/api/client";
 
-export function useSession(): { ready: boolean } {
-  return { ready: true };
-}
-
 let pending: Promise<boolean> | undefined;
 let generation = 0;
 export const sessionEvents = new EventTarget();
