@@ -4,23 +4,23 @@ from pydantic import ValidationError
 from app.ai.outputs import QuizOutput
 
 
-def choice(prompt="What is a kernel?", options=("A", "B", "C"), correct=0, source=None):
+def choice(prompt="What is a kernel?", correct="A", wrong=("B", "C"), source=None):
     return {
         "type": "choice",
         "prompt": prompt,
-        "options": list(options),
-        "correct_index": correct,
+        "correct": correct,
+        "wrong": list(wrong),
         "explanation": "Because.",
         "source": source,
     }
 
 
-def true_false(prompt="A kernel slides over the image.", correct=0, options=("True", "False")):
+def true_false(prompt="A kernel slides over the image.", correct="True", wrong=("False",)):
     return {
         "type": "true_false",
         "prompt": prompt,
-        "options": list(options),
-        "correct_index": correct,
+        "correct": correct,
+        "wrong": list(wrong),
         "explanation": "Because.",
     }
 
@@ -48,49 +48,50 @@ def test_between_three_and_five_questions():
     )
 
 
-@pytest.mark.parametrize("options", [("A", "B"), ("A", "B", "C", "D", "E")])
-def test_choice_questions_have_three_or_four_options(options):
+@pytest.mark.parametrize("wrong", [("B",), ("B", "C", "D", "E")])
+def test_choice_questions_have_three_or_four_options(wrong):
     with pytest.raises(ValidationError):
-        QuizOutput.model_validate(quiz(choice(options=options), *THREE[1:]))
+        QuizOutput.model_validate(quiz(choice(wrong=wrong), *THREE[1:]))
 
 
 def test_options_must_be_different_and_not_empty():
     with pytest.raises(ValidationError):
-        QuizOutput.model_validate(quiz(choice(options=("A", "a", "C")), *THREE[1:]))
+        QuizOutput.model_validate(quiz(choice(wrong=("a", "C")), *THREE[1:]))
     with pytest.raises(ValidationError):
-        QuizOutput.model_validate(quiz(choice(options=("A", " ", "C")), *THREE[1:]))
+        QuizOutput.model_validate(quiz(choice(wrong=("B", " ")), *THREE[1:]))
 
 
-@pytest.mark.parametrize("correct", [-1, 3, 99])
-def test_correct_index_must_point_at_an_option(correct):
-    with pytest.raises(ValidationError):
-        QuizOutput.model_validate(quiz(choice(correct=correct), *THREE[1:]))
+def test_the_server_mixes_the_options_and_knows_the_right_one(monkeypatch):
+    monkeypatch.setattr("app.ai.outputs.shuffle", list.reverse)
+    question = QuizOutput.model_validate(quiz(*THREE)).questions[0]
+    assert question.mixed() == (["C", "B", "A"], 2)
 
 
 @pytest.mark.parametrize(
-    ("options", "correct", "expected"),
+    ("correct", "wrong", "expected"),
     [
-        (("True", "False"), 0, 0),
-        (("False", "True"), 0, 1),  # the model put False first: "False" is still the answer
-        (("False", "True"), 1, 0),
-        (("Yes", "No"), 0, 0),
-        (("No", "Yes"), 0, 1),
-        (("true", "FALSE"), 1, 1),
+        ("True", "False", 0),
+        ("False", "True", 1),
+        ("Yes", "No", 0),
+        ("No", "Yes", 1),
+        ("true", "FALSE", 0),
+        ("FALSE", "true", 1),
+        (False, True, 1),  # a model may write JSON booleans
     ],
 )
-def test_true_false_answers_are_matched_by_their_text_not_their_position(
-    options, correct, expected
-):
-    questions = [*THREE[:2], true_false(options=options, correct=correct)]
+def test_true_false_is_always_shown_as_true_then_false(correct, wrong, expected):
+    questions = [*THREE[:2], true_false(correct=correct, wrong=(wrong,))]
     question = QuizOutput.model_validate(quiz(*questions)).questions[2]
-    assert question.options == ["True", "False"]
-    assert question.correct_index == expected
+    assert question.mixed() == (["True", "False"], expected)
 
 
-@pytest.mark.parametrize("options", [("Maybe", "Sometimes"), ("True", "True"), ("A", "B", "C")])
-def test_true_false_with_other_options_is_rejected(options):
+@pytest.mark.parametrize(
+    ("correct", "wrong"),
+    [("Maybe", ("Sometimes",)), ("Yes", ("Maybe",)), ("True", ("True",)), ("A", ("B", "C"))],
+)
+def test_true_false_with_other_options_is_rejected(correct, wrong):
     with pytest.raises(ValidationError):
-        QuizOutput.model_validate(quiz(*THREE[:2], true_false(options=options)))
+        QuizOutput.model_validate(quiz(*THREE[:2], true_false(correct=correct, wrong=wrong)))
 
 
 def test_prompts_must_be_unique_ignoring_case():

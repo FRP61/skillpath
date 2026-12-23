@@ -76,16 +76,18 @@ async def get_or_create(
         response_model=_exact_model(len(skills)),
         cache_parts={"skills": [f"{s.name}: {s.description}" for s in skills]},
     )
-    questions = [
-        {
-            "skill_id": str(skills[q.skill - 1].id),
-            "skill_name": skills[q.skill - 1].name,
-            "prompt": q.prompt,
-            "options": q.options,
-            "correct_index": q.correct_index,
-        }
-        for q in sorted(output.questions, key=lambda q: q.skill)
-    ]
+    questions = []
+    for q in sorted(output.questions, key=lambda q: q.skill):
+        options, correct_index = q.mixed()
+        questions.append(
+            {
+                "skill_id": str(skills[q.skill - 1].id),
+                "skill_name": skills[q.skill - 1].name,
+                "prompt": q.prompt,
+                "options": options,
+                "correct_index": correct_index,
+            }
+        )
     return _view(await repo.add(goal_id, json.dumps({"questions": questions})))
 
 

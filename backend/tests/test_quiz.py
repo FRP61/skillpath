@@ -12,20 +12,13 @@ MISSING = "00000000-0000-0000-0000-000000000000"
 
 
 def question(prompt, correct=0, source=None, kind="choice"):
-    if kind == "true_false":
-        return {
-            "type": "true_false",
-            "prompt": prompt,
-            "options": ["True", "False"],
-            "correct_index": correct,
-            "explanation": f"Why: {prompt}",
-            "source": source,
-        }
+    """`correct` is where the right answer lands: tests keep the options sorted (conftest)."""
+    options = ["True", "False"] if kind == "true_false" else ["1 one", "2 two", "3 three"]
     return {
-        "type": "choice",
+        "type": kind,
         "prompt": prompt,
-        "options": ["one", "two", "three"],
-        "correct_index": correct,
+        "correct": options[correct],
+        "wrong": [o for i, o in enumerate(options) if i != correct],
         "explanation": f"Why: {prompt}",
         "source": source,
     }

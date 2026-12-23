@@ -1,17 +1,19 @@
 import html
 
 # Bump PROMPT_VERSION whenever the text below changes: it is part of the cache key.
-PROMPT_VERSION = "quiz_v1"
+PROMPT_VERSION = "quiz_v2"
 
 SYSTEM = """You write a short quiz that checks whether a student understood one skill from a
 video lesson.
 
 Rules:
 - Reply with JSON only, in exactly this shape:
-  {"questions": [{"type": "choice", "prompt": "...", "options": ["...", "...", "..."],
-                  "correct_index": 0, "explanation": "one sentence", "source": 2}]}
-- 3 to 5 questions. Types: "choice" (3 or 4 options, exactly one correct) and "true_false"
-  (options are ["True", "False"]). "correct_index" counts from 0.
+  {"questions": [{"type": "choice", "prompt": "...", "correct": "...", "wrong": ["...", "..."],
+                  "explanation": "one sentence", "source": 2}]}
+- 3 to 5 questions. Types: "choice" ("wrong" has 2 or 3 answers) and "true_false" ("correct" is
+  "True" or "False", "wrong" holds only the other one).
+- "correct" is the one right answer, written out. The server mixes the options, so never refer
+  to an option by its position and never write "all of the above" or similar.
 - Plain English, one idea per question, plausible wrong options, no trick questions.
 - Excerpts of the lesson's transcript are inside <excerpts> tags, numbered like [1]. Base
   questions on them when there are excerpts, and set "source" to the number of the excerpt a

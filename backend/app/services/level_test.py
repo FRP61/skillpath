@@ -1,7 +1,6 @@
 """A short test before the map: it measures the level instead of asking for it."""
 
 import json
-from random import shuffle
 from uuid import UUID
 
 from pydantic import model_validator
@@ -42,13 +41,8 @@ def _new_only(asked: list[str]) -> type[LevelTestOutput]:
 
 
 def _stored(question: LevelQuestion) -> dict:
-    options = [question.correct, *question.wrong]
-    shuffle(options)
-    return {
-        "prompt": question.prompt,
-        "options": options,
-        "correct_index": options.index(question.correct),
-    }
+    options, correct_index = question.mixed()
+    return {"prompt": question.prompt, "options": options, "correct_index": correct_index}
 
 
 def _view(test: LevelTest) -> LevelTestView:

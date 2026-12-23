@@ -155,6 +155,12 @@ async def videos(engine):
         await connection.execute(text("delete from sources where id = :id"), {"id": source_id})
 
 
+@pytest.fixture(autouse=True)
+def options_in_sorted_order(monkeypatch):
+    """The server mixes options at random; tests need to know where the right one lands."""
+    monkeypatch.setattr("app.ai.outputs.shuffle", list.sort)
+
+
 @pytest.fixture
 def gateway(app):
     from app.ai.gateway import get_gateway

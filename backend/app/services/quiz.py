@@ -121,12 +121,13 @@ async def get_or_create_quiz(
     stored = []
     for q in output.questions:
         has_source = q.source is not None and 1 <= q.source <= len(excerpts)
+        options, correct_index = q.mixed()
         stored.append(
             {
                 "type": q.type,
                 "prompt": q.prompt,
-                "options": q.options,
-                "correct_index": q.correct_index,
+                "options": options,
+                "correct_index": correct_index,
                 "explanation": q.explanation,
                 "start_seconds": int(excerpts[q.source - 1].start_seconds) if has_source else None,
             }

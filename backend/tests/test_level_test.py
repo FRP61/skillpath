@@ -141,7 +141,7 @@ async def test_only_the_last_three_tests_are_kept_out_of_a_retake(api, gateway, 
 
 
 async def test_the_server_mixes_the_options(api, gateway, created_users, monkeypatch):
-    monkeypatch.setattr("app.services.level_test.shuffle", list.reverse)
+    monkeypatch.setattr("app.ai.outputs.shuffle", list.reverse)
     gateway(questions())
     await start_session(api, created_users)
 

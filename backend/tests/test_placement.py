@@ -20,8 +20,8 @@ def quiz(skills: int = SKILLS) -> PlacementOutput:
                 {
                     "skill": s,
                     "prompt": f"Skill {s} question {n}",
-                    "options": ["right", "wrong", "also wrong"],
-                    "correct_index": 0,
+                    "correct": "1 right",
+                    "wrong": ["2 wrong", "3 also wrong"],
                 }
                 for s in range(1, skills + 1)
                 for n in (1, 2)
@@ -58,6 +58,16 @@ async def test_the_test_is_made_once_and_hides_the_answers(api, gateway, created
     assert [q["skill_name"] for q in body["questions"][:4]] == ["Python"] * 2 + ["Math"] * 2
     assert "correct_index" not in first.text
     assert len([c for c in fake.calls if c["task"] == "placement"]) == 1
+
+
+async def test_the_server_mixes_the_options(api, gateway, created_users, monkeypatch):
+    monkeypatch.setattr("app.ai.outputs.shuffle", list.reverse)
+    _, _, made = await start(api, created_users, gateway)
+
+    body = (await send(api, made.json()["placement_id"], [2] * 10)).json()
+
+    assert made.json()["questions"][0]["options"] == ["3 also wrong", "2 wrong", "1 right"]
+    assert len(body["skipped_skill_ids"]) == SKILLS
 
 
 async def test_known_skills_are_skipped_in_prerequisite_order(api, engine, gateway, created_users):
