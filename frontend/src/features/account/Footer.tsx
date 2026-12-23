@@ -2,7 +2,7 @@ import { useState } from "react";
 import { api } from "@/api/client";
 
 const link =
-  "inline-flex min-h-11 items-center underline underline-offset-4 hover:text-text focus-visible:outline-2 focus-visible:outline-accent disabled:opacity-60";
+  "inline-flex min-h-11 cursor-pointer items-center underline decoration-field underline-offset-4 transition-colors hover:decoration-text disabled:cursor-default disabled:no-underline";
 
 /** Legal links, and the only way an anonymous student can erase their data. */
 export function Footer() {
@@ -27,7 +27,7 @@ export function Footer() {
   }
 
   return (
-    <footer className="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-x-4 px-6 py-4 text-sm text-muted">
+    <footer className="flex flex-wrap items-center gap-x-6 border-t border-line px-6 py-2 text-sm text-muted lg:px-[7vw]">
       <a className={link} href="/privacy.html">
         Privacy
       </a>
@@ -42,7 +42,7 @@ export function Footer() {
       >
         {busy ? "Deleting…" : "Delete my data"}
       </button>
-      <span>
+      <span className="lg:ml-auto">
         This app uses YouTube API Services:{" "}
         <a className={link} href="https://policies.google.com/privacy">
           Google Privacy Policy

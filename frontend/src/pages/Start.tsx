@@ -8,7 +8,7 @@ export function Start() {
   usePageTitle("Set a goal");
   const navigate = useNavigate();
   return (
-    <main className="relative flex min-h-dvh flex-col overflow-hidden px-6 py-8 lg:px-[7vw] lg:py-16">
+    <main className="relative flex shrink-0 grow flex-col overflow-hidden px-6 py-8 lg:px-[7vw] lg:py-[min(4rem,7dvh)]">
       <Logo className="self-start lg:text-3xl" />
       <div className="relative z-10 my-12 w-full max-w-xl lg:my-auto lg:w-[38vw] lg:max-w-2xl lg:py-8">
         <h1 className="mb-10 text-[clamp(2.25rem,4.2vw,4.5rem)] leading-[1.1] tracking-tight text-balance">

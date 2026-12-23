@@ -45,7 +45,7 @@ This list contains only what is implemented.
 ### Skill map and lessons
 - A skill map generated from your goal, with prerequisites, progress and locked skills.
 - Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the author and licence shown.
-- You can pick another video for a skill. The YouTube player is the official one; no video is downloaded.
+- You can pick another video for a skill. The official YouTube player loads in privacy-enhanced mode only when you select Play or a timestamp in the tutor or quiz. The app never downloads videos.
 
 ### AI tutor, quiz and progress
 - **Tutor answers with timestamps** for lectures that have subtitles (281 of the 441 videos). The model only names which excerpt it used; the server turns that number into the real time, so a timestamp cannot be invented.

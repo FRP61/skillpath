@@ -18,7 +18,10 @@ export function TutorAnswer({
   const { answer, citations, from_source } = response;
   return (
     <>
-      {!from_source && <p className="text-sm text-muted">Not from the video</p>}
+      <div className="flex flex-wrap gap-x-4 text-sm text-muted">
+        <p>AI tutor. It can make mistakes.</p>
+        {!from_source && <p>Not from the video</p>}
+      </div>
       <p dir="auto" className="leading-8 whitespace-pre-wrap">
         {from_source
           ? parseMarkers(answer, citations).map((part, i) =>

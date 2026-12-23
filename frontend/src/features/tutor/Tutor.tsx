@@ -61,7 +61,11 @@ export function Tutor({
           message: errorMessage(response, error?.detail, "tutor"),
           retry:
             ![401, 404, 422, 429].includes(response.status) &&
-            !(response.status === 409 && error?.detail === "no_video_chosen"),
+            !(
+              response.status === 409 &&
+              (error?.detail === "no_video_chosen" ||
+                error?.detail === "skill_locked")
+            ),
         });
         return;
       }

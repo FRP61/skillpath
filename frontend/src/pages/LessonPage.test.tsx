@@ -51,6 +51,28 @@ afterEach(() => {
   vi.resetAllMocks();
   vi.unstubAllGlobals();
 });
+async function play(title: string) {
+  fireEvent.click(
+    await screen.findByRole("button", { name: "Play video: " + title }),
+  );
+}
+it("suggests once after no_video_chosen in StrictMode without starting a session", async () => {
+  api.GET.mockResolvedValue(fail("no_video_chosen"));
+  api.POST.mockResolvedValue(ok({ videos: [] }));
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <MemoryRouter initialEntries={["/skills/" + id]}>
+        <AppRoutes />
+      </MemoryRouter>
+    </QueryClientProvider>,
+    { reactStrictMode: true },
+  );
+  await screen.findByText("No videos for this skill yet");
+  expect(api.POST).toHaveBeenCalledExactlyOnceWith(
+    "/skills/{skill_id}/videos/suggest",
+    expect.anything(),
+  );
+});
 it("rejects malformed ids locally", () => {
   open("bad");
   expect(screen.getByRole("alert").textContent).toMatch(/not found/i);
@@ -98,6 +120,7 @@ it("keeps alternatives after a withdrawn video and saves a double click once", a
     ok({ video_id: "b" }),
   );
   const view = open();
+  await play(video.title);
   await waitFor(() => expect(Player).toHaveBeenCalledOnce());
   expect(api.GET).toHaveBeenCalledTimes(2);
   expect(api.PUT).not.toHaveBeenCalled();
@@ -122,6 +145,8 @@ it("keeps alternatives after a withdrawn video and saves a double click once", a
   expect(screen.getByText("MIT")).toBeTruthy();
   expect(screen.getByText(/CC BY/)).toBeTruthy();
   view.unmount();
+  // The saved video waits behind its own cover, so no second player was made.
+  expect(Player).toHaveBeenCalledOnce();
   expect(destroy).toHaveBeenCalledOnce();
 });
 it("does not start suggestions after leaving", async () => {
@@ -134,7 +159,7 @@ it("does not start suggestions after leaving", async () => {
 it("keeps the original link if the script fails", async () => {
   api.GET.mockResolvedValue(ok(lesson));
   open();
-  await screen.findByText(video.title);
+  await play(video.title);
   // The script may be left over from an earlier test, so it can exist before
   // this player has subscribed to it: fail it until the player reacts.
   await waitFor(() => {
@@ -186,7 +211,7 @@ it("removes the previous player and tutor after saving even if reload fails", as
   api.POST.mockResolvedValue(ok({ videos: [next] }));
   api.PUT.mockResolvedValue(ok({ video_id: next.id }));
   open();
-  await screen.findByRole("textbox");
+  await play(video.title);
   // The player is built after the script promise resolves; only a built one can be destroyed.
   await waitFor(() => expect(created).toHaveBeenCalledOnce());
   fireEvent.click(screen.getByText("Choose another video"));

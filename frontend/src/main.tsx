@@ -13,8 +13,12 @@ createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>
-        <App />
-        <Footer />
+        {/* The page grows and the footer takes the rest, so a full-height
+            screen fits the window together with the footer. */}
+        <div className="flex min-h-dvh flex-col">
+          <App />
+          <Footer />
+        </div>
       </BrowserRouter>
     </QueryClientProvider>
   </StrictMode>,

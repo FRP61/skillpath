@@ -24,13 +24,13 @@ it("labels each component group", () => {
   }
 });
 
-it("updates and resets the lesson preview at /dev/ui", () => {
+it("updates and resets the lesson preview at /dev/ui", async () => {
   render(
     <MemoryRouter initialEntries={["/dev/ui"]}>
       <AppRoutes />
     </MemoryRouter>,
   );
-  const bar = screen.getByRole("progressbar", { name: "Daily goal" });
+  const bar = await screen.findByRole("progressbar", { name: "Daily goal" });
   const advance = screen.getByRole("button", { name: "Complete lesson" });
   expect(bar.getAttribute("aria-valuenow")).toBe("60");
   fireEvent.click(advance);

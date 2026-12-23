@@ -68,7 +68,6 @@ const stats = {
   streak_days: 3,
 };
 async function open(path = "/skills/" + id, ready = true) {
-  const mounted = vi.fn();
   vi.stubGlobal(
     "Request",
     class extends Request {
@@ -79,11 +78,15 @@ async function open(path = "/skills/" + id, ready = true) {
   );
   vi.stubGlobal("YT", {
     Player: class {
-      constructor(_: unknown, o: { events: { onReady: () => void } }) {
-        if (ready) o.events.onReady();
-        mounted();
+      constructor(
+        _: unknown,
+        o: { events: { onReady: () => void; onError: () => void } },
+      ) {
+        // YouTube calls back later, once the constructor has returned.
+        queueMicrotask(ready ? o.events.onReady : o.events.onError);
       }
       seekTo = seek;
+      playVideo = vi.fn();
       destroy = vi.fn();
     },
   });
@@ -123,7 +126,7 @@ async function open(path = "/skills/" + id, ready = true) {
     </QueryClientProvider>,
   );
   if (path.startsWith("/skills/")) {
-    await waitFor(() => expect(mounted).toHaveBeenCalled());
+    await screen.findByText("Start quiz");
     await waitFor(() =>
       expect(screen.getByText("Start quiz").matches(":disabled")).toBe(false),
     );
@@ -155,7 +158,7 @@ it("resumes on demand, seeks, submits once, refreshes XP and reloads a conflicti
   screen.getByText("One plus one");
   expect(screen.queryByText("Try again")).toBeNull();
   fireEvent.click(screen.getByRole("button", { name: /00:12/ }));
-  expect(seek).toHaveBeenCalledWith(12, true);
+  await waitFor(() => expect(seek).toHaveBeenCalledWith(12, true));
   const button = screen.getByText("True");
   act(() => {
     fireEvent.click(button);
@@ -271,7 +274,8 @@ it("links to the correct second while playback is unavailable", async () => {
   await open(undefined, false);
   fireEvent.click(await screen.findByText("Start quiz"));
   fireEvent.click(await screen.findByText("Jump to 00:12"));
-  expect(screen.getByRole("link", { name: /00:12/ }).getAttribute("href")).toBe(
+  const link = await screen.findByRole("link", { name: /00:12/ });
+  expect(link.getAttribute("href")).toBe(
     "https://www.youtube.com/watch?v=abcdefghijk&t=12s",
   );
 });
@@ -289,6 +293,23 @@ it.each([
   fireEvent.click(await screen.findByText("Start quiz"));
   await screen.findByText(message);
   screen.getByRole("textbox");
+});
+it("labels the quiz as AI-generated", async () => {
+  await open();
+  screen.getByText("AI-generated quiz. It can contain mistakes.");
+});
+it("does not offer a new attempt when the skill became locked", async () => {
+  start
+    .mockResolvedValueOnce(Response.json(failed))
+    .mockResolvedValueOnce(
+      Response.json({ detail: "skill_locked" }, { status: 409 }),
+    );
+  await open();
+  fireEvent.click(screen.getByText("Start quiz"));
+  // The retry answers retry_not_allowed, so the quiz is requested again.
+  fireEvent.click(await screen.findByText("Try again"));
+  await screen.findByText(/locked/);
+  expect(screen.queryByText("Try again")).toBeNull();
 });
 it("scores a restored quiz at the exact pass threshold", async () => {
   start.mockResolvedValueOnce(

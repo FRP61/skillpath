@@ -5,41 +5,63 @@ import {
   useState,
   type Ref,
 } from "react";
-import { ErrorMessage } from "@/components/ui/message";
+import { ErrorMessage, Loading } from "@/components/ui/message";
 import { loadYouTube } from "@/lib/youtube";
+import { PlayerCover } from "./PlayerCover";
+import { WatchAtLink } from "./useVideoJump";
+
 export interface PlayerHandle {
+  /** False when the player cannot play, so the caller offers a link instead. */
   seekTo(seconds: number): boolean;
 }
+
+/** Nothing is requested from YouTube before Play or a jump: its script sets cookies. */
 export function YouTubePlayer({
   videoId,
+  title,
   ref,
 }: {
   videoId: string;
+  title: string;
   ref?: Ref<PlayerHandle>;
 }) {
+  const box = useRef<HTMLDivElement>(null);
   const host = useRef<HTMLDivElement>(null);
-  const ready = useRef<PlayerHandle | null>(null);
-  const [failed, setFailed] = useState(false);
+  const ready = useRef<((seconds: number) => void) | null>(null);
+  // The second asked for while the player is still loading.
+  const wanted = useRef<number | undefined>(undefined);
+  const [phase, setPhase] = useState<"cover" | "loading" | "ready" | "failed">(
+    "cover",
+  );
+  const started = phase === "loading" || phase === "ready";
+  const failed = phase === "failed";
   useImperativeHandle(
     ref,
     () => ({
       seekTo(seconds) {
-        const played = ready.current?.seekTo(seconds) ?? false;
+        if (failed) return false;
+        if (ready.current) ready.current(seconds);
+        else {
+          wanted.current = seconds;
+          setPhase("loading");
+        }
         // Does nothing while the player is already in view (the sticky column).
-        if (played) host.current?.scrollIntoView?.({ block: "nearest" });
-        return played;
+        box.current?.scrollIntoView?.({ block: "nearest" });
+        return true;
       },
     }),
-    [],
+    [failed],
   );
   useEffect(() => {
+    if (!started) return;
     let active = true;
     let player: InstanceType<NonNullable<Window["YT"]>["Player"]> | undefined;
     const container = host.current!;
     function fail() {
       if (active) {
+        active = false;
         ready.current = null;
-        setFailed(true);
+        setPhase("failed");
       }
     }
     const timer = window.setTimeout(fail, 15000);
@@ -52,6 +74,8 @@ export function YouTubePlayer({
         const language = navigator.language.split("-")[0]?.toLowerCase() ?? "";
         player = new yt.Player(target, {
           videoId,
+          // Privacy-enhanced mode; has nothing to do with the `host` ref.
+          host: "https://www.youtube-nocookie.com",
           playerVars: {
             cc_load_policy: 1,
             ...(/^[a-z]{2,3}$/.test(language)
@@ -64,13 +88,11 @@ export function YouTubePlayer({
             onReady() {
               if (!active) return;
               clearTimeout(timer);
-              setFailed(false);
-              ready.current = {
-                seekTo(seconds) {
-                  player?.seekTo(seconds, true);
-                  return !!player;
-                },
-              };
+              setPhase("ready");
+              ready.current = (seconds) => player?.seekTo(seconds, true);
+              if (wanted.current !== undefined) ready.current(wanted.current);
+              wanted.current = undefined;
+              player?.playVideo();
             },
             onError: fail,
           },
@@ -84,21 +106,45 @@ export function YouTubePlayer({
       player?.destroy();
       container.replaceChildren();
     };
-  }, [videoId]);
+  }, [videoId, started]);
   return (
     <>
       <div
         hidden={failed}
-        ref={host}
+        ref={box}
         data-slot="player"
+        tabIndex={-1}
         // YouTube asks for at least 200 x 200 px. Without max-w-full that height
         // would widen the box through its aspect ratio on a phone.
-        className="aspect-video min-h-50 max-w-full scroll-my-4 overflow-hidden rounded-panel bg-surface [&_iframe]:size-full"
-      />
+        className="relative aspect-video min-h-50 max-w-full scroll-my-4 overflow-hidden rounded-panel bg-surface [&_iframe]:size-full"
+      >
+        {phase === "cover" && (
+          <PlayerCover
+            title={title}
+            onPlay={() => {
+              setPhase("loading");
+              // The cover goes away, and focus would be lost with it.
+              box.current?.focus({ preventScroll: true });
+            }}
+          />
+        )}
+        {phase === "loading" && (
+          <div className="absolute inset-0 grid place-items-center">
+            <Loading>Loading video…</Loading>
+          </div>
+        )}
+        <div ref={host} className="absolute inset-0 empty:hidden" />
+      </div>
       {failed && (
-        <ErrorMessage>
-          This video can't play here. Watch on YouTube or choose another video.
-        </ErrorMessage>
+        <>
+          <ErrorMessage>
+            This video can't play here. Watch on YouTube or choose another
+            video.
+          </ErrorMessage>
+          {wanted.current !== undefined && (
+            <WatchAtLink videoId={videoId} seconds={wanted.current} />
+          )}
+        </>
       )}
     </>
   );

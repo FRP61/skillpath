@@ -1,10 +1,16 @@
+import { lazy, Suspense } from "react";
 import { LessonPage } from "@/pages/LessonPage";
 import { GoalPage } from "@/pages/GoalPage";
 import { Home } from "@/pages/Home";
 import { Start } from "@/pages/Start";
-import { DevUi } from "@/pages/DevUi";
+import { NotFoundPage } from "@/pages/NotFoundPage";
 import { ProgressHeader } from "@/features/progress/ProgressHeader";
 import { Route, Routes, useLocation, Outlet } from "react-router";
+
+// A production build replaces DEV with false and drops the import with its chunk.
+const DevUi = import.meta.env.DEV
+  ? lazy(() => import("@/pages/DevUi").then((m) => ({ default: m.DevUi })))
+  : null;
 
 export function AppRoutes() {
   const { pathname } = useLocation();
@@ -23,7 +29,17 @@ export function AppRoutes() {
       </Route>
       <Route path="/" element={<Home />} />
       <Route path="/start" element={<Start />} />
-      <Route path="/dev/ui" element={<DevUi />} />
+      {DevUi && (
+        <Route
+          path="/dev/ui"
+          element={
+            <Suspense>
+              <DevUi />
+            </Suspense>
+          }
+        />
+      )}
+      <Route path="*" element={<NotFoundPage />} />
     </Routes>
   );
 }
