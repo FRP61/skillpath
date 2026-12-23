@@ -22,6 +22,11 @@ class QuizzesRepo:
         key = func.hashtext(f"quiz:{user_id}")
         await self.session.execute(select(func.pg_advisory_xact_lock(key)))
 
+    async def lock_skill(self, skill_id: UUID) -> None:
+        """Two requests for one quiz wait for each other, so the AI is asked once."""
+        key = func.hashtext(f"new_quiz:{skill_id}")
+        await self.session.execute(select(func.pg_advisory_xact_lock(key)))
+
     async def get_for_user(self, quiz_id: UUID, user_id: UUID) -> Quiz | None:
         """The quiz, only if its skill belongs to the user."""
         query = (

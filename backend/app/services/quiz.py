@@ -77,6 +77,7 @@ async def get_or_create_quiz(
     if skill is None:
         return None
     quizzes = QuizzesRepo(db)
+    await quizzes.lock_skill(skill.id)  # before reading the video: it may change while we wait
     chosen = await SkillVideosRepo(db).get(skill.id)
     video = await VideosRepo(db).get_candidate(chosen.video_id) if chosen else None
 
