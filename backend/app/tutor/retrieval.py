@@ -47,3 +47,11 @@ def retrieve(segments: list[SegmentIn], question: str, k: int) -> list[SegmentIn
             scored.append((score, segment))
     best = sorted(scored, key=lambda pair: -pair[0])[:k]
     return sorted((s for _, s in best), key=lambda s: s.start_seconds)
+
+
+def with_following(segments: list[SegmentIn], found: list[SegmentIn]) -> list[SegmentIn]:
+    """Each found chunk plus the next one, in time order. A lecture names a term first and
+    explains it right after, often without saying the term again."""
+    position = {s.start_seconds: i for i, s in enumerate(segments)}
+    wanted = {j for s in found for j in (position[s.start_seconds], position[s.start_seconds] + 1)}
+    return [segments[i] for i in sorted(wanted) if i < len(segments)]

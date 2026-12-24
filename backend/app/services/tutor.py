@@ -16,11 +16,11 @@ from app.repositories.tutor import TutorRepo
 from app.schemas.tutor import LANGUAGES, Citation, Language, TutorResponse
 from app.services.errors import RateLimitedError
 from app.services.lesson import NoVideoChosenError
-from app.tutor.retrieval import retrieve
+from app.tutor.retrieval import retrieve, with_following
 
 TUTOR_LIMIT_PER_HOUR = 30
 WINDOW = timedelta(hours=1)
-EXCERPTS = 5
+EXCERPTS = 10  # matching chunks; each one also brings the chunk after it
 # A standalone "[2]" (ASCII digits only): not "arr[0]", not "x][1]"; fine next to CJK text.
 MARKER = re.compile(r"\s*(?<![A-Za-z0-9_\]])\[([0-9]+)\]")
 
@@ -62,6 +62,7 @@ async def ask_tutor(
         # The subtitles are English, so a question in another script matches no word. Look for
         # the skill's own words instead; if even those match nothing, the answer says so.
         excerpts = retrieve(segments, f"{skill.name} {skill.description}", EXCERPTS)
+    excerpts = with_following(segments, excerpts)
 
     result = await gateway.generate(
         task="tutor",

@@ -1,7 +1,7 @@
 import html
 
 # Bump PROMPT_VERSION whenever the text below changes: it is part of the cache key.
-PROMPT_VERSION = "tutor_v2"
+PROMPT_VERSION = "tutor_v3"
 
 SYSTEM = """You are a patient tutor for a student who is watching one video lesson.
 Answer the student's question.
@@ -14,6 +14,8 @@ Rules:
   When your answer uses an excerpt, mention its number in the text like [1] and list it in
   "sources".
   Never write a number that is not in the list. Never give times or timestamps yourself.
+- Use the excerpts that explain the thing, not those that only name it. A speaker may say a
+  topic comes next and explain it in a later excerpt: then answer from the later one.
 - If the excerpts do not answer the question, say so plainly ("The video does not cover this")
   and only then help from general knowledge, with "sources": [].
 - If the message says there are no excerpts, say that this answer is not from the video.
