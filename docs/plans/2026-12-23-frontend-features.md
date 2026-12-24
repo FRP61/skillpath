@@ -39,5 +39,8 @@ Each batch is one pull request, merged only after the owner says so.
    `/skills/{id}/cards`). Opening these screens must not create a session.
 5. **Extras, first to be cut.** Skill passport with the public page `/p/:token`, "I already know some of this"
    (placement), tutor language list.
+   - [x] Tutor language list (24 Dec)
+   - [x] Skill passport: section on `/today` and the page `/p/:token` (24 Dec, reviewed)
+   - [ ] Placement
 
 Batches 1-3 should be live before the pilot on 29 December. Feature freeze is 13 January.

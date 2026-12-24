@@ -4,6 +4,7 @@ import { Link } from "react-router";
 import { api } from "@/api/client";
 import { Button, buttonStyles } from "@/components/ui/button";
 import { ErrorMessage, Loading } from "@/components/ui/message";
+import { SharePassport } from "@/features/passport/SharePassport";
 import { withTimeZone } from "@/features/progress/withTimeZone";
 import { NothingYet } from "@/features/system/NothingYet";
 import { whenAwake } from "@/features/system/whenAwake";
@@ -99,6 +100,7 @@ export function Today() {
       <Link to="/start" className={style("goal") + " mt-8"}>
         New goal
       </Link>
+      <SharePassport />
     </>
   );
 }

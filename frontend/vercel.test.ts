@@ -21,12 +21,35 @@ it("sends the security headers on every path", () => {
   );
 });
 
+it.each([
+  "/p/token",
+  "/P/token",
+  "/p/token/",
+  "/",
+  "/skills/123",
+  "/privacy.html",
+])("sets a single referrer policy on %s regardless of rule order", (path) => {
+  const matches = config.headers
+    .filter(({ source }) => new RegExp("^" + source + "$").test(path))
+    .flatMap(({ headers }) => headers);
+  const passport = /^\/p\//i.test(path);
+  expect(matches.filter(({ key }) => key === "Referrer-Policy")).toEqual([
+    {
+      key: "Referrer-Policy",
+      value: passport ? "no-referrer" : "strict-origin",
+    },
+  ]);
+  if (passport) {
+    expect(matches).toContainEqual({ key: "X-Robots-Tag", value: "noindex" });
+    expect(matches).toContainEqual({ key: "Cache-Control", value: "no-store" });
+  }
+});
+
 it("keeps what the YouTube player needs", () => {
   const policy = headers["Content-Security-Policy"];
   expect(policy).toContain("script-src 'self' https://www.youtube.com");
   expect(policy).toContain("frame-src https://www.youtube-nocookie.com");
   // Without a referrer the player refuses to start (error 153).
-  expect(headers["Referrer-Policy"]).toBe("strict-origin-when-cross-origin");
   expect(headers["Permissions-Policy"]).not.toMatch(
     /autoplay|fullscreen|encrypted-media|picture-in-picture/,
   );

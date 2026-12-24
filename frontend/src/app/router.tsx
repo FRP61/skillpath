@@ -2,6 +2,7 @@ import { lazy, Suspense } from "react";
 import { LessonPage } from "@/pages/LessonPage";
 import { GoalPage } from "@/pages/GoalPage";
 import { Home } from "@/pages/Home";
+import { PassportPage } from "@/pages/PassportPage";
 import { ReviewPage } from "@/pages/ReviewPage";
 import { Start } from "@/pages/Start";
 import { TodayPage } from "@/pages/TodayPage";
@@ -33,6 +34,8 @@ export function AppRoutes() {
       </Route>
       <Route path="/" element={<Home />} />
       <Route path="/start" element={<Start />} />
+      {/* Outside the progress header: a visitor has no progress to load. */}
+      <Route path="/p/:token" element={<PassportPage />} />
       {DevUi && (
         <Route
           path="/dev/ui"
