@@ -3,26 +3,37 @@ import type { components } from "@/api/schema";
 import { TimeChip } from "@/features/lesson/TimeChip";
 import type { PlayerHandle } from "@/features/lesson/YouTubePlayer";
 import { timestamp, useVideoJump } from "@/features/lesson/useVideoJump";
+import type { Language } from "./answerLanguage";
 import { parseMarkers } from "./markers";
 
 export function TutorAnswer({
   response,
+  language,
   player,
   videoId,
 }: {
   response: components["schemas"]["TutorResponse"];
+  /** The language the answer was asked in. */
+  language: Language;
   player: RefObject<PlayerHandle | null>;
   videoId: string;
 }) {
   const { jump, fallbackLink } = useVideoJump(player, videoId);
   const { answer, citations, from_source } = response;
+  // "auto" goes by the first letter, so an Arabic answer that opens with a Latin
+  // term, such as "RAG", would read from left to right.
+  const rtl = language === "ar" && /\p{Script=Arabic}/u.test(answer);
   return (
     <>
       <div className="flex flex-wrap gap-x-4 text-sm text-muted">
         <p>AI tutor. It can make mistakes.</p>
         {!from_source && <p>Not from the video</p>}
       </div>
-      <p dir="auto" className="leading-8 whitespace-pre-wrap">
+      <p
+        lang={language === "ar" && !rtl ? "en" : language}
+        dir={rtl ? "rtl" : "auto"}
+        className="leading-8 whitespace-pre-wrap"
+      >
         {from_source
           ? parseMarkers(answer, citations).map((part, i) =>
               typeof part === "string" ? (

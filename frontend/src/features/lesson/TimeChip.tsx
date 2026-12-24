@@ -16,6 +16,8 @@ export function TimeChip({
   return (
     <button
       type="button"
+      lang="en"
+      dir="ltr"
       data-slot="time-chip"
       aria-label={label}
       // The ::before area makes the 28px chip a 44px touch target.

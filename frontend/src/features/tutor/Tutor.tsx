@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type RefObject } from "react";
+import { ChevronDown } from "lucide-react";
 import { api } from "@/api/client";
 import type { components } from "@/api/schema";
 import { Button } from "@/components/ui/button";
@@ -6,12 +7,18 @@ import { ErrorMessage, Loading } from "@/components/ui/message";
 import { errorMessage } from "@/features/lesson/errorMessage";
 import type { PlayerHandle } from "@/features/lesson/YouTubePlayer";
 import { withSessionRetry } from "@/features/session/useSession";
+import {
+  chooseLanguage,
+  currentLanguage,
+  languageNames,
+  languages,
+  type Language,
+} from "./answerLanguage";
 import { TutorAnswer } from "./TutorAnswer";
 
-const languages: NonNullable<components["schemas"]["AskTutor"]["language"]>[] =
-  ["en", "uk", "ru", "es", "de", "fr", "pt", "pl", "tr", "zh", "hi", "ar"];
 type Exchange = {
   question: string;
+  language: Language;
   response: components["schemas"]["TutorResponse"];
 };
 
@@ -28,6 +35,7 @@ export function Tutor({
 }) {
   const [history, setHistory] = useState<Exchange[]>([]);
   const [draft, setDraft] = useState("");
+  const [language, setLanguage] = useState(currentLanguage);
   const [error, setError] = useState<{ message: string; retry: boolean }>();
   const [busy, setBusy] = useState(false);
   const pending = useRef<AbortController | null>(null);
@@ -44,8 +52,6 @@ export function Tutor({
     setBusy(true);
     setError(undefined);
     try {
-      const locale = navigator.language.split("-")[0]?.toLowerCase();
-      const language = languages.find((code) => code === locale) ?? "en";
       const { data, response, error } = await withSessionRetry(
         () =>
           api.POST("/skills/{skill_id}/tutor", {
@@ -69,7 +75,10 @@ export function Tutor({
         });
         return;
       }
-      setHistory((previous) => [...previous, { question, response: data }]);
+      setHistory((previous) => [
+        ...previous,
+        { question, language, response: data },
+      ]);
       setDraft("");
     } catch {
       if (!signal.aborted)
@@ -89,13 +98,14 @@ export function Tutor({
     <section className="space-y-6">
       <h2 className="text-2xl tracking-tight">Ask the tutor</h2>
       <div aria-live="polite" className="space-y-8 empty:sr-only">
-        {history.map(({ question, response }, i) => (
+        {history.map(({ question, language, response }, i) => (
           <article key={i} className="space-y-4 border-b border-line pb-8">
             <p dir="auto" className="text-lg font-medium whitespace-pre-wrap">
               {question}
             </p>
             <TutorAnswer
               response={response}
+              language={language}
               player={player}
               videoId={videoId}
             />
@@ -109,7 +119,40 @@ export function Tutor({
           void ask();
         }}
       >
-        <label className="block text-muted" htmlFor="question">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <label className="text-muted" htmlFor="answer-language">
+            Answer language
+          </label>
+          <div className="relative">
+            <select
+              id="answer-language"
+              aria-describedby="answer-language-help"
+              className="min-h-12 cursor-pointer appearance-none rounded-full border border-field bg-surface ps-6 pe-12 text-base"
+              value={language}
+              onChange={(event) => {
+                const next = event.target.value as Language;
+                chooseLanguage(next);
+                setLanguage(next);
+              }}
+            >
+              {languages.map((code) => (
+                <option key={code} value={code} lang={code}>
+                  {languageNames[code]}
+                </option>
+              ))}
+            </select>
+            <ChevronDown
+              aria-hidden="true"
+              size={16}
+              className="pointer-events-none absolute end-5 top-1/2 -translate-y-1/2 text-muted"
+            />
+          </div>
+        </div>
+        <p id="answer-language-help" className="text-sm text-muted">
+          Only the language of the answers changes. The video and its quotes
+          stay as they are.
+        </p>
+        <label className="block pt-3 text-muted" htmlFor="question">
           Your question
         </label>
         <textarea
