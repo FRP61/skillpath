@@ -2,6 +2,8 @@ import pytest
 from pydantic import ValidationError
 
 from app.ai.outputs import QuizOutput
+from app.ai.prompts.cards_v1 import build_messages as cards_messages
+from app.ai.prompts.quiz_v1 import build_messages as quiz_messages
 
 
 def choice(prompt="What is a kernel?", correct="A", wrong=("B", "C"), source=None):
@@ -97,3 +99,8 @@ def test_true_false_with_other_options_is_rejected(correct, wrong):
 def test_prompts_must_be_unique_ignoring_case():
     with pytest.raises(ValidationError):
         QuizOutput.model_validate(quiz(choice("Same?"), choice("same?"), *THREE[2:]))
+
+
+def test_the_quiz_and_cards_prompts_keep_the_excerpts_out_of_sight():
+    for messages in (quiz_messages("S", "D", "V", []), cards_messages("S", "D", "V", [])):
+        assert "The student never sees the excerpts" in messages[0]["content"]
