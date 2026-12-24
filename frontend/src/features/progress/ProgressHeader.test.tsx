@@ -19,7 +19,7 @@ it("keeps the logo link when there is no progress to show", async () => {
   await waitFor(() => expect(get).toHaveBeenCalled());
   expect(
     screen.getByRole("link", { name: "SkillPath" }).getAttribute("href"),
-  ).toBe("/start");
+  ).toBe("/today");
   expect(screen.queryByRole("progressbar")).toBeNull();
 });
 it("shows an empty bar when the level has no XP range", async () => {

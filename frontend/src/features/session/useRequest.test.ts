@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { act, cleanup, renderHook } from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
+import { api } from "@/api/client";
 import { useRequest } from "./useRequest";
 
 vi.mock("@/api/client", () => ({ api: { POST: vi.fn() } }));
@@ -65,3 +66,23 @@ it("ignores the answer after the screen is closed", async () => {
   await act(async () => late.finish(answer));
   expect(done).not.toHaveBeenCalled();
 });
+
+it.each([
+  [true, 1],
+  [false, 0],
+])(
+  "on 401 with newSession %s starts %i sessions",
+  async (newSession, count) => {
+    const start = vi.mocked(api.POST).mockReset();
+    start.mockResolvedValue({ response: new Response() } as never);
+    const guest = {
+      response: new Response(null, { status: 401 }),
+      error: { detail: "session_required" },
+    };
+    const done = vi.fn();
+    const { result } = renderHook(() => useRequest({ newSession }));
+    await act(async () => result.current.send(async () => guest, done));
+    expect(done).toHaveBeenCalledExactlyOnceWith(guest);
+    expect(start).toHaveBeenCalledTimes(count);
+  },
+);

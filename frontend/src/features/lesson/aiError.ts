@@ -3,9 +3,16 @@ import { commonError } from "@/features/goal/errorMessage";
 /** `retry` is false when sending the same request again cannot help right now. */
 export type AiError = { message: string; retry: boolean };
 
-/** Errors of the practice task, its review and the check of an explanation. */
+const invalid = {
+  task: "We couldn't write a good task for this skill. Please try again.",
+  review: "We couldn't review your text. Please try again.",
+  explain: "We couldn't review your text. Please try again.",
+  cards: "We couldn't make good flashcards. Please try again.",
+};
+
+/** Errors of the practice task, its review, the check of an explanation and the flashcards. */
 export function aiError(
-  action: "task" | "review" | "explain",
+  action: keyof typeof invalid,
   response?: Response,
   detail?: unknown,
 ): AiError {
@@ -32,16 +39,10 @@ export function aiError(
           : "Skill not found.",
       retry: false,
     };
-  if (status === 422 && action !== "task")
+  if (status === 422 && (action === "review" || action === "explain"))
     return {
       message: "Check the length of your text and send it again.",
       retry: false,
     };
-  return {
-    message:
-      action === "task"
-        ? "We couldn't write a good task for this skill. Please try again."
-        : "We couldn't review your text. Please try again.",
-    retry: true,
-  };
+  return { message: invalid[action], retry: true };
 }

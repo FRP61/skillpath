@@ -5,6 +5,8 @@ import { Explain } from "@/features/explain/Explain";
 import { Practice } from "@/features/practice/Practice";
 import { usePractice } from "@/features/practice/usePractice";
 import { Quiz } from "@/features/quiz/Quiz";
+import { Flashcards } from "@/features/review/Flashcards";
+import { useDeck } from "@/features/review/useDeck";
 import { Tutor } from "@/features/tutor/Tutor";
 import { usePageTitle } from "@/lib/usePageTitle";
 import { LockedLesson, SkillNotFound } from "./LessonBlocked";
@@ -20,6 +22,7 @@ export function Lesson({ id }: { id: string }) {
   const player = useRef<PlayerHandle>(null);
   // Here and not in their sections, which go away while the video changes.
   const practice = usePractice(id);
+  const deck = useDeck(id);
   const [explanation, setExplanation] = useState("");
 
   // The inactive roadmap can expire while the student watches the video.
@@ -82,6 +85,7 @@ export function Lesson({ id }: { id: string }) {
               </>
             )}
             <Practice practice={practice} />
+            <Flashcards deck={deck} />
           </div>
         )}
       </div>

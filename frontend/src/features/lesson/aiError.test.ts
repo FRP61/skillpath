@@ -4,7 +4,7 @@ import { aiError } from "./aiError";
 const reply = (status: number, wait?: string) =>
   new Response(null, { status, headers: wait ? { "Retry-After": wait } : {} });
 
-it.each(["task", "review", "explain"] as const)(
+it.each(["task", "review", "explain", "cards"] as const)(
   "says when to come back with a %s and offers no instant retry on 429",
   (action) => {
     expect(aiError(action, reply(429, "1500"))).toEqual({
@@ -23,6 +23,8 @@ it.each(["task", "review", "explain"] as const)(
 it.each([
   ["task", 409, "skill_locked", /locked/],
   ["explain", 409, "skill_locked", /locked/],
+  ["cards", 409, "skill_locked", /locked/],
+  ["cards", 404, "skill_not_found", /Skill not found/],
   ["explain", 409, "no_video_chosen", /Choose a video/],
   ["review", 404, "homework_not_found", /task is no longer available/],
   ["explain", 404, "skill_not_found", /Skill not found/],
@@ -36,3 +38,9 @@ it.each([
     expect(error.retry).toBe(false);
   },
 );
+it("names the flashcards when the AI answer was not usable", () => {
+  expect(aiError("cards", reply(502))).toEqual({
+    message: "We couldn't make good flashcards. Please try again.",
+    retry: true,
+  });
+});

@@ -104,7 +104,9 @@ export function Feedback({
         </div>
         <p dir="auto">{q.explanation}</p>
         {q.result?.review_card_added && (
-          <p className="text-sm text-muted">Added to your review cards</p>
+          <p className="text-sm text-muted">
+            Added to your review cards. It comes back tomorrow.
+          </p>
         )}
         {sameVideo && seconds != null && (
           <TimeChip seconds={seconds} onJump={jump} />

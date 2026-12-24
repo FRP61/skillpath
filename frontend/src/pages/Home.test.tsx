@@ -29,3 +29,17 @@ it("continues as a guest to /start without any API call", () => {
   screen.getByRole("textbox", { name: "Your learning goal" });
   expect(call).not.toHaveBeenCalled();
 });
+it("offers a way back in without asking the server for anything", () => {
+  vi.stubGlobal("fetch", call);
+  render(
+    <MemoryRouter>
+      <AppRoutes />
+    </MemoryRouter>,
+  );
+  expect(
+    screen
+      .getByRole("link", { name: "Continue learning" })
+      .getAttribute("href"),
+  ).toBe("/today");
+  expect(call).not.toHaveBeenCalled();
+});

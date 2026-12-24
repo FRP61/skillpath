@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { withSessionRetry } from "./useSession";
 
-/** One request at a time, started by a click. A cancelled one never reports back. */
-export function useRequest() {
+/**
+ * One request at a time, started by a click. A cancelled one never reports back.
+ * `newSession: false` passes a 401 on: for data that a new student cannot have.
+ */
+export function useRequest({ newSession = true } = {}) {
   const [busy, setBusy] = useState(false);
   const current = useRef<AbortController | null>(null);
 
@@ -25,7 +28,9 @@ export function useRequest() {
     setBusy(true);
     let result: T | undefined;
     try {
-      result = await withSessionRetry(() => call(signal), signal);
+      result = newSession
+        ? await withSessionRetry(() => call(signal), signal)
+        : await call(signal);
     } catch {
       // No connection, or cancelled.
     }

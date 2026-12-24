@@ -22,6 +22,7 @@ const videoId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a03";
 const goal = "Computer Vision Engineer";
 const testId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a04";
 const homeworkId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a05";
+const cardId = "5d0c2f0e-7a43-4c7e-9d0a-2f8f4c1f0a06";
 const quote = "A vector is an ordered list of numbers.";
 
 /** A small backend in memory: passing the quiz finishes Vectors and opens Filters. */
@@ -32,6 +33,8 @@ function createServer() {
   let session = false;
   let passed = false;
   let practised = false;
+  let deck = false;
+  let reviewed = false;
 
   const skill = (
     id: string,
@@ -47,7 +50,46 @@ function createServer() {
     practice_done: practised && id === vectorsId,
   });
 
+  const card = {
+    id: cardId,
+    front: "What is a vector?",
+    back: "An ordered list of numbers",
+  };
+  const dueCards = () => (deck && !reviewed ? 1 : 0);
+  const progress = () =>
+    routes["GET /me/progress"]!() as Schema["ProgressResponse"];
+
   const routes: Record<string, () => unknown> = {
+    [`POST /skills/${vectorsId}/cards`]: () => {
+      deck = true;
+      return {
+        skill_id: vectorsId,
+        cards: [card],
+      } satisfies Schema["DeckResponse"];
+    },
+    "GET /review/today": () =>
+      ({
+        cards: dueCards() ? [{ ...card, skill_name: "Vectors" }] : [],
+        due_count: dueCards(),
+      }) satisfies Schema["ReviewQueue"],
+    [`POST /review/${cardId}`]: () => {
+      reviewed = true;
+      return {
+        box: 1,
+        due_at: "2026-12-27T10:00:00Z",
+      } satisfies Schema["ReviewResult"];
+    },
+    "GET /me/today": () =>
+      ({
+        progress: progress(),
+        due_cards: dueCards(),
+        next_skill: {
+          id: passed ? filtersId : vectorsId,
+          name: passed ? "Filters" : "Vectors",
+          goal_id: goalId,
+          goal,
+        },
+      }) satisfies Schema["TodayResponse"],
     "POST /level-tests": () =>
       ({
         test_id: testId,
@@ -294,7 +336,7 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
   // Lesson.
   await screen.findByRole("heading", { level: 1, name: "Vectors" });
   expect(location.pathname).toBe("/skills/" + vectorsId);
-  expect(document.title).toBe("Vectors · SkillPath");
+  await waitFor(() => expect(document.title).toBe("Vectors · SkillPath"));
   screen.getByText("CC BY-NC-SA 4.0");
   // The player loads only when the student asks for the video.
   expect(playerReady).not.toHaveBeenCalled();
@@ -358,6 +400,10 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
     content: work,
   });
 
+  // Flashcards: new cards are due at once.
+  fireEvent.click(screen.getByRole("button", { name: "Make flashcards" }));
+  await screen.findByRole("heading", { name: "1 card ready" });
+
   // Back to the map: the skill is done and the next one is open.
   fireEvent.click(
     within(result.closest("section")!).getByRole("link", {
@@ -371,7 +417,31 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
   });
   await screen.findByRole("button", { name: "Filters, open", pressed: true });
   await screen.findByText("90 XP");
-  expect(document.title).toBe(goal + " · SkillPath");
+  await waitFor(() => expect(document.title).toBe(goal + " · SkillPath"));
+
+  // Coming back: Today counts the new card and knows the next skill.
+  fireEvent.click(screen.getByRole("link", { name: "SkillPath" }));
+  await screen.findByRole("heading", { name: "1 card to review" });
+  expect(location.pathname).toBe("/today");
+  await waitFor(() => expect(document.title).toBe("Today · SkillPath"));
+  screen.getByRole("heading", { name: "Filters" });
+  expect(
+    screen.getByRole("link", { name: "Open lesson" }).getAttribute("href"),
+  ).toBe("/skills/" + filtersId);
+
+  // Review: the answered card is gone from Today.
+  fireEvent.click(screen.getByRole("link", { name: "Review cards" }));
+  await screen.findByRole("heading", { name: "What is a vector?" });
+  expect(location.pathname).toBe("/review");
+  fireEvent.click(screen.getByRole("button", { name: "Show answer" }));
+  screen.getByText("An ordered list of numbers");
+  fireEvent.click(screen.getByRole("button", { name: "I knew it" }));
+  await screen.findByRole("heading", { name: "Round finished" });
+  expect(server.bodies[`POST /review/${cardId}`]).toEqual({ known: true });
+  fireEvent.click(screen.getByRole("link", { name: "Back to today" }));
+  await screen.findByRole("heading", { name: "No cards to review right now" });
+  fireEvent.click(screen.getByRole("link", { name: "Skill map" }));
+  await screen.findByText("1 of 2 skills completed");
   expect(server.unexpected).toEqual([]);
   expect(server.calls.filter((call) => call.startsWith("POST "))).toEqual([
     "POST /goals",
@@ -383,6 +453,8 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
     "POST /quizzes/quiz-1/answer",
     `POST /skills/${vectorsId}/homework`,
     `POST /homework/${homeworkId}/submit`,
+    `POST /skills/${vectorsId}/cards`,
+    `POST /review/${cardId}`,
   ]);
 }, 60_000);
 
@@ -420,4 +492,20 @@ it("takes a new visitor through the level test to the map with one session", asy
     `POST /level-tests/${testId}/submit`,
     "POST /goals",
   ]);
+}, 60_000);
+
+it("sends a visitor without a session from Today and Review to the goal, without starting one", async () => {
+  await openApp();
+  fireEvent.click(screen.getByRole("link", { name: "Continue learning" }));
+  await screen.findByRole("heading", { name: "Nothing here yet" });
+  expect(location.pathname).toBe("/today");
+  expect(server.calls).toContain("GET /me/today");
+
+  cleanup();
+  history.replaceState(null, "", "/review");
+  await openApp();
+  fireEvent.click(await screen.findByRole("link", { name: "Set a goal" }));
+  expect(location.pathname).toBe("/start");
+  expect(server.calls).toContain("GET /review/today");
+  expect(server.calls.filter((call) => call.startsWith("POST "))).toEqual([]);
 }, 60_000);
