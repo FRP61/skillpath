@@ -32,7 +32,7 @@ asks for, with the same lectures and quizzes. The optional level test uses only 
 There are thousands of free videos and courses, but no clear order, no practice tied to what you just watched, and
 usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 
-1. **Set a goal.** Select **Continue as guest** and enter your goal on `/start`. You can add a job posting. Choose **Take the level test** or **Skip the test**, confirm or change your starting level, then select **Create my skill map**.
+1. **Set a goal.** Select **Continue as guest** and enter your goal on `/start`, or pick one of four examples. The page names the subjects our courses cover. You can add a job posting. Choose **Take the level test** or **Skip the test**, confirm or change your starting level, then select **Create my skill map**.
 2. **See the map.** AI builds the skills in order, with what depends on what. Locked skills open as you pass quizzes.
 3. **Learn a skill.** A lecture from a whitelist of open courses plays on the page. The AI only picks from that list; it never invents links.
 4. **Ask.** The tutor answers about the lecture. Where the lecture has subtitles it cites them: click a timestamp and the player jumps there.
