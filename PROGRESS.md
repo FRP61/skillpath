@@ -338,3 +338,12 @@
   Review (24 Dec): separate referrer rules remove the dependency on header order. Public passport reads omit credentials and bypass the cache. Failed revalidation hides stale results. The name field discourages autofill and manual copy focuses the link.
   Checked with a stub at 375 and 1440 px, typecheck, lint, Prettier with automatic line endings, build and 413 tests. Browser history can still contain the shared URL.
   Not verified: deployed Vercel headers, real backend, screen reader, physical phone, Safari or Firefox.
+
+- **2026-12-24, Skip what you know (branch `feat/frontend-skeleton`, plan `docs/plans/2026-12-23-frontend-features.md`, batch 5, reviewed).** Builder: Claude Opus 5.6.
+  Done: the button "I already know some of this" on the map, a screen with the rules, the questions (the form of the level test, now with the skill name) and the result with the names of the skipped skills.
+  How it works: nothing is sent before "Start the test". After the submit the cached map is changed from the reply at once, then the map, Today and progress are marked stale and active views refresh. The state lives in the map page, so a request goes on when the student returns to the map, and the answers stay.
+  If the reply to a submit is lost, sending again gives `409 already_submitted`; "See the result" then loads the saved result. If the student leaves the page during a submit, the next visit reads the map again.
+  Limit: the API tells that a test was taken only through `POST /goals/{goal_id}/placement`. After a reload the button is visible again and "Start the test" opens the saved result, not the questions.
+  Checked: Chrome with the production build and a stub API at 375 and 1440 px (no horizontal scroll, targets at least 44 px), frontend checks and tests.
+  Not verified: real backend and model answers, screen reader, physical phone, Safari or Firefox.
+  Review (2026-12-24, GPT-6.3 Astra): cancelled stale map reads before submission and avoided extra session retries after rejected answers. Covered navigation, lost responses, 401, 400 and 404. Checked Chrome with stub data at 375 and 1440 px.

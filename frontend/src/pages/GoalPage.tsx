@@ -8,6 +8,8 @@ import { ErrorMessage, Loading, NotFound } from "@/components/ui/message";
 import { StepHeading } from "@/components/ui/step-heading";
 import { RetakeTest } from "@/features/level-test/RetakeTest";
 import { useLevelTest } from "@/features/level-test/useLevelTest";
+import { Placement } from "@/features/placement/Placement";
+import { usePlacement } from "@/features/placement/usePlacement";
 import { SkillDetails } from "@/features/roadmap/SkillDetails";
 import { SkillRoute } from "@/features/roadmap/SkillRoute";
 import { initialSkill } from "@/features/roadmap/requirements";
@@ -47,7 +49,7 @@ function errorMessage(error: unknown) {
 
 export function GoalPage() {
   const { id = "" } = useParams();
-  // The key drops an unfinished level test when another map opens.
+  // The key drops an unfinished test when another map opens.
   return <GoalMap key={id} id={id} />;
 }
 
@@ -68,8 +70,9 @@ function GoalMap({ id }: { id: string }) {
   });
   usePageTitle(data?.goal);
   const retake = useLevelTest(data?.goal ?? "");
-  // Undefined until the first retake, so a freshly opened map does not take the focus.
-  const [retaking, setRetaking] = useState<boolean>();
+  const placement = usePlacement(id);
+  // Undefined until the first test, so a freshly opened map does not take the focus.
+  const [view, setView] = useState<"map" | "retake" | "placement">();
   // Match the layout: only the first occurrence of each id is visible.
   const skills = (data?.skills ?? []).filter(
     (skill, i, all) => all.findIndex((s) => s.id === skill.id) === i,
@@ -84,19 +87,29 @@ function GoalMap({ id }: { id: string }) {
     if (picked?.pointer)
       details.current?.scrollIntoView?.({ block: "nearest" });
   }, [picked]);
-  if (data && retaking)
+  if (data && (view === "retake" || view === "placement"))
     return (
       <main className="mx-auto w-full max-w-6xl grow px-6 pt-8 pb-12">
         <div className="max-w-2xl">
-          <RetakeTest
-            goal={data.goal}
-            test={retake}
-            onClose={() => {
-              retake.cancel();
-              setRetaking(false);
-            }}
-            onCreated={(goalId) => void navigate("/goals/" + goalId)}
-          />
+          {view === "retake" ? (
+            <RetakeTest
+              goal={data.goal}
+              test={retake}
+              onClose={() => {
+                retake.cancel();
+                setView("map");
+              }}
+              onCreated={(goalId) => void navigate("/goals/" + goalId)}
+            />
+          ) : (
+            <Placement
+              placement={placement}
+              onClose={() => {
+                placement.leave();
+                setView("map");
+              }}
+            />
+          )}
         </div>
       </main>
     );
@@ -114,7 +127,7 @@ function GoalMap({ id }: { id: string }) {
         {data && (
           <>
             <StepHeading
-              focus={retaking === false}
+              focus={view === "map"}
               className="min-w-0 flex-1 leading-11 text-wrap sm:leading-11"
             >
               {data.goal}
@@ -124,11 +137,20 @@ function GoalMap({ id }: { id: string }) {
                 {completed} of {skills.length} skills completed
               </p>
             )}
+            {completed < skills.length && !placement.taken && (
+              <Button
+                variant="secondary"
+                className="min-h-11"
+                onClick={() => setView("placement")}
+              >
+                I already know some of this
+              </Button>
+            )}
             <Button
               variant="secondary"
               className="min-h-11"
               onClick={() => {
-                setRetaking(true);
+                setView("retake");
                 retake.start();
               }}
             >

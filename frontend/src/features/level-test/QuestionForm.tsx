@@ -6,9 +6,10 @@ import { Radio } from "@/components/ui/radio";
 import { StepHeading } from "@/components/ui/step-heading";
 import type { LevelTestError } from "./errorMessage";
 
-/** One question of the level test. Give each question its own key to move the focus. */
+/** One question of the level test or the skip test. Give each question its own key to move the focus. */
 export function QuestionForm({
   question,
+  topic,
   number,
   total,
   choice,
@@ -21,6 +22,8 @@ export function QuestionForm({
   children,
 }: {
   question: components["schemas"]["LevelQuestionView"];
+  /** The skill the question is about. */
+  topic?: string;
   number: number;
   total: number;
   choice: number | undefined;
@@ -48,8 +51,13 @@ export function QuestionForm({
     >
       <fieldset disabled={busy} className="grid min-w-0 gap-3">
         <legend className="mb-6">
-          <span className="mb-3 block text-muted tabular-nums">
+          <span className="mb-3 block wrap-anywhere text-muted tabular-nums">
             Question {number} of {total}{" "}
+            {topic && (
+              <>
+                · <bdi>{topic}</bdi>{" "}
+              </>
+            )}
           </span>
           <StepHeading
             focus={focus}
