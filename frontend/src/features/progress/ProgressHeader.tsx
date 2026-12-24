@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { sessionEvents } from "@/features/session/useSession";
 import { refreshProgress } from "./refreshProgress";
+import { withTimeZone } from "./withTimeZone";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { api } from "@/api/client";
 import { Flame } from "lucide-react";
@@ -20,18 +21,10 @@ export function ProgressHeader() {
     retry: false,
     refetchOnMount: "always",
     queryFn: async ({ signal }) => {
-      const load = (tz: string) =>
-        api.GET("/me/progress", { params: { query: { tz } }, signal });
-      let result = await load(
-        Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC",
+      const result = await withTimeZone(
+        (tz) => api.GET("/me/progress", { params: { query: { tz } }, signal }),
+        signal,
       );
-      if (
-        result.response.status === 400 &&
-        result.error?.detail === "invalid_time_zone"
-      ) {
-        signal.throwIfAborted();
-        result = await load("UTC");
-      }
       return result.data ?? null;
     },
   });
@@ -41,7 +34,7 @@ export function ProgressHeader() {
     <header className="mx-auto w-full max-w-6xl px-6">
       <div className="flex min-h-18 flex-wrap items-center justify-between gap-x-10 gap-y-3 border-b border-line py-4">
         <Link
-          to="/start"
+          to="/today"
           className="inline-flex min-h-11 items-center rounded-sm"
         >
           <Logo />

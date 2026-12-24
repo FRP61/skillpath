@@ -56,6 +56,8 @@ This list contains only what is implemented.
 - **Practice with AI review.** Request a task, reveal a hint if needed, and submit text or code. The AI reviews each criterion and suggests a next step. The first pass earns XP and adds a pencil mark to the skill map.
 - **XP, level and a day streak.** Each question pays XP once.
 - The tutor answers in your browser's language (12 supported, otherwise English).
+- **Flashcards.** Select "Make flashcards" in a lesson or review questions you missed in a quiz. Reveal the answer and say whether you knew it. Your choice schedules the next review. Reviewing cards earns no XP.
+- **Today.** Select "Continue learning" on the home page or the SkillPath logo in the progress header to see cards due, open the next lesson or return to its skill map. Opening Today or Review does not create a student session.
 
 ### Built on the backend, screens not built yet
 These work through the API and are tested; the app has no buttons for them yet.
@@ -64,8 +66,6 @@ These work through the API and are tested; the app has no buttons for them yet.
 |---|---|
 | **Skill passport** | A secret link you can share that shows only skills proven by a quiz or practice; revocable at any time |
 | **Skip what you know** | Two questions per skill; get both right and it is marked done, without XP |
-| **Flashcards** | Spaced repetition after 1, 3, 7, 14 and 30 days |
-| **Today** | Streak, cards due and the next skill in one request |
 
 ### Running it safely
 - One AI gateway with fallback between Gemini and Groq models, validated output, a shared cache, hourly, daily and per-task budgets, and a cap on requests in flight.
@@ -92,16 +92,17 @@ map, but no fitting video.
 
 ## Screenshots
 
-The goal, level test, desktop maps and screenshots 8 through 11 use sample data in a local build. The other screenshots come from an earlier run with real models and course data.
+The home page, goal, level test, desktop maps and screenshots 8 through 13 use sample data in a local build. The other screenshots come from an earlier run with real models and course data.
 
 | | |
 |---|---|
-| ![Home](docs/screenshots/01-home.jpg) <br> **1. Start** as a guest, no account | ![Goal and optional job posting](docs/screenshots/02-posting.jpg) <br> **2. Goal** and optional job posting |
+| ![Home](docs/screenshots/14-home.png) <br> **1. Start** as a guest or continue learning | ![Goal and optional job posting](docs/screenshots/02-posting.jpg) <br> **2. Goal** and optional job posting |
 | ![Level test question](docs/screenshots/02-test.jpg) <br> **Optional level test** | ![Skill map with Retake level test](docs/screenshots/03-retake.jpg) <br> **3. Skill map** with prerequisites |
 | ![Lesson](docs/screenshots/04-lesson.jpg) <br> **4. Lesson** from an open course | ![Tutor](docs/screenshots/05-tutor.jpg) <br> **5. Tutor** citing the minute of the lecture |
 | ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and XP | <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br> **7. Mobile layout** |
 | ![Explanation and practice feedback](docs/screenshots/08-reviews.jpg) <br> **8. Explain it back** with a link to the lecture | ![Practice task and criteria](docs/screenshots/09-practice.jpg) <br> **9. Practice** with a text or code answer |
 | ![Quiz feedback with a review card notice](docs/screenshots/10-lesson.jpg) <br> **10. Quiz** with a new review card | ![Pencil on the skill and Practice passed in the details](docs/screenshots/11-map.jpg) <br> **11. Practice passed** on the map |
+| ![Today with a card due and the next skill](docs/screenshots/12-today.png) <br> **12. Today** | ![Review question before revealing the answer](docs/screenshots/13-review.png) <br> **13. Review** |
 
 ## Architecture & Tech Stack
 

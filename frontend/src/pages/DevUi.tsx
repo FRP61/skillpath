@@ -15,6 +15,7 @@ import { TimeChip } from "@/features/lesson/TimeChip";
 import { QuestionForm } from "@/features/level-test/QuestionForm";
 import { timestamp } from "@/features/lesson/useVideoJump";
 import { PracticeReview } from "@/features/practice/PracticeReview";
+import { Flashcard } from "@/features/review/Flashcard";
 import { SkillButton } from "@/features/roadmap/SkillButton";
 import type { RoadmapSkill } from "@/lib/roadmap-layout";
 import { usePageTitle } from "@/lib/usePageTitle";
@@ -51,6 +52,7 @@ export function DevUi() {
   const [choice, setChoice] = useState<number>();
   const [answer, setAnswer] = useState("");
   const [attempt, setAttempt] = useState(0);
+  const [shown, setShown] = useState(false);
   const done = xp === 100;
   usePageTitle("Components");
   return (
@@ -208,6 +210,20 @@ export function DevUi() {
             >
               <Button variant="secondary">Back</Button>
             </QuestionForm>
+          </section>
+          <section>
+            <h2>Flashcard</h2>
+            <Flashcard
+              card={{
+                skill_name: "Vectors",
+                front: "What does a dot product of zero mean?",
+                back: "The two vectors are perpendicular.",
+              }}
+              position="Card 1 of 8"
+              shown={shown}
+              onShow={() => setShown(true)}
+              onAnswer={() => setShown(false)}
+            />
           </section>
           <section className="space-y-6">
             <h2>Answer and review</h2>

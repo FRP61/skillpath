@@ -20,6 +20,7 @@ it("labels each component group", () => {
     "Brackets",
     "States",
     "Level test question",
+    "Flashcard",
     "Answer and review",
   ]) {
     expect(screen.getByRole("heading", { name, level: 2 })).toBeDefined();
@@ -85,4 +86,12 @@ it("checks the length of the sample answer and shows a review", () => {
   });
   fireEvent.click(screen.getByRole("button", { name: "Submit for review" }));
   screen.getByRole("heading", { name: "Not passed yet · 1 of 2 criteria met" });
+});
+
+it("turns the sample flashcard", () => {
+  render(<DevUi />);
+  fireEvent.click(screen.getByRole("button", { name: "Show answer" }));
+  screen.getByText("The two vectors are perpendicular.");
+  fireEvent.click(screen.getByRole("button", { name: "I knew it" }));
+  screen.getByRole("button", { name: "Show answer" });
 });

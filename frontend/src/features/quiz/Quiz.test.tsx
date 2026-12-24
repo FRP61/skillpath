@@ -523,8 +523,10 @@ it.each([true, false])(
     fireEvent.click(screen.getByText("Start quiz"));
     fireEvent.click(await screen.findByText("True"));
     await screen.findByText("Same value");
-    expect(!!screen.queryByText("Added to your review cards")).toBe(
-      review_card_added,
-    );
+    expect(
+      !!screen.queryByText(
+        "Added to your review cards. It comes back tomorrow.",
+      ),
+    ).toBe(review_card_added);
   },
 );

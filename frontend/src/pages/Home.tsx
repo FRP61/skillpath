@@ -22,6 +22,14 @@ export function Home() {
           <ArrowRight aria-hidden="true" size={24} strokeWidth={1.75} />
         </Link>
         <p className="mt-6 text-center text-muted">No account needed.</p>
+        <p className="mt-2 text-center">
+          <Link
+            to="/today"
+            className="inline-flex min-h-11 items-center px-2 underline decoration-field underline-offset-4 transition-colors hover:decoration-text"
+          >
+            Continue learning
+          </Link>
+        </p>
       </div>
       {/* The art touches the right and bottom edges, so it bleeds off the screen.
           The eye frame is in percent of the picture and follows its size. */}
