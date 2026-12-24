@@ -7,7 +7,7 @@ from app.models.user import User
 from app.repositories.goals import GoalsRepo
 from app.repositories.sources import SkillVideosRepo, VideosRepo
 from app.schemas.lesson import LessonResponse
-from app.services.videos import video_dto
+from app.services.videos import NO_MATCH_NOTE, video_dto
 
 
 class NoVideoChosenError(Exception):
@@ -32,6 +32,7 @@ async def get_lesson(user: User, skill_id: UUID, db: AsyncSession) -> LessonResp
         skill_name=skill.name,
         skill_description=skill.description,
         skill_status=status,
-        chosen_by=chosen.chosen_by,
-        video=video_dto(candidate, ""),
+        # "nearest" is still the AI's choice; the note on the video is what tells the student.
+        chosen_by="user" if chosen.chosen_by == "user" else "ai",
+        video=video_dto(candidate, NO_MATCH_NOTE if chosen.chosen_by == "nearest" else ""),
     )
