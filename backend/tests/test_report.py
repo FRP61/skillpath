@@ -1,6 +1,8 @@
+from datetime import UTC, datetime, timedelta
+
 from sqlalchemy import text
 
-from app.report import collect
+from app.report import collect, parse_since
 from tests.test_quiz import default_quiz
 from tests.test_quiz_answer import answer
 
@@ -38,3 +40,25 @@ async def test_a_student_active_on_two_days_counts_as_returning(api, engine, les
         counts = await collect(connection)
 
     assert counts["returning_students"] == 1
+
+
+async def test_the_report_leaves_out_students_from_before_the_given_time(
+    api, engine, lesson, gateway
+):
+    gateway(default_quiz())
+    quiz_id = (await api.post(f"/skills/{lesson}/quiz")).json()["quiz_id"]
+    await answer(api, quiz_id, 0, 1)
+    now = datetime.now(UTC)
+
+    async with engine.connect() as connection:
+        later = await collect(connection, since=now + timedelta(minutes=1))
+        earlier = await collect(connection, since=now - timedelta(hours=1))
+
+    assert set(later.values()) == {0}
+    assert earlier["students"] == 1 and earlier["goals"] == 1 and earlier["quiz_answers"] == 1
+    assert earlier["xp_paid"] == 10
+
+
+def test_the_since_argument_is_read_as_utc():
+    assert parse_since("2026-12-25") == datetime(2026, 12, 25, tzinfo=UTC)
+    assert parse_since("2026-12-25T18:30+02:00") == datetime(2026, 12, 25, 16, 30, tzinfo=UTC)
