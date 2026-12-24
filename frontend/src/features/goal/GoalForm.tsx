@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ErrorMessage } from "@/components/ui/message";
 import { Textarea } from "@/components/ui/textarea";
+import { GoalExamples } from "./GoalExamples";
 
 /** Trimmed length in characters, counted as the server does (an emoji is one). */
 const lengthOf = (value: string) => Array.from(value.trim()).length;
@@ -42,6 +43,10 @@ export function GoalForm({
       postingField.current?.focus();
     } else proceed();
   }
+  function changeGoal(value: string) {
+    onText(value);
+    if (invalid === "goal") setInvalid(undefined);
+  }
   function toggle() {
     setOpen(!open);
     setToggled(true);
@@ -66,16 +71,14 @@ export function GoalForm({
           id="goal"
           placeholder="Become a computer vision engineer"
           value={text}
-          onChange={(event) => {
-            onText(event.target.value);
-            setInvalid(undefined);
-          }}
+          onChange={(event) => changeGoal(event.target.value)}
           aria-invalid={invalid === "goal"}
           aria-describedby="goal-help"
         />
         <span id="goal-help" className="text-sm text-muted">
           3 to 200 characters
         </span>
+        <GoalExamples text={text} onPick={changeGoal} />
       </div>
       {open ? (
         <div className="grid gap-3">

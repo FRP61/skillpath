@@ -1,6 +1,12 @@
 // @vitest-environment jsdom
 import { useState } from "react";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
 import { GoalForm } from "./GoalForm";
 
@@ -90,4 +96,58 @@ it("shows a posting that was typed before", () => {
   render(<Form saved="Junior data analyst" />);
   expect((posting() as HTMLTextAreaElement).value).toBe("Junior data analyst");
   expect(document.activeElement).toBe(document.body);
+});
+
+it.each([
+  "Computer Vision Engineer",
+  "Learn Python programming",
+  "Learn linear algebra",
+  "Pass my microeconomics exam",
+])("the example %s fills the field and sends nothing", (example) => {
+  render(<Form />);
+  click("Take the level test");
+  expect(screen.getByRole("alert")).toBeTruthy();
+  goal().blur();
+
+  const examples = within(screen.getByRole("group", { name: "Example goals" }));
+  const pressed = () =>
+    examples
+      .getAllByRole("button", { pressed: true })
+      .map((button) => button.textContent);
+  expect(examples.getAllByRole("button", { pressed: false })).toHaveLength(4);
+  click(example);
+  expect(goal().value).toBe(example);
+  expect(pressed()).toEqual([example]);
+  expect(screen.queryByRole("alert")).toBeNull();
+  expect(goal().getAttribute("aria-invalid")).toBe("false");
+  // On a phone, focus in the field would open the keyboard.
+  expect(document.activeElement).not.toBe(goal());
+  expect(onTest).not.toHaveBeenCalled();
+  expect(onSkip).not.toHaveBeenCalled();
+
+  click("Take the level test");
+  expect(onTest).toHaveBeenCalledTimes(1);
+  type(goal(), `${example} fast`);
+  expect(examples.queryByRole("button", { pressed: true })).toBeNull();
+});
+
+it("keeps an invalid posting and its error when replacing a valid goal", () => {
+  render(<Form saved="Too short" />);
+  type(goal(), "Data analyst");
+  click("Skip the test");
+  expect(screen.getByRole("alert").textContent).toMatch(/40.*4,000/);
+  click("Learn linear algebra");
+  expect(goal().value).toBe("Learn linear algebra");
+  expect((posting() as HTMLTextAreaElement).value).toBe("Too short");
+  expect(posting()?.getAttribute("aria-invalid")).toBe("true");
+  expect(screen.getByRole("alert").textContent).toMatch(/40.*4,000/);
+});
+
+it("names the subjects the videos cover", () => {
+  render(<Form />);
+  expect(
+    screen.getByText(
+      "Videos come from university courses on Python, computer vision and machine learning, linear algebra, algorithms, SQL, statistics, economics, psychology and biology. For other goals a video may not fit.",
+    ),
+  ).toBeTruthy();
 });
