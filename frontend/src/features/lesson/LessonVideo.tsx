@@ -36,6 +36,9 @@ export function LessonVideo({
             />
           )}
           <h2 className="text-xl font-medium">{lesson.video.title}</h2>
+          {lesson.video.reason && (
+            <p className="text-muted">{lesson.video.reason}</p>
+          )}
           <VideoCredit video={lesson.video} />
           {!choosing && !retry && !error && (
             <Button

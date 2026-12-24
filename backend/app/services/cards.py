@@ -91,6 +91,11 @@ async def review_card(
     repo = CardsRepo(db)
     if await repo.get_for_user(card_id, user.id) is None:
         return None
-    box, due_at = next_review(await repo.box_of(user.id, card_id), known, datetime.now(UTC))
+    now = datetime.now(UTC)
+    last = await repo.review_of(user.id, card_id)
+    # Only new and due cards are offered, so this is a request sent twice: change nothing.
+    if last and last.due_at > now:
+        return ReviewResult(box=last.box, due_at=last.due_at)
+    box, due_at = next_review(last.box if last else None, known, now)
     await repo.save_review(user.id, card_id, box, due_at)
     return ReviewResult(box=box, due_at=due_at)

@@ -47,6 +47,7 @@ This list contains only what is implemented.
 - Select **Retake level test** on the map. If your result differs from the level of your latest map for that goal, you can create a new map. Your existing map and XP stay. The new map does not reuse the job posting.
 - A skill map generated from your goal, with prerequisites, progress and locked skills.
 - Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the author and licence shown.
+- When no lecture in the courses teaches a skill, the lesson says so and shows the closest one.
 - You can pick another video for a skill. The official YouTube player loads in privacy-enhanced mode only when you select Play or a timestamp in the tutor, quiz or explanation review. The app never downloads videos.
 
 ### AI tutor, quiz and progress
@@ -56,7 +57,7 @@ This list contains only what is implemented.
 - **Practice with AI review.** Request a task, reveal a hint if needed, and submit text or code. The AI reviews each criterion and suggests a next step. The first pass earns XP and adds a pencil mark to the skill map.
 - **XP, level and a day streak.** Each question pays XP once.
 - The tutor answers in your browser's language (12 supported, otherwise English).
-- **Flashcards.** Select "Make flashcards" in a lesson or review questions you missed in a quiz. Reveal the answer and say whether you knew it. Your choice schedules the next review. Reviewing cards earns no XP.
+- **Flashcards.** Select "Make flashcards" in a lesson or review questions you missed in a quiz. Reveal the answer and say whether you knew it. Your choice schedules the next review: a card you did not know comes back after 12 hours. Reviewing cards earns no XP.
 - **Today.** Select "Continue learning" on the home page or the SkillPath logo in the progress header to see cards due, open the next lesson or return to its skill map. Opening Today or Review does not create a student session.
 
 ### Built on the backend, screens not built yet

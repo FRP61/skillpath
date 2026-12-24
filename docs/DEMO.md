@@ -18,7 +18,7 @@ The questions are in `seed/demo.json` (they are part of the script: only questio
 | CS50P, lecture 0 | What is a variable? / What does a function do? |
 | any other video | What is the main idea of this lecture? / Can you give a simple example? |
 
-Each question is warmed in English and in Ukrainian (`languages` in the file). Video suggestions need no warming: without AI the app offers the candidates in their own order.
+Each question is warmed in English and in Ukrainian (`languages` in the file). Video suggestions need no warming to work: without AI the app offers the candidates in their own order, and cannot say that none of them fits.
 
 ## Fill the cache (needs working providers, once, after the data is final)
 

@@ -525,7 +525,7 @@ it.each([true, false])(
     await screen.findByText("Same value");
     expect(
       !!screen.queryByText(
-        "Added to your review cards. It comes back tomorrow.",
+        "Added to your review cards. It comes back in 12 hours.",
       ),
     ).toBe(review_card_added);
   },

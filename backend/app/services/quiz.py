@@ -168,7 +168,7 @@ async def _add_mistake_card(user: User, skill_id: UUID, question: dict, db: Asyn
     card = await cards.add_mistake(skill_id, question["prompt"], back[:300])
     if card is None:
         return False
-    box, due_at = next_review(None, False, datetime.now(UTC))  # like "don't know": tomorrow
+    box, due_at = next_review(None, False, datetime.now(UTC))  # like "don't know"
     await cards.save_review(user.id, card.id, box, due_at)
     return True
 

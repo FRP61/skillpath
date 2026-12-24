@@ -90,7 +90,7 @@ it("goes through the cards one by one and sums up the round", async () => {
   const end = await screen.findByRole("heading", { name: "Round finished" });
   expect(document.activeElement).toBe(end);
   screen.getByText("You knew 1 of 2 cards.");
-  screen.getByText("The ones you didn't know come back tomorrow.");
+  screen.getByText("The ones you didn't know come back in 12 hours.");
   expect(screen.queryByRole("button", { name: "Next round" })).toBeNull();
   expect(
     screen.getByRole("link", { name: "Back to today" }).getAttribute("href"),
@@ -220,7 +220,7 @@ it("explains an empty queue", async () => {
   open();
   await screen.findByRole("heading", { name: "No cards to review right now" });
   screen.getByText(/“Make flashcards” in a lesson/);
-  screen.getByText(/come back the next day/);
+  screen.getByText(/come back after 12 hours/);
   screen.getByRole("link", { name: "Back to today" });
 });
 

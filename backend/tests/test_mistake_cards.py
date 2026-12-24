@@ -9,13 +9,13 @@ from tests.test_quiz_answer import answer, open_quiz
 async def mine(engine) -> list[dict]:
     async with engine.connect() as connection:
         query = text(
-            "select f.front, f.back, r.box, r.due_at > now() + interval '23 hours' as tomorrow"
+            "select f.front, f.back, r.box, r.due_at > now() + interval '11 hours' as later"
             " from flashcards f left join card_reviews r on r.card_id = f.id"
         )
         return [dict(row) for row in (await connection.execute(query)).mappings().all()]
 
 
-async def test_a_wrong_answer_makes_a_card_due_tomorrow(api, engine, lesson, gateway):
+async def test_a_wrong_answer_makes_a_card_due_later(api, engine, lesson, gateway):
     quiz_id = await open_quiz(api, lesson, gateway)
 
     body = (await answer(api, quiz_id, 0, 0)).json()
@@ -24,8 +24,8 @@ async def test_a_wrong_answer_makes_a_card_due_tomorrow(api, engine, lesson, gat
     [card] = await mine(engine)
     assert card["front"] == "What does the kernel do?"
     assert card["back"].startswith("2 two. Why:") and len(card["back"]) <= 300
-    assert (card["box"], card["tomorrow"]) == (0, True)
-    assert (await today(api))["due_count"] == 0  # tomorrow, not now
+    assert (card["box"], card["later"]) == (0, True)
+    assert (await today(api))["due_count"] == 0  # in 12 hours, not now
 
 
 async def test_right_and_repeated_answers_add_no_card(api, engine, lesson, gateway):

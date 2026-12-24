@@ -1,5 +1,5 @@
 from app.repositories.sources import SegmentIn
-from app.tutor.retrieval import retrieve
+from app.tutor.retrieval import retrieve, with_following
 
 SEGMENTS = [
     SegmentIn(0, 20, "Today we introduce convolution and the kernel that slides over the image."),
@@ -53,3 +53,9 @@ def test_short_words_digits_and_plurals_still_match():
         10
     ]
     assert [s.start_seconds for s in retrieve(segments, "Tell me about YOLOv8", 2)] == [20]
+
+
+def test_each_found_chunk_brings_the_one_after_it_once_and_in_time_order():
+    found = [SEGMENTS[4], SEGMENTS[1], SEGMENTS[0]]
+    assert starts(with_following(SEGMENTS, found)) == [0, 20, 40, 80]
+    assert with_following(SEGMENTS, []) == []

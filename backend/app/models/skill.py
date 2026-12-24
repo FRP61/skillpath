@@ -55,7 +55,9 @@ class SkillVideo(Base):
 
     __tablename__ = "skill_videos"
     __table_args__ = (
-        CheckConstraint("chosen_by in ('ai', 'user')", name="skill_videos_chosen_by_check"),
+        CheckConstraint(
+            "chosen_by in ('ai', 'nearest', 'user')", name="skill_videos_chosen_by_check"
+        ),
     )
 
     skill_id: Mapped[UUID] = mapped_column(
