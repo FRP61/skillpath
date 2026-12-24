@@ -135,11 +135,25 @@ async def test_the_queue_shows_20_cards_and_counts_all_that_wait(api, engine, le
     assert len(queue["cards"]) == 20 and queue["due_count"] == 24
 
 
-async def test_reviewing_again_moves_the_card_again(api, lesson, gateway):
+async def test_a_repeated_review_of_a_card_that_is_not_due_changes_nothing(api, lesson, gateway):
     gateway(make_cards())
     card = (await deck(api, lesson)).json()["cards"][0]["id"]
 
+    first = await api.post(f"/review/{card}", json={"known": True})
+    again = await api.post(f"/review/{card}", json={"known": True})
+
+    assert again.status_code == 200 and again.json() == first.json()
+
+
+async def test_a_card_that_is_due_again_moves_again(api, engine, lesson, gateway):
+    gateway(make_cards())
+    card = (await deck(api, lesson)).json()["cards"][0]["id"]
     await api.post(f"/review/{card}", json={"known": True})
+    async with engine.begin() as connection:
+        await connection.execute(
+            text("update card_reviews set due_at = now() - interval '1 minute'")
+        )
+
     again = await api.post(f"/review/{card}", json={"known": False})
 
     assert again.json()["box"] == 0
