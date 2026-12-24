@@ -90,6 +90,8 @@ afterEach(() => {
   vi.unstubAllGlobals();
   post.mockReset();
   seek.mockClear();
+  // The chosen answer language lives in module memory.
+  vi.resetModules();
 });
 it("posts once, loads the player on the first jump and seeks from either control", async () => {
   vi.spyOn(navigator, "language", "get").mockReturnValue("UK-UA");
@@ -269,4 +271,122 @@ it("keeps the tutor live region available before the first answer", async () => 
   expect(region.classList.contains("empty:hidden")).toBe(false);
   ask();
   expect(region.contains(await screen.findByRole("article"))).toBe(true);
+});
+const picker = () =>
+  screen.getByRole<HTMLSelectElement>("combobox", { name: "Answer language" });
+const pick = (value: string) =>
+  fireEvent.change(picker(), { target: { value } });
+const sentLanguages = () =>
+  Promise.all(
+    post.mock.calls.map(async ([request]) => (await request.json()).language),
+  );
+it("lists the 12 answer languages by their own names", async () => {
+  await open();
+  const options = [...picker().options];
+  expect(options.map((o) => [o.value, o.lang, o.text])).toEqual([
+    ["en", "en", "English"],
+    ["uk", "uk", "Українська"],
+    ["ru", "ru", "Русский"],
+    ["es", "es", "Español"],
+    ["de", "de", "Deutsch"],
+    ["fr", "fr", "Français"],
+    ["pt", "pt", "Português"],
+    ["pl", "pl", "Polski"],
+    ["tr", "tr", "Türkçe"],
+    ["zh", "zh", "中文"],
+    ["hi", "hi", "हिन्दी"],
+    ["ar", "ar", "العربية"],
+  ]);
+  const hint = document.getElementById(
+    picker().getAttribute("aria-describedby")!,
+  );
+  expect(hint?.textContent).toMatch(/video and its quotes stay as they are/);
+});
+it.each([
+  ["zh-TW", "zh"],
+  ["", "en"],
+  ["pt-BR", "pt"],
+  ["ja-JP", "en"],
+])("starts from the browser language %s as %s", async (browser, expected) => {
+  vi.spyOn(navigator, "language", "get").mockReturnValue(browser);
+  await open();
+  expect(picker().value).toBe(expected);
+});
+it("sends the chosen language with a question and with its retry", async () => {
+  post
+    .mockRejectedValueOnce(new Error("offline"))
+    .mockResolvedValueOnce(Response.json(answer))
+    .mockResolvedValueOnce(Response.json({ ...answer, answer: "Second" }));
+  await open();
+  pick("de");
+  ask();
+  fireEvent.click(await screen.findByText("Try again"));
+  const first = await screen.findByText(/Example/);
+  pick("pl");
+  expect(first.isConnected).toBe(true);
+  expect(post).toHaveBeenCalledTimes(2);
+  ask();
+  await screen.findByText("Second");
+  expect(await sentLanguages()).toEqual(["de", "de", "pl"]);
+});
+it("keeps the chosen language when the lesson is opened again", async () => {
+  vi.spyOn(navigator, "language", "get").mockReturnValue("en-US");
+  post.mockResolvedValueOnce(Response.json(answer));
+  const view = await open();
+  pick("fr");
+  view.unmount();
+  await open();
+  expect(picker().value).toBe("fr");
+  ask();
+  await screen.findByText(/Example/);
+  expect(await sentLanguages()).toEqual(["fr"]);
+});
+it.each([
+  ["ar", "RAG هي طريقة", "rtl"],
+  ["ar", "Please ask about the lecture.", "auto"],
+  ["en", "The word هي means she", "auto"],
+])("asked in %s, shows %j with dir=%s", async (language, text, dir) => {
+  post.mockResolvedValueOnce(
+    Response.json({ answer: text, from_source: false, citations: [] }),
+  );
+  await open();
+  pick(language);
+  ask();
+  const shown = await screen.findByText(text);
+  // Another choice must not touch an answer that is already on screen.
+  pick("en");
+  expect(shown.getAttribute("dir")).toBe(dir);
+});
+
+it("keeps the submitted language when the picker changes mid-request", async () => {
+  let finish!: (response: Response) => void;
+  post.mockReturnValueOnce(new Promise((resolve) => (finish = resolve)));
+  await open();
+  pick("ar");
+  ask();
+  pick("fr");
+  finish(Response.json({ ...answer, answer: "RAG هي طريقة [2]" }));
+  const shown = await screen.findByText(/RAG/);
+  expect(shown.lang).toBe("ar");
+  expect(shown.dir).toBe("rtl");
+  const chip = shown.querySelector("button");
+  expect(chip?.dir).toBe("ltr");
+  expect(chip?.lang).toBe("en");
+  expect(screen.getByText("Inner product").dir).toBe("auto");
+  expect(picker().value).toBe("fr");
+  expect(await sentLanguages()).toEqual(["ar"]);
+});
+
+it("uses the current choice for a manual retry after an error", async () => {
+  post
+    .mockRejectedValueOnce(new Error("offline"))
+    .mockResolvedValueOnce(Response.json(answer));
+  await open();
+  pick("en");
+  ask();
+  const retry = await screen.findByText("Try again");
+  pick("fr");
+  fireEvent.click(retry);
+  expect((await screen.findByText(/Example/)).lang).toBe("fr");
+  expect(await sentLanguages()).toEqual(["en", "fr"]);
 });

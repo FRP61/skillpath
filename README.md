@@ -32,7 +32,7 @@ asks for, with the same lectures and quizzes. The optional level test uses only 
 There are thousands of free videos and courses, but no clear order, no practice tied to what you just watched, and
 usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 
-1. **Set a goal.** Select **Continue as guest** and enter your goal on `/start`. You can add a job posting. Choose **Take the level test** or **Skip the test**, confirm or change your starting level, then select **Create my skill map**.
+1. **Set a goal.** Select **Continue as guest** and enter your goal on `/start`, or pick one of four examples. The page names the subjects our courses cover. You can add a job posting. Choose **Take the level test** or **Skip the test**, confirm or change your starting level, then select **Create my skill map**.
 2. **See the map.** AI builds the skills in order, with what depends on what. Locked skills open as you pass quizzes.
 3. **Learn a skill.** A lecture from a whitelist of open courses plays on the page. The AI only picks from that list; it never invents links.
 4. **Ask.** The tutor answers about the lecture. Where the lecture has subtitles it cites them: click a timestamp and the player jumps there.
@@ -56,7 +56,7 @@ This list contains only what is implemented.
 - **Explain it back.** Write what you understood. The AI points out what you got right and what you missed. When a gap has a timestamp, select it to jump to that part of the lecture.
 - **Practice with AI review.** Request a task, reveal a hint if needed, and submit text or code. The AI reviews each criterion and suggests a next step. The first pass earns XP and adds a pencil mark to the skill map.
 - **XP, level and a day streak.** Each question pays XP once.
-- The tutor answers in your browser's language (12 supported, otherwise English).
+- **Answer language.** Choose one of 12 languages for the tutor's answers. It starts with your browser's language (otherwise English) and keeps your choice until you reload the page. The video and its quotes stay as they are.
 - **Flashcards.** Select "Make flashcards" in a lesson or review questions you missed in a quiz. Reveal the answer and say whether you knew it. Your choice schedules the next review: a card you did not know comes back after 12 hours. Reviewing cards earns no XP.
 - **Today.** Select "Continue learning" on the home page or the SkillPath logo in the progress header to see cards due, open the next lesson or return to its skill map. Opening Today or Review does not create a student session.
 
@@ -93,14 +93,14 @@ map, but no fitting video.
 
 ## Screenshots
 
-The home page, goal, level test, desktop maps and screenshots 8 through 13 use sample data in a local build. The other screenshots come from an earlier run with real models and course data.
+The home page, goal, level test, desktop maps, screenshots 4 through 6 and screenshots 8 through 13 use sample data in a local build. The other screenshots come from an earlier run with real models and course data.
 
 | | |
 |---|---|
 | ![Home](docs/screenshots/14-home.png) <br> **1. Start** as a guest or continue learning | ![Goal and optional job posting](docs/screenshots/02-posting.jpg) <br> **2. Goal** and optional job posting |
 | ![Level test question](docs/screenshots/02-test.jpg) <br> **Optional level test** | ![Skill map with Retake level test](docs/screenshots/03-retake.jpg) <br> **3. Skill map** with prerequisites |
 | ![Lesson](docs/screenshots/04-lesson.jpg) <br> **4. Lesson** from an open course | ![Tutor](docs/screenshots/05-tutor.jpg) <br> **5. Tutor** citing the minute of the lecture |
-| ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and XP | <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br> **7. Mobile layout** |
+| ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and a link to the lecture | <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br> **7. Mobile layout** |
 | ![Explanation and practice feedback](docs/screenshots/08-reviews.jpg) <br> **8. Explain it back** with a link to the lecture | ![Practice task and criteria](docs/screenshots/09-practice.jpg) <br> **9. Practice** with a text or code answer |
 | ![Quiz feedback with a review card notice](docs/screenshots/10-lesson.jpg) <br> **10. Quiz** with a new review card | ![Pencil on the skill and Practice passed in the details](docs/screenshots/11-map.jpg) <br> **11. Practice passed** on the map |
 | ![Today with a card due and the next skill](docs/screenshots/12-today.png) <br> **12. Today** | ![Review question before revealing the answer](docs/screenshots/13-review.png) <br> **13. Review** |

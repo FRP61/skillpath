@@ -63,3 +63,7 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-24 | Claude Opus 5.6 (T3 Code), Builder | Frontend batch 4: card review (`/review`), Today screen (`/today`), "Make flashcards" on the lesson page, "Continue learning" on the entry screen; tests, browser checks and one run against the real backend. |
 | 2026-12-24 | GPT-6.3 Astra (Codex), Reviewer and fixer | Reviewed frontend batch 4, fixed queue and loading issues, added regression tests, ran checks and updated README with stub screenshots. |
 | 2026-12-24 | Claude Sonnet 5.6 (T3 Code), Builder | Pre-pilot fixes from the live run: honest "no matching lecture" note, transcript-aware video shortlist, tutor excerpts that include the explanation, quiz and card prompts, 12-hour first review, repeat-safe review, `app.report --since`; tests. |
+| 2026-12-24 | Claude Opus 5.6 (T3 Code), Builder | Example goals and the list of covered subjects on `/start`; tests and browser checks with a stub API. |
+| 2026-12-24 | GPT-6.3 Astra (Codex), Reviewer and fixer | Reviewed /start examples and course coverage, fixed posting validation, strengthened tests and refreshed the README screenshot with stub data. |
+| 2026-12-24 | Claude Opus 5.6 (T3 Code), Builder | Answer language picker in the tutor, right-to-left Arabic answers; tests and browser checks with a stub API. |
+| 2026-12-24 | GPT-6.3 Astra (Codex), Reviewer and fixer | Reviewed tutor language selection, improved answer and timestamp accessibility, tested retries and updated lesson screenshots with sample data. |
