@@ -139,6 +139,6 @@ Backend and frontend commands work now. The frontend was tested with Node.js 22.
 
 ## Status
 
-Day 4 of 30. Working end to end: goal, AI skill map, video lesson from the whitelist, tutor with real timestamps, quiz with XP and streak, demo mode without AI, deployed API. Backend only (no screens yet): flashcards with spaced repetition, practice task with AI review, `GET /me/today`.
-Not built yet: frontend deploy and a pilot with real students (see `docs/PLAN_TO_SUBMIT.md`), screens for practice and review, the knowledge graph (cut first).
+As of 24 December 2026. Working end to end on the deployed site: goal with an optional job posting, level test, AI skill map, video lesson from the whitelist, tutor with real timestamps and a choice of answer language, quiz with XP and streak, practice with AI review, explain it back, review cards, the Today screen, skill passport, placement test, demo mode without AI.
+Not done yet: the pilot with real students (see `docs/PLAN_TO_SUBMIT.md`), the knowledge graph (cut first).
 Project review: `docs/REVIEW_2026-12-22.md`. Progress log: `PROGRESS.md`.
