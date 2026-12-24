@@ -49,7 +49,7 @@ export function useReview() {
         if (!data) return setFailed(true);
         const last = unsure.current;
         unsure.current = undefined;
-        // A saved card is due tomorrow at the earliest, so it has left the queue.
+        // A saved card is due in 12 hours at the earliest, so it has left the queue.
         if (last && !data.cards.some((card) => card.id === last.id)) {
           graded.current.add(last.id);
           count(last.known);

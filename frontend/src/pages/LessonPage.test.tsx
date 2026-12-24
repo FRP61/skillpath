@@ -309,3 +309,9 @@ it("puts the explanation under the video and keeps its text for another video", 
     screen.getByLabelText<HTMLTextAreaElement>("Your explanation").value,
   ).toBe("My words");
 });
+it("says on the lesson when the video does not teach the skill", async () => {
+  const reason = "No lecture in our courses teaches this skill well.";
+  api.GET.mockResolvedValue(ok({ ...lesson, video: { ...video, reason } }));
+  open();
+  await screen.findByText(reason);
+});

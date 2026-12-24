@@ -29,8 +29,8 @@ export function RoundResult({
             straight away.
           </p>
           <p>
-            Quiz questions you miss become cards too. They come back the next
-            day.
+            Quiz questions you miss become cards too. They come back after 12
+            hours.
           </p>
         </div>
       ) : (
@@ -40,7 +40,7 @@ export function RoundResult({
           </p>
           {score.known < score.total && (
             <p className="text-muted">
-              The ones you didn't know come back tomorrow.
+              The ones you didn't know come back in 12 hours.
             </p>
           )}
           {waiting > 0 && (
