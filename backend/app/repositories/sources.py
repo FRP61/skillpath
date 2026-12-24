@@ -2,7 +2,7 @@ from dataclasses import dataclass
 from datetime import timedelta
 from uuid import UUID
 
-from sqlalchemy import delete, exists, func, select, update
+from sqlalchemy import delete, exists, func, select, text, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -110,6 +110,21 @@ class VideosRepo:
             .order_by(has_transcript.desc(), Video.title, Video.youtube_id)
         )
         return [Candidate(v, s, bool(t)) for v, s, t in (await self.session.execute(query)).all()]
+
+    async def term_mentions(self, terms: list[str], min_chunks: int) -> dict[str, set[UUID]]:
+        """For each term, the videos that say it (or its plural) in at least `min_chunks` chunks.
+        Terms must be plain words: they go into a regular expression."""
+        # shortcut: scans every chunk, about 0.5 s for 41k; store per-video word counts if slow.
+        query = text(
+            r"select term, s.video_id from unnest(cast(:terms as text[])) as term "
+            r"join transcript_segments s on s.text ~* ('\m' || term || 's?\M') "
+            "group by term, s.video_id having count(*) >= :min_chunks"
+        )
+        rows = await self.session.execute(query, {"terms": terms, "min_chunks": min_chunks})
+        found: dict[str, set[UUID]] = {}
+        for term, video_id in rows:
+            found.setdefault(term, set()).add(video_id)
+        return found
 
     async def get_by_youtube_id(self, youtube_id: str) -> Video | None:
         return await self.session.scalar(select(Video).where(Video.youtube_id == youtube_id))
