@@ -59,13 +59,13 @@ This list contains only what is implemented.
 - **Answer language.** Choose one of 12 languages for the tutor's answers. It starts with your browser's language (otherwise English) and keeps your choice until you reload the page. The video and its quotes stay as they are.
 - **Flashcards.** Select "Make flashcards" in a lesson or review questions you missed in a quiz. Reveal the answer and say whether you knew it. Your choice schedules the next review: a card you did not know comes back after 12 hours. Reviewing cards earns no XP.
 - **Today.** Select "Continue learning" on the home page or the SkillPath logo in the progress header to see cards due, open the next lesson or return to its skill map. Opening Today or Review does not create a student session.
+- **Skill passport.** On Today, select "Get my link" for a public page with the skills you proved in a quiz or practice: goal, date, quiz score, level and XP, plus a name if you want one. Asking again returns the same link, and you can revoke it at any time. The page opens without a session and asks search engines not to index it.
 
 ### Built on the backend, screens not built yet
-These work through the API and are tested; the app has no buttons for them yet.
+This works through the API and is tested; the app has no buttons for it yet.
 
 | Feature | What the student gets |
 |---|---|
-| **Skill passport** | A secret link you can share that shows only skills proven by a quiz or practice; revocable at any time |
 | **Skip what you know** | Two questions per skill; get both right and it is marked done, without XP |
 
 ### Running it safely
@@ -93,7 +93,7 @@ map, but no fitting video.
 
 ## Screenshots
 
-The home page, goal, level test, desktop maps, screenshots 4 through 6 and screenshots 8 through 13 use sample data in a local build. The other screenshots come from an earlier run with real models and course data.
+The home page, goal, level test, desktop maps, screenshots 4 through 6 and screenshots 8 through 14 use sample data in a local build. The other screenshots come from an earlier run with real models and course data.
 
 | | |
 |---|---|
@@ -103,7 +103,8 @@ The home page, goal, level test, desktop maps, screenshots 4 through 6 and scree
 | ![Quiz](docs/screenshots/06-quiz.jpg) <br> **6. Quiz** feedback and a link to the lecture | <img src="docs/screenshots/07-mobile.jpg" alt="Skill map on a phone" width="300"><br> **7. Mobile layout** |
 | ![Explanation and practice feedback](docs/screenshots/08-reviews.jpg) <br> **8. Explain it back** with a link to the lecture | ![Practice task and criteria](docs/screenshots/09-practice.jpg) <br> **9. Practice** with a text or code answer |
 | ![Quiz feedback with a review card notice](docs/screenshots/10-lesson.jpg) <br> **10. Quiz** with a new review card | ![Pencil on the skill and Practice passed in the details](docs/screenshots/11-map.jpg) <br> **11. Practice passed** on the map |
-| ![Today with a card due and the next skill](docs/screenshots/12-today.png) <br> **12. Today** | ![Review question before revealing the answer](docs/screenshots/13-review.png) <br> **13. Review** |
+| ![Today with cards due, the next skill and the skill passport](docs/screenshots/12-today.png) <br> **12. Today** | ![Review question before revealing the answer](docs/screenshots/13-review.png) <br> **13. Review** |
+| ![Public skill passport with proven skills by goal](docs/screenshots/15-passport.png) <br> **14. Skill passport** behind a shared link | |
 
 ## Architecture & Tech Stack
 
