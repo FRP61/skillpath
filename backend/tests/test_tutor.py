@@ -346,3 +346,24 @@ async def test_the_answer_language_line_is_last_and_outside_the_data_tags(api, l
     assert user.rstrip().endswith("Answer language: German")
     assert user.count("Answer language:") == 2  # ours, and the escaped copy inside the question
     assert user.rindex("</question>") < user.rindex("Answer language: German")
+
+
+async def test_the_explanation_after_a_mention_reaches_the_tutor(
+    api, engine, videos, lesson, gateway
+):
+    await set_transcript(
+        engine,
+        videos["T1"],
+        [
+            (0, 20, "Dynamic arrays will be the next topic."),
+            (20, 40, "We relax the rule and keep twice the space we need."),
+            (40, 60, "Thank you for watching."),
+        ],
+    )
+    fake = gateway(TutorAnswer(answer="It keeps spare space [2].", sources=[2]))
+
+    body = (await ask(api, lesson, "What is a dynamic array?")).json()
+
+    prompt = fake.calls[-1]["messages"][1]["content"]
+    assert "keep twice the space" in prompt and "Thank you" not in prompt
+    assert [c["start_seconds"] for c in body["citations"]] == [20]
