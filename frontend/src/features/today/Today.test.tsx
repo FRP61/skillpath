@@ -82,6 +82,31 @@ it("leads to the review, the next lesson, its map and a new goal", async () => {
   // The header may have failed while the server was asleep.
   expect(client.getQueryData(["progress"])).toEqual(progress);
 });
+it("offers the skill passport, but asks for the link only on a click", async () => {
+  api.GET.mockResolvedValue(ok(0));
+  open();
+  await screen.findByRole("heading", { name: "Skill passport" });
+  screen.getByRole("button", { name: "Get my link" });
+  expect(api.POST).not.toHaveBeenCalled();
+});
+it("keeps the passport link when the student returns from its page", async () => {
+  api.GET.mockResolvedValue(ok(5));
+  api.POST.mockResolvedValue({
+    response: new Response(),
+    data: { token: "tok_1", name: null },
+  });
+  open();
+  const get = await screen.findByRole("button", { name: "Get my link" });
+  act(() => get.click());
+  await screen.findByRole("link", { name: "Open page" });
+  api.GET.mockResolvedValue(ok(4));
+  act(() => {
+    focusManager.setFocused(false);
+    focusManager.setFocused(true);
+  });
+  await screen.findByRole("heading", { name: "4 cards to review" });
+  screen.getByRole("link", { name: "Open page" });
+});
 it("counts one card", async () => {
   api.GET.mockResolvedValue(ok(1));
   open();
@@ -100,6 +125,7 @@ it("never starts a session for a new visitor", async () => {
   api.GET.mockResolvedValue(fail(401, "session_required"));
   open();
   await screen.findByRole("heading", { name: "Nothing here yet" });
+  expect(screen.queryByRole("button", { name: "Get my link" })).toBeNull();
   expect(href("Set a goal")).toBe("/start");
   expect(api.POST).not.toHaveBeenCalled();
 });
