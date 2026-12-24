@@ -105,7 +105,7 @@ export function Feedback({
         <p dir="auto">{q.explanation}</p>
         {q.result?.review_card_added && (
           <p className="text-sm text-muted">
-            Added to your review cards. It comes back tomorrow.
+            Added to your review cards. It comes back in 12 hours.
           </p>
         )}
         {sameVideo && seconds != null && (
