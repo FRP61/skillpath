@@ -317,3 +317,8 @@
   Not verified: a real cold start of Render, 429, 502 and 503 on the real backend (only tests and stubs), a missed quiz question that comes back the next day, a screen reader, Safari and Firefox.
 
 - [x] 2026-12-24 Batch 4 review. Bounded the wake-up wait, handled offline loading, filtered previously graded cards across rounds and blocked deck requests after a missing skill. Updated README with local stub screenshots. Frontend typecheck, lint, formatting, build and eight runs of 355 tests passed. Lost replies still need server-side duplicate protection.
+
+- **2026-12-24, fixes before the pilot (branch `fix/pilot-feedback`).** Builder: Claude Sonnet 5.6.
+  Done: the seven points from the live run of 24 Dec. Videos: the model may say that nothing fits, then the lesson shows a note (`chosen_by = 'nearest'`, migration 0014); always three choices; up to 10 candidates get in by what their transcript says. Tutor: 10 matching chunks, each with the one after it. Quiz and cards: never mention excerpts or a speaker. Review: first interval 12 hours (the screens say so too), a repeated POST for a card that is not due changes nothing. Report: `--since`.
+  Checked: backend and frontend tests; on a local copy of the catalogue (441 public titles and the seed subtitles) CS50P Lecture 9 now reaches the candidates for both Python skills; on the dynamic array lecture the excerpts now reach 35:14.
+  Not verified: real model answers with the new prompts (no AI keys here). Run `app.warm` again after the deploy: all changed prompts miss the old cache.
