@@ -18,7 +18,7 @@ class AnswerResponse(BaseModel):
     quiz_complete: bool
     passed: bool | None  # set once the quiz is complete
     unlocked_skill_ids: list[UUID]
-    review_card_added: bool = False  # the missed question is now a card, due tomorrow
+    review_card_added: bool = False  # the missed question is now a card, due in 12 hours
 
 
 class NextSkill(BaseModel):
