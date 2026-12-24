@@ -80,11 +80,8 @@ class CardsRepo:
         )
         return await self.session.scalar(query)
 
-    async def box_of(self, user_id: UUID, card_id: UUID) -> int | None:
-        query = select(CardReview.box).where(
-            CardReview.user_id == user_id, CardReview.card_id == card_id
-        )
-        return await self.session.scalar(query)
+    async def review_of(self, user_id: UUID, card_id: UUID) -> CardReview | None:
+        return await self.session.get(CardReview, (user_id, card_id))
 
     async def save_review(self, user_id: UUID, card_id: UUID, box: int, due_at: datetime) -> None:
         statement = insert(CardReview).values(
