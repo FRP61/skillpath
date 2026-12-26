@@ -347,3 +347,6 @@
   Checked: Chrome with the production build and a stub API at 375 and 1440 px (no horizontal scroll, targets at least 44 px), frontend checks and tests.
   Not verified: real backend and model answers, screen reader, physical phone, Safari or Firefox.
   Review (2026-12-24, GPT-6.3 Astra): cancelled stale map reads before submission and avoided extra session retries after rejected answers. Covered navigation, lost responses, 401, 400 and 404. Checked Chrome with stub data at 375 and 1440 px.
+
+- **2026-12-26, New API server.** The backend now runs from Artur's Render workspace (`https://skillpath-api-u8j7.onrender.com`, Blueprint, commit `8d50469`), and the `/api` rewrite in `frontend/vercel.json` points there. Checked through a local forwarder before merging: goal, skill map, video, three other videos to choose from, a tutor answer with a timestamp, and the note for a skill with no matching lecture.
+  Open: `CORS_ORIGINS` on Render does not list the site yet. The rewrite keeps browser requests same-origin. Verify `/api/ready` on Vercel after deployment. `SESSION_SECRET` is new, so earlier guest sessions start again.

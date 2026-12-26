@@ -5,6 +5,7 @@ const config = JSON.parse(
   readFileSync(new URL("./vercel.json", import.meta.url), "utf8"),
 ) as {
   headers: { source: string; headers: { key: string; value: string }[] }[];
+  rewrites: { source: string; destination: string }[];
 };
 const rule = config.headers.find(({ source }) => source === "/(.*)")!;
 const headers = Object.fromEntries(
@@ -43,6 +44,16 @@ it.each([
     expect(matches).toContainEqual({ key: "X-Robots-Tag", value: "noindex" });
     expect(matches).toContainEqual({ key: "Cache-Control", value: "no-store" });
   }
+});
+
+it("forwards /api to the API before the app fallback", () => {
+  expect(config.rewrites).toEqual([
+    {
+      source: "/api/:path*",
+      destination: "https://skillpath-api-u8j7.onrender.com/:path*",
+    },
+    { source: "/(.*)", destination: "/index.html" },
+  ]);
 });
 
 it("keeps what the YouTube player needs", () => {
