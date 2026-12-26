@@ -1,15 +1,15 @@
 # SkillPath
 
-**Name a goal, get a skill map, and learn it one skill at a time, with an AI tutor that points to the minute of the lecture it is quoting.**
+**Pick a course, get a skill map, and learn it one skill at a time, with an AI tutor that points to the minute of the lecture it is quoting.**
 
 **Live:** [skillpath-lyart-beta.vercel.app](https://skillpath-lyart-beta.vercel.app/) (the free server sleeps, so the first request can take about a minute)
 
 SkillPath is a game-like learning app for students who want to get good at something their own program does not teach,
-or to get ready for a job they want. You type a goal such as *Computer Vision Engineer*, get a map of the skills you
+or to get ready for a job they want. You pick a course such as *Computer vision*, get a map of the skills you
 need, watch open university lectures, ask questions about them, and pass a short quiz to unlock the next skill.
 
-**Starting from a job or internship:** paste the text of the posting with your goal, and the map follows the skills it
-asks for, with the same lectures and quizzes. The optional level test uses only your goal.
+**Starting from a job or internship:** paste the text of the posting with your course, and the map follows the skills it
+asks for, with the same lectures and quizzes. The optional level test uses only the course.
 
 > Built for [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), theme **Tech for Student & Community Life**, College+ division
 > (team of 2). Work in progress: nobody outside the team has tried it yet.
@@ -32,7 +32,7 @@ asks for, with the same lectures and quizzes. The optional level test uses only 
 There are thousands of free videos and courses, but no clear order, no practice tied to what you just watched, and
 usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 
-1. **Set a goal.** Select **Continue as guest** and enter your goal on `/start`, or pick one of four examples. The page names the subjects our courses cover. You can add a job posting. Choose **Take the level test** or **Skip the test**, confirm or change your starting level, then select **Create my skill map**.
+1. **Set a goal.** Select **Continue as guest** and pick one of eight courses on `/start`. The course sets the goal; the lecture for each skill is picked from all our courses. You can add a job posting. Choose **Take the level test** or **Skip the test**, confirm or change your starting level, then select **Create my skill map**.
 2. **See the map.** AI builds the skills in order, with what depends on what. Locked skills open as you pass quizzes.
 3. **Learn a skill.** A lecture from a whitelist of open courses plays on the page. The AI only picks from that list; it never invents links.
 4. **Ask.** The tutor answers about the lecture. Where the lecture has subtitles it cites them: click a timestamp and the player jumps there.
@@ -43,10 +43,10 @@ usually no mentor to ask at 2 a.m. SkillPath joins these into one loop:
 This list contains only what is implemented.
 
 ### Skill map and lessons
-- The optional level test asks eight questions about your goal. You can skip it even while the questions are loading.
+- The optional level test asks eight questions about the course. You can skip it even while the questions are loading.
 - Select **Retake level test** on the map. If your result differs from the level of your latest map for that goal, you can create a new map. Your existing map and XP stay. The new map does not reuse the job posting.
 - **Skip what you know.** Select **I already know some of this** on the map and answer two AI-written questions about each of your next unfinished skills, up to six skills. A skill is completed without a quiz and without XP when both answers are right and the skills it depends on are completed. You can take this test once per map.
-- A skill map generated from your goal, with prerequisites, progress and locked skills.
+- A skill map generated for the course you pick, with prerequisites, progress and locked skills.
 - Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the author and licence shown.
 - When no lecture in the courses teaches a skill, the lesson says so and shows the closest one.
 - You can pick another video for a skill. The official YouTube player loads in privacy-enhanced mode only when you select Play or a timestamp in the tutor, quiz or explanation review. The app never downloads videos.
@@ -82,8 +82,8 @@ This list contains only what is implemented.
 | Psychology | MIT 9.00SC, Yale Introduction to Psychology |
 
 Almost all CS50 and MIT lectures come with official subtitles, so answers can point to a minute. The Yale and Stanford lectures
-have none with timestamps, so the tutor and quiz work for them without one. Goals outside these fields still get a skill
-map, but no fitting video.
+have none with timestamps, so the tutor and quiz work for them without one. The course you pick on
+`/start` sets the goal, not the lecture list: a general skill, such as basic math, can get a lecture from another course.
 
 ## Screenshots
 

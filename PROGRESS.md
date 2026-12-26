@@ -350,3 +350,7 @@
 
 - **2026-12-26, New API server.** The backend now runs from Artur's Render workspace (`https://skillpath-api-u8j7.onrender.com`, Blueprint, commit `8d50469`), and the `/api` rewrite in `frontend/vercel.json` points there. Checked through a local forwarder before merging: goal, skill map, video, three other videos to choose from, a tutor answer with a timestamp, and the note for a skill with no matching lecture.
   Open: `CORS_ORIGINS` on Render does not list the site yet. The rewrite keeps browser requests same-origin. Verify `/api/ready` on Vercel after deployment. `SESSION_SECRET` is new, so earlier guest sessions start again.
+
+- **2026-12-27, Course list instead of a typed goal (branch `feat/frontend-skeleton`).** `/start` offers eight courses; each sends a fixed goal text (`CourseList.tsx`), so the backend is unchanged.
+  Why: a free-text goal often got lectures from an unrelated course.
+  Limit: the backend still picks lectures from all courses. In a live check the first skills mostly got lectures from the chosen course, but general ones did not (algorithms: "Basic Mathematics and Logic" got CS50P). A strict binding needs a course field in `POST /goals`.

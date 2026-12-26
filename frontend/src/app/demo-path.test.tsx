@@ -309,9 +309,7 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
   expect(server.calls).toEqual([]);
 
   // Goal: the session is created on the way.
-  fireEvent.change(screen.getByLabelText("Your learning goal"), {
-    target: { value: goal },
-  });
+  fireEvent.click(screen.getByRole("radio", { name: /Computer vision/ }));
   fireEvent.click(screen.getByRole("button", { name: "Skip the test" }));
   expect(server.calls).toEqual([]);
   fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
@@ -461,9 +459,7 @@ it("walks the demo path from the entry screen to a passed quiz and back to the m
 it("takes a new visitor through the level test to the map with one session", async () => {
   await openApp();
   fireEvent.click(screen.getByRole("link", { name: "Continue as guest" }));
-  fireEvent.change(screen.getByLabelText("Your learning goal"), {
-    target: { value: goal },
-  });
+  fireEvent.click(screen.getByRole("radio", { name: /Computer vision/ }));
   expect(server.calls).toEqual([]);
   fireEvent.click(screen.getByRole("button", { name: "Take the level test" }));
   for (let n = 1; n <= 8; n++) {
