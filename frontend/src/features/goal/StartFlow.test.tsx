@@ -39,7 +39,7 @@ const failure = (status: number, detail = "x", headers = {}) => ({
   response: new Response(null, { status, headers }),
   error: { detail },
 });
-const text = "Learn photography";
+const text = "Learn algorithms";
 const onCreated = vi.fn();
 const click = (name: string | RegExp) =>
   fireEvent.click(screen.getByRole("button", { name }));
@@ -49,13 +49,15 @@ async function focused(name: string | RegExp) {
   const target = await heading(name);
   expect(document.activeElement).toBe(target);
 }
+const pick = (name: RegExp) =>
+  fireEvent.click(screen.getByRole("radio", { name }));
 const paths = () => post.mock.calls.map(([path]) => path);
 const alertText = async () => (await screen.findByRole("alert")).textContent;
 
-function open(button: string, goal = text) {
+function open(button: string) {
   onCreated.mockReset();
   render(<StartFlow onCreated={onCreated} />, { reactStrictMode: true });
-  fireEvent.change(screen.getByRole("textbox"), { target: { value: goal } });
+  pick(/Algorithms/);
   click(button);
 }
 /** Answers from the shown question to the last one, always the second option. */
@@ -68,7 +70,7 @@ async function answerFrom(first: number) {
 }
 
 it("skips the test without any request and creates the map", async () => {
-  open("Skip the test", " " + text + " ");
+  open("Skip the test");
   await focused(/how much/i);
   expect(post).not.toHaveBeenCalled();
   fireEvent.click(screen.getByRole("radio", { name: "Some experience" }));
@@ -98,7 +100,7 @@ it("sends one goal for two submits before a re-render", async () => {
 it("sends the trimmed job posting with the goal", async () => {
   onCreated.mockReset();
   render(<StartFlow onCreated={onCreated} />);
-  fireEvent.change(screen.getByRole("textbox"), { target: { value: text } });
+  pick(/Algorithms/);
   click("Add a job posting (optional)");
   const posting = "Photographer wanted. ".repeat(3).trim();
   fireEvent.change(screen.getByLabelText("Job posting (optional)"), {
@@ -204,7 +206,10 @@ it.each([
     await heading("Prompt 1");
     click("Change goal");
     await focused(/what goal/i);
-    expect(screen.getByRole<HTMLInputElement>("textbox").value).toBe(text);
+    expect(
+      screen.getByRole<HTMLInputElement>("radio", { name: /Algorithms/ })
+        .checked,
+    ).toBe(true);
     click("Skip the test");
     await heading(/how much/i);
   },
@@ -276,13 +281,13 @@ it("resets the tested level only when the goal changes", async () => {
       .checked,
   ).toBe(true);
   click("Change goal");
-  fireEvent.change(screen.getByRole("textbox"), { target: { value: "Piano" } });
+  pick(/Biology/);
   click("Skip the test");
   post.mockResolvedValueOnce(created);
   click("Create my skill map");
   await waitFor(() => expect(onCreated).toHaveBeenCalled());
   expect(post.mock.calls.at(-1)![1].body).toEqual({
-    text: "Piano",
+    text: "Learn introductory biology",
     level: "beginner",
   });
 });
@@ -349,7 +354,7 @@ it("opens the map after a network error and a retry", async () => {
   );
   // The first screen must not move the focus.
   expect(document.activeElement).toBe(document.body);
-  fireEvent.change(screen.getByRole("textbox"), { target: { value: text } });
+  pick(/Algorithms/);
   click("Skip the test");
   click("Create my skill map");
   expect(await alertText()).toContain("connection");

@@ -1,15 +1,14 @@
 import { useRef, useState } from "react";
 import { ArrowRight, Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { ErrorMessage } from "@/components/ui/message";
 import { Textarea } from "@/components/ui/textarea";
-import { GoalExamples } from "./GoalExamples";
+import { CourseList } from "./CourseList";
 
 /** Trimmed length in characters, counted as the server does (an emoji is one). */
 const lengthOf = (value: string) => Array.from(value.trim()).length;
 
-/** The first step: the goal and, if there is one, a job posting. Sends nothing itself. */
+/** The first step: a course and, if there is one, a job posting. Sends nothing itself. */
 export function GoalForm({
   text,
   onText,
@@ -33,9 +32,8 @@ export function GoalForm({
   const postingField = useRef<HTMLTextAreaElement>(null);
 
   function next(proceed: () => void) {
-    const goal = lengthOf(text);
     const job = lengthOf(posting);
-    if (goal < 3 || goal > 200) {
+    if (!text) {
       setInvalid("goal");
       goalField.current?.focus();
     } else if (job > 0 && (job < 40 || job > 4000)) {
@@ -62,24 +60,12 @@ export function GoalForm({
         next(onTest);
       }}
     >
-      <div className="grid gap-3">
-        <label htmlFor="goal" className="text-muted">
-          Your learning goal
-        </label>
-        <Input
-          ref={goalField}
-          id="goal"
-          placeholder="Become a computer vision engineer"
-          value={text}
-          onChange={(event) => changeGoal(event.target.value)}
-          aria-invalid={invalid === "goal"}
-          aria-describedby="goal-help"
-        />
-        <span id="goal-help" className="text-sm text-muted">
-          3 to 200 characters
-        </span>
-        <GoalExamples text={text} onPick={changeGoal} />
-      </div>
+      <CourseList
+        goal={text}
+        onPick={changeGoal}
+        invalid={invalid === "goal"}
+        firstField={goalField}
+      />
       {open ? (
         <div className="grid gap-3">
           <label htmlFor="posting" className="text-muted">
@@ -119,11 +105,13 @@ export function GoalForm({
         </Button>
       )}
       {invalid && (
-        <ErrorMessage>
-          {invalid === "goal"
-            ? "Enter a goal between 3 and 200 characters."
-            : "Paste between 40 and 4,000 characters of the job posting, or remove it."}
-        </ErrorMessage>
+        <div id={`${invalid}-error`}>
+          <ErrorMessage>
+            {invalid === "goal"
+              ? "Pick a course."
+              : "Paste between 40 and 4,000 characters of the job posting, or remove it."}
+          </ErrorMessage>
+        </div>
       )}
       <div className="grid gap-3">
         <div className="flex flex-wrap items-center gap-3">
@@ -140,7 +128,7 @@ export function GoalForm({
           </Button>
         </div>
         <p className="text-sm text-muted">
-          8 questions on your goal, so the map starts at your level.
+          8 questions on this subject, so the map starts at your level.
         </p>
       </div>
     </form>

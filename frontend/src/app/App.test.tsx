@@ -37,7 +37,7 @@ afterEach(() => {
 });
 it("renders the goal form immediately without flashing on fast recovery", async () => {
   const probe = start();
-  expect(screen.getByRole("textbox")).toBeTruthy();
+  expect(screen.getByRole("radiogroup")).toBeTruthy();
   probe.mockResolvedValue(new Response());
   await advance(4000);
   expect(screen.queryByRole("status")).toBeNull();

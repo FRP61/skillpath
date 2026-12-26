@@ -249,12 +249,7 @@ it("leaves guests alone and refreshes after session creation", async () => {
 it("shows progress on the skill map after goal creation", async () => {
   await open("/start");
   expect(requests).toEqual([]);
-  fireEvent.change(
-    screen.getByRole("textbox", { name: "Your learning goal" }),
-    {
-      target: { value: "Study math" },
-    },
-  );
+  fireEvent.click(screen.getByRole("radio", { name: /Algorithms/ }));
   fireEvent.click(screen.getByRole("button", { name: "Skip the test" }));
   fireEvent.click(screen.getByRole("button", { name: "Create my skill map" }));
   await screen.findByText("120 XP");

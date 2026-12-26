@@ -26,7 +26,7 @@ it("continues as a guest to /start without any API call", () => {
   expect(screen.queryByRole("textbox")).toBeNull();
   fireEvent.click(screen.getByRole("link", { name: "Continue as guest" }));
   screen.getByRole("heading", { name: "What goal are you working toward?" });
-  screen.getByRole("textbox", { name: "Your learning goal" });
+  screen.getByRole("radiogroup", { name: "Pick a course" });
   expect(call).not.toHaveBeenCalled();
 });
 it("offers a way back in without asking the server for anything", () => {
