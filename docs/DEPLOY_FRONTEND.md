@@ -16,10 +16,16 @@ Repeat in Chrome and Firefox DevTools and Safari Web Inspector. Use a fresh priv
 
 ## Results, 24 December 2026
 
+These measurements predate the switch to a new Render API server on 26 December 2026 (PR #36). No post-switch cold start or cookie measurements are documented here.
+
 - **Cold start:** 68 s. The first `GET /api/ready` after 20 quiet minutes answered 200 after 68 s (one measurement; an earlier one gave 63 s).
 - **Cookie:** `POST /api/session` sets `sid` with `HttpOnly; Secure; SameSite=lax; Path=/; Max-Age=31536000`.
 - **Chromium 156** (the desktop app's built-in browser, not Chrome itself): goals and progress were still there hours later, `GET /api/me/today` answered 200, and scripts could not read `sid`. Not the private-window run above.
-- **Not checked yet:** Chrome, Firefox, Safari, a real phone.
+
+## Browser coverage
+
+- **Firefox, Safari and a real phone:** Artur reported no problems using the site. Cookie attributes were not inspected there, and device models and versions were not recorded.
+- **Not confirmed:** Chrome itself, and the private-window run above in any browser.
 
 ## Good to know
 
