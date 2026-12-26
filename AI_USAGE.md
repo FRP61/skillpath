@@ -74,3 +74,5 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-26 | Claude Sonnet 5.6 (Claude Code), Builder | Moved the `/api` rewrite to the new API server, added a test for the rewrite and checked the main path against the server. |
 | 2026-12-26 | GPT-6.3 Astra (Codex), Reviewer | Checked the Render URL, rewrite order, headers and API readiness, ran frontend checks and clarified the pending Vercel check. |
 | 2026-12-26 | GPT-6.3 Astra (Codex), Reviewer | Separated reported browser use from pre-migration measurements in the frontend deployment guide. |
+| 2026-12-27 | Claude Sonnet 5.6 (Claude Code), Builder | Replaced the free-text goal on `/start` with a list of eight courses, updated tests and README, and checked which lectures each course gets on the server. |
+| 2026-12-27 | GPT-6.3 Astra (Codex), Reviewer | Reviewed the eight course choices, demo goal, form accessibility, tests and documentation, and ran frontend checks and the production build. |

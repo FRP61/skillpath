@@ -5,7 +5,7 @@ in the cache when no provider is configured; this document says how to fill the 
 
 ## The demo path (the script of the video)
 
-1. Type the goal **Computer Vision Engineer**, level **beginner**: a skill map appears.
+1. Pick the course **Computer vision**, level **beginner**: a skill map appears.
 2. Open a skill: a video from the whitelist (CS50, with a licence credit).
 3. Ask the tutor one of the questions below: the answer cites a minute of the lecture and the player jumps to it.
 4. Open the quiz of the skill and answer: XP and the next skill unlock.
@@ -54,6 +54,6 @@ AI, set `AI_MODELS` again. The frontend can show a "demo mode" notice when `/rea
 
 ## Limits
 
-- A goal text, a question or a language that was not warmed is not served in demo mode: stick to the script.
+- A course, a question or a language that was not warmed is not served in demo mode: stick to the script.
 - The cache is keyed by the prompt text, the whitelist videos and the subtitles. Change any of them and warm again.
 - Answers come from the cache as they were generated; the tutor's timestamps were checked against the transcript at that time.
