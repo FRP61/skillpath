@@ -362,3 +362,5 @@
 - **2026-12-28, privacy and log gaps (branch `fix/privacy-and-logs`).** Done: privacy notice names level and placement tests, stored AI reviews and the practice mark on passports; `hide_parameters` on the engine; app log lines are written. Not verified: the log lines on Render (needs a deploy).
 
 - **2026-12-28, demo video and Devpost.** The video (2:39) is on YouTube, unlisted: https://youtu.be/F61Vr_qc218. The Devpost draft is filled; it is not submitted yet.
+
+- **2026-12-28, licence.** MIT for our own code, agreed by both authors; course material keeps its own licences.

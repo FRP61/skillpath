@@ -207,7 +207,8 @@ What is left is in [TODO.md](TODO.md); what was done, with the problems met on t
 
 ## Credits
 
-Our own code has no licence file yet. Third-party material:
+Our own code is under the [MIT License](LICENSE). It does not cover third-party material, including the subtitles in
+`seed/transcripts/`, which keeps its own licence:
 
 - Lectures and subtitles: [CS50](https://cs50.harvard.edu/), [MIT OpenCourseWare](https://ocw.mit.edu/) and [Stanford Engineering Everywhere](https://see.stanford.edu/) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); [Open Yale Courses](https://oyc.yale.edu/) ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)). Non-commercial use only.
 - Design skill [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the copy in `.claude/skills/unslop/` leaves out its scripts.
