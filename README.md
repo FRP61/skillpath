@@ -47,12 +47,12 @@ This list contains only what is implemented.
 - Select **Retake level test** on the map. If your result differs from the level of your latest map for that goal, you can create a new map. Your existing map and XP stay. The new map does not reuse the job posting.
 - **Skip what you know.** Select **I already know some of this** on the map and answer two AI-written questions about each of your next unfinished skills, up to six skills. A skill is completed without a quiz and without XP when both answers are right and the skills it depends on are completed. You can take this test once per map.
 - A skill map generated for the course you pick, with prerequisites, progress and locked skills.
-- Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the author and licence shown.
+- Lectures from 17 open courses of MIT, Yale, Stanford and Harvard ([the list](#courses)), with the course and licence shown.
 - When no lecture in the courses teaches a skill, the lesson says so and shows the closest one.
 - You can pick another video for a skill. The official YouTube player loads in privacy-enhanced mode only when you select Play or a timestamp in the tutor, quiz or explanation review. The app never downloads videos.
 
 ### AI tutor, quiz and progress
-- **Tutor answers with timestamps** for lectures that have subtitles (281 of the 441 videos). The model only names which excerpt it used; the server turns that number into the real time, so a timestamp cannot be invented.
+- **Tutor answers with timestamps** for lectures that have subtitles (281 of the 441 videos). The model only names which excerpt it used; the server turns that number into the real time, so a clickable timestamp always comes from the subtitles.
 - **Quiz** with 3-5 questions, explanations and a link to the moment in the lecture; a failed quiz can be retried. Feedback tells you when a mistake was added to your review cards.
 - **Explain it back.** Write what you understood. The AI points out what you got right and what you missed. When a gap has a timestamp, select it to jump to that part of the lecture.
 - **Practice with AI review.** Request a task, reveal a hint if needed, and submit text or code. The AI reviews each criterion and suggests a next step. The first pass earns XP and adds a pencil mark to the skill map.
@@ -64,7 +64,7 @@ This list contains only what is implemented.
 
 ### Running it safely
 - One AI gateway with fallback between Gemini and Groq models, validated output, a shared cache, hourly, daily and per-task budgets, and a cap on requests in flight.
-- **Demo mode:** the demo path is warmed into the cache, so it works even when the AI providers are down.
+- **Demo mode:** a demo path warmed into the cache keeps working when the AI providers are down.
 - Anonymous signed-cookie sessions, a **Delete my data** button, [privacy notice](frontend/public/privacy.html) and [terms](frontend/public/terms.html).
 - The app can be added to a phone home screen or the Mac Dock.
 
@@ -116,7 +116,7 @@ browser ──► frontend (React + Vite, Vercel) ──/api──► backend (F
 | Contract | `contract/` | `openapi.json`; CI checks that the client matches it |
 | Content | `seed/` | Course whitelist, official subtitles, demo path |
 
-Design notes: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) (in Russian). Deployment: [docs/DEPLOY.md](docs/DEPLOY.md), [docs/DEPLOY_FRONTEND.md](docs/DEPLOY_FRONTEND.md).
+More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). API reference: [docs/API.md](docs/API.md). Deployment: [docs/DEPLOY.md](docs/DEPLOY.md), [docs/DEPLOY_FRONTEND.md](docs/DEPLOY_FRONTEND.md).
 
 ## Getting Started
 
@@ -152,17 +152,23 @@ The full command list is in [AGENTS.md](AGENTS.md). Keep real keys in `.env` onl
 
 ## Development Team & Contributions
 
-The contributions come from the Git history. Both members use AI coding assistants (see [AI_USAGE.md](AI_USAGE.md));
-the commits are counted for the member who made them.
+The contributions come from the Git history of `main` on 28 December 2026 (144 commits, not counting merges). Both
+members use AI coding assistants (see [AI_USAGE.md](AI_USAGE.md)).
 
-**[@SatohyNo](https://github.com/SatohyNo) — Backend, AI and content**
+**[@SatohyNo](https://github.com/SatohyNo) — Backend, AI and content** (95 commits)
 - Database, anonymous sessions, the AI gateway with budgets and demo mode, the API contract.
 - Course whitelist, subtitles, video suggestion, the tutor with real timestamps, quiz, XP and unlocking.
 - Flashcards, practice review, account deletion, deployment of the API, CI and audit fixes.
 
-**[@skinnymaskboieshkere](https://github.com/skinnymaskboieshkere) — Frontend, design and game experience**
+**[@skinnymaskboieshkere](https://github.com/skinnymaskboieshkere) — Frontend, design and game experience** (49 commits)
 - The dark design system, guest entry, goal and job posting form, level test, skill map, lesson, tutor chat, quiz, practice, Explain it back and progress header.
 - Typed API client, accessibility and mobile layout, frontend tests.
+- The course picker on the start page and the current API hosting.
+
+**Notes on attribution**
+- Each commit is counted for the member whose account authored it, including work written with an AI assistant.
+- The split is by role, not by folder: some backend commits make small `frontend/` changes needed by an API change, so
+  commit counts should not be compared one-to-one.
 
 ## Hackathon
 
@@ -174,21 +180,27 @@ the commits are counted for the member who made them.
 
 ## Progress and Plan
 
-What is done and what is left is tracked in [PROGRESS.md](PROGRESS.md). The plan to the submission is in
-[docs/PLAN_TO_SUBMIT.md](docs/PLAN_TO_SUBMIT.md), and the next steps for each of us in [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) (in Russian).
+What is left is in [TODO.md](TODO.md); what was done, with the problems met on the way, is in [PROGRESS.md](PROGRESS.md).
 
 ## Further Documentation
 
 | Document | What it covers |
 |---|---|
-| [docs/CONTEXT.md](docs/CONTEXT.md) | Status, decisions and which document wins (in Russian) |
+| [SECURITY.md](SECURITY.md) | How to report a vulnerability, what is protected and what is missing |
+| [PRIVACY.md](PRIVACY.md) | What data is stored, why, who receives it, retention (also on the site) |
+| [TERMS.md](TERMS.md) | Terms of use (also on the site) |
+| [COMPLIANCE.md](COMPLIANCE.md) | GDPR mapping, processors and the to-do before a real launch |
+| [TECHNICAL_CHALLENGES.md](TECHNICAL_CHALLENGES.md) | Problems we hit and how they were solved |
+| [TODO.md](TODO.md) | What is left to do |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the parts fit together |
+| [docs/API.md](docs/API.md) | Endpoints |
+| [docs/DEPLOY.md](docs/DEPLOY.md), [docs/DEPLOY_FRONTEND.md](docs/DEPLOY_FRONTEND.md) | Deployment |
 | [docs/RUNBOOK.md](docs/RUNBOOK.md) | Symptoms and fixes for the running app |
 | [docs/DEMO.md](docs/DEMO.md) | Demo path and cache-only mode |
-| [docs/LEGAL.md](docs/LEGAL.md) | Data, licences, AI providers and blockers before a pilot (in Russian) |
 | [docs/SURVEY.md](docs/SURVEY.md) | Student pilot: consent and questions |
 | [docs/DEVPOST.md](docs/DEVPOST.md) | Draft of the submission text |
-| [docs/MASTER_PLAN.md](docs/MASTER_PLAN.md) | All tasks of the 30 days (in Russian) |
-| [docs/HACKATHON_RULES.md](docs/HACKATHON_RULES.md) | Rules, dates and checklist (in Russian) |
+| [docs/CONTEXT.md](docs/CONTEXT.md) | Status, decisions and which document wins |
+| [docs/ru/](docs/ru/) | The team's planning notes, in Russian |
 | [AGENTS.md](AGENTS.md) | Instructions for the coding assistants |
 
 ## Credits
