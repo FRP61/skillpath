@@ -1,7 +1,7 @@
 # Frontend for the finished backend
 
-Written on 23 Dec 2026, when the backend on `main` had every route below. Sources: `docs/FOR_ARTUR.md`,
-`docs/CODE_AUDIT_2026-12-22.md`, `docs/plans/2026-12-22-level-test.md`. Request and response shapes come from
+Written on 23 Dec 2026, when the backend on `main` had every route below. Sources: `docs/ru/FOR_ARTUR.md`,
+`docs/ru/CODE_AUDIT_2026-12-22.md`, `docs/plans/2026-12-22-level-test.md`. Request and response shapes come from
 `frontend/src/api/schema.d.ts`, not from this file.
 
 ## Look

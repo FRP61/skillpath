@@ -4,12 +4,12 @@ Everything an agent needs to start working on SkillPath without the earlier conv
 
 ## 1. Where things stand
 
-- **Hackathon:** Cosmo Hacks 2026, online, College+ division, team of 2. All rules: `docs/HACKATHON_RULES.md`.
+- **Hackathon:** Cosmo Hacks 2026, online, College+ division, team of 2. All rules: `docs/ru/HACKATHON_RULES.md`.
 - **Build window:** 19 Dec 2026 18:00 Kyiv to 19 Jan 2027 00:00 Kyiv. Internal schedule: feature freeze 13 Jan, demo video 14–15 Jan, submit 16 Jan, 17 Jan is a reserve.
-- **Status (22 Dec):** the main path works end to end (goal, map, video lesson, tutor, quiz); see `README.md` (Progress and what is left) and `docs/PLAN_TO_SUBMIT.md`. This file was written on 15 Dec, so older sections below describe the start.
+- **Status (22 Dec):** the main path works end to end (goal, map, video lesson, tutor, quiz); see `README.md` (Progress and what is left) and `docs/ru/PLAN_TO_SUBMIT.md`. This file was written on 15 Dec, so older sections below describe the start.
 - **GitHub:** <https://github.com/FRP61/skillpath>, public, created empty on 15 Dec.
   It contains only the planning docs, agent instructions and README, pushed on 15 Dec. Code starts after the kickoff.
-- **Devpost:** the team (one project, two members) is formed after the kickoff. Steps: `HACKATHON_RULES.md`, section 10.
+- **Devpost:** the team (one project, two members) is formed after the kickoff. Steps: `docs/ru/HACKATHON_RULES.md`, section 10.
 
 ## 2. People
 
@@ -24,11 +24,11 @@ Explain decisions to Artur in Russian, in 1–3 sentences, without jargon. Both 
 
 The documents were written over several days, and `PLAN.md` still contains early proposals. On conflict use this order:
 
-1. `docs/HACKATHON_RULES.md` — anything about rules, dates, submission.
-2. `docs/ARCHITECTURE.md` — anything technical. **Approved by Artur.**
+1. `docs/ru/HACKATHON_RULES.md` — anything about rules, dates, submission.
+2. `docs/ru/ARCHITECTURE.md` — anything technical. **Approved by Artur.**
 3. `docs/plans/<week>.md` — how to implement the current tasks.
-4. `docs/MASTER_PLAN.md` — task list by epic and week.
-5. `docs/PLAN.md` — product idea, audience, competitors, theme fit.
+4. `docs/ru/MASTER_PLAN.md` — task list by epic and week.
+5. `docs/ru/PLAN.md` — product idea, audience, competitors, theme fit.
 
 Known stale spots in `PLAN.md`:
 

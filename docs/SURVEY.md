@@ -1,6 +1,6 @@
 # Student pilot: consent text, questions, numbers
 
-Goal (`MASTER_PLAN.md` E15.10): 5-10 real students try SkillPath once, we get **one quote and one number** for the video and the
+Goal (`docs/ru/MASTER_PLAN.md` E15.10): 5-10 real students try SkillPath once, we get **one quote and one number** for the video and the
 Devpost description (criterion Impact and theme fit). Start in week 2 (from 29 Dec), finish before the feature freeze (13 Jan).
 
 ## What we collect (and what we do not)

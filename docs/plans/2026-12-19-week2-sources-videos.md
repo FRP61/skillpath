@@ -1,7 +1,7 @@
 # Week 2 backend plan: sources, videos, transcripts
 
-Role A (backend). Frontend work for this week is role B and is not planned here. Spec: `docs/ARCHITECTURE.md` sections 5-7,
-`docs/MASTER_PLAN.md` E5-E7. Global constraints are the same as in `2026-12-14-week1-foundation.md`.
+Role A (backend). Frontend work for this week is role B and is not planned here. Spec: `docs/ru/ARCHITECTURE.md` sections 5-7,
+`docs/ru/MASTER_PLAN.md` E5-E7. Global constraints are the same as in `2026-12-14-week1-foundation.md`.
 
 ## Decision: where the tutor gets the video text (closes `CONTEXT.md` open question 3)
 
