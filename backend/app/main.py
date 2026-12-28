@@ -1,3 +1,5 @@
+import logging
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -17,6 +19,13 @@ from app.routers import (
     session,
     skills,
 )
+
+# Uvicorn configures only its own loggers; without this the app's request lines are dropped.
+# Only the "app" logger gets a handler: one on the root logger would print LiteLLM's lines twice.
+_handler = logging.StreamHandler()
+_handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(name)s: %(message)s"))
+logging.getLogger("app").addHandler(_handler)
+logging.getLogger("app").setLevel(logging.INFO)
 
 
 def create_app() -> FastAPI:

@@ -1,7 +1,15 @@
 import logging
 import re
+import subprocess
+import sys
 
+import pytest
+from sqlalchemy import text
+from sqlalchemy.exc import DBAPIError
+
+from app.db import make_engine
 from app.request_id import current_request_id
+from tests.conftest import BACKEND_DIR
 
 HEX = re.compile(r"^[0-9a-f]{32}$")
 
@@ -97,3 +105,39 @@ async def test_an_unhandled_error_is_a_json_500_with_the_id_cors_and_a_traceback
     assert response.headers["access-control-allow-origin"] == "http://allowed.test"
     failure = next(r for r in caplog.records if r.exc_info)
     assert "request_id=boom-id-12345678" in failure.getMessage()
+
+
+def test_the_running_app_writes_its_request_lines():
+    # A fresh interpreter: under pytest the log handlers are already there.
+    code = "import app.main, logging; logging.getLogger('app.request').info('line-marker')"
+    result = subprocess.run(
+        [sys.executable, "-c", code], capture_output=True, text=True, cwd=BACKEND_DIR, check=True
+    )
+    assert "line-marker" in result.stderr
+
+
+async def test_a_failed_query_does_not_show_its_values(engine):
+    safe = make_engine(engine.url.render_as_string(hide_password=False))
+    try:
+        with pytest.raises(DBAPIError) as failed:
+            async with safe.connect() as connection:
+                await connection.execute(
+                    text("select cast(:v as text) from no_such_table"), {"v": "my secret goal"}
+                )
+    finally:
+        await safe.dispose()
+    assert "my secret goal" not in str(failed.value)
+
+
+async def test_a_database_error_is_logged_without_the_text_of_the_database(app, api, caplog):
+    @app.get("/_db_boom")
+    async def db_boom():
+        cause = Exception("Failing row contains (my secret goal)")
+        raise DBAPIError("insert into goals", {}, cause)
+
+    with caplog.at_level(logging.ERROR):
+        response = await api.get("/_db_boom")
+
+    assert response.status_code == 500
+    assert "database error" in caplog.text and "db_boom" in caplog.text
+    assert "my secret goal" not in caplog.text
