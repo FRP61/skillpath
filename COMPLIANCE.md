@@ -32,10 +32,10 @@ pilot must not include school pupils.
 | Activity | Data | Kept until |
 |---|---|---|
 | Guest session | Random id, signed cookie | Deletion by the student, or 28 February 2027 |
-| Learning progress | Goal, level, level test questions, skills, answers, XP, card reviews, practice answers and their AI reviews | Same |
+| Learning progress | Goal, level, level and placement test questions, skills, answers, XP, card reviews, practice answers and their AI reviews | Same |
 | Skill passport | Optional name, secret token | Same, or until revoked |
 | AI cache | Generated maps, answers and quizzes, not linked to a student | 28 February 2027 |
-| Logs | Request logs at the hosts (path, status, IP, browser type); application errors | Short, per provider |
+| Logs | Method, path, status, request id and errors in the app; IP and browser type at the hosts | Short, per provider |
 
 ## 5. Processors (Art. 28) and transfers (Chapter V)
 
