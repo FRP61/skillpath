@@ -18,10 +18,6 @@ Submission closes on Devpost on **18 January 2027, 16:00 CST** (00:00 on 19 Janu
 - [ ] Warm the demo cache on the production database (`uv run python -m app.warm`) and check it with AI off.
 - [ ] Check the live site in Safari, Firefox and on a real phone.
 
-## Decide
-
-- [ ] A licence for our own code (there is none yet, so all rights are reserved).
-
 ## Nice to have
 
 - [ ] Bind lectures to the chosen course: general skills can still get a lecture from another course.
