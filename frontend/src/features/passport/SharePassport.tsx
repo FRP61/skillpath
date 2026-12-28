@@ -115,9 +115,9 @@ export function SharePassport() {
         <p>A public page with the skills you proved in a quiz or practice.</p>
         <p id="passport-visible" className="text-muted">
           Anyone with the link can see the name you choose (optional), your goal
-          texts, the skills you proved with the date and quiz score, your level
-          and XP, until you revoke the link or delete your data. Do not put
-          personal details into a goal you share.
+          texts, the skills you proved with the date and quiz score, a mark for
+          passed practice, your level and XP, until you revoke the link or
+          delete your data. Do not put personal details into a goal you share.
         </p>
       </div>
       <form

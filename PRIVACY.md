@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated 22 December 2026. The same text is on the site at
+Last updated 28 December 2026. The same text is on the site at
 [/privacy.html](frontend/public/privacy.html); change both together.
 
 SkillPath is a non-commercial student project made for the Cosmo Hacks 2026 hackathon. It is run by its two authors,
@@ -11,11 +11,14 @@ who can be reached through [GitHub issues](https://github.com/FRP61/skillpath/is
 - A random anonymous id, stored in one cookie named `sid` (needed for the app to work, lasts one year). No name, no
   email, no password.
 - What you type or do in the app: your learning goal and level, which skills are open or done, quiz answers, XP and
-  streak, flashcard reviews (missed quiz questions become cards), and the practice answers (text or code) you submit.
+  streak, flashcard reviews (missed quiz questions become cards), and the practice answers (text or code) you submit, with the AI review of each.
+- If you take the level test or the "I already know some of this" test, we keep the goal and the test questions, even if
+  you do not finish it or create a skill map afterwards.
 - If you paste a job posting, we keep only a fingerprint (hash) of it with your goal, not the text. What you write to
   explain a skill is not stored.
 - If you create a skill passport, anyone with its link can see the name you chose (optional), your goal texts, the skills
-  you proved with the date and quiz score, your level and XP, until you revoke the link or delete your data. Do not put
+  you proved with the date and quiz score, a mark for passed practice, your level and XP, until you revoke the link or
+  delete your data. Do not put
   personal details into a goal you share.
 - We count your tutor questions but do not store their text.
 - Technical logs of requests (time, path, status, a request id, and, at our hosts, your IP address and browser type),
