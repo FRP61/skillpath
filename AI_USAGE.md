@@ -77,3 +77,4 @@ Cosmo Hacks asks teams to disclose which AI tools they used and how. We add an e
 | 2026-12-27 | Claude Sonnet 5.6 (Claude Code), Builder | Replaced the free-text goal on `/start` with a list of eight courses, updated tests and README, and checked which lectures each course gets on the server. |
 | 2026-12-27 | GPT-6.3 Astra (Codex), Reviewer | Reviewed the eight course choices, demo goal, form accessibility, tests and documentation, and ran frontend checks and the production build. |
 | 2026-12-28 | Claude Sonnet 5.6 (T3 Code), Builder | Submission documents: security, privacy, terms, compliance, challenges, to-do, English architecture and API notes, Russian notes moved to `docs/ru/`, README and Devpost draft updated, official rules re-checked. |
+| 2026-12-28 | Claude Sonnet 5.6 (T3 Code), Builder | Privacy notice completed, database errors no longer quote student text, request log lines now written; tests. |

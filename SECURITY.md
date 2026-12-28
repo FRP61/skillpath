@@ -38,14 +38,14 @@ Only the current `main` branch and the site deployed from it.
 - CORS accepts only listed origins; a wildcard is rejected at start-up.
 - The website sends a Content Security Policy, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff` and a
   `Permissions-Policy` that turns off camera, microphone and location (`frontend/vercel.json`).
-- The server's access log is off; the hosts keep their own request logs. Errors are logged with a request id.
+- The app logs the method, path, status, duration and a request id, never request bodies. For a database error it logs
+  the error type and code, not the database's message, which can quote stored text.
 
 ## Known limitations
 
 - Anyone can start a guest session, and the AI budgets are shared, so a hostile visitor could use up the hour's budget
   for everybody. Cached answers keep working.
 - A passport link is a secret in a URL: it stays in the browser history of whoever opened it.
-- An unexpected error is logged with its traceback, which can include values of the failed database query, such as a
-  goal or a practice answer.
+- Other unexpected errors, and failures of the AI providers, are logged with their messages.
 - Dependencies have not had a formal security or licence audit.
 - No penetration test has been done.

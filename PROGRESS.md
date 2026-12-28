@@ -358,3 +358,5 @@
 - **2026-12-28, repository prepared for submission (branch `docs/submission`).**
   Done: root documents and `docs/API.md`, `docs/ARCHITECTURE.md`; Russian notes moved to `docs/ru/`; official rules re-checked on cosmohacks.com.
   Not verified: the Devpost pages (they refuse automated reading).
+
+- **2026-12-28, privacy and log gaps (branch `fix/privacy-and-logs`).** Done: privacy notice names level and placement tests, stored AI reviews and the practice mark on passports; `hide_parameters` on the engine; app log lines are written. Not verified: the log lines on Render (needs a deploy).
