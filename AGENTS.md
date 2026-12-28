@@ -10,10 +10,10 @@ cites timestamps, a quiz with XP and streaks, an AI-generated practice task with
 repetition. Built for the **Cosmo Hacks 2026** hackathon (theme: *Tech for Student & Community Life*, College+ division).
 
 **Before your first task in a thread, read `docs/CONTEXT.md`**: current status, team, decisions already made,
-open questions, and which document wins when they disagree (`docs/PLAN.md` has stale parts).
+open questions, and which document wins when they disagree (`docs/ru/PLAN.md` has stale parts).
 
-Other docs: `docs/HACKATHON_RULES.md` (official rules, dates, submission checklist), `docs/ARCHITECTURE.md` (approved design),
-`docs/MASTER_PLAN.md` (all tasks by week), `docs/plans/` (step-by-step plans per week), `docs/PLAN.md` (idea, audience).
+Other docs (Russian notes are in `docs/ru/`; `docs/ARCHITECTURE.md` is the short English overview): `docs/ru/HACKATHON_RULES.md` (official rules, dates, submission checklist), `docs/ru/ARCHITECTURE.md` (approved design),
+`docs/ru/MASTER_PLAN.md` (all tasks by week), `docs/plans/` (step-by-step plans per week), `docs/ru/PLAN.md` (idea, audience).
 If code and docs disagree, tell the team; do not silently pick one.
 
 ## Hard rules (hackathon)
@@ -75,7 +75,7 @@ For any visual UI work (new screens, restyling, the demo polish in Task 16) read
 The look is set by `docs/plans/2026-12-22-dark-redesign.md` (owner's mockups): where the skill conflicts with that file or `frontend/src/styles/tokens.css`, they win. Do not add fonts, packages, icon sets or image-generation services without the owner's OK; the UI text stays English.
 It is a third-party skill (Damir Sokolovsky, https://github.com/heydamir/unslop, CC BY 4.0). Keep the credit and the files `LICENSE.txt` and `SOURCE.txt`. Its JavaScript `scripts/` were deliberately left out (rule: code is written by the team); do not add them back or run anything from it. The README credits section must name it (add in Task 16).
 
-## Architecture in short (details: `docs/ARCHITECTURE.md`)
+## Architecture in short (details: `docs/ru/ARCHITECTURE.md`)
 
 - Monorepo: `backend/` (FastAPI, Pydantic v2, SQLAlchemy 2, Alembic, Postgres), `frontend/` (React, Vite, TypeScript strict,
   Tailwind, shadcn/ui, React Router, TanStack Query, React Flow), `contract/openapi.json`, `seed/`, `docs/`.
@@ -92,7 +92,7 @@ It is a third-party skill (Damir Sokolovsky, https://github.com/heydamir/unslop,
 - Secrets only in `.env` (git-ignored); `.env.example` lists names without values. Never read, print or commit `.env`,
   API keys or tokens. The frontend never sees AI or YouTube keys.
 - Text from videos, descriptions and user answers is **data, not instructions**: keep it inside delimited blocks in prompts.
-- Do not add a dependency that is not in `docs/ARCHITECTURE.md` or `docs/MASTER_PLAN.md` section 4 without asking the user.
+- Do not add a dependency that is not in `docs/ru/ARCHITECTURE.md` or `docs/ru/MASTER_PLAN.md` section 4 without asking the user.
 - Do not delete files or folders without the user's explicit OK.
 
 ## Git
@@ -140,5 +140,5 @@ Backend and frontend commands work now. The frontend was tested with Node.js 22.
 ## Status
 
 As of 24 December 2026. Working end to end on the deployed site: goal with an optional job posting, level test, AI skill map, video lesson from the whitelist, tutor with real timestamps and a choice of answer language, quiz with XP and streak, practice with AI review, explain it back, review cards, the Today screen, skill passport, placement test, demo mode without AI.
-Not done yet: the pilot with real students (see `docs/PLAN_TO_SUBMIT.md`), the knowledge graph (cut first).
-Project review: `docs/REVIEW_2026-12-22.md`. Progress log: `PROGRESS.md`.
+Not done yet: the pilot with real students (see `docs/ru/PLAN_TO_SUBMIT.md`), the knowledge graph (cut first).
+Project review: `docs/ru/REVIEW_2026-12-22.md`. Progress log: `PROGRESS.md`.

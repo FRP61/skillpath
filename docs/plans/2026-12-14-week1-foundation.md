@@ -8,7 +8,7 @@
 
 **Tech Stack:** Python, FastAPI, Pydantic v2, SQLAlchemy 2, Alembic, pytest, ruff, LiteLLM · React, Vite, TypeScript (strict), Tailwind, shadcn/ui, React Router, TanStack Query, React Flow, vitest, openapi-typescript, openapi-fetch · Postgres (Neon) · GitHub Actions.
 
-**Spec:** `docs/ARCHITECTURE.md` (sections 3–9) and `docs/PLAN.md` (week 1 of the 30-day plan).
+**Spec:** `docs/ru/ARCHITECTURE.md` (sections 3–9) and `docs/ru/PLAN.md` (week 1 of the 30-day plan).
 
 ## Global Constraints
 

@@ -2,7 +2,7 @@
 
 **Goal:** One skill end to end in the browser: open a skill on the map, choose a video, watch it, ask the tutor and jump to the cited minute, take the quiz, see XP.
 
-**Spec:** `docs/ARCHITECTURE.md`, `docs/PLAN.md` (section 10, the demo path), `docs/plans/2026-12-19-week2-sources-videos.md`, `docs/plans/2026-12-20-week2-quiz-xp.md`, and the API contract `contract/openapi.json` (types in `frontend/src/api/schema.d.ts`, regenerated with `npm run gen:api`).
+**Spec:** `docs/ru/ARCHITECTURE.md`, `docs/ru/PLAN.md` (section 10, the demo path), `docs/plans/2026-12-19-week2-sources-videos.md`, `docs/plans/2026-12-20-week2-quiz-xp.md`, and the API contract `contract/openapi.json` (types in `frontend/src/api/schema.d.ts`, regenerated with `npm run gen:api`).
 
 ## Global Constraints
 

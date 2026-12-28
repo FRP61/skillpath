@@ -1,6 +1,6 @@
 # Level test before the skill map
 
-Approved by the owner on 22 Dec 2026 (option A). Backend only; the screen is role B (`docs/FOR_ARTUR.md`).
+Approved by the owner on 22 Dec 2026 (option A). Backend only; the screen is role B (`docs/ru/FOR_ARTUR.md`).
 
 ## Rules
 

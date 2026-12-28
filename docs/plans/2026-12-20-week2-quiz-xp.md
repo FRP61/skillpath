@@ -1,6 +1,6 @@
 # Quiz, XP and skill completion (backend)
 
-Role A. Spec: `docs/MASTER_PLAN.md` E8 and E6.6. Same global constraints as the other plans.
+Role A. Spec: `docs/ru/MASTER_PLAN.md` E8 and E6.6. Same global constraints as the other plans.
 
 ## XP rules (E8.4, the table the frontend shows)
 
