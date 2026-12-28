@@ -1,11 +1,11 @@
 # Devpost description (draft)
 
-Fill the `<...>` places only with real numbers and quotes (see `docs/SURVEY.md`). Delete this note before submitting.
-Submit in English. The video must start with: "We compete in the College/University division."
+The text to be submitted is in the team's Devpost draft, filled on 28 December; edit it there. This file is the outline.
+Add numbers and quotes only when they are real (see `docs/SURVEY.md`). The video must start with: "We compete in the College/University division."
 
 - **Division:** College/University. **Theme:** Tech for Student & Community Life.
 - **Live:** https://skillpath-lyart-beta.vercel.app/ **Code:** https://github.com/FRP61/skillpath
-- **Video:** <link, 2-3 minutes, opens without signing in>
+- **Video:** https://youtu.be/F61Vr_qc218 (2:39, unlisted)
 
 ## Who it is for
 Students who want a skill their own program does not teach, or want to get ready for a job or internship they found.
@@ -42,12 +42,12 @@ SkillPath turns a course into a skill map and then a game:
 - A real database in production: we hit a schema drift on Neon and added a rule never to edit an applied migration.
 
 ## Accomplishments
-- <number from `app.report`: students, skills passed, quiz answers>
-- <one quote from a student, with permission, no name>
-- <test count and the fact that CI is green>
+- The whole loop works on the live site; automated tests run in CI on every change.
+- After the pilot: the numbers from `app.report` and one quote from a student, with permission, no name.
 
 ## What we learned
-<2-3 real sentences from the team>
+Test with the real model: green tests can still hide a wrong minute. An honest "we have no lecture for this" beats a
+confident wrong one.
 
 ## What was before the hackathon
 An earlier personal idea called "Study Hub" and our planning documents (pushed on 15 Dec). No code, videos or data from

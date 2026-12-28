@@ -5,14 +5,11 @@ Submission closes on Devpost on **18 January 2027, 16:00 CST** (00:00 on 19 Janu
 
 ## Urgent: required by the hackathon
 
-- [ ] Demo video, 2–3 minutes, opening with "We compete in the College/University division"; the judges must be able to
-  open it without signing in.
 - [ ] Devpost: both members on one project, division and country set for each, both in the Discord server.
-- [ ] Devpost text from [docs/DEVPOST.md](docs/DEVPOST.md), with its placeholders filled by real numbers or removed.
-- [ ] Add the video link to the README.
+- [ ] Devpost: read the filled draft together and press **Submit**.
 - [ ] Workshop attendance forms or takeaways (3 bonus points per workshop), due at the same deadline.
 
-## Before the pilot and the video
+## Before the pilot
 
 - [ ] Pilot with real students aged 18 or older ([docs/SURVEY.md](docs/SURVEY.md)), then
   `uv run python -m app.report --since <time the pilot started>`.
