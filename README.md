@@ -2,6 +2,8 @@
 
 **Pick a course, get a skill map, and learn it one skill at a time, with an AI tutor that points to the minute of the lecture it is quoting.**
 
+**Demo video (2:39):** [youtu.be/F61Vr_qc218](https://youtu.be/F61Vr_qc218)
+
 **Live:** [skillpath-lyart-beta.vercel.app](https://skillpath-lyart-beta.vercel.app/) (the free server sleeps, so the first request can take about a minute)
 
 SkillPath is a game-like learning app for students who want to get good at something their own program does not teach,
