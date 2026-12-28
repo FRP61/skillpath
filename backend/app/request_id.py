@@ -1,10 +1,12 @@
 import logging
 import re
 import time
+import traceback
 from contextvars import ContextVar
 from uuid import uuid4
 
 from fastapi.responses import JSONResponse
+from sqlalchemy.exc import DBAPIError
 from starlette.datastructures import MutableHeaders
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
@@ -65,6 +67,20 @@ def _loggable(path: str) -> str:
     return path.encode("unicode_escape").decode("ascii")
 
 
+def _log_unhandled(error: Exception) -> None:
+    if not isinstance(error, DBAPIError):
+        logger.exception("unhandled error request_id=%s", current_request_id())
+        return
+    # The database's message can quote a whole row (a goal, an answer): log where, not what.
+    logger.error(
+        "database error %s sqlstate=%s request_id=%s\n%s",
+        type(error.orig).__name__,
+        getattr(error.orig, "sqlstate", None),
+        current_request_id(),
+        "".join(traceback.format_tb(error.__traceback__)),
+    )
+
+
 class UnhandledErrorMiddleware:
     """Turns an unhandled exception into a JSON 500 inside the CORS and request-id layers, so
     the browser can read it and it carries the request id. The traceback goes to the log."""
@@ -86,8 +102,8 @@ class UnhandledErrorMiddleware:
 
         try:
             await self.app(scope, receive, tracking_send)
-        except Exception:
-            logger.exception("unhandled error request_id=%s", current_request_id())
+        except Exception as error:
+            _log_unhandled(error)
             if started:  # an answer was already begun and cannot be changed
                 raise
             await JSONResponse({"detail": "internal_error"}, status_code=500)(scope, receive, send)

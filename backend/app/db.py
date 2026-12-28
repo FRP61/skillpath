@@ -22,6 +22,8 @@ def make_engine(url: str) -> AsyncEngine:
     return create_async_engine(
         url,
         pool_pre_ping=True,
+        # Error messages are logged; without this they quote goals and answers of students.
+        hide_parameters=True,
         # A request keeps its connection while it waits for an AI call (up to a minute), so the
         # pool must be larger than the number of such requests plus the short extra connections
         # used for the AI budget.
